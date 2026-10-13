@@ -1,0 +1,2481 @@
+{
+  "schema_version": 1,
+  "scope": "60 branch-qualified mathematical comparisons; source contact is not kernel certification",
+  "PR49_snapshot": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+  "PR50_snapshot": "759c30c72a2927212cdbfa41365800da96e5d515",
+  "PR51_snapshot": "bdb1fcfce875ee6c51fc62f78fbb4111582caadc",
+  "source_index": {
+    "path": "research/2026-10-13/SWARM_ATLAS/comparisons/FULL_COMPARISON_SOURCE_INDEX.json",
+    "sha256": "1269a7bfd58e65a344d6ba866b0bac0725a043dc699c62f0001130b43093e422",
+    "blob_sha": "e8d2713a12d49e60d57246a5ba2d6fcce26c02fa"
+  },
+  "rows": [
+    {
+      "id": "A01",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/A01.md",
+          "blob_sha": "22cab3ac9d57a533081d29644783880bfd4abdc7",
+          "sha256": "d600266ab9e41f6a500415f895abc68d6259cdc74704de5b5cdaab63418d7423",
+          "title": "# SWM-A01 \u2014 Witness-aware source-indexed base change",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/A01.md",
+          "blob_sha": "f5ea15d8d2399cc46057697f82023f2266fb3226",
+          "sha256": "635906a2df19d4380ed0d7d5c078aceb4446482a9e2c987b7f0c745814298d9b",
+          "title": "# SWM-A01 \u2014 Source-indexed support and fibred repair",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / LEAN-KERNEL PROVED (NAMED SUBCLAIMS)",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PREDICATE BC/CANONICAL SURJECTIVITY/TARGET DESCENT LEAN4.14 KERNEL PROVED; WITNESS BIJECTIVITY PAPER ONLY",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Commuting square W\u2192X,Y\u2192Z; predicates versus finite witness families. Predicate BC iff pullback comparison surjective; receipt-family BC iff bijective.",
+      "PR50_objects_and_claim": "Complete deterministic action source; all-word stable repair coreflection, strict-map naturality, origin/current filtered belief-image transport.",
+      "map_hypotheses_gap": "Different leading theorem. Preserve witness identity separately; action intertwining is required for repair transport and cannot replace pullback coverage."
+    },
+    {
+      "id": "A02",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/A02.md",
+          "blob_sha": "de2ff9b17dbdcd38c0e704b571a924ab47de3a9a",
+          "sha256": "f58bbd082008b205c489f9ec813f308d52f5469b14c0dde46866d3283f1a8582",
+          "title": "# A02 \u2014 Restricted Yoneda adequacy for source-labeled free histories",
+          "candidate_and_proof_read": true,
+          "read_method": "full sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/A02.md",
+          "blob_sha": "b4168305cd7c6600a63b1d72a8f514d9dde93aea",
+          "sha256": "bb4c56d1f9bc3d50c645d626991a274e64ed49b74693bd8572aec29a2fba8143",
+          "title": "# SWM-A02 \u2014 Adequacy is generation; fullness needs density",
+          "candidate_and_proof_read": true,
+          "read_method": "full sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT CANCELLATION/COUNTERMODEL REVIEW SURVIVES; CLASSICAL PAPER",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Finite acyclic free history category; restricted nerve faithful iff every parallel-path source is reachable from a probe.",
+      "PR50_objects_and_claim": "Locally small category and probe functor; restricted Yoneda faithful iff generating; state-report kernel intersection does not prove fullness.",
+      "map_hypotheses_gap": "PR49 specializes the generic generator criterion using free-word left cancellation. Nonfree quotient histories need the generic separation condition; density/fullness is a separate gate."
+    },
+    {
+      "id": "A03",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/A03.md",
+          "blob_sha": "1cc43c2ab63aed22a4f5698e2e2608e09173aed4",
+          "sha256": "fb853f9246583aeab1c18b1af11bfc1bc56a5428c897507f71536a077ca2e9ea",
+          "title": "# SWM-A03 \u2014 Source periods survive exact chart gluing, but finite modular menus can erase them",
+          "candidate_and_proof_read": true,
+          "read_method": "full sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/A03.md",
+          "blob_sha": "722d31b3066d7641399db87cfd2c026e7dfd7d5f",
+          "sha256": "094b4c713c316e4f69378c694182f829a7cd3f6bd12a8db667335752164588d8",
+          "title": "# SWM-A03 \u2014 Compatible shadows can have no global source",
+          "candidate_and_proof_read": true,
+          "read_method": "full sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT WALK MAP/2D CRUCIBLE SURVIVES; PAPER PROOF",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Integral affine graph primitives, exact connected-chart cover; source and overlap period subgroups coincide, and modular menus can hide nonzero periods.",
+      "PR50_objects_and_claim": "Finite assignment relations over scopes; compatible supports need not have a global section; literal matching assignments uniquely glue.",
+      "map_hypotheses_gap": "Finite coefficient quotients translate edge equations into CSP relations, but integral period equality is an extra invariant. Projection of alternative supports is weaker than matching witness sections."
+    },
+    {
+      "id": "A04",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/A04.md",
+          "blob_sha": "b5495cb2714a2e754d16b7e3a2fe847d595483a0",
+          "sha256": "22f4e4104ae3c5fd5abc41d7df494164f9d261e3e2052eb2f4de3e295495fa86",
+          "title": "# SWM-A04 \u2014 Section covers, nonabelian stabilizers, and actual descent",
+          "candidate_and_proof_read": true,
+          "read_method": "full sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/A04.md",
+          "blob_sha": "4e7280f7eea023152c83fae5774ef9e195ddb9d0",
+          "sha256": "52c088582cc5f6ad715696500eb62762bf753b0ccb0acb7ad5b558363d73cb21",
+          "title": "# SWM-A04 \u2014 Nonabelian obstruction lives in the actual action",
+          "candidate_and_proof_read": true,
+          "read_method": "full sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT EQUVARIANT/CORE/DESCENT REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Finite bijective graph local system and connected cover; sections are fixed points of covered holonomy, with orbit/core-based minimum cover degrees and fiber-pair descent.",
+      "PR50_objects_and_claim": "Finite bijective graph transport; global sections correspond to common holonomy fixed points, gauge conjugacy and orbit-constant target descent.",
+      "map_hypotheses_gap": "Identity cover specializes PR49 section evaluation to PR50. General cover-degree and nonregular deck-descent claims require subgroup data; torsor-flatness cannot replace arbitrary action fixed points."
+    },
+    {
+      "id": "A05",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/A05.md",
+          "blob_sha": "e37f8f3e154a3b679d9d8b71f6e658a079d93051",
+          "sha256": "3c57a15a696b3c1ac57083e9c6878663cf05fdb97289bd13e973588f52914b33",
+          "title": "# SWM-A05 \u2014 Source-preserving finite Kan migration",
+          "candidate_and_proof_read": true,
+          "read_method": "full sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/A05.md",
+          "blob_sha": "63a6fbcf9f4d1b794d3d5f1a1ff83071f4e989c7",
+          "sha256": "ee159c1b1ea1150270ae9d80d36e5f8c1ad19a270cae25d26732613e59b28b14",
+          "title": "# SWM-A05 \u2014 Kan extension exists; source information does not appear",
+          "candidate_and_proof_read": true,
+          "read_method": "full sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL PROOF/HYPOTHESIS REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Finite categories, F into FinSet/P; tag-fiber comma colimits/limits supply Lan\u22a3restriction\u22a3Ran, and fully faithful units/counits are isomorphisms.",
+      "PR50_objects_and_claim": "Finite discrete label map and Set-valued candidate families; tagged sums and coordinate products give both Kan adjunctions.",
+      "map_hypotheses_gap": "PR50 is the discrete-category, one-provenance-tag specialization. Forgetting tags commutes with left sums/quotients; right products require tag coherence and generally differ. See new invariant KAN-TAG."
+    },
+    {
+      "id": "A06",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/A06.md",
+          "blob_sha": "f00448307eda29895435afde754cd599ad276af0",
+          "sha256": "60cc38947923b9596431259681f76b7497fad768997b299eafd5a07f236ebc88",
+          "title": "# SWM-A06 \u2014 Universal minimal repair has an order and a source",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/A06.md",
+          "blob_sha": "5dd2f2893301bfd88e04671a40e011b2883558dd",
+          "sha256": "446e0d4b89de1f0b58fab7ae36d9984b1ccbebf199d1c58ad47d9658056a2e73",
+          "title": "# SWM-A06 \u2014 Minimal repair is a coreflection; separate repairs can fail",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL PROOF/HYPOTHESIS REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SAME WITH EXPLICIT MAP",
+      "PR49_objects_and_claim": "For total common action alphabet, R(E)=intersection of all word preimages; greatest stable subequivalence, inclusion-order coreflection, strict source naturality.",
+      "PR50_objects_and_claim": "Same all-word repair operator on equivalences, finite refinement bound and factorization; separate action repairs need stability-preservation for one-pass composition.",
+      "map_hypotheses_gap": "Identify action-word runs and relation inclusion. Report-preserving nonintertwining maps fail; PR49 source-system reflector and PR50 mixed-family criterion remain separately scoped additions."
+    },
+    {
+      "id": "A07",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/A07.md",
+          "blob_sha": "0b40e85c980a7e694df4f2beeccc44631c039f03",
+          "sha256": "4d7fc88ab8e952a029ebf34c757b4f3cfd008e9b4893c471769c8dae91f831b3",
+          "title": "# SWM-A07: Bicategories of instrument histories",
+          "candidate_and_proof_read": true,
+          "read_method": "full sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/A07.md",
+          "blob_sha": "6ef7bb605e29e58d2750d0fecd4f8367cdbf6e49",
+          "sha256": "a9f99c4762c18f2b5847a8729e917a8bd523fcc6888602f9ce6f506c064e8b82",
+          "title": "# SWM-A07 \u2014 A strict report-history 2-category with real interchange",
+          "candidate_and_proof_read": true,
+          "read_method": "full sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL PULLBACK/WEIGHT/PENTAGON REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Weighted receipt-preserving spans compose by carrier pullback; apex maps preserve endpoints, exact words and pushed weights; canonical associator gives a bicategory.",
+      "PR50_objects_and_claim": "Deterministic carrier/report arrows; 2-cells are total report decoders, flattened words yield a strict 2-category.",
+      "map_hypotheses_gap": "Dirac graph spans represent deterministic 1-arrows, but PR50 report coarsening changes receipt words and is not a PR49 exact-record apex map. A lax decoder-enriched interface must be defined before claiming a 2-functor."
+    },
+    {
+      "id": "A08",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/A08.md",
+          "blob_sha": "4299d6573b6cd163713ac79c9545a4d16efcf551",
+          "sha256": "abaab91c4ac678b8e5452d518cde0effa352e5d122b45600b2e39601479fa79a",
+          "title": "# A08 \u2014 Lawvere-enriched observation and resource geometry",
+          "candidate_and_proof_read": true,
+          "read_method": "full sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/A08.md",
+          "blob_sha": "17bcce2102196368a616d6c6b6070c50d48ee12e",
+          "sha256": "ed430d051a0e6f153856b3b65e95582e255568f6f6d13ba8de756162faa83a6a",
+          "title": "# SWM-A08 \u2014 Resource paths enrich; raw separation debt does not",
+          "candidate_and_proof_read": true,
+          "read_method": "full sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL INFIMUM/INTERFACE TRIANGLE REVIEW SURVIVES; PAPER; BLINDNESS QUALIFIED",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Small complete-endpoint history category, subadditive nonnegative costs; infimum hom costs give Lawvere enrichment and nonincreasing-cost functors contract.",
+      "PR50_objects_and_claim": "Finite directed rational-cost graph path metric; additional first-separation exponential pseudoultrametric on deterministic behavior.",
+      "map_hypotheses_gap": "Use the free path category and additive edge costs for the common Lawvere theorem. PR50 observation ultrametric is a different construction; raw separating cost is not the directed distance."
+    },
+    {
+      "id": "B09",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/B09.md",
+          "blob_sha": "508caf2f64ef4b1042b76f2faa0fc2379d47829c",
+          "sha256": "079078b982dc3fd0d2b3864c395556d3ba8cd062b02da7b1280943d634cf9586",
+          "title": "# SWM-B09 \u2014 inverse families, finite cylinders, and original-source actualization",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/B09.md",
+          "blob_sha": "1f1069e2df3449fabeee6e912297948a3966ea53",
+          "sha256": "850dfccdebd31be9609f83473413040fc9a48d5714332789b833e23df7bcf861",
+          "title": "# SWM-B09 \u2014 The actual inverse-limit/closure theorem is now topology-kernel checked",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        }
+      },
+      "PR49_registry_status": "LEAN-KERNEL PROVED",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PINNED NATIVE TOPOLOGY, INVERSE LIMIT AND INTRINSIC PROFINITE PROPERTIES; PRINCIPAL REPLAY PASS",
+      "provisional": false,
+      "relationship": "SAME WITH EXPLICIT MAP",
+      "PR49_objects_and_claim": "Arbitrary discrete reports; finite List source-image stages with inclusion restrictions; singleton decode and restriction encode identify inverse families with native product closure.",
+      "PR50_objects_and_claim": "Arbitrary discrete reports; Finset source-admissible rows with overlap equations; continuous singleton/profile inverse maps identify inverse threads with trace closure.",
+      "map_hypotheses_gap": "Transport finite-list membership to the corresponding Finset and back by coordinates; inverse identities follow from overlap coherence. Same closed-image and compact-continuous-source gates; intrinsic profinite/universal-cone extras remain scoped."
+    },
+    {
+      "id": "B10",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/B10.md",
+          "blob_sha": "6128f42afab61123cce0e5ed6c241fdf49e66750",
+          "sha256": "f8b70b8ce781464fa83995a64e294f3c6756518225560f8f75a1d124fa0f28fc",
+          "title": "# SWM-B10 \u2014 source actualization beyond compactness",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/B10.md",
+          "blob_sha": "ee1226487a3cba655471becf57acbf023f0ea681",
+          "sha256": "3454d2e1f26d410284856c1b54d94fcfa3f91966cdad87a00440f1f46c9e0451",
+          "title": "# SWM-B10 \u2014 Source actualization is completeness in the observational metric",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        }
+      },
+      "PR49_registry_status": "PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT COMPACT-SUBLEVEL/FIP REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Hausdorff source, continuous finite reports and finite-valued inf-compact cost: global infimum equals supremum finite-fiber infima; a profile-specific uniform finite cap gives realization.",
+      "PR50_objects_and_claim": "Countably completely enumerated probes; trace quotient ultrametric completeness iff closed image iff global profile realization, with optional inverse regularity bound.",
+      "map_hypotheses_gap": "Common object is trace image, but cost/FIP and metric-completeness criteria differ. No countable stream metric for an arbitrary index set; no inference from unrelated source-metric completeness."
+    },
+    {
+      "id": "B11",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/B11.md",
+          "blob_sha": "822611a4dcec3830e072f9ca5d1b022950d2e35d",
+          "sha256": "09064418e9c8c19edc0051891c74ce12d38f5137bb4c7b59caeec8b992371554",
+          "title": "# SWM-B11 \u2014 Effective finite refutation",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/B11.md",
+          "blob_sha": "794bcbf4172d1c3b0038456c8c08a23f0028ca13",
+          "sha256": "ef1282855b69f3e2659f9cc7a95d493bd5968e500129e4cccf324b9c7c739b60",
+          "title": "# SWM-B11 \u2014 Effective finite refutation, and the missing uniform horizon",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "PROVED LOCAL / CLASSICAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PARTIAL-SEARCH/HALTING/PRODUCT-STATE REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SAME WITH EXPLICIT MAP",
+      "PR49_objects_and_claim": "Complete finite original list, effective exhaustive probe enumeration and decidable total reports; partial mismatch search halts exactly for nonrealizable targets.",
+      "PR50_objects_and_claim": "Same finite-source dovetail/refutation theorem, at most one retained witness per original, no computable uniform halting horizon.",
+      "map_hypotheses_gap": "Identify report/probe encodings and first-mismatch receipts. PR49 semidecidable mismatches add a dovetail generalization; neither statement licenses source completeness or physical reset."
+    },
+    {
+      "id": "B12",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/B12.md",
+          "blob_sha": "9c1fdae31302897ef18b2fcefd3e544d5f04b367",
+          "sha256": "44af0cc519a259dfab222ad6012cc5f5ec18f266c5e4b590701b6f308159dd94",
+          "title": "# SWM-B12 \u2014 source-realizable domains of partial observation",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/B12.md",
+          "blob_sha": "69c6b25f838791e4252409e9101844f4439233a7",
+          "sha256": "359352d206271c6fdd6794ec5b2363040d1761c55389faaea1b3ce1d4e3dbcfc",
+          "title": "# SWM-B12 \u2014 Directed partial reports form a domain; totality remains another gate",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL COMPACTNESS/IDEAL/SCOTT PROOF REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Realizable partial records R(C) for finite alphabet trace image C; closed image iff directed-union closure/dcpo, with algebraicity and finitary token closure.",
+      "PR50_objects_and_claim": "All consistent partial maps W\u21c0O form an algebraic dcpo; ideals are finite restrictions of their unions and reindexing is Scott-continuous.",
+      "map_hypotheses_gap": "Full source C=O^W with finite O gives the common ambient partial-map model. Foreign ordinary join checks consistency, not original-source admissibility; arbitrary source restriction may destroy joins/dcpo."
+    },
+    {
+      "id": "B13",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/B13.md",
+          "blob_sha": "fc3443ffff06c2248a4d4dde883ae0a4afb81fa2",
+          "sha256": "3ae37ec503ddf4c3a13d0a0064053d6ba46453b20600e12e7d774089560e4620",
+          "title": "# B13 \u2014 Finite proof support and the reflection boundary",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/B13.md",
+          "blob_sha": "f1a0f9c012b6e409f17470e25081003704652522",
+          "sha256": "37b44b21007b16a209eec7b67611f1252abe34311bbd5f44a95973b5633dd4bb",
+          "title": "# SWM-B13 \u2014 Finitary closure commutes with directed evidence growth",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL FINITE-SUPPORT/HBL PROOF REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Nested syntax/axiom/evidence/rule-instance chains, finite derivation trees: every union proof has maximum finite birth stage; conditional HBL incompleteness guard.",
+      "PR50_objects_and_claim": "Finitary fixed calculus over a directed premise family: closure preserves directed union; finitely many growing rule licenses can be included in support.",
+      "map_hypotheses_gap": "Encode all PR49 proof assets as licensed premises; a chain is directed and the common-stage support is its maximum. Neither finite-support result licenses an omega-rule or soundness after retraction."
+    },
+    {
+      "id": "B14",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/B14.md",
+          "blob_sha": "9f42ef2cee5b5a32c671963f45c04f63756f4d86",
+          "sha256": "351d003891a79b21284d28e22afc27473a4b6c27b62902b6518789fc63034632",
+          "title": "# B14 \u2014 Borel complexity and finite observation decisions",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/B14.md",
+          "blob_sha": "e8fb5a9be1d5807223f3d72b82b416121316d6eb",
+          "sha256": "2cb23b6bef4b2297e3c57e74ffb36be82341c3315cbd526517db6f23651d30ef",
+          "title": "# SWM-B14 \u2014 Exact finite-coordinate classification is clopenness",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL QUANTIFIED PROOF/COUNTERMODEL REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SAME WITH EXPLICIT MAP",
+      "PR49_objects_and_claim": "Binary stream subspace; sound pointwise finite stopping iff relative clopen, compactness yields uniform depth; one-sided open recognition and explicit Sigma2-complete reductions.",
+      "PR50_objects_and_claim": "Finite-alphabet stream subspace; pointwise finite-coordinate certificates iff clopen, compactness gives one finite-coordinate truth table; strict Borel levels on binary Cantor space.",
+      "map_hypotheses_gap": "On O={0,1}, bound each finite address set by a prefix horizon and conversely use prefix addresses. Effective enumeration and jointly executable query access stay separate; PR49 completeness reductions are additional."
+    },
+    {
+      "id": "B15",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/B15.md",
+          "blob_sha": "da99ce959d07e55241f519791352dd6c0856fab1",
+          "sha256": "27963ac0515154c1d3608fb7884fef4f5b81028e1030c2a6629a68a52d415566",
+          "title": "# B15 \u2014 Final semantics and the branching boundary",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/B15.md",
+          "blob_sha": "8e67d9a9e6982910582a2fc83864c569dbe92235",
+          "sha256": "39a1d232d3f6cf7180c31d0c246dd897be73dd3029eb9f79d622d82ad7154af9",
+          "title": "# SWM-B15 \u2014 The deterministic quotient is a final-behavior quotient",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL FINALITY/BRANCHING/MINIMAL FOUR-STATE REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SAME WITH EXPLICIT MAP",
+      "PR49_objects_and_claim": "Set coalgebra X\u2192O\u00d7X^A has unique behavior map into O^(A*); its kernel is greatest report/action congruence, quotient equals behavior image.",
+      "PR50_objects_and_claim": "Same Moore final behavior coalgebra and image quotient; finite implementation minimality with support-versus-bisimulation/probability controls.",
+      "map_hypotheses_gap": "Identify word execution by prefix derivative and behavior equality. Neither image quotient equals every possible behavior, and relational trace equality is not bisimulation."
+    },
+    {
+      "id": "B16",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/B16.md",
+          "blob_sha": "f38c6b97a3e80ddf9d949b39467333886c917530",
+          "sha256": "8529a1d5374b620905925a5e98b1698876663c9b4d9655b94988e4806440b059",
+          "title": "# B16 \u2014 generalized memory debt",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/B16.md",
+          "blob_sha": "fc0393053f2e1848f0e3f53bc66126826bf7b16b",
+          "sha256": "acdb80649ba6075ab0342471daca6887e2a07f377866cdaf5ceb25ca063d4bc8",
+          "title": "# SWM-B16 \u2014 Sharp finite-prefix source memory and arbitrary marker debt",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL RESIDUAL/PRIMITIVE LASSO/FINITE PREFIX REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SAME WITH EXPLICIT MAP",
+      "PR49_objects_and_claim": "Residual behavior set gives sharp reachable Moore state count; unary ultimate periodicity and finite-prefix minimum over compatible preperiod/period pairs.",
+      "PR50_objects_and_claim": "Same finite-prefix stationary Moore lasso minimum; arbitrary-marker exclusion adds a sharp gap lower bound.",
+      "map_hypotheses_gap": "Set t=i+p to identify the two prefix consistency formulas. Keep stationary autonomous source assumptions and count controller/clock information separately; residual theorem and marker extension are distinct additions."
+    },
+    {
+      "id": "C17",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/C17.md",
+          "blob_sha": "24a7ad7f4c2e6e4b33d6e5ca063a74226e9d1640",
+          "sha256": "506fac2b4e0894c05b9c138f767b9d3056c29b69e7a98e6ed5d6e9095760718d",
+          "title": "# SWM-C17 \u2014 stochastic source-changing law transport",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/C17.md",
+          "blob_sha": "a06d6a178b62c67fff3699dfaf170724e63c4a0a",
+          "sha256": "6f6b0053b43ff2bba79fd1b07251a8dee6a6e49a134fbe81daafc93f5b5c6f1b",
+          "title": "# SWM-C17 \u2014 Source-changing joint laws and a split opfibration",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        }
+      },
+      "PR49_registry_status": "PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "NATIVE CHILD CRUCIBLE PLUS PRINCIPAL LAW-CONE/PARTIAL-LIFT REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SAME WITH EXPLICIT MAP",
+      "PR49_objects_and_claim": "History/original/current-dependent rational joint kernels, source/carrier quotient row square; unnormalized all-prior law and evidence preservation, partial posterior normalization.",
+      "PR50_objects_and_claim": "Current-sufficient joint receipt/poststate instrument, original/current pushforward functor, law-valued statistic descent and coarsest one-step paired-law repair.",
+      "map_hypotheses_gap": "Encode persistent original/history dependence in the declared sufficient current carrier before comparing joint-row sums. PR49 original quotient requires target factorization; support and marginal equality cannot replace the law square."
+    },
+    {
+      "id": "C18",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/C18.md",
+          "blob_sha": "1b611c99e59a7b9ef08ee719e6dc746835a0f4ba",
+          "sha256": "76d7b86c3cc063637a3d86d39b07bd8ae0da6dec33056d4671b3bf9dbff7fed4",
+          "title": "# C18 \u2014 Exact Bayes/Markov-gluing commutation boundary",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/C18.md",
+          "blob_sha": "ce0af5f6c6c83702e4815cd46b9e21a4b0ed1518",
+          "sha256": "61c66d15f9f751347bbce68a2a80a93e01c00f4b9e43cc2deb9543bb928244a0",
+          "title": "# SWM-C18 \u2014 Bayesian gluing: separator correction and duplicated evidence",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL PROOF/HYPOTHESIS REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SAME WITH EXPLICIT MAP",
+      "PR49_objects_and_claim": "Compatible marginal laws with common separator; Bayes and Markov reconstruction commute iff supported likelihood matrices have rank at most one, including eliminated fibers.",
+      "PR50_objects_and_claim": "CI prior and factorized evidence u(z,a)v(z,b); corrected separator p(z)A_zB_z/Z; posterior CI iff active supported likelihood has rank one.",
+      "map_hypotheses_gap": "Identify marginal conditional factors on their positive supports and preserve the updated common separator. All-zero posterior fibers impose no condition; duplicate event and nonfactor collider controls remain."
+    },
+    {
+      "id": "C19",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/C19.md",
+          "blob_sha": "98db94cefd3cf6cc7349878121b6087d2e7247c5",
+          "sha256": "3863e853e952a785188619dbd3c8b0203d15fc3ffb8a3619d195208605d01f76",
+          "title": "# C19 \u2014 Fixed quantum histories and one original source",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/C19.md",
+          "blob_sha": "6daaf0503f346c35718bc503e729ad073bc71bed",
+          "sha256": "cf4cbfaa974665974a0e06405a16c7238bf91c72024e96f29a3630ec90b2e19b",
+          "title": "# SWM-C19 \u2014 Multi-Kraus causal instruments and retained source labels",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "FINITE-HEIGHT ABSTRACT LEMMA LEAN4.14 KERNEL PROVED; QUANTUM INSTANTIATION PAPER; FRESH NON-DERIVER REVIEW SURVIVES",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Fixed finite-dimensional original space, fixed CP trace-decreasing infinite word, arbitrary admitted density class: positive finite prefixes imply one admitted source positive at every prefix by finite-height kernel stabilization.",
+      "PR50_objects_and_claim": "Finite instrument multi-Kraus composition, finite path normalization and original-label ensemble Bayes; rational real dimension-bounded executable representation.",
+      "map_hypotheses_gap": "Common map is pullback prefix effect E_h=T_h*(I), but finite composition does not prove positive-support actualization. Finite original dimension, fixed source class and linear positive maps are indispensable to the PR49 support theorem."
+    },
+    {
+      "id": "C20",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/C20.md",
+          "blob_sha": "b357d85ae8f053588f2921e7bc53edc9710e859e",
+          "sha256": "43e5370adb99b018830298bf2e4ea46aa3c287cc411bce6e67b3c18202b8cc5d",
+          "title": "# C20 \u2014 Blackwell experimental sufficiency and its carrier boundary",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/C20.md",
+          "blob_sha": "4f3b2c3e98b5d88f87a5ec436795d6f38541f1c0",
+          "sha256": "feaedb6f8337fa8fe967cab5e370d0ae222679a804ac28063ad15d6a66fa57a5",
+          "title": "# SWM-C20 \u2014 Blackwell order and its backaction boundary",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL GARBLED LAW/SEPARATING PAYOFF/CARRIER COUNTERMODEL REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SAME WITH EXPLICIT MAP",
+      "PR49_objects_and_claim": "Finite rational channels on the same originals; garbling iff all finite decision law simulations iff all rational reward dominance, via rational-polytope separation.",
+      "PR50_objects_and_claim": "Same EG=F source-independent stochastic garbling, rational basic-support feasibility algorithm and one-way decision-risk implication, with destructive-backaction countermodel.",
+      "map_hypotheses_gap": "Identify source row order and report alphabets. Preserve all-source rows and distinguish readout simulation from joint carrier dynamics; the reverse payoff characterization and exact algorithm are separately scoped."
+    },
+    {
+      "id": "C21",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/C21.md",
+          "blob_sha": "b488396d6713ff8038a78cd59518b11fecf95527",
+          "sha256": "bdd72996fafeb2aa4b04d2cbf72daa5f65d025f1b1225a5c63da494a5c77b88c",
+          "title": "# C21 \u2014 finite adaptive source proofs with honest costs",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/C21.md",
+          "blob_sha": "cd1b4d78373526ef0f73fc7b37b3034e7f039d9c",
+          "sha256": "4d24c158f6eea8b25b29911eb9b2386852e3d45274dea4b27cb55af421f0160d",
+          "title": "# SWM-C21 \u2014 Exact finite-horizon original-target policies without resets",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL QUANTIFIED PROOF/COUNTERMODEL REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Finite stationary original/current relations with robust enabledness; least winning belief fixed point gives guaranteed terminating depth, and minimum worst hidden-path cost is attained even with private costs.",
+      "PR50_objects_and_claim": "Finite-horizon total stochastic instruments; Bellman recursion minimizes expected cost over all positive branches, with no-reset and full-support-noise obstructions.",
+      "map_hypotheses_gap": "Positive priors and support relation identify finite-depth feasibility, but expected and worst-case/private-correlated costs do not coincide. State totality, horizon and cost observability before transporting policies."
+    },
+    {
+      "id": "C22",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/C22.md",
+          "blob_sha": "f898b85db7dbf701980de933cd502461aea0e74e",
+          "sha256": "891e27524b4122969b225663d84897c73f26b02cb9c2b159d16a52b48dfbcb12",
+          "title": "# C22 \u2014 Distributed causal receipts without a fictional total clock",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/C22.md",
+          "blob_sha": "e8ea2c39f94963334e8fe08ea675c51f145e6ad5",
+          "sha256": "26426437bd90691c0f2c8137fb6068f076db5075f0bce811634eff848d63e11e",
+          "title": "# SWM-C22 \u2014 When a causal receipt may be reordered",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL QUANTIFIED PROOF/COUNTERMODEL REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Enabled deterministic and rational instrument diamonds on a forward-invariant domain preserve safe domains and occurrence-aligned laws across fixed receipt DAG orders.",
+      "PR50_objects_and_claim": "Total common-carrier instruments; all outcome subkernels commute iff every initial original/current law is preserved by a swap; incomparable DAG events give order-invariant law.",
+      "map_hypotheses_gap": "PR50 is the total-enabled domain specialization of PR49 stochastic diamonds; necessity uses Dirac preparations. Keep occurrence identities, robust enabling and adaptive dependencies; endpoint commutation alone is insufficient."
+    },
+    {
+      "id": "C23",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/C23.md",
+          "blob_sha": "d76a1173cd6244974217085d494765caa013d053",
+          "sha256": "70d4581e27e6dafcfcf49788322e77d0b545eac38012f732414b69ef17177d17",
+          "title": "# C23 \u2014 Conditional evidence wealth on causal public histories",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/C23.md",
+          "blob_sha": "403ea2201b5bc66360353d1ae50dc2dde07cd8f1",
+          "sha256": "16b98da29f8930db724891339f44b9e91aeded585286e89f3700da6692a69860",
+          "title": "# SWM-C23 \u2014 Evidence wealth requires actual conditional history laws",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL CONDITIONAL/VILLE/SUPPORT REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Public-history predictable actions and conditionally valid nonnegative factors yield test supermartingale/Ville bound for each declared null; absolute-continuity ratios give a martingale.",
+      "PR50_objects_and_claim": "Public-history likelihood ratios under conditional absolute continuity give a P-martingale, Ville threshold control and bounded-stopping equality.",
+      "map_hypotheses_gap": "Choose e=Q/P on null support to recover PR50. General supermartingale factors, composite-null validity and unbounded-stopping equality need the separate PR49 premises."
+    },
+    {
+      "id": "C24",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/C24.md",
+          "blob_sha": "7b75cbaa9d6b23f0f2e9db0276276e1a9c1e0495",
+          "sha256": "2085a3e3daafa8b34095bcbd10465e84fa49f4b01a82207b49766650d2df834d",
+          "title": "# C24 \u2014 Information erasure and conditional physical cost",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/C24.md",
+          "blob_sha": "6a433f4271fefb071292aeb7cf4bad010f867084",
+          "sha256": "1fa5b4ab4f0ed746f576b52960d7800d4f7a11ca779b7503e7e046f751da672f",
+          "title": "# SWM-C24 \u2014 Exact reversible memory debt versus thermodynamic heat",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL CHAIN-RULE/FIBER-STORAGE REVIEW SURVIVES; THERMAL PACKAGE ASSUMPTIONAL",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Deterministic retained output F(S,Z), positive original/side-information support; conditional entropy loss, target information inequality, sharp maximum-fiber auxiliary cardinality.",
+      "PR50_objects_and_claim": "Finite deterministic f:X\u2192Y maximum-fiber memory cardinality, Shannon loss, and separately assumed product thermal-reservoir/unitary heat identity.",
+      "map_hypotheses_gap": "Set Z to a singleton and admit full support to recover the common fiber theorem. Thermal units, independence and reservoir structure are extra physical-model premises; a kernel supplies no joules."
+    },
+    {
+      "id": "D25",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/D25.md",
+          "blob_sha": "a59ec65b88a2969c19fbe789a41376a8759138f4",
+          "sha256": "9280b3d5c7b0c35d6317649fee8d2bc8d73e86892acee45795b978aabc766bb0",
+          "title": "# SWM-D25: maximal autonomous logistic reports in a bounded cylinder language",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/D25.md",
+          "blob_sha": "20de2a0e3b3baecea446fc4ade1acd0331baf9a1",
+          "sha256": "406509e8c51b07a2eebfd958e4a64c4f0a783fb271e4358355afee8f3df7a7a6",
+          "title": "# SWM-D25 \u2014 Which chaotic observations have an autonomous law?",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL STRONGLY CONNECTED HIGHER-BLOCK PROOF REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Exact algebraic logistic PCF source with boundary preimages removed; every finite cylinder is realized, and finite-cylinder autonomous reports are exactly constant or the two-phase factor.",
+      "PR50_objects_and_claim": "Generic fiber-congruence criterion and PCF symbolic A/B/C period-two support quotient, with arbitrary rational branch split.",
+      "map_hypotheses_gap": "The period-two quotient is the owned phase factor under label injection. Foreign symbolic rows alone do not establish real-source cylinder realizability or maximality of the entire finite-cylinder language."
+    },
+    {
+      "id": "D26",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/D26_SYMBOLIC_RETURN_FRONTIERS.md",
+          "blob_sha": "982d42454934eff220f37574cda9f46049fd73a5",
+          "sha256": "975ad037831f197da1c59978a01d730b2f86b9501bab4bc73cffbb162134aa47",
+          "title": "# D26 \u2014 Realized symbolic frontiers and return-depth commutation",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/D26.md",
+          "blob_sha": "4153dfdcfb56e5dedf77f63c0c71c8019904ba4b",
+          "sha256": "0b7b84f35c88261276c84ecb8c40d746e82962039d6056e20ba2608818a04142",
+          "title": "# SWM-D26 \u2014 Resolution and source time commute only in the right types",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL PROOF/COUNTERMODEL DERIVATION SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Actual PCF two-step return source R, realized return-itinerary image and buffered report truncation; every finite return word is realized, with no finite-window autonomous update.",
+      "PR50_objects_and_claim": "Full abstract binary shift; time/resolution maps delete first versus last coordinates and commute only with an enlarged m+k buffer.",
+      "map_hypotheses_gap": "Apply foreign coordinate identities to the actual map I_R with I_R F=shift I_R, restricted to its realized image. Complete finite cylinders suffice for the owned no-go; do not identify realized infinite tapes with the full shift without proof."
+    },
+    {
+      "id": "D27",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/D27.md",
+          "blob_sha": "6de29456b7f82ae80a8e3854c0cf6a457baf589e",
+          "sha256": "fa92afae2c85ccb057816e746f6c99516a9ffa2304cfdfe6a11ad0932b210a54",
+          "title": "# D27 \u2014 Deterministic observational factors through Koopman pullback",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/D27.md",
+          "blob_sha": "81dc252cb696490e79b2a78874590efaa56a561f",
+          "sha256": "9f04eb35d4273d67bba5de325bfadb0b3e9495bbf82a2f8e47de7fcce0050114",
+          "title": "# SWM-D27 \u2014 Exact observational factors, Koopman closure, and quantified failure",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL BOREL/QUOTIENT/HILBERT AND ADJOINT REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Measurable/continuous quotient factors via full bounded observable algebra; standard-Borel and compact quotient hypotheses, plus bounded L2/a.e. factor and correct adjoint compression.",
+      "PR50_objects_and_claim": "Arbitrary-set deterministic factor equivalence; finite stochastic strong lumpability iff full observable algebra invariance, with n-step/path TV error at most min(1,n delta).",
+      "map_hypotheses_gap": "The pullback q* is common. Finite discrete deterministic sources lie in both domains; a.e. Hilbert factors are weaker than all-prior pointwise rows, and a finite dictionary is weaker than the full observable algebra."
+    },
+    {
+      "id": "D28",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/D28.md",
+          "blob_sha": "d6c1889749564650b26c188c22190adfc06b7d8d",
+          "sha256": "12f55e79e3eb6d2e0d139143eca0aa9d260677e4b897f1ae10c9c443b1355752",
+          "title": "# D28 \u2014 Lyapunov growth and claim-relative resolution debt",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/D28.md",
+          "blob_sha": "d48a49b42606815f3ad459dd1b9cc8aac890e0ea",
+          "sha256": "576989336dd87ace296ea764805e4233588f1b6da6708db5b7d688bf170fcb15",
+          "title": "# SWM-D28 \u2014 A sharp finite chaos-resolution budget",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL RECURRENCE/BRANCH-LOWER/OBSERVER COUNTERMODEL REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Nonstationary Lipschitz/step-defect error recurrence, report tolerance certificate and branch-co-Lipschitz lower hypotheses.",
+      "PR50_objects_and_claim": "Full tent inverse cylinders give exact diameter 2^-max(m-n,0), including folding and saturation, and sharp itinerary-bit budget.",
+      "map_hypotheses_gap": "Tent slopes specialize the error upper bound before folding; exact full-cylinder stripping supplies stronger source-specific lower/equality facts. Point derivative or Lyapunov exponent alone does not supply either uncertainty-set guarantee."
+    },
+    {
+      "id": "D29",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/D29_ATTRACTORS_CONLEY_SELF_UPDATE.md",
+          "blob_sha": "266304bf7af05866f873715c697b895c709817d2",
+          "sha256": "9a43faebc17dc1ff24729e8487e0222906399479d86e0ebb286c2009093c237c",
+          "title": "# D29 \u2014 Attractors, Conley structure, and reconstruction events",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/D29.md",
+          "blob_sha": "9adf29feb5b45c465d169aeea9022287688ee35a",
+          "sha256": "4de78ce4888b78900175a980846f5d67f3d801a504ce8ec3437a7a87c57cf35d",
+          "title": "# SWM-D29 \u2014 Invariant-set transport survives; arbitrary Conley preservation fails",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PAPER; FRESH A03 NON-DERIVER REVIEW ACCEPTED; EXPLICIT REPAIRS RETAINED",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Proper surjective full-flow semiconjugacy pulls back isolated/trapping invariant sets; finite-map cycle image theorem distinguishes noninvertible preimages.",
+      "PR50_objects_and_claim": "Compact continuous semiconjugacy transports invariant-set and omega-limit images; homeomorphic flow conjugacy transports actual Conley index pairs/pointed quotients.",
+      "map_hypotheses_gap": "Full invertibility permits pullback trajectory equality; compactness permits omega-limit image lifting; homeomorphism permits Conley quotient preservation. Lossy semiconjugacy does not combine these into universal Conley invariance."
+    },
+    {
+      "id": "D30",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/D30_PDE_CLOSURE.md",
+          "blob_sha": "06a4fa229224337d7b602da7e8a05eff635a7c7c",
+          "sha256": "1ab3ff77e67dd4ed0c3ee021ddfdc177c5d739af7d41ac43b65159184b11afb0",
+          "title": "# D30 \u2014 Nonlinear evolution through an observational quotient",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/D30.md",
+          "blob_sha": "9586e1d9c828d133ed95e758a486eac13f64a541",
+          "sha256": "24ba8d38f600d5ddd2743c7e05273e3a4b7a92022101bb50a4e30680b72e8ee5",
+          "title": "# SWM-D30 \u2014 A filtered invisible velocity produces a visible solenoidal force",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL PROOF/COUNTERMODEL DERIVATION SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Projection fiber criterion for generator closure, exact bilinear hidden/cross defect conditions and finite-Galerkin norm bound; smooth PDE stress identity with explicit final projection.",
+      "PR50_objects_and_claim": "Smooth two-high-mode incompressible field produces zero Euclidean-unit-cutoff velocity and nonzero resolved Leray force, refuting universal resolved-only closure.",
+      "map_hypotheses_gap": "This is a hostile instance of PF fiber constancy after aligning projections. Owned box cutoff and foreign Euclidean cutoff differ: use a common cutoff, or N>=3 for the shared retained difference mode; N=2 cannot blindly transfer Pw=0."
+    },
+    {
+      "id": "D31",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/D31_COVARIANT_CAUSAL_OBSERVERS.md",
+          "blob_sha": "7ad52474bf0bec3ee0ec4db2ca4bb34c6a783f63",
+          "sha256": "fe97e2156ec38d83dd86efdee2a0092a2ea0ad99c5dccf1bf9d7f6b0b26da1d7",
+          "title": "# D31 \u2014 Covariant reports and finite causal access",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/D31.md",
+          "blob_sha": "a83fe5380d241c03308b36368a4ee0a6e50a3aaa",
+          "sha256": "3c4a53d230189a88c9c0a4da39b37cbaf1cab730e7ecec78abf77da68f6aadeb",
+          "title": "# SWM-D31 \u2014 Covariant causal cuts do not enlarge accessible source information",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PAPER; FRESH A03 NON-DERIVER REVIEW ACCEPTED; EXPLICIT REPAIRS RETAINED",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Real 1+2 future Lorentz geometry, prepared causal diamonds, actual receipt ancestry and conditional stochastic protocol covariance with lawful costs/policies.",
+      "PR50_objects_and_claim": "Rational 1+1 proper affine Lorentz maps; transporting observer and records commutes with restriction to a past causal cut.",
+      "map_hypotheses_gap": "Embed the rational spacetime plane with y=0; cone-preserving boosts are shared and translations cancel in displacements. A past cone and a preparation diamond are different acquisition contracts; geometry alone supplies no instrument or probability covariance."
+    },
+    {
+      "id": "D32",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/D32_DELAY_COORDINATES.md",
+          "blob_sha": "4c31aec0ae1f66f06f9c754c6d49b93721176a4d",
+          "sha256": "dcf2c4e29187980c2310c19e73b64a60e1dd1bb0eb2fc5f980ca91833ef0e66f",
+          "title": "# D32 \u2014 Chronological delay reconstruction",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/D32.md",
+          "blob_sha": "4e162b0cb2931647df10010a821de10c29ef0d36",
+          "sha256": "0f275a78614c09306ad3c5ff0d90e3f3bd846f6891ceba2d5b61d163e2782d19",
+          "title": "# SWM-D32 \u2014 Finite delay reconstruction has a sharp source-bound certificate",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PAPER; FRESH A03 NON-DERIVER REVIEW ACCEPTED; EXPLICIT REPAIRS RETAINED",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Delay-target decoder iff fiber constancy; linear all-state observability via kernel/row inclusion, known stationary dimension n settles every future row by n reports.",
+      "PR50_objects_and_claim": "Complete finite N-state deterministic source stabilizes delay equivalence by N-1; extra Hamming distance criterion gives exact finite-code error correction.",
+      "map_hypotheses_gap": "Both use D_k and target factorization, but finite cardinality and linear dimension bounds have different domains. Injectivity on a finite source subset does not imply rank n on the whole vector space; reading backaction must be included."
+    },
+    {
+      "id": "E33",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/E33.md",
+          "blob_sha": "183f9be0931a7debb39a0412edc1f744db445293",
+          "sha256": "4843fddb55a7ca63c620b6eafddb3e94a3c87dee0e9b226184150c1f7eee2f89",
+          "title": "# E33 \u2014 Faithful affine SUCC/FUCC algebra",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/E33.md",
+          "blob_sha": "ff70d2ec13540df0f27fe15d21b4538d5640c7cc",
+          "sha256": "4fba8cc6eee9e046b5c5409f9939872fa96399f5e351a1a956d6bdc428a90f1f",
+          "title": "# SWM-E33 \u2014 Source-faithful affine action transport",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL PROOF/HYPOTHESIS REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Natural-address successor/prime dilations generate faithful affine monoid normal forms, and finite-support semigroup operators are linearly faithful.",
+      "PR50_objects_and_claim": "Affine reductions to cyclic clocks; frame automorphisms commuting with successor/slopes are translations with (a-1)c=0 and gcd-based group size.",
+      "map_hypotheses_gap": "Use r_m A_(a,b)=barA_(a,b) r_m for the shared representation. Natural monoid faithfulness is not cyclic-frame rigidity; finite residue reports can identify distinct affine maps."
+    },
+    {
+      "id": "E34",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/E34.md",
+          "blob_sha": "b3822da067443f11561f0180db66cebae8897cb8",
+          "sha256": "635bc6080e9ff74194c8a811c6cc93eeb20aeebe6449dd8954b0128bf167ba08",
+          "title": "# E34 \u2014 prime jets, valuation geometry, and factor-square dynamics",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/E34.md",
+          "blob_sha": "55dbb0ec591d0984a9f2fd702103c27d4b1eda55",
+          "sha256": "cdd727714963df25af8d5baa62b442d7ccdc32cd9bb442b3b707f480fc7203f7",
+          "title": "# SWM-E34 \u2014 Valuation jets, factor windows and successor carry",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL QUANTIFIED PROOF/COUNTERMODEL REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Prime jets/gaps, full valuation word multiplication, affine successor law, fixed-depth valuation/residue successor obstruction, square/factor-window transport.",
+      "PR50_objects_and_claim": "Legendre factorial valuations, valuation factor-square divisor bijection and unbounded successor valuation jumps.",
+      "map_hypotheses_gap": "Unique factorization identifies the shared divisor cone and exact d^2<=n test. Single-coordinate or fixed-depth reports omit units/carry data; factorial event sums are additional, not a source-uniform successor bound."
+    },
+    {
+      "id": "E35",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/E35.md",
+          "blob_sha": "590bb626310238a05f7a70100f8ebb17d4ae1ba1",
+          "sha256": "f756547399e976948118d809746902348feae1c4d6e3b6268c310b0a0fec0f78",
+          "title": "# E35 \u2014 Prime clocks, finite differences, and completion",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/E35.md",
+          "blob_sha": "5d210117ae6ec59005c033f7a8539122878cfb4b",
+          "sha256": "8bd9419073f2167a3ca91a8444781a56b230f6de64995180a88b3cb59f837d95",
+          "title": "# SWM-E35 \u2014 Finite prime clocks do not identify p-adic regularity",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL MAHLER/DIFFERENCE/CLOCK COUNTERMODEL REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Complete prime-adic sequence: continuous extension iff uniform precision iff null Mahler coefficients, with actual clock/output-lattice qualifications.",
+      "PR50_objects_and_claim": "Every finite zero prefix has distinct continuous binomial extensions and a spike continuation with no continuous extension.",
+      "map_hypotheses_gap": "Finite prefix deletion forgets higher Mahler coefficients; binom(x,N+1) lies in its kernel. The full-sequence uniqueness theorem and finite-prefix nonidentifiability coexist; neither finite clocks nor fitted tails supply global regularity."
+    },
+    {
+      "id": "E36",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/E36_DIRICHLET_LOG_MULTIPLICATIVITY.md",
+          "blob_sha": "5c6deeaca7205d71285fb0b439b792dec3efadc4",
+          "sha256": "cd35695cbfe485264dab30180e421764db6f21bf695eb6b30b39498fe970c5db",
+          "title": "# E36 \u2014 What the Dirichlet logarithm cancels and preserves",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/E36.md",
+          "blob_sha": "774f13ff21f4e14f89a8475e3cda9ae1e6da8aad",
+          "sha256": "817d9fab0f1729e3b5d7eb81f97472c2917e13575c3b6cf3e4678151493fc205",
+          "title": "# SWM-E36 \u2014 Dirichlet logarithm support characterizes multiplicativity",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL FORMAL-NILPOTENCE/EULER-LOG/ANALYTIC-BOUNDARY PROOF REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SAME WITH EXPLICIT MAP",
+      "PR49_objects_and_claim": "Commutative Q-algebra Dirichlet convolution: coefficientwise log/exp inverse and prime-power log support iff coprime multiplicativity, with sharp finite nilpotence.",
+      "PR50_objects_and_claim": "Same log-support/multiplicativity equivalence and finite divisor-restricted version; complete multiplicativity adds geometric-ray coefficients and independent Omega derivation recursion.",
+      "map_hypotheses_gap": "Identify augmentation coefficients and all divisor inputs through N. Zero divisors are allowed under Q-algebra premises; complete multiplicativity and analytic completion are stronger separate obligations."
+    },
+    {
+      "id": "E37",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/E37_ARCHIMEDEAN_GAMMA_BOUNDARY.md",
+          "blob_sha": "ab2cd3b64fce6b069542777f3f59c68548b94fb3",
+          "sha256": "ca96e4e79a3d86a0fd882b93ec8a0ee00114d52eb43402ca3bc9a7cc3f96b676",
+          "title": "# E37 \u2014 Archimedean Gamma boundary",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/E37.md",
+          "blob_sha": "50d41bec159f3afd2cd514dc3a8e083df5e5b89e",
+          "sha256": "f16b9be1c79bd365fb572cfabe787528b1682006f1f06ee5491c3659362ee3ed",
+          "title": "# SWM-E37 \u2014 The finite Gamma boundary remains visible",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PAPER; FRESH A03 NON-DERIVER REVIEW ACCEPTED; EXPLICIT REPAIRS RETAINED",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Euler approximants are Mellin transforms of f_N; compact derivative convergence to Gamma on Re z>0 and meromorphic continuation away from fixed poles, with exact defective recurrence.",
+      "PR50_objects_and_claim": "Same finite defective recurrence on positive z; periodic Gamma multiplier refutes uniqueness from recurrence/integer values; completed trivial-zero cancellation uses imported functional equation.",
+      "map_hypotheses_gap": "The shared ratio follows by the identical finite product. Foreign finite defect is a restriction, not a proof of local uniformity or continuation; global uniqueness/completed-Lambda claims keep their extra classical premises."
+    },
+    {
+      "id": "E38",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWM_E38_ARITHMETIC_POLARIZATION/DOSSIER.md",
+          "blob_sha": "f807364fa062fe82f90472d0f3c15ec1762d014c",
+          "sha256": "1bb30fcb10a696304a8dd19689c2c12e79f39d8bd0391bce87b65647defbb8c9",
+          "title": "# E38 \u2014 Source-faithful arithmetic polarization: signed bridge and two obstructions",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/E38.md",
+          "blob_sha": "1df5e388a098a824cd6073586f60d89cfe54a991",
+          "sha256": "d0471e1604ff7a4a908fab7161a4a8de0a18b6332d01bdc6cd32df13c3bd0873",
+          "title": "# SWM-E38 \u2014 Exact phase-loss obstruction to covariance-only polarization",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PAPER; INDEPENDENT PRINCIPAL DERIVATION AND SEPARATE CHECKER ACCEPTED",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Completed source-sensitive distribution Q_b=W_b(v*tilde w), fixed half-density/Gamma/pole convention; Q equality implies real coefficient-tape equality, with signed Suzuki bridge and no sign claim.",
+      "PR50_objects_and_claim": "Finite squared-amplitude covariance C_a; a(6)=1 versus -1 preserves every common-weight covariance but changes mixed Euler-log b(6) from 0 to -2.",
+      "map_hypotheses_gap": "Compose a\u2192log_*a\u2192Q_b with owned injectivity: foreign covariance cannot reconstruct Q_b universally under a fixed completion. Covariance forgets |a| phase, whereas owned no-go also discusses |b|; these are distinct quotients. No Weil sign follows."
+    },
+    {
+      "id": "E39",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/E39_GAUSSIAN_ARITHMETIC_CUT_AND_TRANSPORT.md",
+          "blob_sha": "f81c213edba9153b27804c677588f118c42d73a5",
+          "sha256": "00fb4f3cbe33c151d7a259754399ceb37cc839d89dd3e888df820fa9b6aa41ed",
+          "title": "# E39 \u2014 Gaussian arithmetic cuts and faithful voltage transport",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/E39.md",
+          "blob_sha": "d82f10bf68c4b3539f81380d90d99f35c81b9548",
+          "sha256": "321b6264d9569033e26653588820fc6484d5da68a3c9fe828f03a0a1aa395420",
+          "title": "# SWM-E39 \u2014 Authentic Gaussian graph closure and exact coordinate transport",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PAPER; INDEPENDENT PRINCIPAL DERIVATION AND SEPARATE CHECKER ACCEPTED",
+      "provisional": false,
+      "relationship": "SAME WITH EXPLICIT MAP",
+      "PR49_objects_and_claim": "Gaussian-prime source graph with bounded exact displacements; connected finite component iff every boundary point is nonprime; complete residue dart equations admit integral section iff residue restriction injective.",
+      "PR50_objects_and_claim": "Same complete-neighbor moat certificate; actual coordinate voltages telescope to zero while residue-closed lifts can wind in mZ^2.",
+      "map_hypotheses_gap": "Set D=K and identify absence of prime boundary neighbors with neighbor closure. Keep every dart/displacement and primality certificate; quotient winding is not original curvature or global source periodicity."
+    },
+    {
+      "id": "E40",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/E40/DOSSIER.md",
+          "blob_sha": "2837f9ceb73042a591b98327819c64d16d5bcae9",
+          "sha256": "fae57afdd3ef687d24fef38f32ba0400709955920df0809df127538058c6edb2",
+          "title": "# E40 \u2014 Spectral dynamics: a sharp finite-delay test for projection zeros",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/E40.md",
+          "blob_sha": "d1f263731679c9fed5599661d5737464c515df14",
+          "sha256": "d74a902a1db7dcff76a595f4750b314f84f0a1778dfac172e6089699c17b8ad1",
+          "title": "# SWM-E40 \u2014 Projection zeros move while the source spectrum stays fixed",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PAPER; INDEPENDENT PRINCIPAL NON-DERIVER REVIEW ACCEPTED",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Finite linear source delayed resolvent responses: first d common regular zeros iff original trace blackout; cyclic-dimension bound, sharpness, covariance and same-target multiplier-divisor criterion.",
+      "PR50_objects_and_claim": "Two-dimensional diagonal operator scalar resolvent zero moves with observation weight alpha; lawful similarity/basis transport preserves spectrum and scalar report.",
+      "map_hypotheses_gap": "For transfer-function comparison take T=diag(1,2), b=(1,1), C=(alpha,1-alpha). Foreign G_0 zero has G_1=-1 there, so it is not common-source blackout. This equality of transfer functions does not identify physical preparations."
+    },
+    {
+      "id": "F41",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/F41.md",
+          "blob_sha": "d1916308378eb15dc45b16896ac46158fb6261c8",
+          "sha256": "632cde6cb50e7150a175d5f247ae7cdc847076885c86b99231d30b3a63414234",
+          "title": "# SWM-F41 \u2014 EOS / VOYAGER triangulation and a faithful hidden-state quotient",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/F41.md",
+          "blob_sha": "b1bcef531803bfea12cc560716485bcd0e49693e",
+          "sha256": "d9829744caca28c184fb9aa2612a64deeb9c1b25d9c6f08663275fb9f602698c",
+          "title": "# SWM-F41 \u2014 Parallel sibling triangulation",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL MATRIX/GROUP/COVER REVIEW SURVIVES; PAPER PROOF",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Every modulus n>=2: Heisenberg source quotient (y,z) loses x but preserves a faithful UT3 action; observer n^2 versus full holonomy-killing cover n^3.",
+      "PR50_objects_and_claim": "Prime-p Heisenberg family with nonzero lambda, minimal quotient/group and lambda=0 ablation; separate EOS sibling admission audit.",
+      "map_hypotheses_gap": "For prime p and lambda nonzero, rescale z by lambda^-1 and report labels likewise to obtain owned lambda=1. Composite-modulus/nonunit parameters need a new kernel analysis; cover and action-groupoid minima are owned additions."
+    },
+    {
+      "id": "F42",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/F42.md",
+          "blob_sha": "f2b4493276cf2079be0580cca510b1a5b0a87557",
+          "sha256": "f95e59e30f18d3543ebfa726796464f3ff2925b829e99008f73baed8dbb4477b",
+          "title": "# F42 \u2014 Quotient-expression heredity with retained source maps",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/F42.md",
+          "blob_sha": "5e08514549c7f7989deb29bfa586106b71e7126d",
+          "sha256": "d8780cd7ac91cec5ecaf86b124da612a0443a9d1797183962d250a95f708f37a",
+          "title": "# SWM-F42 \u2014 Typed constructor growth and its exact ceiling",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / TESTED MODEL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL TYPED MAP/REFINEMENT/WITNESS INHERITANCE REVIEW SURVIVES",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Complete Mealy tables and read/pre/meet gene DAGs; informative stability refinements terminate at greatest lawful equivalence and retain actual witness/projection squares.",
+      "PR50_objects_and_claim": "Readout word/tuple/postprocessing grammar cannot split all-word behavior classes; quotient factor exists iff equivalence inclusion, with generator action squares.",
+      "map_hypotheses_gap": "Both constructors share finite quotient maps, but convergence of informative refinement and the grammar expressivity ceiling are different claims. Typed construction alone never certifies unstable induced actions or new empirical probes."
+    },
+    {
+      "id": "F43",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/F43/DOSSIER.md",
+          "blob_sha": "b6a6766c33fb2f3dc7ea66fbf0663bf924a635b6",
+          "sha256": "363371d3b72fa30d61170b9ec861c7bf619b14b542210f05c8c52cd0f4ec7857",
+          "title": "# F43: bounded action-law discovery with an identity obstruction",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/F43.md",
+          "blob_sha": "e7874715926896ee1aef0b0d511d3296063b0dee",
+          "sha256": "a592cd00f76c643a007a642b1568cc78acfc0f25992c008d43cf2bf3e94bfc6a",
+          "title": "# SWM-F43 \u2014 Opaque labels versus independent target structure",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / TESTED MODEL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL SIGNATURE/CONJUGACY/SUPPORT-QUOTIENT REVIEW SURVIVES; HOLDOUT EXECUTED ONCE BY AUTHOR ONLY",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Finite total-table endpoint signatures over primitive-action variable assignments certify learned equality classes; conjugacy/renaming invariance and separate constructor-family deletion proof.",
+      "PR50_objects_and_claim": "Opaque-index all-word readout quotient and induced action monoid conjugacy preserve algebraic group invariants.",
+      "map_hypotheses_gap": "Conjugate maps transport both signatures, but endpoint identities and observational equivalence forget different data. A finite supplied law grammar/holdout does not identify an unrestricted source family."
+    },
+    {
+      "id": "F44",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/F44.md",
+          "blob_sha": "4c3f4a6041f0c33a179d3e5b2a55917a3241f576",
+          "sha256": "8e0d607ad9fec0c16ae6111b0ab13ab4652ba526ab3b1f862ea65ab691c422e3",
+          "title": "# F44 \u2014 Allowed-experiment equivalence and the new-instrument gate",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/F44.md",
+          "blob_sha": "29a11e4d1cc35026a23a57514e840fccbd397aa1",
+          "sha256": "585fcaab5881b6d5206122f6ca02a5a58b1d4ad222ee13634a8b4790fce385bb",
+          "title": "# SWM-F44 \u2014 Identifiability cannot be bred out of an invisible fiber",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "FRESH NON-DERIVER D30 REVIEW SURVIVES; REQUESTED TYPE/ONE-SIDED/TYPESETTING REPAIRS APPLIED; CLASSICAL PAPER",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Original-indexed causal stochastic kernels; equality of all fixed-word outcome laws survives public adaptive/randomized postprocessing and measurable stopping, obstructing target separation.",
+      "PR50_objects_and_claim": "Deterministic all-word trace equivalence obstructs adaptive/randomized target recovery and source-blind syntax expansion.",
+      "map_hypotheses_gap": "Dirac preparations/kernels yield the deterministic same-transcript case. Stochastic law factorization is not a finite zero-error experiment; common menus and no hidden-source action access remain necessary."
+    },
+    {
+      "id": "F45",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/F45_PROOF_COST_SCHEDULING.md",
+          "blob_sha": "80bded08ad49f38addcedbf34ce0cf6db9eaacb0",
+          "sha256": "5f710e7cffae175f0f1f136c8460ddb93b01447528f943ef873c621f9f273266",
+          "title": "# F45 \u2014 Proof cost, moving debt, and scheduling",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/F45.md",
+          "blob_sha": "cd0dddcc31747cc07567a8e840ea9b02a0347fd8",
+          "sha256": "42afb6d77b39c69132bfaa32b9fe71976c8158c49e31a4996e18733ea3ee2c56",
+          "title": "# SWM-F45 \u2014 Sharp debt thresholds and scheduling versus Zeno limits",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL PROOF/COUNTERMODEL DERIVATION SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Countable mandatory event resources, legal fair causal enumeration and nonnegative additive costs; cumulative finite-subsum invariant and summability criterion for uniform pending-debt decay.",
+      "PR50_objects_and_claim": "Supplied geometric debt/service recurrence has strict finite-completion threshold; triangular task scheduler has finite allocation bound.",
+      "map_hypotheses_gap": "The recurrence is not derived from mandatory-event costs. Limit-zero debt is not finite completion; fairness/starvation, idle overhead and path-dependent lower bounds remain separate."
+    },
+    {
+      "id": "F46",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/F46_MATHEMATICAL_PHENOMENOLOGY.md",
+          "blob_sha": "bb154cb1a7fbdf5afaff6dd595df19a0037bdde9",
+          "sha256": "4f02c19ec29fa6f9371e17a79538f60c84391b1a4e8a191ffaaf7e4cca2cba22",
+          "title": "# F46 \u2014 Target-relative reconstruction, self-boundaries, and tolerant repair",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/F46.md",
+          "blob_sha": "2db6d508ee876fb41a21051f0d019e7e1662c366",
+          "sha256": "e33d982d341ee15be6d8f18c46b0f86c6383db6f08dffb8ac4c8a4365d8f2a55",
+          "title": "# SWM-F46 \u2014 Load-bearing features as an exact anchored graph model",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PAPER; INDEPENDENT PRINCIPAL NON-DERIVER REVIEW ACCEPTED",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Finite-source rational sup-norm target minimax radius is half largest same-fiber range; tolerance repair is graph coloring and can lack a coarsest partition.",
+      "PR50_objects_and_claim": "Anchored weighted graph quadratic energy has unique Green-matrix rank-one revision and susceptibility formula.",
+      "map_hypotheses_gap": "A minimax decoder fiber and a graph-energy optimizer are different objects/losses. Neither node degree nor midpoint estimate gives general target identifiability, source-realizing reconstruction or human phenomenology."
+    },
+    {
+      "id": "F47",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/F47_COLLECTIVE_PHASE.md",
+          "blob_sha": "9b7e7ae640a7b70c63627ce83abb94284a1b330f",
+          "sha256": "ca789bf0ebbef44853941c701d2b4189e845482de801af028a85ff1b48394fac",
+          "title": "# F47 \u2014 Collective phase: calibrated clocks, conserved mean, and source limits",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/F47.md",
+          "blob_sha": "04eb4572a5049ad3d3ba0303b9c33496115f194c",
+          "sha256": "5102c42c844bb5355ff2384f65a2b501ab751036d8a518ececbce6a3154dd3ae",
+          "title": "# SWM-F47 \u2014 Coordinated clocks, cycle holonomy and semantic independence",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PAPER; INDEPENDENT PRINCIPAL NON-DERIVER REVIEW ACCEPTED",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Calibrated real pair-averaging clocks under aligned bounded edge coverage converge to invariant mean with event-count rate; three-clock dyadic control forbids guaranteed finite equality.",
+      "PR50_objects_and_claim": "Finite cyclic phase lags solve a static graph section iff cycle holonomy vanishes, unique up to component phase; declared character transport has no semantic-truth consequence.",
+      "map_hypotheses_gap": "Static modular integrability is not dynamic real consensus. Chart calibration, source-time anchor, schedule and coefficient group must be transported explicitly; finite phase lock does not imply semantic agreement."
+    },
+    {
+      "id": "F48",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/F48/F48_LAWFUL_HISTORY_FIBRATION.md",
+          "blob_sha": "008129435fc414c431880c60ac4f949907fa5fc9",
+          "sha256": "d0df6519cd79b658d00747129ecab388658f1b834a5ee2cd18e34a8559d3fa24",
+          "title": "# F48: lawful histories, interface sheaves, and typed variance",
+          "candidate_and_proof_read": true,
+          "read_method": "complete sections 3,4,5 inspected in expanded reconciliation"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/F48.md",
+          "blob_sha": "677d467e8c32f851d35b275fa898859707bdcc45",
+          "sha256": "83b4fe667ccebf3bc4ad1e9c475e4c1c2a108381a784a9a2943bcf524cf9768c",
+          "title": "# SWM-F48 \u2014 A discrete fibration of lawful ORIGINAL-source histories",
+          "candidate_and_proof_read": true,
+          "read_method": "previous scoped audit, byte-identical proof source"
+        }
+      },
+      "PR49_registry_status": "UNVERIFIED",
+      "PR49_integration": "INITIAL PHASE ACCEPTED; WHOLE-SWARM PHASE PENDING",
+      "PR49_proof_state": "INCIDENCE SHEAF/DISCRETE FIBRATION PAPER ACCEPTED BY A03; QUANTUM/POLICY/PROBABILITY EXTENSIONS PENDING",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Initial accepted phase: changing carriers, preparation relation and private branch-token lifts form a prefix presheaf/discrete fibration; incidence sheaf gluing uses literal interfaces, universally compressed interface must be injective.",
+      "PR50_objects_and_claim": "Deterministic original support P(h), availability/output/update-descending quotient preserves its presheaf, target/policies and descending costs; finite originals actualize compatible towers.",
+      "map_hypotheses_gap": "For deterministic preparation/actions and unique branch token per step, projection private lift\u2192original is a natural bijection and recovers foreign P. General branching loses multiplicity. The accepted post-freeze phase2 adds the greatest aggregate extendable subsystem and indexed-Kraus no-go, with locality/admission/topology guards; see bound addendum.",
+      "post_freeze_phase2": "See acceptance_addendum; initial paired source remains frozen unchanged",
+      "post_freeze_core_acceptance": {
+        "author_sha": "224d049964b02fc42ad4fcbaa078944ed91da0a7",
+        "proof_sections_5_6_sha256": "59466bb9c0f2a5e8580a595ef1dfddc977238254266a874af229585de3618f8e",
+        "root_proof_sections_match": true,
+        "fresh_A03_review": "bb1c00ff04259d7d0c53727a18597b4fba3ee5cc",
+        "statements": "greatest extendable aggregate depth subsystem and Kraus-indexed path no-go",
+        "guards": [
+          "aggregate depth E onto is not fixed public-prefix H-arrow onto",
+          "declared discrete prefix-cylinder topology",
+          "Kraus families retain indexed multiplicity",
+          "all locally legal prepared branches are not a stricter nonclosed admitted class",
+          "finite/discrete rational law attachment does not assert measurable-source extension",
+          "X10 original past bit requires inverse-time probe, not a forward read"
+        ],
+        "final_author_sha": "8dacc56cec68b2e998529caf31f34fb5beeaa1d3",
+        "final_integration_sha": "4bf5f95806e482f6532e943cfe00134e76d743eb",
+        "fresh_A03_integration_sha": "0aa1f254b2d504261714a8e8fa0948b871daa2e6",
+        "paper_T1_T2_accepted": true,
+        "final_proof_sections_match": true,
+        "final_principal_artifact_review": "PENDING in final author header; not preclaimed by this audit"
+      }
+    },
+    {
+      "id": "X01",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/X01.md",
+          "blob_sha": "1f81c58a5506e6f5b9d09a0e6e0fd6092f30a75b",
+          "sha256": "27bf908330d9a99b8746e19b6dfa15550b38ff5650c426b1d3f97f715c8f918b",
+          "title": "# SWM-X01 \u2014 receipt retention and inverse completion",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/X01.md",
+          "blob_sha": "111799d8cd271753d0fa3b5db4a3ecba6727fe67",
+          "sha256": "a72b8bf4d726f02bf7fec298aa9e5794cc00011bfaadcbb383467da160db969d",
+          "title": "# SWM-X01 \u2014 Repair, completion transport, and source actualization",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        }
+      },
+      "PR49_registry_status": "PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT NATIVE A05 REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Retained receipt stages D_F have limit the receipt space E; labeled image stages B_F have limit closure of J(E), with closed-label-fiber/uniform-cost actualization and noncartesian refinement witness.",
+      "PR50_objects_and_claim": "Lawful action/report source map induces continuous completion coding, exact image/density/finite-recovery criteria and actualization reflection under source surjectivity plus completion injectivity.",
+      "map_hypotheses_gap": "Both use finite restriction/singleton decoding, but retained-witness limit and source-map completion transport are different constructions. Receipt truncation need not commute with inverse limits; completion homeomorphism alone need not reflect actual source admission."
+    },
+    {
+      "id": "X02",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/X02.md",
+          "blob_sha": "7dc2f8a4a5f3ca2bb7bd01a50f4f7f48cdc2bc1f",
+          "sha256": "06f80c9aa4a6c966bbaa50208f4f4907df11de0d3673fb6762516b083f59643b",
+          "title": "# SWM-X02 \u2014 Holonomy-invariant laws and Bayesian orbit transport",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/X02.md",
+          "blob_sha": "9746b4bf315be050c63d4119aa994976b140714d",
+          "sha256": "3c253434ae6a011fc42b38ea5eb16b0d599ad444b90c2df5f0020d4a2faaa199",
+          "title": "# SWM-X02 \u2014 Holonomy-invariant laws do not supply individual global sections",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        }
+      },
+      "PR49_registry_status": "PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT NATIVE D25 REVIEW SURVIVES; REVIEWER REYNOLDS CRITERION PAPER PROVED",
+      "provisional": false,
+      "relationship": "SAME WITH EXPLICIT MAP",
+      "PR49_objects_and_claim": "Finite bijective holonomy on original/current product, invariant laws as orbit uniforms; equivariant reported kernels intertwine orbit sum R and uniform lift J, but no equivariant point selector without fixed points.",
+      "PR50_objects_and_claim": "Same invariant-law orbit simplex, unique global coupling iff root law is supported on fixed points, original-row orbit masses and target-support criterion.",
+      "map_hypotheses_gap": "R is orbit mass and J its uniform inverse on invariant laws. Restrict original permutations to identity for the common retained-original classification. Own kernel symmetry is sufficient but stronger than lumpability; foreign fixed-point coupling face is an additional gate."
+    },
+    {
+      "id": "X03",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/X03.md",
+          "blob_sha": "1d2bae540d2143b279387214733f42c9e7271a1c",
+          "sha256": "a3e8ba6a223ab5829317798e5a3b9e36f9d3671f909693b774751783ee847f86",
+          "title": "# SWM-X03 \u2014 Counterexamples force a source-faithful gluing language",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/X03.md",
+          "blob_sha": "17e9fbba1d1af7143dd94c21c2754313938993a6",
+          "sha256": "635c4409ebc5d15b4881dc5f1c0fe338121efa0411c0337d3daadf7d68b7f305",
+          "title": "# SWM-X03 \u2014 Obstruction-preserving gluing and finite counterexample-guided repair",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        }
+      },
+      "PR49_registry_status": "PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL ADAPTIVE ALIAS/BOUND/CEGIS PROOF REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Integral graph-period aliasing defeats adaptive finite modular contact; bounded fundamental periods admit exact modulus repair; finite guard AST CEGIS retains original loop witnesses.",
+      "PR50_objects_and_claim": "Finite CSP constraints pull back under source-retaining extension, surjectivity preserves minimal cores, monotone finite CEGIS has scoped grammar/source exhaustion and corrected cache carrier.",
+      "map_hypotheses_gap": "Both retain counterexamples, but guard syntax and original constraint cores are different objects. Keep source bound nM versus arbitrary integer aliases, and corrected core_scope/core_source_verified before future-extension pruning."
+    },
+    {
+      "id": "X04",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/X04.md",
+          "blob_sha": "d3fedd72f9b4a912d610441c6eb2b6f5d4d690a4",
+          "sha256": "4b57541c25b120bc3d8f4e76499b8af1f900f8825effac6836cd9915a5f65c3d",
+          "title": "# SWM-X04 \u2014 Cyclic factors and the cost of retaining an exact future",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/X04.md",
+          "blob_sha": "25add166bfdd425eb4e22aa2108014496a34ebb0",
+          "sha256": "bd5cfb8e03f42a98e36636006ef7526fa9087f2641b9b835b6bda9d80feebcec",
+          "title": "# SWM-X04 \u2014 A finite chaos surrogate is not an autonomous source quotient",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        }
+      },
+      "PR49_registry_status": "PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL GRAPH PERIOD/FINITE TRACE PROOF REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Strongly connected graph shift with complete finite-word source realization: every autonomous bounded report is a divisor-of-period phase factor; all-time trace image is finite exactly for phase-dependent reports.",
+      "PR50_objects_and_claim": "Finite m-language overlap condition constructs a minimal |L_m|-state surrogate; tent/full shift need 2^m states at each horizon but no fixed finite all-time factor.",
+      "map_hypotheses_gap": "All-time factor map must intertwine the same original dynamics; finite-language coverage merely chooses a successor. Owned period-one result gives the foreign no-finite-factor boundary without identifying a surrogate with a source quotient."
+    },
+    {
+      "id": "X05",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/X05.md",
+          "blob_sha": "4437b310d33f590fd0d12a7fdbbd8570acd4409d",
+          "sha256": "ea4b073ec718ee870e49ea2d7c7a12a641a4b6175b7a4774b5479f548b28c3f4",
+          "title": "# X05 \u2014 causal garbling transports finite adaptive source proofs",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/X05.md",
+          "blob_sha": "c4d8c86cdc15da3f0c0398bfe7a4e551513b7be7",
+          "sha256": "7ae5973691e6002c14e90ccb1032dead061087c52fb6332d2f272b27e7eca9f7",
+          "title": "# SWM-X05 \u2014 Instrument simulation transports finite-horizon original-target policies",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        }
+      },
+      "PR49_registry_status": "PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "INDEPENDENT PRINCIPAL ALL-PRIOR DIRAC/POLICY/SUPPORT/PUBLIC-COST REVIEW SURVIVES; PAPER",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Deterministic carrier map g and report-only decoder, exact safe-domain reflection and original-indexed joint row square preserve histories and zero-error finite-depth policies, with pathwise public-cost dominance.",
+      "PR50_objects_and_claim": "Stochastic carrier intertwiner T, report-only decoder, one-way availability lifting and constant action costs preserve original/history laws and expected finite-horizon policy cost.",
+      "map_hypotheses_gap": "Set T(y|x)=1[y=g(x)] and align immutable original blocks for the common square. General stochastic carrier, private costs and unbounded horizons are outside that identification; T is a proof map, not sampled hidden-state access."
+    },
+    {
+      "id": "X06",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/X06.md",
+          "blob_sha": "16038ae86d7baee168e6a50c0eec824506313087",
+          "sha256": "f754a5848d2c71a74301e9d2e7acea5e2acf8e64ed337511e682080561a4204a",
+          "title": "# X06 \u2014 cost-faithful residual memory and executable resource geometry",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/X06.md",
+          "blob_sha": "f9395a4ae89a8e3a1a44d9326ee57a7fc30c128f",
+          "sha256": "5bbe1322213c8b334ae7a883747b925e839103ab9a7f177e373edbe295ea3a6e",
+          "title": "# SWM-X06 \u2014 Reusable reversible memory has a fiber law, not an additive debt law",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        }
+      },
+      "PR49_registry_status": "PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "NON-DERIVER E36 REVIEW SURVIVES; WEIGHTED CONTROL-STATE SCOPE APPLIED; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Report/cumulative-charge residuals in a left-cancellative monoid give minimum weighted stationary control-state count and unary max-preperiod/lcm-period, with Lawvere fiber-distance contraction.",
+      "PR50_objects_and_claim": "Composable original endpoint maps give maximum-fiber reversible auxiliary capacity; one reusable initialized memory alphabet is governed by the final endpoint fiber.",
+      "map_hypotheses_gap": "Weighted control state and extra injective original-memory label count different resources. Cancellation recovers continuation charges; buffers cannot restore erased preparation without initial original access, and neither scalar is thermodynamic heat."
+    },
+    {
+      "id": "X07",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/X07.md",
+          "blob_sha": "1581ab8a6701c5448060d128b604d85e7d391067",
+          "sha256": "5a6bada80b5adb6b06ab236b66f91095e37b1407e02821317696f072266c37cb",
+          "title": "# X07 \u2014 One original source across finite causal ideals",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/X07.md",
+          "blob_sha": "b4f8ec6a35552d5f98f2bc1b628f7680ac953dae",
+          "sha256": "14436529d1569353e25eb9e14fae2e69b4c640297362ccf244181571f21cf29b",
+          "title": "# SWM-X07 \u2014 Stochastic trace histories have forward weights and backward original support",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        }
+      },
+      "PR49_registry_status": "PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "FRESH NON-DERIVER D26 REVIEW SURVIVES; GLOBAL IDEAL FUNCTOR/HEIGHT/BRANCH-MASS QUALIFICATIONS APPLIED; PAPER",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Positive faithful ideal functor on typed interfaces; directed zero faces in a finite-height original cone attain one maximal face, giving positive-prefix source actualization without admitted-class closure.",
+      "PR50_objects_and_claim": "Subprobability kernel word/trace functor, partial normalization and opposite-variance original support fibration; deterministic recovery needs pure preparation and full original support.",
+      "map_hypotheses_gap": "Finite orthant kernels provide a common positive-map model, but composition/normalization is not the finite-height actualization theorem. Typed diamonds and faithful zero absorption precede the ideal functor; positive every finite prefix need not have positive limiting mass."
+    },
+    {
+      "id": "X08",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/X08.md",
+          "blob_sha": "7b0421ab1496ee1a94d9d79bad6674e36b0ff900",
+          "sha256": "8bd0d3b218c6d55bfb31f98f2666dcb20c37c26d6410ff4afc81d7811d8b33f8",
+          "title": "# X08 \u2014 Ordered arithmetic paths and sharp valuation precision",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/X08.md",
+          "blob_sha": "149d1d638680f2df41a6eb2f1eb39af64e2c5aab",
+          "sha256": "559b8ffc57a7c87d0d6f10300150a31c456eff0327283b325ccee9ac6ed2af41",
+          "title": "# SWM-X08 \u2014 Cyclic clock repair absorbs prime dilation",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PAPER; PRINCIPAL NON-DERIVER CRUCIBLE ACCEPTED WITH EXPLICIT CLARIFICATIONS",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Gaussian-local affine ball groupoid with actual prime endpoints; retained itinerary precision has exact capped-valuation threshold and transported max-plus composition.",
+      "PR50_objects_and_claim": "Finite cyclic successor-stable equivalences are divisor congruences and absorb every integer dilation repair; truncated p-adic valuation successor repair is discrete.",
+      "map_hypotheses_gap": "Affine multiplication is shared, but local-field balls/partial prime itineraries and total cyclic actions have different domains. Whole-itinerary reports survive neither endpoint-only nor reduced-groupoid replacement; align prime/place/ramification before any residue adapter."
+    },
+    {
+      "id": "X09",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/X09.md",
+          "blob_sha": "dae8ff6b507ff418e85e0fb9de01cedeb5591c87",
+          "sha256": "d3c082d61cdd9e9410c4029512a5ceb7aa5a4109882000d67f0a3e9f2a69579d",
+          "title": "# X09 \u2014 Source-cost closure of Archimedean jet and test-space images",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/X09.md",
+          "blob_sha": "243138432670eeb398d2149c5b978caea6145946",
+          "sha256": "7fcd5d2da564311b6e42ff51564e59fab71ed5adfda33ea029b6bb4906294fd0",
+          "title": "# SWM-X09 \u2014 Uniform analytic source control makes approximate reports actualizable",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PAPER; PRINCIPAL NON-DERIVER CRUCIBLE ACCEPTED WITH EXPLICIT CLARIFICATIONS",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Supported analytic receipts, connected-domain Taylor encoding and compact cost sublevels; uniform bounds over all orders/precisions give an attained labeled holomorphic source and capwise inverse continuity.",
+      "PR50_objects_and_claim": "Closed uniform bounded-coefficient source in the unit disk; finite simultaneous approximate evaluation compatibility yields one source, with geometric tails and no uniqueness claim.",
+      "map_hypotheses_gap": "Both use continuous compact-source images with ordinary complex topology. Set receipts to a compact coefficient class and use evaluation maps for the foreign case; evaluation uniqueness additionally needs separating data, while compact original carrier alone does not replace receipt/cost admission."
+    },
+    {
+      "id": "X10",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/X10/DOSSIER.md",
+          "blob_sha": "4ed2dbc1e7e076c79de2b937ff197ed110c38eeb",
+          "sha256": "5e1ab2de01fa6c4335d78bac354a074e191d065fba943aa018ad3ad018dc49a5",
+          "title": "# SWM-X10 \u2014 Future observable algebra versus scalar spectral blindness",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/X10.md",
+          "blob_sha": "d30f05b32e8ca0101c5c51e39abb54cb835862cb",
+          "sha256": "1985fb451a24bc65fcc720a202c80a03062037526c3c0bbf923e58560f43dd48",
+          "title": "# SWM-X10 \u2014 Observable algebra is dual to universal repair; a finite hierarchy can remain open",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        }
+      },
+      "PR49_registry_status": "CLASSICAL / PROVED LOCAL",
+      "PR49_integration": "ACCEPTED",
+      "PR49_proof_state": "PAPER; PRINCIPAL NON-DERIVER CRUCIBLE ACCEPTED WITH EXPLICIT CLARIFICATIONS",
+      "provisional": false,
+      "relationship": "SPECIALIZATION",
+      "PR49_objects_and_claim": "Compact continuous unary future quotient and uniformly closed observable algebra; Hilbert linear dictionary can remain blind despite point separation, with adjoint resolvent criterion and four-state product control.",
+      "PR50_objects_and_claim": "Complete finite multi-action algebra growth equals all functions constant on finite-word repair classes, stabilizes by n-b, with universal quotient and finite-jet closure obstruction.",
+      "map_hypotheses_gap": "On a finite unary source encode report labels by distinct real values; polynomial class indicators identify both pointwise algebras. Linear span W differs from nonlinear algebra A; invariant probability/a.e. and finite dimension bounds remain separate."
+    },
+    {
+      "id": "X11",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/X11.md",
+          "blob_sha": "c94f06f86bfe3aaa8f5931e5ac43c56fc703e943",
+          "sha256": "3b95abc76ffef92fe69fd9b5d2de378af2f9a65e73fb1cd4045ed580ca72a2e6",
+          "title": "# X11 \u2014 Common sources, finite reports, and a certified periodic repair",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/X11.md",
+          "blob_sha": "3ecc696163fa0259687f5f0e1e945666970ccbc9",
+          "sha256": "8f1415312c70817b10697b5e25edff92683f14d242f0f96abf0c8776714f8dee",
+          "title": "# SWM-X11 \u2014 Positive proofs, evidence ideals, and the partial report boundary",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        }
+      },
+      "PR49_registry_status": "UNVERIFIED",
+      "PR49_integration": "PENDING",
+      "PR49_proof_state": "NOT RUN",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Rational CP branch words on two original qubit states: support dominance gives continuation-safe choice, no total continuous/program-index selector, and a closed N-state no-input generator yields a mu+2lambda deadline.",
+      "PR50_objects_and_claim": "Source-compatible finite evidence ideal domain plus finite licenses; Scott-open certificate availability, partial Boolean reports iff relative clopen, and effectivity conditions for semidecision.",
+      "map_hypotheses_gap": "A partial finite-support report and a total choice from negative survivor information are different tasks/representations. Finite-height eventual survival gives no computable stabilization time without the owned generator premise; principal acceptance addendum binds the corrected branch terminology.",
+      "post_freeze_acceptance": {
+        "accepted": true,
+        "fresh_reviewer_sha": "fb284c209e38436f8ebeef194cabb65cafb465ce",
+        "correction": "I/4 and P0 are images of a CP TNI branch, not a TP channel",
+        "reviewer_strengthening": "under admitted nonempty word, A_infinity=A_(mu+lambda), deadline<=N; general no-promise bound remains mu+2lambda<=2N"
+      }
+    },
+    {
+      "id": "X12",
+      "sources": {
+        "PR49": {
+          "sha": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+          "path": "research/2026-10-13/SWARM_ATLAS/X12.md",
+          "blob_sha": "03c87f82a7280f440867259fdb37ff05ae9068b5",
+          "sha256": "272822c0d002bfe057a8948752ac50d764e7a26cdd36766cf3b46a8471daf839",
+          "title": "# X12 \u2014 Lawful dynamical reconstruction on feasible-subset complexes",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        },
+        "PR50": {
+          "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+          "path": "research/2026-10-13/SWARM_ATLAS/X12.md",
+          "blob_sha": "3c590249800a92b8c462232ddd3009efc17aa746",
+          "sha256": "291668cc6b44a9c511508d5d8e922c6977ccf809791648a504bbdd6160f66e24",
+          "title": "# SWM-X12 \u2014 Changing representations without changing original evidence",
+          "candidate_and_proof_read": true,
+          "read_method": "complete object/candidate/proof sections inspected; truncated X07 and X11 separately reread"
+        }
+      },
+      "PR49_registry_status": "UNVERIFIED",
+      "PR49_integration": "PENDING",
+      "PR49_proof_state": "NOT RUN",
+      "provisional": false,
+      "relationship": "DIFFERENT",
+      "PR49_objects_and_claim": "Finite stationary original/current/resource interface: greatest action-stable hereditary feasible-subset complex, with tolerance/legality constraints and exact-image transport; no partition or decoder center is selected.",
+      "PR50_objects_and_claim": "Surjective history-indexed exact current quotients preserve original-support presheaf, robust policy branches and descending costs; model revision must be a known public-history function.",
+      "map_hypotheses_gap": "Subset feasibility repair is not a supplied quotient family. At epsilon=0 and reflected domains the source-map squares share exact semantics, but current-target tolerance never proves original-target constancy or source authentication.",
+      "post_freeze_acceptance": {
+        "accepted": true,
+        "scope": "paper feasible-complex and exact source-map statements; no canonical facet/decoder choice"
+      }
+    }
+  ],
+  "new_results": [
+    {
+      "id": "KAN-TAG",
+      "status": "CLASSICAL/library-established connected-limit clause; PROVED LOCAL provenance/Kan comparison derivation, principal review pending",
+      "domain": "finite P, finite diagram J and F:J\u2192FinSet/P; U forgets the tag map while retaining underlying row identity",
+      "statement": "U preserves finite colimits. The canonical U(lim F)\u2192lim(UF) for nonempty J is injective with image the coherent tuples whose coordinates have one common tag; nonempty connected J makes it bijective. For empty J the comparison is P\u21921, not a same-tag tuple subset.",
+      "proof": "Tagged colimit equivalence relations never identify different tags, so disjoint tagged colimits and underlying colimits have identical representatives/relations. Nonempty limit coordinates determine their tag; tag-preserving arrows force equality along zigzags. Empty slice limit is id_P.",
+      "falsifier": "Two disconnected singleton fibers with tags P and Q: tagged product empty, underlying product singleton. Empty diagram with two tags: comparison noninjective.",
+      "next_lemma": "Mechanize natural pointwise Kan comparison; discharge same-tag condition for each nonempty comma category, separately handle empty comma categories.",
+      "prior_art": "Official Mathlib Over connected-limit creation/preservation at online source b1007d8abfd0c776eb8a75e8f6bf26db5eae4a69; no academic originality or new local kernel compilation claim"
+    },
+    {
+      "id": "E40-DELAY",
+      "status": "PROVED LOCAL direct transfer identity",
+      "domain": "T=diag(1,2), b=(1,1), C=(alpha,1-alpha), 0<alpha<1; s outside {1,2}",
+      "statement": "PR50 scalar response equals PR49 G0. G1=s G0-Cb=s G0-1, so at the moving regular zero s=1+alpha, G1=-1.",
+      "proof": "TR_s=sR_s-I; apply C to b. This is equality of transfer functions, not identification of the foreign unit-vector preparation with b.",
+      "falsifier": "Exact alpha=1/2, s=3/2 control returns G0=0,G1=-1.",
+      "next_lemma": "Preserve the specified delayed report family and initial source while adding an explicit calibrated source representation."
+    },
+    {
+      "id": "E38-COMPOSE",
+      "status": "conditional comparison consequence of frozen E38.1 source-injectivity theorem",
+      "domain": "normalized real coefficient tapes a; common finite squared-amplitude features and fixed completed distribution/test domain",
+      "statement": "No universal C_a-only adapter reconstructs Q_(log_*a): a(n)=1 and a prime-composite sign mutant at n=6 have identical C_a and unequal log tapes, hence unequal Q.",
+      "proof": "Equal absolute amplitudes preserve every common squared-weight covariance; b(6)=a(6)-a(2)a(3) is 0 versus -2; owned injectivity then separates the completed forms.",
+      "falsifier": "Upstream b(6) difference is exact; no completed-Weil sign or numeric positivity test is asserted.",
+      "next_lemma": "Any proposed adapter must retain phase/coefficient source data and authenticate its completed distribution identification."
+    }
+  ],
+  "PR51_contracts": [
+    {
+      "contract": "C16 compact closed-constraint realization",
+      "rows": [
+        "B09",
+        "B10",
+        "X01",
+        "X09",
+        "F48"
+      ],
+      "map": "finite-coordinate closed constraints inside compact product; all finite joint constraint families have a witness",
+      "boundary": "actual original class must equal the declared local constraint class or appear as an additional closed class in the FIP premise; nondiscrete reports need approximate compatibility, not exact cylinders"
+    },
+    {
+      "contract": "C16 finite-menu changing-type realization",
+      "rows": [
+        "B09",
+        "B11",
+        "F48"
+      ],
+      "map": "finite prepared roots and complete finite successor menus yield one arbitrarily extendable start and a classical infinite branch",
+      "boundary": "existence has no effective pruning/selection or witness-time bound; root F48 phase2 constructs the greatest extendable aggregate depth subsystem before B09 use"
+    },
+    {
+      "contract": "ST1-ST6 full joint-law descent",
+      "rows": [
+        "C17",
+        "C18",
+        "C20",
+        "X05",
+        "X07"
+      ],
+      "map": "push joint receipt/poststate rows through the report map; all-prior Dirac testing gives row constancy and positive normalization preserves evidence",
+      "boundary": "original/current coupling, public selectors and source-specific complete law remain explicit; normalized posterior or support/marginal equality is weaker"
+    },
+    {
+      "contract": "ST7 conditioning stability",
+      "rows": [
+        "C17",
+        "C18",
+        "C23",
+        "X05"
+      ],
+      "map": "TV of conditioned reports<=joint TV/max(alpha,beta) for positive evidence masses",
+      "boundary": "arbitrarily rare receipts can amplify to conditional TV one; no uniform conditional bound without a lower evidence-mass premise"
+    },
+    {
+      "contract": "D22 and CA05 policy quantifiers",
+      "rows": [
+        "C21",
+        "F44",
+        "F48",
+        "X05",
+        "X12"
+      ],
+      "map": "original/current beliefs, robust menus and fixed-horizon min-plus/max Bellman tree induction",
+      "boundary": "pairwise separability is weaker than one destructive one-carrier policy; positive constant public costs differ from expected or private-correlated cost contracts"
+    },
+    {
+      "contract": "F31 and CB-AUD diagonal quantum bridge",
+      "rows": [
+        "C19",
+        "C20",
+        "C22",
+        "X07",
+        "F48"
+      ],
+      "map": "diagonal positive operator embedding and full outcome/poststate CP instrument preserve joint path laws on the declared diagonal restriction",
+      "boundary": "equal POVMs do not preserve future backaction; classical Kraus-index paths are not channel-invariant; coherent full-matrix extension requires its own CP-factorization map"
+    },
+    {
+      "contract": "Variance and source-sensitive positive fibers",
+      "rows": [
+        "A01",
+        "A03",
+        "B12",
+        "C17",
+        "C19",
+        "F48",
+        "X01",
+        "X07",
+        "X11"
+      ],
+      "map": "private lift/support restriction is contravariant; unnormalized positive measures travel covariantly; normalization is partial; effect zero faces live on one complete original cone",
+      "boundary": "finite-height positive likelihood fibers can actualize without admitted-class closure only under common branch maps on a fixed finite-height original cone; no positive infinite-event probability or total source selector follows"
+    },
+    {
+      "contract": "C14 scope-adapted witness gluing and C15 cover descent",
+      "rows": [
+        "A03",
+        "A04",
+        "F48",
+        "X02",
+        "X03"
+      ],
+      "map": "literal matching source assignments glue only when every original constraint scope is covered; fixed-point/holonomy evaluation carries actual sections",
+      "boundary": "coarse equal reports cannot supply shared private witnesses; deck invariance needs regularity or full fiber constancy, and invariant laws need not have atomic/global coupling lifts"
+    }
+  ],
+  "kernel_recompile": false,
+  "full_suite_run": false,
+  "children_spawned": 0,
+  "additional_sources": [
+    {
+      "sha": "bdb1fcfce875ee6c51fc62f78fbb4111582caadc",
+      "path": "research/2026-10-13/CAMBRIAN_C_GEOMETRY.md",
+      "blob_sha": "00ebaf9187849ca7b03073c8899c79f2c5be6ad7",
+      "sha256": "98b1a1106ac2a2c422a3507555dfa8bb1ccdcc75b63f1682b8c886d45d3c06ed",
+      "role": "Cambrian contract/proof contact"
+    },
+    {
+      "sha": "bdb1fcfce875ee6c51fc62f78fbb4111582caadc",
+      "path": "research/2026-10-13/CAMBRIAN_STOCHASTIC_TRANSPORT.md",
+      "blob_sha": "e9e32eb564219b51ca0a2e94cc5b9dfadbe5de23",
+      "sha256": "b3b222a287a4c90b5c216966eaa552f38eec3775c0c75206af4ec2d62f9405e3",
+      "role": "Cambrian contract/proof contact"
+    },
+    {
+      "sha": "bdb1fcfce875ee6c51fc62f78fbb4111582caadc",
+      "path": "formal/EODCS_CambrianRealization.lean",
+      "blob_sha": "ced650b156ea54f58808e3bbb5c2b93bc3f5d16d",
+      "sha256": "8260812a716cc8628ab16470219c92fc49772fd9fd3417ce73dc3c089e9c80cf",
+      "role": "Cambrian contract/proof contact"
+    },
+    {
+      "sha": "bdb1fcfce875ee6c51fc62f78fbb4111582caadc",
+      "path": "research/2026-10-13/CAMBRIAN_A_FOUNDATIONS.md",
+      "blob_sha": "0d45ad05e25056f4588ae3c269b86fce8eced96c",
+      "sha256": "d36edde768a035df049be2782137c440fb16625257c21bce3d538f921bfc9bfb",
+      "role": "Cambrian contract/proof contact"
+    },
+    {
+      "sha": "bdb1fcfce875ee6c51fc62f78fbb4111582caadc",
+      "path": "research/2026-10-13/CAMBRIAN_D_COMPUTATION.md",
+      "blob_sha": "ee2821c3553661a62ce2eb49617775e1d4e2fff5",
+      "sha256": "0f495fea622707e6c9c5eb947e0ac8c4b0b6bd5121f8cedfd5e568b7f6106c15",
+      "role": "Cambrian contract/proof contact"
+    },
+    {
+      "sha": "bdb1fcfce875ee6c51fc62f78fbb4111582caadc",
+      "path": "research/2026-10-13/CAMBRIAN_F_PHYSICS_LOGIC.md",
+      "blob_sha": "3ef450547eb79e87c879ad62a6d3193ab7fc9be8",
+      "sha256": "37527bc7841d29bcbdb5de1a2063893210462e1904cb9058891b89d304bc7b42",
+      "role": "Cambrian contract/proof contact"
+    },
+    {
+      "sha": "bdb1fcfce875ee6c51fc62f78fbb4111582caadc",
+      "path": "research/2026-10-13/CAMBRIAN_AUDIT_B.md",
+      "blob_sha": "866f9f365b27a60dac3c9d4b46a2be4c00ad6d62",
+      "sha256": "7ade5da61f6393691d473e792c336755ca5b90f56998c4a200364ae58cdad65a",
+      "role": "Cambrian contract/proof contact"
+    },
+    {
+      "sha": "bd0e0d6d2b507546bc73d0cc6da2272747d0829d",
+      "path": "research/2026-10-13/SWARM_ATLAS/reviews/X11_B11_REVIEW.md",
+      "blob_sha": "1b9c0c30c3ce61afee36e5968e53f0589d1db153",
+      "sha256": "7009c483aa98cc542f8d2ebd9346a22fe21eff6475c8dc5f4181ce212d76b5a8",
+      "role": "Post-freeze PR49 acceptance addendum"
+    },
+    {
+      "sha": "bd0e0d6d2b507546bc73d0cc6da2272747d0829d",
+      "path": "research/2026-10-13/SWARM_ATLAS/reviews/X11_PRINCIPAL_INTEGRATION.md",
+      "blob_sha": "2b00a80fb955ffa093b5d26466557910c5cf0e83",
+      "sha256": "6c01dbd940562feb94315e302099d90eef4c75e507a6d112c8db1a6ffac217f9",
+      "role": "Post-freeze PR49 acceptance addendum"
+    },
+    {
+      "sha": "bd0e0d6d2b507546bc73d0cc6da2272747d0829d",
+      "path": "research/2026-10-13/SWARM_ATLAS/reviews/X12_PRINCIPAL_REVIEW.md",
+      "blob_sha": "497aa68e4286df32d3d2ea55519a91f4aff32464",
+      "sha256": "f84570025226f42ac9773d8aca8362236460ea27bf877c5667ea0b899c60b21c",
+      "role": "Post-freeze PR49 acceptance addendum"
+    },
+    {
+      "sha": "bd0e0d6d2b507546bc73d0cc6da2272747d0829d",
+      "path": "research/2026-10-13/F48/F48_PHASE2_ARCHITECTURE.md",
+      "blob_sha": "c8438fe1369b48847095b95ce9e4f171cabd7730",
+      "sha256": "dc7e62a2651a5f8a108a76020fe1e9917294a413afcee0b5155e7749cc01d7e7",
+      "role": "Post-freeze PR49 acceptance addendum"
+    },
+    {
+      "sha": "224d049964b02fc42ad4fcbaa078944ed91da0a7",
+      "path": "research/2026-10-13/F48/F48_PHASE2_ARCHITECTURE.md",
+      "blob_sha": "0f0f0c84ece6ca6cdb2f5e26d18665458ff6e3fc",
+      "sha256": "60d4f4e6369ca92c35f872434cbd4dd0066996d6b2fd444965d643f92d83283c",
+      "role": "F48 phase2 original proof snapshot"
+    },
+    {
+      "sha": "8dacc56cec68b2e998529caf31f34fb5beeaa1d3",
+      "path": "research/2026-10-13/F48/F48_PHASE2_ARCHITECTURE.md",
+      "blob_sha": "a24b3744d3334b91d6ffd80fccfe4acf7851ff93",
+      "sha256": "daec1ec4e9c5474d3b0dbbc6de44d2f3cbb19537138aa177a155fb3ddf8cbb70",
+      "role": "Final F48 author artifact"
+    },
+    {
+      "sha": "4bf5f95806e482f6532e943cfe00134e76d743eb",
+      "path": "research/2026-10-13/F48/F48_PHASE2_ARCHITECTURE.md",
+      "blob_sha": "a24b3744d3334b91d6ffd80fccfe4acf7851ff93",
+      "sha256": "daec1ec4e9c5474d3b0dbbc6de44d2f3cbb19537138aa177a155fb3ddf8cbb70",
+      "role": "Final F48 integration artifact"
+    },
+    {
+      "sha": "bb1c00ff04259d7d0c53727a18597b4fba3ee5cc",
+      "path": "reviews/F48_PHASE2_A03_REVIEW.md",
+      "blob_sha": "8348123a5f695eb26dea3d584ae2eaf097bd79a7",
+      "sha256": "d599f2e1e719d3ca864dd6f253018847bdf221244091f8a52f3c3fa71eec2c7a",
+      "role": "Fresh non-deriver A03 phase2 review"
+    },
+    {
+      "sha": "0aa1f254b2d504261714a8e8fa0948b871daa2e6",
+      "path": "reviews/F48_PHASE2_A03_REVIEW.md",
+      "blob_sha": "8348123a5f695eb26dea3d584ae2eaf097bd79a7",
+      "sha256": "d599f2e1e719d3ca864dd6f253018847bdf221244091f8a52f3c3fa71eec2c7a",
+      "role": "Integrated fresh A03 phase2 review"
+    },
+    {
+      "sha": "4bf5f95806e482f6532e943cfe00134e76d743eb",
+      "path": "research/2026-10-13/SWARM_ATLAS/X11.md",
+      "blob_sha": "780bbbe4caa8fe72766b6c08a737e96a3082bb18",
+      "sha256": "5697220d6ebf9c8ef35c2784838f7133ca10372ec5eceef035b69e6b24b0ecab",
+      "role": "Corrected CP-branch terminology; original paired freeze preserved"
+    },
+    {
+      "sha": "80a53d2463d6ccf295fae167e2b4b465e0350934",
+      "path": "research/2026-10-13/SWARM_ATLAS/reviews/F48_FINAL_PRINCIPAL_REVIEW.md",
+      "blob_sha": "fee8f8df91831b62945cf5af05ddaa74e4a6ecb5",
+      "sha256": "6d939fe745a0e999808e9718900afa1e07815114fc60d2f2988d270f2c37fee6",
+      "role": "Final principal artifact acceptance; scoped paper/kernel boundaries"
+    },
+    {
+      "sha": "80a53d2463d6ccf295fae167e2b4b465e0350934",
+      "path": "research/2026-10-13/SWARM_ATLAS/registry.json",
+      "blob_sha": "03aa558819fda0cf3a451389e4fd6ab7ff9078fb",
+      "sha256": "00432c59c8630d37b674fb68ab819b47da1b3bc5d2daf649ebceb14a3360ae4d",
+      "role": "Post-freeze accepted 48+12 registry metadata; not replacement paired freeze"
+    },
+    {
+      "sha": "80a53d2463d6ccf295fae167e2b4b465e0350934",
+      "path": "research/2026-10-13/F48/F48_VALIDATION_MATRIX.md",
+      "blob_sha": "dfccb3664e96c78f3fb50c8cc86f057775b6ee8b",
+      "sha256": "44786fa4bafcef4fbfe58a3abb0e8ef10cf06ae8e36e7eb47e6a7292eec50b3a",
+      "role": "Final accepted synthesis-input matrix metadata; not reproof of 60 dossiers"
+    }
+  ],
+  "acceptance_addendum": {
+    "source_sha": "bd0e0d6d2b507546bc73d0cc6da2272747d0829d",
+    "freeze_preserved": "198dcf5cd4d25c460efc6032118f1f620e3922f8",
+    "X11": {
+      "accepted": true,
+      "fresh_reviewer_sha": "fb284c209e38436f8ebeef194cabb65cafb465ce",
+      "correction": "I/4 and P0 are images of a CP TNI branch, not a TP channel",
+      "reviewer_strengthening": "under admitted nonempty word, A_infinity=A_(mu+lambda), deadline<=N; general no-promise bound remains mu+2lambda<=2N"
+    },
+    "X12": {
+      "accepted": true,
+      "scope": "paper feasible-complex and exact source-map statements; no canonical facet/decoder choice"
+    },
+    "F48_phase2": {
+      "author_sha": "224d049964b02fc42ad4fcbaa078944ed91da0a7",
+      "proof_sections_5_6_sha256": "59466bb9c0f2a5e8580a595ef1dfddc977238254266a874af229585de3618f8e",
+      "root_proof_sections_match": true,
+      "fresh_A03_review": "bb1c00ff04259d7d0c53727a18597b4fba3ee5cc",
+      "statements": "greatest extendable aggregate depth subsystem and Kraus-indexed path no-go",
+      "guards": [
+        "aggregate depth E onto is not fixed public-prefix H-arrow onto",
+        "declared discrete prefix-cylinder topology",
+        "Kraus families retain indexed multiplicity",
+        "all locally legal prepared branches are not a stricter nonclosed admitted class",
+        "finite/discrete rational law attachment does not assert measurable-source extension",
+        "X10 original past bit requires inverse-time probe, not a forward read"
+      ],
+      "final_author_sha": "8dacc56cec68b2e998529caf31f34fb5beeaa1d3",
+      "final_integration_sha": "4bf5f95806e482f6532e943cfe00134e76d743eb",
+      "fresh_A03_integration_sha": "0aa1f254b2d504261714a8e8fa0948b871daa2e6",
+      "paper_T1_T2_accepted": true,
+      "final_proof_sections_match": true,
+      "final_principal_artifact_review": "ACCEPTED; attributed to committed principal review, not independent full-program recertification",
+      "final_principal_review_sha": "80a53d2463d6ccf295fae167e2b4b465e0350934",
+      "final_principal_review_path": "research/2026-10-13/SWARM_ATLAS/reviews/F48_FINAL_PRINCIPAL_REVIEW.md"
+    },
+    "final_48_plus_12_acceptance_metadata_sha": "80a53d2463d6ccf295fae167e2b4b465e0350934",
+    "final_matrix_metadata_note": "At 80a53d2 the matrix opening binds accepted final principal review while its footer retains a stale pending sentence; explicit committed principal acceptance is authoritative. This is metadata, not a proof change."
+  },
+  "review_scope": "Every paired candidate/proof contact inspected for mathematical comparison; no blanket recertification of all foreign proofs, implementations, formal modules or CI. Foreign theorem statuses remain attributed to exact dossiers/receipts.",
+  "primary_context": [
+    {
+      "url": "https://emilyriehl.github.io/files/context.pdf",
+      "scope": "classical slice-family equivalence in section4.6 and pointwise Kan formulas in section6.2; KAN-TAG proof is independently displayed here"
+    },
+    {
+      "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.html",
+      "scope": "CLASSICAL/library-established: CategoryTheory.Over.createsLimitsOfShapeForgetOfIsConnected and preservesLimitsOfShape_forget_of_isConnected; primary documentation inspected without local recompilation",
+      "source_commit": "b1007d8abfd0c776eb8a75e8f6bf26db5eae4a69",
+      "source_url": "https://github.com/leanprover-community/mathlib4/blob/b1007d8abfd0c776eb8a75e8f6bf26db5eae4a69/Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean"
+    }
+  ],
+  "validation_receipt": {
+    "status": "PASS",
+    "coverage_ids": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "B09",
+      "B10",
+      "B11",
+      "B12",
+      "B13",
+      "B14",
+      "B15",
+      "B16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "D25",
+      "D26",
+      "D27",
+      "D28",
+      "D29",
+      "D30",
+      "D31",
+      "D32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38",
+      "E39",
+      "E40",
+      "F41",
+      "F42",
+      "F43",
+      "F44",
+      "F45",
+      "F46",
+      "F47",
+      "F48",
+      "X01",
+      "X02",
+      "X03",
+      "X04",
+      "X05",
+      "X06",
+      "X07",
+      "X08",
+      "X09",
+      "X10",
+      "X11",
+      "X12"
+    ],
+    "paired_source_count": 120,
+    "additional_source_count": 20,
+    "F48_original_final_integrated_proof_hashes": [
+      "59466bb9c0f2a5e8580a595ef1dfddc977238254266a874af229585de3618f8e",
+      "59466bb9c0f2a5e8580a595ef1dfddc977238254266a874af229585de3618f8e",
+      "59466bb9c0f2a5e8580a595ef1dfddc977238254266a874af229585de3618f8e"
+    ],
+    "classification_counts": {
+      "DIFFERENT": 30,
+      "INCOMPATIBLE": 0,
+      "SAME WITH EXPLICIT MAP": 12,
+      "SPECIALIZATION": 18,
+      "UNVERIFIED": 0
+    },
+    "namespace_collisions": {
+      "shared_SWM_labels": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "B09",
+        "B10",
+        "B11",
+        "B12",
+        "B13",
+        "B14",
+        "B15",
+        "B16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "D25",
+        "D26",
+        "D27",
+        "D28",
+        "D29",
+        "D30",
+        "D31",
+        "D32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "F41",
+        "F42",
+        "F43",
+        "F44",
+        "F45",
+        "F46",
+        "F47",
+        "F48",
+        "X01",
+        "X02",
+        "X03",
+        "X04",
+        "X05",
+        "X06",
+        "X07",
+        "X08",
+        "X09",
+        "X10",
+        "X11",
+        "X12"
+      ],
+      "PR49_PR50_changed_paths": [
+        "research/2026-10-13/SWARM_ATLAS/A01.md",
+        "research/2026-10-13/SWARM_ATLAS/A02.md",
+        "research/2026-10-13/SWARM_ATLAS/A03.md",
+        "research/2026-10-13/SWARM_ATLAS/A04.md",
+        "research/2026-10-13/SWARM_ATLAS/A05.md",
+        "research/2026-10-13/SWARM_ATLAS/A06.md",
+        "research/2026-10-13/SWARM_ATLAS/A07.md",
+        "research/2026-10-13/SWARM_ATLAS/A08.md",
+        "research/2026-10-13/SWARM_ATLAS/B09.md",
+        "research/2026-10-13/SWARM_ATLAS/B10.md",
+        "research/2026-10-13/SWARM_ATLAS/B11.md",
+        "research/2026-10-13/SWARM_ATLAS/B12.md",
+        "research/2026-10-13/SWARM_ATLAS/B13.md",
+        "research/2026-10-13/SWARM_ATLAS/B14.md",
+        "research/2026-10-13/SWARM_ATLAS/B15.md",
+        "research/2026-10-13/SWARM_ATLAS/B16.md",
+        "research/2026-10-13/SWARM_ATLAS/C17.md",
+        "research/2026-10-13/SWARM_ATLAS/C18.md",
+        "research/2026-10-13/SWARM_ATLAS/C19.md",
+        "research/2026-10-13/SWARM_ATLAS/C20.md",
+        "research/2026-10-13/SWARM_ATLAS/C21.md",
+        "research/2026-10-13/SWARM_ATLAS/C22.md",
+        "research/2026-10-13/SWARM_ATLAS/C23.md",
+        "research/2026-10-13/SWARM_ATLAS/C24.md",
+        "research/2026-10-13/SWARM_ATLAS/D25.md",
+        "research/2026-10-13/SWARM_ATLAS/D27.md",
+        "research/2026-10-13/SWARM_ATLAS/D28.md",
+        "research/2026-10-13/SWARM_ATLAS/E33.md",
+        "research/2026-10-13/SWARM_ATLAS/E34.md",
+        "research/2026-10-13/SWARM_ATLAS/E35.md",
+        "research/2026-10-13/SWARM_ATLAS/F41.md",
+        "research/2026-10-13/SWARM_ATLAS/F42.md",
+        "research/2026-10-13/SWARM_ATLAS/F44.md",
+        "research/2026-10-13/SWARM_ATLAS/SUCC_MATHEMATICAL_ATLAS.md",
+        "research/2026-10-13/SWARM_ATLAS/X01.md",
+        "research/2026-10-13/SWARM_ATLAS/X02.md",
+        "research/2026-10-13/SWARM_ATLAS/X02_RECEIPT.json",
+        "research/2026-10-13/SWARM_ATLAS/X03.md",
+        "research/2026-10-13/SWARM_ATLAS/X04.md",
+        "research/2026-10-13/SWARM_ATLAS/X05.md",
+        "research/2026-10-13/SWARM_ATLAS/X06.md",
+        "research/2026-10-13/SWARM_ATLAS/X07.md",
+        "research/2026-10-13/SWARM_ATLAS/X07_RECEIPT.json",
+        "research/2026-10-13/SWARM_ATLAS/X08.md",
+        "research/2026-10-13/SWARM_ATLAS/X09.md",
+        "research/2026-10-13/SWARM_ATLAS/X11.md",
+        "research/2026-10-13/SWARM_ATLAS/X12.md"
+      ],
+      "case_collision": "registry.json versus REGISTRY.json"
+    },
+    "accounting": {
+      "PR49_frozen_recorded_unique_native_agents": 59,
+      "PR50_sibling_reported_children": 21,
+      "PR51_reported_research_workers": 6,
+      "PR51_audit_assignments": 8,
+      "live_total_not_audited": true,
+      "owned_plus_sibling_aggregate": null
+    },
+    "controls": {
+      "KAN_TAG_disconnected": {
+        "untagged_tuple_count": 1,
+        "tagged_tuple_count": 0
+      },
+      "KAN_TAG_empty": {
+        "slice_terminal_cardinality": 2,
+        "set_terminal_cardinality": 1,
+        "comparison_injective": false
+      },
+      "KAN_TAG_connected_arrow": {
+        "coherent_tuple_count": 2,
+        "all_same_tag": true
+      },
+      "KAN_TAG_left_sum": {
+        "tagged_underlying_count": 2,
+        "untagged_sum_count": 2
+      },
+      "E40_delayed_adapter": {
+        "alpha": "1/2",
+        "regular_point": "3/2",
+        "G0": "0",
+        "G1": "-1",
+        "blackout": false
+      },
+      "D30_cutoff_guard": {
+        "mode": [
+          1,
+          1
+        ],
+        "box_keeps": true,
+        "disk_keeps": false,
+        "common_high_mode_control": "take foreign N>=3"
+      },
+      "A07_two_cell_guard": {
+        "decoder_square": true,
+        "exact_record_apex_square": false
+      }
+    },
+    "kernel_recompile": false,
+    "full_suite_run": false,
+    "probe_sha256": "ae4f7e151debedf580bb25c9563528501ebd52bef179dbab132808e71cc9fec2",
+    "limits": {
+      "address_space_bytes": 268435456,
+      "cpu_seconds": 25
+    },
+    "exit_code": 0
+  },
+  "status": "COMPLETE_SCOPED_60_ID_RECONCILIATION_WITH_FROZEN_CONTACTS_AND_BOUND_ACCEPTANCE_ADDENDA"
+}
