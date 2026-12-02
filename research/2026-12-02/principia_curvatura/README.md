@@ -17,3 +17,6 @@ The exact archival term "E-Dyson-Sphere" was not located in retrieved repository
 - Run locally: node probe.js; python independent_oracle.py (Python >=3.10). The scripts are standalone.
 
 The actual mathematical result is the distinction between **coherent transport of knowledge** and **flatness of the carrier**. Coherent recursion does not demand that the carrier's actions commute. It demands that a representation preserve the action, the original-source interpretation, and the defect when the actions do not commute. A higher-level observer may model the lower-level observer without erasing the noncommutativity that generated the lift.
+
+## Distributed feedback continuation
+[Distributed recursive closure (PC-11–14)](DISTRIBUTED_RECURSION.md) proves same-action closure preserves joins, different-action towers require mixed-path feedback, fair recursion reaches a canonical joint quotient, and source-equivariant base change commutes with closure. [Exact committed-blob replays](REPLAY_RECEIPT.md); run `python distributed_closure.py` for the standalone exact probes.
