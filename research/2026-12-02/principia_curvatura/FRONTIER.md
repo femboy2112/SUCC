@@ -1,0 +1,41 @@
+# Crucible, claim ledger and next source-sensitive gates
+
+## Hostile controls and claims
+
+| ID | Verdict / scope | Falsifier or next decisive probe |
+|---|---|---|
+| PC-01 | PROVED PAPER: finite total deterministic minimal quotient and bound | Partial actions without refusal/domain contract are outside; compare independent explicit word oracle |
+| PC-02 | PROVED PAPER: a loop splitting a future report fiber forces a predictive lift | Invisible loop with no z port; q=id with noncommuting actions; sign-reversed loop |
+| PC-03 | CLASSICAL/PROVED PAPER: Hodge split and flatness obstruction with error | Unfilled cycle; flat gradient; calibrated curl uncertainty; nonidentity holonomy fixing anchor |
+| PC-04 | PROVED PAPER: rank increment = response restriction on null directions | Duplicate rows; all-visible nonzero defect; vanishing singular-value scale |
+| PC-05 | PROVED PAPER: complete order contrast space via adjacent swaps | Commuting one-action hidden shift disproves completeness of curl-only predictive probes |
+| PC-06 | PROVED PAPER: elimination and minimal Hankel dimension | B=0; reachable-unobservable; orientation alias; nonminimal hidden realization |
+| PC-07 | PROVED PAPER: canonical source-preserving refinement, join and finite proof support | Incompatible basis/epoch; contradictory three-way joins; phantom inverse-limit thread |
+| PC-08 | PROVED PAPER in finite joint nondestructive portfolio class; name proposed | Mutually exclusive mod2/mod3 menus; duplicates; causal receipt missing; destructive source requires policy |
+| PC-09 | INHERITED PAPER: compulsory oriented real seams under continuity | Complex phase avoids zero, discontinuous paths, vacuous nonexistent paths |
+| PC-10 | PROVED PAPER conditional on certified lifts | Forgetting source or changing target, unsupported transport, counterfeit empirical premise |
+| "All hidden dynamics must appear as nonlocality" | REFUTED: direct product with hidden uncoupled rotation; no probe distinguishes | Coupled and observable modes only; nonlocal memory is not obligatory in a closed quotient |
+| "Nonzero curvature implies physical boundary movement" | REFUTED: full observation of smooth rotation or noncommuting finite actions | Strengthen to predictive fiber split / declared scalar model obstruction |
+| "Every higher layer adds new source information" | REFUTED by PC-07 and META-01; consequence can be derived from same candidate fiber | Audit source-actualized receipts vs counterfactual or proof-derived rows |
+| "One spectrum identifies hidden dynamics" | REFUTED by D_± calibration and arbitrary unobservable direct summands | Full signed multiport transfer with common basis identifies only minimal realization up to similarity |
+| "Unbounded recursive source-faithful knowledge is guaranteed" | CONJECTURED only with access/fairness/resource assumptions; unrestricted assertion refuted by indistinguishable full transcripts | Identify accessible separating instrument; conditional-hazard theorem hypotheses |
+| "Authentic curvature proves R0, pi normality or RH" | OPEN / unsupported | Source-selected signed inequality; same-source seed rivals and genuine signed form |
+| "E-Dyson-Sphere canonical historical implementation recovered" | UNVERIFIED | Locate exact earlier definition, compare operational sphere vs physical/geometric shell |
+
+## Arithmetic weld (a research gate, not a result)
+
+Preserve authentic r(n)=4/(8n−7)−2/(8n−4)−1/(8n−3)−1/(8n−2), U_0=0, U_n=16U_(n−1)+r(n), U_n+T_n=16^n pi/16. Main XXVI's signed R0 and stronger all-late-shell count estimate remain open. For q=16^k and n≥k+1 the inherited genuine BBP loop dossier has U_(n+q)=U_n mod q and next-register quotient mod 16 equal to 11 or 3, with valuation exactly 4k; chiral dossier yields signed central −1 from source-selected clock representation. These are a **forcing-sensitive** contrast. For a 2-adically integral rational seed s, the difference of homogeneous seed contributions 16^n(16^q−1)s vanishes modulo 16q for n≥k+1. Thus the inherited register contrast cannot distinguish the seed in this class. Completed orbit gauge-balanced ports are all 1, and the uncompleted balanced ports depend only on r(n), not seed (CCS-05/06). Same forcing with coherent wrong real seed s=−pi/16 gives U_n=−T_n and locked completed orbit; this rival lives in a different seed class from 2-adically integral rational aliases. Never conflate them.
+
+A source-selected curvature instrument must be outside that seed-blind quotient, retain literal zero ancestry / unwrapped carry and chronological signed observations, transport to real-circle and arithmetic coordinates with their distinct domains, and pay precision error. Proposed finite probe ladder: (i) use q return holonomies plus actual seed passport and carry journal; (ii) record transported signed response of a fixed target character under two lawful source path comparisons; (iii) form the complete factorial controls for sign/order/seed change without manufacturing physical interventions; (iv) check original source, rational seeds 1/16 and 1/256, coherent real wrong seed in its proper domain, matched moment-source mutant, finite rational periodic shadows, and duplicated probe families; (v) if the response is indistinguishable, prove its kernel/alias and redesign rather than increase correlation order inside the same quotient. Only after a source-derived inequality uniform over all late B and actually relating the defect to the R0 Weyl mean may an arithmetic claim advance. Finite high-frequency loss is not fixed-frequency cancellation. The original exact seed is known by source contract; knowing it is not normality.
+
+Use the separate RH signed completed Gamma + prime-power + polar form, not a constructed positive covariance or Hodge energy. HM-01 connects a particular hidden-memory kernel to Schur correction with source-specific assumptions; the actual first-window signed gate remains unpaid. A native RH reconstruction must retain completed terms, half-density, source maps, arithmetic/analytic nonzero integral object and quantitative capacity; no zeros as construction inputs. A loop witness may indicate where proof descent fails, never substitutes for signed positivity.
+
+## Next implementation gate (not performed)
+
+1. Integrate standalone exact proof constructors as a new typed research module only after reviewing inherited code: carrier_observational_frontier, miniature_carrier, checkpoint_meta_tower, asynchronous_e_tower, consensus_lambda, principia_knowledge_volume, hidden-memory/Schur and prior provenance. Use current source/basis/epoch and original/current state contracts, not a parallel generic "observer" overwriting them.
+2. Implement an E witness dispatcher with finite legal portfolio costs: return shortest distinguishing word, rank witness, causal receipt dependencies, target and source passport, or exact saturation/no-path with remaining rival class.
+3. Run holdouts with partial stochastic kernels, destructive preparations, delayed messages, mutually exclusive E configurations, noncommuting transport, approximate phase, ill-conditioned Hankel, no shared basis, duplicated source family, source-map mutation. For stochastic descent use joint output/successor laws and distinguish distributional from pathwise coupling. The finite deterministic theorem is not that extension.
+4. Build a certificate DAG for recursively derived tools with causal receipts and proof supports. Validate basis-change squares; test categorical gluing against ghost inverse-limit histories. A finite locally valid certificate cannot self-certify an unsound proof checker.
+5. Re-run mandatory AGENTS gates, pinned dependency tests, Lean if appropriate; no merge until review. Reconcile E-Dyson historical nomenclature before a canonical API. No blanket theorem that recursive search finds all truths.
+
+TLICA dimensions kept separate: contact kappa, toolkit-relative indistinguishability phi, source-map sigma, commitment rho, probe availability mu, toolkit closure, independence, coherence, discrimination. Exact ranks/pair coverage are model-relative diagnostics, not truth probabilities or a single score. An access gap does not establish impossibility. No phase claim without a declared transport; no physical energy inference from mathematical norms.
