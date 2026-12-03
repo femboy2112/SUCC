@@ -1,0 +1,199 @@
+{
+  "schema": "succ.curvatura_source_defect.manifest.v1",
+  "date": "2026-12-03",
+  "base_commit": "0ba55f26145d92fcfae17cb6d9d9470210a1b11e",
+  "canonical_main_commit": "81be6b897ae980b801a3b9de9e22ef81e8360bfb",
+  "branch": "research/curvatura-source-defect-2026-12-03",
+  "runtime": "3.12.16",
+  "root_validation": {
+    "unittest_tests_run": 14663,
+    "unittest_skipped": 2,
+    "unittest_status": "OK",
+    "required_gate_exit_codes": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "source_cross_check": {
+    "ordered_pairs": 24536,
+    "energy": "3067/512",
+    "ambiguous_pairs": 0,
+    "completed_digit_vectors_match": true,
+    "simple_support_error_lower": 14249,
+    "collision_transfer_error_lower": 2159
+  },
+  "scope": "Hashes authenticate delivered bytes; finite calibration is not universal proof. Main theorem and source frontiers remain OPEN.",
+  "excludes": [
+    "MANIFEST.json itself",
+    "__pycache__"
+  ],
+  "files": [
+    {
+      "path": "docs/CLAIM_LEDGER.md",
+      "bytes": 281588,
+      "sha256": "5697c2e786d6fbf5acc0eb4942c86fc19fdce8440e1d25541aa56bd4a9e6a911"
+    },
+    {
+      "path": "docs/PI_NORMALITY_FRONTIER.md",
+      "bytes": 30006,
+      "sha256": "a348766dec8787d01e5c26595878b5143df489c7376da007db991b628a05fee4"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/ADVERSARIAL_AUDIT.md",
+      "bytes": 12578,
+      "sha256": "d0c27da0e419655771e874aa4b024080f60f93197ac9478fd32a990b72613e9c"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/ADVERSARY_RECEIPT.json",
+      "bytes": 442,
+      "sha256": "6f2741f650e63be7958d7bb1eb475244f29d2da5de0e278294eaf7012d5b1100"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/ARITHMETIC_RECEIPT.json",
+      "bytes": 2386,
+      "sha256": "67db4b2f381be3ee0243e5700d06c255f5d8f1ebab02e2ad3d21232589306f1d"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/ARITHMETIC_TRANSFER.md",
+      "bytes": 14164,
+      "sha256": "b6a0e9114a2342793dddb7c5dea5eae76bcdb587a49a5828826e15769d6af1ea"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/CLAIM_LEDGER.md",
+      "bytes": 4935,
+      "sha256": "eff1133d8087a116f1588066157ce2ecc0c90dd1d18d89d384b33d570e391804"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/FINITE_CERTIFICATE.json",
+      "bytes": 1491,
+      "sha256": "4c6d76732978c0b0612f1440a27a4bc065ae5cd970e6d78f0480b7d8e95e89f2"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/FINITE_SOURCE_RESULT.md",
+      "bytes": 5728,
+      "sha256": "e529698de3a1da1db0504222ee1c427b03eec244ee3aeffd16fe6638d9a8f438"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/HOLE_CONTRACT.md",
+      "bytes": 4530,
+      "sha256": "373a64634cbbe4dcf882bccde8ad3b4e43506797e76fc1ed2f237a09af1143f8"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/INDEPENDENT_SOURCE_RECEIPT.json",
+      "bytes": 1876,
+      "sha256": "93e2cfb664f66fb8fc0fa523f4eec9825a821e77e4f95b660b53c6ab9415fc93"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/NEXT_ARITHMETIC.md",
+      "bytes": 5463,
+      "sha256": "5e1eeae3a0005ecc9c8820c820150eb06ec0d38a87966da6eadcd09db2f4c20f"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/OBSERVER_CAPACITY.md",
+      "bytes": 13912,
+      "sha256": "34b8ea7fb84dbec282091ab73895098e6cb3fea418d2ec6feb6f454369bebf3b"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/OBSERVER_DEFECT_TRANSFER.md",
+      "bytes": 7280,
+      "sha256": "0b8d4671b3b90d33144129ba88afa3b874ee847a5d8961d48926a52422c00b93"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/OBSERVER_RECEIPT.json",
+      "bytes": 767,
+      "sha256": "51b67d0893b802d3fe559fac8bb8ceafd5a83a5c2f90a216b273643f48458b16"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/README.md",
+      "bytes": 5141,
+      "sha256": "f7f8429a1e0fc892970abd01f492c1e806958b42a9281872bdf0d4005614f4d8"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/SOURCE_RECEIPT.json",
+      "bytes": 11716,
+      "sha256": "b8b613065652dae7b57412715fc4d8e3119c7e2be0825f2ae29b48add62ed96f"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/SYNTHESIS.md",
+      "bytes": 11318,
+      "sha256": "6858aca551cfb536ef17b84f631c342653622c52bf23d244c9507e26f29c8e8c"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/VALIDATION.md",
+      "bytes": 10211,
+      "sha256": "bc0df06d3f24edc8bf7bef4c47eb0c2553264737594a9f606bf3e3ab30c65412"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/adversary_probe.py",
+      "bytes": 4322,
+      "sha256": "bfdd89929fa394c1bb5fcb59c0703c438fb8b51d524de307f98f3d6f2f595b44"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/arithmetic_probe.py",
+      "bytes": 4206,
+      "sha256": "163f5da07960ca3a9ae50c853422149d2e75fe906e0330b08cd38e6fed01170d"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/certificate_probe.py",
+      "bytes": 4116,
+      "sha256": "c1a6ddf9af8a5b19b0ca4e60338507996b9346a8de147a75ab1eaf3e2a6c78d5"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/independent_source_probe.py",
+      "bytes": 6528,
+      "sha256": "2b1880412b59e2651a57c45307dbcbd329137fb20b8150fb09058e19a240cdbd"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/observer_probe.py",
+      "bytes": 2867,
+      "sha256": "b8505557c114cf3416fbbfccdf9f416199fa221ed7a1c92189375c7aa7599441"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/source_probe.py",
+      "bytes": 10303,
+      "sha256": "e05ed070a5ea659e4bc56fe732b3d4c2882b5777259a854ea26595254ddea159"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/validation/foundations.log",
+      "bytes": 2498,
+      "sha256": "2a59885819b385319bbe54a849257ed2b949c88077c864a0315c9c9531a208ea"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/validation/ordinal.log",
+      "bytes": 3612,
+      "sha256": "ca81a7fb1e2969167e33a7967ad6535ead65197c6aeb9b1c3bf9ae2f1a7819b6"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/validation/parent_distributed.log",
+      "bytes": 192,
+      "sha256": "c080ceb6d9f87a2fa3977d33cbd6a5e0c5fca59e5b4a78d40cb4149bbcd1a217"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/validation/parent_pc_oracle.log",
+      "bytes": 109,
+      "sha256": "b7c2099ea632468843f01b9e488c7330e17f7309872af8bc11f3c53171a20eac"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/validation/parent_ud_probe.log",
+      "bytes": 7501,
+      "sha256": "11bfea3386a3657f806db3ac78367c2c9013a13696c3eac34a188a956bed6602"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/validation/provenance.log",
+      "bytes": 249,
+      "sha256": "0f99e4806d023c4e9cea34c508c5498a6f32c4e86aecfcebf3d5b69dc1fef78b"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/validation/root_unittest.log",
+      "bytes": 16235,
+      "sha256": "0337d3385529c7d9a4d17ed43c45477289dcf06538f6c0891d9763a66924c46d"
+    },
+    {
+      "path": "research/2026-12-03/curvatura_source_defect/validation/source_run_interrupted.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

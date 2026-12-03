@@ -1,0 +1,24 @@
+{
+  "sector_entropy_transfer_exact_fixtures": 2700,
+  "rational_fixture_bases": [
+    2,
+    3,
+    5,
+    16
+  ],
+  "stride_lag_group_depth_each": [
+    1,
+    2,
+    3
+  ],
+  "passive_log_memory_predictor_digit_checks": 400000,
+  "predictor_bases": [
+    2,
+    3,
+    10,
+    16
+  ],
+  "deliberate_predictor_mutations_detected": 4,
+  "status": "PASS",
+  "scope": "Finite algebra and implementation checks; not a pi asymptotic estimate."
+}

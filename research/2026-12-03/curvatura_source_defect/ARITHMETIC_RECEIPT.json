@@ -1,0 +1,50 @@
+{
+  "counts": {
+    "dissociation_checks": 29520,
+    "shared_correction_intervals": 448,
+    "smoothing_models": 300,
+    "tail_intervals": 112
+  },
+  "missing_degree_mutant": {
+    "L2_squared": "15",
+    "mutant_rejected": true,
+    "unpaid_E": "3"
+  },
+  "padding_ratios": [
+    {
+      "B": 64,
+      "improvement_factor_display_only": 6.64585487166662,
+      "improvement_factor_exact": "667774737006316174581127572625/100479885567957709300648289408",
+      "uncorrected_spread_over_old_padding": "100479885567957709300648289408/667774737006316174581127572625"
+    },
+    {
+      "B": 256,
+      "improvement_factor_display_only": 20.25252078691164,
+      "improvement_factor_exact": "17844526505787167442870427073035713791315/881101503044467529955613921913898579328",
+      "uncorrected_spread_over_old_padding": "881101503044467529955613921913898579328/17844526505787167442870427073035713791315"
+    },
+    {
+      "B": 1024,
+      "improvement_factor_display_only": 75.08220071523651,
+      "improvement_factor_exact": "67749906663347587505127011387406972909210654825/902343112188492648847480585080801103518873728",
+      "uncorrected_spread_over_old_padding": "902343112188492648847480585080801103518873728/67749906663347587505127011387406972909210654825"
+    },
+    {
+      "B": 4096,
+      "improvement_factor_display_only": 294.50386022122274,
+      "improvement_factor_exact": "713521362063083985554287965728807093628662567678025825/2422791203915315472831489618538603014769793066538112",
+      "uncorrected_spread_over_old_padding": "2422791203915315472831489618538603014769793066538112/713521362063083985554287965728807093628662567678025825"
+    },
+    {
+      "B": 16384,
+      "improvement_factor_display_only": 1172.21641488081,
+      "improvement_factor_exact": "17300630226644724512958046157284925401558588999354202795047354845/14758904590500757058299400481309006879170695069464767845515904",
+      "uncorrected_spread_over_old_padding": "14758904590500757058299400481309006879170695069464767845515904/17300630226644724512958046157284925401558588999354202795047354845"
+    }
+  ],
+  "pi_digit_input": false,
+  "probe_sha256": "163f5da07960ca3a9ae50c853422149d2e75fe906e0330b08cd38e6fed01170d",
+  "scope": "finite implementation calibration; no normality/R0/source collision asymptotic claim",
+  "source": "original signed four-pole BBP forcing",
+  "status": "PASS"
+}
