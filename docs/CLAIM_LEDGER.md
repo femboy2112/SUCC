@@ -1,5 +1,18 @@
 # Research claim ledger
 
+## Curvatura III research continuation, 2026-12-03
+
+The [quantitative observer and source-defect dossier](../research/2026-12-03/curvatura_source_defect/README.md)
+extends the Curvatura II research stack with a sharp continuous-report
+capacity law, finite-transcript bounds, explicit return-to-observer and
+return-to-Weyl estimates, and two implementations of an exact finite BBP
+source check. Its [local ledger](../research/2026-12-03/curvatura_source_defect/CLAIM_LEDGER.md)
+separates paper proofs, inherited results, external adaptive measurement
+theorems, and finite computations. The elementary two-symbol support bound
+dominates the transfer demo on the tested shell; no asymptotic estimate or
+formal-kernel authority is promoted. R0, pi normality and RH remain OPEN.
+This is an additive research navigation entry, not a Main XXVII integration.
+
 Main XXVI: [claim supplement](CLAIM_SUPPLEMENT_MAIN_XXVI.md), [atlas](MAIN_XXVI_CONSTRUCTIVE_INTERFERENCE_ATLAS.md), and [54-PR disposition map](MAIN_XXVI_PR_DISPOSITIONS.md). Gauge correction, quantitative interfaces and original-source asymptotic debt are explicit. R0, pi normality and RH remain OPEN.
 
 

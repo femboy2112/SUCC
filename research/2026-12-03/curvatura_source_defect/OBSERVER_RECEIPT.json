@@ -1,0 +1,23 @@
+{
+  "arithmetic": "exact integers/Fraction",
+  "assertions": 2364,
+  "counts": {
+    "eigenvalue_only_mutant_rejected": 18,
+    "interval_quantizer_cover": 32,
+    "interval_quantizer_radius": 528,
+    "nilpotent_dynamics": 19,
+    "one_row_antipode_alias": 125,
+    "one_row_target_margin": 125,
+    "operator_error_bound": 1,
+    "selected_point_firewall": 1,
+    "singular_error_lower_attained": 1,
+    "spectral_alias_control": 19,
+    "strict_mutation_rejected": 1,
+    "top_coordinate_attainment": 4,
+    "two_row_antipode_alias": 729,
+    "two_row_target_margin": 729,
+    "volume_lower_bound_attainment": 32
+  },
+  "scope": "finite linear/quantizer calibration only; no Borsuk-Ulam, adaptive or arithmetic-normality computational proof",
+  "status": "PASS"
+}

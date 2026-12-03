@@ -1,5 +1,16 @@
 # π base-16 normality — Main XXVI frontier
 
+**Research continuation, 2026-12-03:**
+[Curvatura III](../research/2026-12-03/curvatura_source_defect/README.md)
+adds quantitative return-to-observer/Weyl transport with explicit branch,
+tail, chronology and information costs. Two source implementations certify
+one finite collision count; the tested two-state predictor consequence is
+dominated by a simpler digit-support bound. These verify the instruments,
+not the all-large-shell arithmetic premise. The
+[next selected occupation target](../research/2026-12-03/curvatura_source_defect/NEXT_ARITHMETIC.md)
+is genuinely weaker than normality and sufficient for R0, but remains OPEN.
+The canonical Main XXVI conclusions and source contract below are unchanged.
+
 Maintained 2026-11-16. **Source-selected signed cancellation, original-zero
 hexadecimal parity balance and parity words, π base-16 normality, completed Weil
 positivity, and RH remain OPEN.** Main XXIV consolidates the source, identity and
