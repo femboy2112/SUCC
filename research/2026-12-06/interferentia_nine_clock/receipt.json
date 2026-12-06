@@ -1,0 +1,280 @@
+{
+  "blocks": {
+    "exact_level_checks": 11,
+    "whole_block_decimal_reversals_through_level_7": [
+      9
+    ],
+    "lower_doubling_matches": [
+      9
+    ],
+    "prime_order_checks": 15,
+    "matching_bases_through_200": [
+      10
+    ],
+    "directly_verified_composite_level": 81
+  },
+  "radix": {
+    "hostile_controls": [
+      "reversal even up to shift/complement",
+      "symmetric rotation",
+      "reciprocal signed extension",
+      "erased level sign"
+    ],
+    "nine_clock_numerators": 234,
+    "signed_words_checked": 14,
+    "ternary_widths": [
+      3,
+      9,
+      27,
+      81,
+      243,
+      729,
+      2187
+    ]
+  },
+  "boundary": {
+    "boundary": {
+      "odd_denominators": 726,
+      "prime_rotations": 480,
+      "finite_state_readouts": 40,
+      "half_dyadic_Q_cases": 5
+    },
+    "selected": {
+      "first_window": [
+        10,
+        18
+      ],
+      "synchronized_pairs": 9,
+      "broken_clock": 19,
+      "drift_mod_37": 18,
+      "depth_two_window": [
+        667,
+        684
+      ]
+    },
+    "density": {
+      "table_rows": 72,
+      "hits": [
+        1,
+        2,
+        3
+      ],
+      "possible_depth_drops": [
+        30,
+        31,
+        32
+      ],
+      "literal_envelope_checks": 657,
+      "literal_exclusions": 602
+    }
+  },
+  "tomography": {
+    "difference_multiplicities": {
+      "19": {
+        "4": 18
+      },
+      "37": {
+        "2": 36
+      },
+      "73": {
+        "1": 72
+      },
+      "109": {
+        "0": 54,
+        "1": 36,
+        "2": 18
+      }
+    },
+    "unshifted_19_37_rank": 53,
+    "seed_shift_mod_3_fails_all_bins": 36,
+    "mod_9_separates_all_bins": 36,
+    "windows_checked": 4,
+    "complex_correlations_checked": 288,
+    "largest_observed_absolute_error": "4.17619e-53"
+  },
+  "quotient": {
+    "exact_form_identities": 13,
+    "nonzero_source_residuals": [
+      "-1920/245791",
+      "124/245791",
+      "-4"
+    ]
+  },
+  "logclock": {
+    "literal_state_residue_matches": 3200,
+    "kernel_lift_residue_classes": 144,
+    "mantissa_boundary_pairs": 1188,
+    "fiber_support_sizes": [
+      17,
+      31
+    ],
+    "positive_joint_output_cells": 527,
+    "value_4_mantissas": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "depth_loss_mantissas": [
+      [
+        25,
+        26,
+        27
+      ],
+      [
+        30,
+        31,
+        32
+      ]
+    ],
+    "observed_depth_losses_through_1600": {
+      "37": 14,
+      "73": 29
+    },
+    "first_lower_layer_anchor_at_each_prime_within_cutoff": [
+      119,
+      null
+    ],
+    "logarithmic_joint_anchor": 0.12404792296167633,
+    "both_scales_lose_depth": 0.0006972005531784561,
+    "logarithmic_allowed_upper_bound": 0.14341447584867945,
+    "synchronized_interval_fraction_at_exponents_221_186": 0.7468307399511793
+  },
+  "units": {
+    "37": {
+      "depths": {
+        "1": {
+          "cells": 36,
+          "hit_cells": 3,
+          "unresolved_cells": 3,
+          "probability_bracket": [
+            "0.383917440",
+            "0.415302448"
+          ]
+        },
+        "2": {
+          "cells": 1332,
+          "hit_cells": 111,
+          "unresolved_cells": 4,
+          "probability_bracket": [
+            "0.383917440",
+            "0.385089834"
+          ]
+        }
+      },
+      "minimum_first_refinement_escapes": 33,
+      "literal_depth_two_checks": 14
+    },
+    "73": {
+      "depths": {
+        "1": {
+          "cells": 72,
+          "hit_cells": 3,
+          "unresolved_cells": 3,
+          "probability_bracket": [
+            "0.323110934",
+            "0.345325381"
+          ]
+        },
+        "2": {
+          "cells": 5256,
+          "hit_cells": 221,
+          "unresolved_cells": 0,
+          "probability_bracket": [
+            "0.323320458",
+            "0.323320459"
+          ]
+        }
+      },
+      "minimum_first_refinement_escapes": 73,
+      "literal_depth_two_checks": 14
+    },
+    "joint_brackets": {
+      "1": [
+        "0.124047922",
+        "0.143414476"
+      ],
+      "2": [
+        "0.124128362",
+        "0.124507422"
+      ]
+    }
+  },
+  "resolution": {
+    "73": {
+      "first_resolved_depth": 2,
+      "hit_cylinders": 5,
+      "evaluated_cylinders": 291,
+      "witness": {
+        "n": 274,
+        "max_address_valuation": 1,
+        "state_valuation": 0,
+        "state_unit": 47
+      },
+      "last_unresolved": [
+        30,
+        31,
+        32
+      ],
+      "sha256_cells_and_unresolved": "b5c31002fe2dad54d24a1790eba86ff162789fb5ec180aef30b587632bf23194",
+      "mass_float": 0.3233204585378314
+    },
+    "37": {
+      "first_resolved_depth": 61,
+      "hit_cylinders": 1198,
+      "evaluated_cylinders": 44436,
+      "witness": {
+        "n": 39773391725336216900103547370912835746355707914947865035127729729197059946165209634161512494441,
+        "max_address_valuation": 60,
+        "state_valuation": 0,
+        "state_unit": 25
+      },
+      "last_unresolved": [
+        8599652264937560410833199431548721242455288197826565413000590211718283231603288569548435133933,
+        8599652264937560410833199431548721242455288197826565413000590211718283231603288569548435133949
+      ],
+      "sha256_cells_and_unresolved": "4a4b800b83b0f9125aa5ae7b7776e4cbb06213be7e21a67b33da34f444b232a1",
+      "mass_float": 0.3839733247781295
+    },
+    "arithmetic_passes": 2
+  },
+  "masses": {
+    "37": [
+      "0.383973324778129537",
+      "0.383973324778129538"
+    ],
+    "73": [
+      "0.323320458537831406",
+      "0.323320458537831407"
+    ],
+    "joint": [
+      "0.124146431433560503",
+      "0.124146431433560504"
+    ]
+  },
+  "integration": {
+    "parents": [
+      "0cbef134a9c95332b3a13e8758e935ae1bcd6793",
+      "809785dd3c1e233861363f582f05b6529670bf47"
+    ],
+    "parent_source_receipts_replayed": {
+      "711": 4,
+      "712": 3
+    },
+    "root_provenance": "passed",
+    "root_observer_foundations": "passed",
+    "root_ordinal_report": "passed",
+    "root_unittest_modules": {
+      "test_edge_seed_tomography": 21,
+      "test_selected_lag_tomography": 28,
+      "test_seed_superposition": 28
+    },
+    "full_hosted_suite": "see PR checks"
+  }
+}
