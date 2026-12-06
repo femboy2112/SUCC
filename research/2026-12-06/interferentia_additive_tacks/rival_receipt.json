@@ -1,0 +1,73 @@
+{
+  "prefixHex": "3243f6a8885a308d313198a2e03707344a",
+  "endpointTerms": 120,
+  "matchedClocks": 24,
+  "finalClock": 64,
+  "precision": 3,
+  "originalChartEnvelopeChecks": 256,
+  "targetIntervalChecks": 80,
+  "exactTackComparisons": 512,
+  "mod8Comparisons": 128,
+  "pairIsometryComparisons": 4160,
+  "injectionBoundChecks": 78,
+  "rows": [
+    {
+      "kind": "normal",
+      "firstChangedClock": 25,
+      "lastClock": 64,
+      "maxPostTransitionInjectionBits": 19,
+      "tailLatticeBits": 137,
+      "cofactorEnvelopeBits": [
+        {
+          "n": 24,
+          "bits": 48
+        },
+        {
+          "n": 32,
+          "bits": 67
+        },
+        {
+          "n": 48,
+          "bits": 103
+        },
+        {
+          "n": 64,
+          "bits": 137
+        }
+      ],
+      "lastCoefficient": [
+        "-425868873696285355978040120585319909304631538215797652623241949188954604544",
+        "110027467159390003025279917226039729050575"
+      ]
+    },
+    {
+      "kind": "sparse_nonnormal",
+      "firstChangedClock": 25,
+      "lastClock": 64,
+      "maxPostTransitionInjectionBits": 18,
+      "tailLatticeBits": 137,
+      "cofactorEnvelopeBits": [
+        {
+          "n": 24,
+          "bits": 48
+        },
+        {
+          "n": 32,
+          "bits": 67
+        },
+        {
+          "n": 48,
+          "bits": 103
+        },
+        {
+          "n": 64,
+          "bits": 137
+        }
+      ],
+      "lastCoefficient": [
+        "-13517520357027092867436516341779125131038330557341546191648860183513883648",
+        "3334165671496666758341815673516355425775"
+      ]
+    }
+  ]
+}
