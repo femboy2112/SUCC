@@ -4,12 +4,13 @@ For the zero-seeded, radix-16 BBP recurrence, the rational state at cutoff $n$ i
 
 ## What comes from the companion branch
 
-This packet joins the prime-direction study at `dff9dcbb` (PR #715) to the additive-tacks and multiplace proofs at `ab667c26`. The latter already constructs a decimal successor address by pairing $U_n$ with the integer clock $J_n=(16^n-1)/15$. It also recovers real phases from the known winding and denominator, and gives the carry for sums of prime-primary components. Its protected-prime rivals preserve specified observations at 3, 5, 37 and 73 while changing the forcing. Its equidistribution theorem averages over digit combinations of actual returns. Real equidistribution along the one literal orbit remains open. We replayed all four companion receipts. [Additive tacks](../interferentia_additive_tacks/ADDITIVE_TACKS.md) · [Multiplace](../interferentia_additive_tacks/MULTIPLACE.md) · [Protected rivals](../interferentia_additive_tacks/PROTECTED_RIVALS.md)
+This packet joins the prime-direction study at `dff9dcbb` (PR #715) to the additive-tacks and multiplace proofs through `fd1a0309` (its proof files first landed at `ab667c26`). The latter already constructs a decimal successor address by pairing $U_n$ with the integer clock $J_n=(16^n-1)/15$. It also recovers real phases from the known winding and denominator, and gives the carry for sums of prime-primary components. Its protected-prime rivals preserve specified observations at 3, 5, 37 and 73 while changing the forcing. Its equidistribution theorem averages over digit combinations of actual returns. Real equidistribution along the one literal orbit remains open. We replayed all four companion receipts. [Additive tacks](../interferentia_additive_tacks/ADDITIVE_TACKS.md) · [Multiplace](../interferentia_additive_tacks/MULTIPLACE.md) · [Protected rivals](../interferentia_additive_tacks/PROTECTED_RIVALS.md)
 
 ## Results on the original forcing
 
 | Status and question | Result and required observation |
 | --- | --- |
+| Proved. Can two measurements entirely at 2 suffice? | Two consecutive binary denominator depths of the actual normalized partial sums identify the clock by a maximum. Single-state observations can even agree at both exact prime depths and any fixed numbers of binary and quinary unit digits, yet have different real fractions, at positive density. [Adjacent collisions](ADJACENT_COLLISIONS.md) An explicit replay then constructs two finite modular registers, assembles a decimal numerator, and recovers the real fraction. [Binary-only input and decimal counterpart](BINARY_PREFIX.md) |
 | Proved. Where is the decimal point? | The exact minimal shift making $10^kU_n$ integral at 2 and 5 is $k=\lfloor\log_5(8n)\rfloor$ for every $n\ge1$. It bounds the physical time to a known finite interval. Sufficient binary digits of the original state within that interval recover the exact clock, then the real fraction by source replay. [Proof and sharp precision](CLOCK.md) |
 | Proved. Can the four taps themselves provide the other clock? | With $S(n)=16^{1-n}U_n$ and $S(0)=0$, the rational dilation difference $D(n)=(5S(5n)-S(n))/25$ induces an analytic isometric permutation at 5. Its divided differences are $-1$ modulo 5. [Derivation from the tap covariance](FIVE_CLOCK.md) |
 | Proved. How do decimal digits move? | Combine the binary reading of $U_n$ with the quinary reading of $D(n)$. A time increment of $10^h$ decrements digit $h$ of this paired word, leaving all lower digits fixed. Every word appears once in every complete block at that depth. A past-only variant uses a retained checkpoint and the current clock modulo 5. [Clock and implementation](CLOCK.md) |
@@ -21,9 +22,11 @@ The [raw shifted state](FIVE_CLOCK.md) and the [paired clock](CLOCK.md) have dif
 
 ## Reproduce the observations
 
-From this directory run the following five programs using Python 3.10 or later, with assertions enabled. Each writes a JSON result. The combined [receipt](receipt.json) records the exact outputs. No third-party packages are required.
+From this directory run the following seven programs using Python 3.10 or later, with assertions enabled. Each writes a JSON result. The combined [receipt](receipt.json) records the exact outputs. No third-party packages are required.
 
 ~~~sh
+python binary_prefix_probe.py
+python adjacent_collision_probe.py
 python five_clock_probe.py
 python clock_probe.py
 python two_readings_probe.py
@@ -31,4 +34,4 @@ python signed_cut_probe.py
 python principal_probe.py
 ~~~
 
-The finite observations include four complete decimal levels through 10,000, 109,784 five-adic slope comparisons, 1,242 clock reconstructions, four held-out modular increments at 81–581-bit clocks, 96 exact two-reading recoveries, and rational rivals with prescribed real phases. Wrong weights, changed octave ages, omitted coordinates, misaligned cuts and one-digit-short observations have explicit controls. The all-clock assertions depend on the accompanying proofs. The orbit's real Weyl cancellation, normality of $\pi$, and a critical-line identification remain open here.
+The finite observations include 160 end-to-end binary-scale to decimal to real replays, four complete decimal levels through 10,000, 109,784 five-adic slope comparisons, 1,242 clock reconstructions, four held-out modular increments at 81–581-bit clocks, 96 exact two-reading recoveries, and rational rivals with prescribed real phases. Wrong weights, changed octave ages, omitted coordinates, misaligned cuts and one-digit-short observations have explicit controls. The all-clock assertions depend on the accompanying proofs. The orbit's real Weyl cancellation, normality of $\pi$, and a critical-line identification remain open here.

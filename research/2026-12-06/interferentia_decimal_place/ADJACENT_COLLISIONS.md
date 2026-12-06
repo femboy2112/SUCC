@@ -1,0 +1,17 @@
+# Single-state significands versus consecutive decimal points
+
+Fix integers $A,B\ge1$. Use the original $S(n)=16^{1-n}U_n$ at positive cutoffs. For $p=2,5$ put $e_p(n)=-v_p(S(n))$ and $s_p(n)=p^{e_p(n)}S(n)$, the corresponding local unit. Consider the single-state measurement
+$$
+L(n)=\big(e_2(n),e_5(n),s_2(n)\bmod 2^A,s_5(n)\bmod 5^B\big).
+$$
+The two depths have **unbounded exact precision**. The significands have the stipulated, arbitrary fixed finite precision.
+
+**Theorem.** The upper cutoffs $m\ge2$ satisfying $L(m)=L(m-1)$ have natural density $2^{-A-4}$. The subfamily for which the native real fractional parts $\{U_m\}$ and $\{U_{m-1}\}$ differ has the same density. Thus this single-state measurement cannot decode even the native real phase exactly at all late clocks. The claim concerns exact discrimination and gives no lower bound on the size of each real discrepancy.
+
+**Dyadic step.** By the authenticated [dyadic clock isometry](../../2026-11-15/bbp_circle_2adic_defect/THEOREMS.md), $F(n)=U_n$ on nonnegative integers, $F(0)=0$, and $F$ is an onto isometry of $\mathbb Z_2$. From $e_2(n)=4(n-1)-v_2(n)$, equality of adjacent depths is equivalent to $m=16u$ with $u$ odd. In that case the dyadic unit of $S(m)$ is $F(16u)/16$, and that of $S(m-1)$ is $F(16u-1)$. On $\mathbb Z_2$ define $G(u)=F(16u)/16$ and $H(u)=F(16u-1)$. The first map is an onto isometry since $F$ maps the ball $16\mathbb Z_2$ onto itself. The second has Lipschitz constant $1/16$ and takes odd values. Consequently $J=G-H$ is an isometry: in $J(u)-J(v)$ the first difference has strictly larger absolute value than the second when $u\ne v$. It is onto because each induced finite isometry permutes its residue ring and the finite inverses are compatible. The unique zero $u_*$ is odd by reduction modulo two. Equality of the two dyadic unit words holds exactly when $u=u_*\bmod 2^A$. Together with depth equality this gives one residue class for $m$ modulo $16\cdot2^A$.
+
+**Quinary step.** Write $k=e_5(m)=\lfloor\log_5(8m)\rfloor$ by [the five-adic theorem](FIVE_CLOCK.md), and set $C=\max(2,B)$. Discard the finitely many $k<C$, all scale transitions, and clocks whose new octave contains an active denominator address divisible by $5^{k-C+1}$. On each scale there are $O_C(1)$ discarded clocks, since the interval of size at most $5^{k+1}+8$ contains only $O_C(1)$ such multiples. The total through $X$ is $O_C(\log X)$. At every remaining cutoff $e_5(m-1)=e_5(m)=k$, while $v_5(r(m))\ge C-k$. Since $S(m)-S(m-1)=16^{1-m}r(m)$, the normalized quinary words agree modulo $5^B$. Removing the exceptional set does not change the dyadic class density. The dyadic obstruction also bounds the total density from above.
+
+Finally $U_m-U_{m-1}=15U_{m-1}+r(m)$. Its summands have respective valuations $1-k$ and at least $2-k$. Their sum has valuation exactly $1-k<0$ for all the retained $k\ge2$. The real difference is therefore nonintegral. Two consecutive point positions recover the cutoff by the [binary scale formula](BINARY_PREFIX.md).
+
+The [probe](adjacent_collision_probe.py) isolates the dyadic class for each precision 1 through 8, rejects nearby rival classes, and checks both prime depths, both significands, and the difference of real fractional parts against the literal rational recurrence. For example cutoffs 655 and 656 agree at depths $(2616,5)$ with unit words $(19\bmod32,74\bmod125)$. At cutoffs 5775 and 5776 the equality persists through nine binary and four quinary digits.

@@ -1,4 +1,95 @@
 {
+  "binary_prefix": {
+    "literal_binary_to_decimal_to_real_replays": 160,
+    "distinct_phase_single_scale_collisions": [
+      16,
+      48,
+      80,
+      112,
+      144
+    ],
+    "invalid_pairs_rejected": 3,
+    "decimal_scale_decodes": 160,
+    "minimum_observed_pair_separation": 5,
+    "clock_43": {
+      "depths": [
+        163,
+        168
+      ],
+      "decimal_places": 198,
+      "fractional_digits": 62184554797087509191
+    }
+  },
+  "adjacent_collision": {
+    "dyadic_class_checks": 255,
+    "literal_collisions": [
+      {
+        "upper_clock": 48,
+        "two_digits": 1,
+        "five_digits": 1,
+        "depths": [
+          184,
+          3
+        ],
+        "significand_words": [
+          1,
+          4
+        ]
+      },
+      {
+        "upper_clock": 144,
+        "two_digits": 3,
+        "five_digits": 2,
+        "depths": [
+          568,
+          4
+        ],
+        "significand_words": [
+          3,
+          4
+        ]
+      },
+      {
+        "upper_clock": 656,
+        "two_digits": 5,
+        "five_digits": 3,
+        "depths": [
+          2616,
+          5
+        ],
+        "significand_words": [
+          19,
+          74
+        ]
+      },
+      {
+        "upper_clock": 1680,
+        "two_digits": 7,
+        "five_digits": 4,
+        "depths": [
+          6712,
+          5
+        ],
+        "significand_words": [
+          115,
+          51
+        ]
+      },
+      {
+        "upper_clock": 5776,
+        "two_digits": 9,
+        "five_digits": 4,
+        "depths": [
+          23096,
+          6
+        ],
+        "significand_words": [
+          115,
+          219
+        ]
+      }
+    ]
+  },
   "five_clock": {
     "cleared_physical_prefixes": 50000,
     "independent_literal_states": 160,
