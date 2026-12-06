@@ -19,7 +19,7 @@ In contrast,
 The smooth amplitude at w=2 is d(L)/2=1/4, because g(L)=2 in #712. Write the amplitude as 1/4+O(2-w); integrate the constant exactly and the remainder against (2+w)^m. The constant contributes (4^(m+1)-3^(m+1))/(4(m+1)), the remainder O(4^m/m^2) by direct beta integral. Hence
     S_n=(1+O(1/n))4^(8n)/(8n+1),
     S_n/Delta_n=(2+O(1/n))4^(8n).                       (TA-8)
-The ratio is exponentially large. This is the sharp asymptotic for the stipulated independent relative sample error model, not a computational lower bound for all algorithms. The positive real integral for Delta_n avoids that alternating cancellation. The dyadic polynomial method TA-07 avoids numerical spectral samples entirely.
+The ratio is exponentially large. This is the sharp asymptotic for the stipulated independent relative sample error model, not a computational lower bound for all algorithms. The positive real integral for Delta_n avoids that alternating cancellation. The dyadic polynomial method TA-04 avoids numerical spectral samples entirely.
 
 For the simple integer quantization TA-2, sufficient independent relative spectral precision is epsilon S_n<1/(2 Lunion_n). By #709 the union envelope has log Lunion_n=(8+o(1))n. Consequently this particular uniform-error rounding certificate requires about (16+8/log2+o(1))n bits of componentwise relative precision (with strict slack); this number combines the binomial error and the denominator envelope. It is not a lower bound on the information content of pi nor a speed claim. In particular, the positive-real sign of F'/F alone is far weaker than full exact sample information, and numerical zero product truncation cannot be asserted to recover anchors without rigorous error control.
 
