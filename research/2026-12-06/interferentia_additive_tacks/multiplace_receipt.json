@@ -1,0 +1,157 @@
+{
+  "principalChecks": 2612,
+  "radixChecks": 780,
+  "decimalChecks": 195,
+  "terminationChecks": 128,
+  "omitted5RejectedAtClocks": 64,
+  "actualB3Clocks": 9,
+  "completeBlocks": 81,
+  "clockChecks": 16926,
+  "clock9": [
+    0,
+    1,
+    8,
+    3,
+    4,
+    2,
+    6,
+    7,
+    5
+  ],
+  "seed9": [
+    1,
+    7,
+    4,
+    1,
+    7,
+    4,
+    1,
+    7,
+    4
+  ],
+  "groups": [
+    {
+      "generators": [
+        16
+      ],
+      "size": 9
+    },
+    {
+      "generators": [
+        16,
+        9
+      ],
+      "size": 162
+    },
+    {
+      "generators": [
+        16,
+        10
+      ],
+      "size": 216
+    },
+    {
+      "generators": [
+        16,
+        9,
+        10
+      ],
+      "size": 648
+    },
+    {
+      "generators": [
+        2,
+        9,
+        10
+      ],
+      "size": 2592
+    }
+  ],
+  "orders": [
+    {
+      "modulus": "37",
+      "orders": [
+        36,
+        18,
+        36,
+        9,
+        3,
+        9
+      ]
+    },
+    {
+      "modulus": "73",
+      "orders": [
+        9,
+        12,
+        72,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "modulus": "2701",
+      "orders": [
+        36,
+        36,
+        72,
+        18,
+        24,
+        9
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "n": 0,
+      "phase": "0/1",
+      "integerWinding": "0",
+      "e5": 0,
+      "primaryCount": 0,
+      "cofactorBits": 1,
+      "decimalClearedMod100": "0"
+    },
+    {
+      "n": 1,
+      "phase": "2/15",
+      "integerWinding": "3",
+      "e5": 1,
+      "primaryCount": 2,
+      "cofactorBits": 4,
+      "decimalClearedMod100": "49"
+    },
+    {
+      "n": 5,
+      "phase": "32442016954/78058255275",
+      "integerWinding": "205887",
+      "e5": 2,
+      "primaryCount": 9,
+      "cofactorBits": 37,
+      "decimalClearedMod100": "89"
+    },
+    {
+      "n": 10,
+      "phase": "209616749220518838502/595232293160786606325",
+      "e5": 2,
+      "primaryCount": 14,
+      "cofactorBits": 70,
+      "decimalClearedMod100": "34"
+    },
+    {
+      "n": 18,
+      "phase": "301640565244459163443690161360848427754171709/1557342479559497824892783071445027400848642625",
+      "e5": 3,
+      "primaryCount": 26,
+      "cofactorBits": 151,
+      "decimalClearedMod100": "74"
+    },
+    {
+      "n": 64,
+      "e5": 3,
+      "primaryCount": 74,
+      "cofactorBits": 542,
+      "decimalClearedMod100": "76"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# AT-01–04 — additive successors, compatible rational tacks and the closure obstruction
+
+Parent #714 at 6dd1c6b7fe67002daced03063f1a25cfcd29d31a. Authorial direction: repeated application of a generator constructs the natural-number orbit; retain multiple compatible tacks and determine whether the selected BBP winding must distribute uniformly. Inherit original P,Q, zero seed, #709 common envelopes and anchors, #712 fixed-q hybrid charts, #704 HARMONICA transport. #417 already develops the universal N/Z and Pascal carrier; #646 already proves the original 2-adic isometry and exact all-block permutations. Do not claim these prior results as new.
+
+## AT-01. Exact intersection of chronological tacks
+
+For each n let the common odd envelope G_n be the gcd of the genuine chart denominator envelopes, and alpha_n in [0,1/G_n) the compatible CRT anchor determined by the exact chart differences. For any fixed finite collection of the #712 hybrid charts, G_n divides G_(n+1). The selected state has
+    frac U_n^P = alpha_n+k_n/G_n.
+The original forcing induces the affine map on cofactor indices recorded in CC-05/RHF-08. Fix a first observed clock n0 and deliberately allow common restarted offsets z at that clock (these are not the literal zero-seeded history). At future clock n, the common perturbation is 16^(n-n0) z; chart differences are unchanged. Compatibility with the tack at n is exactly z in (1/G_n)Z/Z, because 16 is a unit in the odd lattice. All future tacks after the earliest retained one impose no further restriction: their intersection is (1/G_n0)Z/Z. In particular the full family has exactly G_n0 survivors, with one unique selected state if the original initial state and complete forcing before n0 are also imposed. This proves redundancy of this particular bank of future tacks, not redundancy of every possible observation.
+
+For a fixed return lag d, the translated return phase at clock n is
+    V_n + (16^d-1)16^(n-n0) j/G_n0 mod 1, 0<=j<G_n0.
+The uniform offset ensemble is exactly a translated cyclic grid of order R=G_n0/gcd(G_n0,16^d-1), each point appearing gcd(G_n0,16^d-1) times. Every nontrivial Fourier character with frequency not divisible by R vanishes on this grid. Each fixed n has the same count property, regardless of the selected phase. The selected j=0 is not an independent uniform offset. If G_n0 is exponential in n0, this grid is finer than the original HARMONICA mesh, even for a locked input.
+
+## AT-02. Sharp entropy accounting for adding cyclic generator orbits
+
+For a finite list of phases x_i, add every offset j/m mod1 with equal mass. Use m K equal bins and let W_i=floor(m K x_i), with x_i in [0,1). The translated label is W_i+j K mod m K. Its projection to Z/KZ equals floor(K frac(m x_i)). Therefore the full-bin histogram has exactly equal mass across each of the m labels above a fixed quotient label; its entropy is log m plus the entropy of the actual K-bin histogram of frac(m x_i). Equivalently its deficit relative to uniform on m K bins equals the latter deficit relative to uniform on K bins. This is an exact counting identity, including boundary points by half-open bins. It explains why adjoining a full generator cycle does not buy a statistical saving on the selected chronology. The operation can manufacture log m of entropy even when every x_i is identical. For general translated order-R grids, every equal bin has floor(R/q) or ceil(R/q) points at resolution q; elementary floor/ceiling counting suffices. The first probe verifies these counts without allocating the astronomical grid, as well as direct small offset enumerations and the mutation omitting the quotient multiplier m.
+
+## AT-03. A positive theorem: actual BBP additive closures are asymptotically Haar
+
+Let x=pi/16 and R_n=frac((16^d-1)16^n x) for fixed d>=1. For n>=1 and K>=1 form the uniform finite collection of all additive combinations sum_(j=0)^(K-1) a_j R_(n+j) mod1 with a_j in {0,...,15}. The base-16 expansion m=sum a_j 16^j bijects coefficient words with integers 0<=m<16^K. Hence the collection, with multiplicity, is precisely the additive orbit m R_n over this range.
+
+For the authentic raw returns V_n=frac(U_(n+d)^P-U_n^P), inherited SQ-08 gives a positive circular displacement bound O_d(n^-3). The sum of these errors over any coefficient word is <=15 sum_(j>=0) O_d((n+j)^-3)=O_d(n^-2), uniformly in K. This pays the transfer from completed to raw additive closure.
+
+For fixed nonzero integer h the average of exp(2 pi i h m R_n) is a geometric sum, bounded by min(1,1/(2*16^K*||h(16^d-1)16^n x||)). The published irrationality measure upper bound for pi is <8 (Zeilberger and Zudilin, 2020, DOI 10.2140/moscow.2020.9.407; the older sufficient bound is used, no claim of current record). This implies for all large n the distance in the denominator is >= c_(h,d) 16^(-7n). Indeed apply the rational approximation bound at denominator |h|(16^d-1)16^n, allowing reduction to a smaller denominator; bounded reduced denominators cause no problem since x is irrational. Consequently for K>=8n the completed closure average is O_(h,d)(16^-n), and the raw closure average is O_(h,d)(16^-n+n^-2). Weyl's criterion proves the additive-closure laws tend to Haar as n->infinity, uniformly in K>=8n.
+
+This is a genuine selected-source additive counting theorem. It does NOT show that the sparse coordinate list R_(n+j), j=0,...,K-1, itself approaches Haar. In the closure the physical selected list is only a small set of special coefficient words. The entropy or Fourier saving of all words cannot be transferred back without a bound on their selection.
+
+## AT-04. Hostile control for the additive closure shortcut
+
+Take y=sum_(j>=1)16^(-2^j). Its nonzero digits have density zero and its digit sequence is not eventually periodic; the real is irrational and its ordinary radix orbit converges empirically to delta_0. For each fixed window width w, only O_w(log X) of the first X starts can see a nonzero digit within w places, which proves the last assertion. Yet y has irrationality exponent <=3 by the following elementary argument. Write Q_j=16^(2^j); its reduced truncation denominator is Q_j and its tail is at most 2/Q_j^2. For any sufficiently large denominator q choose the first Q_j>4q. Then Q_j<=(4q)^2. The truncation cannot equal p/q because its reduced denominator exceeds q. Thus
+    |y-p/q| >= 1/(q Q_j)-2/Q_j^2 > 1/(2 q Q_j) >= 1/(32 q^3).
+The same additive closure proof applies to y (with even better geometric-sum error) while its single radix orbit is nonnormal. This exact countermodel rules out treating even effective long additive-closure equidistribution as a proof of radix normality.
+
+The remaining obligation is a source-selected estimate on the actual chronological return or Weyl law, not an estimate on its additive extension. All results here are scoped paper deductions with exact finite calibrations; the irrationality bound is a classical imported theorem, not reproved. No selected all-shell HARMONICA estimate or normality claim.

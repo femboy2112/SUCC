@@ -1,0 +1,31 @@
+{
+  "protectedPrimes": [
+    "3",
+    "5",
+    "37",
+    "73"
+  ],
+  "matchedClocks": 40,
+  "endpointTerms": 112,
+  "lastClock": 64,
+  "prefixHex": "3243f6a8885a308d313198a2e03707344a4093822299f31d0082ef",
+  "lattices": 128,
+  "local": 1024,
+  "iso": 4160,
+  "positivity": 128,
+  "intervals": 48,
+  "rows": [
+    {
+      "kind": "normal",
+      "nonzero": 23,
+      "commonBits": 137,
+      "strippedBits": 114
+    },
+    {
+      "kind": "sparse",
+      "nonzero": 23,
+      "commonBits": 137,
+      "strippedBits": 114
+    }
+  ]
+}
