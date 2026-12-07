@@ -1,0 +1,114 @@
+{
+  "sourceTerms": 600,
+  "commonDenominatorBits": 6937,
+  "replay": 460,
+  "comm": 345,
+  "marker": 115,
+  "temporal": 460,
+  "binChecks": 416,
+  "pairChecks": 186,
+  "ladder": 18,
+  "shiftChecks": 460,
+  "intervalChecks": 115,
+  "rows": [
+    {
+      "B": 67,
+      "N": 17,
+      "ell": 0,
+      "Q": "1",
+      "Jmax": 1,
+      "jsel": 1,
+      "coarseTVNumerator": 498,
+      "coarseTVDenominator": 544,
+      "applied": {
+        "16": [
+          17,
+          16,
+          0,
+          0
+        ],
+        "256": [
+          17,
+          0,
+          0,
+          0
+        ]
+      },
+      "pairs": {
+        "16": 16,
+        "256": 0
+      },
+      "firstSkipped": {
+        "n": 68,
+        "t": 1,
+        "q": 16
+      }
+    },
+    {
+      "B": 131,
+      "N": 33,
+      "ell": 0,
+      "Q": "1",
+      "Jmax": 2,
+      "jsel": 2,
+      "coarseTVNumerator": 968,
+      "coarseTVDenominator": 1056,
+      "applied": {
+        "16": [
+          33,
+          33,
+          0,
+          0
+        ],
+        "256": [
+          33,
+          33,
+          0,
+          0
+        ]
+      },
+      "pairs": {
+        "16": 33,
+        "256": 33
+      },
+      "firstSkipped": {
+        "n": 132,
+        "t": 2,
+        "q": 16
+      }
+    },
+    {
+      "B": 259,
+      "N": 65,
+      "ell": 4,
+      "Q": "65536",
+      "Jmax": 3,
+      "jsel": 3,
+      "coarseTVNumerator": 1762,
+      "coarseTVDenominator": 2080,
+      "applied": {
+        "16": [
+          65,
+          65,
+          0,
+          0
+        ],
+        "256": [
+          65,
+          39,
+          0,
+          0
+        ]
+      },
+      "pairs": {
+        "16": 65,
+        "256": 39
+      },
+      "firstSkipped": {
+        "n": 260,
+        "t": 1,
+        "q": 256
+      }
+    }
+  ]
+}
