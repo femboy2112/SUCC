@@ -91,3 +91,17 @@ Adding one to the integer prefix changes a carry digit and replaces the trailing
 This terminal version uses cutoff $N+L-1$ and permits retrospective reads. MC-03 instead acts sequentially from each individual cutoff. The two protocols use the same original forcing.
 
 [Executable rational certificates and hostile controls](marked_collision_probe.py). All-places successor and winding results give routes to the same $U_n$ through different inputs. The two source estimates in (1) concern real visits at two selected times. The earlier log-sampling and partial-prime laws have different observables. [Decimal return and cutoff work](../../2026-12-06/interferentia_decimal_place/README.md) · [Refined multi-place frontier](../../2026-12-06/interferentia_mantissa_cocycle/FRONTIER.md)
+
+## MC-06. Why the two views use nine digits and a shift of seven fifteenths
+
+Among constant translations on the circle that commute with a **single** radix-16 step, a shift $s$ satisfies $15s=0\bmod1$. Its order $t$ divides 15 and is odd. Let $G$ be any measurable gate. Requiring the same gate in the two views to cover every phase means that for every $x$, at least one of $x,x+s$ lies in $G$. On every $t$-cycle at most $\lfloor t/2\rfloor$ vertices may be outside: two consecutive omitted vertices leave that pair uncovered. Averaging around the cycles against Haar gives
+$$
+ \lambda(G)\ge \frac{t+1}{2t}\ge\frac8{15}.
+$$
+This applies also to noncontiguous gates. A gate composed of entire hexadecimal digit intervals therefore needs at least $\lceil16(8/15)\rceil=9$ digits. The gate of MC-04 attains nine, with its open interiors covering the circle. Its two views overlap on exactly $2(9/16)-1=1/8$ of the circle in Haar length. For example both accept $x=1/4$. This is pointwise **coverage with overlap**: only coverage is needed to rule out a component invisible in both views. Declaring the two gate events mutually exclusive would be an incorrect premise. The length $1/8$ is geometric and asserts no visit frequency for the selected π orbit.
+
+For a contiguous arc of width $9/16$ the two cyclic gaps between starts have lengths $s$ and $1-s$. Both must be at most $9/16$. Among $s=k/15$, only $k=7,8$ qualify, and both satisfy the strict inequality. Thus the two possible shifts at the minimal contiguous gate are opposite orientations. An exact half-turn gives $16s=0\bmod1$ while $s=1/2$, so it fails the stipulated single-step commutation test. The lower bound is for this pointwise covering protocol with a common gate in both views. A different protocol can establish adequacy by different evidence. [All finite digit gates checked on the exact boundary grid](marked_holdout.py)
+
+## Larger selected-path measurement
+
+The [extended receipt](marked_holdout_receipt.json) reads through cutoff 65,543 using directed integer rounding on each original BBP tap. Independent binary splitting of the two alternating arctangent series in Machin's identity certifies the identical pair of complete hexadecimal prefixes. Both algorithms use explicit remainder intervals. On the disjoint start windows 1–32,768 and 32,769–65,536, the exact **distinct-time ordered** marked six-digit collision counts summed over the two views are 48 and 50. For length seven they are 2 and 4, and for length eight both are zero. Counts compare two starts within the same view. Each view has $32768^2$ ordered pairs before the diagonal is removed. This records finite sensitivity at each resolution; it leaves the iterated limiting rate in MC-04 open.
