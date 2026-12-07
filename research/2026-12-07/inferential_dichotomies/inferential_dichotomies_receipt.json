@@ -1,0 +1,19 @@
+{
+  "binary_inference": {
+    "predicate_pairs": 256,
+    "observation_partitions": 15,
+    "exhaustive_minimum_loss_checks": 11520,
+    "evidence_refinement_checks": 34560
+  },
+  "causal_reversal": {
+    "relations": 512,
+    "forward_inverse_checks": 4096
+  },
+  "orientation": {
+    "signed_graphs": 729,
+    "compatible": 393,
+    "incompatible": 336,
+    "triangle_flip_control": true,
+    "nonconstant_overlap_control": true
+  }
+}

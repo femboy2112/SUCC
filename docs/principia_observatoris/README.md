@@ -29,6 +29,10 @@ experiment, determination by one lawful executable policy, and adequacy of
 the model to the intended source are separate obligations. None follows merely
 from a large number of agreeing observations.
 
+The [Law of Inferential Dichotomies](../LAW_OF_INFERENTIAL_DICHOTOMIES.md)
+applies this result to causal explanations. It gives separate tests for missing
+cases, overlapping explanations and opposite causes that can produce the same record.
+
 This statement is SUCC's existing target-descent theorem, not a new discovery.
 The present manuscript connects it to quantitative prediction error, minimal
 predictive refinement, sharp finite discrimination, operational geometry,
