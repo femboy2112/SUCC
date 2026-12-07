@@ -1,0 +1,43 @@
+{
+  "balanced": {
+    "length": 256,
+    "least_period": 256,
+    "numerators": [
+      0,
+      0
+    ],
+    "exact_excess": "0"
+  },
+  "locked": {
+    "length": 64,
+    "least_period": 1,
+    "numerators": [
+      3840,
+      4032
+    ],
+    "exact_excess": "3813/4096"
+  },
+  "genuine": [
+    {
+      "length": 40,
+      "least_period": 40,
+      "numerators": [
+        40,
+        6,
+        0
+      ],
+      "exact_excess": "1333/102400"
+    },
+    {
+      "length": 80,
+      "least_period": 80,
+      "numerators": [
+        62,
+        26,
+        4,
+        0
+      ],
+      "exact_excess": "589/102400"
+    }
+  ]
+}
