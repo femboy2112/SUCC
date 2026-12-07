@@ -10,9 +10,11 @@ Let xₙ be the fractional part of the zero-seeded four-lane BBP register just a
 
     A_B = (16/B²) Σ_{n,m} (1−16‖xₙ−xₘ‖)₊ − 1.
 
-It equals the origin-averaged square of 16 times the excess occupancy of a window of width 1/16. Hexadecimal normality of π is equivalent to A_(2^j)→0. The statistic measures every translation of a single window. A periodic hexadecimal stream cycling through 0123456789ABCDEF passes the fixed-origin digit histogram exactly and fails this test. Distinct couples of chronological readings enter the double sum through their actual separations. No independence assumption is needed.
+It equals the origin-averaged square of 16 times the excess occupancy of a window of width 1/16. Hexadecimal normality of π is equivalent to A_(2^j)→0. The statistic measures every translation of a single window. A periodic hexadecimal stream cycling through 0123456789ABCDEF passes the fixed-origin digit histogram exactly and fails this test. Distinct pairs of chronological readings enter the double sum through their actual separations. No independence assumption is needed.
 
 The finite implication is uniform over how an observer positions its reporting arc. If D_B is the largest absolute probability discrepancy on any arc of the completed shell, then D_B³≤9(A_B+9/B²). A companion estimate controls every contiguous subwindow of positive relative size. This makes explicit when a boundary could hide inside a larger sample. [Primitive projection and arithmetic pair sum](PRIMITIVE_COLLISIONS.md) · [All-arc control, doubling-shell equivalence and interval-certified data](ARC_DISCREPANCY.md)
+
+A finite observer can realize the origin integral to within 256/K using any K evenly spaced trials divisible by 16. At stage m an explicit rational periodic rival passes every origin on the 16^m grid. The next stage exposes it at a minimum of one in 16 origins, with an occupancy difference of at least one clock per period. A fixed stationary law that passes all stages is Haar. [Finite trials, explicit rivals and exact quantifiers](FINITE_TRIALS.md)
 
 ### Consequences of a hypothetical bias
 
