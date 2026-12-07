@@ -1,0 +1,172 @@
+{
+  "authentic": [
+    {
+      "B": 1009,
+      "starts": 252,
+      "guard": 8,
+      "real_bin_digits": 2,
+      "coarse_side_bins": 2,
+      "initial_low_digits": 1,
+      "stride_delays": [
+        0,
+        1,
+        13,
+        67
+      ],
+      "records": [
+        {
+          "prime": 5,
+          "cells": 199,
+          "repeated_clock_cells": 42,
+          "completion_checks": 900,
+          "changed_output": 520,
+          "successor_checks": 900,
+          "distinct_realized_first_digits": 520,
+          "forcing_replays": 80,
+          "stale_carrier_detected": 80
+        },
+        {
+          "prime": 37,
+          "cells": 195,
+          "repeated_clock_cells": 48,
+          "completion_checks": 964,
+          "changed_output": 544,
+          "successor_checks": 964,
+          "distinct_realized_first_digits": 544,
+          "forcing_replays": 80,
+          "stale_carrier_detected": 80
+        },
+        {
+          "prime": 73,
+          "cells": 191,
+          "repeated_clock_cells": 52,
+          "completion_checks": 1036,
+          "changed_output": 584,
+          "successor_checks": 1036,
+          "distinct_realized_first_digits": 584,
+          "forcing_replays": 80,
+          "stale_carrier_detected": 80
+        }
+      ]
+    },
+    {
+      "B": 2053,
+      "starts": 513,
+      "guard": 8,
+      "real_bin_digits": 2,
+      "coarse_side_bins": 2,
+      "initial_low_digits": 1,
+      "stride_delays": [
+        0,
+        1,
+        13,
+        67
+      ],
+      "records": [
+        {
+          "prime": 5,
+          "cells": 386,
+          "repeated_clock_cells": 112,
+          "completion_checks": 2100,
+          "changed_output": 1144,
+          "successor_checks": 2100,
+          "distinct_realized_first_digits": 1144,
+          "forcing_replays": 80,
+          "stale_carrier_detected": 80
+        },
+        {
+          "prime": 37,
+          "cells": 384,
+          "repeated_clock_cells": 108,
+          "completion_checks": 2164,
+          "changed_output": 1216,
+          "successor_checks": 2164,
+          "distinct_realized_first_digits": 1216,
+          "forcing_replays": 80,
+          "stale_carrier_detected": 80
+        },
+        {
+          "prime": 73,
+          "cells": 386,
+          "repeated_clock_cells": 110,
+          "completion_checks": 2108,
+          "changed_output": 1160,
+          "successor_checks": 2108,
+          "distinct_realized_first_digits": 1160,
+          "forcing_replays": 80,
+          "stale_carrier_detected": 80
+        }
+      ]
+    }
+  ],
+  "cycles": [
+    {
+      "denominator": 78125,
+      "steps": 140625,
+      "possible_digit_agreements": 9
+    },
+    {
+      "denominator": 1874161,
+      "steps": 455877,
+      "possible_digit_agreements": 14
+    },
+    {
+      "denominator": 389017,
+      "steps": 47961,
+      "possible_digit_agreements": 3
+    },
+    {
+      "denominator": 13505,
+      "steps": 9,
+      "possible_digit_agreements": 0
+    },
+    {
+      "denominator": 67525,
+      "steps": 45,
+      "possible_digit_agreements": 1
+    },
+    {
+      "denominator": 2498425,
+      "steps": 1665,
+      "possible_digit_agreements": 2
+    }
+  ],
+  "individual_hex": {
+    "squarefree_residue_counts": {
+      "0": 4108,
+      "1": 5148,
+      "2": 2934,
+      "3": 1116,
+      "4": 162,
+      "5": 36
+    },
+    "reduced_37_counts": {
+      "1": 36
+    },
+    "reduced_73_counts": {
+      "3": 18,
+      "1": 18,
+      "0": 36
+    }
+  },
+  "scoring": [
+    {
+      "control": "finite binary submixture on explicitly changed denominator",
+      "depth": 10,
+      "prime": 2053,
+      "exact_anytime_hit_mass": "54/2053",
+      "ville_limit": "5/6",
+      "locked_word_gain": "2207974811/2147483648",
+      "nonuniform_reference_transitions": 3574
+    },
+    {
+      "control": "finite binary submixture on explicitly changed denominator",
+      "depth": 10,
+      "prime": 65537,
+      "exact_anytime_hit_mass": "2049/65537",
+      "ville_limit": "5/6",
+      "locked_word_gain": "211452574557/139586437120",
+      "nonuniform_reference_transitions": 2046
+    }
+  ]
+}

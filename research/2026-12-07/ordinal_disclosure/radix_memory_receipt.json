@@ -1,0 +1,92 @@
+{
+  "source_inverse_checks": 496,
+  "dyadic_grid_cases": 4030,
+  "minimum_residues": [
+    1,
+    16,
+    115,
+    89,
+    124,
+    110,
+    91,
+    95,
+    168
+  ],
+  "paired_37_73_cardinalities": [
+    31,
+    256,
+    256,
+    256,
+    256,
+    256,
+    256,
+    256,
+    256
+  ],
+  "triple_gap_classes": 63,
+  "jet_checks": 28,
+  "pi_digits": 512,
+  "guard": 4,
+  "actual_omissions": [
+    {
+      "earlier_zero_based": 3,
+      "gap": 9,
+      "age": 117,
+      "digits": [
+        0,
+        15
+      ],
+      "matches": 1,
+      "residues": [
+        15,
+        15,
+        13
+      ]
+    },
+    {
+      "earlier_zero_based": 10,
+      "gap": 42,
+      "age": 263,
+      "digits": [
+        15,
+        10
+      ],
+      "matches": 1,
+      "residues": [
+        4,
+        71,
+        25
+      ]
+    },
+    {
+      "earlier_zero_based": 27,
+      "gap": 63,
+      "age": 187,
+      "digits": [
+        14,
+        0
+      ],
+      "matches": 15,
+      "residues": [
+        14,
+        14,
+        14
+      ]
+    },
+    {
+      "earlier_zero_based": 18,
+      "gap": 301,
+      "age": 28,
+      "digits": [
+        5,
+        1
+      ],
+      "matches": 1,
+      "residues": [
+        14,
+        60,
+        6
+      ]
+    }
+  ]
+}

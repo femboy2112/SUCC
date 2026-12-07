@@ -1,0 +1,40 @@
+[
+  {
+    "shell": 25000,
+    "delta": 12,
+    "cell_sizes": [
+      2083,
+      2083,
+      2084
+    ],
+    "primes": {
+      "5": {
+        "address": 78125,
+        "exact_index_period": 3125,
+        "exact_partition_checks": 54,
+        "max_terminal_list": 1
+      },
+      "13": {
+        "address": 28561,
+        "exact_index_period": 2197,
+        "exact_partition_checks": 36,
+        "max_terminal_list": 1
+      }
+    }
+  },
+  {
+    "shell": 1000,
+    "delta": 4,
+    "cell_sizes": [
+      250
+    ],
+    "primes": {
+      "5": {
+        "address": 3125,
+        "exact_index_period": 125,
+        "exact_partition_checks": 12,
+        "max_terminal_list": 2
+      }
+    }
+  }
+]

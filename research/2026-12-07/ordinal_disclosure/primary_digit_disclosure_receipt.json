@@ -1,0 +1,126 @@
+[
+  {
+    "shell": 2053,
+    "delay": 19,
+    "starts": 513,
+    "observation_cells": 202,
+    "hidden_clock_nats_display": 1.1079282,
+    "p": {
+      "5": {
+        "nontrivial_fibers": 123,
+        "exact_partition_checks": 861,
+        "unadjusted_rank_failures": 123,
+        "adaptive_correct_on_nontrivial": 0,
+        "adaptive_ambiguous_or_wrong": 434,
+        "cut_windows_checked": 71,
+        "cut_changed_actual_register": 0,
+        "already_identified": 79
+      },
+      "37": {
+        "nontrivial_fibers": 123,
+        "exact_partition_checks": 369,
+        "adaptive_correct_on_nontrivial": 405,
+        "adaptive_ambiguous_or_wrong": 29,
+        "cut_windows_checked": 71,
+        "cut_changed_actual_register": 29,
+        "already_identified": 79
+      },
+      "73": {
+        "nontrivial_fibers": 123,
+        "exact_partition_checks": 369,
+        "adaptive_correct_on_nontrivial": 421,
+        "adaptive_ambiguous_or_wrong": 13,
+        "cut_windows_checked": 71,
+        "cut_changed_actual_register": 13,
+        "already_identified": 79
+      }
+    },
+    "mixed_place_checks": {
+      "clean_actual_mixed_reads": 2394,
+      "exact_mixed_partitions": 861
+    }
+  },
+  {
+    "shell": 4099,
+    "delay": 47,
+    "starts": 1025,
+    "observation_cells": 373,
+    "hidden_clock_nats_display": 1.1893076,
+    "p": {
+      "5": {
+        "already_identified": 156,
+        "nontrivial_fibers": 217,
+        "exact_partition_checks": 1519,
+        "unadjusted_rank_failures": 217,
+        "adaptive_correct_on_nontrivial": 0,
+        "adaptive_ambiguous_or_wrong": 869,
+        "cut_windows_checked": 284,
+        "cut_changed_actual_register": 12
+      },
+      "37": {
+        "already_identified": 156,
+        "nontrivial_fibers": 217,
+        "exact_partition_checks": 751,
+        "adaptive_correct_on_nontrivial": 644,
+        "adaptive_ambiguous_or_wrong": 225,
+        "cut_windows_checked": 284,
+        "cut_changed_actual_register": 130,
+        "unadjusted_rank_failures": 54
+      },
+      "73": {
+        "already_identified": 156,
+        "nontrivial_fibers": 217,
+        "exact_partition_checks": 651,
+        "adaptive_correct_on_nontrivial": 847,
+        "adaptive_ambiguous_or_wrong": 22,
+        "cut_windows_checked": 284,
+        "cut_changed_actual_register": 22
+      }
+    },
+    "mixed_place_checks": {
+      "clean_actual_mixed_reads": 3787,
+      "exact_mixed_partitions": 1519
+    }
+  },
+  {
+    "shell": 8191,
+    "delay": 79,
+    "starts": 2048,
+    "observation_cells": 218,
+    "hidden_clock_nats_display": 2.5422742,
+    "p": {
+      "5": {
+        "nontrivial_fibers": 153,
+        "exact_partition_checks": 1197,
+        "unadjusted_rank_failures": 304,
+        "adaptive_correct_on_nontrivial": 97,
+        "adaptive_ambiguous_or_wrong": 1886,
+        "cut_windows_checked": 317,
+        "cut_changed_actual_register": 40,
+        "already_identified": 65
+      },
+      "37": {
+        "nontrivial_fibers": 153,
+        "exact_partition_checks": 612,
+        "adaptive_correct_on_nontrivial": 1983,
+        "adaptive_ambiguous_or_wrong": 0,
+        "cut_windows_checked": 317,
+        "cut_changed_actual_register": 0,
+        "already_identified": 65
+      },
+      "73": {
+        "nontrivial_fibers": 153,
+        "exact_partition_checks": 459,
+        "adaptive_correct_on_nontrivial": 1864,
+        "adaptive_ambiguous_or_wrong": 119,
+        "cut_windows_checked": 317,
+        "cut_changed_actual_register": 119,
+        "already_identified": 65
+      }
+    },
+    "mixed_place_checks": {
+      "clean_actual_mixed_reads": 11473,
+      "exact_mixed_partitions": 1071
+    }
+  }
+]
