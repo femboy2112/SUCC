@@ -1,0 +1,179 @@
+{
+  "lastClock": 256,
+  "envelope": 1024,
+  "birth": 517,
+  "character": 9772,
+  "mutation": 2558,
+  "unionChecks": 512,
+  "sourceChecks": 1024,
+  "normChecks": 24,
+  "bandChecks": 96,
+  "invarianceChecks": 144,
+  "traceChecks": 4,
+  "rows": [
+    {
+      "n": 1,
+      "Pbits": 4,
+      "Qbits": 5,
+      "commonBits": 2,
+      "unionBits": 7
+    },
+    {
+      "n": 2,
+      "Pbits": 12,
+      "Qbits": 11,
+      "commonBits": 7,
+      "unionBits": 16
+    },
+    {
+      "n": 4,
+      "Pbits": 27,
+      "Qbits": 31,
+      "commonBits": 16,
+      "unionBits": 43
+    },
+    {
+      "n": 16,
+      "Pbits": 131,
+      "Qbits": 130,
+      "commonBits": 84,
+      "unionBits": 177
+    },
+    {
+      "n": 64,
+      "Pbits": 542,
+      "Qbits": 547,
+      "commonBits": 355,
+      "unionBits": 734
+    },
+    {
+      "n": 256,
+      "Pbits": 2181,
+      "Qbits": 2222,
+      "commonBits": 1469,
+      "unionBits": 2934
+    }
+  ],
+  "normRows": [
+    {
+      "N": 2,
+      "L": 1,
+      "normSquared": "1/2"
+    },
+    {
+      "N": 2,
+      "L": 2,
+      "normSquared": "3/4"
+    },
+    {
+      "N": 2,
+      "L": 5,
+      "normSquared": "9/10"
+    },
+    {
+      "N": 2,
+      "L": 16,
+      "normSquared": "31/32"
+    },
+    {
+      "N": 2,
+      "L": 32,
+      "normSquared": "63/64"
+    },
+    {
+      "N": 2,
+      "L": 128,
+      "normSquared": "255/256"
+    },
+    {
+      "N": 5,
+      "L": 1,
+      "normSquared": "1/5"
+    },
+    {
+      "N": 5,
+      "L": 2,
+      "normSquared": "9/25"
+    },
+    {
+      "N": 5,
+      "L": 5,
+      "normSquared": "17/25"
+    },
+    {
+      "N": 5,
+      "L": 16,
+      "normSquared": "9/10"
+    },
+    {
+      "N": 5,
+      "L": 32,
+      "normSquared": "19/20"
+    },
+    {
+      "N": 5,
+      "L": 128,
+      "normSquared": "79/80"
+    },
+    {
+      "N": 16,
+      "L": 1,
+      "normSquared": "1/16"
+    },
+    {
+      "N": 16,
+      "L": 2,
+      "normSquared": "31/256"
+    },
+    {
+      "N": 16,
+      "L": 5,
+      "normSquared": "9/32"
+    },
+    {
+      "N": 16,
+      "L": 16,
+      "normSquared": "171/256"
+    },
+    {
+      "N": 16,
+      "L": 32,
+      "normSquared": "427/512"
+    },
+    {
+      "N": 16,
+      "L": 128,
+      "normSquared": "1963/2048"
+    },
+    {
+      "N": 31,
+      "L": 1,
+      "normSquared": "1/31"
+    },
+    {
+      "N": 31,
+      "L": 2,
+      "normSquared": "61/961"
+    },
+    {
+      "N": 31,
+      "L": 5,
+      "normSquared": "147/961"
+    },
+    {
+      "N": 31,
+      "L": 16,
+      "normSquared": "411/961"
+    },
+    {
+      "N": 31,
+      "L": 32,
+      "normSquared": "21/31"
+    },
+    {
+      "N": 31,
+      "L": 128,
+      "normSquared": "57/62"
+    }
+  ]
+}
