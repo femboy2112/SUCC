@@ -55,6 +55,8 @@ Suppose $X$ is covered by finitely many nonempty observation contexts $C_i$. Eac
 
 For example, take the overlapping contexts $(x,y),(y,z),(z,x)$ and assign local labels $(0,1)$ in each ordered pair. All three local partitions satisfy coverage and exclusivity. Each overlap requires a flip, and the three flips sum to one. A single global binary label cannot express all three declared distinctions. If the distinctions must be retained, at least three global labels are needed, and three suffice. This conclusion uses the premise that each edge records *different explanatory labels*. Merely being able to tell two sources apart experimentally does not require them to have different explanatory labels.
 
+SUCC already proved the closed-walk criterion and exhibited the odd triangle in MCD-05/06. Its earlier executable independently enumerates the same 729 signed four-vertex graphs (393 consistent, 336 obstructed). Here the edge signs come from the explanatory names on the actual context overlaps. The common graph counts reproduce that earlier result. MCD-04 also gives the existing empty-fiber control needed for the causal reading in §2. [Generative choice and descent](CLAIM_SUPPLEMENT_META_CHOICE_DESCENT.md)
+
 ## 5. Audit the alternative in the π problem
 
 For $x\in[0,1)$ let $T(x)=16x\bmod1$ on the circle. Let $\mathcal V(x)$ be the set of weak subsequential limits of the empirical orbit probabilities. Compactness makes this set nonempty, and every limit is $T$-invariant by telescoping. Real base-16 normality is equivalent to $\mathcal V(x)=\{\lambda\}$ for circular Lebesgue probability $\lambda$. Thus the exact rival is
