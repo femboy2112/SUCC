@@ -1,0 +1,79 @@
+{
+  "sourceTerms": 32822,
+  "checked": 10754,
+  "totalAmbiguous": 0,
+  "rows": [
+    {
+      "B": 1021,
+      "q": 16,
+      "N": 255,
+      "good": 203,
+      "bad": 52,
+      "ambiguous": 0,
+      "labelCount": 172,
+      "carrierConditionalDeficitDisplay": 2.3431092927163637,
+      "residualMutualInformationDisplay": 0.4077336356234977,
+      "outputConditionalDeficitDisplay": 2.3757279835662435
+    },
+    {
+      "B": 1021,
+      "q": 256,
+      "N": 255,
+      "good": 203,
+      "bad": 52,
+      "ambiguous": 0,
+      "labelCount": 172,
+      "carrierConditionalDeficitDisplay": 5.093952221056225,
+      "residualMutualInformationDisplay": 0.45122522342333754,
+      "outputConditionalDeficitDisplay": 5.093952221056225
+    },
+    {
+      "B": 4099,
+      "q": 16,
+      "N": 1025,
+      "good": 982,
+      "bad": 43,
+      "ambiguous": 0,
+      "labelCount": 142,
+      "carrierConditionalDeficitDisplay": 0.8645368041599428,
+      "residualMutualInformationDisplay": 1.5672731480644,
+      "outputConditionalDeficitDisplay": 0.9172250535414623
+    },
+    {
+      "B": 4099,
+      "q": 256,
+      "N": 1025,
+      "good": 982,
+      "bad": 43,
+      "ambiguous": 0,
+      "labelCount": 142,
+      "carrierConditionalDeficitDisplay": 3.348635962309577,
+      "residualMutualInformationDisplay": 2.160024459974631,
+      "outputConditionalDeficitDisplay": 3.3594558207378302
+    },
+    {
+      "B": 16387,
+      "q": 16,
+      "N": 4097,
+      "good": 4065,
+      "bad": 32,
+      "ambiguous": 0,
+      "labelCount": 113,
+      "carrierConditionalDeficitDisplay": 0.1819283093866284,
+      "residualMutualInformationDisplay": 1.4021676659397757,
+      "outputConditionalDeficitDisplay": 0.18286370474896207
+    },
+    {
+      "B": 16387,
+      "q": 256,
+      "N": 4097,
+      "good": 4065,
+      "bad": 32,
+      "ambiguous": 0,
+      "labelCount": 113,
+      "carrierConditionalDeficitDisplay": 1.7730091659080607,
+      "residualMutualInformationDisplay": 3.6492378520739726,
+      "outputConditionalDeficitDisplay": 1.7755950113588672
+    }
+  ]
+}
