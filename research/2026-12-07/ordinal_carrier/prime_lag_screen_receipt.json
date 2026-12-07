@@ -1,0 +1,173 @@
+{
+  "principal_unit_controls": [
+    {
+      "prime": 5,
+      "modulus": 125,
+      "grid_period": 25,
+      "lag_period": 5,
+      "nonzero_constant_characters_by_lag": {
+        "0": 4,
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "5": 4,
+        "6": 0
+      }
+    },
+    {
+      "prime": 37,
+      "modulus": 50653,
+      "grid_period": 1369,
+      "lag_period": 333,
+      "nonzero_constant_characters_by_lag": {
+        "0": 4,
+        "1": 0,
+        "2": 0,
+        "332": 0,
+        "333": 4,
+        "334": 0
+      }
+    },
+    {
+      "prime": 73,
+      "modulus": 389017,
+      "grid_period": 5329,
+      "lag_period": 657,
+      "nonzero_constant_characters_by_lag": {
+        "0": 4,
+        "1": 0,
+        "2": 0,
+        "656": 0,
+        "657": 4,
+        "658": 0
+      }
+    }
+  ],
+  "triple_controls": [
+    {
+      "prime": 5,
+      "resonance_modulus": 625,
+      "height": 2,
+      "lags": 17,
+      "ordered_lag_pairs": 136,
+      "excluded_pairs": 6,
+      "three_nonzero_mode_pairs": 6,
+      "maximum_solutions_at_fixed_other_lag": 1
+    },
+    {
+      "prime": 37,
+      "resonance_modulus": 1369,
+      "height": 2,
+      "lags": 17,
+      "ordered_lag_pairs": 136,
+      "excluded_pairs": 5,
+      "three_nonzero_mode_pairs": 5,
+      "maximum_solutions_at_fixed_other_lag": 1
+    },
+    {
+      "prime": 73,
+      "resonance_modulus": 5329,
+      "height": 2,
+      "lags": 17,
+      "ordered_lag_pairs": 136,
+      "excluded_pairs": 0,
+      "three_nonzero_mode_pairs": 0,
+      "maximum_solutions_at_fixed_other_lag": 1
+    }
+  ],
+  "fixed_finite_depths": {
+    "5": 2,
+    "37": 1,
+    "73": 1
+  },
+  "literal_windows": [
+    {
+      "shell": 4093,
+      "carriers": [
+        {
+          "prime": 5,
+          "resonance_modulus": 625,
+          "test_height": 3,
+          "lag_count": 63,
+          "rejected_lags": 1,
+          "minimum_unit_period": 125,
+          "maximum_lags_per_mode": 1,
+          "example_allowed_lag": 32,
+          "valid_actual_lag_windows": 631,
+          "cut_windows": 360,
+          "wrong_free_predictions_on_cut_windows": 180
+        },
+        {
+          "prime": 37,
+          "resonance_modulus": 37,
+          "test_height": 3,
+          "lag_count": 63,
+          "rejected_lags": 21,
+          "minimum_unit_period": 9,
+          "maximum_lags_per_mode": 7,
+          "example_allowed_lag": 33,
+          "valid_actual_lag_windows": 136,
+          "cut_windows": 854,
+          "wrong_free_predictions_on_cut_windows": 444
+        },
+        {
+          "prime": 73,
+          "resonance_modulus": 73,
+          "test_height": 3,
+          "lag_count": 63,
+          "rejected_lags": 21,
+          "minimum_unit_period": 9,
+          "maximum_lags_per_mode": 7,
+          "example_allowed_lag": 33,
+          "valid_actual_lag_windows": 768,
+          "cut_windows": 222,
+          "wrong_free_predictions_on_cut_windows": 74
+        }
+      ]
+    },
+    {
+      "shell": 16381,
+      "carriers": [
+        {
+          "prime": 5,
+          "resonance_modulus": 3125,
+          "test_height": 5,
+          "lag_count": 127,
+          "rejected_lags": 3,
+          "minimum_unit_period": 125,
+          "maximum_lags_per_mode": 1,
+          "example_allowed_lag": 64,
+          "valid_actual_lag_windows": 3487,
+          "cut_windows": 544,
+          "wrong_free_predictions_on_cut_windows": 272
+        },
+        {
+          "prime": 37,
+          "resonance_modulus": 1369,
+          "test_height": 5,
+          "lag_count": 127,
+          "rejected_lags": 3,
+          "minimum_unit_period": 333,
+          "maximum_lags_per_mode": 1,
+          "example_allowed_lag": 64,
+          "valid_actual_lag_windows": 3827,
+          "cut_windows": 204,
+          "wrong_free_predictions_on_cut_windows": 136
+        },
+        {
+          "prime": 73,
+          "resonance_modulus": 73,
+          "test_height": 5,
+          "lag_count": 127,
+          "rejected_lags": 71,
+          "minimum_unit_period": 9,
+          "maximum_lags_per_mode": 15,
+          "example_allowed_lag": 65,
+          "valid_actual_lag_windows": 2341,
+          "cut_windows": 1689,
+          "wrong_free_predictions_on_cut_windows": 861
+        }
+      ]
+    }
+  ]
+}

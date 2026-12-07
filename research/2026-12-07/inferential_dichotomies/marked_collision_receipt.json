@@ -1,0 +1,219 @@
+{
+  "total_clocks": 4096,
+  "exact_source_vs_machin_labels": 24520,
+  "actual_boundary_clusters_checked": 15,
+  "synthetic_ambiguities": 271,
+  "nearest_marker_bound_checks": 60,
+  "denominator_for_each_pair_count": 4194304,
+  "partitions": {
+    "1..2048": {
+      "1": {
+        "certified_marked": 113,
+        "undecided": 1,
+        "actual_equal_ordered_pairs": 12769,
+        "certified_pair_count_interval": [
+          12769,
+          12996
+        ]
+      },
+      "2": {
+        "certified_marked": 7,
+        "undecided": 1,
+        "actual_equal_ordered_pairs": 49,
+        "certified_pair_count_interval": [
+          49,
+          64
+        ]
+      },
+      "3": {
+        "certified_marked": 5,
+        "undecided": 2,
+        "actual_equal_ordered_pairs": 12,
+        "certified_pair_count_interval": [
+          7,
+          19
+        ]
+      },
+      "4": {
+        "certified_marked": 5,
+        "undecided": 4,
+        "actual_equal_ordered_pairs": 6,
+        "certified_pair_count_interval": [
+          5,
+          29
+        ]
+      },
+      "5": {
+        "certified_marked": 8,
+        "undecided": 11,
+        "actual_equal_ordered_pairs": 8,
+        "certified_pair_count_interval": [
+          8,
+          151
+        ]
+      },
+      "6": {
+        "certified_marked": 0,
+        "undecided": 31,
+        "actual_equal_ordered_pairs": 7,
+        "certified_pair_count_interval": [
+          0,
+          961
+        ]
+      }
+    },
+    "2049..4096": {
+      "1": {
+        "certified_marked": 116,
+        "undecided": 0,
+        "actual_equal_ordered_pairs": 13456,
+        "certified_pair_count_interval": [
+          13456,
+          13456
+        ]
+      },
+      "2": {
+        "certified_marked": 5,
+        "undecided": 0,
+        "actual_equal_ordered_pairs": 25,
+        "certified_pair_count_interval": [
+          25,
+          25
+        ]
+      },
+      "3": {
+        "certified_marked": 3,
+        "undecided": 0,
+        "actual_equal_ordered_pairs": 3,
+        "certified_pair_count_interval": [
+          3,
+          3
+        ]
+      },
+      "4": {
+        "certified_marked": 11,
+        "undecided": 0,
+        "actual_equal_ordered_pairs": 11,
+        "certified_pair_count_interval": [
+          11,
+          11
+        ]
+      },
+      "5": {
+        "certified_marked": 3,
+        "undecided": 0,
+        "actual_equal_ordered_pairs": 3,
+        "certified_pair_count_interval": [
+          3,
+          3
+        ]
+      },
+      "6": {
+        "certified_marked": 7,
+        "undecided": 6,
+        "actual_equal_ordered_pairs": 9,
+        "certified_pair_count_interval": [
+          7,
+          55
+        ]
+      }
+    }
+  },
+  "two_view_holdout_2049_to_4096": {
+    "2": {
+      "equal_pairs": 11409,
+      "diagonal_pairs": 1291,
+      "undecided_reads": 0,
+      "certified_pair_interval": [
+        11409,
+        11409
+      ]
+    },
+    "4": {
+      "equal_pairs": 1312,
+      "diagonal_pairs": 1272,
+      "undecided_reads": 2,
+      "certified_pair_interval": [
+        1308,
+        1318
+      ]
+    },
+    "6": {
+      "equal_pairs": 1320,
+      "diagonal_pairs": 1320,
+      "undecided_reads": 200,
+      "certified_pair_interval": [
+        1144,
+        21576
+      ]
+    }
+  },
+  "terminal_prefix": {
+    "selected": [
+      {
+        "last_start": 1,
+        "word_length": 1,
+        "candidates": 1,
+        "combined_pair_interval": [
+          1,
+          1
+        ]
+      },
+      {
+        "last_start": 7,
+        "word_length": 3,
+        "candidates": 1,
+        "combined_pair_interval": [
+          6,
+          6
+        ]
+      },
+      {
+        "last_start": 64,
+        "word_length": 4,
+        "candidates": 1,
+        "combined_pair_interval": [
+          39,
+          39
+        ]
+      },
+      {
+        "last_start": 128,
+        "word_length": 6,
+        "candidates": 1,
+        "combined_pair_interval": [
+          86,
+          86
+        ]
+      },
+      {
+        "last_start": 512,
+        "word_length": 5,
+        "candidates": 1,
+        "combined_pair_interval": [
+          301,
+          301
+        ]
+      },
+      {
+        "last_start": 2048,
+        "word_length": 5,
+        "candidates": 1,
+        "combined_pair_interval": [
+          1269,
+          1269
+        ]
+      },
+      {
+        "last_start": 4096,
+        "word_length": 6,
+        "candidates": 1,
+        "combined_pair_interval": [
+          2622,
+          2622
+        ]
+      }
+    ],
+    "forced_joint_prefix_branches": 80
+  }
+}
