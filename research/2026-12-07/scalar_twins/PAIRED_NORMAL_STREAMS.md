@@ -17,6 +17,22 @@ Along any subsequence on which the genuine phase has limiting distribution μ, t
 
 Its Fourier coefficients are exactly those just computed, which determine the measure on the compact torus. The limiting coordinates need not be independent; their sum has precisely the original law. This is a theorem about chronological empirical measures of a fixed successful program. The independent variables in this display represent its limiting measure. The two source computations use the *same* mask at every clock. Each fixed α permits a computable deterministic tape with the same conclusion when α is computable: apply the finite annulus minimization of [the effective selection proof](COMPUTABLE_MASK.md) to the first finitely many rational-multiple baselines at each stage, assigning summable positive weights. Bounded tails and convergence of the expected score for each fixed test give convergence for all of them. Tests and approximate finite minimizations are computable. No π digit distribution hypothesis enters.
 
+## Which replay timings can still see a bias?
+
+Take any fixed finite pattern of integer weights aᵢ,bᵢ. Starting at clock n, add aᵢ copies of the twin phase at n+i and bᵢ copies of the correction phase at n+i, and take the sum modulo one. Index i from the earliest clock in the pattern. Since the radix update is multiplication by 16 on the circle, the two effective weights are ordinary integers
+
+    A=Σᵢ aᵢ16ⁱ,     B=Σᵢ bᵢ16ⁱ.
+
+At each clock the sum is exactly {16ⁿ[Aα+(B−A)Z]}. On the same successful tape, **every filter with A≠B has a hexadecimal-normal output**, whatever the normality of the original α. Its hth Fourier test has the non-diagonal pair (hA,hB) for each nonzero integer h. When A=B≠0 the output is the original orbit multiplied by A. This multiplication preserves the base-16 normality verdict in both directions. One direction follows by pushing Haar through multiplication by A. For the other, any invariant limiting law μ for α pushes to Haar if Aα is normal. The finite covering s↦As sends a Lebesgue-null set to a null set, so μ is absolutely continuous with respect to Haar. The radix map is Haar-ergodic, and the full-measure set of Haar-generic points then has μ-measure one. Invariance and bounded convergence on continuous tests imply μ=Haar. When A=B=0 the filtered readout is identically zero.
+
+In particular, adding the correction read one clock ahead gives Xₙ+Zₙ₊₁ on the circle and effective weights (1,16). This readout is provably normal. The sum at the same tick instead gives the genuine π phase, retaining every possible original bias. Any fixed nonzero mismatch of the two clocks gives the first verdict after indexing from the earlier clock. Compensation by the correct factor of 16 can restore the diagonal across different ticks. For example 16Xₙ+Zₙ₊₁ equals the original reading one tick later. These conclusions cover fixed integer filters; selecting a lag adaptively from the measurements changes the question.
+
+Two mistimed observers together can even recover the original without separate access to either input. Let Y₁(n)=Xₙ+Zₙ₊₁ and Y₂(n)=Xₙ+Zₙ₊₂ on the circle. They equal αₙ+15Zₙ and αₙ+255Zₙ respectively, where αₙ={16ⁿα}. Eliminating Zₙ gives the exact decoder
+
+    17Y₁(n)−Y₂(n) = αₙ₊₁   (mod 1).
+
+The identity holds for every tape, including the all-zero tape. On a successful tape both delayed readings are individually normal. They are jointly uniform exactly when α is normal. If α is normal, the pair (X,Z) is jointly uniform and the integer map with rows (1,16) and (1,256) has nonzero determinant 240, so it pushes uniform torus measure to itself. Conversely joint uniformity of (Y₁,Y₂) makes its character projection 17Y₁−Y₂ uniform.
+
 ## The rate paid for losing the pairing
 
 Any prefix empirical limit μ for the radix-16 map T is invariant by endpoint telescoping. Let h(μ) be its entropy rate in bits per clock, using the canonical hexadecimal partition; successive digit words generate the Borel sigma-field. Along the corresponding limit of the twin and correction, each marginal has entropy four. Their **joint** entropy rate is h(μ)+4. To see this, the torus map (s,r)↦(s−r,r) has inverse (x,r)↦(x+r,r) and commutes with multiplication by 16. It carries the product system above to the observed joint system. Entropy is invariant under this conjugacy; the independent factor r adds four bits. Each marginal digit boundary in the pair has zero mass, as both marginals are Haar. The canonical digit entropies of μ are defined on μ itself, allowing an atom at zero.

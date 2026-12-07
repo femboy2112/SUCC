@@ -61,7 +61,30 @@ def run():
                     x_word = int(((source - r) % 1) * modulus)
                     assert x_word == (source_word - correction_word - int(u > v)) % modulus
                     carry_cells += 1
-    return dict(finite_carry_cells=carry_cells, diagonal_character_histograms=diagonal, off_diagonal_uniform_histograms=off,
+    filters = (
+        ((1,), (1,)), ((1,), (0, 1)), ((0, 1), (1,)),
+        ((16,), (0, 1)), ((16, -1), (0,)), ((1, -3, 2), (1, 13, 1)),
+    )
+    filter_clocks = 0
+    for a, b in filters:
+        A = sum(weight * 16**lag for lag, weight in enumerate(a))
+        B = sum(weight * 16**lag for lag, weight in enumerate(b))
+        for n in range(18):
+            actual = sum(weight * (16**(n + lag) * (baseline - z) % 1)
+                         for lag, weight in enumerate(a))
+            actual += sum(weight * (16**(n + lag) * z % 1)
+                          for lag, weight in enumerate(b))
+            predicted = 16**n * (A * baseline + (B - A) * z)
+            assert actual % 1 == predicted % 1
+            if A == B:
+                assert actual % 1 == 16**n * A * baseline % 1
+            filter_clocks += 1
+    for n in range(81):
+        x = 16**n * (baseline - z) % 1
+        first = (x + 16**(n + 1) * z) % 1
+        second = (x + 16**(n + 2) * z) % 1
+        assert (17 * first - second) % 1 == 16**(n + 1) * baseline % 1
+    return dict(two_observer_decodings=81, integer_filter_clock_identities=filter_clocks, finite_carry_cells=carry_cells, diagonal_character_histograms=diagonal, off_diagonal_uniform_histograms=off,
                 pulsed_sum_identities=81, one_tick_pairing_mutations=wrong)
 
 
