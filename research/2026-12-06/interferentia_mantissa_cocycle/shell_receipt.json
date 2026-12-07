@@ -1,0 +1,336 @@
+{
+  "maxStateClock": 65558,
+  "transitionChecks": 334738,
+  "returnChecks": 204403,
+  "completeCycleChecks": 49685,
+  "completeVisits": 89681,
+  "rectangleChecks": 720,
+  "results": [
+    {
+      "B": 257,
+      "ps": [
+        5
+      ],
+      "ls": [
+        2
+      ],
+      "stride": 9,
+      "plateaus": 11,
+      "good": 107,
+      "clipped": 150,
+      "completeVisits": 107,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 1,
+      "maxRectangleErrorDisplay": 0.3275862068965517,
+      "maxCertifiedBoundDisplay": 0.8035714285714286
+    },
+    {
+      "B": 257,
+      "ps": [
+        5
+      ],
+      "ls": [
+        3
+      ],
+      "stride": 9,
+      "plateaus": 52,
+      "good": 0,
+      "clipped": 257,
+      "completeVisits": 0,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 1,
+      "maxRectangleErrorDisplay": 0.15517241379310345,
+      "maxCertifiedBoundDisplay": 1
+    },
+    {
+      "B": 257,
+      "ps": [
+        5
+      ],
+      "ls": [
+        4
+      ],
+      "stride": 9,
+      "plateaus": 179,
+      "good": 0,
+      "clipped": 257,
+      "completeVisits": 0,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 1,
+      "maxRectangleErrorDisplay": 0.17857142857142858,
+      "maxCertifiedBoundDisplay": 1
+    },
+    {
+      "B": 257,
+      "ps": [
+        5,
+        37,
+        73
+      ],
+      "ls": [
+        3,
+        2,
+        1
+      ],
+      "stride": 18,
+      "plateaus": 120,
+      "good": 0,
+      "clipped": 257,
+      "completeVisits": 0,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 1,
+      "maxRectangleErrorDisplay": 0.23214285714285715,
+      "maxCertifiedBoundDisplay": 1
+    },
+    {
+      "B": 1025,
+      "ps": [
+        5
+      ],
+      "ls": [
+        2
+      ],
+      "stride": 9,
+      "plateaus": 13,
+      "good": 833,
+      "clipped": 192,
+      "completeVisits": 833,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 1,
+      "maxRectangleErrorDisplay": 0.4649122807017544,
+      "maxCertifiedBoundDisplay": 0.6008771929824561
+    },
+    {
+      "B": 1025,
+      "ps": [
+        5
+      ],
+      "ls": [
+        3
+      ],
+      "stride": 9,
+      "plateaus": 62,
+      "good": 80,
+      "clipped": 980,
+      "completeVisits": 45,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 5,
+      "maxRectangleErrorDisplay": 0.12280701754385964,
+      "maxCertifiedBoundDisplay": 0.9605263157894737
+    },
+    {
+      "B": 1025,
+      "ps": [
+        5
+      ],
+      "ls": [
+        4
+      ],
+      "stride": 9,
+      "plateaus": 305,
+      "good": 0,
+      "clipped": 1025,
+      "completeVisits": 0,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 1,
+      "maxRectangleErrorDisplay": 0.13157894736842105,
+      "maxCertifiedBoundDisplay": 1
+    },
+    {
+      "B": 1025,
+      "ps": [
+        5,
+        37,
+        73
+      ],
+      "ls": [
+        3,
+        2,
+        2
+      ],
+      "stride": 18,
+      "plateaus": 359,
+      "good": 0,
+      "clipped": 1025,
+      "completeVisits": 0,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 1,
+      "maxRectangleErrorDisplay": 0.15570175438596492,
+      "maxCertifiedBoundDisplay": 1
+    },
+    {
+      "B": 8193,
+      "ps": [
+        5
+      ],
+      "ls": [
+        2
+      ],
+      "stride": 9,
+      "plateaus": 9,
+      "good": 8070,
+      "clipped": 123,
+      "completeVisits": 8070,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 1,
+      "maxRectangleErrorDisplay": 0.4956043956043956,
+      "maxCertifiedBoundDisplay": 0.5082327113062569
+    },
+    {
+      "B": 8193,
+      "ps": [
+        5
+      ],
+      "ls": [
+        3
+      ],
+      "stride": 9,
+      "plateaus": 38,
+      "good": 7606,
+      "clipped": 1173,
+      "completeVisits": 7020,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 5,
+      "maxRectangleErrorDisplay": 0.11098901098901098,
+      "maxCertifiedBoundDisplay": 0.22941822173435786
+    },
+    {
+      "B": 8193,
+      "ps": [
+        5
+      ],
+      "ls": [
+        4
+      ],
+      "stride": 9,
+      "plateaus": 186,
+      "good": 5276,
+      "clipped": 8193,
+      "completeVisits": 0,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 25,
+      "maxRectangleErrorDisplay": 0.03238199780461032,
+      "maxCertifiedBoundDisplay": 1
+    },
+    {
+      "B": 8193,
+      "ps": [
+        5,
+        37,
+        73
+      ],
+      "ls": [
+        3,
+        2,
+        2
+      ],
+      "stride": 18,
+      "plateaus": 974,
+      "good": 0,
+      "clipped": 8193,
+      "completeVisits": 0,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 1,
+      "maxRectangleErrorDisplay": 0.0706043956043956,
+      "maxCertifiedBoundDisplay": 1
+    },
+    {
+      "B": 32771,
+      "ps": [
+        5
+      ],
+      "ls": [
+        2
+      ],
+      "stride": 9,
+      "plateaus": 11,
+      "good": 32611,
+      "clipped": 160,
+      "completeVisits": 32611,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 1,
+      "maxRectangleErrorDisplay": 0.49890140071408956,
+      "maxCertifiedBoundDisplay": 0.5027464982147761
+    },
+    {
+      "B": 32771,
+      "ps": [
+        5
+      ],
+      "ls": [
+        3
+      ],
+      "stride": 9,
+      "plateaus": 51,
+      "good": 31971,
+      "clipped": 1451,
+      "completeVisits": 31320,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 5,
+      "maxRectangleErrorDisplay": 0.10076880834706205,
+      "maxCertifiedBoundDisplay": 0.1400329489291598
+    },
+    {
+      "B": 32771,
+      "ps": [
+        5
+      ],
+      "ls": [
+        4
+      ],
+      "stride": 9,
+      "plateaus": 249,
+      "good": 28803,
+      "clipped": 23096,
+      "completeVisits": 9675,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 25,
+      "maxRectangleErrorDisplay": 0.02787695687997803,
+      "maxCertifiedBoundDisplay": 0.7107358594179023
+    },
+    {
+      "B": 32771,
+      "ps": [
+        5,
+        37,
+        73
+      ],
+      "ls": [
+        3,
+        2,
+        2
+      ],
+      "stride": 18,
+      "plateaus": 1993,
+      "good": 14841,
+      "clipped": 32771,
+      "completeVisits": 0,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 13505,
+      "maxRectangleErrorDisplay": 0.04532967032967033,
+      "maxCertifiedBoundDisplay": 1
+    },
+    {
+      "B": 32771,
+      "ps": [
+        5,
+        37,
+        73
+      ],
+      "ls": [
+        3,
+        2,
+        2
+      ],
+      "stride": 180,
+      "plateaus": 1993,
+      "good": 14841,
+      "clipped": 32771,
+      "completeVisits": 0,
+      "unresolvedGoodStarts": 0,
+      "maxPeriod": 2701,
+      "maxRectangleErrorDisplay": 0.19917582417582416,
+      "maxCertifiedBoundDisplay": 1
+    }
+  ]
+}
