@@ -1,0 +1,80 @@
+{
+  "source_identities_and_wrong_orientation_controls": 199,
+  "rational_trial_prime_cases": 5174,
+  "gaussian_split_decodings": 324,
+  "rational_examples": [
+    {
+      "t": "1/2",
+      "F": "7/5",
+      "split_prime": 5
+    },
+    {
+      "t": "5/6",
+      "F": "47/37",
+      "split_prime": 37
+    },
+    {
+      "t": "5/7",
+      "F": "73/53",
+      "split_prime": 53
+    },
+    {
+      "t": "5/8",
+      "F": "103/73",
+      "split_prime": 73
+    }
+  ],
+  "mod43_base_exponent_classes": 1848,
+  "one_port_classes": 924,
+  "norm_one_lift_at_43_squared": [
+    1,
+    43
+  ],
+  "verified_orders": [
+    {
+      "precision": 1,
+      "radial_order": 42,
+      "angular_order": 44
+    },
+    {
+      "precision": 2,
+      "radial_order": 1806,
+      "angular_order": 1892
+    },
+    {
+      "precision": 3,
+      "radial_order": 77658,
+      "angular_order": 81356
+    },
+    {
+      "precision": 4,
+      "radial_order": 3339294,
+      "angular_order": 3498308
+    },
+    {
+      "precision": 5,
+      "radial_order": 143589642,
+      "angular_order": 150427244
+    },
+    {
+      "precision": 6,
+      "radial_order": 6174354606,
+      "angular_order": 6468371492
+    },
+    {
+      "precision": 7,
+      "radial_order": 265497248058,
+      "angular_order": 278139974156
+    }
+  ],
+  "dyadic_two_component_counts_r2_to_r8": [
+    1,
+    4,
+    16,
+    64,
+    256,
+    1024,
+    4096
+  ],
+  "decimal_to_dyadic_coordinate_checks": 54
+}

@@ -38,3 +38,5 @@ If μ is any subsequential prefix law of the original phase, the shared informat
 ### Reproducing the evidence
 
 Each of the ten proof notes links its Python probe. From the repository root run, for example, `python research/2026-12-07/scalar_twins/paired_streams.py` and compare stdout with `paired_streams_receipt.json` in this directory. Each probe has a corresponding JSON receipt. They exercise exact finite identities, cutoff effects and deliberately altered inputs. The statements at infinite depth rely on the arguments in the notes.
+
+A [continuation on retained zero readings](../j0_observer_disclosure/README.md) identifies the original kernel with two rational trials in an explicit quadratic family. It also gives the clocked intervention that learns the paired decoder and the ambiguity that persists with different lag choices.

@@ -1,0 +1,22 @@
+{
+  "piecewise_linear_bounds": [
+    {
+      "discrepancy": "1/8",
+      "inferred_offset": "0",
+      "distance_to_winding": "1/128"
+    },
+    {
+      "discrepancy": "3/64",
+      "inferred_offset": "0",
+      "distance_to_winding": "1/320"
+    },
+    {
+      "discrepancy": "1/16",
+      "inferred_offset": "1/15",
+      "distance_to_winding": "1/256"
+    }
+  ],
+  "nonlinear_BBP_candidates": 1225,
+  "disconnected_base_clock_checks": 74,
+  "missed_grid_bump_defect": "1/4"
+}
