@@ -1,0 +1,95 @@
+{
+  "group": 49,
+  "norm": 7,
+  "seam": 4,
+  "orientation": 64,
+  "windings": [
+    {
+      "n": 0,
+      "winding": "0",
+      "quarterRemainder": 1
+    },
+    {
+      "n": 1,
+      "winding": "4",
+      "quarterRemainder": 0
+    },
+    {
+      "n": 2,
+      "winding": "64",
+      "quarterRemainder": 0
+    },
+    {
+      "n": 8,
+      "winding": "1073741824",
+      "quarterRemainder": 0
+    },
+    {
+      "n": 32,
+      "winding": "85070591730234615865843651857942052864",
+      "quarterRemainder": 0
+    }
+  ],
+  "certified": 129,
+  "carryChecks": 768,
+  "mut": 32,
+  "returnChecks": 288,
+  "borrow": 149,
+  "returnMut": 149,
+  "ledger": [
+    {
+      "mu": [
+        "0",
+        "1"
+      ],
+      "changed": 0,
+      "min": "0",
+      "max": "0"
+    },
+    {
+      "mu": [
+        "1",
+        "1"
+      ],
+      "changed": 0,
+      "min": "0",
+      "max": "0"
+    },
+    {
+      "mu": [
+        "-1",
+        "1"
+      ],
+      "changed": 2,
+      "min": "0",
+      "max": "1"
+    },
+    {
+      "mu": [
+        "3",
+        "2"
+      ],
+      "changed": 2,
+      "min": "-1",
+      "max": "0"
+    },
+    {
+      "mu": [
+        "17",
+        "1"
+      ],
+      "changed": 7,
+      "min": "-1",
+      "max": "0"
+    },
+    {
+      "mu": [
+        "-17",
+        "1"
+      ],
+      "changed": 21,
+      "min": "0",
+      "max": "2"
+    }
+  ]
+}
