@@ -1,0 +1,28 @@
+{
+  "arithmetic": {
+    "common_stride": 63,
+    "orders": {
+      "37": 9,
+      "43": 7,
+      "73": 9
+    },
+    "stride_minus_one_rejected": true
+  },
+  "energy": {
+    "completed_rational_control_cases_float": 63,
+    "smallest_margin_rounded_down_millionths": 8414612
+  },
+  "finite_gram": {
+    "group_ring_pair_identities": 864,
+    "plus_instead_of_minus_rejections": 852
+  },
+  "literal_bbp": {
+    "delayed_transfer_intervals": 144,
+    "independent_four_tap_reductions": 262,
+    "same_clock_frequency_raw_transfer_rejections": 128
+  },
+  "other_radix": {
+    "unit_frequency_geometric_sum_nonzero": true,
+    "zero_fifth_root_cycles": 40
+  }
+}

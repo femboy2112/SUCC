@@ -1,0 +1,86 @@
+{
+  "alternating_tail_brackets": 18,
+  "coefficients": [
+    "1/2",
+    "-405/32",
+    "17783/64"
+  ],
+  "gram": {
+    "B": 65536,
+    "bin_count": 1024,
+    "clock": 4294967296,
+    "rows": [
+      {
+        "abs_gram_interval_1e5": [
+          76563,
+          77564
+        ],
+        "p": 0,
+        "r": 1
+      },
+      {
+        "abs_gram_interval_1e5": [
+          295,
+          1296
+        ],
+        "p": 0,
+        "r": 2
+      },
+      {
+        "abs_gram_interval_1e5": [
+          0,
+          888
+        ],
+        "p": 0,
+        "r": 3
+      },
+      {
+        "abs_gram_interval_1e5": [
+          0,
+          773
+        ],
+        "p": 0,
+        "r": 4
+      },
+      {
+        "abs_gram_interval_1e5": [
+          99500,
+          100000
+        ],
+        "p": 1,
+        "r": 1
+      },
+      {
+        "abs_gram_interval_1e5": [
+          8718,
+          9719
+        ],
+        "p": 1,
+        "r": 2
+      },
+      {
+        "abs_gram_interval_1e5": [
+          0,
+          984
+        ],
+        "p": 1,
+        "r": 3
+      },
+      {
+        "abs_gram_interval_1e5": [
+          640,
+          1641
+        ],
+        "p": 1,
+        "r": 4
+      }
+    ],
+    "shell_points": 16384
+  },
+  "transport": {
+    "identity_checks": 450,
+    "shifted_address_detected": 450,
+    "unit_weights_detected": 375,
+    "unit_weights_identical_single_rung": 75
+  }
+}
