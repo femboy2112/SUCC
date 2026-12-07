@@ -1,0 +1,2 @@
+# Exploratory composition extension
+After the operator/seed probes, test the reset-clock composition defect for the genuine P program, m,n=0..24 and cocycle triples 0..8. Compare direct affine composition with the finite Green sum; check mixed differences against rational forcing moment differences and exact positive leading Hankel pivots through dimension 12. Distinguish the reset-clock composition from the correctly indexed chronological evolution. This is an exact algebraic extension, not a blind asymptotic holdout.
