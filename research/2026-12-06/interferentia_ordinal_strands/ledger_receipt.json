@@ -1,0 +1,53 @@
+{
+  "signed": 48,
+  "synergy": 12,
+  "prefixSteps": 35,
+  "stageChecks": 14,
+  "escaped": 7,
+  "carryChecks": 1536,
+  "carryCases": 6,
+  "summary": [
+    {
+      "m": 2,
+      "fixedIndependentPrefix": 1,
+      "sharedSuffix": 1,
+      "rows": 8
+    },
+    {
+      "m": 3,
+      "fixedIndependentPrefix": 1,
+      "sharedSuffix": 2,
+      "rows": 16
+    },
+    {
+      "m": 4,
+      "fixedIndependentPrefix": 2,
+      "sharedSuffix": 2,
+      "rows": 64
+    },
+    {
+      "m": 5,
+      "fixedIndependentPrefix": 2,
+      "sharedSuffix": 3,
+      "rows": 128
+    },
+    {
+      "m": 6,
+      "fixedIndependentPrefix": 3,
+      "sharedSuffix": 3,
+      "rows": 512
+    },
+    {
+      "m": 7,
+      "fixedIndependentPrefix": 3,
+      "sharedSuffix": 4,
+      "rows": 1024
+    },
+    {
+      "m": 8,
+      "fixedIndependentPrefix": 4,
+      "sharedSuffix": 4,
+      "rows": 4096
+    }
+  ]
+}
