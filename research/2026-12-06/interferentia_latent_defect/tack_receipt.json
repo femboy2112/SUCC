@@ -1,0 +1,161 @@
+{
+  "transitions": 14889,
+  "diameters": 7933,
+  "unique": 11,
+  "mutation": 182,
+  "firstMutation": {
+    "n": 1,
+    "kind": "return",
+    "j": "0",
+    "t": 1,
+    "carry": "14",
+    "digit": "15"
+  },
+  "groups": 7933,
+  "rows": [
+    {
+      "n": 1,
+      "kind": "state",
+      "commonG": "3",
+      "gridOrder": "3",
+      "firstGuaranteedDepth": 1,
+      "profile": [
+        {
+          "t": 1,
+          "cells": 3,
+          "maxFiber": 1,
+          "capacityBits": 1.584962500721156
+        },
+        {
+          "t": 2,
+          "cells": 3,
+          "maxFiber": 1,
+          "capacityBits": 1.584962500721156
+        }
+      ]
+    },
+    {
+      "n": 1,
+      "kind": "return",
+      "commonG": "3",
+      "gridOrder": "1",
+      "firstGuaranteedDepth": 0,
+      "profile": [
+        {
+          "t": 1,
+          "cells": 1,
+          "maxFiber": 1,
+          "capacityBits": 0
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "kind": "state",
+      "commonG": "105",
+      "gridOrder": "105",
+      "firstGuaranteedDepth": 2,
+      "profile": [
+        {
+          "t": 1,
+          "cells": 16,
+          "maxFiber": 7,
+          "capacityBits": 3.995847564143098
+        },
+        {
+          "t": 2,
+          "cells": 105,
+          "maxFiber": 1,
+          "capacityBits": 6.71424551766613
+        },
+        {
+          "t": 3,
+          "cells": 105,
+          "maxFiber": 1,
+          "capacityBits": 6.71424551766613
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "kind": "return",
+      "commonG": "105",
+      "gridOrder": "7",
+      "firstGuaranteedDepth": 1,
+      "profile": [
+        {
+          "t": 1,
+          "cells": 7,
+          "maxFiber": 1,
+          "capacityBits": 2.8073549220576037
+        },
+        {
+          "t": 2,
+          "cells": 7,
+          "maxFiber": 1,
+          "capacityBits": 2.8073549220576037
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "kind": "state",
+      "commonG": "3465",
+      "gridOrder": "3465",
+      "firstGuaranteedDepth": 3,
+      "profile": [
+        {
+          "t": 1,
+          "cells": 17,
+          "maxFiber": 217,
+          "capacityBits": 4.0099032388610505
+        },
+        {
+          "t": 2,
+          "cells": 260,
+          "maxFiber": 14,
+          "capacityBits": 8.007317494649298
+        },
+        {
+          "t": 3,
+          "cells": 3465,
+          "maxFiber": 1,
+          "capacityBits": 11.758639637024006
+        },
+        {
+          "t": 4,
+          "cells": 3465,
+          "maxFiber": 1,
+          "capacityBits": 11.758639637024006
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "kind": "return",
+      "commonG": "3465",
+      "gridOrder": "231",
+      "firstGuaranteedDepth": 2,
+      "profile": [
+        {
+          "t": 1,
+          "cells": 17,
+          "maxFiber": 15,
+          "capacityBits": 4.022096042745793
+        },
+        {
+          "t": 2,
+          "cells": 231,
+          "maxFiber": 1,
+          "capacityBits": 7.851749041416036
+        },
+        {
+          "t": 3,
+          "cells": 231,
+          "maxFiber": 1,
+          "capacityBits": 7.851749041416036
+        }
+      ]
+    }
+  ]
+}
