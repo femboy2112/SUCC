@@ -1,0 +1,438 @@
+{
+  "chainChecks": 87,
+  "incrementChecks": 69,
+  "decoderChecks": 1371,
+  "permanentHidden": 3,
+  "projections": 504,
+  "parseval": 24,
+  "lowerOrder": 12,
+  "locks": 6,
+  "source": [
+    {
+      "tag": "31/5",
+      "N": 8,
+      "shuffledPairs": 64,
+      "jointBits": 3,
+      "profile": [
+        {
+          "j": 0,
+          "observableBits": 0,
+          "latentBits": 3,
+          "outputCells": 1
+        },
+        {
+          "j": 1,
+          "observableBits": 1.5635183629587908,
+          "latentBits": 1.4364816370412092,
+          "outputCells": 16
+        },
+        {
+          "j": 2,
+          "observableBits": 3,
+          "latentBits": 0,
+          "outputCells": 61
+        },
+        {
+          "j": 4,
+          "observableBits": 3,
+          "latentBits": 0,
+          "outputCells": 64
+        },
+        {
+          "j": 8,
+          "observableBits": 3,
+          "latentBits": 0,
+          "outputCells": 64
+        },
+        {
+          "j": 16,
+          "observableBits": 3,
+          "latentBits": 0,
+          "outputCells": 64
+        },
+        {
+          "j": 159,
+          "observableBits": 3,
+          "latentBits": 0,
+          "outputCells": 64
+        }
+      ],
+      "latticeBits": 635,
+      "guaranteedDepth": 159
+    },
+    {
+      "tag": "31/37",
+      "N": 8,
+      "shuffledPairs": 48,
+      "jointBits": 2.5,
+      "profile": [
+        {
+          "j": 0,
+          "observableBits": 0,
+          "latentBits": 2.5,
+          "outputCells": 1
+        },
+        {
+          "j": 1,
+          "observableBits": 1.1460371125982127,
+          "latentBits": 1.3539628874017873,
+          "outputCells": 16
+        },
+        {
+          "j": 2,
+          "observableBits": 2.3018796874098557,
+          "latentBits": 0.1981203125901445,
+          "outputCells": 43
+        },
+        {
+          "j": 4,
+          "observableBits": 2.5,
+          "latentBits": 0,
+          "outputCells": 48
+        },
+        {
+          "j": 8,
+          "observableBits": 2.5,
+          "latentBits": 0,
+          "outputCells": 48
+        },
+        {
+          "j": 16,
+          "observableBits": 2.5,
+          "latentBits": 0,
+          "outputCells": 48
+        },
+        {
+          "j": 159,
+          "observableBits": 2.5,
+          "latentBits": 0,
+          "outputCells": 48
+        }
+      ],
+      "latticeBits": 635,
+      "guaranteedDepth": 159
+    },
+    {
+      "tag": "31/73",
+      "N": 8,
+      "shuffledPairs": 64,
+      "jointBits": 3,
+      "profile": [
+        {
+          "j": 0,
+          "observableBits": 0,
+          "latentBits": 3,
+          "outputCells": 1
+        },
+        {
+          "j": 1,
+          "observableBits": 1.15192064430531,
+          "latentBits": 1.84807935569469,
+          "outputCells": 15
+        },
+        {
+          "j": 2,
+          "observableBits": 2.875,
+          "latentBits": 0.125,
+          "outputCells": 60
+        },
+        {
+          "j": 4,
+          "observableBits": 3,
+          "latentBits": 0,
+          "outputCells": 64
+        },
+        {
+          "j": 8,
+          "observableBits": 3,
+          "latentBits": 0,
+          "outputCells": 64
+        },
+        {
+          "j": 16,
+          "observableBits": 3,
+          "latentBits": 0,
+          "outputCells": 64
+        },
+        {
+          "j": 159,
+          "observableBits": 3,
+          "latentBits": 0,
+          "outputCells": 64
+        }
+      ],
+      "latticeBits": 635,
+      "guaranteedDepth": 159
+    },
+    {
+      "tag": "67/5",
+      "N": 17,
+      "shuffledPairs": 289,
+      "jointBits": 4.087462841250339,
+      "profile": [
+        {
+          "j": 0,
+          "observableBits": 0,
+          "latentBits": 4.087462841250339,
+          "outputCells": 1
+        },
+        {
+          "j": 1,
+          "observableBits": 0.8527579759031214,
+          "latentBits": 3.2347048653472172,
+          "outputCells": 16
+        },
+        {
+          "j": 2,
+          "observableBits": 3.371584899989027,
+          "latentBits": 0.7158779412613124,
+          "outputCells": 177
+        },
+        {
+          "j": 4,
+          "observableBits": 4.087462841250339,
+          "latentBits": 0,
+          "outputCells": 289
+        },
+        {
+          "j": 8,
+          "observableBits": 4.087462841250339,
+          "latentBits": 0,
+          "outputCells": 289
+        },
+        {
+          "j": 16,
+          "observableBits": 4.087462841250339,
+          "latentBits": 0,
+          "outputCells": 289
+        },
+        {
+          "j": 318,
+          "observableBits": 4.087462841250339,
+          "latentBits": 0,
+          "outputCells": 289
+        }
+      ],
+      "latticeBits": 1272,
+      "guaranteedDepth": 318
+    },
+    {
+      "tag": "67/37",
+      "N": 17,
+      "shuffledPairs": 221,
+      "jointBits": 3.616874605956222,
+      "profile": [
+        {
+          "j": 0,
+          "observableBits": 0,
+          "latentBits": 3.616874605956222,
+          "outputCells": 1
+        },
+        {
+          "j": 1,
+          "observableBits": 0.6083925228047681,
+          "latentBits": 3.008482083151453,
+          "outputCells": 16
+        },
+        {
+          "j": 2,
+          "observableBits": 2.8476501590708785,
+          "latentBits": 0.769224446885343,
+          "outputCells": 140
+        },
+        {
+          "j": 4,
+          "observableBits": 3.616874605956222,
+          "latentBits": 0,
+          "outputCells": 221
+        },
+        {
+          "j": 8,
+          "observableBits": 3.616874605956222,
+          "latentBits": 0,
+          "outputCells": 221
+        },
+        {
+          "j": 16,
+          "observableBits": 3.616874605956222,
+          "latentBits": 0,
+          "outputCells": 221
+        },
+        {
+          "j": 318,
+          "observableBits": 3.616874605956222,
+          "latentBits": 0,
+          "outputCells": 221
+        }
+      ],
+      "latticeBits": 1272,
+      "guaranteedDepth": 318
+    },
+    {
+      "tag": "67/73",
+      "N": 17,
+      "shuffledPairs": 289,
+      "jointBits": 4.087462841250339,
+      "profile": [
+        {
+          "j": 0,
+          "observableBits": 0,
+          "latentBits": 4.087462841250339,
+          "outputCells": 1
+        },
+        {
+          "j": 1,
+          "observableBits": 0.9338775550950116,
+          "latentBits": 3.153585286155327,
+          "outputCells": 16
+        },
+        {
+          "j": 2,
+          "observableBits": 3.3615893116688906,
+          "latentBits": 0.7258735295814485,
+          "outputCells": 176
+        },
+        {
+          "j": 4,
+          "observableBits": 4.087462841250339,
+          "latentBits": 0,
+          "outputCells": 289
+        },
+        {
+          "j": 8,
+          "observableBits": 4.087462841250339,
+          "latentBits": 0,
+          "outputCells": 289
+        },
+        {
+          "j": 16,
+          "observableBits": 4.087462841250339,
+          "latentBits": 0,
+          "outputCells": 289
+        },
+        {
+          "j": 318,
+          "observableBits": 4.087462841250339,
+          "latentBits": 0,
+          "outputCells": 289
+        }
+      ],
+      "latticeBits": 1272,
+      "guaranteedDepth": 318
+    }
+  ],
+  "synthetic": [
+    {
+      "tag": "same-prime-copy-3",
+      "jointBits": 1.584962500721156,
+      "firstObservedBits": 0,
+      "lastLatentBits": 1.584962500721156
+    },
+    {
+      "tag": "same-prime-copy-5",
+      "jointBits": 2.321928094887362,
+      "firstObservedBits": 0,
+      "lastLatentBits": 2.321928094887362
+    },
+    {
+      "tag": "same-prime-copy-7",
+      "jointBits": 2.807354922057604,
+      "firstObservedBits": 0,
+      "lastLatentBits": 2.807354922057604
+    },
+    {
+      "tag": "coprime-3-5-1",
+      "jointBits": 0.13215212319557956,
+      "firstObservedBits": 0.13215212319557956,
+      "lastLatentBits": 0
+    },
+    {
+      "tag": "coprime-3-5-2",
+      "jointBits": 0.1274355109867805,
+      "firstObservedBits": 0.1274355109867805,
+      "lastLatentBits": 0
+    },
+    {
+      "tag": "coprime-3-5-3",
+      "jointBits": 0.13215212319557956,
+      "firstObservedBits": 0.13215212319557956,
+      "lastLatentBits": 0
+    },
+    {
+      "tag": "coprime-5-7-1",
+      "jointBits": 0.1457630015511979,
+      "firstObservedBits": 0.05413121616782812,
+      "lastLatentBits": 0
+    },
+    {
+      "tag": "coprime-5-7-2",
+      "jointBits": 0.12992962026893734,
+      "firstObservedBits": 0.06813554315667028,
+      "lastLatentBits": 0
+    },
+    {
+      "tag": "coprime-5-7-3",
+      "jointBits": 0.14732684935216528,
+      "firstObservedBits": 0.058144265265878126,
+      "lastLatentBits": 0
+    },
+    {
+      "tag": "coprime-7-11-1",
+      "jointBits": 0.14705078774587022,
+      "firstObservedBits": 0.015673008050017062,
+      "lastLatentBits": 0
+    },
+    {
+      "tag": "coprime-7-11-2",
+      "jointBits": 0.12937040562387014,
+      "firstObservedBits": 0.03855296530113621,
+      "lastLatentBits": 0
+    },
+    {
+      "tag": "coprime-7-11-3",
+      "jointBits": 0.15337095942060774,
+      "firstObservedBits": 0.01101676357212304,
+      "lastLatentBits": 0
+    }
+  ],
+  "actual": [
+    {
+      "B": 31,
+      "N": 8,
+      "counts": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "fullOrderReference": "1/8",
+      "empiricalQuantized": "1/4",
+      "twiceTV": "1/2",
+      "trueOutputParity": "-1/4",
+      "carryFlips": 4
+    },
+    {
+      "B": 67,
+      "N": 17,
+      "counts": [
+        3,
+        4,
+        3,
+        1,
+        4,
+        0,
+        1,
+        1
+      ],
+      "fullOrderReference": "-1/3",
+      "empiricalQuantized": "-7/17",
+      "twiceTV": "11/17",
+      "trueOutputParity": "-1/17",
+      "carryFlips": 7
+    }
+  ]
+}
