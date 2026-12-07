@@ -1,0 +1,119 @@
+{
+  "T": 448,
+  "depth": 64,
+  "prefix": "3243f6a8885a308d313198a2e03707344a4093822299f31d0082efa98ec4e6c8",
+  "matched": 48,
+  "end": 144,
+  "local": 1504,
+  "pair": 20880,
+  "env": 864,
+  "anchorChecks": 288,
+  "interval": 384,
+  "forces": 576,
+  "binary": 192,
+  "nontrivial": 192,
+  "rows": [
+    {
+      "kind": "normal",
+      "localRows": [
+        {
+          "n": 49,
+          "protected": [
+            "3",
+            "5",
+            "7"
+          ],
+          "precision": 6,
+          "conductorBits": 276,
+          "stepLog2Upper": -206
+        },
+        {
+          "n": 81,
+          "protected": [
+            "3",
+            "5",
+            "7"
+          ],
+          "precision": 7,
+          "conductorBits": 457,
+          "stepLog2Upper": -379
+        },
+        {
+          "n": 121,
+          "protected": [
+            "3",
+            "5",
+            "7",
+            "11"
+          ],
+          "precision": 7,
+          "conductorBits": 689,
+          "stepLog2Upper": -576
+        },
+        {
+          "n": 144,
+          "protected": [
+            "3",
+            "5",
+            "7",
+            "11"
+          ],
+          "precision": 8,
+          "conductorBits": 812,
+          "stepLog2Upper": -687
+        }
+      ]
+    },
+    {
+      "kind": "sparse_nonnormal",
+      "localRows": [
+        {
+          "n": 49,
+          "protected": [
+            "3",
+            "5",
+            "7"
+          ],
+          "precision": 6,
+          "conductorBits": 276,
+          "stepLog2Upper": -206
+        },
+        {
+          "n": 81,
+          "protected": [
+            "3",
+            "5",
+            "7"
+          ],
+          "precision": 7,
+          "conductorBits": 457,
+          "stepLog2Upper": -379
+        },
+        {
+          "n": 121,
+          "protected": [
+            "3",
+            "5",
+            "7",
+            "11"
+          ],
+          "precision": 7,
+          "conductorBits": 689,
+          "stepLog2Upper": -576
+        },
+        {
+          "n": 144,
+          "protected": [
+            "3",
+            "5",
+            "7",
+            "11"
+          ],
+          "precision": 8,
+          "conductorBits": 812,
+          "stepLog2Upper": -687
+        }
+      ]
+    }
+  ]
+}
