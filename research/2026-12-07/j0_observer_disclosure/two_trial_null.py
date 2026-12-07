@@ -57,7 +57,17 @@ def run():
     # A tie at unlabelled doubling clocks also occurs at another parameter.
     assert radial(F(2),F(1,2))==radial(F(2),F(1))
     assert radial(F(2),F(1))!=F(7,5)
-    return {"ordered_rational_candidates":len(bank),"maximum_comparisons":max(durations),
+    order_checks=0
+    clocks=(F(1,7),F(1,2),F(1),F(2),F(3),F(7))
+    for c,level in product((F(1),F(2),F(5)), (F(1,2),F(1),F(4,3))):
+        B=c*level
+        def excess(x):
+            return 1/(c/x+B+c*x/2)
+        for x,y in product(clocks, repeat=2):
+            assert sign(excess(y)-excess(x))==sign(radial(F(1,2),y)-radial(F(1,2),x))
+            order_checks+=1
+        assert (excess(F(1))/excess(F(3))==F(17,15)) == (B==c)
+    return {"ordinal_comparisons_on_broader_grammar":order_checks,"ordered_rational_candidates":len(bank),"maximum_comparisons":max(durations),
             "unknown_origin_invariants":trials,"genuine_equal_readings":["7/5","7/5"],
             "false_tie_without_absolute_clock":str(radial(F(2),F(1)))}
 
