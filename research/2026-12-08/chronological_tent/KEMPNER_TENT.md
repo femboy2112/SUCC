@@ -1,0 +1,26 @@
+# A fixed badly approximable amplitude with asymptotically complete tube occupation
+
+The [selected-source escape](SEED_REFLECTION.md) uses the irrationality measure of π to force an unnormalized deficit of order at least B on bounded chains of shells. How much could such an argument prove from Diophantine approximation alone? The existing SUCC [Kempner comparison](../../2026-11-17/causal_clock_scrambling/BBP_IMPULSE_MELLIN_FILTER.md) gives an exact boundary when fed through the SP2 cofactor, moving tube and signed far tent.
+
+**Comparison theorem.** Keep the original four injections at every clock. Choose the single real seed s=X−π/16, with X=Σ_{j≥0}16^(−2ʲ). The completed orbit is z_n={16ⁿX}. This amplitude is badly approximable. Nevertheless on every sufficiently late integer shell the ordered SP2 tracking count divided by B² tends to one, and the normalized signed PS far tent tends to 15. More precisely, write D_B=Σ_far[15−K(v_l−v_n)], with both orders, and let a be the distance from B to the next strictly greater power of two. Then
+
+    D_B/B = (512/15)(1−16^(−a)+16^(−2a)) + o(1).
+
+In particular its lower and upper limits are 482/15 and 512/15. This comparison has a fixed seed across all shells. Changing the completed amplitude removes the literal zero-seed selection and its binary source obligation.
+
+**Diophantine input.** Put κ=Σ_{j≥0}2^(−2ʲ). Then X=κ−3/4 exactly. Van der Poorten and Shallit, Theorem 2, give bounded continued-fraction partial quotients for 2κ (take all positive signs). Thus 2κ is badly approximable. The affine relation 2κ=2X+3/2 preserves bad approximability: a rational p/q near X yields a rational of denominator at most 2q near 2κ at exactly twice the error. Hence |X−p/q|≥c/q² for a positive fixed c and all q≥1. This is stronger than any upper exponent bound used for the selected escape. [Folded Continued Fractions, Theorem 2](https://web.williams.edu/Mathematics/sjmiller/public_html/book/papers/vdp/PoortenShallit_FoldedContFrac.pdf)
+
+**Tracking density.** All base-16 digits of X are zero except a one at each power-of-two address. Take M=ceil(5 log₁₆ B). A clock with no one in the following M positions has 0≤z_n≤16^(−M)≤B^(−5). Only O(log B) clocks in [B,2B) fail, since each possible impulse in (B,2B+M] excludes at most M predecessors and there are at most two such impulses eventually. Any pair of retained clocks has completed distance at most B^(−5). To test the authentic moving center on this changed-seed orbit, add the SP2 center error at most h/(10B⁴) and the cofactor remainder at most 1/H_B. The result is within h/[B³(1+floor(log₂ B))] for every sufficiently late shell and every h≥1. The excluded PS near pairs cost o(B²). Thus P_B tends to one. Their cofactor distances tend uniformly to zero, so the normalized signed far sum tends to 15.
+
+**Price of the sparse impulses.** Let t=B+a be the power of two in (B,2B]. For z_n the next impulse is t or 2t. For a fixed future digit at u, its contribution at clock n<u is 16^(n−u). Contributions from all digits after 2t sum to O(16^(−B)) over the shell. Two geometric sums now give
+
+    Σ_{B≤n<2B} z_n
+       = (1−16^(−a))/15 + 16^(−2a)(1−16^(−B))/15 + O(16^(−B)).
+
+Also Σ sqrt(z_n)=O(1) uniformly: before the next digit u one has z_n≤(16/15)16^(n−u), and there are two geometric runs. Hence Σ_{n,l} min(z_n,z_l)≤(Σ sqrt(z_n))²=O(1). The identity |x−y|=x+y−2 min(x,y) yields Σ_{n,l}|z_n−z_l|=2B Σ z_n+O(1). Over the shell 0≤z_n≤1/16+O(16^(−B)), since two consecutive future impulses are separated by at least B clock ticks. Replacing the linear cost 256|z_n−z_l| by the clipped circle cost min(16,256‖z_n−z_l‖) changes its sum by o(1).
+
+Transporting z_n to v_n costs O(1) in the full sum, by the 256-Lipschitz bound and the uniform real displacement O(B⁻²+H_B⁻¹) per clock. To remove the near pairs at the improved scale o(B), each clock has at most m_B=o(B) excluded neighbors. In completed coordinates their total clipped cost is at most 512 m_B Σ z_n=o(B); the same O(1) transport estimate applies on the mask. Dividing by B gives the stated leading coefficient. At B=2ʲ−1 one has a=1. On dyadic B, a=B. Monotonicity of 1−u+u² for 0≤u≤1/16 yields the two limits on all shell starts.
+
+The control retains the forcing, the real analytic center, the PS mask and strong irrationality protection. A proof requiring superlinear deficit or ruling out a positive tracking density needs further selection information about π. The parity decoder and old winding data identify concrete places that extra information can enter. [Zero-seed finite hits](TRACKING_CENSUS.md) · [Signed occupation inequality](SIGNED_OCCUPATION.md)
+
+**Finite calibration.** At B=4095 the certified lower count is 16,440,420 out of 16,554,098 ordered far pairs. At B=4096 it is 16,440,420 out of 16,562,242. The corresponding cofactor far deficits per B lie in [31.959638,31.961567] and [33.947473,33.949402]. The leading terms for these two placements are approximately 32.133333 and 34.133333. The finite intervals enclose the actual deficits, including grid and tail error. The asymptotic formula allows a vanishing difference as B increases. [Exact probe](kempner_shadow.py) · [Eight comparison shells](kempner_shadow_receipt.json)

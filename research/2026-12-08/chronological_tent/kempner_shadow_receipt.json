@@ -1,0 +1,182 @@
+{
+  "comparison_seed": "K-pi/16",
+  "interval_unit": "one millionth",
+  "shells": [
+    {
+      "B": 127,
+      "next_power_offset": 1,
+      "SP_gap_blocks": 2,
+      "completed_digits_retained": 16,
+      "zero_digit_run": 9,
+      "clean_clocks": 119,
+      "ordered_far_pairs": 14246,
+      "certified_far_tube_hits_at_least": 12400,
+      "raw_full_deficit_over_B_micro_interval": [
+        31846579,
+        31909572
+      ],
+      "raw_far_deficit_over_B_micro_interval": [
+        30079259,
+        30134898
+      ],
+      "asymptotic_leading_micro_interval": [
+        32133333,
+        32133334
+      ]
+    },
+    {
+      "B": 128,
+      "next_power_offset": 128,
+      "SP_gap_blocks": 2,
+      "completed_digits_retained": 16,
+      "zero_digit_run": 9,
+      "clean_clocks": 119,
+      "ordered_far_pairs": 14488,
+      "certified_far_tube_hits_at_least": 12400,
+      "raw_full_deficit_over_B_micro_interval": [
+        33799861,
+        33862362
+      ],
+      "raw_far_deficit_over_B_micro_interval": [
+        32439024,
+        32494293
+      ],
+      "asymptotic_leading_micro_interval": [
+        34133333,
+        34133334
+      ]
+    },
+    {
+      "B": 255,
+      "next_power_offset": 1,
+      "SP_gap_blocks": 3,
+      "completed_digits_retained": 16,
+      "zero_digit_run": 10,
+      "clean_clocks": 246,
+      "ordered_far_pairs": 59016,
+      "certified_far_tube_hits_at_least": 54762,
+      "raw_full_deficit_over_B_micro_interval": [
+        31990518,
+        32021892
+      ],
+      "raw_far_deficit_over_B_micro_interval": [
+        29726416,
+        29754890
+      ],
+      "asymptotic_leading_micro_interval": [
+        32133333,
+        32133334
+      ]
+    },
+    {
+      "B": 256,
+      "next_power_offset": 256,
+      "SP_gap_blocks": 3,
+      "completed_digits_retained": 16,
+      "zero_digit_run": 10,
+      "clean_clocks": 246,
+      "ordered_far_pairs": 59528,
+      "certified_far_tube_hits_at_least": 54762,
+      "raw_full_deficit_over_B_micro_interval": [
+        33966597,
+        33997848
+      ],
+      "raw_far_deficit_over_B_micro_interval": [
+        33134244,
+        33162630
+      ],
+      "asymptotic_leading_micro_interval": [
+        34133333,
+        34133334
+      ]
+    },
+    {
+      "B": 1023,
+      "next_power_offset": 1,
+      "SP_gap_blocks": 3,
+      "completed_digits_retained": 16,
+      "zero_digit_run": 13,
+      "clean_clocks": 1011,
+      "ordered_far_pairs": 1016778,
+      "certified_far_tube_hits_at_least": 992778,
+      "raw_full_deficit_over_B_micro_interval": [
+        32097734,
+        32105555
+      ],
+      "raw_far_deficit_over_B_micro_interval": [
+        31563617,
+        31571216
+      ],
+      "asymptotic_leading_micro_interval": [
+        32133333,
+        32133334
+      ]
+    },
+    {
+      "B": 1024,
+      "next_power_offset": 1024,
+      "SP_gap_blocks": 4,
+      "completed_digits_retained": 16,
+      "zero_digit_run": 13,
+      "clean_clocks": 1011,
+      "ordered_far_pairs": 1010794,
+      "certified_far_tube_hits_at_least": 984880,
+      "raw_full_deficit_over_B_micro_interval": [
+        34091649,
+        34099462
+      ],
+      "raw_far_deficit_over_B_micro_interval": [
+        33489854,
+        33497386
+      ],
+      "asymptotic_leading_micro_interval": [
+        34133333,
+        34133334
+      ]
+    },
+    {
+      "B": 4095,
+      "next_power_offset": 1,
+      "SP_gap_blocks": 5,
+      "completed_digits_retained": 16,
+      "zero_digit_run": 15,
+      "clean_clocks": 4081,
+      "ordered_far_pairs": 16554098,
+      "certified_far_tube_hits_at_least": 16440420,
+      "raw_full_deficit_over_B_micro_interval": [
+        32124440,
+        32126394
+      ],
+      "raw_far_deficit_over_B_micro_interval": [
+        31959638,
+        31961567
+      ],
+      "asymptotic_leading_micro_interval": [
+        32133333,
+        32133334
+      ]
+    },
+    {
+      "B": 4096,
+      "next_power_offset": 4096,
+      "SP_gap_blocks": 5,
+      "completed_digits_retained": 16,
+      "zero_digit_run": 15,
+      "clean_clocks": 4081,
+      "ordered_far_pairs": 16562242,
+      "certified_far_tube_hits_at_least": 16440420,
+      "raw_full_deficit_over_B_micro_interval": [
+        34122912,
+        34124866
+      ],
+      "raw_far_deficit_over_B_micro_interval": [
+        33947473,
+        33949402
+      ],
+      "asymptotic_leading_micro_interval": [
+        34133333,
+        34133334
+      ]
+    }
+  ]
+}

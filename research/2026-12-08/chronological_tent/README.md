@@ -15,6 +15,8 @@ Main XXVII isolates a narrow moving tube in the signed comparison for base-16 no
 
 The counts use the PS prime-birth far mask and the SP2 radius h/[B³(1+floor(log₂ B))], with h the positive lag. The denominator B² counts both orders including the conventional normalization for omitted pairs. All changes of seed are identified in the relevant proofs. In the old-carry variation the label zero denotes zero *offset* from the observed carry. In the winding calculation the residue labels the absolute entering numerator.
 
+An explicit fixed comparison seed retains the four BBP injections and has a badly approximable completed amplitude. Its tube mass tends to one on **every** shell, and its deficit from maximum has a closed linear-order asymptotic sensitive to the position of the next power of two. This prices exactly how little a strong irrationality bound alone can exclude. [Kempner tent theorem](KEMPNER_TENT.md)
+
 ## Reproduction
 
 From this directory run any of the following with Python 3. Each script prints its checked-in JSON receipt to stdout. The census supplies the address list for two independent follow-up calculations. The direct control also measures the signed tent on all far pairs in its fourteen shells, including the signed contributions inside and outside the narrow tube.
@@ -29,6 +31,7 @@ From this directory run any of the following with Python 3. Each script prints i
 | [winding_budget.py](winding_budget.py) | [Winding reconstruction and adverse carries](winding_budget_receipt.json) |
 | [signed_occupation.py](signed_occupation.py) | [Collision inequality controls](signed_occupation_receipt.json) |
 | [harmonic_seam.py](harmonic_seam.py) | [Harmonic and asymptotic checks](harmonic_seam_receipt.json) |
+| [kempner_shadow.py](kempner_shadow.py) | [Fixed badly approximable comparison](kempner_shadow_receipt.json) |
 | [seed_shadow.py](seed_shadow.py) | [Seed reflection and rational shadows](seed_shadow_receipt.json) |
 
 The note uses the exact register from [the chronological conductor](../../2026-12-07/principia_talisman_conductor/LOCAL_CONDUCTOR.md), [higher binary signatures](../../2026-12-07/interferentia_talisman/FRESH_RIGIDITY.md), [mixed differences](../../2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md), [the signed criterion](../../2026-12-07/principia_talisman_sweep/PRIMITIVE_CARRY.md) and [the every-tick spectral comparison](../../2026-12-07/persistent_mode_boundaries/ARC_DISCREPANCY.md). A proof of base-16 normality of π would still require controlling the signed fixed-width tent on the genuine zero seed.
