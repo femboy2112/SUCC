@@ -1,0 +1,179 @@
+{
+  "latticeChecks": 733,
+  "below": 12,
+  "above": 12,
+  "mutations": 504,
+  "thresholdRows": [
+    {
+      "nPower": 8,
+      "plusOne": false,
+      "intervalBits": 27,
+      "leastUniqueActual": 10,
+      "safeOrder": 10,
+      "weakOrder": 4,
+      "weakCount": "65025"
+    },
+    {
+      "nPower": 8,
+      "plusOne": true,
+      "intervalBits": 26,
+      "leastUniqueActual": 10,
+      "safeOrder": 10,
+      "weakOrder": 4,
+      "weakCount": "21846"
+    },
+    {
+      "nPower": 16,
+      "plusOne": false,
+      "intervalBits": 43,
+      "leastUniqueActual": 16,
+      "safeOrder": 16,
+      "weakOrder": 8,
+      "weakCount": "1048544"
+    },
+    {
+      "nPower": 16,
+      "plusOne": true,
+      "intervalBits": 42,
+      "leastUniqueActual": 16,
+      "safeOrder": 16,
+      "weakOrder": 8,
+      "weakCount": "349525"
+    },
+    {
+      "nPower": 32,
+      "plusOne": false,
+      "intervalBits": 75,
+      "leastUniqueActual": 26,
+      "safeOrder": 26,
+      "weakOrder": 16,
+      "weakCount": "268435455"
+    },
+    {
+      "nPower": 32,
+      "plusOne": true,
+      "intervalBits": 74,
+      "leastUniqueActual": 26,
+      "safeOrder": 26,
+      "weakOrder": 16,
+      "weakCount": "89478486"
+    },
+    {
+      "nPower": 64,
+      "plusOne": false,
+      "intervalBits": 139,
+      "leastUniqueActual": 48,
+      "safeOrder": 48,
+      "weakOrder": 32,
+      "weakCount": "17592186044415"
+    },
+    {
+      "nPower": 64,
+      "plusOne": true,
+      "intervalBits": 138,
+      "leastUniqueActual": 48,
+      "safeOrder": 48,
+      "weakOrder": 32,
+      "weakCount": "5864062014806"
+    },
+    {
+      "nPower": 128,
+      "plusOne": false,
+      "intervalBits": 267,
+      "leastUniqueActual": 91,
+      "safeOrder": 91,
+      "weakOrder": 64,
+      "weakCount": "75557863725914323419135"
+    },
+    {
+      "nPower": 128,
+      "plusOne": true,
+      "intervalBits": 266,
+      "leastUniqueActual": 90,
+      "safeOrder": 90,
+      "weakOrder": 64,
+      "weakCount": "25185954575304774473046"
+    },
+    {
+      "nPower": 256,
+      "plusOne": false,
+      "intervalBits": 523,
+      "leastUniqueActual": 176,
+      "safeOrder": 176,
+      "weakOrder": 128,
+      "weakCount": "1393796574908163946345982392040522594123775"
+    },
+    {
+      "nPower": 256,
+      "plusOne": true,
+      "intervalBits": 522,
+      "leastUniqueActual": 176,
+      "safeOrder": 176,
+      "weakOrder": 128,
+      "weakCount": "464598858302721315448660797346840864707926"
+    }
+  ],
+  "rankChecks": 64,
+  "separators": 192,
+  "reconstruction": 10,
+  "scalarNatural": 8,
+  "linearNatural": 4,
+  "recovered": 4,
+  "paths": 768,
+  "expectChecks": 3,
+  "varianceChecks": 3,
+  "naiveBias": 3,
+  "samplingRows": [
+    {
+      "name": "actual",
+      "record": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "targetMean": "1/2",
+      "correctedMean": "1/2",
+      "naiveConditionalMean": "199781/380800",
+      "sumErrorVariance": "107/24"
+    },
+    {
+      "name": "alternating",
+      "record": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "targetMean": "1/2",
+      "correctedMean": "1/2",
+      "naiveConditionalMean": "164837/456960",
+      "sumErrorVariance": "10211/1024"
+    },
+    {
+      "name": "one-block",
+      "record": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "targetMean": "1/2",
+      "correctedMean": "1/2",
+      "naiveConditionalMean": "754687/1713600",
+      "sumErrorVariance": "3167/384"
+    }
+  ]
+}
