@@ -1,0 +1,175 @@
+{
+  "cut": {
+    "source_terms_retained": 36,
+    "stored_bracket_width": "47/6869187039777395193171539620932511552879617638400",
+    "reference": "128-term Machin arctangent brackets and independent floor difference",
+    "warmup": [
+      [
+        0,
+        "1/6",
+        true
+      ],
+      [
+        0,
+        "1/5",
+        false
+      ]
+    ],
+    "fixed_holdouts": [
+      [
+        1,
+        "1/2",
+        false
+      ],
+      [
+        6,
+        "3/8",
+        true
+      ],
+      [
+        13,
+        "7/11",
+        false
+      ],
+      [
+        26,
+        "9/17",
+        false
+      ],
+      [
+        31,
+        "2/3",
+        false
+      ]
+    ],
+    "adaptive_holdouts": [
+      [
+        2,
+        "1/2",
+        false
+      ],
+      [
+        5,
+        "5/7",
+        false
+      ],
+      [
+        11,
+        "5/7",
+        false
+      ],
+      [
+        23,
+        "5/7",
+        false
+      ]
+    ],
+    "followup_opposite_branch_calibration": [
+      [
+        2,
+        "1/8",
+        true
+      ],
+      [
+        6,
+        "2/7",
+        true
+      ],
+      [
+        14,
+        "2/7",
+        true
+      ],
+      [
+        30,
+        "2/7",
+        false
+      ]
+    ],
+    "clock_96_query_half": {
+      "frozen": null,
+      "reference": true
+    },
+    "clock_1_query_half_missing_carry": true
+  },
+  "raw_port": {
+    "anchor": {
+      "n": 3,
+      "physical_clock": 5,
+      "fraction": "25642690061/36733296600"
+    },
+    "verified_n": [
+      4,
+      35
+    ],
+    "exact_matches": 32,
+    "reference_last_fraction": "5611200943783936958675955570784121331906097374561933307714656047976401518429212453321218689391/17320994632743862199798356006142354131554737960428522401123168626487255794474798779551128046600",
+    "reference_hex_nibbles": "2b1dfd1d65ca400670a3d56d02d15f65",
+    "omitted_forcing_hex_nibbles": "2b536023cfd19ea7e038015bf7836b8a",
+    "omitted_forcing_exact_mismatch_clocks": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "omitted_forcing_nibble_mismatch_clocks": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  }
+}
