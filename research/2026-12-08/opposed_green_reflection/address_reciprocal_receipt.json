@@ -1,0 +1,38 @@
+{
+  "zero_seed_valuations": 400,
+  "all_clock_pairs": 7800,
+  "certified_one_sided_real_errors": 400,
+  "residue_permutations": 50,
+  "unique_minimum_reverse_tower_checks": 120,
+  "changed_origin_seed_halting_the_valuation_checks": 10,
+  "rows": [
+    {
+      "order": 1,
+      "origin_odd_denominator_bits": 21,
+      "origin_numerator_valuation": 5,
+      "certified_period_lower_bound": 5,
+      "floor_10000_scaled_real_error": 11856
+    },
+    {
+      "order": 4,
+      "origin_odd_denominator_bits": 104,
+      "origin_numerator_valuation": 29,
+      "certified_period_lower_bound": 25,
+      "floor_10000_scaled_real_error": 46221
+    },
+    {
+      "order": 7,
+      "origin_odd_denominator_bits": 181,
+      "origin_numerator_valuation": 49,
+      "certified_period_lower_bound": 45,
+      "floor_10000_scaled_real_error": 71362
+    },
+    {
+      "order": 10,
+      "origin_odd_denominator_bits": 269,
+      "origin_numerator_valuation": 75,
+      "certified_period_lower_bound": 67,
+      "floor_10000_scaled_real_error": 93757
+    }
+  ]
+}

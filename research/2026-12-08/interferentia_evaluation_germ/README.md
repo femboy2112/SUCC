@@ -8,3 +8,5 @@ Additive child of #754. The user's J*0 intuition is formalized as evaluation ver
 - PROTOCOL.md, two executed exact probes and receipts, VALIDATION.md: scope, counts and provenance.
 
 No canonical source changes, main merge, full root/Lean/CI or proof of TARGET PS, pi normality or RH. #755 is a read-only parallel donor; its additional signed-filter and selected winding results are not merged or independently re-proved here.
+
+The [opposed reciprocal follow-up](../opposed_green_reflection/README.md) derives the unique order-one binary anchor, locates the unweighted continuation's far-left zeros and proves real equidistribution for a rational observable on the source-derived address approximants. It gives an exact selected-numerator criterion for the remaining π question.

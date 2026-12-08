@@ -1,0 +1,72 @@
+{
+  "actual_shells": [
+    {
+      "shell": 4,
+      "grid_bits": 57,
+      "floor_million_C": 29007,
+      "floor_million_tent": 3000000
+    },
+    {
+      "shell": 8,
+      "grid_bits": 126,
+      "floor_million_C": 16763,
+      "floor_million_tent": 2026179
+    },
+    {
+      "shell": 16,
+      "grid_bits": 249,
+      "floor_million_C": 18168,
+      "floor_million_tent": 1303452
+    },
+    {
+      "shell": 31,
+      "grid_bits": 525,
+      "floor_million_C": 3945,
+      "floor_million_tent": 436693
+    },
+    {
+      "shell": 32,
+      "grid_bits": 533,
+      "floor_million_C": 2948,
+      "floor_million_tent": 410762
+    },
+    {
+      "shell": 64,
+      "grid_bits": 1106,
+      "floor_million_C": 1201,
+      "floor_million_tent": 158054
+    },
+    {
+      "shell": 128,
+      "grid_bits": 2181,
+      "floor_million_C": 1331,
+      "floor_million_tent": 130478
+    }
+  ],
+  "conditioned_orders": [
+    {
+      "order": 1,
+      "odd_prime_retained": 17,
+      "binary_numerator_depth": 5,
+      "cells": 16,
+      "min_reduced_numerators_per_cell": 73,
+      "ensemble_size": 1183
+    },
+    {
+      "order": 2,
+      "odd_prime_retained": 17,
+      "binary_numerator_depth": 13,
+      "cells": 256,
+      "min_reduced_numerators_per_cell": 2493915,
+      "ensemble_size": 638443417
+    },
+    {
+      "order": 3,
+      "odd_prime_retained": 17,
+      "binary_numerator_depth": 19,
+      "cells": 4096,
+      "min_reduced_numerators_per_cell": 180736913,
+      "ensemble_size": 740298457793
+    }
+  ]
+}

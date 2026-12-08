@@ -1,0 +1,41 @@
+{
+  "consecutive_valuations_checked": 512,
+  "independent_moment_matches": 10,
+  "archimedean_checks": [
+    {
+      "order": 32,
+      "certified_floor_million_drift": 22630886,
+      "certified_floor_million_drift_step": 531305,
+      "rational_innovation_binary_depth": 385,
+      "approx_asymptotic_remainder_times_sqrt_k": -0.012266
+    },
+    {
+      "order": 64,
+      "certified_floor_million_drift": 38142324,
+      "certified_floor_million_drift_step": 447436,
+      "rational_innovation_binary_depth": 769,
+      "approx_asymptotic_remainder_times_sqrt_k": -0.011864
+    },
+    {
+      "order": 128,
+      "certified_floor_million_drift": 64221285,
+      "certified_floor_million_drift_step": 376530,
+      "rational_innovation_binary_depth": 1537,
+      "approx_asymptotic_remainder_times_sqrt_k": -0.011756
+    },
+    {
+      "order": 256,
+      "certified_floor_million_drift": 108074068,
+      "certified_floor_million_drift_step": 316743,
+      "rational_innovation_binary_depth": 3073,
+      "approx_asymptotic_remainder_times_sqrt_k": -0.011761
+    },
+    {
+      "order": 512,
+      "certified_floor_million_drift": 181819864,
+      "certified_floor_million_drift_step": 266399,
+      "rational_innovation_binary_depth": 6145,
+      "approx_asymptotic_remainder_times_sqrt_k": -0.011808
+    }
+  ]
+}

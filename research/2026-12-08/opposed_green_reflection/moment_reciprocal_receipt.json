@@ -1,0 +1,53 @@
+{
+  "source_checks": [
+    {
+      "order": 1,
+      "clock_count": 20,
+      "minimum_binary_depth": 2,
+      "maximum_binary_depth": 6
+    },
+    {
+      "order": 2,
+      "clock_count": 20,
+      "minimum_binary_depth": 2,
+      "maximum_binary_depth": 10
+    },
+    {
+      "order": 3,
+      "clock_count": 20,
+      "minimum_binary_depth": 4,
+      "maximum_binary_depth": 13
+    },
+    {
+      "order": 4,
+      "clock_count": 20,
+      "minimum_binary_depth": 4,
+      "maximum_binary_depth": 8
+    },
+    {
+      "order": 5,
+      "clock_count": 20,
+      "minimum_binary_depth": 6,
+      "maximum_binary_depth": 14
+    },
+    {
+      "order": 8,
+      "clock_count": 20,
+      "minimum_binary_depth": 8,
+      "maximum_binary_depth": 12
+    },
+    {
+      "order": 12,
+      "clock_count": 20,
+      "minimum_binary_depth": 12,
+      "maximum_binary_depth": 16
+    },
+    {
+      "order": 16,
+      "clock_count": 20,
+      "minimum_binary_depth": 16,
+      "maximum_binary_depth": 20
+    }
+  ],
+  "coefficient_derivation": "Stirling transform of shifted rational germ"
+}
