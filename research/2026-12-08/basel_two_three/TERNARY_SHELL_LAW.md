@@ -1,4 +1,4 @@
-# The chronological binary radix mixes every free ternary digit
+# The chronological binary radix equidistributes every free ternary digit
 
 Use the zero-seeded four-lane rational prefix U_n from [the leading-digit theorem](TERNARY_LEADING_DIGITS.md). In a complete shell let A=⌊log₃(8n)⌋, x=8n/3ᴬ∈[1,3), and sample the integers n in that shell with equal weight. Write H₁ for multiplicative Haar probability on 1+3ℤ₃, and H₂ for its translate to 2+3ℤ₃. As A increases through either parity, the full laws of 3ᴬ U_n converge weakly in ℤ₃ as follows.
 
@@ -7,7 +7,7 @@ Use the zero-seeded four-lane rational prefix U_n from [the leading-digit theore
 | Even | H₁ |
 | Odd | ½ H₁ + ⅙ (3H₁) + ⅙ (3H₂) + ⅙ (9H₂) |
 
-Here kH means the image of the probability measure under multiplication by k. Thus after fixing the valuation and first unit digit supplied by the active lane weights, all higher ternary digits become jointly uniform under the shell average. The chronological power 16ⁿ effects that mixing. The measure concerns locally normalized rational numerators at the ternary place. It supplies no theorem equating their Haar law to the real circle distribution of the projected rational prefixes.
+Here kH means the image of the probability measure under multiplication by k. Thus after fixing the valuation and first unit digit supplied by the active lane weights, all higher ternary digits become jointly uniform under the shell average. The chronological power 16ⁿ traverses the unit residues. The measure concerns locally normalized rational numerators at the ternary place. It supplies no theorem equating their Haar law to the real circle distribution of the projected rational prefixes.
 
 ## An explicit map from a real significand to the local numerator
 
@@ -33,3 +33,13 @@ Fix h≥1 and A≥h−1. Set P=3^(h−1). Modulo 3ʰ the order of 16 is P since 
 For any fixed x the independent residue sweeps 16ⁿ through the entire subgroup 1+3ℤ/3ʰℤ. Multiplication by F_a(x) makes the output uniform on the coset determined by its valuation and leading unit digit, with the natural reduction modulo 3ʰ. The [depth proof](TERNARY_LEADING_DIGITS.md) yields the leading residues of 3ᴰ16^(−n)U_n for D=v₃(den U_n). For A even, and for A odd with x≥2, the unique top contribution has residue 1. For the other odd-shell intervals the sum at the top surviving level is 1, 2, 2 in order. These are also the chart's first nonzero residues, either directly from its formula, or by sampling the dense set of sufficiently large fixed-parity shells in each constant residue cell. Hence averaging the coset laws over uniform x∈[1,3) gives exactly the table above. The domain lengths for the odd shell are 1 for [2,3) and 1/3 each for [1,4/3), [4/3,5/3), [5/3,2).
 
 **Finite calibration.** The [independent modular-prefix comparison](ternary_shell_law.py) checks the chart through its full precision A+1, the finite coset TV bound on complete shells, and a mutation removing the lane-dependent chronological factors. The exact local law and its finite precision bound are analytic conclusions. The [rational locked comparison](DENOMINATOR_TWIN.md) explains which real implication remains open.
+
+## Uniform digits at one clock and correlations between clocks
+
+Write Z_n=3ᴬU_n on a complete shell and sample its S clocks uniformly. Fix a precision h≤A+1 and an integer window H. Outside O(3^h(H+1)) exceptional starting clocks, including the right endpoint, the chart at precision h has no boundary throughout the next H steps. Consequently, simultaneously for 0≤k≤H,
+
+    Z_(n+k) ≡ 16^k Z_n  (mod 3^h).
+
+For 3^h H=o(S) (and 3^h=o(S)) the exceptional fraction vanishes. At fixed precision and finitely many lags, the limiting law is therefore one draw Z from the table followed by its deterministic iterates 16^k Z. The one-time uniform law can coexist with complete time predictability once the current residue is known.
+
+For example on even shells the event E={Z≡1 mod 9} has limiting mass 1/3. The limiting probability of E both now and k clocks later is 1/3 when 3 divides k and zero otherwise. The three residues follow 1→7→4→1. Thus the limiting local dynamical system fails the ordinary strong-mixing test, which would require these probabilities to tend to 1/9 as k grows. This is a direct source-specific discriminator between uniform occupation and loss of chronological correlation.
