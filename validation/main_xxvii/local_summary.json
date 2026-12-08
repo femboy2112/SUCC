@@ -1,0 +1,483 @@
+{
+  "head": "98d5fe0e6dd5ad7a96bb3e8ebc74adc0fa5c46f5",
+  "tree": "71ffbe139034aab75b5bc55fc5abc5f3db978063",
+  "status": "PASS",
+  "scope": "Local exact-candidate replay. Hosted state and main promotion are separate.",
+  "environment": {
+    "head": "98d5fe0e6dd5ad7a96bb3e8ebc74adc0fa5c46f5",
+    "tree": "71ffbe139034aab75b5bc55fc5abc5f3db978063",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "versions": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "sympy": "1.14.0",
+      "mpmath": "1.3.0"
+    },
+    "commands": {
+      "git": "git version 2.56.1",
+      "node": "v24.22.3",
+      "lean_core": "Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)",
+      "lean_wilson": "Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)"
+    },
+    "thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "root_native": {
+    "tests": 15092,
+    "skipped": 0
+  },
+  "command_count": 36,
+  "root_checks": [
+    {
+      "name": "source index",
+      "command": "python scripts/main_xxvii_source_index.py --audit-candidate",
+      "exit": 0,
+      "result_file": "source-index.log",
+      "result_sha256": "fc6a26efa2e0d9d3b1868562b594168ed5020901d69553377c84b9809786ccec"
+    },
+    {
+      "name": "full PR replay",
+      "command": "python docs/integration/main_xxvii/check_census.py --deep",
+      "exit": 0,
+      "result_file": "census.log",
+      "result_sha256": "cf61cbf7654bc52a40b9455bdbfa4f28b1d631e78bc66c16d79426341abd7dd5"
+    },
+    {
+      "name": "library registry",
+      "command": "python docs/principia/registry.py --check",
+      "exit": 0,
+      "result_file": "registry.log",
+      "result_sha256": "07e979b8829b5503aa75ed50af34de9053f1f56ee1bfa111a230dfbf5783a4a0"
+    },
+    {
+      "name": "local navigation",
+      "command": "python /tmp/main-xxvii-validation/links.py",
+      "exit": 0,
+      "result_file": "links.json",
+      "result_sha256": "b4abc7e21be179581a0d19d23d58af64f5fc1a439940eacc3b00a1dad2f6ac0a"
+    }
+  ],
+  "research": {
+    "xxiv": {
+      "commands": 21,
+      "unittest_executions": 148,
+      "status": "PASS"
+    },
+    "xxv": {
+      "commands": 12,
+      "unittest_executions": 249,
+      "status": "PASS"
+    },
+    "xxvi": {
+      "commands": 47,
+      "unittest_executions": 1116,
+      "status": "PASS"
+    }
+  },
+  "exact_donor_probes": 34,
+  "exact_comparisons": "JSON values with exact decimal parsing, or text with an optional terminal newline.",
+  "prerequisites": "Lean 4.14.0 and 4.32.0. The pinned XXV mathlib binary cache returned HTTP 403. The single source build of the original pinned dependency graph provided compiled imports.",
+  "evidence_scope": "The zero-seeded selected far-pair saving remains open. These data cover the scoped finite identities, local implementations, and encoded Lean statements.",
+  "dependency_build": {
+    "last_lake_build_count": [
+      2109,
+      2109
+    ],
+    "log_sha256": "b2456bd43dafa25e37080a15606c576e43eb89ecab19d89bac079210d696dabe",
+    "pins_and_commands": "recipe/dependency-build.json"
+  },
+  "verified_compiler_releases": [
+    {
+      "version": "4.14.0",
+      "source": ".github/workflows/mathlib_bridge.yml",
+      "archive_url": "https://github.com/leanprover/lean4/releases/download/v4.14.0/lean-4.14.0-linux.tar.zst",
+      "expected_sha256": "320f18e7d58271d95fced740522b5a5ed41b85b2af5bf0e8ab9a8dbc380e450a",
+      "verified_archive_sha256": "320f18e7d58271d95fced740522b5a5ed41b85b2af5bf0e8ab9a8dbc380e450a",
+      "installed_compiler_runtime_files_matched": 2343,
+      "verified_bytes": 1066768290,
+      "scope": "Regular files in release bin/ and lib/lean/",
+      "mismatches": []
+    },
+    {
+      "version": "4.32.0",
+      "source": "research/2026-11-13/yang_mills_succ/coupled_wilson/replay_receipts/bounded_replay.json",
+      "archive_url": "https://github.com/leanprover/lean4/releases/download/v4.32.0/lean-4.32.0-linux.tar.zst",
+      "expected_sha256": "fca846f3588724a38ad19ee40292c67cb7438d7555903372e3308eef795ba516",
+      "verified_archive_sha256": "fca846f3588724a38ad19ee40292c67cb7438d7555903372e3308eef795ba516",
+      "installed_compiler_runtime_files_matched": 12185,
+      "verified_bytes": 2734441462,
+      "scope": "Regular files in release bin/ and lib/lean/",
+      "mismatches": []
+    }
+  ],
+  "formal": {
+    "zsc_mathlib_pin": "4bbdccd9c5f862bf90ff12f0a9e2c8be032b9a84",
+    "zsc_theorems": 33,
+    "zsc_negative_controls": 9,
+    "zsc_status": "KERNEL_CHECKED",
+    "principia_ancestral_exports": 9,
+    "principia_ancestral_controls": 2,
+    "observatoris_declarations": 18,
+    "observatoris_controls": 2,
+    "archived_standalone_4_14_cores": 7,
+    "archived_swm_topology_replay": "PASS"
+  },
+  "cross_release_controls": {
+    "head": "98d5fe0e6dd5ad7a96bb3e8ebc74adc0fa5c46f5",
+    "tree": "71ffbe139034aab75b5bc55fc5abc5f3db978063",
+    "checks": [
+      {
+        "generation": "xxiv",
+        "historical_release": "071ce1e0ee6ab8f8c07113e901131aa646d6b95d",
+        "candidate": "98d5fe0e6dd5ad7a96bb3e8ebc74adc0fa5c46f5",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "scripts/main_xxiv_manifest.py",
+          "--check",
+          "docs/SUCC_MAIN_XXIV_INTEGRATION_MANIFEST_2026-11-11.json",
+          "--integration",
+          "98d5fe0e6dd5ad7a96bb3e8ebc74adc0fa5c46f5"
+        ],
+        "exit_code": 1,
+        "log": "xxiv.log",
+        "log_sha256": "6d1dc480555689ef837e158baf90c712dd93749f53a196262a9c27822c2b1c1a",
+        "mismatches": 14,
+        "diagnostics_without_changed_path": [],
+        "changed_since_release": 3643
+      },
+      {
+        "generation": "xxv",
+        "historical_release": "db9fb4b84672050efa79b13377f1e73364598a14",
+        "candidate": "98d5fe0e6dd5ad7a96bb3e8ebc74adc0fa5c46f5",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "scripts/main_xxv_manifest.py",
+          "--check",
+          "docs/SUCC_MAIN_XXV_INTEGRATION_MANIFEST_2026-11-12.json",
+          "--integration",
+          "98d5fe0e6dd5ad7a96bb3e8ebc74adc0fa5c46f5"
+        ],
+        "exit_code": 1,
+        "log": "xxv.log",
+        "log_sha256": "f005d29d170e9a0e17bd718ec2275f03f32153fa5ef1d4210869e4b67864c580",
+        "mismatches": 8,
+        "diagnostics_without_changed_path": [],
+        "changed_since_release": 3530
+      },
+      {
+        "generation": "xxvi",
+        "historical_release": "81be6b897ae980b801a3b9de9e22ef81e8360bfb",
+        "candidate": "98d5fe0e6dd5ad7a96bb3e8ebc74adc0fa5c46f5",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "scripts/main_xxvi_manifest.py",
+          "--check",
+          "docs/SUCC_MAIN_XXVI_INTEGRATION_MANIFEST_2026-11-16.json",
+          "--integration",
+          "98d5fe0e6dd5ad7a96bb3e8ebc74adc0fa5c46f5"
+        ],
+        "exit_code": 1,
+        "log": "xxvi.log",
+        "log_sha256": "8fbb6fdd49681d04b943caf2e3ac66fe0b4c84668790443b7dd27190eb5cf23c",
+        "mismatches": 2078,
+        "diagnostics_without_changed_path": [],
+        "changed_since_release": 2075
+      }
+    ],
+    "scope": "Cross-release diagnostic. Each earlier manifest separately passed its exact historical release. A new generation is expected to differ where archived release claims are byte-exact."
+  },
+  "commands": [
+    {
+      "name": "archived-swm",
+      "seconds": 2.957,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "632dbbf4d7baad3430df0e7b053b70f03bbf4b5cc7f59dfb796093af1639ca59"
+    },
+    {
+      "name": "catalog",
+      "seconds": 4.159,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "c3e5ceae07ebeeff737c35c46e6d36f13f5bfc1e77bec6e9244b50fa7ba52952"
+    },
+    {
+      "name": "duck-dependencies",
+      "seconds": 0.185,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "b72315ee85b272cb54f778d3ed363d54b51ca0806af6add1c02278898bf852ab"
+    },
+    {
+      "name": "endpoint-shell",
+      "seconds": 3.672,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "a8515ee77c4c9b73333ec144dfa77696d7b693bede08e225e1c34bebe38e5ccd"
+    },
+    {
+      "name": "future-safe",
+      "seconds": 1.571,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "0c0f6fa07989d29a1e4958df7ebac20d23e1f51c6aaab85f51259b5280d73370"
+    },
+    {
+      "name": "graph",
+      "seconds": 0.192,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "42f78f1e1186ec5e0def5562b1e5cd616bd7ba71afb644f64cf8aea6435eed5c"
+    },
+    {
+      "name": "moving-center",
+      "seconds": 2.222,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "ac7df9ada29ea39f1369fa7dc486085f9a087d1bb73fbb7e966f4c3ebbf89751"
+    },
+    {
+      "name": "observatoris",
+      "seconds": 19.4,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "855999980febd68bf0fdd36d0c31acf4bebd50341ffb052a461ea56aa46e0b3c"
+    },
+    {
+      "name": "observer",
+      "seconds": 0.385,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "2a59885819b385319bbe54a849257ed2b949c88077c864a0315c9c9531a208ea"
+    },
+    {
+      "name": "old-xxiv-manifest",
+      "seconds": 8.678,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "f4e3a468dd84907d6cb228c2b73dcebd7c9d8c9764b56077fa81e7c1ce9303b0"
+    },
+    {
+      "name": "old-xxv-manifest",
+      "seconds": 1.301,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "e99ea3c7010b87cb7169fdc250ca454dd43500e770fd88a615a416d61021482d"
+    },
+    {
+      "name": "old-xxvi-manifest",
+      "seconds": 7.117,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "463f287b5102a7899f414d0cc40771f3b5623eca3366ff9f532c83b683048722"
+    },
+    {
+      "name": "ordinal",
+      "seconds": 8.989,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "ca81a7fb1e2969167e33a7967ad6535ead65197c6aeb9b1c3bf9ae2f1a7819b6"
+    },
+    {
+      "name": "principia-ancestral",
+      "seconds": 3.297,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "37bcdbb8c00a3d291c417ec8e49b0e8a36b4050380159cceca959a9ba41f33b0"
+    },
+    {
+      "name": "provenance",
+      "seconds": 0.16,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "0f99e4806d023c4e9cea34c508c5498a6f32c4e86aecfcebf3d5b69dc1fef78b"
+    },
+    {
+      "name": "recovered-GreenTailSharpening",
+      "seconds": 0.405,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "recovered-MultiPrimeBase3Core",
+      "seconds": 7.905,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "b23cd3c8a428e3a640efe7b4477f272f0c7f7d9cc6613f72322bf3c4e54db1d3"
+    },
+    {
+      "name": "recovered-PiNormalitySpineCore",
+      "seconds": 3.23,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "fd6689eb7962daaeeef85d389b031f41df7a1a4d0d3927a927210cec892ccdc7"
+    },
+    {
+      "name": "recovered-PlancherelBilinearCore",
+      "seconds": 3.566,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "fd9cfad52500f60fb717ee10f1839c2db4de972a8f3b16add0aa32e502a1ec11"
+    },
+    {
+      "name": "recovered-PrimeCofactorCore",
+      "seconds": 13.211,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "0e176ae653f326b47a563025d111b2f9d0d798867e18b94fffadabd19e5346bc"
+    },
+    {
+      "name": "recovered-ReductionSpine",
+      "seconds": 0.567,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "recovered-WeylTransferMonotonicityCore",
+      "seconds": 1.034,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "f466b1d8b4ce3140d55ebd48e4988ef525b675701572747073e943f9a7daf034"
+    },
+    {
+      "name": "research-xxiv",
+      "seconds": 90.617,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "d7d8bff402e912588f7243cbf3e5bc7f1c8a2ace7d45a8a6194b279399f4d051"
+    },
+    {
+      "name": "research-xxv",
+      "seconds": 4871.335,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "7989a323b0ffda2c7d99f26fc1099338f9d8798e112c0a9e1fe27ec6f56c2259"
+    },
+    {
+      "name": "research-xxvi",
+      "seconds": 92.865,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "7302b4bddb261584406e2dab64d607c622e9cded138e3c6f4ab2bf240b56f13b"
+    },
+    {
+      "name": "root-unittest",
+      "seconds": 2018.291,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "5c24c8831daaaabac6664d1102cedb202efa81f062c91ecfb4ec43d427c64976"
+    },
+    {
+      "name": "selected-pair",
+      "seconds": 0.524,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "e6427515c5ce177387e8e69e6b7343a7fd21af7a9432750c3a2f82ffa6d3d49f"
+    },
+    {
+      "name": "standalone-xxvii",
+      "seconds": 96.153,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "04da97a5dda8e1b6be0dcdca5324b64c9b900a0aaa7394b73b3d0b867da81bfc"
+    },
+    {
+      "name": "tenacious",
+      "seconds": 16.197,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "967b1929d479bb5f0248921c24ea4210c0808a84f49091aa3971ba941659cc89"
+    },
+    {
+      "name": "vii-hostile",
+      "seconds": 1.109,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "2d71e24c9d20261577497208c07f7680ce84e4eea5a0f9b328fe3e0d6456197f"
+    },
+    {
+      "name": "vii",
+      "seconds": 8.517,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "0d8cd38d17715660a5d763f2ac557b9449cf695593e3848a67ab338ddb5f0426"
+    },
+    {
+      "name": "viii",
+      "seconds": 4.59,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "8b554ca8d58d392309115502948c716359266722f08380a09d8bbb0d01fecc2a"
+    },
+    {
+      "name": "wilson-negative",
+      "seconds": 2.208,
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "status": "PASS",
+      "log_sha256": "dbc28dac5c409e9fc5f73711f2bf0167b3fc1ed90237f44159f635ffe2a77807"
+    },
+    {
+      "name": "wilson-positive",
+      "seconds": 1.546,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "ac577da9cbff0757319626eaae4f0cf059fa2b06c74f548b431979de467c8b3f"
+    },
+    {
+      "name": "wilson-refuted",
+      "seconds": 2.142,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "ac577da9cbff0757319626eaae4f0cf059fa2b06c74f548b431979de467c8b3f"
+    },
+    {
+      "name": "wilson",
+      "seconds": 2.316,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "ac577da9cbff0757319626eaae4f0cf059fa2b06c74f548b431979de467c8b3f"
+    }
+  ]
+}
