@@ -1,4 +1,4 @@
-"""Decode actual even-lag census hits using a binary center and chronological carry."""
+"""Decode actual census hits using a binary center and chronological carry."""
 import hashlib
 import json
 from fractions import Fraction as F
@@ -14,24 +14,49 @@ def residue(x, modulus):
     return x.numerator * pow(x.denominator, -1, modulus) % modulus
 
 
-def signature(m,h):
-    v=(h & -h).bit_length()-1
-    return 2*m + (m+1)-(m+1).bit_count() + v
+def signature(m,h,step):
+    factorial_valuation = m+1 - (m+1).bit_count()
+    lag_valuation = (h & -h).bit_length()-1
+    return step*m + factorial_valuation + lag_valuation
 
 
-def center_mod(n,m,Q):
-    # Start an auxiliary two-tick recurrence at zero. Its mth forward
-    # difference divided by 255^m is the center on the original fresh tape.
+def center_mod(n,m,Q,step):
+    # An auxiliary block recurrence starts at zero, using fresh injections only.
+    # Divide its mth difference by the mth power of the block multiplier minus one.
     v=0
     diff=0
     choose=1
     for j in range(m+1):
         diff += (-1 if (m-j)%2 else 1)*choose*v
         if j<m:
-            i=n+2*j
-            v=(256*v+16*residue(kick(i+1),Q)+residue(kick(i+2),Q))%Q
+            i = n + step*j
+            for tick in range(i+1,i+step+1):
+                v = (16*v + residue(kick(tick),Q)) % Q
             choose=choose*(m-j)//(j+1)
-    return diff*pow(255,-m,Q)%Q
+    return diff*pow(16**step-1,-m,Q)%Q
+
+
+def one_tick_parity_control():
+    from math import comb
+    Q = 1 << 96
+    states = [0]
+    for i in range(1,100):
+        states.append((16*states[-1]+residue(kick(i),Q))%Q)
+    count = tied = 0
+    for n in (0,4,31,53):
+        for h in (1,2,3,4,7,8,13,16):
+            for m in range(1,15):
+                value = sum((-1)**(m-j)*comb(m,j)*(states[n+h+j]-states[n+j])
+                            for j in range(m+1)) % Q
+                predicted = signature(m,h,1)
+                assert predicted < 95
+                if h%2 or m%2==0:
+                    assert value%(2 << predicted) == 1 << predicted
+                    count += 1
+                else:
+                    assert value%(2 << predicted) == 0
+                    tied += 1
+    return dict(exact_orders=count,parity_mutations=tied)
 
 
 def main():
@@ -77,22 +102,25 @@ def main():
         sha=hashlib.sha256(actual.to_bytes((actual.bit_length()+7)//8,"big")).hexdigest()
         rec={"clocks":[n,l],"numerator_bits":actual.bit_length(),
              "R_sha256_unsigned_big_endian":sha,"odd_modulus_bits":d.bit_length()}
-        if h%2==0:
-            m=1
-            while (1 << (1+signature(m,h))) < N:
-                m+=1
-            kappa=signature(m,h)
+        certificates = []
+        for step in ([1] if h%2 else [1,2]):
+            m = 1
+            while (1 << (1+signature(m,h,step))) < N:
+                m += 1
+            kappa=signature(m,h,step)
             Q=1 << (1+kappa)
-            g=(center_mod(n,m,Q)-center_mod(l,m,Q))%Q
-            numeric=residue(F(1 << kappa)-w-al+an,Q)
+            g=(center_mod(n,m,Q,step)-center_mod(l,m,Q,step))%Q
+            parity_tie = step == 1 and h%2 == 0 and m%2 == 1
+            leading_bit = 0 if parity_tie else 1
+            numeric=residue(F(leading_bit << kappa)-w-al+an,Q)
             binary=H*(numeric+g)%Q
             rebuilt=odd+d*((binary-odd)*pow(d,-1,Q)%Q)
             assert d*Q>=H and rebuilt==actual
-            # Opposite orientation of the independent fresh center, and a
-            # one-bit error in the winding, must alter this recovered residue.
             assert H*(numeric-g)%Q != binary
             assert H*(numeric+g+1)%Q != binary
-            rec.update(order=m,winding_bits=1+kappa,unique_R=True)
+            certificates.append(dict(step=step,order=m,fresh_ticks=step*m,
+                                     winding_bits=1+kappa,top_residual_bit=leading_bit,unique_R=True))
+        rec["certificates"] = certificates
         g=(kick(n+1)-kick(l+1))/15
         dist=(F(actual,H)-g)%1
         dist=min(dist,1-dist)
@@ -101,7 +129,7 @@ def main():
         assert 0<=scaled<=1
         rec["fraction_of_tube_radius_at_first_shell_floor_ppm"]=(10**6*scaled).__floor__()
         records.append(rec)
-    print(json.dumps(records,indent=2))
+    print(json.dumps({"one_tick_controls":one_tick_parity_control(),"hits":records},indent=2))
 
 
 if __name__ == "__main__":

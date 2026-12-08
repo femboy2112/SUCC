@@ -2,7 +2,7 @@
 
 **2026-12-08. TARGET PS, π base-16 normality, R1 and R0 remain OPEN.** The preferred criterion is one signed pair count at one fixed width. Its proof uses the actual BBP chronology and the literal zero seed. The completed Weil positivity and RH obligations belong to a separate program. [Proof spine](principia/PROOF_SPINE.md) · [Source passport](principia/SOURCE_PASSPORT.md) · [Principia library](principia/README.md) · [RH handoff](RH_HANDOFF.md)
 
-A follow-up verifies four genuine selected clock pairs in the moving tube, decodes the three even-lag numerators, and bounds the cost of persistent tracking on the full signed tent. The all-shell upper bound for the selected source remains open. [Chronological carry and the moving center](../research/2026-12-08/chronological_tent/README.md)
+A follow-up verifies four genuine selected clock pairs in the moving tube, decodes all four numerators, and bounds the cost of persistent tracking on the full signed tent. The all-shell upper bound for the selected source remains open. [Chronological carry and the moving center](../research/2026-12-08/chronological_tent/README.md)
 
 ## Main XXVII selected carry target
 

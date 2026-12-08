@@ -31,16 +31,17 @@ For each candidate the signed displacement in the tube test is the completed dis
 
 [Certified census](all_shell_tracking.py) · [Receipt](all_shell_tracking_receipt.json) · [Direct control](census_control.py) · [Quantitative link to signed occupation](SIGNED_OCCUPATION.md)
 
-### Recovering the three even-lag hits through the mixed-place test
+### Recovering all four hits through the mixed-place test
 
-For each certified pair take the authentic winding difference and cofactor remainders along the chronological path. Reconstruct its odd coset from the intervening carry translations. At even lag independently evaluate the binary center using a fresh two-tick auxiliary register started at zero. Its order-m difference, divided by 255ᵐ, computes the injection-only center modulo the requested power of two. Stop at the first order where the product of the odd and binary moduli covers the whole history grid. The two residue labels then identify the complete selected numerator among all integers from zero through H_l−1.
+Take each pair's authentic winding difference and cofactor remainders on the chronological path. Compute its odd coset from the intervening carry translations. Independently compute the one-tick moving center on the future injection tape using an auxiliary register started at zero, then apply the mixed-lag parity theorem. Stop at the first order where the odd and binary moduli together cover the entire history grid. The two residue labels identify the full selected numerator.
 
-| Clocks | Difference order | Winding bits supplied | Selected numerator bits |
-| --- | ---: | ---: | ---: |
-| 451, 597 | 421 | 1,261 | 1,691 |
-| 1669, 2739 | 1,579 | 4,735 | 7,852 |
-| 1675, 2527 | 1,578 | 4,732 | 7,291 |
+| Clocks | One-tick order | Winding bits supplied | Top residual bit | Selected numerator bits |
+| --- | ---: | ---: | ---: | ---: |
+| 451, 597 | 632 | 1,261 | 1 | 1,691 |
+| 810, 1119 | 1,159 | 2,317 | 1 | 3,199 |
+| 1669, 2739 | 2,367 | 4,734 | 0 | 7,852 |
+| 1675, 2527 | 2,367 | 4,735 | 0 | 7,291 |
 
-All three reconstructions agreed exactly with direct forward selection. Reversing the center or changing the winding by one altered the recovered binary label in every case. The odd-lag pair (810,1119) passed the chronological odd-modulus test. The higher-order valuation used here assumes an even lag. The winding inputs were read from the actual history, so these reconstructions verify a decoder whose input cost is explicit. Predicting tracking without supplying that history remains open. [Mixed-place proof](SELECTED_NUMERATOR.md) · [Independent center computation](hit_certificates.py) · [Integer commitments](hit_certificates_receipt.json)
+All four reconstructions agreed exactly with direct forward selection, including both predicted parity cancellations. The raw-source finite-difference control verified 336 exact valuations and 112 parity cancellations. At the three even-lag addresses a separate two-tick center recovered the identical numerators at orders 421, 1579 and 1578 respectively. Reversing the moving center or changing the winding by one altered the recovered binary label on all seven decodings. The winding was read from the actual history. Predicting the selected numerator without supplying that history remains open. [Mixed-place proof and parity theorem](SELECTED_NUMERATOR.md) · [Independent center computation](hit_certificates.py) · [Integer commitments](hit_certificates_receipt.json)
 
 The direct enumeration evaluated 5,552,965 unordered far pairs across fourteen starts. At B=1370 the two tracked pairs together contributed between 31 and 32 millionths to the ordered normalized signed sum, while the remaining pairs contributed between −3918 and −3917 millionths. The total lay between −3886 and −3885 millionths. Each interval comes from an exact integer tent sum, with each lower bound rounded down separately. A finite shell with two hits can therefore have negative total signed occupation. The asymptotic lower bound concerns a positive *proportion* of all pairs along a subsequence. [Signed sums and direct controls](census_control_receipt.json)

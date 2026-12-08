@@ -76,3 +76,22 @@ The probe retrospectively supplies each zero-seeded numerator's two residues and
 | 137 | 4,624 | 0 | 95 / 148 / 247 |
 
 [One-carry occupation calculation](OLD_CARRY_OCCUPATION.md) · [Exact controls](selected_numerator_probe.py)
+
+## A one-tick center and a parity bit at every lag
+
+The concurrently developed [HG-02, PR #751](https://github.com/femboy2112/SUCC/blob/b4b60ef7ea8ddbe4159644bcb909517833d387f4/research/2026-12-08/interferentia_harmonic_dual_seam/HARMONIC_GREEN.md) proves the equal-step theorem, including odd steps. At unit step D=E−1 its statement is v₂(DᵏU_n)=k−1+v₂(k!) for every k≥1 and every authentic start n. It follows from the restricted 2-adic Taylor coefficients at n: the coefficient of degree j≥1 has valuation j−1, and the kth finite difference of the jth monomial at zero is k! times the integer Stirling number S(j,k). The first surviving term at j=k has uniquely least valuation.
+
+**Mixed-lag deduction.** Let h≥1 and m≥1 be integers and put K=m+v₂((m+1)!)+v₂(h). Then
+
+    (U_{n+h}−U_n−g) ≡ b · 2ᴷ (mod 2ᴷ⁺¹),
+    b = 0 if h is even and m is odd, and b = 1 otherwise.
+
+Here g is the oriented one-tick center C(n)−C(n+h), built with C(n)=Σ_{j<m}Dʲr(n+1)/15ʲ⁺¹. Dividing the mixed difference (Eʰ−1)DᵐU_n by the odd 15ᵐ gives the exact expression on the left. To prove the congruence, expand Eʰ−1=(1+D)ʰ−1. The first term hDᵐ⁺¹U_n has valuation K. Relative to it the jth term, 1≤j≤h, has valuation increment
+
+    j−1−v₂(j) + v₂((m+j)!/(m+1)!) + v₂(binomial(h−1,j−1)).
+
+All j≥3 strictly gain. If j=2 is present, its increment is v₂(m+2)+v₂(h−1). This is zero exactly on the stated parity tie. Two units at the lowest valuation add to zero at their leading bit. At that tie only the residue modulo 2ᴷ⁺¹ is claimed. The other parities give the exact valuation K. For h=1 only the first term occurs. This handles every positive lag at the same precision.
+
+The odd chronological congruence and the measured real winding used above therefore also give a **one-tick decoder for all lags**. In the binary congruence substitute b·2ᴷ for 2^κ and the one-tick oriented center for g_m. The known real center has alternating rational brackets by the same positive-tail argument. In a late doubling shell, log₂ Q=2m+O(log B+log(m+2)), so the first order guaranteeing uniqueness throughout the full numerator grid is m=n/log 2+o(B), with natural log. Requiring the combined lattice spacing to exceed a polynomial tube width has the same leading threshold. The two-tick construction requires 4n/(3 log 2)+o(B) fresh **clock positions beyond the later endpoint** at even lag. The one-tick construction saves one quarter of that leading lookahead. This comparison holds the cost of reading the winding explicit. It does not measure total bit operations, and neither clock count predicts how often the decoded numerator is in the tube.
+
+**Companion results and scope.** HG-01 shows that the conductor is the exact cumulative denominator envelope of the odd harmonic accumulator (with the initial factor 3). HG-08 proves exponential retention of the *unrounded* denominator. HG-09 proves that macroscopic shrinking-tube occupation forces macroscopic visits close to a bounded-period rational orbit. A large unrounded denominator is compatible with a close visit of its rounded cofactor. The four finite hits in this packet and their mixed-place decodings test precisely that distinction. Quantitatively bounding the frequency of those periodic visits on the actual zero seed would settle the narrow region, while the atomless fixed-width shoulder remains. [Companion moving-tube theorems](https://github.com/femboy2112/SUCC/blob/b4b60ef7ea8ddbe4159644bcb909517833d387f4/research/2026-12-08/interferentia_harmonic_dual_seam/MOVING_TUBE.md) · [Actual mixed-lag reconstructions](TRACKING_CENSUS.md)

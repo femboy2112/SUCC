@@ -2,7 +2,7 @@
 
 **Main XXVII paper deduction, fixed-width PS-04.** On every sufficiently late shell, the signed contribution of pairs with cofactor distance at most $h/(1024B^3)$ is $O(1/\log B)$, where $h$ is the clock lag. In a wider neighborhood of radius $(1+\lfloor\log_2 B\rfloor)h/B^3$, all but $o(B^2)$ ordered pairs concentrate, if present, near an explicit rational offset determined by two fresh injections. On the actual PS far mask this gives an explicit lower bound $12-16\log 2$ for the limiting inferior of the total deficit from maximal signed weight. The locked seed attains this absolute constant. The signed contribution on the rest of the fixed tent remains **OPEN**. [Proof spine](PROOF_SPINE.md) · [PS-01–05, PR #749](../../research/2026-12-07/principia_talisman_sweep/PRIMITIVE_CARRY.md)
 
-A follow-up verifies four genuine selected clock pairs in the moving tube, decodes the three even-lag numerators, and bounds the cost of persistent tracking on the full signed tent. The all-shell upper bound for the selected source remains open. [Chronological carry and the moving center](../../research/2026-12-08/chronological_tent/README.md)
+A follow-up verifies four genuine selected clock pairs in the moving tube, decodes all four numerators, and bounds the cost of persistent tracking on the full signed tent. The all-shell upper bound for the selected source remains open. [Chronological carry and the moving center](../../research/2026-12-08/chronological_tent/README.md)
 
 ## Source and quantifiers
 
