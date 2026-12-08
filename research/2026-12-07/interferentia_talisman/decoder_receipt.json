@@ -1,0 +1,38 @@
+{
+  "decoded": 225,
+  "localOrderChecks": 225,
+  "emptyContract": 157,
+  "alternativeHalfResidueInside": 68,
+  "partial": 24,
+  "blocked": 24,
+  "rows": [
+    {
+      "n": 32,
+      "order": 8,
+      "modulusBits": 23,
+      "numerator": "40016",
+      "denominator": "168012999"
+    },
+    {
+      "n": 64,
+      "order": 8,
+      "modulusBits": 23,
+      "numerator": "97168",
+      "denominator": "1664880465"
+    },
+    {
+      "n": 128,
+      "order": 9,
+      "modulusBits": 25,
+      "numerator": "651568",
+      "denominator": "45101036295"
+    },
+    {
+      "n": 256,
+      "order": 10,
+      "modulusBits": 28,
+      "numerator": "7841552",
+      "denominator": "2181889995285"
+    }
+  ]
+}
