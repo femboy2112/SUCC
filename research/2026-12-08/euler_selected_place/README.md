@@ -15,6 +15,8 @@ This is an additive child of [#752](https://github.com/femboy2112/SUCC/pull/752)
 | What changes if the observer retains the four lanes? | With the pole labels and m readings per lane, Jacobi division reconstructs the unwrapped U through clock 2m exactly. At clock 2m+1 a Gaussian comparison agrees on the retained information and has a strictly positive, explicitly priced defect. A second lane-wise filter for the *completed* real coordinate has sharp sub-cell threshold m/n≈0.57823, with an exact 2-adic valuation on the same output. [Exact chronological window](EXACT_WINDOW.md) · [Lane-specific Jacobi theorem](LANE_JACOBI.md) |
 | What does a persistent tent excess cost? | Each limiting zero-seeded prime-17 tape with signed tent excess E has entropy-rate deficit at least [(16 log16−15)/225] E nats per clock. A single bound controls all fifteen primitive frequency classes. A positive-density shrinking tube incurs a corresponding quadratic information-rate cost. The required zero-deficit assertion for π remains open. [Information-rate theorem](TENT_INFORMATION_RATE.md) |
 
+An [invertible observation clock](REVERSIBLE_CLOCK.md) on a computable binary-normal stream visits every hex word and preserves every input bit. It has exactly 1/16 bit of entropy deficit per hex tick, the smallest positive deficit among sixteen-leaf memoryless prefix trees. With an explicit comparison BBP seed the signed tent detects this deficit even though the carrier has full observable support.
+
 ## Replaying the evidence
 
 Each Python file runs directly from this directory with Python 3 and prints the corresponding JSON receipt. The fixed lanes and zero seed are used for every original-source census. Every alternate seed, measure, embedding, edge law and iid comparison is identified in its proof. Use the separate rational counterexamples and the finite benchmarks to test the mathematical hypotheses; a long finite word cannot establish its asymptotic frequencies.
@@ -32,5 +34,6 @@ Each Python file runs directly from this directory with Python 3 and prints the 
 | [moment_pade.py](moment_pade.py) | [Scalar-moment error](moment_pade_receipt.json) |
 | [window_probe.py](window_probe.py) | [Exact winding and first distinguishing readout](window_receipt.json) |
 | [lane_jacobi_probe.py](lane_jacobi_probe.py) | [Signed real error, binary depth and cutoff](lane_jacobi_receipt.json) |
+| [reversible_clock.py](reversible_clock.py) | [Prefix tree rates, reversibility and signed tent](reversible_clock_receipt.json) |
 
 The general facts about dynamical zetas, Jacobi polynomials, Gaussian quadrature and Euler products are classical. The source-specific conclusions in the table are paper deductions. The receipts cover their stated finite inputs. A verdict-changing upper bound would show that every genuine subsequential prime-17 tape attains entropy log 16, or equivalently establish the all-length criterion using either lag-nine winding prime. Current results quantify what a failure would cost. Base-16 normality of π and RH remain open.
