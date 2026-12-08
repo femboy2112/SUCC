@@ -1,0 +1,71 @@
+{
+  "exact_three_digit_words": 4096,
+  "exact_cells": 4369,
+  "max_inverse_pieces": 3,
+  "frozen_clock_word_support": 48,
+  "conditional": [
+    {
+      "first": 1,
+      "horizon": 2,
+      "delay": 4,
+      "length": 2,
+      "words": 256,
+      "complete_turns": 16,
+      "min_ratio_millionths": 1000000,
+      "max_ratio_millionths": 1000000
+    },
+    {
+      "first": 1,
+      "horizon": 3,
+      "delay": 5,
+      "length": 2,
+      "words": 256,
+      "complete_turns": 13,
+      "min_ratio_millionths": 976175,
+      "max_ratio_millionths": 1051266
+    },
+    {
+      "first": 23,
+      "horizon": 3,
+      "delay": 5,
+      "length": 2,
+      "words": 256,
+      "complete_turns": 9,
+      "min_ratio_millionths": 906859,
+      "max_ratio_millionths": 1007623
+    }
+  ],
+  "sparse": {
+    "retained_genuine_bytes": 5,
+    "interior_prefix_hex": "243f6a2",
+    "checked_window": [
+      16,
+      94
+    ],
+    "exact_rival_resets": [
+      23,
+      39,
+      71
+    ]
+  },
+  "rational": [
+    {
+      "first": 11,
+      "word_length": 24,
+      "resets": 0,
+      "retained_bytes": 5,
+      "certified_congruences": 640,
+      "inverse_pieces": 2,
+      "seed_height_bits": 183
+    },
+    {
+      "first": 34,
+      "word_length": 21,
+      "resets": 18,
+      "retained_bytes": 5,
+      "certified_congruences": 640,
+      "inverse_pieces": 2,
+      "seed_height_bits": 269
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "reciprocity": {
+    "even_cyclotomic_identity": true,
+    "exact_rational_points": 64,
+    "exact_selected_cutoffs": 8,
+    "folded_vs_cotangent": 12,
+    "largest_absolute_error": "1.044e-53",
+    "mutants_detected": [
+      "chart sign",
+      "degree shift",
+      "untransformed interior",
+      "asymmetric tap",
+      "unshifted cubic factors"
+    ]
+  },
+  "descent": {
+    "endpoint_brackets": 20,
+    "finite_signs": 130,
+    "nonzero_signs": 96,
+    "drift_checks": 112,
+    "phase_cycles": 16,
+    "disjoint_error_budgets": 6,
+    "rejected_mutations": 3,
+    "cyclic_ranks": 6,
+    "child_averages": 40,
+    "second_moment_bounds": 6
+  },
+  "rank": {
+    "prime_witnesses": [
+      [
+        3,
+        7,
+        13
+      ],
+      [
+        9,
+        73,
+        37
+      ],
+      [
+        27,
+        262657,
+        279073
+      ],
+      [
+        81,
+        2593,
+        3618757
+      ]
+    ],
+    "factor_levels_checked": 8,
+    "mirrored_prefixes": {
+      "exact": 96,
+      "wrong_unshifted_values": 56
+    },
+    "no_wrap_checks": 174,
+    "sparse_control": {
+      "clocks": 16384,
+      "excursions_above_one_seventeenth": 7
+    },
+    "selected_return_observations": [
+      {
+        "h": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lag": 1,
+        "tested": 80,
+        "excursions": 66
+      },
+      {
+        "h": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lag": 2,
+        "tested": 80,
+        "excursions": 72
+      },
+      {
+        "h": [
+          0,
+          1,
+          -1,
+          0,
+          0
+        ],
+        "lag": 1,
+        "tested": 80,
+        "excursions": 71
+      },
+      {
+        "h": [
+          0,
+          1,
+          -1,
+          0,
+          0
+        ],
+        "lag": 2,
+        "tested": 80,
+        "excursions": 72
+      },
+      {
+        "h": [
+          1,
+          -2,
+          3,
+          -4,
+          5
+        ],
+        "lag": 1,
+        "tested": 80,
+        "excursions": 71
+      },
+      {
+        "h": [
+          1,
+          -2,
+          3,
+          -4,
+          5
+        ],
+        "lag": 2,
+        "tested": 80,
+        "excursions": 68
+      }
+    ]
+  },
+  "gamma": {
+    "nearest_pole_error_ratios": [
+      "1.0262316",
+      "1.0114839",
+      "1.0062245",
+      "1.003864"
+    ],
+    "exact_negative_order_coefficients": 34,
+    "reflected_pairs": 4,
+    "resonance_jet_checks": 2,
+    "source_radius_checks": 2,
+    "cauchy_tail_checks": 17,
+    "final_partial_error": "7.0847652e-14",
+    "last_analytic_error_bound_evaluated": "2.2764087e-10",
+    "working_decimal_digits": 65,
+    "wrong_orientation_and_wrong_radius_detected": true
+  }
+}

@@ -1,0 +1,12 @@
+# INTERFERENTIA — Conditional branch firewall and the authentic BBP carry-cut energy
+
+Additive research continuation of #737 at a43bfa0a0cbfa4f59dd09ba7737ace36e800978a. The author distinguishes a recurrent observer-relative defect from an injection of infinitely many independent information units. This packet gives a precise signed statistical continuation defect, exponential normalized branch-energy growth and an exact arithmetic port for that energy in the original source.
+
+- [BRANCH_FIREWALL.md](BRANCH_FIREWALL.md): BF-01–04. Two-sided stationary clock joining; exact reverse conditional entropy; signed correction to uniform branch probabilities; single-mode Pinsker lower bound on intrinsic deficit; exponential conditional collision energy and exponentially rare reference regions. Coherent biased iid and symmetric Markov hostile controls.
+- [CARRY_CUT.md](CARRY_CUT.md): BF-05/06. Actual BBP fractional rational state observed in the binary direction, exact clock subtraction and one-bit completion seam. Finite arithmetic numerator-cross-product collision gate TARGET BF, sufficient for base-16 normality.
+- [PHYSICAL_ANALOGY.md](PHYSICAL_ANALOGY.md): BF-07. Classical shared-record inequality and the typed ER=EPR/firewall analogy. No quantum-gravity or physical-energy inference.
+- [VALIDATION.md](VALIDATION.md): three executed exact arithmetic/entropy probes, their receipts, precise scope and next falsifier.
+
+Main result: in any stationary subsequential law of the genuine completed stride-four return, let Delta=16-h0 be its intrinsic entropy-rate deficit in bits. Given the complete macro/binary clock and all future digits, the mean relative entropy of an r-word's predecessor law against uniform branches equals r Delta. Its nonzero finite conditional Fourier energy is at least 2^(r Delta)-1. The original rational fractional-state binary register carries the same entropy rate up to one seam bit. This is a rigorous statistical runaway relative to the declared Haar continuation model, not an external information source or an alteration of the BBP forcing. An exponential energy lower bound is possible in a completely coherent biased process, so it is not a contradiction by itself.
+
+The new missing source estimate is subexponential conditional residue collision energy on genuine chronological shells. It is not proved. The original source and literal zero seed are unchanged. No merge, root/Lean/CI campaign, or pi normality/RH proof.

@@ -1,0 +1,142 @@
+{
+  "gauge": 1024,
+  "readout": 256,
+  "mutation": 1016,
+  "displacement": 324,
+  "crossRatio": 324,
+  "schur": 12,
+  "detChecks": 12,
+  "snfMinors": 138,
+  "momentRecurrence": 28,
+  "newton": 192,
+  "jet": 384,
+  "dual": 384,
+  "local": 738,
+  "block": 72,
+  "smith": [
+    {
+      "chart": "P",
+      "divisors": [
+        "1",
+        "1",
+        "1",
+        "2",
+        "120"
+      ],
+      "factors": [
+        "1",
+        "1",
+        "2",
+        "60"
+      ]
+    },
+    {
+      "chart": "Q",
+      "divisors": [
+        "1",
+        "1",
+        "1",
+        "2",
+        "120"
+      ],
+      "factors": [
+        "1",
+        "1",
+        "2",
+        "60"
+      ]
+    }
+  ],
+  "binomial": [
+    {
+      "chart": "P",
+      "coefficients": [
+        "0/1",
+        "15/1",
+        "53/1",
+        "78/1",
+        "60/1",
+        "24/1",
+        "4/1"
+      ]
+    },
+    {
+      "chart": "Q",
+      "coefficients": [
+        "15/2",
+        "34/1",
+        "58/1",
+        "50/1",
+        "22/1",
+        "4/1",
+        "0/1"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "B": 65,
+      "H": 16,
+      "K": 0,
+      "kind": "common",
+      "realErrorLog2Upper": 47,
+      "v2": null
+    },
+    {
+      "B": 65,
+      "H": 16,
+      "K": 0,
+      "kind": "dual",
+      "realErrorLog2Upper": 48,
+      "v2": 1
+    },
+    {
+      "B": 65,
+      "H": 16,
+      "K": 1,
+      "kind": "common",
+      "realErrorLog2Upper": 41,
+      "v2": null
+    },
+    {
+      "B": 65,
+      "H": 16,
+      "K": 1,
+      "kind": "dual",
+      "realErrorLog2Upper": 41,
+      "v2": 2
+    },
+    {
+      "B": 65,
+      "H": 16,
+      "K": 4,
+      "kind": "common",
+      "realErrorLog2Upper": 23,
+      "v2": null
+    },
+    {
+      "B": 65,
+      "H": 16,
+      "K": 4,
+      "kind": "dual",
+      "realErrorLog2Upper": 22,
+      "v2": 5
+    },
+    {
+      "B": 65,
+      "H": 16,
+      "K": 16,
+      "kind": "common",
+      "realErrorLog2Upper": -52,
+      "v2": null
+    },
+    {
+      "B": 65,
+      "H": 16,
+      "K": 16,
+      "kind": "dual",
+      "realErrorLog2Upper": -55,
+      "v2": 17
+    }
+  ]
+}

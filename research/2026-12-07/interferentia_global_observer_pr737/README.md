@@ -1,0 +1,13 @@
+# INTERFERENTIA — Global observer, adaptive frame connection and objective signed commutator
+
+Additive research continuation of #736 at 38fb978de39d8108cdc5d1a7e80c6a98cafa7c2d. The author's proposal is that an embedded subjective observer's acquisition of information changes its future projection, so a local model defect may be normality-compatible rather than intrinsic. This packet gives a source-faithful mathematical experiment, a common stationary observation system, and a signed objective comparison.
+
+- [ADAPTIVE_TRANSPORT.md](ADAPTIVE_TRANSPORT.md): GO-01–03. Exact causal connection term for a varying null-chart representation; frozen versus moving return; bounded feedback can prescribe an arbitrary finite rational delayed readout while preserving the fixed-chart period and anchor. Exact replay and conditional policy entropy budget.
+- [OBJECTIVE_CLOCK.md](OBJECTIVE_CLOCK.md): GO-04/05. Common stationary joining of macrotime, full binary clock, genuine prime-address atoms and selected return digits. The complete clock has zero conditional information rate. Subjective entropy deficit = intrinsic deficit + positive-rate atom coupling. Precise stationary-order cost of an adaptive lock.
+- [REFINED_INTERFEROMETER.md](REFINED_INTERFEROMETER.md): GO-06/07. Actual prime-address Weyl mixing persists under growing binary and macroscopic clock refinement, using the same conductor exponents. One computable moving null selector for the refined labels; exact subtraction of clock/atom side information from the replay deficit.
+- [GLOBAL_FRAME.md](GLOBAL_FRAME.md): GO-08/09. Finite Fejer-majorant joint trial/clock bound and improved conditional second-moment estimate without logarithmic loss; exact global signed commutator frame on the limiting clock; invariant energy and transported phase along each radix-frequency ladder.
+- [VALIDATION.md](VALIDATION.md): executed arithmetic receipts, failed attempt, finite occupancy constraints, inherited dependencies and proof debt.
+
+The new positive arithmetic estimates concern the original source-address strands and actual signed null marker. They do not establish a saving for the selected pi phase. The adaptive reports are not alternate canonical four-pole executions; changing a mathematical representation is not a physical change to pi. The global observer is a common comparison measure and signed reconstruction contract, not an oracle for the desired distribution. The remaining source-specific estimate must control the original corrected deficit or commutator along the radix-frequency axis.
+
+No canonical source or zero-seed change, no formal/main/workflow edits, no merge, tag or release. Pi normality remains open.

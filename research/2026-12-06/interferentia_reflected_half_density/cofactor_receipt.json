@@ -1,0 +1,55 @@
+{
+  "clocks": 32,
+  "rows": [
+    {
+      "n": 1,
+      "J": 1,
+      "originalEnvelopeBits": 4,
+      "pairEnvelopeBits": 2,
+      "hybridEnvelopeBits": 8,
+      "tripleEnvelopeBits": 1,
+      "actualPBits": 4,
+      "actualHybridBits": 8
+    },
+    {
+      "n": 4,
+      "J": 1,
+      "originalEnvelopeBits": 27,
+      "pairEnvelopeBits": 16,
+      "hybridEnvelopeBits": 17,
+      "tripleEnvelopeBits": 9,
+      "actualPBits": 27,
+      "actualHybridBits": 17
+    },
+    {
+      "n": 8,
+      "J": 2,
+      "originalEnvelopeBits": 68,
+      "pairEnvelopeBits": 43,
+      "hybridEnvelopeBits": 48,
+      "tripleEnvelopeBits": 24,
+      "actualPBits": 68,
+      "actualHybridBits": 46
+    },
+    {
+      "n": 16,
+      "J": 4,
+      "originalEnvelopeBits": 131,
+      "pairEnvelopeBits": 84,
+      "hybridEnvelopeBits": 108,
+      "tripleEnvelopeBits": 53,
+      "actualPBits": 127,
+      "actualHybridBits": 108
+    },
+    {
+      "n": 32,
+      "J": 8,
+      "originalEnvelopeBits": 256,
+      "pairEnvelopeBits": 177,
+      "hybridEnvelopeBits": 236,
+      "tripleEnvelopeBits": 117,
+      "actualPBits": 256,
+      "actualHybridBits": 231
+    }
+  ]
+}

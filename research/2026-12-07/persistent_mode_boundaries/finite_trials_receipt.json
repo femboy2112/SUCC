@@ -1,0 +1,68 @@
+{
+  "cyclic_observers": [
+    {
+      "b": 2,
+      "depth": 1,
+      "period": 2,
+      "finer_nonzero_jumps": 4,
+      "finer_failed": 2
+    },
+    {
+      "b": 2,
+      "depth": 2,
+      "period": 4,
+      "finer_nonzero_jumps": 8,
+      "finer_failed": 4
+    },
+    {
+      "b": 2,
+      "depth": 3,
+      "period": 8,
+      "finer_nonzero_jumps": 16,
+      "finer_failed": 8
+    },
+    {
+      "b": 3,
+      "depth": 1,
+      "period": 3,
+      "finer_nonzero_jumps": 6,
+      "finer_failed": 4
+    },
+    {
+      "b": 3,
+      "depth": 2,
+      "period": 9,
+      "finer_nonzero_jumps": 18,
+      "finer_failed": 12
+    },
+    {
+      "b": 3,
+      "depth": 3,
+      "period": 27,
+      "finer_nonzero_jumps": 54,
+      "finer_failed": 36
+    },
+    {
+      "b": 16,
+      "depth": 1,
+      "period": 16,
+      "finer_nonzero_jumps": 32,
+      "finer_failed": 30
+    },
+    {
+      "b": 16,
+      "depth": 2,
+      "period": 256,
+      "finer_nonzero_jumps": 512,
+      "finer_failed": 480
+    },
+    {
+      "b": 16,
+      "depth": 3,
+      "period": 4096,
+      "finer_nonzero_jumps": 8192,
+      "finer_failed": 7680
+    }
+  ],
+  "exact_quadratures": 27
+}

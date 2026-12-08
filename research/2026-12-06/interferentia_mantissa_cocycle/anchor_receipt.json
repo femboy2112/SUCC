@@ -1,0 +1,70 @@
+{
+  "lastClock": 80,
+  "chartChecks": 160,
+  "globalChecks": 240,
+  "modes": [
+    {
+      "name": "P,Q",
+      "checks": 80,
+      "primaryQuotientSteps": 3932,
+      "omittedAnchorRejected": 80,
+      "omittedLowCarryRejected": 182,
+      "firstAnchor": {
+        "n": 1,
+        "G": "3",
+        "w": "2",
+        "actual": "0",
+        "without": "1"
+      },
+      "firstLow": {
+        "n": 2,
+        "p": "5",
+        "exclusiveDepth": 0,
+        "carry": "64"
+      },
+      "lastGBits": 457
+    },
+    {
+      "name": "P,Q,Machin3",
+      "checks": 80,
+      "primaryQuotientSteps": 3932,
+      "omittedAnchorRejected": 79,
+      "omittedLowCarryRejected": 298,
+      "firstAnchor": {
+        "n": 2,
+        "G": "15",
+        "w": "21",
+        "actual": "3",
+        "without": "12"
+      },
+      "firstLow": {
+        "n": 2,
+        "p": "3",
+        "exclusiveDepth": 1,
+        "carry": "16"
+      },
+      "lastGBits": 307
+    },
+    {
+      "name": "P,Q,Machin3,Machin5",
+      "checks": 80,
+      "primaryQuotientSteps": 3932,
+      "omittedAnchorRejected": 78,
+      "omittedLowCarryRejected": 393,
+      "firstAnchor": {
+        "n": 3,
+        "G": "3",
+        "w": "5",
+        "actual": "0",
+        "without": "1"
+      },
+      "firstLow": {
+        "n": 2,
+        "p": "3",
+        "exclusiveDepth": 1,
+        "carry": "16"
+      },
+      "lastGBits": 177
+    }
+  ]
+}

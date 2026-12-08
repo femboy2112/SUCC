@@ -1,0 +1,53 @@
+{
+  "perm": 48,
+  "coset": 3060,
+  "successor": 3060,
+  "signed": 192,
+  "oddPass": 0,
+  "oddFail": 8,
+  "clockRows": [
+    {
+      "d": 2,
+      "scaleBits": 5,
+      "cosetResidue": "30",
+      "permutationSize": 256
+    },
+    {
+      "d": 4,
+      "scaleBits": 6,
+      "cosetResidue": "12",
+      "permutationSize": 256
+    },
+    {
+      "d": 16,
+      "scaleBits": 8,
+      "cosetResidue": "176",
+      "permutationSize": 256
+    },
+    {
+      "d": 32,
+      "scaleBits": 9,
+      "cosetResidue": "352",
+      "permutationSize": 256
+    },
+    {
+      "d": 48,
+      "scaleBits": 8,
+      "cosetResidue": "16",
+      "permutationSize": 256
+    },
+    {
+      "d": 128,
+      "scaleBits": 11,
+      "cosetResidue": "1408",
+      "permutationSize": 256
+    }
+  ],
+  "chars": 776,
+  "resChecks": 616,
+  "prior": 776,
+  "conjugacy": 480,
+  "hidden": 180,
+  "hiddenDist": 36,
+  "sourceChecks": 160
+}

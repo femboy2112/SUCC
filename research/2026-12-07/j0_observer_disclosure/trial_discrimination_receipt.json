@@ -1,0 +1,129 @@
+{
+  "pulse_controls": [
+    {
+      "gate": 65536,
+      "height": 8,
+      "ticks": 3,
+      "tested": 289,
+      "one_tick_short_aliases": 8,
+      "false_map": [
+        -8,
+        8
+      ]
+    },
+    {
+      "gate": 65546,
+      "height": 17,
+      "ticks": 3,
+      "tested": 1225,
+      "one_tick_short_aliases": 36,
+      "false_map": [
+        -16,
+        -16
+      ]
+    },
+    {
+      "gate": 1048578,
+      "height": 29,
+      "ticks": 4,
+      "tested": 3481,
+      "one_tick_short_aliases": 2,
+      "false_map": [
+        -19,
+        -29
+      ]
+    }
+  ],
+  "kernel_controls": [
+    {
+      "lags": [
+        0,
+        2
+      ],
+      "invisible_states": 255,
+      "distinct_source_aliases": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "lags": [
+        1,
+        2
+      ],
+      "invisible_states": 240,
+      "distinct_source_aliases": [
+        16,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "lags": [
+        1,
+        3
+      ],
+      "invisible_states": 4080,
+      "distinct_source_aliases": [
+        272,
+        17,
+        17,
+        17
+      ]
+    },
+    {
+      "lags": [
+        2,
+        3
+      ],
+      "invisible_states": 3840,
+      "distinct_source_aliases": [
+        256,
+        16,
+        1,
+        1
+      ]
+    },
+    {
+      "lags": [
+        1,
+        3,
+        4
+      ],
+      "invisible_states": 240,
+      "distinct_source_aliases": [
+        16,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "prefix_bin_widths": [
+    "1",
+    "9/128",
+    "9/2048"
+  ],
+  "fiber_control": {
+    "grid": 31,
+    "exact_cells": 186,
+    "wrong_slope_cells": 160
+  },
+  "rational_quadrature_in_ten_thousandths": {
+    "16": [
+      30784,
+      32035
+    ],
+    "64": [
+      31259,
+      31572
+    ],
+    "256": [
+      31376,
+      31455
+    ]
+  }
+}

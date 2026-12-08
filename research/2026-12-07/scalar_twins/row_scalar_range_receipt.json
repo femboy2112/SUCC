@@ -1,0 +1,106 @@
+{
+  "rational_replay": [
+    {
+      "clock": 2,
+      "denominator_bits": 44
+    },
+    {
+      "clock": 3,
+      "denominator_bits": 70
+    },
+    {
+      "clock": 4,
+      "denominator_bits": 97
+    },
+    {
+      "clock": 5,
+      "denominator_bits": 126
+    },
+    {
+      "clock": 6,
+      "denominator_bits": 159
+    },
+    {
+      "clock": 7,
+      "denominator_bits": 189
+    },
+    {
+      "clock": 8,
+      "denominator_bits": 228
+    },
+    {
+      "clock": 9,
+      "denominator_bits": 266
+    },
+    {
+      "clock": 10,
+      "denominator_bits": 306
+    }
+  ],
+  "alphabet_checks": 60,
+  "separated_grid_size": 4096,
+  "fourier_grid_controls": {
+    "windows": [
+      {
+        "clock": 256,
+        "power": 0,
+        "digits": 2,
+        "grid_cardinality": 256,
+        "max_phase_error_upper_ppm": 269044
+      },
+      {
+        "clock": 4096,
+        "power": 0,
+        "digits": 2,
+        "grid_cardinality": 256,
+        "max_phase_error_upper_ppm": 16746
+      },
+      {
+        "clock": 65536,
+        "power": 0,
+        "digits": 3,
+        "grid_cardinality": 4096,
+        "max_phase_error_upper_ppm": 34530
+      },
+      {
+        "clock": 256,
+        "power": 2,
+        "digits": 2,
+        "grid_cardinality": 256,
+        "max_phase_error_upper_ppm": 539530
+      },
+      {
+        "clock": 4096,
+        "power": 2,
+        "digits": 2,
+        "grid_cardinality": 256,
+        "max_phase_error_upper_ppm": 33497
+      },
+      {
+        "clock": 65536,
+        "power": 2,
+        "digits": 3,
+        "grid_cardinality": 4096,
+        "max_phase_error_upper_ppm": 69062
+      }
+    ],
+    "independent_mod7": [
+      586,
+      585,
+      585,
+      585,
+      585,
+      585,
+      585
+    ],
+    "copied_mod7": [
+      16,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "fixed": 10,
+  "binary": 10,
+  "proximity": 10,
+  "phase": 1002,
+  "lock": 413,
+  "normalSplice": 826,
+  "rows": [
+    {
+      "N": 16,
+      "L": 4,
+      "K": 4,
+      "kind": "lock",
+      "anchorPrefix": "3243",
+      "trailing": "47b0",
+      "seedMagnitudeLog2Upper": -15,
+      "lockedInterior": 4,
+      "maxLockedInteriorDisplay": 0.017382150934281526
+    },
+    {
+      "N": 16,
+      "L": 4,
+      "K": 4,
+      "kind": "concatenation",
+      "anchorPrefix": "3243",
+      "trailing": "47b0",
+      "seedMagnitudeLog2Upper": -15,
+      "lockedInterior": 0,
+      "maxLockedInteriorDisplay": 0
+    },
+    {
+      "N": 32,
+      "L": 5,
+      "K": 5,
+      "kind": "lock",
+      "anchorPrefix": "3243f",
+      "trailing": "d6360",
+      "seedMagnitudeLog2Upper": -21,
+      "lockedInterior": 11,
+      "maxLockedInteriorDisplay": 0.052275228176767996
+    },
+    {
+      "N": 32,
+      "L": 5,
+      "K": 5,
+      "kind": "concatenation",
+      "anchorPrefix": "3243f",
+      "trailing": "d6360",
+      "seedMagnitudeLog2Upper": -21,
+      "lockedInterior": 0,
+      "maxLockedInteriorDisplay": 0
+    },
+    {
+      "N": 64,
+      "L": 8,
+      "K": 8,
+      "kind": "lock",
+      "anchorPrefix": "3243f6a8",
+      "trailing": "c92c16c0",
+      "seedMagnitudeLog2Upper": -32,
+      "lockedInterior": 24,
+      "maxLockedInteriorDisplay": 0.049109227497865504
+    },
+    {
+      "N": 64,
+      "L": 8,
+      "K": 8,
+      "kind": "concatenation",
+      "anchorPrefix": "3243f6a8",
+      "trailing": "c92c16c0",
+      "seedMagnitudeLog2Upper": -32,
+      "lockedInterior": 0,
+      "maxLockedInteriorDisplay": 0
+    },
+    {
+      "N": 128,
+      "L": 11,
+      "K": 11,
+      "kind": "lock",
+      "anchorPrefix": "3243f6a8885",
+      "trailing": "63c06cd6d80",
+      "seedMagnitudeLog2Upper": -43,
+      "lockedInterior": 53,
+      "maxLockedInteriorDisplay": 0.024352280294806405
+    },
+    {
+      "N": 128,
+      "L": 11,
+      "K": 11,
+      "kind": "concatenation",
+      "anchorPrefix": "3243f6a8885",
+      "trailing": "63c06cd6d80",
+      "seedMagnitudeLog2Upper": -43,
+      "lockedInterior": 0,
+      "maxLockedInteriorDisplay": 0
+    },
+    {
+      "N": 256,
+      "L": 16,
+      "K": 16,
+      "kind": "lock",
+      "anchorPrefix": "3243f6a8885a308d",
+      "trailing": "30d7a2d7c4efdb00",
+      "seedMagnitudeLog2Upper": -66,
+      "lockedInterior": 112,
+      "maxLockedInteriorDisplay": 0.011924124069992104
+    },
+    {
+      "N": 256,
+      "L": 16,
+      "K": 16,
+      "kind": "concatenation",
+      "anchorPrefix": "3243f6a8885a308d",
+      "trailing": "30d7a2d7c4efdb00",
+      "seedMagnitudeLog2Upper": -66,
+      "lockedInterior": 0,
+      "maxLockedInteriorDisplay": 0
+    }
+  ]
+}

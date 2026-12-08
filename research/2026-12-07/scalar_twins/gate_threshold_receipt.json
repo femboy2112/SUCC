@@ -1,0 +1,50 @@
+{
+  "windows": [
+    {
+      "j": 1,
+      "spacing": 7,
+      "times": 35,
+      "masks": 64,
+      "mean_off": "11/28",
+      "variance": "927/19600"
+    },
+    {
+      "j": 2,
+      "spacing": 9,
+      "times": 42,
+      "masks": 128,
+      "mean_off": "37/168",
+      "variance": "165/3136"
+    },
+    {
+      "j": 3,
+      "spacing": 24,
+      "times": 67,
+      "masks": 16,
+      "mean_off": "29/67",
+      "variance": "350/4489"
+    }
+  ],
+  "pulse_scope": {
+    "exact_phase_checks": 63,
+    "non_dyadic_mutation_hits": 40
+  },
+  "tested_signed_frequencies": 378,
+  "rational_row_control": {
+    "gates": [
+      13,
+      48,
+      97,
+      145
+    ],
+    "cutoffs": [
+      32,
+      70,
+      130,
+      192,
+      240
+    ],
+    "exact_partial_checks": 4,
+    "omitted_last_tap_mutations": 4
+  }
+}

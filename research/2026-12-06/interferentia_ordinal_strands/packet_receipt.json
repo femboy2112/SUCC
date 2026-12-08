@@ -1,0 +1,135 @@
+{
+  "grades": 160,
+  "independentPolynomialComparisons": 17,
+  "positiveTailIntervals": 10,
+  "amplification": 30,
+  "rows": [
+    {
+      "M": 1,
+      "scaledLowerDisplay": 0.14269908169872417,
+      "scaledUpperDisplay": 0.14269908169872417
+    },
+    {
+      "M": 2,
+      "scaledLowerDisplay": 0.16791169295752822,
+      "scaledUpperDisplay": 0.16791169295752822
+    },
+    {
+      "M": 4,
+      "scaledLowerDisplay": 0.18794721194149125,
+      "scaledUpperDisplay": 0.18794721194149125
+    },
+    {
+      "M": 8,
+      "scaledLowerDisplay": 0.20197759451343328,
+      "scaledUpperDisplay": 0.20197759451343328
+    },
+    {
+      "M": 16,
+      "scaledLowerDisplay": 0.2107875688024846,
+      "scaledUpperDisplay": 0.2107875688024846
+    },
+    {
+      "M": 32,
+      "scaledLowerDisplay": 0.2158662208238361,
+      "scaledUpperDisplay": 0.2158662208238361
+    },
+    {
+      "M": 64,
+      "scaledLowerDisplay": 0.21862417312172772,
+      "scaledUpperDisplay": 0.21862417312172772
+    },
+    {
+      "M": 96,
+      "scaledLowerDisplay": 0.21958098769669315,
+      "scaledUpperDisplay": 0.21958098769669315
+    },
+    {
+      "M": 128,
+      "scaledLowerDisplay": 0.2200669565771838,
+      "scaledUpperDisplay": 0.2200669565771838
+    },
+    {
+      "M": 160,
+      "scaledLowerDisplay": 0.220361033197868,
+      "scaledUpperDisplay": 0.220361033197868
+    }
+  ],
+  "states": [
+    {
+      "n": 1,
+      "M": 2,
+      "stateErrorMagnitudeBits": -1
+    },
+    {
+      "n": 1,
+      "M": 4,
+      "stateErrorMagnitudeBits": -3
+    },
+    {
+      "n": 1,
+      "M": 12,
+      "stateErrorMagnitudeBits": -12
+    },
+    {
+      "n": 4,
+      "M": 8,
+      "stateErrorMagnitudeBits": 4
+    },
+    {
+      "n": 4,
+      "M": 16,
+      "stateErrorMagnitudeBits": -4
+    },
+    {
+      "n": 4,
+      "M": 24,
+      "stateErrorMagnitudeBits": -13
+    },
+    {
+      "n": 8,
+      "M": 16,
+      "stateErrorMagnitudeBits": 11
+    },
+    {
+      "n": 8,
+      "M": 32,
+      "stateErrorMagnitudeBits": -4
+    },
+    {
+      "n": 8,
+      "M": 40,
+      "stateErrorMagnitudeBits": -12
+    },
+    {
+      "n": 16,
+      "M": 32,
+      "stateErrorMagnitudeBits": 28
+    },
+    {
+      "n": 16,
+      "M": 64,
+      "stateErrorMagnitudeBits": -5
+    },
+    {
+      "n": 16,
+      "M": 72,
+      "stateErrorMagnitudeBits": -14
+    },
+    {
+      "n": 32,
+      "M": 64,
+      "stateErrorMagnitudeBits": 59
+    },
+    {
+      "n": 32,
+      "M": 128,
+      "stateErrorMagnitudeBits": -6
+    },
+    {
+      "n": 32,
+      "M": 136,
+      "stateErrorMagnitudeBits": -14
+    }
+  ]
+}

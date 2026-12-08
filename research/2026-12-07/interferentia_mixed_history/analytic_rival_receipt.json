@@ -1,0 +1,87 @@
+{
+  "T": 192,
+  "end": 96,
+  "matched": 32,
+  "prefix": "3243f6a8885a308d313198a2e03707344a4093822299f31d0082efa98ec4e6c8",
+  "newton": 128,
+  "envelopes": 576,
+  "tacks": 192,
+  "oddPlaces": 416,
+  "protectedLarge": 13426,
+  "forces": 384,
+  "rounding": 256,
+  "changed": 114,
+  "mixed": 80,
+  "forcingBounds": 126,
+  "forcingHeights": 114,
+  "searchOffset": 161,
+  "nontrivialSearch": 69,
+  "rows": [
+    {
+      "kind": "normal",
+      "selectedRows": [
+        {
+          "n": 33,
+          "Gbits": 184,
+          "NewtonBits": 68,
+          "searchOffset": 0,
+          "gridLog2Upper": -78
+        },
+        {
+          "n": 48,
+          "Gbits": 268,
+          "NewtonBits": 98,
+          "searchOffset": 0,
+          "gridLog2Upper": -132
+        },
+        {
+          "n": 64,
+          "Gbits": 355,
+          "NewtonBits": 131,
+          "searchOffset": 1,
+          "gridLog2Upper": -155
+        },
+        {
+          "n": 96,
+          "Gbits": 549,
+          "NewtonBits": 194,
+          "searchOffset": 1,
+          "gridLog2Upper": -283
+        }
+      ]
+    },
+    {
+      "kind": "sparse",
+      "selectedRows": [
+        {
+          "n": 33,
+          "Gbits": 184,
+          "NewtonBits": 68,
+          "searchOffset": 0,
+          "gridLog2Upper": -78
+        },
+        {
+          "n": 48,
+          "Gbits": 268,
+          "NewtonBits": 98,
+          "searchOffset": 0,
+          "gridLog2Upper": -132
+        },
+        {
+          "n": 64,
+          "Gbits": 355,
+          "NewtonBits": 131,
+          "searchOffset": 4,
+          "gridLog2Upper": -155
+        },
+        {
+          "n": 96,
+          "Gbits": 549,
+          "NewtonBits": 194,
+          "searchOffset": 0,
+          "gridLog2Upper": -283
+        }
+      ]
+    }
+  ]
+}

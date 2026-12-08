@@ -1,0 +1,300 @@
+{
+  "controls": {
+    "synergy_signed_levels": [
+      -1.0,
+      1.0
+    ],
+    "lock_copy_output_sizes": [
+      1,
+      5
+    ],
+    "independent_prefix_locked_suffix_lengths": [
+      1,
+      3,
+      5
+    ]
+  },
+  "shells": [
+    {
+      "shell": 2053,
+      "bins": 16,
+      "count": 513,
+      "first_depth": 2,
+      "last_depth": 12,
+      "cut": 64,
+      "primes": {
+        "5": {
+          "initial_carrier_bits": 1.4141349,
+          "initial_residual_information_bits": 1.2684138,
+          "carry_ones": 249,
+          "gain_by_depth": [
+            0.7111962,
+            0.6210673,
+            0.0818713,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "signed_overlap_by_depth": [
+            0.6083602,
+            0.5781823,
+            0.0818713,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "carrier_over_output_by_depth": [
+            -0.0268508,
+            -0.0233918,
+            0.0038986,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "negative_levels": 0
+        },
+        "37": {
+          "initial_carrier_bits": 1.5384515,
+          "initial_residual_information_bits": 1.4068535,
+          "carry_ones": 251,
+          "gain_by_depth": [
+            0.7965265,
+            0.656155,
+            0.08577,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "signed_overlap_by_depth": [
+            0.7341483,
+            0.5986311,
+            0.0740741,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "carrier_over_output_by_depth": [
+            0.0584795,
+            0.0116959,
+            0.0077973,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "negative_levels": 0
+        },
+        "73": {
+          "initial_carrier_bits": 1.5633148,
+          "initial_residual_information_bits": 1.3775756,
+          "carry_ones": 246,
+          "gain_by_depth": [
+            0.8057953,
+            0.6717496,
+            0.08577,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "signed_overlap_by_depth": [
+            0.6800071,
+            0.6234944,
+            0.0740741,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "carrier_over_output_by_depth": [
+            0.0677483,
+            0.0272904,
+            0.0077973,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "negative_levels": 0
+        }
+      }
+    },
+    {
+      "shell": 4099,
+      "bins": 16,
+      "count": 1025,
+      "first_depth": 2,
+      "last_depth": 13,
+      "cut": 122,
+      "primes": {
+        "5": {
+          "initial_carrier_bits": 1.58456,
+          "initial_residual_information_bits": 1.432585,
+          "carry_ones": 511,
+          "gain_by_depth": [
+            0.7492092,
+            0.7494972,
+            0.0858537,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "signed_overlap_by_depth": [
+            0.6538195,
+            0.7007167,
+            0.0780488,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "carrier_over_output_by_depth": [
+            0.0543759,
+            0.0065901,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "negative_levels": 0
+        },
+        "37": {
+          "initial_carrier_bits": 1.4141431,
+          "initial_residual_information_bits": 1.265334,
+          "carry_ones": 505,
+          "gain_by_depth": [
+            0.6756549,
+            0.6584882,
+            0.08,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "signed_overlap_by_depth": [
+            0.591236,
+            0.6116589,
+            0.062439,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "carrier_over_output_by_depth": [
+            -0.0191784,
+            -0.0844189,
+            -0.0058537,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "negative_levels": 0
+        },
+        "73": {
+          "initial_carrier_bits": 1.7158082,
+          "initial_residual_information_bits": 1.5465303,
+          "carry_ones": 526,
+          "gain_by_depth": [
+            0.8316768,
+            0.7904728,
+            0.0936585,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "signed_overlap_by_depth": [
+            0.7345941,
+            0.7241313,
+            0.0878049,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "carrier_over_output_by_depth": [
+            0.1368436,
+            0.0475657,
+            0.0078049,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "negative_levels": 0
+        }
+      }
+    }
+  ]
+}

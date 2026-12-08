@@ -1,0 +1,99 @@
+{
+  "unit_sign_assignments": 16,
+  "unit_hankel_ranks": [
+    8
+  ],
+  "original_and_reflected_rank": 4,
+  "reflected_hankel_entries": 224,
+  "modular_quads": [
+    {
+      "prime": 97,
+      "root_quads": 70,
+      "full_support_minimizers": 8
+    },
+    {
+      "prime": 193,
+      "root_quads": 70,
+      "full_support_minimizers": 8
+    },
+    {
+      "prime": 257,
+      "root_quads": 70,
+      "full_support_minimizers": 8
+    }
+  ],
+  "real_interval_scale": 10000000000,
+  "independent_completed_values": {
+    "original": [
+      31415926535,
+      31415926536
+    ],
+    "reflected": [
+      45058780424,
+      45058780425
+    ]
+  },
+  "prime_orientation": {
+    "clock17_residue_at43": 35,
+    "detected": 395,
+    "blind_middle_band": 336,
+    "blind_high_band": 2930
+  },
+  "zoom": [
+    {
+      "clock": 1,
+      "normalized_mass_ratio": [
+        18957223717,
+        18957223718
+      ],
+      "cutoff_probability_difference": [
+        3260622052,
+        3260622053
+      ]
+    },
+    {
+      "clock": 4,
+      "normalized_mass_ratio": [
+        22858684515,
+        22858684516
+      ],
+      "cutoff_probability_difference": [
+        3581511711,
+        3581511712
+      ]
+    },
+    {
+      "clock": 16,
+      "normalized_mass_ratio": [
+        24389128381,
+        24389128382
+      ],
+      "cutoff_probability_difference": [
+        3655470272,
+        3655470273
+      ]
+    },
+    {
+      "clock": 64,
+      "normalized_mass_ratio": [
+        24841113136,
+        24841113137
+      ],
+      "cutoff_probability_difference": [
+        3673026396,
+        3673026397
+      ]
+    },
+    {
+      "clock": 256,
+      "normalized_mass_ratio": [
+        24959859650,
+        24959859651
+      ],
+      "cutoff_probability_difference": [
+        3677356157,
+        3677356158
+      ]
+    }
+  ]
+}

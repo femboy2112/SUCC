@@ -1,0 +1,354 @@
+{
+  "applicable": 10,
+  "nonapplicable": 2,
+  "valuation": 46,
+  "pointChecks": 314,
+  "leadingChecks": 46,
+  "mutation": 20,
+  "factorial": 4,
+  "fiber": 126,
+  "rows": [
+    {
+      "Bdigits": 25,
+      "m": 1,
+      "k": 2,
+      "clockBits": 9,
+      "macroCellsDigits": 4,
+      "stepDigits": 13,
+      "depths": [
+        {
+          "p": "5",
+          "K": 35,
+          "r": 34,
+          "s": 14,
+          "valid": true
+        }
+      ],
+      "applicable": true
+    },
+    {
+      "Bdigits": 25,
+      "m": 2,
+      "k": 3,
+      "clockBits": 6,
+      "macroCellsDigits": 3,
+      "stepDigits": 15,
+      "depths": [
+        {
+          "p": "5",
+          "K": 35,
+          "r": 34,
+          "s": 10,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "K": 22,
+          "r": 22,
+          "s": 6,
+          "valid": true
+        }
+      ],
+      "applicable": true
+    },
+    {
+      "Bdigits": 25,
+      "m": 3,
+      "k": 4,
+      "clockBits": 4,
+      "macroCellsDigits": 2,
+      "stepDigits": 14,
+      "depths": [
+        {
+          "p": "5",
+          "K": 35,
+          "r": 34,
+          "s": 7,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "K": 22,
+          "r": 22,
+          "s": 4,
+          "valid": false
+        },
+        {
+          "p": "17",
+          "K": 20,
+          "r": 19,
+          "s": 4,
+          "valid": true
+        }
+      ],
+      "applicable": false
+    },
+    {
+      "Bdigits": 25,
+      "m": 4,
+      "k": 5,
+      "clockBits": 3,
+      "macroCellsDigits": 2,
+      "stepDigits": 13,
+      "depths": [
+        {
+          "p": "5",
+          "K": 35,
+          "r": 34,
+          "s": 6,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "K": 22,
+          "r": 22,
+          "s": 3,
+          "valid": false
+        },
+        {
+          "p": "17",
+          "K": 20,
+          "r": 19,
+          "s": 3,
+          "valid": false
+        },
+        {
+          "p": "37",
+          "K": 15,
+          "r": 15,
+          "s": 2,
+          "valid": false
+        }
+      ],
+      "applicable": false
+    },
+    {
+      "Bdigits": 121,
+      "m": 1,
+      "k": 2,
+      "clockBits": 49,
+      "macroCellsDigits": 16,
+      "stepDigits": 65,
+      "depths": [
+        {
+          "p": "5",
+          "K": 172,
+          "r": 171,
+          "s": 71,
+          "valid": true
+        }
+      ],
+      "applicable": true
+    },
+    {
+      "Bdigits": 121,
+      "m": 2,
+      "k": 3,
+      "clockBits": 33,
+      "macroCellsDigits": 11,
+      "stepDigits": 79,
+      "depths": [
+        {
+          "p": "5",
+          "K": 172,
+          "r": 171,
+          "s": 50,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "K": 108,
+          "r": 108,
+          "s": 31,
+          "valid": true
+        }
+      ],
+      "applicable": true
+    },
+    {
+      "Bdigits": 121,
+      "m": 3,
+      "k": 4,
+      "clockBits": 24,
+      "macroCellsDigits": 8,
+      "stepDigits": 85,
+      "depths": [
+        {
+          "p": "5",
+          "K": 172,
+          "r": 171,
+          "s": 38,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "K": 108,
+          "r": 108,
+          "s": 24,
+          "valid": true
+        },
+        {
+          "p": "17",
+          "K": 98,
+          "r": 97,
+          "s": 21,
+          "valid": true
+        }
+      ],
+      "applicable": true
+    },
+    {
+      "Bdigits": 121,
+      "m": 4,
+      "k": 5,
+      "clockBits": 19,
+      "macroCellsDigits": 7,
+      "stepDigits": 89,
+      "depths": [
+        {
+          "p": "5",
+          "K": 172,
+          "r": 171,
+          "s": 31,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "K": 108,
+          "r": 108,
+          "s": 19,
+          "valid": true
+        },
+        {
+          "p": "17",
+          "K": 98,
+          "r": 97,
+          "s": 17,
+          "valid": true
+        },
+        {
+          "p": "37",
+          "K": 77,
+          "r": 77,
+          "s": 14,
+          "valid": true
+        }
+      ],
+      "applicable": true
+    },
+    {
+      "Bdigits": 241,
+      "m": 1,
+      "k": 2,
+      "clockBits": 99,
+      "macroCellsDigits": 31,
+      "stepDigits": 130,
+      "depths": [
+        {
+          "p": "5",
+          "K": 344,
+          "r": 343,
+          "s": 143,
+          "valid": true
+        }
+      ],
+      "applicable": true
+    },
+    {
+      "Bdigits": 241,
+      "m": 2,
+      "k": 3,
+      "clockBits": 66,
+      "macroCellsDigits": 21,
+      "stepDigits": 159,
+      "depths": [
+        {
+          "p": "5",
+          "K": 344,
+          "r": 343,
+          "s": 100,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "K": 216,
+          "r": 216,
+          "s": 62,
+          "valid": true
+        }
+      ],
+      "applicable": true
+    },
+    {
+      "Bdigits": 241,
+      "m": 3,
+      "k": 4,
+      "clockBits": 49,
+      "macroCellsDigits": 16,
+      "stepDigits": 173,
+      "depths": [
+        {
+          "p": "5",
+          "K": 344,
+          "r": 343,
+          "s": 77,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "K": 216,
+          "r": 216,
+          "s": 48,
+          "valid": true
+        },
+        {
+          "p": "17",
+          "K": 195,
+          "r": 194,
+          "s": 43,
+          "valid": true
+        }
+      ],
+      "applicable": true
+    },
+    {
+      "Bdigits": 241,
+      "m": 4,
+      "k": 5,
+      "clockBits": 39,
+      "macroCellsDigits": 13,
+      "stepDigits": 183,
+      "depths": [
+        {
+          "p": "5",
+          "K": 344,
+          "r": 343,
+          "s": 62,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "K": 216,
+          "r": 216,
+          "s": 39,
+          "valid": true
+        },
+        {
+          "p": "17",
+          "K": 195,
+          "r": 194,
+          "s": 35,
+          "valid": true
+        },
+        {
+          "p": "37",
+          "K": 153,
+          "r": 153,
+          "s": 28,
+          "valid": true
+        }
+      ],
+      "applicable": true
+    }
+  ]
+}

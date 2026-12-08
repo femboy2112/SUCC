@@ -1,0 +1,36 @@
+# Executed probes, provenance and claim ledger
+
+Direct parent #743 fbd24ff4b18521be2f2f8c6ec78e021a56909555, branch pinned prior to execution. Parallel #744 b26a649be9081c8541bcc6ad5847176cb749a3c7, #742 e69b8d99ddf4904081341c2993a13238b59f2f3b and #741 5a629e0e50b5da87720dfe67ab8cb5cd7078d75c inspected as donors, not merged. Read original repository AGENTS, #633 TOOLKIT_THEOREMS/HORIZON_THEOREMS at 5258eec596ddc882a9063eb6bd01d4e955fe5971, #696 DISTRIBUTED_RECURSION at 290e9141bf5e7c7bbfecf756a18d7053ccde4834, #673 THEOREMS at 3ab2d5caad781f0f5cad1b464ade0fe718f4a60d, #676 THEOREMS at c910be34f935be7b3c1c4c6344648a5b5ca9d34a, #677 COALGEBRA_DIAGRAM at b0ca06d6346863e03b00565067c6526ed4295225, #744 COMPACT_LAG/RIVALS, and #743 BRANCH_EXCESS. #718 and other prior work are inherited context, not reverified. Source identity, original seed, archives and formal files untouched.
+
+PROTOCOL.md committed before main probes. All four JS functions were actually executed in available V8; their standalone code and JSON receipts committed and fetched back with exact text equality. The two later focused probes (innovation and signs) are exploratory extensions of the preregistered dual-volume algebra, not blinded holdouts. No separate local checkout Node replay claimed. Run node source_probe.js, node model_probe.js, node innovation_probe.js, node signs_probe.js.
+
+- source_probe.js: 4,138 positive BBP terms for the independent fixed-point endpoint enclosure, 47,755-bit odd common denominator for original modular recurrence; 256 direct/factored and reduced rational comparisons through n=128. Four shells B=67,259,1021,2049, each at depths j=0..4: 16,980 exact real/binary cuts and separately certified raw/completed bin comparisons; zero ambiguous endpoint enclosures; 130 actual raw/completed disagreements (all retained, especially at excessive q). 16 exact Pythagorean projection comparisons, 20 exact prime-log conditional KL and 16 conditional MI increment checks, 20 optimal sign identities and 20 disjoint-half frozen sign tests. These are raw exact histogram statistics, not an assumption of raw/completed equality. The endpoint is enclosed via exact per-term flooring and one positive geometric remainder bound, not a stored pi digit file. The 130 disagreements are genuine, not discarded failures. Fixed-half sign test is a finite diagnostic, no independent underlying digit sample. Negative scores are retained. Last receipt readback 9dae08b37eeedba761b43fae9cc0a43a8fb53254.
+- model_probe.js: synthetic finite seven-member catalogue; 117 actual split-pair bound comparisons, 10 adaptive greedy steps, 10 exact defect-proportional expected-contraction inequalities plus one corrected sampling expectation (11 in receipt). Every catalogue target descends; two uniform labels remain observational aliases with same target. Three levels of short probes leave de Bruijn-3 rival; repeated copies still fail. 4 exact word controls. Exact uniform odd lattice controls at L=15,105,3465 and q=1,2,16,64,256: 17,925 future-permutation/branch checks, 1,017 cell occupancy checks. Nine enumerated two-clock adaptive design paths; exact prescribed total and HT expectation 1/4, naive 3/8, variance 911/432 for total. This is synthetic, not actual probabilistic selection of pi. Last receipt readback 23b88c03b40ed5a9843a65ac3f313d25c7034caf.
+- innovation_probe.js: actual original common-odd-envelope recurrence through clock 140, shells B=31,67, j=0,1,2; 294 multi-digit binary cut decoders, 4,410 incompatible exact virtual predecessor branches rejected, 16,350 actual pair iterations; 6 short/far split identities and bounds, 6 diagonal comparisons. At these tiny high-q shells the diagonal can overwhelm the off-diagonal; this is algebraic calibration, not evidence of an asymptotic saving. All six signed far-pair numerators, including negative and positive, in receipt. Last receipt readback 69ae920c727e7531ed59e63b9ad2cade8633ed10.
+- signs_probe.js: 15 small finite tables, 1,644 exhaustive sign-bank enumerations, 30 exact second/fourth moment comparisons, 24 norm/detection/double-centering checks and 912 synthetic pair terms. Null tables distinguished from nonzero-signals (zero threshold not interpreted as success). No actual random samples or empirical sampling-success rate claimed. Last receipt readback ffdc5140dda4d7a73ec7755811a074fbea43983b.
+
+## Descriptive finite source measurements
+
+Truncated C_B=sum_{j=0}^4 2^(-j-1) delta_(B,j), with rigorous uniform remaining tail <=15/512 (about 0.029296875):
+| B | truncated score | TV at j=0 | TV at j=1 | TV at j=4 |
+|---:|---:|---:|---:|---:|
+|67|0.459276|0.144590|0.734142|0.937500|
+|259|0.338207|0.095319|0.370174|0.937017|
+|1021|0.247450|0.041993|0.192275|0.937010|
+|2049|0.205885|0.030472|0.132168|0.935792|
+
+These are display decimals from exact rational counts. The coarse statistics decline in these finite fixtures while the deepest statistics saturate from finite occupancy. No extrapolation. Holdout signed scores vary in sign and are near zero on several high-depth sparse levels; no assertion that this estimates an infinite law. All tests were descriptive or algebraic.
+
+## Claim ledger
+
+- TA-01 proposed typed gedanken architecture, reuses authenticated historical interfaces. A full SUCC runtime with these policies has not been built.
+- TA-02/03 DISCLOSED finite target-splitting and adaptive design inequalities, under stated catalogue/coverage/propensity assumptions. Actual statistical candidate completeness is NOT supplied. Cost/access gaps remain distinct from truth.
+- TA-04/05 DISCLOSED literal-source exact raw decoder, reference/lattice incompatibility, finite TV/KL/quadratic fields, orthogonal refinement and information identities. Classical arithmetic, chain rule and projections; precise source scopes.
+- TA-06 DISCLOSED exact signed double-centered innovation and inherited conditional HB lower-bound localization. UNVERIFIED actual upper estimate. No cancellation inferred from the finite signed counts.
+- TA-07 DISCLOSED compact score equivalence for the original BBP chronology by fixed-frequency transport and Weyl's criterion. Finite-depth saturation is an exact scope warning. The desired C_B->0 remains OPEN.
+- TA-08 DISCLOSED random-sign moment/positive conditional detection probability and paid design estimators. Actual existence of a nonnormality witness and any bound on its amplitude are not assumed. This does not supply uniform-in-resolution power or an efficient asymptotic estimator.
+- TA-10/11 classical attained inverse limit and typed target descent, conditional on source/categorical access. No unrestricted full Yoneda embedding; no full runtime implementation.
+- TA-09/12 arithmetic target and roadmap. Source reconstruction, observation closure and correct objective statistical inference must be paid independently. Best next probe: exploit literal original forcing/CRT conductor to bound signed distant-pair innovation while retaining #744 fresh-source cost control. No source-specific saving yet.
+
+Full root AGENTS tests, Lean/formal validation, independent referee and hosted CI NOT RUN. No source, seed, formal, workflow, historical or main changes; no merge/tag/release. No proof of pi normality, R0 or RH.
+

@@ -1,0 +1,41 @@
+[
+  {
+    "B": 42,
+    "lag": 1,
+    "exact_raw_character_comparisons": 126,
+    "pi_prefix_terms": 512,
+    "precision_rounds": 4,
+    "frequency_bits": [
+      1085,
+      1085
+    ],
+    "endpoint_error_scaled_by_16_to_2B_less_than": "1/74088",
+    "complete_benchmark_cycles": 8
+  },
+  {
+    "B": 73,
+    "lag": 3,
+    "exact_raw_character_comparisons": 219,
+    "pi_prefix_terms": 1024,
+    "precision_rounds": 5,
+    "frequency_bits": [
+      1876,
+      1876
+    ],
+    "endpoint_error_scaled_by_16_to_2B_less_than": "1/389017",
+    "complete_benchmark_cycles": 14
+  },
+  {
+    "B": 149,
+    "lag": 16,
+    "exact_raw_character_comparisons": 447,
+    "pi_prefix_terms": 2048,
+    "precision_rounds": 6,
+    "frequency_bits": [
+      3896,
+      3896
+    ],
+    "endpoint_error_scaled_by_16_to_2B_less_than": "1/3307949",
+    "complete_benchmark_cycles": 29
+  }
+]

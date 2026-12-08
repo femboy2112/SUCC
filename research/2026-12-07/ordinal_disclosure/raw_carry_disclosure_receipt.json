@@ -1,0 +1,63 @@
+{
+  "scope": "native source and changed-seed controls",
+  "rows": [
+    {
+      "shell": 1009,
+      "wait": 1,
+      "complete_carry_decode": 5,
+      "register_decode": 5,
+      "largest_raw_word_fiber_by_depth": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_carry_16": 0
+    },
+    {
+      "shell": 4093,
+      "wait": 17,
+      "complete_carry_decode": 6,
+      "register_decode": 6,
+      "largest_raw_word_fiber_by_depth": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_carry_16": 0
+    },
+    {
+      "shell": 8191,
+      "wait": 73,
+      "complete_carry_decode": 7,
+      "register_decode": 7,
+      "largest_raw_word_fiber_by_depth": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_carry_16": 0
+    }
+  ],
+  "guard": 8,
+  "fixed_raw_15_count": 96,
+  "exceptional_16_offset": 59,
+  "seam_transitions": 2
+}

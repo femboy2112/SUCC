@@ -1,0 +1,86 @@
+{
+  "targets": {
+    "terminating": {
+      "stages": [
+        {
+          "clock": 8,
+          "protected_primes": 2,
+          "precision": 1,
+          "numerator_denominator_bits": 137
+        },
+        {
+          "clock": 16,
+          "protected_primes": 3,
+          "precision": 2,
+          "numerator_denominator_bits": 415
+        },
+        {
+          "clock": 32,
+          "protected_primes": 4,
+          "precision": 3,
+          "numerator_denominator_bits": 828
+        },
+        {
+          "clock": 64,
+          "protected_primes": 5,
+          "precision": 4,
+          "numerator_denominator_bits": 1635
+        }
+      ],
+      "unwrapped_and_circle_replays": 127,
+      "displaced_clock_failures": 4,
+      "minor_signs": 714
+    },
+    "normal": {
+      "stages": [
+        {
+          "clock": 8,
+          "protected_primes": 2,
+          "precision": 1,
+          "numerator_denominator_bits": 142
+        },
+        {
+          "clock": 16,
+          "protected_primes": 3,
+          "precision": 2,
+          "numerator_denominator_bits": 420
+        },
+        {
+          "clock": 32,
+          "protected_primes": 4,
+          "precision": 3,
+          "numerator_denominator_bits": 828
+        },
+        {
+          "clock": 64,
+          "protected_primes": 5,
+          "precision": 4,
+          "numerator_denominator_bits": 1635
+        }
+      ],
+      "unwrapped_and_circle_replays": 127,
+      "displaced_clock_failures": 4,
+      "minor_signs": 714
+    }
+  },
+  "certified_pi_digits": 300,
+  "guard": 4,
+  "rank_controls": [
+    {
+      "clock": 9,
+      "killed_rank": 4,
+      "change": "-2048/480121803"
+    },
+    {
+      "clock": 31,
+      "killed_rank": 4,
+      "change": "-2048/692734570535"
+    },
+    {
+      "clock": 64,
+      "killed_rank": 4,
+      "change": "-2048/51791671850409"
+    }
+  ],
+  "distinct_block_edits": 768
+}

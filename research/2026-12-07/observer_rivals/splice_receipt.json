@@ -1,0 +1,47 @@
+[
+  {
+    "anchor": 19,
+    "retained_bytes": 3,
+    "word_length": 2,
+    "odd_modulus": 1,
+    "required_gap": 4,
+    "all_words": 256,
+    "seed_count_range": [
+      1,
+      1
+    ],
+    "missing_words_one_clock_earlier": 240,
+    "reversed_word_mutations": 240,
+    "nonmerging_dyadic_integral_mimics": 3
+  },
+  {
+    "anchor": 57,
+    "retained_bytes": 4,
+    "word_length": 2,
+    "odd_modulus": 43,
+    "required_gap": 7,
+    "all_words": 256,
+    "seed_count_range": [
+      5,
+      6
+    ],
+    "missing_words_one_clock_earlier": 172,
+    "reversed_word_mutations": 1255,
+    "nonmerging_dyadic_integral_mimics": 3
+  },
+  {
+    "anchor": 71,
+    "retained_bytes": 2,
+    "word_length": 2,
+    "odd_modulus": 2701,
+    "required_gap": 6,
+    "all_words": 256,
+    "seed_count_range": [
+      1,
+      2
+    ],
+    "missing_words_one_clock_earlier": 232,
+    "reversed_word_mutations": 363,
+    "nonmerging_dyadic_integral_mimics": 3
+  }
+]

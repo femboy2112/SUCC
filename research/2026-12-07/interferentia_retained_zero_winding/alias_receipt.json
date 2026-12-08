@@ -1,0 +1,92 @@
+{
+  "subsets": 327,
+  "coefficientChecks": 34,
+  "rows": [
+    {
+      "k": 2,
+      "K": 4,
+      "scaledBits": 7,
+      "collisionMasks": [
+        18,
+        8
+      ],
+      "degree": 6,
+      "coefficients": [
+        "0",
+        "1",
+        "-2",
+        "0",
+        "3",
+        "-3",
+        "1"
+      ],
+      "firstRejectUnscaledBits": 7
+    },
+    {
+      "k": 4,
+      "K": 6,
+      "scaledBits": 10,
+      "collisionMasks": [
+        16,
+        15
+      ],
+      "degree": 6,
+      "coefficients": [
+        "-1",
+        "1",
+        "0",
+        "0",
+        "2",
+        "-3",
+        "1"
+      ],
+      "firstRejectUnscaledBits": 7
+    },
+    {
+      "k": 8,
+      "K": 8,
+      "scaledBits": 13,
+      "collisionMasks": [
+        142,
+        33
+      ],
+      "degree": 9,
+      "coefficients": [
+        "-1",
+        "3",
+        "-2",
+        "0",
+        "-1",
+        "0",
+        "2",
+        "0",
+        "-2",
+        "1"
+      ],
+      "firstRejectUnscaledBits": 9
+    },
+    {
+      "k": 16,
+      "K": 8,
+      "scaledBits": 14,
+      "collisionMasks": [
+        147,
+        40
+      ],
+      "degree": 9,
+      "coefficients": [
+        "1",
+        "-1",
+        "-1",
+        "0",
+        "3",
+        "-4",
+        "3",
+        "0",
+        "-2",
+        "1"
+      ],
+      "firstRejectUnscaledBits": 11
+    }
+  ]
+}

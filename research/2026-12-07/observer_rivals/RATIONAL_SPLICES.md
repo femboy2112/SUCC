@@ -1,0 +1,27 @@
+# Prescribe the future winding and rejoin the original orbit
+
+Fix the authentic BBP clock m. Write Vₙ for the unwrapped rational critical packet, Xₙ=16ⁿ⁻¹π for its completion, and wₙ=floor(Vₙ₊₁) mod 16 for its winding residue. This is the observable computed from two local byte reports in [the packet theorem](../ordinal_disclosure/WINDING_DIGITS.md). A comparison seed δ at clock m adds 16ⁱδ to each of Vₘ₊ᵢ, the raw BBP state and the completed state. This preserves all four future forcing taps and the packet error. It corresponds to the changed initial raw seed 16⁻ᵐδ. The zero-seed source is a single distinguished member of this larger experiment.
+
+Retain H consecutive fractional bytes from m. Around δ=0 take the half-open interval I of shifts that keep the very same unwrapped byte bins at these clocks. Explicitly, with bᵢ=floor(256 Vₘ₊ᵢ), intersect the H intervals 16⁻ⁱ[bᵢ/256−Vₘ₊ᵢ,(bᵢ+1)/256−Vₘ₊ᵢ). It contains zero and extends a positive distance to its right even on a seam. Any field agreement for this smaller interval suffices for the actual fractional-byte report. Let g≥H and prescribe an arbitrary hexadecimal word of length L≥1 at clocks m+g,…,m+g+L−1.
+
+**Exact interpolation theorem.** For any odd positive integer M, if 16ᵍ|I|≥M, every one of the 16ᴸ words is realized by a rational shift δ∈I such that
+
+* the rational seed perturbation is zero modulo M (at every prime power dividing M);
+* all the observed past bytes stay identical;
+* from clock m+g+L onward, every completed, raw and packet *fractional phase* is exactly the original phase.
+
+The unwrapped state can differ by an integer at rejoining. The last prescribed winding is allowed to see this integer modulo 16. All winding residues from the rejoining clock onward agree. This specifies a comparison trajectory for each requested finite observation, with its entire later real tail fixed.
+
+**Construction.** Write δ=t/16ᵍ⁺ᴸ for an integer t. Then M divides t precisely when the odd-place test agrees. For k=0,…,L−1, the digit at clock m+g+L−1−k is
+
+    floor(Vₘ₊g₊L₋k + t/16ᵏ) mod 16.
+
+Read the requested word from right to left. Given tₖ=t mod 16ᵏ, adding c·16ᵏ changes that winding by exactly c. This determines the next nibble uniquely, and gives a bijection between all winding words and t mod 16ᴸ. No π digits enter the construction. The Chinese remainder theorem imposes t=0 mod M while keeping that residue class. In the real shift δ the resulting lattice has spacing M/16ᵍ. The number of solutions in I is either floor(16ᵍ|I|/M) or ceil(16ᵍ|I|/M). At the endpoint, 16ᵍ⁺ᴸδ=t, so the two phases coalesce permanently. The proof works for any number of word digits and needs no larger pre-word gap when L grows. Each extra prescribed digit costs another nibble of seed precision.
+
+**The dyadic obstruction and its finite mimic.** If a rational δ is 2-adically integral and its real phase ever merges, 16ʳδ is an integer for some r. Its reduced denominator simultaneously divides 16ʳ and is odd; hence δ is an integer. Such a shift induces no change of winding downstream once the multiplier is divisible by 16. Adding even a finite congruence v₂(δ)≥0 to the observer therefore prevents any nontrivial splice with permanent merger. Agreement modulo 2ᵃ only strengthens this obstruction.
+
+Nevertheless *every finite experiment just constructed*, including an arbitrary finite window of post-merger bytes and windings, can also be matched by a rational seed with v₂(δ)≥a and with the odd congruences. Start at a constructed dyadic splice. Every named floor is constant on a sufficiently small interval immediately to its right; a finite intersection still has positive length, inside I. Rationals of the form 2ᵃM j/q, for odd q coprime to M, are dense in this interval. Choose a noninteger among them. The low-place constraints persist along all the future updates because differences multiply by 16. If the constraint is imposed at the original raw clock zero, use a+4m in place of a. The new trajectory passes the finite replay. Exact permanent merger is impossible for this noninteger initial shift. These are ordinary rational seed alternatives. Only the real phase is required to merge in the permanent construction; exact equality of an unwrapped rational register is a stronger instrument.
+
+All rational changes of the completed seed preserve the base-16 normality verdict. Indeed, one may split the normal orbit into clock classes modulo a period of the rational translate under multiplication by 16. Each class is Haar under normality, by ergodicity of every power of the radix map and extremality of Haar in their averaged class measures. Translating each class preserves Haar. The reverse implication uses the negative translation. Dyadic splices give the stronger eventual equality of the real digits. Reading a genuinely bad finite word after a good prefix can thus be perfectly compatible with eventual normality. The real-seed exceptional-set question belongs to a larger source class.
+
+**Status.** This completes finite interpolation under the stated measurements and refutes the inference from arbitrarily long finite rational imitations to one 2-integral rival with the same infinite tail. Primes dividing 16 and odd prime sensors have provably different powers here. Normality of the distinguished π seed requires an estimate on its actual winding stream. [Exact rational construction, short-gap failure and finite dyadic mimic](splice_probe.py)

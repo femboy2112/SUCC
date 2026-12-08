@@ -1,0 +1,59 @@
+{
+  "scope": "synthetic exact arithmetic",
+  "corrected_word_cells": 326,
+  "rectangle_rows": 52,
+  "invariant_grid_checks": 15,
+  "suppressed_positive_frequencies": 592,
+  "rows": [
+    {
+      "base": 2,
+      "depth": 2,
+      "coarse": 7,
+      "fine": 35,
+      "first_output_character": [
+        7,
+        "-1/24"
+      ]
+    },
+    {
+      "base": 3,
+      "depth": 2,
+      "coarse": 17,
+      "fine": 170,
+      "first_output_character": [
+        17,
+        "-1/99"
+      ]
+    },
+    {
+      "base": 4,
+      "depth": 2,
+      "coarse": 31,
+      "fine": 527,
+      "first_output_character": [
+        31,
+        "-1/288"
+      ]
+    },
+    {
+      "base": 16,
+      "depth": 1,
+      "coarse": 31,
+      "fine": 527,
+      "first_output_character": [
+        31,
+        "-1/288"
+      ]
+    },
+    {
+      "base": 16,
+      "depth": 2,
+      "coarse": 511,
+      "fine": 131327,
+      "first_output_character": [
+        511,
+        "-1/66048"
+      ]
+    }
+  ]
+}
