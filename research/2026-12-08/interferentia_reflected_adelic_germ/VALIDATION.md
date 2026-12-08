@@ -1,0 +1,32 @@
+# Validation, provenance, and open debt
+
+Pinned parent #756 526481f8aa46a13bb89b4f6f3c9de09849ea6ea0, with #751/#753/#754 and Main XXVII underneath. Read the current parent AGENTS, EG-01–11 (especially OPPOSED_MEASURES and EULER_SEAM), the inherited source/primitive energy passport, and parallel #755 at d89c0444f2d666686fe64390ad4eba1dde02486e (latest head in this round; read-only). #705 ZS-03/04 and #710 SL-05–07 are explicitly inherited classical/source-specific antecedents, not independent new confirmations. #646 binary anchor remains an inherited dependency. Classical references verified: NIST DLMF 5.2 (Gamma pole residues), 25.2 (zeta and its residue), 25.4 (reflection), 27.12 (prime number theorem); Mathlib AmiceTransform documentation for the standard p-adic measure correspondence. Proof uses ordinary PNT and PNT in the fixed mod-four progression, not a prime order conjecture. No PDFs inspected or new nontrivial zeta zeros used as inputs.
+
+PROTOCOL.md committed at c0c6866efd5db86f1e5fb68eb14bed227f723d0b before the executed primary probe. The exact V8 program and independent Python Fraction replay both ran successfully. Reproduce with node probe.js and python independent.py. Both scripts and their receipts were committed and verified by exact remote text readback. No full root suite, formal validation, hosted CI or external referee run.
+
+Primary probe.js / receipt.json (readback 1a6042484535c56dbd7b6d9fd8dfe7eb5bb398e1):
+- 11,168 cyclic reduced-kernel coefficient identities and 11,168 p-integrality checks, at p=2,3,5,7,11, n=0,1,7,19, powers through p^4 for p<=5 and p^3 otherwise. 1,584 projective refinement identities; 56 applicable p-unit reciprocal congruences (precision min(k,2), with M>=k; other small precisions not asserted). 1,562 exact transverse parity valuation checks at L=2*5^k, k=0..4. These check the explicit p=5 example; the all-odd-prime boundedness obstruction is a paper proof, not inferred from finite measurements.
+- 16 forward/inverse DFT identities in Q(zeta_8), exact four-atom spectrum, eight rational reciprocal-reflection comparisons. Actual logarithmic pole line and Laurent projection proven algebraically; no numerical root-fitting. Phase-lock completion and extra negative-real zeros are paper deductions, not numerical searches.
+- 11 exact triangular zeta recoveries at zeta(0),...,zeta(-10) via the original integer germ and formal rational boundary transport. Includes -1/12, -1/2 and five trivial zeros. These are reconstructed by recursion without assuming Bernoulli special values, and do not establish analytic continuation independently of the classical residue premise.
+- 49 prime special-value parity tests at primes 7 through 239. Original P and complementary Q modular replays through 520 clocks, cofactor cuts, simple-prime guards. Four shells B=31,67,127,259; 48,734 negative-order modular decoder comparisons and 48,734 single-address rotation comparisons. 88,660 exact ordered signed kernel pairs; four full bank diagonal identities and four single-prime mean bounds. Every finite fixture had a single separating prime, not an asymptotic assertion that one always suffices. Greedy finite bank chosen by counts, while the paper logarithmic-size bound uses log-prime weights. No full frequency group enumeration: exact character orthogonality evaluated via equality of port records.
+
+Independent local Fraction replay independent.py / independent_receipt.txt (readback 8468c1145c396faa9dd095b716650342b8e4aecf): 590 rational cylinder compatibility/integrality/transverse checks; 3,594 genuine prime-primary comparisons using reduced original fractions and separate Fermat modular recurrence; 5,450 ordered pair evaluations at B=31,67. Both exact projected energies equal 15/B, with single injective prime 131 and 269 respectively. Two cross-runtime unmodulated totals compared at their 1e-9 truncated display precision. This is a separate implementation of finite arithmetic, not an independent digit sample. The independent replay does not redo the full DFT or all zeta special values.
+
+Finite descriptive data:
+| B | single P prime | order | separating bank | original unmodulated E | complete bank average |
+|---:|---:|---:|---|---:|---:|
+|31|197|49|131|.436693097|15/31|
+|67|509|127|269|.151507206|15/67|
+|127|941|235|509|.138087546|15/127|
+|259|2069|517|1039|.068598932|15/259|
+
+The normalized original energies are not bounded by the projected energies in all finite cases (B=127 is a counterexample), and no asymptotic trend extrapolation is made. The observation-group saving is exact, not a source-selected saving.
+
+Claim ledger:
+- RG-01–03 DISCLOSED source-specific Laurent projections, signed distributional boundary jump and vertical POLE line in the log-generating coordinate; exact reflection, Gamma phase-defect completion, and hostile additional negative-real zeros. No RH statement about exponent zeros.
+- RG-04–05 DISCLOSED triangular exact transport of weighted integer evaluations through the genuine unweighted Mellin germ to negative zeta special values. Classical meromorphic continuation, Gamma residue and zeta pole premises are essential. Not new special values or a proof of RH.
+- RG-06–08 DISCLOSED rational folded cylinders, all-prime local bounded measure, punctured reciprocal modular probe, and the all-odd-prime transverse pole obstruction to bounded joint extension on the profinite carrier. The p=5 finite controls independently calibrate the explicit divergence, not the general analytic argument.
+- RG-09–12 DISCLOSED direct negative-order primary decoder, exact endpoint chi4 congruence, and cheaper complete auxiliary frequency averages on the authentic source. The single-prime asymptotic saving and logarithmic bank selection are paper deductions from the specified PNT inputs. No hidden randomness of the original arithmetic trajectory.
+- Actual selected unmodulated TARGET PS bound UNVERIFIED. The exact averaging identities hold even with hostile constant amplitudes. Analytic/forcing-level reflection and completion are not a source-selection theorem. Base16 normality, R0/R1 and RH remain OPEN.
+
+No canonical source, seed, main, historical, formal, workflow or earlier research modification. No merge/tag/release. Scope decision: prioritize exact fresh/old singleton ports and bounded local measures rather than claim full p-adic reciprocal integrals for odd p, or infer an exponent-variable functional equation from the logarithmic reflection. Full repository tests and independent mathematical review remain outstanding.
