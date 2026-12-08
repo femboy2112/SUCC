@@ -1,0 +1,38 @@
+{
+  "source": [
+    {
+      "B": 8,
+      "nonzero_nodes": 16,
+      "common_grid_bits": 2879,
+      "billion_signed_primitive_tent_interval": [
+        4617019364,
+        4617019365
+      ]
+    },
+    {
+      "B": 19,
+      "nonzero_nodes": 38,
+      "common_grid_bits": 15461,
+      "billion_signed_primitive_tent_interval": [
+        1354919431,
+        1354919432
+      ]
+    },
+    {
+      "B": 31,
+      "nonzero_nodes": 62,
+      "common_grid_bits": 41179,
+      "billion_signed_primitive_tent_interval": [
+        1138754804,
+        1138754805
+      ]
+    }
+  ],
+  "eight_bit_visible_counts_for_four_omissions": [
+    136,
+    68,
+    34,
+    17
+  ],
+  "hostile_finite_width_symmetries": 12
+}

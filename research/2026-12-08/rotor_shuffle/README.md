@@ -4,6 +4,14 @@ This research branch extends [#761 at dea76c7](https://github.com/femboy2112/SUC
 
 Let a_k=16X_k, z_k=16X_k+10I_k be the ordinary and shuffled rational readings. Their signed empirical measure on B≤k<2B is σ_B. In this packet the target is base-16 (equivalently binary) normality of π. The original J_B=⟨σ_B,H⁻¹σ_B⟩→0 criterion is inherited. The upper bound for the actual scalar path discrepancy remains open.
 
+## What a realized signed state records
+
+The rotor kets |+1⟩ and |−1⟩ encode the same unsigned excitation in opposite conventions. Their projectors are distinguishable with a fixed directed instrument. There is a positive probability model in which changing the spectral order from 2 to −1 sends the heat outcome to its reciprocal. A lift of that model keeps the same unsigned excitation on each draw and flips the actual prepared ket. Reading the four-lane BBP filter in this model gives equal success probabilities at the two orders on every finite shell. Their decay remains an arithmetic question. [Reflected probability and cutoff states](REFLECTED_STATES.md) · [Common heat and momentum sample](MARKED_HEAT.md) · [Directed measurement on the actual edges](ORIENTED_SOURCE.md)
+
+For arithmetic projections, hard successor cutoffs, prime depletion and finite residue maps have different limit laws. The Fourier-dual prime sensor, with its conductor, reconstructs each actual BBP harmonic from a negative-order evaluation. Two-prime rectangles approximate the full inverse-rotor energy with a uniform error bound. [Euler projectors and selected reflection](PROJECTED_REFLECTION.md) · [Compatible finite residues and their measure obstruction](ARITHMETIC_PROJECTION.md)
+
+The original single radix-16 tent applied to the signed path difference also suffices. A hypothetical persistent bias forces positive-density, positively signed Fourier discrepancies even on multiples of 37·73·43 with a fixed binary valuation. This narrows the required source estimate to an explicitly selected part of the spectrum. [Sharp primitive detector](PRIMITIVE_SHUFFLE.md) · [Prime-constrained positive-density witnesses](ARITHMETIC_ECHO.md)
+
 ## Three results closest to the normality question
 
 1. **The shifted branch already samples normal points.** Every limiting law of z_k gives full measure to base-16 normal numbers under future digit iteration. Its overlap with the ordinary limiting law is exactly the latter's Haar component. Its total variation distance to the ordinary law equals the ordinary law's mass on nonnormal points. These are statements about limiting measures; each individual finite reading is rational. [Normal-points and total-variation theorem](SHUFFLED_NORMAL_POINTS.md) · [Quantitative clock filter](UNIFORM_CLOCK_FILTER.md)
@@ -36,3 +44,9 @@ These are paper proofs under the stated hypotheses, with finite tests and contro
 | [First derivative](critical_response.py) | [Quartic-spline checks](critical_response_receipt.json) |
 | [Compensated derivative](compensated_channel.py) | [Three authentic orders](compensated_channel_receipt.json) |
 | [Swept arcs](swept_arcs.py) | [Winding, support and density](swept_arcs_receipt.json) |
+| [Reciprocal heat and finite outcomes](reflected_states.py) | [Oriented observations, grid priors and sharp cutoffs](reflected_states_receipt.json) |
+| [Finite Fourier transport](projected_reflection.py) | [Independent positive and reflected evaluations](projected_reflection_receipt.json) |
+| [Residue projection](arithmetic_projection.py) | [Refinement, variation and original rational fields](arithmetic_projection_receipt.json) |
+| [Oriented BBP edges](oriented_source.py) | [Current reversal and negative-order controls](oriented_source_receipt.json) |
+| [Prime-constrained echoes](arithmetic_echo.py) | [Arithmetic addresses and invariant projections](arithmetic_echo_receipt.json) |
+| [Single signed radix tent](primitive_shuffle.py) | [Original finite shells and missing-row counterexamples](primitive_shuffle_receipt.json) |

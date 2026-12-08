@@ -1,0 +1,77 @@
+{
+  "exhaustion": [
+    {
+      "Q": 1,
+      "raw_continued": "-1/12",
+      "dual_continued": "-1/12",
+      "forward_trace_over_pi_squared": "1/6"
+    },
+    {
+      "Q": 2,
+      "raw_continued": "1/12",
+      "dual_continued": "-1/4",
+      "forward_trace_over_pi_squared": "1/8"
+    },
+    {
+      "Q": 6,
+      "raw_continued": "-1/6",
+      "dual_continued": "-2",
+      "forward_trace_over_pi_squared": "1/9"
+    },
+    {
+      "Q": 30,
+      "raw_continued": "2/3",
+      "dual_continued": "-48",
+      "forward_trace_over_pi_squared": "8/75"
+    },
+    {
+      "Q": 210,
+      "raw_continued": "-4",
+      "dual_continued": "-2304",
+      "forward_trace_over_pi_squared": "128/1225"
+    },
+    {
+      "Q": 2310,
+      "raw_continued": "40",
+      "dual_continued": "-276480",
+      "forward_trace_over_pi_squared": "3072/29645"
+    },
+    {
+      "Q": 30030,
+      "raw_continued": "-480",
+      "dual_continued": "-46448640",
+      "forward_trace_over_pi_squared": "73728/715715"
+    },
+    {
+      "Q": 510510,
+      "raw_continued": "7680",
+      "dual_continued": "-13377208320",
+      "forward_trace_over_pi_squared": "21233664/206841635"
+    }
+  ],
+  "selected_paired_checks": 48,
+  "signed_control_cutoffs": 3,
+  "exact_2_3_reconstructions": 16,
+  "selected_shells": [
+    {
+      "B": 1,
+      "period_bits_at_Q30": 69,
+      "floor_billion_trace_over_pi_squared": 41523408
+    },
+    {
+      "B": 2,
+      "period_bits_at_Q30": 216,
+      "floor_billion_trace_over_pi_squared": 24755766
+    },
+    {
+      "B": 3,
+      "period_bits_at_Q30": 436,
+      "floor_billion_trace_over_pi_squared": 157529257
+    },
+    {
+      "B": 5,
+      "period_bits_at_Q30": 1144,
+      "floor_billion_trace_over_pi_squared": 21323106
+    }
+  ]
+}

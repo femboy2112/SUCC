@@ -1,0 +1,71 @@
+{
+  "heat_scale_numerical": {
+    "xi_two": 0.5235987756,
+    "probability_scale_above_one_at_two": 0.6275450185,
+    "probability_scale_above_one_at_minus_one": 0.3724549815,
+    "mean_scale_at_two": 1.2566370614,
+    "mean_scale_at_minus_one": 0.9549296586
+  },
+  "first_three_marked_heat_excitation_probabilities": [
+    "0.999670869",
+    "0.00032913126",
+    "1.12584024e-10"
+  ],
+  "finite_grid_point_difference_cases": 464,
+  "negative_order_cutoffs_y_N_probability_of_one": [
+    [
+      3,
+      4,
+      "1"
+    ],
+    [
+      3,
+      5,
+      "1/6"
+    ],
+    [
+      11,
+      12,
+      "1"
+    ],
+    [
+      11,
+      13,
+      "1/14"
+    ],
+    [
+      31,
+      36,
+      "1"
+    ],
+    [
+      31,
+      37,
+      "1/38"
+    ],
+    [
+      71,
+      72,
+      "1"
+    ],
+    [
+      71,
+      73,
+      "1/74"
+    ],
+    [
+      97,
+      100,
+      "1"
+    ],
+    [
+      97,
+      101,
+      "1/102"
+    ]
+  ],
+  "continued_normalized_even_odd_weights": [
+    "2",
+    "-1"
+  ]
+}
