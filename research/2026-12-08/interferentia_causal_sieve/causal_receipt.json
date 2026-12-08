@@ -1,0 +1,36 @@
+{
+  "sourceTerms": 181,
+  "corrections": 207,
+  "checksPerCorrection": 3,
+  "optimal": 4,
+  "opts": [
+    {
+      "n": 16,
+      "k": 8,
+      "v2": 46,
+      "Hbits": 43,
+      "errorUpperBits": 23
+    },
+    {
+      "n": 32,
+      "k": 15,
+      "v2": 85,
+      "Hbits": 84,
+      "errorUpperBits": 39
+    },
+    {
+      "n": 64,
+      "k": 31,
+      "v2": 180,
+      "Hbits": 177,
+      "errorUpperBits": 70
+    },
+    {
+      "n": 96,
+      "k": 46,
+      "v2": 271,
+      "Hbits": 268,
+      "errorUpperBits": 100
+    }
+  ]
+}
