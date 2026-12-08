@@ -1,6 +1,48 @@
 # Research claim ledger
 
+## Main XXVII, 2026-12-08
+
+Claim IDs below include their origin so that recurring labels in separate manuscripts remain distinguishable. Authority applies to the displayed claim and hypotheses. The original proof texts, probes and receipts are indexed in the [Principia registry](principia/REGISTRY.md). The [proof spine](principia/PROOF_SPINE.md) gives the dependencies and the all-shell quantifiers.
+
+| Origin and claim | Authority | Domain and boundary |
+|---|---|---|
+| #741 primitive projection, width-one-digit criterion and single-residue amplification | Paper proof, using Fourier analysis and genuine radix chronology | Width $1/16$ is equivalent to normality across all integer shells. A persistent primitive harmonic forces polynomial energy on a sparse growing bank. [Fixed width](../research/2026-12-07/persistent_mode_boundaries/PRIMITIVE_COLLISIONS.md) · [Growing bank](../research/2026-12-07/persistent_mode_boundaries/SINGLE_RESIDUE_ENERGY.md) |
+| #743 HB-04–07 and #746 TA-04–08 | Finite algebra and paper implications | Mixed-place predecessor decoder, distinct TV/KL/quadratic defects and a signed telescope. Exact-state conditioning at fixed $B$ saturates the first two deficits even for the uniform odd lattice. [HB](../research/2026-12-07/interferentia_horizon/BRANCH_EXCESS.md) · [TA](../research/2026-12-07/principia_talisman/DUAL_VOLUME.md) |
+| #747 LC-01–10 | Paper deductions with explicit PNT/prime-gap inputs for the block estimates | Exact local null transducer and chronological cofactor, actual near-block budget, comparison-family expectation under its declared law. Selected distant products remain open. [Conductor](../research/2026-12-07/principia_talisman_conductor/LOCAL_CONDUCTOR.md) · [Selected vs. ensemble](../research/2026-12-07/principia_talisman_conductor/SELECTION.md) |
+| #748 TF-01–05 | Paper deductions under the named lattice, signature and anchor hypotheses | Logarithmic-depth fresh recovery and parity-quadratic rigidity. The two opposite-normality shadows violate a higher-order signature at their first departure. [Proof](../research/2026-12-07/interferentia_talisman/FRESH_RIGIDITY.md) · [Controls](../research/2026-12-07/interferentia_talisman/SHADOWS.md) |
+| #749 PS-01–05 | Paper deductions and a finite exact evaluator | Origin-integrated signed kernel, fixed-mask telescope, transport, near-pair budget and integer sweep. Positive and negative finite far sums occur. [Proofs](../research/2026-12-07/principia_talisman_sweep/PRIMITIVE_CARRY.md) · [Finite authority](../research/2026-12-07/principia_talisman_sweep/VALIDATION.md) |
+| Main XXVII SP1/SP2, lag-dependent near-coincidences | Partial paper estimates | Ultra-close pairs have normalized count $O(1/\log B)$. Outside a narrow tube about the forcing drift, the wider tip has normalized count $O(\log\log B/\log B)$. The rest of the fixed-width tent remains unpaid. [Statement, calculation and limits](principia/SELECTED_PAIR_ESTIMATE.md) |
+| Main XXVII SP3, sharp deficit from maximum | Partial paper estimate | The unnormalized far-sum deficit has liminf at least $12-16\log 2$. The locked seed attains equality. Normalizing by $B^2$ gives a saving of order $B^{-2}$ from the maximum. TARGET PS remains **OPEN**. [Proof, control and finite certificates](principia/SELECTED_PAIR_ESTIMATE.md) |
+| Main XXVII MC-01, one center per lag | Partial paper estimate | For each lag $h$, uniformly in the chosen center, at most $O(B/\log B)$ cofactor gaps occupy an arc of radius $h/[B^3(1+\lfloor\log_{16} B\rfloor)^2]$. [Independent derivation and controls](integration/main_xxvii/MATHEMATICAL_AUDIT.md) |
+| Main XXVII MC-02, uniform arc-radius bound | Partial paper estimate | For one center per lag $h$ and any $0\le w\le h/B^3$, raw or cofactor hit counts are $O(B/\log B+B^4w/h)$ uniformly. This gives $O(B^2/\log B)$ ordered pairs at radius $h/(B^3\log B)$. The center is fixed over the start clocks of that lag. [Sharpened proof and alias control](integration/main_xxvii/MATHEMATICAL_AUDIT.md) |
+| #749 TARGET PS | **OPEN** for the original zero seed | For every $\epsilon>0$, all sufficiently large integer shells obey the signed far-pair inequality in [the frontier](PI_NORMALITY_FRONTIER.md). Equivalent to base-16 normality by the [fixed-width proof](principia/PROOF_SPINE.md). |
+| #745 NIBBLE, R1, R0 | Paper implication with **OPEN** premise and **OPEN** selected conclusions | Positive lower density of middle-half raw returns gives R1, hence R0. The periodic $1/7$ control also passes the nibble gate. [Variance and finite counts](../research/2026-12-07/bbp_observer_talisman/NIBBLE.md) |
+| Completed Weil positivity and RH | **OPEN**, independent research program | Requires a completed, source-derived prime–Archimedean form on the stated test class. [RH handoff](RH_HANDOFF.md) |
+
+The new analytic statements carry paper authority. Kernel-checked results in earlier dossiers retain their named declarations. [Previous ledger, archived verbatim](archive/main_xxvi/CLAIM_LEDGER.md) · [Integration and validation records](integration/main_xxvii/README.md)
+
+## Curvatura III research continuation, 2026-12-03
+
+The [quantitative observer and source-defect dossier](../research/2026-12-03/curvatura_source_defect/README.md)
+extends the Curvatura II research stack with a sharp continuous-report
+capacity law, finite-transcript bounds, explicit return-to-observer and
+return-to-Weyl estimates, and two implementations of an exact finite BBP
+source check. Its [local ledger](../research/2026-12-03/curvatura_source_defect/CLAIM_LEDGER.md)
+separates paper proofs, inherited results, external adaptive measurement
+theorems, and finite computations. The elementary two-symbol support bound
+dominates the transfer demo on the tested shell; no asymptotic estimate or
+formal-kernel authority is promoted. R0, pi normality and RH remain OPEN.
+This is an additive research navigation entry, not a Main XXVII integration.
+
 Main XXVI: [claim supplement](CLAIM_SUPPLEMENT_MAIN_XXVI.md), [atlas](MAIN_XXVI_CONSTRUCTIVE_INTERFERENCE_ATLAS.md), and [54-PR disposition map](MAIN_XXVI_PR_DISPOSITIONS.md). Gauge correction, quantitative interfaces and original-source asymptotic debt are explicit. R0, pi normality and RH remain OPEN.
+
+**Research continuation, 2026-11-18:** [causal 2–3–5 local dynamics](../research/2026-11-18/causal_235_local_dynamics/README.md)
+constructs a five-coordinate Fibonacci observer with exact prime-power periods,
+a compatible BBP local-clock factor, a joint-place actual-source phase nonfactor
+theorem, and mixed-place adaptive carry-word shadows. The
+[scoped claims](../research/2026-11-18/causal_235_local_dynamics/CLAIMS.md) distinguish
+classical/composite proofs, finite controls, and the missing signed estimate.
+Collatz and RH connections remain local/structural; no conjecture status is promoted.
 
 
 **Additive register, 2026-11-13:**
@@ -1272,3 +1314,14 @@ estimate (TO-01/04). Each entry links a proof, hypotheses, hostile controls and
 next falsifier. Bounded Lean replay is explicitly distinguished from reproducing
 the external 4D Yang–Mills endpoint. This draft does not promote pi normality,
 RH, or the Yang–Mills mass gap; its parent PR #613 remains unmerged.
+
+## Grokking Abiogenesis — recursive differential toolkit closure (2026-11-26)
+
+See [research note](../research/2026-11-26/grokking_abiogenesis/RESEARCH_NOTE.md). GA-01 imports CG-04 (finite linear saturation); GA-02 finite-rival observational equivalence, GA-03 bounded compilation, GA-04 finite order contrast, and GA-05 conditional-hazard survival are scoped elementary deductions with stated assumptions and countermodels. Recursive learning, semantic rarity and stochastic nucleation as general mechanisms are CONJECTURED; empirical transfer and human correspondence are UNVERIFIED. No new SUCC kernel or arithmetic frontier claim. Validation suite not run on this documentation branch.
+
+**Basis-emergence extension (2026-11-26):** the same [research note](../research/2026-11-26/grokking_abiogenesis/RESEARCH_NOTE.md) adds GA-06 (novel readout iff it separates an old observation fiber; orthogonal residual conditional on metric), GA-07 (commuting mixed-history rank increase with null and in-span controls), and GA-08 (Boolean-lattice support-depth rank and complete signed inversion). DISCLOSED within the constructed finite linear domains by proof; [standalone exact probe](../research/2026-11-26/grokking_abiogenesis/basis_emergence_probe.mjs) and [raw receipt](../research/2026-11-26/grokking_abiogenesis/basis_emergence_receipt.json) record finite calibration, not full repo validation or neural evidence. Literal 90-degree learning-curve interpretation is unsupported; empirical functional-basis nucleation remains CONJECTURED/UNVERIFIED.
+
+
+## Principia Reflexiva — recursive dual completion and first-cause nucleation (2026-11-26)
+
+See the [dossier](../research/2026-11-26/principia_reflexiva/README.md), [local claim ledger](../research/2026-11-26/principia_reflexiva/CLAIMS.md) and [validation](../research/2026-11-26/principia_reflexiva/VALIDATION.md). PRF-01–16 give scoped classical/PROVED LOCAL finite certificate hazard bounds, fair countable search, marked Pontryagin/Bohr double completion, Gamma/Mellin transport, norm-controlled FUCC root projection, finite exact matrix units, optional graded braiding, and an always-forward finite-bit analytic clock with a.s. open-cylinder hitting and Haar empirical convergence. PRF-17 universal recursion/neural mechanism remains HYPOTHESIS; PRF-18 unconditional movement/positive-probability implication REFUTED by summable hazards, transient tree and exact-target counterexamples; PRF-19 original BBP signed chronological gate and native RH closure remain OPEN. Standalone JS exact checks and independently executed Python Fraction oracle are retained; full repo gates and Lean not run. No prior status, frozen source or main alteration.

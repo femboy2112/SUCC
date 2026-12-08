@@ -1,8 +1,10 @@
-# Focused preregistration
+# Global observer protocols
 
-Parent #736 at 38fb978de39d8108cdc5d1a7e80c6a98cafa7c2d. Read SW-01–09, AGENTS; read-only donors #732 paired streams/two corrections, #735 lag information, #734 retained-zero parameter rigidity, #727 shell excess, #29 dual boundary gluing, #604 bidirectional selection. Preserve canonical source, seed, history, main, formal/workflows. No long CI.
+Two sibling investigations on #736 used this directory and the same GO identifiers. Select the source before using a claim, running a probe, or comparing a receipt.
 
-1. Actual zero-seeded rational P and Z at B=67,131,259, d=16, stride 4, ell=4 floor(log_(16^4)(B^2)) and Q=16^ell. Construct delayed normalized gauge at j=0,1,-1 and selected smaller finite j by exhaustive exact marker/return bin TV (q=16, coarse labels); use j_B within SW-06 range, report small sample limitations. Check exact delayed replay and signed symmetric commutator as formal rational-phase measures (not floating complex equality). For shifts t=0,1,2,3 and all valid clocks verify H_(n+4t) decomposition and the bound from source tail/marker variation. Calibrate exact bin carry support and pair recovery for q=16,256 when actual drift allows; keep unresolved if not. Record any inadequate finite window.
-2. Synthetic exact common-mask experiment on cyclic q=8,16,32, base 2,4 (coprime beta-1 and q), and genuine beta=16^4 at q=17,19,31 where beta-1 may fail to be a unit. Classify pair/triple and higher Fourier resonances by exact finite character sums or congruence counts, with Haar, fixed lock, partially concentrated invariant controls. Show conditional defects under Haar and exact global KL chain via prime-log counts. Reject unpaired or independent-time mask mutations. Check observer selection/multiplicity with actual finite rational records or exact grid.
-3. Global commutator inequality: use actual monotone marker, positive weight 1-cos(2pi xi), completed radix orbit approximated by certified BBP intervals. Prove all-shell full-shell real symmetric signed gate and finite lag-ladder bound analytically; use formal group-ring identities and exact clock-shift variation budgets for calibration (no numerical trigonometric inequality claimed without rigorous bounds). 
-4. Separate source-selected off-resonance theorem from conditional normality and open resonant saving; do not infer normality from fixed/finite/marginal tests. No full root/Lean/CI run, no merge.
+| Source | Mathematical object | Original document |
+|---|---|---|
+| #737, `a43bfa0a0cbfa4f59dd09ba7737ace36e800978a` | Adaptive frame connection, stationary joining and objective signed commutator | [#737 PROTOCOL](../interferentia_global_observer_pr737/PROTOCOL.md) |
+| #738, `98c1b1fca7a2feb0ba2dba4e49330ba8fe9f09df` | Global observer resonance, symmetric chart difference and mixed clock tests | [#738 PROTOCOL](../interferentia_global_observer_pr738/PROTOCOL.md) |
+
+Each linked directory contains the complete original packet with its matching Python implementation and receipt. The legacy `independent_probe.py` path in this directory executes the #738 implementation. Use the [#737 probe](../interferentia_global_observer_pr737/independent_probe.py) for the adaptive-frame experiment. [Integration dispositions](../../../docs/integration/main_xxvii/README.md)

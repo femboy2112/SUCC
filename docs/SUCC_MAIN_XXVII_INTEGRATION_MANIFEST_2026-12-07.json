@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0",
+  "operation": "Main XXVII — Principia Magna",
+  "baseline": {
+    "commit": "81be6b897ae980b801a3b9de9e22ef81e8360bfb",
+    "tree": "ae89bcfb3d912098f0a27143ec3f411ca868e309"
+  },
+  "integration_commits": [
+    {
+      "commit": "e707fe514eb8247dcd3ec8cf5d46df613bd7ab9b",
+      "tree": "582635e9ee022d4056735236daf2be853251a5c9",
+      "purpose": "historical recovery",
+      "donor_parents": [
+        "0054cb46ebe3ae5286aca12a7a7f38095da78dea",
+        "01d7fe81855cd2cd73535827b38649cd3ce8962b",
+        "043937ea0fd20315e6f8867e37a040fd50e478d9",
+        "063db61b7eab30c84d7886a2d47210e3ec507cc1",
+        "090d6e593b2fa9b9ea431e898f653e72f933ab50",
+        "0bbd53306f79d644606d991ee7495801723599d9",
+        "0c1183a522de92332c0ad2a375bfaed80796e140",
+        "119b7cd6ddfee695c740f14379037c8b112da478",
+        "1bdc1bae72ad244fee6e46450952b3661b33ce1d",
+        "1f5b33906603004c8f1e5a17c7170331e4e834b1",
+        "202ee73782c28e813610e9b1d52c5430548cdde2",
+        "20c29687385e0426d99ad81c386108aded482f4a",
+        "21d22f764f9d6b1a77858a7ab4b49dc72e867620",
+        "24842dfc26517f068f0e0730b3c557ac7f1b4819",
+        "30d630504ee429bfcba8be83f921eb57a2b8eb36",
+        "34403d5c5d0ae9f37cb78e3c9d68c1e55c11a627",
+        "34bdfef82631dcc8f9d144a823ed81b34ac8e988",
+        "397882d152bc752d402dbf47b829816db097bb7a",
+        "3a4f7e1307d2de26020a00438a42220a23683e65",
+        "3c39e8c2615c41667460674c533028264bf5bd96",
+        "446ff5a2bdf83a9bc0847e98e57d817d564559dd",
+        "49445ea3437fb450a85dbcef9f5cc613104142d7",
+        "4b665c6450612dcfd41739cf31aea4e9de67a043",
+        "4e44507e07803606c6f0561ba443c1b513722450",
+        "51dd16c7ff0d2ccea97f74ae6092d2d4a834cc40",
+        "531c29e1fec53f9016e93740627452763985364c",
+        "553b3a60b965b3b1453c02feacf406a900a56641",
+        "57618f394b9f1aab9fd2c5c06483f98a36751afc",
+        "5f4341eb3c25c552beeec42f85c8095411c2d3e1",
+        "6074afd28f60a1f27ffa26e396f892226d23c46a",
+        "670fec92aeade4da452f26f022f8461aae8cab58",
+        "6d6960b431c20c91ff24ddb9cb37423a0789be3d",
+        "6fa4a9001d87841110ede950730cc8cd2ac68677",
+        "7133c2b54549723bb210ada4d6cb34d7979bca9b",
+        "71b222fae2a84723cc900b47614943a25f6c966c",
+        "71fda26bd4c39feed2156ab3338a1c767ced5d65",
+        "7960148cc1f6428462bb6cb20c3a26717022581c",
+        "7c79883cdc5dc75812ce7ecc0f5f871785b57670",
+        "80540392cc2e59ddb16e2d24461714c5848b8ce7",
+        "80914ab3728479d5ef83c0e8fd6935f0bf901c41",
+        "8128bf406b41fd93acdf004245ca7cff2644f762",
+        "8669b2f614d9bcbbe07820c796c14539a1df6807",
+        "8dacc56cec68b2e998529caf31f34fb5beeaa1d3",
+        "8f3aa1b05d8f896cba930e7ed25917bc04ba1ac7",
+        "907c2bd93e3d80de584f944b0cf74592c6771bc2",
+        "91d908b775241df6a7f91e9de843c88e6774e0c9",
+        "94916961e1fe87648ab8a2b66bede23076419265",
+        "97dd90d13019fb7296c4f11dba54e2ddd991fd22",
+        "9911dc3421ff0b5b56ee04fb2e86ec34eb2e21fa",
+        "9c33925a7b294a794579873a6ca2dff6645596fd",
+        "9e032ba01cc9f4deba3b0cacb4c8feb31029064a",
+        "9ea4f42487518c3479560cfa8e7233660769ee38",
+        "9f31555080a2a55ea977d03da934bb9774a33d36",
+        "a497325e198c133887756eb036fb25f7689098c3",
+        "a80d3d6d5e8850d857a1861e6c22b9c5c6551a54",
+        "a999435614fd44851ebe8ba11f730700ae0ccc71",
+        "a9e7dd45dc88d5b78983270998819b00d106fba9",
+        "abae499ee1cb6730db0626aa0be948bcf0e75dcd",
+        "acc1942011cb8fbc7fdcd3e2e48d169af3d74bfc",
+        "ae6313aa94f660c68233639150b159d5905fdf70",
+        "aeefd7ec2a7f50e45a1446e1995c7f6289c158a9",
+        "b073a3dfce62cd1e2e48fcf65838349c085d9ac3",
+        "b13b898af05231f9812bebd2f0359c01572ce8a2",
+        "b26a607cc47b41f5f79e9ecd462c7891b42342d8",
+        "b39b2766895635477d05286f512ab62eda7d90dc",
+        "b8588ca4351224597a7f47bfc604f188cb74dbf8",
+        "bb1c00ff04259d7d0c53727a18597b4fba3ee5cc",
+        "bb38e57f7091c19c31e0a2e415c8a90af680f285",
+        "bb9bbe5f6223f804b267d67c9fb9f209c06bb44f",
+        "bbd730929cd32a5594aef8386ed0cea8163dd3c3",
+        "bf58ce0cb2ee6f82ffda069db3486e50ac6aa8f2",
+        "c05c2bd69d43ecf9a725bbbf3ee5f0d496149e8a",
+        "c5b25dbeaa6595ebcd882b1e6c7c7760c96332a4",
+        "c60f8cb8e611255b1f46b0d0f70f5f4052cde648",
+        "c9176a3955a00cb887a40ce23b008c2b478a5bf1",
+        "cc4356887234a3b82acd0f34ff2bdc7288316de7",
+        "cfa74912c557a8206024d1ad88e452fa03b79ac7",
+        "d9631e3008051628a45bd6373ef35e884d3a7384",
+        "de3682c2f0a94c1f65770d5744c2d5e26b37d7d6",
+        "e3c6cc115204ad3ec2e5d145e786f84aafec6b0c",
+        "e5f0aa93853c5036fdb242ff741431d4b6f33d48",
+        "e6c792b26f2497ba8cb7a266cc518ec79d59fd56",
+        "e9b53fa9839bc3d70c5fe03110ff9403428ec08c",
+        "ea25dcc76244d2cbcc23edd2d77739141b7c1ca4",
+        "ebaf3cc81f86bdeafebcb7f4f9d3e0fe5db2adce",
+        "ec56f3e395d3d4281dae93e58a7041312b1e19ca",
+        "ed1a58c47c17c91d6aeb0478ca7833264e521b62",
+        "f1326308e212c17711c59ed8889726b538ad6b54",
+        "f22efcf2aa86f0ae2b8484a7e9f50e40f54efc2a",
+        "f51ecf200d8a61a96e75bd7b25a2d640752aac66",
+        "f7a9754c41ca487d85dc379d5936608ecb49104b",
+        "f8bd942af0f618268a511106e738c75776670f4b",
+        "fb284c209e38436f8ebeef194cabb65cafb465ce",
+        "fc72b1769ad74bfbb123e2b182a427fb4404fca4"
+      ]
+    },
+    {
+      "commit": "71b30ddb020a69ad5e517cb015a93937d373e07d",
+      "tree": "c81a44ba18a583ce5c1b5a87b4dabb56d749a4ed",
+      "purpose": "current research union",
+      "donor_parents": [
+        "0787e6863028ef87421aceaec46035267540cee8",
+        "12287d565f383d7274e6b613f34010dba15a81f9",
+        "15154b8b63969faa76ad2b161aad54f41cae1c63",
+        "1541e4b27fdb9e63c2a5cf2679c35dd50a2974ae",
+        "1a34fa6df326a024012d868552ea4cf806ba1a04",
+        "2f0b160c52c5a2126dc8b783c8368127874ddb13",
+        "4e6e38d1578cc7a1425728964b6911c17e7ba17d",
+        "5a629e0e50b5da87720dfe67ab8cb5cd7078d75c",
+        "62e630bac03a532ce2a09b1f0d5918f5c383bec7",
+        "6ece172c5f7faa22955129374cb93db005316c94",
+        "7171c78787981102266bde9829cc9271294c277c",
+        "73bbe2bfd603dc3ffc06375366b200ab5a429737",
+        "74b9f4806fdfebca4be66e2c5bfdbd9b5fc2273a",
+        "7d2648374a9123e433c6d62c0a88933194a361c7",
+        "855b6cdfe6fb17683d7493358b6f1b0c61e97b55",
+        "9ff8544c799b5e4c8eb1db33127438bc3f221045",
+        "b8a4aa2dca386e59ec9d8baea18e305ea2f50505",
+        "cf46c9dac20b2ac58675ac7f98937e488307cbf7",
+        "d6cc05d280845d4389375d00a284fef6028d7862",
+        "d6fde02a8d810d361b8f7b97fbf3eb029ec6a7d3",
+        "e41453bfb6e85faf6bd80d9ed80958d9250ee7be",
+        "e55f09fc71742495986f63a096342a8d6a634a6f",
+        "ea7eecd38e83b2b60887cfacd5ce2a8cf854f7ea",
+        "fc723029eddd7d3f32dff12218cd9c6bfa916f84"
+      ]
+    }
+  ],
+  "snapshot_counts": {
+    "prs": 731,
+    "open_research_prs": 93,
+    "closed_unmerged": 455,
+    "merged": 183,
+    "branch_heads": 748,
+    "tags": 0,
+    "pr_head_refs": 730,
+    "distinct_source_heads": 833,
+    "unique_nonbaseline_commits": 1002,
+    "maximal_tips": 118,
+    "endpoint_path_rows": 4828,
+    "distinct_nonbaseline_path_mode_versions": 2924
+  },
+  "dispositions": {
+    "pull_requests": "integration/main_xxvii/pr_dispositions.json",
+    "git_refs": "integration/main_xxvii/ref_dispositions.json",
+    "pr_delta_replay": "integration/main_xxvii/pr_deltas.json.gz",
+    "per_commit_sources": "integration/main_xxvii/source_index.json.gz",
+    "maximal_tip_paths": "integration/main_xxvii/path_dispositions.tsv",
+    "human_map": "integration/main_xxvii/PR_DISPOSITIONS.md",
+    "audit_and_handoff": "integration/main_xxvii/README.md",
+    "mathematical_audit": "integration/main_xxvii/MATHEMATICAL_AUDIT.md",
+    "verification_protocol": "integration/main_xxvii/VALIDATION.md"
+  },
+  "archives": {
+    "README.md": {
+      "path": "docs/archive/main_xxvi/README.md",
+      "blob": "aa278c7cddac0fed58988500119157e3fc05100c"
+    },
+    "docs/CLAIM_LEDGER.md": {
+      "path": "docs/archive/main_xxvi/CLAIM_LEDGER.md",
+      "blob": "a37829928002bd3166273a2c862bd4aeeec688d3"
+    },
+    "docs/PI_NORMALITY_FRONTIER.md": {
+      "path": "docs/archive/main_xxvi/PI_NORMALITY_FRONTIER.md",
+      "blob": "4036464a0434d9233ef4fbb64f30e6452cb87c6f"
+    },
+    "docs/ROADMAP.md": {
+      "path": "docs/archive/main_xxvi/ROADMAP.md",
+      "blob": "d76e6545ea403762713a79ba3ebba468fb60292b"
+    }
+  },
+  "source_integrity": {
+    "manifest": "provenance/IMPORT_MANIFEST.json",
+    "baseline_blob": "a8805a8e4d64f35ff61937a36755d9b6d1ba3fae",
+    "protected_source": "All baseline provenance/ entries and the six Observatoris book texts retain their exact modes and blobs."
+  },
+  "collision_policy": {
+    "recent_source_choices_before_editorial_navigation": {
+      "observational_succ/borwein_scale_renormalization.py": {
+        "selected_blob": "396914fa3a56faedb118b28e41dcdd82c04ecf1d",
+        "selected_from": "74b9f4806fdfebca4be66e2c5bfdbd9b5fc2273a"
+      },
+      "research/2026-11-16/defect_window_tomography/README.md": {
+        "selected_blob": "0e2b01bdb59f268f1f4532f01e05a8f3e070aa70",
+        "selected_from": "9ff8544c799b5e4c8eb1db33127438bc3f221045"
+      },
+      "research/2026-11-17/causal_clock_scrambling/README.md": {
+        "selected_blob": "ec6cf9f59f29ee405bd7dad61d4ea812e3491e11",
+        "selected_from": "9ff8544c799b5e4c8eb1db33127438bc3f221045"
+      },
+      "research/2026-11-17/pro_pi_crucible/CLAIM_LEDGER.json": {
+        "selected_blob": "60826f8d116a3e42f24947679f80af559a37adc5",
+        "selected_from": "2f0b160c52c5a2126dc8b783c8368127874ddb13"
+      },
+      "research/2026-11-17/pro_pi_crucible/EFFECTIVE_PRIME_SURVIVAL.md": {
+        "selected_blob": "886dae5e852e37b60e414023db79eb3be186caf1",
+        "selected_from": "2f0b160c52c5a2126dc8b783c8368127874ddb13"
+      },
+      "research/2026-11-17/pro_pi_crucible/IMPLEMENTATION_SHA256.json": {
+        "selected_blob": "cdc08829d06579d790965cda64665c7765c84aa0",
+        "selected_from": "2f0b160c52c5a2126dc8b783c8368127874ddb13"
+      },
+      "research/2026-11-17/pro_pi_crucible/NEXT.md": {
+        "selected_blob": "5455eb6003367aaf1c1412c9ca1414b4ea226cd3",
+        "selected_from": "2f0b160c52c5a2126dc8b783c8368127874ddb13"
+      },
+      "research/2026-11-17/pro_pi_crucible/README.md": {
+        "selected_blob": "a14163c106c54b0875fa90b9161710f81d9bced7",
+        "selected_from": "2f0b160c52c5a2126dc8b783c8368127874ddb13"
+      },
+      "research/2026-11-17/pro_pi_crucible/SOURCE_MAP.md": {
+        "selected_blob": "af703a5a7e8897de1edfb341846d9764af164386",
+        "selected_from": "2f0b160c52c5a2126dc8b783c8368127874ddb13"
+      },
+      "research/2026-11-17/pro_pi_crucible/SOURCE_SNAPSHOT.json": {
+        "selected_blob": "cae9c26253f594956aad907ed69af2eef5168c87",
+        "selected_from": "2f0b160c52c5a2126dc8b783c8368127874ddb13"
+      },
+      "research/2026-11-17/pro_pi_crucible/SUPEREXPONENTIAL_LOCKED_SOURCE.md": {
+        "selected_blob": "c78d82f1837e8208574c23eda0cdec75480f474b",
+        "selected_from": "2f0b160c52c5a2126dc8b783c8368127874ddb13"
+      },
+      "research/2026-11-17/pro_pi_crucible/TESTS.md": {
+        "selected_blob": "2e0aa9eb29bcab22f3f1346a4822afcf37a807ff",
+        "selected_from": "2f0b160c52c5a2126dc8b783c8368127874ddb13"
+      },
+      "research/2026-11-17/pro_pi_crucible/THEOREMS.md": {
+        "selected_blob": "f2d3ce20d1132a01b1da61e9fc300d7d1e3179e7",
+        "selected_from": "2f0b160c52c5a2126dc8b783c8368127874ddb13"
+      },
+      "research/2026-11-17/pro_pi_crucible/VALIDATION.md": {
+        "selected_blob": "264c139d5cbea37b2c7947f2285d6f4f07fd1e6c",
+        "selected_from": "2f0b160c52c5a2126dc8b783c8368127874ddb13"
+      },
+      "research/2026-12-07/interferentia_global_observer/PROTOCOL.md": {
+        "selected_blob": "8ef9970519aa8c0b2aeb1de92575c551875986a2",
+        "selected_from": "98c1b1fca7a2feb0ba2dba4e49330ba8fe9f09df"
+      },
+      "research/2026-12-07/interferentia_global_observer/README.md": {
+        "selected_blob": "6c087cc9b83df66d3bc1d2978b3f0a03df883446",
+        "selected_from": "98c1b1fca7a2feb0ba2dba4e49330ba8fe9f09df"
+      },
+      "research/2026-12-07/interferentia_global_observer/VALIDATION.md": {
+        "selected_blob": "7ecd61fc0382a18230c93e00ff114414ba64e07d",
+        "selected_from": "98c1b1fca7a2feb0ba2dba4e49330ba8fe9f09df"
+      },
+      "research/2026-12-07/interferentia_global_observer/independent_probe.py": {
+        "selected_blob": "012d0a7c8769983ce88fa5b83c39673fc2d0e08b",
+        "selected_from": "98c1b1fca7a2feb0ba2dba4e49330ba8fe9f09df"
+      },
+      "research/2026-12-07/ordinal_carrier/README.md": {
+        "selected_blob": "df1b411e5ad66d4b561d0801f41120991fcfe17f",
+        "selected_from": "5a629e0e50b5da87720dfe67ab8cb5cd7078d75c"
+      },
+      "tests/test_borwein_scale_renormalization.py": {
+        "selected_blob": "f72e818dd19f8d702d5ed61f1d3cd6b7a55a6bc0",
+        "selected_from": "74b9f4806fdfebca4be66e2c5bfdbd9b5fc2273a"
+      }
+    },
+    "shared_observer_landing": [
+      "research/2026-12-07/interferentia_global_observer/README.md",
+      "research/2026-12-07/interferentia_global_observer/PROTOCOL.md",
+      "research/2026-12-07/interferentia_global_observer/VALIDATION.md"
+    ],
+    "intact_observer_packets": {
+      "737": {
+        "head": "a43bfa0a0cbfa4f59dd09ba7737ace36e800978a",
+        "source": "research/2026-12-07/interferentia_global_observer",
+        "destination": "research/2026-12-07/interferentia_global_observer_pr737",
+        "tree": "b411220c4c99adae3038ecc1b100e47aae426fb7"
+      },
+      "738": {
+        "head": "98c1b1fca7a2feb0ba2dba4e49330ba8fe9f09df",
+        "source": "research/2026-12-07/interferentia_global_observer",
+        "destination": "research/2026-12-07/interferentia_global_observer_pr738",
+        "tree": "cd1a4e4b8afc00e46fcb05b29531221ad321c8ed"
+      }
+    }
+  },
+  "authority": {
+    "frozen_sources": "Git mode and object identity, or commit-addressed recovery. Patch ID identifies textual equivalence only.",
+    "paper_results": "docs/principia/PROOF_SPINE.md and docs/principia/SELECTED_PAIR_ESTIMATE.md",
+    "formal_results": "Only the pinned target and scope recorded in its own receipt.",
+    "open": [
+      "selected fixed-width PS distant estimate",
+      "R0",
+      "R1",
+      "base-16 normality of pi",
+      "completed Weil positivity",
+      "RH"
+    ]
+  },
+  "exact_candidate_receipt": "The immutable candidate SHA and completed local/hosted checks are recorded on the integration PR. Recording them here would change that SHA.",
+  "additional_authored_merge_result": {
+    "pr": 100,
+    "commit": "2b997c58a3d7c4bfb9720b11e4e1dce05f1d954f",
+    "tree": "91f1eb2ac8c4108ec3516074a92469e2752271dc",
+    "identical_to_head": "21d22f764f9d6b1a77858a7ab4b49dc72e867620",
+    "preserved_via": "0dffc2b0a7a4165f740830833ef780907a855fe9"
+  }
+}

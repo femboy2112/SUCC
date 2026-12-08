@@ -1,4 +1,45 @@
-# π base-16 normality — Main XXVI frontier
+# π base-16 normality — Main XXVII frontier
+
+**2026-12-08. TARGET PS, π base-16 normality, R1 and R0 remain OPEN.** The preferred criterion is one signed pair count at one fixed width. Its proof uses the actual BBP chronology and the literal zero seed. The completed Weil positivity and RH obligations belong to a separate program. [Proof spine](principia/PROOF_SPINE.md) · [Source passport](principia/SOURCE_PASSPORT.md) · [Principia library](principia/README.md) · [RH handoff](RH_HANDOFF.md)
+
+## Main XXVII selected carry target
+
+Take every integer shell $I_B=[B,2B)\cap\mathbb Z$. Keep the original $U_n$ of §1, $x_n=\{U_n\}$ and $z_n=\{16^n\pi/16\}$. The P/Q null tape with its instantaneous supports recovers $x_n=a_n+v_n$ with $v_n=k_n/H_n$, $0\le a_n<1/H_n$, $H_n=\operatorname{lcm}(3,\text{odd integers}\le2n-1)$. The exact affine recurrence for $k_n$ retains its integer carries. The logarithmic-depth binary fresh-injection decoder supplies a complementary check on source selection. [#747 local conductor and first-clock correction](../research/2026-12-07/principia_talisman_conductor/LOCAL_CONDUCTOR.md) · [#748 fresh rigidity](../research/2026-12-07/interferentia_talisman/FRESH_RIGIDITY.md)
+
+Start blocks at $B$ and every $B<t<2B$ with $2t-1$ prime. Write $S_B$ for the ordered pairs more than $\lfloor B^{1/5}\rfloor$ blocks apart and $d_{n,l}=\|v_l-v_n\|_{\mathbb R/\mathbb Z}$. The missing statement is that for every $\epsilon>0$ there exists $B_0$ such that for **every integer** $B\ge B_0$,
+
+$$
+\sum_{(n,l)\in S_B}(1-16d_{n,l})_+\ \le\ |S_B|/16+\epsilon B^2 .
+$$
+
+**Conditional theorem.** This inequality is necessary and sufficient for π to be base-16 normal. Integrating one shared origin makes the full centered quadratic form a nonnegative sum over all frequencies indivisible by 16. At fixed width each such mode has strictly positive weight. The actual radix shift covers the remaining modes. Excluding nearby blocks costs $O(B^{-11/40})$ in the normalized signed sum by Baker–Harman–Pintz. Transport from cofactor to completed phase costs $O(1/H_B+B^{-2})$. The [proof spine](principia/PROOF_SPINE.md) gives the exact integer pair numerator, the converse and the PNT-only alternative. [#741 primitive projection](../research/2026-12-07/persistent_mode_boundaries/PRIMITIVE_COLLISIONS.md) · [#749 signed carry criterion](../research/2026-12-07/principia_talisman_sweep/PRIMITIVE_CARRY.md)
+
+At lag $h$, cofactor pairs with $d_{n,n+h}\le h/(1024B^3)$ have normalized count $O(1/\log B)$. Within a wider tip of radius $Wh/B^3$, $W=1+\lfloor\log_2 B\rfloor$, all but $O(B^2\log\log B/\log B)$ ordered pairs there lie within $h/(WB^3)$ of the signed forcing offset $(r_P(n+1)-r_P(n+h+1))/15$, with the earlier clock first. MC-01 bounds hits on a fixed center per lag at radius $h/[B^3(1+\lfloor\log_{16}B\rfloor)^2]$. MC-02 sharpens the count to $O(B/\log B+B^4w/h)$ uniformly for each lag $1\le h<B$, each center for that lag and each radius $0\le w\le h/B^3$. Thus even radius $h/(B^3\log B)$ costs only $O(B/\log B)$ starts per lag. The surviving clock-dependent tube and the intermediate distances through $1/16$ still require an all-shell signed occupation bound. [SP1/SP2](principia/SELECTED_PAIR_ESTIMATE.md) · [MC-01/02 and independent audit](integration/main_xxvii/MATHEMATICAL_AUDIT.md)
+
+SP3 sums the two fresh forcing terms over the full far mask. With $L_B(1)=B^{-2}\sum_{S_B}[16(1-16d_{n,l})_+-1]$, it gives
+$$
+\liminf_{B\to\infty}\big(15|S_B|-B^2 L_B(1)\big)\ \ge\ 12-16\log 2 .
+$$
+The locked seed $-\pi/16$ attains the constant for the same forcing. It saves order $B^{-2}$ from the normalized maximum $15|S_B|/B^2$, which tends to 15. TARGET PS requires $\limsup L_B(1)\le0$ on the selected zero seed and remains **OPEN**. [SP3 proof and sharpness](principia/SELECTED_PAIR_ESTIMATE.md)
+
+At a prescribed growing resolution $q\asymp B^{1/5}$ the near-block cost is $O(B^{-3/40})$ and a subpolynomial signed far sum would suffice, via the single-residue amplification. That moving-width estimate is also **OPEN**. [Growing-bank lower bound and its provenance](../research/2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md)
+
+The weaker **R1** asks for $\limsup_B |W_B(1)|<1$ and implies **R0**, $\limsup_B\operatorname{Re}W_B(1)<1$. A positive lower density on all late shells of raw two-step returns in the middle half would prove R1. A period-three control already satisfies this density condition. The five measured source shells certify finite counts. [#745 NIBBLE](../research/2026-12-07/bbp_observer_talisman/NIBBLE.md) · [Claim ledger](CLAIM_LEDGER.md)
+
+## Main XXVI and earlier frontiers
+
+The following dated sections retain the previous source, observer, ladder and alternative sufficient criteria. [Byte-for-byte Main XXVI frontier](archive/main_xxvi/PI_NORMALITY_FRONTIER.md) · [Main XXVII audit and handoff](integration/main_xxvii/README.md)
+
+**Research continuation, 2026-12-03:**
+[Curvatura III](../research/2026-12-03/curvatura_source_defect/README.md)
+adds quantitative return-to-observer/Weyl transport with explicit branch,
+tail, chronology and information costs. Two source implementations certify
+one finite collision count; the tested two-state predictor consequence is
+dominated by a simpler digit-support bound. These verify the instruments,
+not the all-large-shell arithmetic premise. The
+[next selected occupation target](../research/2026-12-03/curvatura_source_defect/NEXT_ARITHMETIC.md)
+is genuinely weaker than normality and sufficient for R0, but remains OPEN.
+The canonical Main XXVI conclusions and source contract below are unchanged.
 
 Maintained 2026-11-16. **Source-selected signed cancellation, original-zero
 hexadecimal parity balance and parity words, π base-16 normality, completed Weil
