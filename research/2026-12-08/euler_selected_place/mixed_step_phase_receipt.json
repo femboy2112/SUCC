@@ -1,0 +1,62 @@
+{
+  "binary_working_bits": 100,
+  "forward_green_agreements": 132,
+  "exact_nontied_valuations": 22656,
+  "root_distance_valuations": 8960,
+  "complete_64_clock_permutations": 140,
+  "center_and_no_past_comparisons": 140,
+  "examples": [
+    {
+      "steps": [
+        1,
+        2
+      ],
+      "center": -1,
+      "root_mod_4096": 2317,
+      "center_distance_v2": 1,
+      "direct_fresh_center_excess": 1
+    },
+    {
+      "steps": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "center": -2,
+      "root_mod_4096": 3126,
+      "center_distance_v2": 3,
+      "direct_fresh_center_excess": 3
+    },
+    {
+      "steps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "center": -3,
+      "root_mod_4096": 2029,
+      "center_distance_v2": 4,
+      "direct_fresh_center_excess": 5
+    },
+    {
+      "steps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "center": -4,
+      "root_mod_4096": 1996,
+      "center_distance_v2": 4,
+      "direct_fresh_center_excess": 7
+    }
+  ]
+}

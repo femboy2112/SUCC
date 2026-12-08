@@ -1,0 +1,68 @@
+{
+  "closed_path_trace_checks": 90,
+  "source_shells": [
+    {
+      "B": 64,
+      "distinct_raw_edges": 57,
+      "forbidden": 0
+    },
+    {
+      "B": 127,
+      "distinct_raw_edges": 107,
+      "forbidden": 0
+    },
+    {
+      "B": 257,
+      "distinct_raw_edges": 170,
+      "forbidden": 0
+    },
+    {
+      "B": 599,
+      "distinct_raw_edges": 242,
+      "forbidden": 0
+    }
+  ],
+  "engineered": [
+    {
+      "B": 64,
+      "following_exclusion_ticks": 4,
+      "raw_digits": [
+        16,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "B": 257,
+      "following_exclusion_ticks": 5,
+      "raw_digits": [
+        16,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "B": 599,
+      "following_exclusion_ticks": 5,
+      "raw_digits": [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "periodic_control": {
+    "period": 272,
+    "distinct_edges": 272,
+    "positive_length_three_words": 272,
+    "allowed_length_three_words": 4352
+  }
+}
