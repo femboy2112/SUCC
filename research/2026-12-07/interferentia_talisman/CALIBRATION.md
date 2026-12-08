@@ -1,0 +1,3 @@
+# Calibration amendment
+
+The first fresh-probe attempt stopped on a missing JavaScript return in the numerator helper. The corrected attempt stopped on an auxiliary `large*n^2 > 100` check at a small test clock; 100 was not the declared source-contract threshold. The test is amended to verify the exact positive forcing bound `(r(n)+large)*n^2 > 4`, the relevant inadmissibility criterion. No all-order valuation, envelope, reconstruction, shadow positivity, or separation gate is weakened. Neither aborted attempt is a successful receipt. Added logarithmic-depth recovery and first-departure tests use the same original source contract.
