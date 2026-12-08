@@ -1,0 +1,284 @@
+[
+  {
+    "shell": 2053,
+    "physical_gap": 19,
+    "hexadecimal_reads": 4,
+    "measured_mesh": 16,
+    "low_mantissa_digits": 1,
+    "filters": {
+      "5": 15625,
+      "37": 1369,
+      "73": 5329
+    },
+    "primes": {
+      "5": {
+        "grid": 15625,
+        "starts": 513,
+        "free_windows": 358,
+        "exact_full_state_recoveries_on_all_starts": 513,
+        "off_window_full_state_failures": 0,
+        "clean_wrong_age_rejections": 358,
+        "low_binary_nibble_checks": 1432,
+        "native_label": {
+          "records": 513,
+          "observer_cells": 202,
+          "future_observer_singletons": 513,
+          "exact_four_likelihood_identities": 513,
+          "exact_chronological_products": 1026,
+          "current_ratio_ge_3_2": 403,
+          "future_ratio_ge_3_2": 428,
+          "both_ratios_ge_3_2": 403,
+          "nonunit_future_ratios": 428,
+          "steps_above_both_thresholds": 471,
+          "step_range_on_current_witness": [
+            1,
+            2
+          ]
+        },
+        "address_only": {
+          "records": 513,
+          "observer_cells": 9,
+          "future_observer_singletons": 513,
+          "exact_four_likelihood_identities": 513,
+          "exact_chronological_products": 1026,
+          "current_ratio_ge_3_2": 497,
+          "future_ratio_ge_3_2": 513,
+          "both_ratios_ge_3_2": 497,
+          "nonunit_future_ratios": 513,
+          "steps_above_both_thresholds": 1068,
+          "step_range_on_current_witness": [
+            1,
+            3
+          ]
+        },
+        "fully_revealed_nonunit_scores": 0
+      },
+      "37": {
+        "grid": 1369,
+        "starts": 513,
+        "free_windows": 358,
+        "exact_full_state_recoveries_on_all_starts": 456,
+        "off_window_full_state_failures": 57,
+        "clean_wrong_age_rejections": 358,
+        "low_binary_nibble_checks": 1432,
+        "native_label": {
+          "records": 513,
+          "observer_cells": 202,
+          "future_observer_singletons": 513,
+          "exact_four_likelihood_identities": 513,
+          "exact_chronological_products": 1026,
+          "current_ratio_ge_3_2": 420,
+          "future_ratio_ge_3_2": 430,
+          "both_ratios_ge_3_2": 420,
+          "nonunit_future_ratios": 430,
+          "steps_above_both_thresholds": 467,
+          "step_range_on_current_witness": [
+            1,
+            2
+          ]
+        },
+        "address_only": {
+          "records": 513,
+          "observer_cells": 9,
+          "future_observer_singletons": 513,
+          "exact_four_likelihood_identities": 513,
+          "exact_chronological_products": 1026,
+          "current_ratio_ge_3_2": 495,
+          "future_ratio_ge_3_2": 513,
+          "both_ratios_ge_3_2": 495,
+          "nonunit_future_ratios": 513,
+          "steps_above_both_thresholds": 1057,
+          "step_range_on_current_witness": [
+            1,
+            3
+          ]
+        },
+        "fully_revealed_nonunit_scores": 0
+      },
+      "73": {
+        "grid": 5329,
+        "starts": 513,
+        "free_windows": 358,
+        "exact_full_state_recoveries_on_all_starts": 484,
+        "off_window_full_state_failures": 29,
+        "clean_wrong_age_rejections": 358,
+        "low_binary_nibble_checks": 1432,
+        "native_label": {
+          "records": 513,
+          "observer_cells": 202,
+          "future_observer_singletons": 513,
+          "exact_four_likelihood_identities": 513,
+          "exact_chronological_products": 1026,
+          "current_ratio_ge_3_2": 423,
+          "future_ratio_ge_3_2": 426,
+          "both_ratios_ge_3_2": 423,
+          "nonunit_future_ratios": 432,
+          "steps_above_both_thresholds": 454,
+          "step_range_on_current_witness": [
+            1,
+            2
+          ]
+        },
+        "address_only": {
+          "records": 513,
+          "observer_cells": 9,
+          "future_observer_singletons": 513,
+          "exact_four_likelihood_identities": 513,
+          "exact_chronological_products": 1026,
+          "current_ratio_ge_3_2": 506,
+          "future_ratio_ge_3_2": 513,
+          "both_ratios_ge_3_2": 506,
+          "nonunit_future_ratios": 513,
+          "steps_above_both_thresholds": 1083,
+          "step_range_on_current_witness": [
+            1,
+            3
+          ]
+        },
+        "fully_revealed_nonunit_scores": 0
+      }
+    },
+    "all_three_actual_likelihoods_both_ge_3_2": 382
+  },
+  {
+    "shell": 4099,
+    "physical_gap": 47,
+    "hexadecimal_reads": 5,
+    "measured_mesh": 16,
+    "low_mantissa_digits": 1,
+    "filters": {
+      "5": 15625,
+      "37": 1369,
+      "73": 5329
+    },
+    "primes": {
+      "5": {
+        "grid": 78125,
+        "starts": 1025,
+        "free_windows": 555,
+        "exact_full_state_recoveries_on_all_starts": 1008,
+        "off_window_full_state_failures": 17,
+        "clean_wrong_age_rejections": 555,
+        "low_binary_nibble_checks": 2775,
+        "native_label": {
+          "records": 1025,
+          "observer_cells": 373,
+          "future_observer_singletons": 1025,
+          "exact_four_likelihood_identities": 1025,
+          "exact_chronological_products": 2050,
+          "current_ratio_ge_3_2": 840,
+          "future_ratio_ge_3_2": 857,
+          "both_ratios_ge_3_2": 840,
+          "nonunit_future_ratios": 869,
+          "steps_above_both_thresholds": 976,
+          "step_range_on_current_witness": [
+            1,
+            3
+          ]
+        },
+        "address_only": {
+          "records": 1025,
+          "observer_cells": 9,
+          "future_observer_singletons": 1025,
+          "exact_four_likelihood_identities": 1025,
+          "exact_chronological_products": 2050,
+          "current_ratio_ge_3_2": 878,
+          "future_ratio_ge_3_2": 1025,
+          "both_ratios_ge_3_2": 878,
+          "nonunit_future_ratios": 1025,
+          "steps_above_both_thresholds": 2267,
+          "step_range_on_current_witness": [
+            1,
+            3
+          ]
+        },
+        "fully_revealed_nonunit_scores": 0
+      },
+      "37": {
+        "grid": 50653,
+        "starts": 1025,
+        "free_windows": 555,
+        "exact_full_state_recoveries_on_all_starts": 827,
+        "off_window_full_state_failures": 198,
+        "clean_wrong_age_rejections": 555,
+        "low_binary_nibble_checks": 2775,
+        "native_label": {
+          "records": 1025,
+          "observer_cells": 373,
+          "future_observer_singletons": 933,
+          "exact_four_likelihood_identities": 1025,
+          "exact_chronological_products": 2050,
+          "current_ratio_ge_3_2": 728,
+          "future_ratio_ge_3_2": 773,
+          "both_ratios_ge_3_2": 728,
+          "nonunit_future_ratios": 784,
+          "steps_above_both_thresholds": 867,
+          "step_range_on_current_witness": [
+            1,
+            2
+          ]
+        },
+        "address_only": {
+          "records": 1025,
+          "observer_cells": 9,
+          "future_observer_singletons": 901,
+          "exact_four_likelihood_identities": 1025,
+          "exact_chronological_products": 2050,
+          "current_ratio_ge_3_2": 843,
+          "future_ratio_ge_3_2": 975,
+          "both_ratios_ge_3_2": 828,
+          "nonunit_future_ratios": 1025,
+          "steps_above_both_thresholds": 2216,
+          "step_range_on_current_witness": [
+            0,
+            4
+          ]
+        },
+        "fully_revealed_nonunit_scores": 0
+      },
+      "73": {
+        "grid": 5329,
+        "starts": 1025,
+        "free_windows": 555,
+        "exact_full_state_recoveries_on_all_starts": 992,
+        "off_window_full_state_failures": 33,
+        "clean_wrong_age_rejections": 555,
+        "low_binary_nibble_checks": 2775,
+        "native_label": {
+          "records": 1025,
+          "observer_cells": 373,
+          "future_observer_singletons": 1025,
+          "exact_four_likelihood_identities": 1025,
+          "exact_chronological_products": 2050,
+          "current_ratio_ge_3_2": 866,
+          "future_ratio_ge_3_2": 866,
+          "both_ratios_ge_3_2": 866,
+          "nonunit_future_ratios": 869,
+          "steps_above_both_thresholds": 878,
+          "step_range_on_current_witness": [
+            1,
+            2
+          ]
+        },
+        "address_only": {
+          "records": 1025,
+          "observer_cells": 9,
+          "future_observer_singletons": 1025,
+          "exact_four_likelihood_identities": 1025,
+          "exact_chronological_products": 2050,
+          "current_ratio_ge_3_2": 891,
+          "future_ratio_ge_3_2": 1025,
+          "both_ratios_ge_3_2": 891,
+          "nonunit_future_ratios": 1025,
+          "steps_above_both_thresholds": 2378,
+          "step_range_on_current_witness": [
+            1,
+            3
+          ]
+        },
+        "fully_revealed_nonunit_scores": 0
+      }
+    },
+    "all_three_actual_likelihoods_both_ge_3_2": 704
+  }
+]

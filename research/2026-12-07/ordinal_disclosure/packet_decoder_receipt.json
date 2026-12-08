@@ -1,0 +1,56 @@
+{
+  "phase_reference": "matching BBP and Machin enclosures",
+  "phase_digits": 316,
+  "lengths": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    24,
+    32
+  ],
+  "guard": 4,
+  "rows": [
+    {
+      "first": 16,
+      "last": 96,
+      "scale_crossings": [
+        {
+          "clock": 63,
+          "lifted_numerator": 215
+        }
+      ],
+      "counts": {
+        "offset_enclosures": 81,
+        "same_first_hex_digit": 0,
+        "different_two_digit_bins": 81,
+        "correct_windings": 80,
+        "true_words_enclosed": 487,
+        "single_candidate": 21,
+        "two_candidates": 466,
+        "wrong_winding_misses": 370
+      }
+    },
+    {
+      "first": 243,
+      "last": 276,
+      "scale_crossings": [
+        {
+          "clock": 255,
+          "lifted_numerator": 205
+        }
+      ],
+      "counts": {
+        "offset_enclosures": 34,
+        "same_first_hex_digit": 1,
+        "different_two_digit_bins": 34,
+        "correct_windings": 33,
+        "true_words_enclosed": 158,
+        "single_candidate": 22,
+        "two_candidates": 136,
+        "wrong_winding_misses": 93
+      }
+    }
+  ]
+}

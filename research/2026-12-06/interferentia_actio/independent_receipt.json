@@ -1,0 +1,52 @@
+{
+  "method": "Original four fractions reduced independently, modular recurrence, signed 24-term return-tail enclosure and brute pair walk",
+  "rows": [
+    {
+      "B": 257,
+      "p": 1,
+      "N": 257,
+      "H": 32,
+      "m": 2,
+      "all": 4427,
+      "cross": 4134,
+      "cyl": 513,
+      "support": 157
+    },
+    {
+      "B": 257,
+      "p": 4,
+      "N": 64,
+      "H": 32,
+      "m": 1,
+      "all": 296,
+      "cross": 232,
+      "cyl": 64,
+      "support": 64
+    },
+    {
+      "B": 1025,
+      "p": 1,
+      "N": 1025,
+      "H": 64,
+      "m": 2,
+      "all": 33811,
+      "cross": 32702,
+      "cyl": 5237,
+      "support": 251
+    },
+    {
+      "B": 1025,
+      "p": 4,
+      "N": 256,
+      "H": 64,
+      "m": 1,
+      "all": 2268,
+      "cross": 2010,
+      "cyl": 258,
+      "support": 255
+    }
+  ],
+  "fibers": 1024,
+  "duplicates": 64,
+  "cone": 640
+}

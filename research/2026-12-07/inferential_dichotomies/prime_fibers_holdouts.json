@@ -1,0 +1,102 @@
+[
+  {
+    "shell": 16381,
+    "prime": 81929,
+    "order": 539,
+    "local_depths": [
+      2,
+      1,
+      1
+    ],
+    "total_starts": 16381,
+    "address_step": 9,
+    "plateaus": 37,
+    "discarded_starts": 571,
+    "entropy_diagnostics": {
+      "1": {
+        "prime_conditional_bits": 3.64677,
+        "shared_bits": 1.837289,
+        "recovered_bits": 2.19915,
+        "raw_entropy_bits": 3.99947,
+        "signed_carry_difference_bits": -0.009162
+      },
+      "2": {
+        "prime_conditional_bits": 5.40415,
+        "shared_bits": 5.182486,
+        "recovered_bits": 7.767661,
+        "raw_entropy_bits": 7.988958,
+        "signed_carry_difference_bits": -0.000366
+      },
+      "3": {
+        "prime_conditional_bits": 5.635606,
+        "shared_bits": 5.621351,
+        "recovered_bits": 11.797885,
+        "raw_entropy_bits": 11.812262,
+        "signed_carry_difference_bits": 0.000122
+      }
+    },
+    "cells": 886,
+    "multi_visit_cells": 313,
+    "diagonal_mass": "886/16381",
+    "prime_energy_millionths": [
+      57522,
+      57683
+    ],
+    "complement_energy_millionths": [
+      54725,
+      54886
+    ],
+    "exact_primary_checks": 32762,
+    "wrong_age_rejections": 16381
+  },
+  {
+    "shell": 32749,
+    "prime": 164057,
+    "order": 20507,
+    "local_depths": [
+      2,
+      1,
+      1
+    ],
+    "total_starts": 32749,
+    "address_step": 9,
+    "plateaus": 40,
+    "discarded_starts": 624,
+    "entropy_diagnostics": {
+      "1": {
+        "prime_conditional_bits": 3.798062,
+        "shared_bits": 1.17864,
+        "recovered_bits": 1.377883,
+        "raw_entropy_bits": 3.999819,
+        "signed_carry_difference_bits": 0.002513
+      },
+      "2": {
+        "prime_conditional_bits": 6.423535,
+        "shared_bits": 5.663667,
+        "recovered_bits": 7.233609,
+        "raw_entropy_bits": 7.99411,
+        "signed_carry_difference_bits": 0.000634
+      },
+      "3": {
+        "prime_conditional_bits": 7.12398,
+        "shared_bits": 7.058156,
+        "recovered_bits": 11.839478,
+        "raw_entropy_bits": 11.905363,
+        "signed_carry_difference_bits": 6.1e-05
+      }
+    },
+    "cells": 979,
+    "multi_visit_cells": 351,
+    "diagonal_mass": "979/32749",
+    "prime_energy_millionths": [
+      29047,
+      29208
+    ],
+    "complement_energy_millionths": [
+      29687,
+      29848
+    ],
+    "exact_primary_checks": 65498,
+    "wrong_age_rejections": 32749
+  }
+]

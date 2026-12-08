@@ -1,0 +1,38 @@
+[
+  {
+    "radix": 4,
+    "depth": 1,
+    "bins": 4,
+    "lift": 3,
+    "triple_words": 16,
+    "complementary_words": 4,
+    "exact_occupied_triples_per_law": 32
+  },
+  {
+    "radix": 4,
+    "depth": 2,
+    "bins": 16,
+    "lift": 5,
+    "triple_words": 256,
+    "complementary_words": 16,
+    "exact_occupied_triples_per_law": 512
+  },
+  {
+    "radix": 16,
+    "depth": 1,
+    "bins": 16,
+    "lift": 17,
+    "triple_words": 256,
+    "complementary_words": 16,
+    "exact_occupied_triples_per_law": 512
+  },
+  {
+    "radix": 16,
+    "depth": 2,
+    "bins": 256,
+    "lift": 3,
+    "triple_words": 65536,
+    "complementary_words": 256,
+    "exact_occupied_triples_per_law": 131072
+  }
+]

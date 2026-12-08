@@ -1,0 +1,252 @@
+[
+  {
+    "shell": 257,
+    "prime": 1289,
+    "order": 161,
+    "local_depths": [
+      2,
+      1,
+      1
+    ],
+    "total_starts": 257,
+    "address_step": 9,
+    "plateaus": 40,
+    "discarded_starts": 257,
+    "entropy_diagnostics": {
+      "1": {
+        "prime_conditional_bits": 0.0,
+        "shared_bits": 0.0,
+        "recovered_bits": 3.958192,
+        "raw_entropy_bits": 3.958192,
+        "signed_carry_difference_bits": 0.0
+      },
+      "2": {
+        "prime_conditional_bits": 0.0,
+        "shared_bits": 0.0,
+        "recovered_bits": 7.194563,
+        "raw_entropy_bits": 7.194563,
+        "signed_carry_difference_bits": 0.0
+      },
+      "3": {
+        "prime_conditional_bits": 0.0,
+        "shared_bits": 0.0,
+        "recovered_bits": 7.927804,
+        "raw_entropy_bits": 7.927804,
+        "signed_carry_difference_bits": -0.0
+      }
+    },
+    "cells": 257,
+    "multi_visit_cells": 0,
+    "diagonal_mass": "1",
+    "prime_energy_millionths": [
+      999933,
+      1000000
+    ],
+    "complement_energy_millionths": [
+      999932,
+      1000000
+    ],
+    "exact_primary_checks": 514,
+    "wrong_age_rejections": 257
+  },
+  {
+    "shell": 1009,
+    "prime": 5273,
+    "order": 659,
+    "local_depths": [
+      2,
+      1,
+      1
+    ],
+    "total_starts": 1009,
+    "address_step": 9,
+    "plateaus": 22,
+    "discarded_starts": 293,
+    "entropy_diagnostics": {
+      "1": {
+        "prime_conditional_bits": 1.527305,
+        "shared_bits": 1.358035,
+        "recovered_bits": 3.809884,
+        "raw_entropy_bits": 3.989065,
+        "signed_carry_difference_bits": 0.009911
+      },
+      "2": {
+        "prime_conditional_bits": 1.713405,
+        "shared_bits": 1.705476,
+        "recovered_bits": 7.804168,
+        "raw_entropy_bits": 7.812096,
+        "signed_carry_difference_bits": 0.0
+      },
+      "3": {
+        "prime_conditional_bits": 1.723316,
+        "shared_bits": 1.723316,
+        "recovered_bits": 9.738344,
+        "raw_entropy_bits": 9.738344,
+        "signed_carry_difference_bits": 0.0
+      }
+    },
+    "cells": 443,
+    "multi_visit_cells": 136,
+    "diagonal_mass": "443/1009",
+    "prime_energy_millionths": [
+      427149,
+      427310
+    ],
+    "complement_energy_millionths": [
+      429369,
+      429530
+    ],
+    "exact_primary_checks": 2018,
+    "wrong_age_rejections": 1009
+  },
+  {
+    "shell": 4093,
+    "prime": 20873,
+    "order": 2609,
+    "local_depths": [
+      2,
+      1,
+      1
+    ],
+    "total_starts": 4093,
+    "address_step": 9,
+    "plateaus": 31,
+    "discarded_starts": 459,
+    "entropy_diagnostics": {
+      "1": {
+        "prime_conditional_bits": 2.899506,
+        "shared_bits": 2.088203,
+        "recovered_bits": 3.184802,
+        "raw_entropy_bits": 3.998244,
+        "signed_carry_difference_bits": 0.002139
+      },
+      "2": {
+        "prime_conditional_bits": 3.746882,
+        "shared_bits": 3.681524,
+        "recovered_bits": 7.885602,
+        "raw_entropy_bits": 7.951449,
+        "signed_carry_difference_bits": 0.000489
+      },
+      "3": {
+        "prime_conditional_bits": 3.810958,
+        "shared_bits": 3.808515,
+        "recovered_bits": 11.171855,
+        "raw_entropy_bits": 11.174298,
+        "signed_carry_difference_bits": -0.0
+      }
+    },
+    "cells": 699,
+    "multi_visit_cells": 216,
+    "diagonal_mass": "699/4093",
+    "prime_energy_millionths": [
+      169250,
+      169411
+    ],
+    "complement_energy_millionths": [
+      171590,
+      171751
+    ],
+    "exact_primary_checks": 8186,
+    "wrong_age_rejections": 4093
+  },
+  {
+    "shell": 4093,
+    "prime": 20873,
+    "order": 2609,
+    "local_depths": [
+      3,
+      1,
+      1
+    ],
+    "total_starts": 4093,
+    "address_step": 9,
+    "plateaus": 73,
+    "discarded_starts": 1088,
+    "entropy_diagnostics": {
+      "1": {
+        "prime_conditional_bits": 0.299536,
+        "shared_bits": 0.280479,
+        "recovered_bits": 3.979675,
+        "raw_entropy_bits": 3.998244,
+        "signed_carry_difference_bits": -0.000489
+      },
+      "2": {
+        "prime_conditional_bits": 0.318593,
+        "shared_bits": 0.317127,
+        "recovered_bits": 7.949983,
+        "raw_entropy_bits": 7.951449,
+        "signed_carry_difference_bits": 0.0
+      },
+      "3": {
+        "prime_conditional_bits": 0.319081,
+        "shared_bits": 0.318593,
+        "recovered_bits": 11.17381,
+        "raw_entropy_bits": 11.174298,
+        "signed_carry_difference_bits": 0.0
+      }
+    },
+    "cells": 3440,
+    "multi_visit_cells": 653,
+    "diagonal_mass": "3440/4093",
+    "prime_energy_millionths": [
+      840080,
+      840241
+    ],
+    "complement_energy_millionths": [
+      835408,
+      835569
+    ],
+    "exact_primary_checks": 8186,
+    "wrong_age_rejections": 4093
+  },
+  {
+    "shell": 8191,
+    "prime": 41177,
+    "order": 5147,
+    "local_depths": [
+      2,
+      1,
+      1
+    ],
+    "total_starts": 8191,
+    "address_step": 9,
+    "plateaus": 22,
+    "discarded_starts": 324,
+    "entropy_diagnostics": {
+      "1": {
+        "prime_conditional_bits": 3.583461,
+        "shared_bits": 1.926589,
+        "recovered_bits": 2.348132,
+        "raw_entropy_bits": 3.999158,
+        "signed_carry_difference_bits": -0.005845
+      },
+      "2": {
+        "prime_conditional_bits": 5.237343,
+        "shared_bits": 5.040356,
+        "recovered_bits": 7.781753,
+        "raw_entropy_bits": 7.978496,
+        "signed_carry_difference_bits": -0.000244
+      },
+      "3": {
+        "prime_conditional_bits": 5.41211,
+        "shared_bits": 5.394682,
+        "recovered_bits": 11.589048,
+        "raw_entropy_bits": 11.606477,
+        "signed_carry_difference_bits": 0.0
+      }
+    },
+    "cells": 504,
+    "multi_visit_cells": 180,
+    "diagonal_mass": "504/8191",
+    "prime_energy_millionths": [
+      57352,
+      57513
+    ],
+    "complement_energy_millionths": [
+      65277,
+      65438
+    ],
+    "exact_primary_checks": 16382,
+    "wrong_age_rejections": 8191
+  }
+]

@@ -1,0 +1,412 @@
+{
+  "sourceChecks": 512,
+  "mixed": 126,
+  "signed": 21,
+  "oddPass": 72,
+  "oddFail": 54,
+  "permutations": 80,
+  "lagValues": 992,
+  "green": 126,
+  "fresh": 126,
+  "old": 11677,
+  "oldSurvival": 7831,
+  "oldKilled": 3831,
+  "oldAbsent": 15,
+  "oldExceptions": 0,
+  "zeroFilter": 42,
+  "coeff": 588,
+  "vals": [
+    {
+      "steps": [
+        2
+      ],
+      "order": 1,
+      "valuation": 1
+    },
+    {
+      "steps": [
+        2,
+        4
+      ],
+      "order": 2,
+      "valuation": 5
+    },
+    {
+      "steps": [
+        2,
+        4,
+        6
+      ],
+      "order": 3,
+      "valuation": 7
+    },
+    {
+      "steps": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "order": 4,
+      "valuation": 13
+    },
+    {
+      "steps": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "order": 5,
+      "valuation": 15
+    },
+    {
+      "steps": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "order": 6,
+      "valuation": 19
+    },
+    {
+      "steps": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "order": 7,
+      "valuation": 21
+    },
+    {
+      "steps": [
+        2
+      ],
+      "order": 1,
+      "valuation": 1
+    },
+    {
+      "steps": [
+        2,
+        2
+      ],
+      "order": 2,
+      "valuation": 4
+    },
+    {
+      "steps": [
+        2,
+        2,
+        2
+      ],
+      "order": 3,
+      "valuation": 6
+    },
+    {
+      "steps": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "order": 4,
+      "valuation": 10
+    },
+    {
+      "steps": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "order": 5,
+      "valuation": 12
+    },
+    {
+      "steps": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "order": 6,
+      "valuation": 15
+    },
+    {
+      "steps": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "order": 7,
+      "valuation": 17
+    },
+    {
+      "steps": [
+        4
+      ],
+      "order": 1,
+      "valuation": 2
+    },
+    {
+      "steps": [
+        4,
+        8
+      ],
+      "order": 2,
+      "valuation": 7
+    },
+    {
+      "steps": [
+        4,
+        8,
+        16
+      ],
+      "order": 3,
+      "valuation": 12
+    },
+    {
+      "steps": [
+        4,
+        8,
+        16,
+        2
+      ],
+      "order": 4,
+      "valuation": 16
+    },
+    {
+      "steps": [
+        4,
+        8,
+        16,
+        2,
+        6
+      ],
+      "order": 5,
+      "valuation": 18
+    },
+    {
+      "steps": [
+        4,
+        8,
+        16,
+        2,
+        6,
+        10
+      ],
+      "order": 6,
+      "valuation": 21
+    },
+    {
+      "steps": [
+        4,
+        8,
+        16,
+        2,
+        6,
+        10,
+        12
+      ],
+      "order": 7,
+      "valuation": 24
+    }
+  ],
+  "rows": [
+    {
+      "chart": "P",
+      "n": 64,
+      "name": "identity",
+      "H": 0,
+      "A": "1",
+      "oldDenBits": 542,
+      "freshEnvelopeBits": 1,
+      "outputDenBits": 542
+    },
+    {
+      "chart": "P",
+      "n": 64,
+      "name": "two-return",
+      "H": 4,
+      "A": "65025",
+      "oldDenBits": 542,
+      "freshEnvelopeBits": 110,
+      "outputDenBits": 567
+    },
+    {
+      "chart": "P",
+      "n": 64,
+      "name": "mixed-3",
+      "H": 12,
+      "A": "280371170181375",
+      "oldDenBits": 542,
+      "freshEnvelopeBits": 279,
+      "outputDenBits": 601
+    },
+    {
+      "chart": "P",
+      "n": 64,
+      "name": "zero",
+      "H": 1,
+      "A": "0",
+      "oldDenBits": 542,
+      "freshEnvelopeBits": 32,
+      "outputDenBits": 32
+    },
+    {
+      "chart": "P",
+      "n": 64,
+      "name": "zero-mixed",
+      "H": 9,
+      "A": "0",
+      "oldDenBits": 542,
+      "freshEnvelopeBits": 220,
+      "outputDenBits": 61
+    },
+    {
+      "chart": "P",
+      "n": 64,
+      "name": "near-zero",
+      "H": 1,
+      "A": "1",
+      "oldDenBits": 542,
+      "freshEnvelopeBits": 32,
+      "outputDenBits": 542
+    },
+    {
+      "chart": "P",
+      "n": 64,
+      "name": "large-cancel-factor",
+      "H": 2,
+      "A": "-4335",
+      "oldDenBits": 542,
+      "freshEnvelopeBits": 61,
+      "outputDenBits": 545
+    },
+    {
+      "chart": "P",
+      "n": 64,
+      "name": "signed",
+      "H": 5,
+      "A": "-11522121",
+      "oldDenBits": 542,
+      "freshEnvelopeBits": 130,
+      "outputDenBits": 576
+    },
+    {
+      "chart": "P",
+      "n": 64,
+      "name": "reset-8",
+      "H": 8,
+      "A": "0",
+      "oldDenBits": 542,
+      "freshEnvelopeBits": 193,
+      "outputDenBits": 191
+    },
+    {
+      "chart": "P",
+      "n": 239,
+      "name": "identity",
+      "H": 0,
+      "A": "1",
+      "oldDenBits": 2044,
+      "freshEnvelopeBits": 1,
+      "outputDenBits": 2044
+    },
+    {
+      "chart": "P",
+      "n": 239,
+      "name": "two-return",
+      "H": 4,
+      "A": "65025",
+      "oldDenBits": 2044,
+      "freshEnvelopeBits": 144,
+      "outputDenBits": 2073
+    },
+    {
+      "chart": "P",
+      "n": 239,
+      "name": "mixed-3",
+      "H": 12,
+      "A": "280371170181375",
+      "oldDenBits": 2044,
+      "freshEnvelopeBits": 359,
+      "outputDenBits": 2113
+    },
+    {
+      "chart": "P",
+      "n": 239,
+      "name": "zero",
+      "H": 1,
+      "A": "0",
+      "oldDenBits": 2044,
+      "freshEnvelopeBits": 41,
+      "outputDenBits": 41
+    },
+    {
+      "chart": "P",
+      "n": 239,
+      "name": "zero-mixed",
+      "H": 9,
+      "A": "0",
+      "oldDenBits": 2044,
+      "freshEnvelopeBits": 290,
+      "outputDenBits": 74
+    },
+    {
+      "chart": "P",
+      "n": 239,
+      "name": "near-zero",
+      "H": 1,
+      "A": "1",
+      "oldDenBits": 2044,
+      "freshEnvelopeBits": 41,
+      "outputDenBits": 2054
+    },
+    {
+      "chart": "P",
+      "n": 239,
+      "name": "large-cancel-factor",
+      "H": 2,
+      "A": "-4335",
+      "oldDenBits": 2044,
+      "freshEnvelopeBits": 76,
+      "outputDenBits": 2042
+    },
+    {
+      "chart": "P",
+      "n": 239,
+      "name": "signed",
+      "H": 5,
+      "A": "-11522121",
+      "oldDenBits": 2044,
+      "freshEnvelopeBits": 172,
+      "outputDenBits": 2091
+    },
+    {
+      "chart": "P",
+      "n": 239,
+      "name": "reset-8",
+      "H": 8,
+      "A": "0",
+      "oldDenBits": 2044,
+      "freshEnvelopeBits": 262,
+      "outputDenBits": 256
+    }
+  ]
+}

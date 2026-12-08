@@ -1,0 +1,67 @@
+{
+  "stationary": 20,
+  "lagIdentities": 3040,
+  "primitive": 6840,
+  "liftChecks": 102,
+  "bandChecks": 175,
+  "telescope": 60,
+  "cocycle": 1056,
+  "branchChecks": 390,
+  "wordChecks": 60,
+  "resetChecks": 60,
+  "conditionalChecks": 60,
+  "controls": [
+    {
+      "kind": "uniform",
+      "deficitBitsPerDigit": 0,
+      "resetTwoBlocksBits": 0
+    },
+    {
+      "kind": "biased",
+      "deficitBitsPerDigit": 0.18872187554086706,
+      "resetTwoBlocksBits": 0
+    },
+    {
+      "kind": "lock",
+      "deficitBitsPerDigit": 1,
+      "resetTwoBlocksBits": 1
+    },
+    {
+      "kind": "markov",
+      "deficitBitsPerDigit": 0.18872187554086706,
+      "resetTwoBlocksBits": 0.18872187554086706
+    }
+  ],
+  "sourceTerms": 1200,
+  "sourceWords": 836,
+  "sourceChecks": 15,
+  "stationarityChecks": 15,
+  "transport": 4180,
+  "markerChecks": 836,
+  "results": [
+    {
+      "B": 67,
+      "N": "17",
+      "ell": 0,
+      "unresolved": 0,
+      "oneWordDeficitBits": 11.912537158749661,
+      "twoWordReverseDefectBits": 32
+    },
+    {
+      "B": 259,
+      "N": "65",
+      "ell": 4,
+      "unresolved": 0,
+      "oneWordDeficitBits": 9.977632186971546,
+      "twoWordReverseDefectBits": 32
+    },
+    {
+      "B": 509,
+      "N": "127",
+      "ell": 4,
+      "unresolved": 0,
+      "oneWordDeficitBits": 9.011315313227836,
+      "twoWordReverseDefectBits": 32
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "genuine": {
+    "first_clock": 1,
+    "source_digits": 512,
+    "stays": 62,
+    "hidden_zero": 29,
+    "hidden_F": 33,
+    "after_prefix": [
+      {
+        "genuine_digits_retained": 0,
+        "correct_common_cell_labels": 513,
+        "changed_hidden_digits": 33
+      },
+      {
+        "genuine_digits_retained": 27,
+        "correct_common_cell_labels": 513,
+        "changed_hidden_digits": 29
+      },
+      {
+        "genuine_digits_retained": 127,
+        "correct_common_cell_labels": 513,
+        "changed_hidden_digits": 23
+      },
+      {
+        "genuine_digits_retained": 283,
+        "correct_common_cell_labels": 513,
+        "changed_hidden_digits": 15
+      }
+    ]
+  },
+  "controls": {
+    "joint_period_of_infinite_rivals": 30,
+    "distinct_private_digits_in_one_period": 15,
+    "all_orientations_checked": 64,
+    "separated_pairs_checked": 2016,
+    "endpoint_control": true,
+    "reduced_three_digit_words": 3375
+  }
+}

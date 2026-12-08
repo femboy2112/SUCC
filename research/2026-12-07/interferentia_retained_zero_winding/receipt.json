@@ -1,0 +1,260 @@
+{
+  "jets": 12,
+  "fd": 192,
+  "insufficient": 25,
+  "secondSharp": 0,
+  "forceChecks": 180,
+  "blockChecks": 180,
+  "anchorChecks": 45,
+  "mutations": 15,
+  "aliases": 15,
+  "ports": 4,
+  "galois": 120,
+  "heights": 400,
+  "fdrows": [
+    {
+      "s": 2,
+      "k": 2,
+      "certified": true,
+      "lambdaError": "0",
+      "muError": "0"
+    },
+    {
+      "s": 2,
+      "k": 4,
+      "certified": false,
+      "lambdaError": "0",
+      "muError": "0"
+    },
+    {
+      "s": 2,
+      "k": 8,
+      "certified": false,
+      "lambdaError": "240",
+      "muError": "112"
+    },
+    {
+      "s": 2,
+      "k": 16,
+      "certified": false,
+      "lambdaError": "53232",
+      "muError": "8560"
+    },
+    {
+      "s": 3,
+      "k": 2,
+      "certified": true,
+      "lambdaError": "0",
+      "muError": "0"
+    },
+    {
+      "s": 3,
+      "k": 4,
+      "certified": true,
+      "lambdaError": "0",
+      "muError": "0"
+    },
+    {
+      "s": 3,
+      "k": 8,
+      "certified": false,
+      "lambdaError": "192",
+      "muError": "192"
+    },
+    {
+      "s": 3,
+      "k": 16,
+      "certified": false,
+      "lambdaError": "65472",
+      "muError": "5568"
+    },
+    {
+      "s": 5,
+      "k": 2,
+      "certified": true,
+      "lambdaError": "0",
+      "muError": "0"
+    },
+    {
+      "s": 5,
+      "k": 4,
+      "certified": true,
+      "lambdaError": "0",
+      "muError": "0"
+    },
+    {
+      "s": 5,
+      "k": 8,
+      "certified": true,
+      "lambdaError": "0",
+      "muError": "0"
+    },
+    {
+      "s": 5,
+      "k": 16,
+      "certified": false,
+      "lambdaError": "64512",
+      "muError": "23552"
+    },
+    {
+      "s": 8,
+      "k": 2,
+      "certified": true,
+      "lambdaError": "0",
+      "muError": "0"
+    },
+    {
+      "s": 8,
+      "k": 4,
+      "certified": true,
+      "lambdaError": "0",
+      "muError": "0"
+    },
+    {
+      "s": 8,
+      "k": 8,
+      "certified": true,
+      "lambdaError": "0",
+      "muError": "0"
+    },
+    {
+      "s": 8,
+      "k": 16,
+      "certified": false,
+      "lambdaError": "0",
+      "muError": "0"
+    }
+  ],
+  "blockrows": [
+    {
+      "k": 1,
+      "lanes": 7,
+      "kernelDimension": 2,
+      "heightMin": "4",
+      "anchorMutations": [
+        {
+          "bits": 8,
+          "nonzero": true
+        },
+        {
+          "bits": 32,
+          "nonzero": true
+        },
+        {
+          "bits": 128,
+          "nonzero": true
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "lanes": 15,
+      "kernelDimension": 2,
+      "heightMin": "64",
+      "anchorMutations": [
+        {
+          "bits": 8,
+          "nonzero": true
+        },
+        {
+          "bits": 32,
+          "nonzero": true
+        },
+        {
+          "bits": 128,
+          "nonzero": true
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "lanes": 31,
+      "kernelDimension": 2,
+      "heightMin": "16384",
+      "anchorMutations": [
+        {
+          "bits": 8,
+          "nonzero": true
+        },
+        {
+          "bits": 32,
+          "nonzero": true
+        },
+        {
+          "bits": 128,
+          "nonzero": true
+        }
+      ]
+    },
+    {
+      "k": 8,
+      "lanes": 63,
+      "kernelDimension": 2,
+      "heightMin": "1073741824",
+      "anchorMutations": [
+        {
+          "bits": 8,
+          "nonzero": true
+        },
+        {
+          "bits": 32,
+          "nonzero": true
+        },
+        {
+          "bits": 128,
+          "nonzero": true
+        }
+      ]
+    },
+    {
+      "k": 16,
+      "lanes": 127,
+      "kernelDimension": 2,
+      "heightMin": "4611686018427387904",
+      "anchorMutations": [
+        {
+          "bits": 8,
+          "nonzero": true
+        },
+        {
+          "bits": 32,
+          "nonzero": true
+        },
+        {
+          "bits": 128,
+          "nonzero": true
+        }
+      ]
+    }
+  ],
+  "portrows": [
+    {
+      "j": 0,
+      "prime": "17",
+      "factorAtOne": "17",
+      "degree": 8,
+      "orbit": 8
+    },
+    {
+      "j": 1,
+      "prime": "257",
+      "factorAtOne": "257",
+      "degree": 16,
+      "orbit": 16
+    },
+    {
+      "j": 2,
+      "prime": "65537",
+      "factorAtOne": "65537",
+      "degree": 32,
+      "orbit": 32
+    },
+    {
+      "j": 3,
+      "prime": "641",
+      "factorAtOne": "4294967297",
+      "degree": 64,
+      "orbit": 64
+    }
+  ]
+}

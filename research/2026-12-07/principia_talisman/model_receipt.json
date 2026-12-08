@@ -1,0 +1,218 @@
+{
+  "pairChecks": 117,
+  "expectationChecks": 11,
+  "pathChecks": 10,
+  "stall": 1,
+  "replication": 1,
+  "lattice": 1017,
+  "exactFibers": 17925,
+  "aliasChecks": 1,
+  "wordChecks": 4,
+  "adaptivePaths": 9,
+  "objective": "1/4",
+  "HT": "1/4",
+  "naive": "3/8",
+  "variance": "911/432",
+  "paths": [
+    {
+      "true": "uniform",
+      "steps": [
+        {
+          "j": 3,
+          "v": 2,
+          "remaining": [
+            "uniform",
+            "uniform-hidden-copy",
+            "lock"
+          ],
+          "D": "5"
+        },
+        {
+          "j": 0,
+          "v": 0,
+          "remaining": [
+            "uniform",
+            "uniform-hidden-copy"
+          ],
+          "D": "0"
+        }
+      ]
+    },
+    {
+      "true": "uniform-hidden-copy",
+      "steps": [
+        {
+          "j": 3,
+          "v": 2,
+          "remaining": [
+            "uniform",
+            "uniform-hidden-copy",
+            "lock"
+          ],
+          "D": "5"
+        },
+        {
+          "j": 0,
+          "v": 0,
+          "remaining": [
+            "uniform",
+            "uniform-hidden-copy"
+          ],
+          "D": "0"
+        }
+      ]
+    },
+    {
+      "true": "bias-0",
+      "steps": [
+        {
+          "j": 3,
+          "v": 2,
+          "remaining": [
+            "bias-0"
+          ],
+          "D": "0"
+        }
+      ]
+    },
+    {
+      "true": "bias-1",
+      "steps": [
+        {
+          "j": 3,
+          "v": 2,
+          "remaining": [
+            "bias-1"
+          ],
+          "D": "0"
+        }
+      ]
+    },
+    {
+      "true": "lock",
+      "steps": [
+        {
+          "j": 3,
+          "v": 2,
+          "remaining": [
+            "uniform",
+            "uniform-hidden-copy",
+            "lock"
+          ],
+          "D": "5"
+        },
+        {
+          "j": 0,
+          "v": 0,
+          "remaining": [
+            "lock"
+          ],
+          "D": "0"
+        }
+      ]
+    },
+    {
+      "true": "alternating",
+      "steps": [
+        {
+          "j": 3,
+          "v": 2,
+          "remaining": [
+            "alternating"
+          ],
+          "D": "0"
+        }
+      ]
+    },
+    {
+      "true": "debruijn-3",
+      "steps": [
+        {
+          "j": 3,
+          "v": 2,
+          "remaining": [
+            "debruijn-3"
+          ],
+          "D": "0"
+        }
+      ]
+    }
+  ],
+  "grids": [
+    {
+      "L": 15,
+      "q": 1,
+      "TV": "1/16"
+    },
+    {
+      "L": 15,
+      "q": 2,
+      "TV": "127/240"
+    },
+    {
+      "L": 15,
+      "q": 16,
+      "TV": "15/16"
+    },
+    {
+      "L": 15,
+      "q": 64,
+      "TV": "15/16"
+    },
+    {
+      "L": 15,
+      "q": 256,
+      "TV": "15/16"
+    },
+    {
+      "L": 105,
+      "q": 1,
+      "TV": "3/80"
+    },
+    {
+      "L": 105,
+      "q": 2,
+      "TV": "103/1680"
+    },
+    {
+      "L": 105,
+      "q": 16,
+      "TV": "47/80"
+    },
+    {
+      "L": 105,
+      "q": 64,
+      "TV": "1493/1680"
+    },
+    {
+      "L": 105,
+      "q": 256,
+      "TV": "15/16"
+    },
+    {
+      "L": 3465,
+      "q": 1,
+      "TV": "1/880"
+    },
+    {
+      "L": 3465,
+      "q": 2,
+      "TV": "103/55440"
+    },
+    {
+      "L": 3465,
+      "q": 16,
+      "TV": "29/1584"
+    },
+    {
+      "L": 3465,
+      "q": 64,
+      "TV": "1289/18480"
+    },
+    {
+      "L": 3465,
+      "q": 256,
+      "TV": "1211/7920"
+    }
+  ]
+}

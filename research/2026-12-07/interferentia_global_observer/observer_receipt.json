@@ -1,0 +1,285 @@
+{
+  "characterChecks": 3483,
+  "zeroChecks": 38902,
+  "balancedChecks": 621,
+  "pairChecks": 8260,
+  "triples": 8777,
+  "ledger": 81,
+  "conditional": 2,
+  "selectors": 54,
+  "maskMutations": 27,
+  "aliasChecks": 9,
+  "adaptive": 54,
+  "results": [
+    {
+      "q": 8,
+      "b": 2,
+      "kind": "haar",
+      "weight": 64,
+      "pairCells": 64,
+      "allCells": 64,
+      "pairUniform": true,
+      "subjectiveConditionalMIbits": 2
+    },
+    {
+      "q": 8,
+      "b": 2,
+      "kind": "lock",
+      "weight": 8,
+      "pairCells": 8,
+      "allCells": 8,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 0
+    },
+    {
+      "q": 8,
+      "b": 2,
+      "kind": "mixture",
+      "weight": 128,
+      "pairCells": 64,
+      "allCells": 64,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 1.5487949406953987
+    },
+    {
+      "q": 8,
+      "b": 4,
+      "kind": "haar",
+      "weight": 64,
+      "pairCells": 64,
+      "allCells": 64,
+      "pairUniform": true,
+      "subjectiveConditionalMIbits": 1
+    },
+    {
+      "q": 8,
+      "b": 4,
+      "kind": "lock",
+      "weight": 8,
+      "pairCells": 8,
+      "allCells": 8,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 0
+    },
+    {
+      "q": 8,
+      "b": 4,
+      "kind": "mixture",
+      "weight": 128,
+      "pairCells": 64,
+      "allCells": 64,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 0.8112781244591329
+    },
+    {
+      "q": 16,
+      "b": 2,
+      "kind": "haar",
+      "weight": 256,
+      "pairCells": 256,
+      "allCells": 256,
+      "pairUniform": true,
+      "subjectiveConditionalMIbits": 3
+    },
+    {
+      "q": 16,
+      "b": 2,
+      "kind": "lock",
+      "weight": 16,
+      "pairCells": 16,
+      "allCells": 16,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 0
+    },
+    {
+      "q": 16,
+      "b": 2,
+      "kind": "mixture",
+      "weight": 512,
+      "pairCells": 256,
+      "allCells": 256,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 2.2169171866886996
+    },
+    {
+      "q": 16,
+      "b": 4,
+      "kind": "haar",
+      "weight": 256,
+      "pairCells": 256,
+      "allCells": 256,
+      "pairUniform": true,
+      "subjectiveConditionalMIbits": 2
+    },
+    {
+      "q": 16,
+      "b": 4,
+      "kind": "lock",
+      "weight": 16,
+      "pairCells": 16,
+      "allCells": 16,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 0
+    },
+    {
+      "q": 16,
+      "b": 4,
+      "kind": "mixture",
+      "weight": 512,
+      "pairCells": 256,
+      "allCells": 256,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 1.5487949406953987
+    },
+    {
+      "q": 32,
+      "b": 2,
+      "kind": "haar",
+      "weight": 1024,
+      "pairCells": 1024,
+      "allCells": 1024,
+      "pairUniform": true,
+      "subjectiveConditionalMIbits": 4
+    },
+    {
+      "q": 32,
+      "b": 2,
+      "kind": "lock",
+      "weight": 32,
+      "pairCells": 32,
+      "allCells": 32,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 0
+    },
+    {
+      "q": 32,
+      "b": 2,
+      "kind": "mixture",
+      "weight": 2048,
+      "pairCells": 1024,
+      "allCells": 1024,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 2.8285353655857572
+    },
+    {
+      "q": 32,
+      "b": 4,
+      "kind": "haar",
+      "weight": 1024,
+      "pairCells": 1024,
+      "allCells": 1024,
+      "pairUniform": true,
+      "subjectiveConditionalMIbits": 3
+    },
+    {
+      "q": 32,
+      "b": 4,
+      "kind": "lock",
+      "weight": 32,
+      "pairCells": 32,
+      "allCells": 32,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 0
+    },
+    {
+      "q": 32,
+      "b": 4,
+      "kind": "mixture",
+      "weight": 2048,
+      "pairCells": 1024,
+      "allCells": 1024,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 2.2169171866886996
+    },
+    {
+      "q": 17,
+      "b": 65536,
+      "kind": "haar",
+      "weight": 289,
+      "pairCells": 17,
+      "allCells": 17,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 4.087462841250339
+    },
+    {
+      "q": 17,
+      "b": 65536,
+      "kind": "lock",
+      "weight": 17,
+      "pairCells": 17,
+      "allCells": 17,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 0
+    },
+    {
+      "q": 17,
+      "b": 65536,
+      "kind": "mixture",
+      "weight": 578,
+      "pairCells": 17,
+      "allCells": 17,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 2.8798554875455857
+    },
+    {
+      "q": 19,
+      "b": 65536,
+      "kind": "haar",
+      "weight": 361,
+      "pairCells": 361,
+      "allCells": 361,
+      "pairUniform": true,
+      "subjectiveConditionalMIbits": 4.247927513443585
+    },
+    {
+      "q": 19,
+      "b": 65536,
+      "kind": "lock",
+      "weight": 19,
+      "pairCells": 19,
+      "allCells": 19,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 0
+    },
+    {
+      "q": 19,
+      "b": 65536,
+      "kind": "mixture",
+      "weight": 722,
+      "pairCells": 361,
+      "allCells": 361,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 2.973228516134447
+    },
+    {
+      "q": 31,
+      "b": 65536,
+      "kind": "haar",
+      "weight": 961,
+      "pairCells": 961,
+      "allCells": 961,
+      "pairUniform": true,
+      "subjectiveConditionalMIbits": 4.954196310386875
+    },
+    {
+      "q": 31,
+      "b": 65536,
+      "kind": "lock",
+      "weight": 31,
+      "pairCells": 31,
+      "allCells": 31,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 0
+    },
+    {
+      "q": 31,
+      "b": 65536,
+      "kind": "mixture",
+      "weight": 1922,
+      "pairCells": 961,
+      "allCells": 961,
+      "pairUniform": false,
+      "subjectiveConditionalMIbits": 3.373551149096552
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "matrix": [
+    [
+      "1",
+      "0",
+      "2",
+      "0",
+      "4",
+      "0",
+      "8"
+    ],
+    [
+      "0",
+      "-2",
+      "0",
+      "4",
+      "0",
+      "-8",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "-2",
+      "0",
+      "4",
+      "0",
+      "-8"
+    ],
+    [
+      "0",
+      "-2",
+      "4",
+      "-4",
+      "0",
+      "8",
+      "-16"
+    ],
+    [
+      "1",
+      "-2",
+      "2",
+      "0",
+      "-4",
+      "8",
+      "-8"
+    ]
+  ],
+  "minor": "16384",
+  "minorCols": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "fourRankWitness": "-128",
+  "rootChecks": 169,
+  "zero": 18,
+  "mutations": 42,
+  "aliases": 6,
+  "nonzeroBasis": 7,
+  "oddMoments": 65,
+  "rows": [
+    {
+      "bits": 8,
+      "nonzeroCoordinateMutations": 7,
+      "scaledFirstBasisHex": "164"
+    },
+    {
+      "bits": 16,
+      "nonzeroCoordinateMutations": 7,
+      "scaledFirstBasisHex": "3164"
+    },
+    {
+      "bits": 32,
+      "nonzeroCoordinateMutations": 7,
+      "scaledFirstBasisHex": "146e43164"
+    },
+    {
+      "bits": 64,
+      "nonzeroCoordinateMutations": 7,
+      "scaledFirstBasisHex": "19e1f0bd146e43164"
+    },
+    {
+      "bits": 128,
+      "nonzeroCoordinateMutations": 7,
+      "scaledFirstBasisHex": "346e6ce674bdbd8919e1f0bd146e43164"
+    },
+    {
+      "bits": 256,
+      "nonzeroCoordinateMutations": 7,
+      "scaledFirstBasisHex": "3b7be22cc72e6aea02c8f4155a1b4207f46e6ce674bdbd8919e1f0bd146e43164"
+    }
+  ]
+}

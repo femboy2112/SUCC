@@ -1,0 +1,331 @@
+{
+  "cases": [
+    {
+      "Bdigits": 121,
+      "m": 3,
+      "k": 4,
+      "depths": [
+        {
+          "p": "5",
+          "r": 171,
+          "s": 38,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "r": 108,
+          "s": 24,
+          "valid": true
+        },
+        {
+          "p": "17",
+          "r": 97,
+          "s": 21,
+          "valid": true
+        }
+      ],
+      "applicable": true,
+      "strideDigits": 78
+    },
+    {
+      "Bdigits": 121,
+      "m": 4,
+      "k": 5,
+      "depths": [
+        {
+          "p": "5",
+          "r": 171,
+          "s": 31,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "r": 108,
+          "s": 19,
+          "valid": true
+        },
+        {
+          "p": "17",
+          "r": 97,
+          "s": 17,
+          "valid": true
+        },
+        {
+          "p": "37",
+          "r": 77,
+          "s": 14,
+          "valid": true
+        }
+      ],
+      "applicable": true,
+      "strideDigits": 83
+    },
+    {
+      "Bdigits": 121,
+      "m": 6,
+      "k": 7,
+      "depths": [
+        {
+          "p": "5",
+          "r": 171,
+          "s": 22,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "r": 108,
+          "s": 14,
+          "valid": true
+        },
+        {
+          "p": "17",
+          "r": 97,
+          "s": 13,
+          "valid": true
+        },
+        {
+          "p": "37",
+          "r": 77,
+          "s": 10,
+          "valid": true
+        },
+        {
+          "p": "73",
+          "r": 64,
+          "s": 8,
+          "valid": true
+        },
+        {
+          "p": "101",
+          "r": 60,
+          "s": 8,
+          "valid": true
+        }
+      ],
+      "applicable": true,
+      "strideDigits": 87
+    },
+    {
+      "Bdigits": 121,
+      "m": 8,
+      "k": 9,
+      "depths": [
+        {
+          "p": "5",
+          "r": 171,
+          "s": 18,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "r": 108,
+          "s": 11,
+          "valid": true
+        },
+        {
+          "p": "17",
+          "r": 97,
+          "s": 10,
+          "valid": true
+        },
+        {
+          "p": "37",
+          "r": 77,
+          "s": 8,
+          "valid": true
+        },
+        {
+          "p": "73",
+          "r": 64,
+          "s": 6,
+          "valid": false
+        },
+        {
+          "p": "101",
+          "r": 60,
+          "s": 6,
+          "valid": true
+        },
+        {
+          "p": "109",
+          "r": 59,
+          "s": 6,
+          "valid": true
+        },
+        {
+          "p": "113",
+          "r": 58,
+          "s": 6,
+          "valid": true
+        }
+      ],
+      "applicable": false
+    },
+    {
+      "Bdigits": 241,
+      "m": 3,
+      "k": 4,
+      "depths": [
+        {
+          "p": "5",
+          "r": 343,
+          "s": 77,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "r": 216,
+          "s": 48,
+          "valid": true
+        },
+        {
+          "p": "17",
+          "r": 194,
+          "s": 43,
+          "valid": true
+        }
+      ],
+      "applicable": true,
+      "strideDigits": 159
+    },
+    {
+      "Bdigits": 241,
+      "m": 4,
+      "k": 5,
+      "depths": [
+        {
+          "p": "5",
+          "r": 343,
+          "s": 62,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "r": 216,
+          "s": 39,
+          "valid": true
+        },
+        {
+          "p": "17",
+          "r": 194,
+          "s": 35,
+          "valid": true
+        },
+        {
+          "p": "37",
+          "r": 153,
+          "s": 28,
+          "valid": true
+        }
+      ],
+      "applicable": true,
+      "strideDigits": 171
+    },
+    {
+      "Bdigits": 241,
+      "m": 6,
+      "k": 7,
+      "depths": [
+        {
+          "p": "5",
+          "r": 343,
+          "s": 45,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "r": 216,
+          "s": 28,
+          "valid": true
+        },
+        {
+          "p": "17",
+          "r": 194,
+          "s": 26,
+          "valid": true
+        },
+        {
+          "p": "37",
+          "r": 153,
+          "s": 20,
+          "valid": true
+        },
+        {
+          "p": "73",
+          "r": 129,
+          "s": 17,
+          "valid": true
+        },
+        {
+          "p": "101",
+          "r": 120,
+          "s": 16,
+          "valid": true
+        }
+      ],
+      "applicable": true,
+      "strideDigits": 183
+    },
+    {
+      "Bdigits": 241,
+      "m": 8,
+      "k": 9,
+      "depths": [
+        {
+          "p": "5",
+          "r": 343,
+          "s": 36,
+          "valid": true
+        },
+        {
+          "p": "13",
+          "r": 216,
+          "s": 22,
+          "valid": true
+        },
+        {
+          "p": "17",
+          "r": 194,
+          "s": 20,
+          "valid": true
+        },
+        {
+          "p": "37",
+          "r": 153,
+          "s": 16,
+          "valid": true
+        },
+        {
+          "p": "73",
+          "r": 129,
+          "s": 13,
+          "valid": true
+        },
+        {
+          "p": "101",
+          "r": 120,
+          "s": 12,
+          "valid": true
+        },
+        {
+          "p": "109",
+          "r": 118,
+          "s": 12,
+          "valid": true
+        },
+        {
+          "p": "113",
+          "r": 117,
+          "s": 12,
+          "valid": true
+        }
+      ],
+      "applicable": true,
+      "strideDigits": 187
+    }
+  ],
+  "exact": 644,
+  "leading": 68,
+  "deleted": 14,
+  "factorialCases": 10
+}

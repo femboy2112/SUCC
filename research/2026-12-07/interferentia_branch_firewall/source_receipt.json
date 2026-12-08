@@ -1,0 +1,39 @@
+{
+  "sourceClocks": 193,
+  "endpointTerms": 192,
+  "words": 138,
+  "residues": 138,
+  "clockChecks": 138,
+  "carryChecks": 138,
+  "tailChecks": 32,
+  "blankSeams": 0,
+  "seedFixtures": 4,
+  "seedWords": 16,
+  "omissionRejections": 16,
+  "rows": [
+    {
+      "cut": 16,
+      "seedDenBits": 316,
+      "priorWords": 4,
+      "seam": 1
+    },
+    {
+      "cut": 32,
+      "seedDenBits": 466,
+      "priorWords": 4,
+      "seam": 1
+    },
+    {
+      "cut": 64,
+      "seedDenBits": 717,
+      "priorWords": 4,
+      "seam": 1
+    },
+    {
+      "cut": 96,
+      "seedDenBits": 991,
+      "priorWords": 4,
+      "seam": 1
+    }
+  ]
+}

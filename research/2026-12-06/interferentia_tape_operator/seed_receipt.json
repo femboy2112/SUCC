@@ -1,0 +1,57 @@
+{
+  "gridCases": 360,
+  "pairChecks": 14328,
+  "phaseGrouping": 360,
+  "cosetChecks": 25,
+  "cosetVisits": 79095,
+  "periodChecks": 360,
+  "noAlias": 54,
+  "fullAlias": 210,
+  "cylinderChecks": 4368,
+  "rootChecks": 204,
+  "mutations": 96,
+  "rows": [
+    {
+      "K": 1,
+      "kind": "state",
+      "period": 1,
+      "collisions": 121,
+      "formalPhaseTerms": 111
+    },
+    {
+      "K": 1,
+      "kind": "return",
+      "period": 1,
+      "collisions": 121,
+      "formalPhaseTerms": 111
+    },
+    {
+      "K": 2,
+      "kind": "state",
+      "period": 2,
+      "collisions": 61,
+      "formalPhaseTerms": 51
+    },
+    {
+      "K": 2,
+      "kind": "return",
+      "period": 1,
+      "collisions": 121,
+      "formalPhaseTerms": 111
+    },
+    {
+      "K": 3,
+      "kind": "state",
+      "period": 3,
+      "collisions": 41,
+      "formalPhaseTerms": 31
+    },
+    {
+      "K": 3,
+      "kind": "return",
+      "period": 3,
+      "collisions": 41,
+      "formalPhaseTerms": 31
+    }
+  ]
+}

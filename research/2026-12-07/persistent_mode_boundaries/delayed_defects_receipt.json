@@ -1,0 +1,20 @@
+{
+  "exact_cut": {
+    "exact_word_comparisons": 5795,
+    "ignored_boundary_mutations_detected": 5549,
+    "floating_entropy_checks": 35,
+    "max_entropy_error_bits": 6.661338147750939e-16
+  },
+  "hexadecimal": {
+    "base": 16,
+    "lag": 2,
+    "delta": "1/64",
+    "word_probabilities": 4096,
+    "past_word_uniform_cells": 256,
+    "one_digit_context_uniform_cells": 256,
+    "wrong_lag_mutations_detected": 480,
+    "expected_digit_difference": "85/1024",
+    "circle_distance_bound": "17/3072",
+    "real_character_lower_bound": 0.9652297688079254
+  }
+}

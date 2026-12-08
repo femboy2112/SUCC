@@ -1,0 +1,316 @@
+[
+  {
+    "shell": 524288,
+    "address_step": 180,
+    "delays_physical": [
+      "0",
+      "1",
+      "43",
+      "1000000000000000000000000000000"
+    ],
+    "rows": [
+      {
+        "first": 524288,
+        "length": 2913,
+        "primes": [
+          {
+            "p": 5,
+            "source_address": 1953125,
+            "available": 8,
+            "known_digits": 2,
+            "exact_extra": 5,
+            "first_insufficient_pair": [
+              0,
+              625
+            ]
+          },
+          {
+            "p": 37,
+            "source_address": 1874161,
+            "available": 4,
+            "known_digits": 1,
+            "exact_extra": 3,
+            "first_insufficient_pair": [
+              0,
+              1369
+            ]
+          }
+        ],
+        "minimal_joint_frontier": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "first": 524348,
+        "length": 2913,
+        "primes": [
+          {
+            "p": 5,
+            "source_address": 1953125,
+            "available": 8,
+            "known_digits": 2,
+            "exact_extra": 5,
+            "first_insufficient_pair": [
+              0,
+              625
+            ]
+          },
+          {
+            "p": 37,
+            "source_address": 1874161,
+            "available": 4,
+            "known_digits": 1,
+            "exact_extra": 3,
+            "first_insufficient_pair": [
+              0,
+              1369
+            ]
+          }
+        ],
+        "minimal_joint_frontier": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "first": 524464,
+        "length": 2912,
+        "primes": [
+          {
+            "p": 5,
+            "source_address": 1953125,
+            "available": 8,
+            "known_digits": 2,
+            "exact_extra": 5,
+            "first_insufficient_pair": [
+              0,
+              625
+            ]
+          },
+          {
+            "p": 37,
+            "source_address": 1874161,
+            "available": 4,
+            "known_digits": 1,
+            "exact_extra": 3,
+            "first_insufficient_pair": [
+              0,
+              1369
+            ]
+          }
+        ],
+        "minimal_joint_frontier": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            0
+          ]
+        ]
+      }
+    ],
+    "checks": {
+      "source_vs_rotation": 69904,
+      "native_decodes": 349520,
+      "collision_witnesses": 24,
+      "joint_precision_fibers": 72,
+      "crt_decodes": 209712
+    }
+  },
+  {
+    "shell": 1048576,
+    "address_step": 180,
+    "delays_physical": [
+      "0",
+      "1",
+      "43",
+      "1000000000000000000000000000000"
+    ],
+    "rows": [
+      {
+        "first": 1048576,
+        "length": 5826,
+        "primes": [
+          {
+            "p": 5,
+            "source_address": 1953125,
+            "available": 8,
+            "known_digits": 2,
+            "exact_extra": 6,
+            "first_insufficient_pair": [
+              0,
+              3125
+            ]
+          },
+          {
+            "p": 37,
+            "source_address": 1874161,
+            "available": 4,
+            "known_digits": 1,
+            "exact_extra": 3,
+            "first_insufficient_pair": [
+              0,
+              1369
+            ]
+          }
+        ],
+        "minimal_joint_frontier": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "first": 1048636,
+        "length": 5826,
+        "primes": [
+          {
+            "p": 5,
+            "source_address": 1953125,
+            "available": 8,
+            "known_digits": 2,
+            "exact_extra": 6,
+            "first_insufficient_pair": [
+              0,
+              3125
+            ]
+          },
+          {
+            "p": 37,
+            "source_address": 1874161,
+            "available": 4,
+            "known_digits": 1,
+            "exact_extra": 3,
+            "first_insufficient_pair": [
+              0,
+              1369
+            ]
+          }
+        ],
+        "minimal_joint_frontier": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "first": 1048752,
+        "length": 5825,
+        "primes": [
+          {
+            "p": 5,
+            "source_address": 1953125,
+            "available": 8,
+            "known_digits": 2,
+            "exact_extra": 6,
+            "first_insufficient_pair": [
+              0,
+              3125
+            ]
+          },
+          {
+            "p": 37,
+            "source_address": 1874161,
+            "available": 4,
+            "known_digits": 1,
+            "exact_extra": 3,
+            "first_insufficient_pair": [
+              0,
+              1369
+            ]
+          }
+        ],
+        "minimal_joint_frontier": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      }
+    ],
+    "checks": {
+      "source_vs_rotation": 139816,
+      "native_decodes": 768988,
+      "collision_witnesses": 24,
+      "joint_precision_fibers": 84,
+      "crt_decodes": 489356
+    }
+  }
+]

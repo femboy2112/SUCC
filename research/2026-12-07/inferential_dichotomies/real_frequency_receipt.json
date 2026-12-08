@@ -1,0 +1,84 @@
+{
+  "shells": [
+    {
+      "B": 42,
+      "lag": 1,
+      "depths": {
+        "5": 2,
+        "37": 1,
+        "73": 1
+      },
+      "identity_checks": 42,
+      "complete_grid_cycles": 41,
+      "nontrivial_cycles": 0,
+      "clipped_starts": 1,
+      "longest_complete_cycle": 1,
+      "frequency_bits": 712,
+      "short_shift": {
+        "clock": 78,
+        "lag": 5,
+        "retained_cofactor_bits": 671,
+        "guaranteed_divisor_bits": 534
+      }
+    },
+    {
+      "B": 73,
+      "lag": 3,
+      "depths": {
+        "5": 2,
+        "37": 1,
+        "73": 1
+      },
+      "identity_checks": 73,
+      "complete_grid_cycles": 70,
+      "nontrivial_cycles": 0,
+      "clipped_starts": 3,
+      "longest_complete_cycle": 1,
+      "frequency_bits": 1256,
+      "short_shift": {
+        "clock": 140,
+        "lag": 5,
+        "retained_cofactor_bits": 1234,
+        "guaranteed_divisor_bits": 1010
+      }
+    },
+    {
+      "B": 149,
+      "lag": 16,
+      "depths": {
+        "5": 2,
+        "37": 1,
+        "73": 1
+      },
+      "identity_checks": 149,
+      "complete_grid_cycles": 148,
+      "nontrivial_cycles": 0,
+      "clipped_starts": 1,
+      "longest_complete_cycle": 1,
+      "frequency_bits": 2664,
+      "short_shift": {
+        "clock": 292,
+        "lag": 5,
+        "retained_cofactor_bits": 2614,
+        "guaranteed_divisor_bits": 2339
+      }
+    },
+    {
+      "B": 4096,
+      "lag": 1,
+      "depths": {
+        "5": 3,
+        "37": 1,
+        "73": 1
+      },
+      "identity_checks": 4096,
+      "complete_grid_cycles": 773,
+      "nontrivial_cycles": 772,
+      "clipped_starts": 235,
+      "longest_complete_cycle": 5,
+      "frequency_bits": 70826,
+      "short_shift": null
+    }
+  ],
+  "same_grid_opposite_fixed_character_control": true
+}

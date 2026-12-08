@@ -1,0 +1,93 @@
+{
+  "physical_cutoff": 65543,
+  "guard_hex_digits": 8,
+  "matching_bbp_machin_prefixes": 2,
+  "gate_coverage": {
+    "gate_shift_pairs": 983040,
+    "minimum_digits": 9,
+    "contiguous_gate_shift_numerators": [
+      7,
+      8
+    ],
+    "shift_denominator": 15,
+    "covered_atoms": 240,
+    "overlap_atoms": 30
+  },
+  "prefix_sha256": [
+    "0056148fc1e380427af9a6d4af26f56f8b5db5ba5050418096c2782267489db0",
+    "ca5381cfed178e97399c2e079623bd9631c245c555d0e478f96a462e9670e851"
+  ],
+  "earlier_terminal_control": {
+    "total_ordered": 2622,
+    "diagonal": 2620,
+    "distinct_times": 2
+  },
+  "sampled_times_per_window": 32768,
+  "pair_denominator_per_view": 1073741824,
+  "measurements": {
+    "1..32768": {
+      "3": {
+        "total_ordered": 184074,
+        "diagonal": 20618,
+        "distinct_times": 163456
+      },
+      "4": {
+        "total_ordered": 30717,
+        "diagonal": 20513,
+        "distinct_times": 10204
+      },
+      "5": {
+        "total_ordered": 21142,
+        "diagonal": 20554,
+        "distinct_times": 588
+      },
+      "6": {
+        "total_ordered": 20738,
+        "diagonal": 20690,
+        "distinct_times": 48
+      },
+      "7": {
+        "total_ordered": 20867,
+        "diagonal": 20865,
+        "distinct_times": 2
+      },
+      "8": {
+        "total_ordered": 20724,
+        "diagonal": 20724,
+        "distinct_times": 0
+      }
+    },
+    "32769..65536": {
+      "3": {
+        "total_ordered": 187546,
+        "diagonal": 20760,
+        "distinct_times": 166786
+      },
+      "4": {
+        "total_ordered": 31535,
+        "diagonal": 20749,
+        "distinct_times": 10786
+      },
+      "5": {
+        "total_ordered": 21440,
+        "diagonal": 20750,
+        "distinct_times": 690
+      },
+      "6": {
+        "total_ordered": 20911,
+        "diagonal": 20861,
+        "distinct_times": 50
+      },
+      "7": {
+        "total_ordered": 20776,
+        "diagonal": 20772,
+        "distinct_times": 4
+      },
+      "8": {
+        "total_ordered": 20772,
+        "diagonal": 20772,
+        "distinct_times": 0
+      }
+    }
+  }
+}

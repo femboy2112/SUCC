@@ -1,0 +1,65 @@
+# Where a concealed BBP clock distinction reappears
+
+The state under test is the actual shell clock N, sampled uniformly on [B,2B). Every raw BBP state, prime bin and residual bin at that clock is a deterministic function of N. The same experiment with an unknown seed would have a different state space. Entropies and log scores below are in bits.
+
+## A continuous ordinal observation has an exact accounting law
+
+Let A be a finite hidden distinction on a fixed probability space. For increasing retained information fields F_α set D_α=H(A|F_α). A successor reads Z_α and retains its preceding record, giving F_{α+1}=F_α∨σ(Z_α). The expected reduction in uncertainty is g_α=I(A;Z_α|F_α). Assume at every limit λ that F_λ=σ(⋃_{α<λ} F_α). Then at every stage τ, including uncountable ordinals,
+
+    H(A|F₀) = Σ_{α<τ} g_α + H(A|F_τ).
+
+Here the sum of nonnegative terms is the supremum over finite subsums. Only countably many terms can be positive. At a limit the remaining uncertainty is the infimum over preceding stages. To prove continuity, the increasing union is an algebra. Sets approximable in probability by sets in this algebra form a sigma-field (truncate a countable union to a sufficiently large finite union, then approximate). Every finite partition of F_λ can thus be approximated in probability by a finite partition measurable at one earlier stage. In particular round the finitely many posterior probabilities P(A=a|F_λ) to a finite mesh, approximate this finite-valued observation, and use bounded continuity of entropy on the probability simplex. This gives conditional entropies arbitrarily close to D_λ at earlier stages. Transfinite induction and the ordinary successor chain rule give the identity. At uncountable cofinality a countable list of approximating stages has supremum α*<λ. Then D_{α*}=D_λ, and the expected KL divergence of the two posteriors equals zero, so the posterior was already identical almost surely at α*. Countably many finite targets admit a common such stage by the same argument. Revealing an extra variable at a limit changes the assumed observation law.
+
+A conservative carrier may have an unobserved register which never affects this port. For example keep two independent bits (X,K) fixed forever and report only X at every tick. All successor gains for K vanish. The survivor is exactly H(K|F_τ)=1 even with a complete countable future. A calibrated observer can assign the correct probability to each available report. A positive g_α measures a *comparative* forecast penalty: the better-informed conditional distribution has smaller expected logarithmic loss by g_α. A particular realized score difference may have either sign. [Principia on observation horizons](../../../docs/principia_observatoris/04_horizons_completion.md) · [Earlier native-clock limit](../ordinal_carrier/CLOCK_DEPTH.md)
+
+## The actual rational BBP future separates every clock in a known shell
+
+Write y_n={16^{n−1}π} and u_n={U_n} for the completed and exact rational phases of the original zero-seeded recurrence. The BBP tail has circular distance d(y_n,u_n)<1/[15(n+1)²]. An observer can read d_n=floor(16 y_n) on the completed output or v_n=floor(18 u_n) using the rational computation alone. Fix an externally known waiting time t≥1, the same for all candidate clocks. **Either** of the words beginning at n+t distinguishes every n in the shell by length
+
+    L_B(t) = ceil(6.2·(2B+t))  for all sufficiently large B.
+
+The displayed threshold uses slack in the published exponent and no numerical onset is claimed. More generally use a(2B+t)+O_a(1) for a>μ(π)−1. For completed digits, if two words agree, the initial completed phases lie in the same half-open interval of width 16^{-L}. Their circular distance is ||Qπ|| with Q=|16^{n+t−1}−16^{m+t−1}|<16^{2B+t}. The published irrationality-measure bound gives ||Qπ||≥c_a Q^{-a}. This is incompatible with the common word beyond the asserted length. For mere finite-shell existence, distinct shifts of an irrational phase are distinct and therefore eventually have different digit words.
+
+For the raw rational port, equal v at each sampled time gives completed circular distance at most 1/18+2/[15(B+1)²]<1/17 for large B. Take signed circular differences δ_j∈(−1/17,1/17). Since δ_{j+1}−16δ_j is an integer of magnitude <1, it vanishes. Hence |δ₀|<16^{1−L}/17. The same Diophantine bound finishes the proof. A fixed absolute perturbation of the phases also works if its two endpoint errors fit the strict spare margin. Once v-words are unique, a decoder may enumerate the known finite clock set and compute its words by the original rational recurrence; it needs no oracle for π. Clocks and offsets are physical times, not ordinal reading stages. The delay grows linearly even if t changes with B. This converts the existing pairwise, 1/17-separation proof of [LH-02/04](../../2026-11-15/bbp_loop_holonomy/THEOREMS.md) into a single future clock decoder. [Zeilberger and Zudilin, 2020](https://doi.org/10.2140/moscow.2020.9.407)
+
+Lossless clock readout yields an exact individual forecast statement. Take an observer record O and any target A determined by N. For the successive future symbols V_i, compare the authentic conditional forecast given (O,V_{<i}) with that given (O,A,V_{<i}). On every realized record their cumulative log-score difference equals
+
+    log₂[P(A|O,V_{≤l})/P(A|O)].
+
+This follows by multiplying the one-step conditional likelihood ratios. Once the later word identifies N, the numerator is one. The same holds after *any* initial transcript W is added to O and after any specified waiting gap. The ensuing predictive advantage is exactly −log₂P(A|O,W) on that clock. Thus an observer may implement the statistically best forecast under its information while still paying an explicitly measurable conditional price. [Four-forecast interaction on the prime port](DELAYED_PRIME_FORECAST.md)
+
+## A high-probability lower bound for actual delayed disclosure
+
+Let A=[ρ_p(U_N)]_{16^k} be the k-digit bin for the [#719 selected moving prime](../inferential_dichotomies/PRIME_FIBERS.md). Let O be its native plateau, clock address, and three low return readouts, with separate boundary starts. At k≤floor(c log₁₆B) strictly inside that theorem's exponent range, the mean conditional total variation of A from uniform is δ_B→0 polynomially. For *any* additional record W with at most J possible values per O cell, and s>0,
+
+    P{−log₂ P(A|O,W) < 4k−log₂J−s} ≤ 2^{-s}+δ_B.
+
+For each (o,w), the set where P(A|o,w)>J2^s/16^k has cardinality at most 16^k/(J2^s). The union over its w choices occupies at most 2^{-s} of the original carrier alphabet. Transfer its measure from uniform using total variation and average over o. Taking W to be the first floor(γ k) digits of the true output for 0<γ<1, the ensuing later forecast-score advantage is at least 4(1−γ)k−s on all but 2^{-s}+δ_B of the actual clocks, once the later raw or completed port has identified the clock. This is unconditional. The two ports can be read in separate time windows.
+
+## What nonnormality would force even after a longer true output word
+
+The initial instrument in this result retains #719's full growing O. Work on a shell subsequence along which the digit process of the completed output has a stationary empirical word limit ν. Nested extraction of finite word laws supplies such a subsequence, and shifting the shell by one clock costs O(1/B). Put h=inf_j H_ν(Y^j)/j, its entropy rate. On some subsequence h<4 if π is nonnormal: a fixed word has nonuniform shell frequencies on a subsequence, so a fixed finite word entropy is below its maximum. We use symbolic digit laws directly, including all endpoint words.
+
+Let K=floor(c log₁₆ B) be within the same #719 budget. Choose 1≤k≤K, J=floor(K/k) and M=Jk. Take the true output word Y^r starting at N+t, where t≥1 is fixed or t=o(B) and 1≤r=O(M). Then along this subsequence,
+
+    I(A^k;Y^r|O)/k ≤ h (1+r/M)+o(1),
+    H(A^k|O,Y^r)/k ≥ 4−h (1+r/M)−o(1).
+
+Here A^k uses the unmodified source at the present. A^M is a single continuous prime word whose J blocks are the actual prime bins at clocks N+ik, 0≤i<J, on the no-new-injection region. Its entropy deficit from 4M given O is o(1) by the polynomial TV bound. Keep O_N as common conditioning. For the i-th carrier block A_i let Y_i be the output word beginning at N+t+ik and let Y_all cover all of them. Conditional entropy subadditivity gives
+
+    Σ_i I(A_i;Y_i|O_N) ≤ H(Y_all) + Σ_i H(A_i|O_N)−H(A^M|O_N)
+                        ≤ H(Y_all)+o(1).
+
+Each information summand equals I(A^k;Y^r|O_N)+o(k), uniformly in i. Indeed on windows that stay on one plateau O_{N+ik} is obtained by translating its address by ik and multiplying each low numerator by 16^{ik} modulo the corresponding odd prime power. The inverse translation exists as well. Shell endpoints and windows reaching a return cut have total probability e_B=O((M+d)B^{θ−1}+M/B)=o(1), where d is the fixed local return lag. Extend each predicted direct/inverse label arbitrarily on exceptions. Each replacement of conditioning costs at most O(h₂(e_B)+e_B·4k) in the two conditional entropies of the finite carrier block: condition on the disagreement flag and bound the bad-event entropy by 4k. This bound does not involve the alphabet sizes of the growing observer or the output. Shifting back to the original uniform shell costs the same type of endpoint error. [Chronological transport proof](../ordinal_carrier/CAUSAL_PRIME_MEMORY.md)
+
+Finally Y_all has length at most M+r. Its entropy divided by M+r has limsup at most h. For any fixed j, split that word into disjoint j-blocks and a remainder. All starting shifts from the original shell are o(B), so the fixed j-block laws converge uniformly among them to ν's j-word marginal. Subadditivity bounds the limsup by H_ν(Y^j)/j. Let j grow. This proves both displays. The special case r=o(log B) gives the bound h+o(1) for the per-carrier-digit gain since M≥K/2. For a zero-entropy output limit even r=O(log B) supplies vanishing conditional gain per carrier digit.
+
+For any preassigned finite factor D≥1 on a bad subsequence, choose ε>0 with h(1+ε)<4. Take J₀ fixed with εJ₀>D, k=floor(K/J₀) and r=floor(ε J₀ k). Eventually M=J₀k. The observer sees at least Dk genuine future hexadecimal digits in addition to O, yet retains at least (4−h(1+ε)−o(1))k bits of uncertainty about the k-digit present prime word. Some positive fraction of genuine clocks incurs Ω(k)=Ω(log B) later predictive advantage after this readout. Indeed for any posterior on 16^k labels the probability that its realized surprisal exceeds 4k+s is at most 2^{-s}. Its expected excess above 4k is at most 1/ln 2, so a positive linear expectation forces a positive fraction above a positive linear threshold. A subsequent raw future transcript recovers exactly this remaining surprise. The factor D is chosen first; the implied positive rate need not be uniform in D. No lower bound for h on the actual π limits has entered this result.
+
+One sufficient discriminator follows in the other direction. If for fixed k, t=o(B) and r=o(log B) the per-digit conditional gain from the authentic true output has a positive lower bound on every late shell, all output shell limits have positive entropy bounded away from zero. If this gain tends to four, every shell limit has uniform words at every fixed length, and π is base-16 normal. The all-shell gain is open. A normal output could be incompletely coupled to the carrier.
+
+## Controls and receipts
+
+A permanently retained hidden bit that never affects the observation refutes universal reappearance on arbitrary ports. For a different literal real orbit, x=Σ_{i≥1}16^{-2^i} has finite irrationality exponent ≤3 by the existing [AT-04 control](../../2026-12-06/interferentia_additive_tacks/ADDITIVE_TACKS.md). On B=2^j the clocks B and B+1 share at least B−2 subsequent zero digits. Thus even a finite Diophantine exponent cannot yield a sublinear worst-case horizon for all such real orbits. The [probe](future_disclosure_probe.py) distinguishes known clocks from raw rational and independently certified completed words, measures separate signed forecast contributions, checks each finite entropy-packing bound using exact counts and retains collision witnesses just before unique decoding. These finite diagnostics do not establish a limiting output entropy or normality.
+
+On the three finite shells of sizes 1,009, 4,093 and 8,191 the minimal all-clock decoding lengths were respectively 5, 6 and 7 on **each** port, at tested waits 1, 17 and 73. At the largest shell the clocks 9,413 and 14,660 agreed for six future readings and parted on the seventh on both ports. Some genuine one-step forecast-score differences were negative even though the terminal gains equaled the individual hidden surprisals. These are exact finite dictionary counts compared with both BBP and Machin digit certification; they give no asymptotic logarithmic decoding guarantee for π. [Receipt](future_disclosure_receipt.json)

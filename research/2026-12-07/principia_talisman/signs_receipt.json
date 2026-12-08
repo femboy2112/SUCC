@@ -1,0 +1,144 @@
+{
+  "laws": 15,
+  "signBanks": 1644,
+  "moments": 30,
+  "dual": 24,
+  "pairs": 912,
+  "rows": [
+    {
+      "b": 2,
+      "q": 1,
+      "kind": "balanced",
+      "signBanks": 4,
+      "successCount": "4",
+      "secondMomentNumerator": "0",
+      "signedCountScale": "4"
+    },
+    {
+      "b": 2,
+      "q": 1,
+      "kind": "lock",
+      "signBanks": 4,
+      "successCount": "2",
+      "secondMomentNumerator": "8",
+      "signedCountScale": "4"
+    },
+    {
+      "b": 2,
+      "q": 1,
+      "kind": "uneven",
+      "signBanks": 4,
+      "successCount": "2",
+      "secondMomentNumerator": "32",
+      "signedCountScale": "16"
+    },
+    {
+      "b": 2,
+      "q": 2,
+      "kind": "balanced",
+      "signBanks": 16,
+      "successCount": "16",
+      "secondMomentNumerator": "0",
+      "signedCountScale": "8"
+    },
+    {
+      "b": 2,
+      "q": 2,
+      "kind": "lock",
+      "signBanks": 16,
+      "successCount": "8",
+      "secondMomentNumerator": "32",
+      "signedCountScale": "8"
+    },
+    {
+      "b": 2,
+      "q": 2,
+      "kind": "uneven",
+      "signBanks": 16,
+      "successCount": "8",
+      "secondMomentNumerator": "18",
+      "signedCountScale": "38"
+    },
+    {
+      "b": 2,
+      "q": 4,
+      "kind": "balanced",
+      "signBanks": 256,
+      "successCount": "256",
+      "secondMomentNumerator": "0",
+      "signedCountScale": "16"
+    },
+    {
+      "b": 2,
+      "q": 4,
+      "kind": "lock",
+      "signBanks": 256,
+      "successCount": "128",
+      "secondMomentNumerator": "128",
+      "signedCountScale": "16"
+    },
+    {
+      "b": 2,
+      "q": 4,
+      "kind": "uneven",
+      "signBanks": 256,
+      "successCount": "120",
+      "secondMomentNumerator": "42",
+      "signedCountScale": "74"
+    },
+    {
+      "b": 4,
+      "q": 1,
+      "kind": "balanced",
+      "signBanks": 16,
+      "successCount": "16",
+      "secondMomentNumerator": "0",
+      "signedCountScale": "16"
+    },
+    {
+      "b": 4,
+      "q": 1,
+      "kind": "lock",
+      "signBanks": 16,
+      "successCount": "8",
+      "secondMomentNumerator": "192",
+      "signedCountScale": "16"
+    },
+    {
+      "b": 4,
+      "q": 1,
+      "kind": "uneven",
+      "signBanks": 16,
+      "successCount": "12",
+      "secondMomentNumerator": "172",
+      "signedCountScale": "76"
+    },
+    {
+      "b": 4,
+      "q": 2,
+      "kind": "balanced",
+      "signBanks": 256,
+      "successCount": "256",
+      "secondMomentNumerator": "0",
+      "signedCountScale": "32"
+    },
+    {
+      "b": 4,
+      "q": 2,
+      "kind": "lock",
+      "signBanks": 256,
+      "successCount": "128",
+      "secondMomentNumerator": "768",
+      "signedCountScale": "32"
+    },
+    {
+      "b": 4,
+      "q": 2,
+      "kind": "uneven",
+      "signBanks": 256,
+      "successCount": "124",
+      "secondMomentNumerator": "524",
+      "signedCountScale": "148"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "scope": "actual zero-seeded source and two marked controls",
+  "rows": [
+    {
+      "shell": 1009,
+      "wait_ticks": 1,
+      "selected_prime": 5273,
+      "native_observer_cells": 443,
+      "hexadecimal": {
+        "unique_length": 5,
+        "equal_clock_pairs_by_prefix": [
+          31786,
+          1990,
+          125,
+          4,
+          0
+        ],
+        "last_collision": [
+          1224,
+          1865
+        ],
+        "signed_steps": [
+          871,
+          1,
+          4173
+        ],
+        "remaining_bits_after_one": 0.1823975
+      },
+      "raw_18": {
+        "unique_length": 5,
+        "equal_clock_pairs_by_prefix": [
+          28255,
+          1774,
+          111,
+          3,
+          0
+        ],
+        "last_collision": [
+          1366,
+          1432
+        ],
+        "signed_steps": [
+          874,
+          0,
+          4171
+        ],
+        "remaining_bits_after_one": 0.1774227
+      },
+      "packing": {
+        "carrier_digits": 4,
+        "tested_future_digits": 5,
+        "exact_packing_inequality": true
+      },
+      "independent_guard_digits": 4
+    },
+    {
+      "shell": 4093,
+      "wait_ticks": 17,
+      "selected_prime": 20873,
+      "native_observer_cells": 699,
+      "hexadecimal": {
+        "unique_length": 6,
+        "equal_clock_pairs_by_prefix": [
+          522736,
+          32833,
+          2045,
+          125,
+          8,
+          0
+        ],
+        "last_collision": [
+          4599,
+          5357
+        ],
+        "signed_steps": [
+          6367,
+          2,
+          18189
+        ],
+        "remaining_bits_after_one": 0.9059212
+      },
+      "raw_18": {
+        "unique_length": 6,
+        "equal_clock_pairs_by_prefix": [
+          464538,
+          29047,
+          1874,
+          113,
+          5,
+          0
+        ],
+        "last_collision": [
+          4599,
+          5357
+        ],
+        "signed_steps": [
+          6255,
+          0,
+          18303
+        ],
+        "remaining_bits_after_one": 0.8482734
+      },
+      "packing": {
+        "carrier_digits": 4,
+        "tested_future_digits": 5,
+        "exact_packing_inequality": true
+      },
+      "independent_guard_digits": 8
+    },
+    {
+      "shell": 8191,
+      "wait_ticks": 73,
+      "selected_prime": 41177,
+      "native_observer_cells": 504,
+      "hexadecimal": {
+        "unique_length": 7,
+        "equal_clock_pairs_by_prefix": [
+          2095129,
+          130970,
+          8077,
+          482,
+          18,
+          1,
+          0
+        ],
+        "last_collision": [
+          9413,
+          14660
+        ],
+        "signed_steps": [
+          16562,
+          0,
+          40775
+        ],
+        "remaining_bits_after_one": 1.8192362
+      },
+      "raw_18": {
+        "unique_length": 7,
+        "equal_clock_pairs_by_prefix": [
+          1861495,
+          116381,
+          7208,
+          419,
+          17,
+          1,
+          0
+        ],
+        "last_collision": [
+          9413,
+          14660
+        ],
+        "signed_steps": [
+          16247,
+          1,
+          41089
+        ],
+        "remaining_bits_after_one": 1.6936405
+      },
+      "packing": {
+        "carrier_digits": 4,
+        "tested_future_digits": 5,
+        "exact_packing_inequality": true
+      },
+      "independent_guard_digits": 8
+    }
+  ],
+  "periodic_control_persists": true,
+  "sparse_control_linear_delays": [
+    126,
+    510,
+    2046
+  ]
+}

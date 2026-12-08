@@ -1,6 +1,13 @@
 # Observational SUCC
 
-**Main XXVI:** [recovery/integration audit](docs/SUCC_MAIN_XXVI_INTEGRATION_AUDIT_2026-11-16.md), [constructive interference atlas](docs/MAIN_XXVI_CONSTRUCTIVE_INTERFERENCE_ATLAS.md), [canonical pi frontier](docs/PI_NORMALITY_FRONTIER.md), [research handoff](docs/MAIN_XXVI_HANDOFF.md). Source-selected cancellation and pi normality remain OPEN.
+**Main XXVII.** The base-16 normality of π remains **OPEN**. On the original zero-seeded BBP recurrence, it is equivalent to one signed count of distant pairs of rational states. Every sufficiently large integer shell must satisfy the bound at the same fixed width, one hexadecimal digit. The near-block estimate pays for nearby clocks. The new arithmetic estimates control ultra-close pairs and prove a sharp asymptotic deficit of at least $12-16\log 2$ from the maximum **unnormalized** far sum. The locked comparison seed attains this constant. After division by the square of the shell length, the saving tends to zero. The fixed-width cancellation needed for normality is **OPEN**. [Proof and exact inequality](docs/principia/PROOF_SPINE.md) · [Selected-pair estimate](docs/principia/SELECTED_PAIR_ESTIMATE.md) · [Canonical frontier](docs/PI_NORMALITY_FRONTIER.md)
+
+| Find | Read |
+|---|---|
+| The books, their dependencies and the two Observatoris forges | [Principia library](docs/principia/README.md) · [Ingredients by use](docs/principia/INGREDIENTS.md) |
+| The selected source, clocks, theorem texts and exact probes | [Source passport](docs/principia/SOURCE_PASSPORT.md) · [Registry](docs/principia/REGISTRY.md) |
+| Branch coverage, preserved variants and validation status | [Integration audit and handoff](docs/integration/main_xxvii/README.md) · [PR dispositions](docs/integration/main_xxvii/PR_DISPOSITIONS.md) |
+| Earlier integration and the pre-synthesis entrypoints | [Main XXVI audit](docs/SUCC_MAIN_XXVI_INTEGRATION_AUDIT_2026-11-16.md) · [Constructive interference atlas](docs/MAIN_XXVI_CONSTRUCTIVE_INTERFERENCE_ATLAS.md) · [Archived Main XXVI README](docs/archive/main_xxvi/README.md) |
 
 
 **How does a finite observer turn causal contact into mathematical knowledge?**
@@ -13,7 +20,7 @@ Its mathematical interpretations have separately stated hypotheses.
 
 The [Principia Observatoris synthesis](docs/principia_observatoris/SYNTHESIS.md) gives exact conditions for an observer to preserve actions, make predictions and act on time. Its [theorem register](research/2026-11-14/tenacious_d/UNIFIED_THEOREMS.md) links each result to proofs and countermodels.
 
-The current arithmetic machine follows one chain:
+The arithmetic program begins with the observer construction.
 
 **source → exact carrier → zero-seed authentication → Dedekind/Yoneda identity
 → computational observers → signed statistical proof obligations.**
@@ -24,14 +31,15 @@ ways. The source-selected cancellation needed for normality remains unproved.
 | Research target | Current status |
 |---|---|
 | Source identities, finite observers and categorical reconstruction | Scoped classical/paper proofs and exact finite certificates; proof authority is stated per result |
-| Source-selected signed cancellation | **OPEN** |
+| TARGET PS, the fixed-width upper bound on the selected distant carry pairs | **OPEN**, equivalent to base-16 normality |
+| R1, a uniform saving in the absolute value of the unit shell harmonic | **OPEN**. A positive lower density of middle-half returns would suffice |
 | Weakest signed rung R0: binary digit changes of π have positive lower shell density (`limsup Re W_(B,1) < 1`) | **OPEN** |
 | Original-zero hexadecimal parity balance and parity words | **OPEN** |
 | π base-16 normality | **OPEN** |
 | Completed Weil positivity / Riemann hypothesis | **OPEN**, a separate prime–Archimedean program |
 
-Start with the [mathematical frontier](docs/PI_NORMALITY_FRONTIER.md) and the
-[next research handoff](docs/MAIN_XXV_HANDOFF.md) (which continues the
+For the earlier signed-rung program, see the [mathematical frontier](docs/PI_NORMALITY_FRONTIER.md) and the
+[Main XXV research handoff](docs/MAIN_XXV_HANDOFF.md) (which continues the
 [Main XXIV handoff](docs/MAIN_XXIV_HANDOFF.md)). Exact integration coverage,
 repairs and candidate validation receipts belong to the
 [Main XXV audit](docs/SUCC_MAIN_XXV_INTEGRATION_AUDIT_2026-11-12.md) and
@@ -166,7 +174,7 @@ python -m unittest discover -s tests -p 'test_zero_anchored*.py'
 ```
 
 Full native validation is `python -m unittest discover -s tests -p 'test_*.py'`.
-The handoffs ([XXV](docs/MAIN_XXV_HANDOFF.md), [XXIV](docs/MAIN_XXIV_HANDOFF.md)) list focused research replays. Test success,
+The historical handoffs ([XXV](docs/MAIN_XXV_HANDOFF.md), [XXIV](docs/MAIN_XXIV_HANDOFF.md)) list focused research replays. Test success,
 written proof and kernel verification retain their separate authority; exact tested
 commit identities and hosted outcomes are recorded in the integration audit.
 

@@ -1,0 +1,101 @@
+{
+  "method": "Four-pole Fraction-style addition, direct common-denominator recurrence, brute centered pair walk and Fermat residue inversion",
+  "rows": [
+    {
+      "B": 256,
+      "p": 1,
+      "K": 32,
+      "N": 256,
+      "Lmax": 7,
+      "cross": 4068,
+      "checked": 502,
+      "checkedBeyondFirst": 286,
+      "zeroCount": 53,
+      "pairsExamined": 32362
+    },
+    {
+      "B": 256,
+      "p": 1,
+      "K": 256,
+      "N": 256,
+      "Lmax": 7,
+      "cross": 490,
+      "checked": 502,
+      "checkedBeyondFirst": 286,
+      "zeroCount": 318,
+      "pairsExamined": 32362
+    },
+    {
+      "B": 256,
+      "p": 4,
+      "K": 32,
+      "N": 64,
+      "Lmax": 2,
+      "cross": 224,
+      "checked": 124,
+      "checkedBeyondFirst": 8,
+      "zeroCount": 54,
+      "pairsExamined": 2011
+    },
+    {
+      "B": 256,
+      "p": 4,
+      "K": 64,
+      "N": 64,
+      "Lmax": 2,
+      "cross": 116,
+      "checked": 124,
+      "checkedBeyondFirst": 8,
+      "zeroCount": 79,
+      "pairsExamined": 2011
+    },
+    {
+      "B": 1024,
+      "p": 1,
+      "K": 64,
+      "N": 1024,
+      "Lmax": 9,
+      "cross": 32632,
+      "checked": 2044,
+      "checkedBeyondFirst": 1232,
+      "zeroCount": 129,
+      "pairsExamined": 522419
+    },
+    {
+      "B": 1024,
+      "p": 1,
+      "K": 1024,
+      "N": 1024,
+      "Lmax": 9,
+      "cross": 2038,
+      "checked": 2044,
+      "checkedBeyondFirst": 1232,
+      "zeroCount": 1304,
+      "pairsExamined": 522419
+    },
+    {
+      "B": 1024,
+      "p": 4,
+      "K": 64,
+      "N": 256,
+      "Lmax": 3,
+      "cross": 2008,
+      "checked": 510,
+      "checkedBeyondFirst": 50,
+      "zeroCount": 123,
+      "pairsExamined": 32614
+    },
+    {
+      "B": 1024,
+      "p": 4,
+      "K": 256,
+      "N": 256,
+      "Lmax": 3,
+      "cross": 520,
+      "checked": 510,
+      "checkedBeyondFirst": 50,
+      "zeroCount": 322,
+      "pairsExamined": 32614
+    }
+  ]
+}

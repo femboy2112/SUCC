@@ -1,0 +1,182 @@
+{
+  "prime_witnesses": 216,
+  "excluded_class_checks": 216,
+  "escaped_denominators": [
+    {
+      "length": 3,
+      "largest_protected_prime": 5,
+      "reduced_denominator_bits": 106
+    },
+    {
+      "length": 7,
+      "largest_protected_prime": 17,
+      "reduced_denominator_bits": 240
+    },
+    {
+      "length": 12,
+      "largest_protected_prime": 37,
+      "reduced_denominator_bits": 641
+    },
+    {
+      "length": 18,
+      "largest_protected_prime": 61,
+      "reduced_denominator_bits": 1531
+    }
+  ],
+  "rows": [
+    {
+      "clock": 3,
+      "first_prime": 29,
+      "witnessed": 1,
+      "opposite_class_absent": 1,
+      "product_bits": 5
+    },
+    {
+      "clock": 4,
+      "first_prime": 37,
+      "witnessed": 2,
+      "opposite_class_absent": 1,
+      "product_bits": 11
+    },
+    {
+      "clock": 5,
+      "first_prime": 41,
+      "witnessed": 2,
+      "opposite_class_absent": 2,
+      "product_bits": 12
+    },
+    {
+      "clock": 8,
+      "first_prime": 73,
+      "witnessed": 2,
+      "opposite_class_absent": 4,
+      "product_bits": 13
+    },
+    {
+      "clock": 14,
+      "first_prime": 113,
+      "witnessed": 4,
+      "opposite_class_absent": 5,
+      "product_bits": 29
+    },
+    {
+      "clock": 15,
+      "first_prime": 137,
+      "witnessed": 4,
+      "opposite_class_absent": 6,
+      "product_bits": 30
+    },
+    {
+      "clock": 16,
+      "first_prime": 137,
+      "witnessed": 5,
+      "opposite_class_absent": 6,
+      "product_bits": 37
+    },
+    {
+      "clock": 17,
+      "first_prime": 137,
+      "witnessed": 7,
+      "opposite_class_absent": 7,
+      "product_bits": 52
+    },
+    {
+      "clock": 31,
+      "first_prime": 257,
+      "witnessed": 10,
+      "opposite_class_absent": 10,
+      "product_bits": 83
+    },
+    {
+      "clock": 32,
+      "first_prime": 257,
+      "witnessed": 11,
+      "opposite_class_absent": 10,
+      "product_bits": 91
+    },
+    {
+      "clock": 42,
+      "first_prime": 337,
+      "witnessed": 13,
+      "opposite_class_absent": 15,
+      "product_bits": 113
+    },
+    {
+      "clock": 60,
+      "first_prime": 509,
+      "witnessed": 17,
+      "opposite_class_absent": 18,
+      "product_bits": 158
+    },
+    {
+      "clock": 63,
+      "first_prime": 509,
+      "witnessed": 18,
+      "opposite_class_absent": 19,
+      "product_bits": 167
+    },
+    {
+      "clock": 64,
+      "first_prime": 521,
+      "witnessed": 19,
+      "opposite_class_absent": 19,
+      "product_bits": 177
+    },
+    {
+      "clock": 65,
+      "first_prime": 521,
+      "witnessed": 21,
+      "opposite_class_absent": 19,
+      "product_bits": 197
+    },
+    {
+      "clock": 79,
+      "first_prime": 641,
+      "witnessed": 23,
+      "opposite_class_absent": 22,
+      "product_bits": 221
+    },
+    {
+      "clock": 95,
+      "first_prime": 761,
+      "witnessed": 29,
+      "opposite_class_absent": 26,
+      "product_bits": 287
+    },
+    {
+      "clock": 96,
+      "first_prime": 769,
+      "witnessed": 28,
+      "opposite_class_absent": 26,
+      "product_bits": 277
+    }
+  ],
+  "repairs": [
+    {
+      "start": 9,
+      "length": 14,
+      "chosen_seam": 4,
+      "all_observed_seams": [
+        4
+      ],
+      "repair_length": 5,
+      "coalescence_verified": true
+    },
+    {
+      "start": 53,
+      "length": 19,
+      "chosen_seam": 9,
+      "all_observed_seams": [
+        9
+      ],
+      "repair_length": 10,
+      "coalescence_verified": true
+    }
+  ],
+  "frozen_zero_polynomial_F_prefixes": [
+    1,
+    4,
+    13,
+    31
+  ]
+}

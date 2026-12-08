@@ -1,0 +1,107 @@
+{
+  "authentic": [
+    {
+      "source_clocks": [
+        16,
+        95
+      ],
+      "clocks": 72,
+      "pairs": 5184,
+      "depth": 4,
+      "means": [
+        "4381/331776",
+        "27/2048"
+      ],
+      "first_three_terms": [
+        [
+          "35/2592",
+          "605/41472",
+          "263/20736"
+        ],
+        [
+          "35/2592",
+          "601/41472",
+          "527/41472"
+        ]
+      ]
+    },
+    {
+      "source_clocks": [
+        243,
+        275
+      ],
+      "clocks": 25,
+      "pairs": 625,
+      "depth": 4,
+      "means": [
+        "9993/320000",
+        "9961/320000"
+      ],
+      "first_three_terms": [
+        [
+          "287/10000",
+          "347/10000",
+          "3/80"
+        ],
+        [
+          "287/10000",
+          "343/10000",
+          "3/80"
+        ]
+      ]
+    }
+  ],
+  "directed_cycle": [
+    "0",
+    "15/256",
+    "15/256"
+  ],
+  "de_bruijn_order_two": [
+    "0",
+    "0",
+    "15/4096",
+    "15/4096"
+  ],
+  "uniform_triple_population": 4096,
+  "genuine_anchor_words": 89,
+  "exhaustive_binary_extrema": [
+    {
+      "order": 1,
+      "all_marked_candidates": 6,
+      "minimizing_phases": 2,
+      "cycles": 1,
+      "minimum_energy": "1/8"
+    },
+    {
+      "order": 2,
+      "all_marked_candidates": 30,
+      "minimizing_phases": 4,
+      "cycles": 1,
+      "minimum_energy": "1/32"
+    },
+    {
+      "order": 3,
+      "all_marked_candidates": 510,
+      "minimizing_phases": 16,
+      "cycles": 2,
+      "minimum_energy": "1/128"
+    }
+  ],
+  "arbitrary_periods": {
+    "binary_exact_periods_1_to_9": [
+      "1/2",
+      "1/8",
+      "1/12",
+      "1/32",
+      "7/200",
+      "1/48",
+      "1/56",
+      "1/128",
+      "5/432"
+    ],
+    "hex_256": "15/16384",
+    "hex_257": "3899/4227136",
+    "difference": "7409/1082146816",
+    "first_period_improving_256": 272
+  }
+}

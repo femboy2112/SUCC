@@ -1,0 +1,126 @@
+{
+  "states": 1161,
+  "returns": 1161,
+  "localCarries": 9207,
+  "ledger": 128,
+  "highlow": 609,
+  "freeHighlow": 519,
+  "mutation1": 128,
+  "mutation2": 251,
+  "firstSeam": {
+    "clock": 1,
+    "correct": "3",
+    "omitted": "2"
+  },
+  "firstLow": {
+    "clock": 5,
+    "p": "5",
+    "L": 1,
+    "carry": "12"
+  },
+  "maxC": 72,
+  "giant": [
+    {
+      "n0": "1000000000000000123",
+      "period": "13505",
+      "span": "2430737",
+      "free": true,
+      "depths": [
+        {
+          "p": "5",
+          "available": 27,
+          "precision": 4,
+          "loss": 1,
+          "period": "5",
+          "start": "260"
+        },
+        {
+          "p": "37",
+          "available": 12,
+          "precision": 2,
+          "loss": 0,
+          "period": "37",
+          "start": "440"
+        },
+        {
+          "p": "73",
+          "available": 10,
+          "precision": 2,
+          "loss": 0,
+          "period": "73",
+          "start": "5293"
+        }
+      ],
+      "directSamples": 15,
+      "gridSize": 13505
+    },
+    {
+      "n0": "1000000000000000000000457",
+      "period": "13505",
+      "span": "2430737",
+      "free": true,
+      "depths": [
+        {
+          "p": "5",
+          "available": 35,
+          "precision": 4,
+          "loss": 1,
+          "period": "5",
+          "start": "10"
+        },
+        {
+          "p": "37",
+          "available": 15,
+          "precision": 2,
+          "loss": 0,
+          "period": "37",
+          "start": "514"
+        },
+        {
+          "p": "73",
+          "available": 13,
+          "precision": 2,
+          "loss": 0,
+          "period": "73",
+          "start": "4387"
+        }
+      ],
+      "directSamples": 15,
+      "gridSize": 13505
+    },
+    {
+      "n0": "1000000000000000000000000000789",
+      "period": "13505",
+      "span": "2430737",
+      "free": true,
+      "depths": [
+        {
+          "p": "5",
+          "available": 44,
+          "precision": 4,
+          "loss": 1,
+          "period": "5",
+          "start": "585"
+        },
+        {
+          "p": "37",
+          "available": 19,
+          "precision": 2,
+          "loss": 0,
+          "period": "37",
+          "start": "538"
+        },
+        {
+          "p": "73",
+          "available": 16,
+          "precision": 2,
+          "loss": 0,
+          "period": "73",
+          "start": "505"
+        }
+      ],
+      "directSamples": 15,
+      "gridSize": 13505
+    }
+  ]
+}

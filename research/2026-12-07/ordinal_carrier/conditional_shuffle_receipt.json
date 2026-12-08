@@ -1,0 +1,159 @@
+{
+  "length": 4,
+  "uniform_labels": 65536,
+  "word_tolerance": "1/4",
+  "label_counts": {
+    "0": 1411,
+    "e1": 767
+  },
+  "completed_bbp_machin_guard": 8,
+  "instrument": {
+    "address": 9,
+    "local_depths": [
+      2,
+      1,
+      1
+    ],
+    "lag": 16
+  },
+  "conditioning": "cell frequency times independent within-cell marginals",
+  "shells": {
+    "1009": {
+      "prime": 5273,
+      "order": 659,
+      "cells": 443,
+      "actual_carries": {
+        "0+0": 515,
+        "1+0": 494
+      },
+      "tests": {
+        "0": {
+          "authentic_cover_hits": 55,
+          "completed_hits": 35,
+          "true_hits_missed_if_carry_removed": 5,
+          "authentic_cover_hits_with_ratio_ge_four": 38,
+          "exact_shuffle_probability": "21521/423780",
+          "possible_ordered_pairs": 4419,
+          "averaged_carrier_tv": "66121405/66125824",
+          "chronological_rank_shift_hits": {
+            "0": 55,
+            "1/3": 47,
+            "1/2": 65
+          }
+        },
+        "e1": {
+          "authentic_cover_hits": 26,
+          "completed_hits": 12,
+          "true_hits_missed_if_carry_removed": 0,
+          "authentic_cover_hits_with_ratio_ge_four": 20,
+          "exact_shuffle_probability": "7087/423780",
+          "possible_ordered_pairs": 4419,
+          "averaged_carrier_tv": "66121405/66125824",
+          "chronological_rank_shift_hits": {
+            "0": 26,
+            "1/3": 10,
+            "1/2": 17
+          }
+        }
+      }
+    },
+    "4093": {
+      "prime": 20873,
+      "order": 2609,
+      "cells": 699,
+      "actual_carries": {
+        "0+0": 2030,
+        "1+0": 2063
+      },
+      "tests": {
+        "0": {
+          "authentic_cover_hits": 162,
+          "completed_hits": 85,
+          "true_hits_missed_if_carry_removed": 21,
+          "authentic_cover_hits_with_ratio_ge_four": 142,
+          "exact_shuffle_probability": "6346596257401/151379269251210",
+          "possible_ordered_pairs": 83271,
+          "averaged_carrier_tv": "268155577/268238848",
+          "chronological_rank_shift_hits": {
+            "0": 162,
+            "1/3": 167,
+            "1/2": 149
+          }
+        },
+        "e1": {
+          "authentic_cover_hits": 98,
+          "completed_hits": 63,
+          "true_hits_missed_if_carry_removed": 13,
+          "authentic_cover_hits_with_ratio_ge_four": 85,
+          "exact_shuffle_probability": "10372941958147/484413661603872",
+          "possible_ordered_pairs": 83271,
+          "averaged_carrier_tv": "268155577/268238848",
+          "chronological_rank_shift_hits": {
+            "0": 98,
+            "1/3": 83,
+            "1/2": 79
+          }
+        }
+      }
+    },
+    "8191": {
+      "prime": 41177,
+      "order": 5147,
+      "cells": 504,
+      "actual_carries": {
+        "0+0": 4139,
+        "1+0": 4052
+      },
+      "tests": {
+        "0": {
+          "authentic_cover_hits": 328,
+          "completed_hits": 164,
+          "true_hits_missed_if_carry_removed": 37,
+          "authentic_cover_hits_with_ratio_ge_four": 317,
+          "exact_shuffle_probability": "7217988623092526776505/171999463644367545330144",
+          "possible_ordered_pairs": 425371,
+          "averaged_carrier_tv": "536380005/536805376",
+          "chronological_rank_shift_hits": {
+            "0": 328,
+            "1/3": 328,
+            "1/2": 315
+          }
+        },
+        "e1": {
+          "authentic_cover_hits": 180,
+          "completed_hits": 117,
+          "true_hits_missed_if_carry_removed": 24,
+          "authentic_cover_hits_with_ratio_ge_four": 162,
+          "exact_shuffle_probability": "3925736545592766889/186146605675722451656",
+          "possible_ordered_pairs": 425371,
+          "averaged_carrier_tv": "536380005/536805376",
+          "chronological_rank_shift_hits": {
+            "0": 180,
+            "1/3": 197,
+            "1/2": 164
+          }
+        }
+      }
+    }
+  },
+  "controls": {
+    "grid": 65537,
+    "synthetic_signs": {
+      "-1": {
+        "cover": 65537,
+        "true": 65537
+      },
+      "1": {
+        "cover": 3437,
+        "true": 1412
+      }
+    },
+    "raw_plus_completion_carry_two": true,
+    "refinement": {
+      "records": 433,
+      "two_label_coarse_null": "20507/226026",
+      "two_label_refined_null": "27767123/306180795",
+      "bayes_ratio_identities": 433
+    }
+  }
+}

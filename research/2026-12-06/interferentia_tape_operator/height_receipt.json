@@ -1,0 +1,50 @@
+{
+  "lastClock": 96,
+  "witness": 96,
+  "divisibility": 864,
+  "centers": 96,
+  "rows": [
+    {
+      "n": 1,
+      "stateDenBits": 4,
+      "minFixedSeedDenBits": 8,
+      "sharedRadixPeriodFactorBits": 4
+    },
+    {
+      "n": 2,
+      "stateDenBits": 12,
+      "minFixedSeedDenBits": 16,
+      "sharedRadixPeriodFactorBits": 4
+    },
+    {
+      "n": 4,
+      "stateDenBits": 27,
+      "minFixedSeedDenBits": 35,
+      "sharedRadixPeriodFactorBits": 8
+    },
+    {
+      "n": 16,
+      "stateDenBits": 127,
+      "minFixedSeedDenBits": 135,
+      "sharedRadixPeriodFactorBits": 8
+    },
+    {
+      "n": 32,
+      "stateDenBits": 256,
+      "minFixedSeedDenBits": 264,
+      "sharedRadixPeriodFactorBits": 8
+    },
+    {
+      "n": 64,
+      "stateDenBits": 542,
+      "minFixedSeedDenBits": 558,
+      "sharedRadixPeriodFactorBits": 16
+    },
+    {
+      "n": 96,
+      "stateDenBits": 822,
+      "minFixedSeedDenBits": 887,
+      "sharedRadixPeriodFactorBits": 65
+    }
+  ]
+}
