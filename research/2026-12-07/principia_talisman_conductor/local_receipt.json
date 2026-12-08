@@ -1,0 +1,148 @@
+{
+  "localGCD": 4096,
+  "actualOutside3": 4096,
+  "localAnchors": 4095,
+  "rounding": 8192,
+  "negativeRejected": 4095,
+  "positiveSpacing": 4095,
+  "forms": 8192,
+  "maxJointBits": 100,
+  "P0": {
+    "P": "47/15",
+    "Q": "65/21",
+    "g": "3",
+    "anchor": "2/15"
+  },
+  "examples": [
+    {
+      "n": 2,
+      "common": "3",
+      "actualCommon": "3",
+      "P": "106/819",
+      "Q": "118/165",
+      "jointBits": 16
+    },
+    {
+      "n": 3,
+      "common": "15",
+      "actualCommon": "15",
+      "P": "829/19635",
+      "Q": "7979/19665",
+      "jointBits": 25
+    },
+    {
+      "n": 7,
+      "common": "39",
+      "actualCommon": "39",
+      "P": "5273/911547",
+      "Q": "27091/182325",
+      "jointBits": 32
+    },
+    {
+      "n": 31,
+      "common": "183",
+      "actualCommon": "183",
+      "P": "112577/443014635",
+      "Q": "13703255/443015001",
+      "jointBits": 50
+    },
+    {
+      "n": 1024,
+      "common": "6141",
+      "actualCommon": "6141",
+      "P": "5029520/22474047526749",
+      "Q": "514737804272/561851188181007",
+      "jointBits": 84
+    },
+    {
+      "n": 4096,
+      "common": "24573",
+      "actualCommon": "24573",
+      "P": "2012901392/144044831276212245",
+      "Q": "32974813679600/144044831276261391",
+      "jointBits": 100
+    }
+  ],
+  "states": 1024,
+  "cofactor": 1024,
+  "reset": 562,
+  "transfer": 561,
+  "fresh": 562,
+  "mut": 562,
+  "reduced": 128,
+  "births": [
+    {
+      "n": 2,
+      "p": 5,
+      "type": "Q-fresh",
+      "cofactorMod": "2"
+    },
+    {
+      "n": 2,
+      "p": 7,
+      "type": "P-fresh",
+      "cofactorMod": "6"
+    },
+    {
+      "n": 3,
+      "p": 11,
+      "type": "P-fresh",
+      "cofactorMod": "6"
+    },
+    {
+      "n": 4,
+      "p": 13,
+      "type": "Q-fresh",
+      "cofactorMod": "10"
+    },
+    {
+      "n": 5,
+      "p": 17,
+      "type": "Q-fresh",
+      "cofactorMod": "6"
+    },
+    {
+      "n": 5,
+      "p": 19,
+      "type": "P-fresh",
+      "cofactorMod": "15"
+    },
+    {
+      "n": 6,
+      "p": 23,
+      "type": "P-fresh",
+      "cofactorMod": "9"
+    },
+    {
+      "n": 8,
+      "p": 29,
+      "type": "Q-fresh",
+      "cofactorMod": "28"
+    },
+    {
+      "n": 8,
+      "p": 31,
+      "type": "P-fresh",
+      "cofactorMod": "5"
+    },
+    {
+      "n": 10,
+      "p": 37,
+      "type": "Q-fresh",
+      "cofactorMod": "36"
+    },
+    {
+      "n": 11,
+      "p": 41,
+      "type": "Q-fresh",
+      "cofactorMod": "28"
+    },
+    {
+      "n": 11,
+      "p": 43,
+      "type": "P-fresh",
+      "cofactorMod": "27"
+    }
+  ],
+  "birthCount": 562
+}
