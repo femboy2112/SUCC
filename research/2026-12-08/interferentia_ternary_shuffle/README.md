@@ -8,3 +8,5 @@ Additive child of #758 (54341a59), with #757, #756 and the new #759 as read-only
 - PROTOCOL.md, probe.py, receipt.json, scalar_probe.py, scalar_receipt.json, VALIDATION.md.
 
 The source-selected scalar order comparison is OPEN. No proof of pi normality or RH. No canonical changes or merge. Run python probe.py and python scalar_probe.py for focused checks.
+
+[Free rotor and chronological derivative follow-up](../rotor_shuffle/README.md) gives a literal ζ(2) trace, determines the normal-point support of the shuffled limiting law, and derives finite real-space upper-bound targets on the original rational path.
