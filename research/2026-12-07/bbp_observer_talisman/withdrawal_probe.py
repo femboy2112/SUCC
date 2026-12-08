@@ -3,13 +3,17 @@
 Run directly with Python 3 from any directory. Standard output is the JSON receipt.
 """
 
+from collections import deque
 from fractions import Fraction
+from functools import partial
 import json
+from math import ceil
 from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 from observational_succ.duck_bbp import forcing, tail_budget
+from observational_succ.integer_bbp_carrier import IntegerState, step
 
 
 def floor(value):
@@ -168,5 +172,84 @@ def raw_experiment():
     }
 
 
+def current_address(earlier, later, bits):
+    # Exact integer sensor. Expose only the requested fixed-width address of
+    # the current raw port; both physical registers already exist at this tick.
+    numerator = later.numerator * earlier.conductor - earlier.numerator * later.conductor
+    denominator = 16 * earlier.conductor * later.conductor
+    return (numerator % denominator) * (1 << bits) // denominator
+
+
+def local_sensor(start, last, bits):
+    states = deque([IntegerState()], maxlen=3)
+    while states[-1].n < last + 2:
+        current, _ = step(states[-1])
+        states.append(current)
+        n = current.n - 2
+        if n >= start:
+            yield n, partial(current_address, states[0], current, bits)
+
+
+def interval_address(bracket, bits):
+    # A lifted [low, high) may straddle the circle seam. A single lifted
+    # address certifies a unique circular address even after a full turn.
+    low, high = bracket
+    scale = 1 << bits
+    first, last = floor(scale * low), ceil(scale * high) - 1
+    return first % scale if first == last else None
+
+
+def online_walk(start, last, read_bits):
+    coarse = 1 << read_bits
+    bracket, previous = None, 0
+    rows = []
+    for n, read_now in local_sensor(start, last, read_bits):
+        depth = 4 + previous % 4
+        address = None
+        if bracket is not None:
+            offset = (forcing(n + 2) - forcing(n)) / 16
+            bracket = tuple(16*bound + offset for bound in bracket)
+            address = interval_address(bracket, depth)
+        acquired = None
+        if address is None:
+            acquired = read_now()
+            bracket = (Fraction(acquired, coarse), Fraction(acquired + 1, coarse))
+            address = interval_address(bracket, depth)
+            assert address is not None
+        rows.append((n, depth, address, acquired))
+        previous = address
+    return rows
+
+
+def online_experiment():
+    # Fixed before execution. Current source clock is n+2. Require both
+    # self-prediction and repeated intervention, and exact replay of every row.
+    start, last, read_bits = 3, 66, 20
+    # Exact upper edges are excluded. Include a negative lift and a seam crossing.
+    assert interval_address((Fraction(15, 16), Fraction(1)), 4) == 15
+    assert interval_address((Fraction(-1, 16), Fraction(0)), 4) == 15
+    assert interval_address((Fraction(31, 32), Fraction(33, 32)), 4) is None
+    rows = online_walk(start, last, read_bits)
+    reference = observed_ports(last)  # offline verifier after all decisions
+    read_clocks = []
+    for n, depth, address, acquired in rows:
+        assert address == floor((1 << depth) * reference[n])
+        if acquired is not None:
+            assert acquired == floor((1 << read_bits) * reference[n])
+            read_clocks.append(n)
+    assert 1 < len(read_clocks) < len(rows) == last - start + 1
+    return {
+        "port_range_inclusive": [start, last], "physical_clock_offset": 2,
+        "local_bits_per_read": read_bits, "external_read_clocks": read_clocks,
+        "external_reads": len(read_clocks), "self_predictions": len(rows) - len(read_clocks),
+        "verified_answers": len(rows),
+        "transcript_columns": ["port_n", "query_bits", "answer", "local_20bit_read_or_null"],
+        "transcript": rows,
+    }
+
+
 if __name__ == "__main__":
-    print(json.dumps({"cut": cut_experiment(), "raw_port": raw_experiment()}, indent=2))
+    print(json.dumps({
+        "cut": cut_experiment(), "raw_port": raw_experiment(),
+        "online_walker": online_experiment(),
+    }, indent=2))
