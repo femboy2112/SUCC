@@ -1,0 +1,108 @@
+{
+  "reflection": {
+    "exact_terminal_clocks": 57,
+    "lag_reflection_checks": 53,
+    "ordinary_sign_mismatches": 57
+  },
+  "digit_and_signature_controls": {
+    "certified_source_digits": 96,
+    "past_branch_recoveries": 192,
+    "carry_seam_changes": [
+      0,
+      1
+    ],
+    "two_sided_word_rotations": 17,
+    "state_signature_below_equal_above": [
+      37,
+      2,
+      36
+    ]
+  },
+  "shells": [
+    {
+      "B": 48,
+      "precision_extra_bits": 43,
+      "H_bits": 124,
+      "controlled_ticks": 25,
+      "tube_pairs_unordered": 300,
+      "genuine_hits_on_these_pairs": 0,
+      "far_pairs_ordered": 1704,
+      "genuine_far_signed_floor_milli": -17,
+      "shadow_far_signed_floor_milli": 3697,
+      "gate_horizon": 27,
+      "gate_checks": 47,
+      "gate_actual_runs": 0,
+      "genuine_entering_numerator_passes_gate": false,
+      "phase_fraction_excludes_all_candidates": true,
+      "true_unnormalized_deficit_ge_B_over_four": true
+    },
+    {
+      "B": 96,
+      "precision_extra_bits": 43,
+      "H_bits": 268,
+      "controlled_ticks": 60,
+      "tube_pairs_unordered": 1770,
+      "genuine_hits_on_these_pairs": 0,
+      "far_pairs_ordered": 7784,
+      "genuine_far_signed_floor_milli": 34,
+      "shadow_far_signed_floor_milli": 5894,
+      "gate_horizon": 63,
+      "gate_checks": 47,
+      "gate_actual_runs": 0,
+      "genuine_entering_numerator_passes_gate": false,
+      "phase_fraction_excludes_all_candidates": false,
+      "true_unnormalized_deficit_ge_B_over_four": true
+    },
+    {
+      "B": 192,
+      "precision_extra_bits": 43,
+      "H_bits": 549,
+      "controlled_ticks": 130,
+      "tube_pairs_unordered": 8385,
+      "genuine_hits_on_these_pairs": 0,
+      "far_pairs_ordered": 33744,
+      "genuine_far_signed_floor_milli": -8,
+      "shadow_far_signed_floor_milli": 6639,
+      "gate_horizon": 132,
+      "gate_checks": 47,
+      "gate_actual_runs": 0,
+      "genuine_entering_numerator_passes_gate": false,
+      "phase_fraction_excludes_all_candidates": true,
+      "true_unnormalized_deficit_ge_B_over_four": true
+    },
+    {
+      "B": 384,
+      "precision_extra_bits": 43,
+      "H_bits": 1097,
+      "controlled_ticks": 266,
+      "tube_pairs_unordered": 35245,
+      "genuine_hits_on_these_pairs": 0,
+      "far_pairs_ordered": 137604,
+      "genuine_far_signed_floor_milli": -4,
+      "shadow_far_signed_floor_milli": 7001,
+      "gate_horizon": 268,
+      "gate_checks": 47,
+      "gate_actual_runs": 0,
+      "genuine_entering_numerator_passes_gate": false,
+      "phase_fraction_excludes_all_candidates": true,
+      "true_unnormalized_deficit_ge_B_over_four": true
+    }
+  ],
+  "gate_positive_control_found_by_scan": {
+    "B": 86,
+    "precision_extra_bits": 43,
+    "H_bits": 238,
+    "controlled_ticks": 53,
+    "tube_pairs_unordered": 1378,
+    "genuine_hits_on_these_pairs": 0,
+    "far_pairs_ordered": 6156,
+    "genuine_far_signed_floor_milli": 3,
+    "shadow_far_signed_floor_milli": 5537,
+    "gate_horizon": 55,
+    "gate_checks": 47,
+    "gate_actual_runs": 16,
+    "genuine_entering_numerator_passes_gate": false,
+    "phase_fraction_excludes_all_candidates": false,
+    "true_unnormalized_deficit_ge_B_over_four": true
+  }
+}

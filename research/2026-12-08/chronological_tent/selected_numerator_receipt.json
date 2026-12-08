@@ -1,0 +1,57 @@
+{
+  "actual_lag_carry_checks": 130,
+  "dropping_winding_detected": 513,
+  "exact_old_carry_tent_means": 34,
+  "fresh_and_unwrapped_identities": 520,
+  "largest_exhaustively_enumerated_old_grid": 3465,
+  "lifted_fiber_tube_counts": 36,
+  "order_7_tube_candidate_count_bit_lengths": {
+    "11": [
+      0,
+      2
+    ],
+    "29": [
+      13,
+      98
+    ],
+    "53": [
+      81,
+      242
+    ]
+  },
+  "rational_tail_brackets_and_beta_bounds": 520,
+  "reversing_center_detected": 520,
+  "selected_binary_CRT_checks": 520,
+  "selected_finite_exclusion": {
+    "137": {
+      "excluded_by_order_B_bit_length": 0,
+      "first_excluding_order_min_lower_median_max": [
+        95,
+        148,
+        247
+      ],
+      "pairs": 4624,
+      "tracked": 0
+    },
+    "41": {
+      "excluded_by_order_B_bit_length": 0,
+      "first_excluding_order_min_lower_median_max": [
+        20,
+        37,
+        65
+      ],
+      "pairs": 400,
+      "tracked": 0
+    },
+    "83": {
+      "excluded_by_order_B_bit_length": 0,
+      "first_excluding_order_min_lower_median_max": [
+        55,
+        87,
+        145
+      ],
+      "pairs": 1681,
+      "tracked": 0
+    }
+  }
+}
