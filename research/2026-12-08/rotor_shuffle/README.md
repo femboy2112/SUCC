@@ -10,7 +10,7 @@ The rotor kets |+1⟩ and |−1⟩ encode the same unsigned excitation in opposi
 
 For arithmetic projections, hard successor cutoffs, prime depletion and finite residue maps have different limit laws. The Fourier-dual prime sensor, with its conductor, reconstructs each actual BBP harmonic from a negative-order evaluation. Two-prime rectangles approximate the full inverse-rotor energy with a uniform error bound. [Euler projectors and selected reflection](PROJECTED_REFLECTION.md) · [Compatible finite residues and their measure obstruction](ARITHMETIC_PROJECTION.md)
 
-The original single radix-16 tent applied to the signed path difference also suffices. A hypothetical persistent bias forces positive-density, positively signed Fourier discrepancies even on multiples of 37·73·43 with a fixed binary valuation. This narrows the required source estimate to an explicitly selected part of the spectrum. [Sharp primitive detector](PRIMITIVE_SHUFFLE.md) · [Prime-constrained positive-density witnesses](ARITHMETIC_ECHO.md)
+The original single radix-16 tent applied to the signed path difference also suffices. A hypothetical persistent bias forces positive-density, positively signed Fourier discrepancies even on multiples of 37·73·43 with a fixed binary valuation. This narrows the required source estimate to an explicitly selected part of the spectrum. A growing triangular average reduces it again to a single exactly rational number on each dyadic shell, computed by evaluating the tent on individual clocks. [Sharp primitive detector](PRIMITIVE_SHUFFLE.md) · [Prime-constrained positive-density witnesses](ARITHMETIC_ECHO.md) · [Single rational dyadic criterion](FINITE_ARITHMETIC_ECHO.md)
 
 ## Three results closest to the normality question
 
