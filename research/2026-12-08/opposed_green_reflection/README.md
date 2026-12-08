@@ -32,3 +32,5 @@ For each Python file run it in this directory using Python 3.10+ and compare its
 | [moment_reciprocal_probe.py](moment_reciprocal_probe.py) | [Integer-moment reciprocal reconstruction](moment_reciprocal_receipt.json) |
 | [binary_exponent.py](binary_exponent.py) | [Minimal periods and signed lag comparison](binary_exponent_receipt.json) |
 | [reflected_zeros.py](reflected_zeros.py) | [Integer grade signs and displaced zeros](reflected_zeros_receipt.json) |
+
+[The two-place follow-up](../basel_two_three/README.md) computes the exact ternary depth of the original chronological states and tests which real innovations remain uniform after an observer reads their ternary unit digits.

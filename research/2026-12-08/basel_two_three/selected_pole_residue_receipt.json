@@ -1,0 +1,44 @@
+{
+  "actual_shells": [
+    {
+      "B": 8,
+      "ternary_last_exponent": 1,
+      "distinct_atoms": 64,
+      "pair_witness_checks": 2016,
+      "minimum_checked_floor_log2_den": 52,
+      "signed_tripling_pole_residue": "1/16"
+    },
+    {
+      "B": 16,
+      "ternary_last_exponent": 2,
+      "distinct_atoms": 192,
+      "pair_witness_checks": 18336,
+      "minimum_checked_floor_log2_den": 116,
+      "signed_tripling_pole_residue": "1/32"
+    },
+    {
+      "B": 32,
+      "ternary_last_exponent": 4,
+      "distinct_atoms": 640,
+      "pair_witness_checks": 460,
+      "minimum_checked_floor_log2_den": 256,
+      "signed_tripling_pole_residue": "1/64"
+    },
+    {
+      "B": 64,
+      "ternary_last_exponent": 8,
+      "distinct_atoms": 2304,
+      "pair_witness_checks": 460,
+      "minimum_checked_floor_log2_den": 526,
+      "signed_tripling_pole_residue": "1/128"
+    },
+    {
+      "B": 85,
+      "ternary_last_exponent": 10,
+      "distinct_atoms": 3740,
+      "pair_witness_checks": 460,
+      "minimum_checked_floor_log2_den": 732,
+      "signed_tripling_pole_residue": "1/170"
+    }
+  ]
+}

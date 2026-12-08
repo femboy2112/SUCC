@@ -1,0 +1,53 @@
+{
+  "clocks": 2460,
+  "exact_chart_checks": 20912,
+  "checked_shell_precision_pairs": 44,
+  "first_mutation_n_h": [
+    1,
+    2
+  ],
+  "selected_complete_shells": [
+    {
+      "A": 6,
+      "h": 2,
+      "clocks": 182,
+      "TV": "1/273",
+      "upper_bound": "19/364"
+    },
+    {
+      "A": 6,
+      "h": 3,
+      "clocks": 182,
+      "TV": "37/1638",
+      "upper_bound": "163/364"
+    },
+    {
+      "A": 7,
+      "h": 2,
+      "clocks": 547,
+      "TV": "5/3282",
+      "upper_bound": "19/1094"
+    },
+    {
+      "A": 7,
+      "h": 3,
+      "clocks": 547,
+      "TV": "14/1641",
+      "upper_bound": "163/1094"
+    },
+    {
+      "A": 8,
+      "h": 2,
+      "clocks": 1640,
+      "TV": "1/2460",
+      "upper_bound": "19/3280"
+    },
+    {
+      "A": 8,
+      "h": 3,
+      "clocks": 1640,
+      "TV": "37/14760",
+      "upper_bound": "163/3280"
+    }
+  ]
+}
