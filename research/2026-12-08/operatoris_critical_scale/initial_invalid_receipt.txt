@@ -1,0 +1,17 @@
+Initial diagnostic invalid: the critical difference comprehension used range(r) instead of range(r+1), dropping the highest term. Exact source/Green checks passed; the invalid floating profile columns below were rejected, then corrected and rerun. No inference from them.
+exact moment checks=9; exact delayed Green checks=24
+FLOAT diagnostics: B, max |I-F|*B, critical first/second/third difference max error
+256 0.116288 2739.03 2975.02 3459.86
+1024 0.143045 7730.15 8138.86 9202.31
+4096 0.161781 21840.5 22544 24827.5
+16384 0.175215 61751 62949.6 67777.6
+65536 0.184946 174635 176662 186759
+FLOAT delayed-character average at h=1: B, short lock, whole-shell lock, constant X
+256 0.500987 0.00766458 0.00723087
+1024 0.501689 0.00185201 0.000231283
+4096 0.502041 0.000461482 0.00019055
+FLOAT critical heat moment surplus, r=1, c=0 (limit 0.5): P, surplus
+100 0.988073 omitted_integer_tail<= 1.08e-49
+1000 0.77261 omitted_integer_tail<= 7.53e-81
+10000 0.689063 omitted_integer_tail<= 5.34e-114
+100000 0.660662 omitted_integer_tail<= 3.1e-148

@@ -1,0 +1,16 @@
+exact moment checks=9; exact delayed Green checks=24
+FLOAT diagnostics: B, max |I-F|*B, critical first/second/third difference max error
+256 0.116288 0.0336881 0.635621 2.94442
+1024 0.143045 0.0138846 0.399992 2.37541
+4096 0.161781 0.00443827 0.247912 1.86347
+16384 0.175215 0.00150251 0.15135 1.42565
+65536 0.184946 0.000567737 0.0909533 1.07029
+FLOAT delayed-character average at h=1: B, short lock, whole-shell lock, constant X
+256 0.500987 0.00766458 0.00723087
+1024 0.501689 0.00185201 0.000231283
+4096 0.502041 0.000461482 0.00019055
+FLOAT critical heat moment surplus, r=1, c=0 (limit 0.5): P, surplus
+100 0.988073 omitted_integer_tail<= 1.08e-49
+1000 0.77261 omitted_integer_tail<= 7.53e-81
+10000 0.689063 omitted_integer_tail<= 5.34e-114
+100000 0.660662 omitted_integer_tail<= 3.1e-148
