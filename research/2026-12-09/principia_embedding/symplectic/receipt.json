@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "source_sha256": "a58d3be1db3dca91693a85713e2167fca3641a5f241dff2f94a60469afe286aa",
+  "symbolic_check_count": 16,
+  "symbolic_checks": [
+    "linear canonical one form",
+    "linear full symplectic form",
+    "linear phase volume",
+    "nonlinear domain determinant",
+    "singular nonlinear configuration rejected",
+    "nonlinear_feedback canonical one form",
+    "nonlinear_feedback full symplectic form",
+    "nonlinear_feedback phase volume",
+    "explicit three sector reaction",
+    "deleted source kick defect coefficient",
+    "deleted source kick detected",
+    "deleted remaining carrier kick detected",
+    "zero coupling null",
+    "prescribed configuration field",
+    "reciprocal Hamilton equation",
+    "unbounded fiber direction"
+  ],
+  "counts": {
+    "source_equalities": 40,
+    "pointer_histories": 972,
+    "adjoint_identities": 972,
+    "neutral_carry_identities": 36,
+    "seed_holdouts": 648,
+    "rank_fixtures": 3
+  },
+  "rank_fixtures": [
+    {
+      "source_dim": 1,
+      "rest_dim": 2,
+      "rank": 1
+    },
+    {
+      "source_dim": 2,
+      "rest_dim": 2,
+      "rank": 2
+    },
+    {
+      "source_dim": 2,
+      "rest_dim": 3,
+      "rank": 2
+    }
+  ],
+  "symbolic_lifts": {
+    "linear": {
+      "configuration_jacobian": "Matrix([[b, 0, 0], [lambda, 1, mu], [0, 0, c]])",
+      "momentum_update": [
+        "-(lambda*po - pt)/b",
+        "po",
+        "-(mu*po - pr)/c"
+      ],
+      "domain": "b != 0 and c != 0"
+    },
+    "nonlinear_feedback": {
+      "configuration_jacobian": "Matrix([[b, 0, 0], [2*lambda*t, 1, mu], [0, nu, c]])",
+      "momentum_update": [
+        "-(2*c*lambda*po*t - c*pt - 2*lambda*nu*pr*t + mu*nu*pt)/(b*(c - mu*nu))",
+        "(c*po - nu*pr)/(c - mu*nu)",
+        "-(mu*po - pr)/(c - mu*nu)"
+      ],
+      "domain": "b != 0 and c-mu*nu != 0"
+    }
+  },
+  "neutral_nonzero_source_controls": [
+    {
+      "base": 2,
+      "source_start": 1,
+      "boundary_flux": 0,
+      "nonzero_record": "-12301/273"
+    },
+    {
+      "base": 2,
+      "source_start": 7,
+      "boundary_flux": 0,
+      "nonzero_record": "-239907613/10916990721"
+    },
+    {
+      "base": 2,
+      "source_start": 19,
+      "boundary_flux": 0,
+      "nonzero_record": "-6890333081/6573493938765"
+    },
+    {
+      "base": 3,
+      "source_start": 1,
+      "boundary_flux": 0,
+      "nonzero_record": "-12301/273"
+    },
+    {
+      "base": 3,
+      "source_start": 7,
+      "boundary_flux": 0,
+      "nonzero_record": "-239907613/10916990721"
+    },
+    {
+      "base": 3,
+      "source_start": 19,
+      "boundary_flux": 0,
+      "nonzero_record": "-6890333081/6573493938765"
+    },
+    {
+      "base": 16,
+      "source_start": 1,
+      "boundary_flux": 0,
+      "nonzero_record": "-12301/273"
+    },
+    {
+      "base": 16,
+      "source_start": 7,
+      "boundary_flux": 0,
+      "nonzero_record": "-239907613/10916990721"
+    },
+    {
+      "base": 16,
+      "source_start": 19,
+      "boundary_flux": 0,
+      "nonzero_record": "-6890333081/6573493938765"
+    }
+  ],
+  "boundary": "Exact finite canonical model; no physical positive energy, GR, or selected cancellation theorem."
+}

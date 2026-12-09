@@ -1,0 +1,79 @@
+[
+  {
+    "module": "gravity",
+    "status": "PASS",
+    "exit_code": 0,
+    "source_sha256": "2b57108e15391dc0fd2f2f5b4090315674fe223d71b9671899bca9aebde90be1",
+    "receipt_matches_current_script": true,
+    "receipt_recomputed_in_place": true,
+    "stdout_matches_saved_receipt": false,
+    "counts": null,
+    "exact_check_count": 83
+  },
+  {
+    "module": "observation",
+    "status": "PASS",
+    "exit_code": 0,
+    "source_sha256": "4109e96ce95dcb326ab7ede92355ad6ff6327cf58f039bb777ac97d2ab498c47",
+    "receipt_matches_current_script": true,
+    "receipt_recomputed_in_place": false,
+    "stdout_matches_saved_receipt": true,
+    "counts": {
+      "adaptive_affine_fibers": 2034,
+      "adaptive_raw_trajectories": 1420,
+      "adaptive_step_balances": 2002,
+      "complete_factorial_tables": 5,
+      "complete_reversible_capacity_maps": 11400,
+      "complete_source_reaction_maps": 20160,
+      "exhaustive_local_balances": 4694,
+      "fixed_observer_source_reaction_swap_controls": 3,
+      "forgotten_transcript_mutations_rejected": 1,
+      "gauge_transport_fibers": 2034,
+      "hidden_initial_mutations_rejected": 4,
+      "minimal_reaction_completions": 4096,
+      "missing_coupling_mutations_rejected": 4,
+      "omitted_reaction_return_mutations_rejected": 7,
+      "one_port_time_vs_record_controls": 6,
+      "original_source_lane_equalities": 4,
+      "reset_and_accounted_swap_controls": 2,
+      "same_forcing_wrong_seed_outputs_rejected": 10201,
+      "source_selected_affine_runs": 10201,
+      "target_memory_counts": 8136,
+      "undersized_reaction_completion_mutations_rejected": 1683
+    },
+    "exact_check_count": null
+  },
+  {
+    "module": "arithmetic",
+    "status": "PASS",
+    "exit_code": 0,
+    "source_sha256": "10c8015a4112f3fd991e6bc90976abe25cf7042e373c0cf85f0b94338f3d621f",
+    "receipt_matches_current_script": true,
+    "receipt_recomputed_in_place": false,
+    "stdout_matches_saved_receipt": true,
+    "counts": {
+      "exact_projection_current_cases": 3,
+      "observer_classifications": 24,
+      "source_charts": 4
+    },
+    "exact_check_count": null
+  },
+  {
+    "module": "symplectic",
+    "status": "PASS",
+    "exit_code": 0,
+    "source_sha256": "a58d3be1db3dca91693a85713e2167fca3641a5f241dff2f94a60469afe286aa",
+    "receipt_matches_current_script": true,
+    "receipt_recomputed_in_place": false,
+    "stdout_matches_saved_receipt": true,
+    "counts": {
+      "source_equalities": 40,
+      "pointer_histories": 972,
+      "adjoint_identities": 972,
+      "neutral_carry_identities": 36,
+      "seed_holdouts": 648,
+      "rank_fixtures": 3
+    },
+    "exact_check_count": 16
+  }
+]
