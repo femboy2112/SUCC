@@ -1,0 +1,3 @@
+# PRINCIPIA CONNEXUS
+
+Additive child of [TRANSITUS NULLI #798](https://github.com/femboy2112/SUCC/pull/798), read-only #799/#796/#793/#797. [THEOREMS.md](THEOREMS.md) develops six scoped results: literal two-route signed loop; same-forcing rigidity; all-order tail and finite harmonic lifting; native coherence bridge with pair concurrence; exact thermofield twist negativity/normality equivalence under a declared oscillator preparation. [VALIDATION.md](VALIDATION.md) documents replay (`node connexus_probe.js`), exact checks and numerical diagnostics. No actual virtual-field dynamics or physical ER=EPR, no source cancellation proof. No changes to main or original source.
