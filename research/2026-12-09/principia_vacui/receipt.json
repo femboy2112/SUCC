@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "method": "exact BigInt rational arithmetic; original/grouped BBP source, Bernoulli kernels, rational root inequalities; policy instantaneous algebra (not a numerical geodesic solver)",
+  "counts": {
+    "source": 264,
+    "clockCells": 476,
+    "rawPairs": 21760,
+    "compactWeights": 20,
+    "compactFloorEquality": 20,
+    "weightedEnergy": 20,
+    "greenDualBounds": 80,
+    "steeringBounds": 240,
+    "tailBounds": 240,
+    "policyChecks": 156
+  },
+  "reports": [
+    {
+      "B": 16,
+      "root6JTruncated6": 0.042394,
+      "compact": [
+        {
+          "gamma": "1/8",
+          "energyTruncated6": 0.049846,
+          "floorTruncated6": 0.006652
+        },
+        {
+          "gamma": "1/4",
+          "energyTruncated6": 0.065758,
+          "floorTruncated6": 0.015625
+        },
+        {
+          "gamma": "1/3",
+          "energyTruncated6": 0.08471,
+          "floorTruncated6": 0.029224
+        },
+        {
+          "gamma": "1/2",
+          "energyTruncated6": 0.156903,
+          "floorTruncated6": 0.091796
+        },
+        {
+          "gamma": "3/4",
+          "energyTruncated6": 0.41691,
+          "floorTruncated6": 0.355468
+        }
+      ]
+    },
+    {
+      "B": 32,
+      "root6JTruncated6": 0.020321,
+      "compact": [
+        {
+          "gamma": "1/8",
+          "energyTruncated6": 0.023654,
+          "floorTruncated6": 0.001686
+        },
+        {
+          "gamma": "1/4",
+          "energyTruncated6": 0.032978,
+          "floorTruncated6": 0.004638
+        },
+        {
+          "gamma": "1/3",
+          "energyTruncated6": 0.04522,
+          "floorTruncated6": 0.010392
+        },
+        {
+          "gamma": "1/2",
+          "energyTruncated6": 0.097907,
+          "floorTruncated6": 0.046386
+        },
+        {
+          "gamma": "3/4",
+          "energyTruncated6": 0.333312,
+          "floorTruncated6": 0.266845
+        }
+      ]
+    },
+    {
+      "B": 64,
+      "root6JTruncated6": 0.008104,
+      "compact": [
+        {
+          "gamma": "1/8",
+          "energyTruncated6": 0.010733,
+          "floorTruncated6": 0.000424
+        },
+        {
+          "gamma": "1/4",
+          "energyTruncated6": 0.015121,
+          "floorTruncated6": 0.001342
+        },
+        {
+          "gamma": "1/3",
+          "energyTruncated6": 0.020725,
+          "floorTruncated6": 0.003626
+        },
+        {
+          "gamma": "1/2",
+          "energyTruncated6": 0.05026,
+          "floorTruncated6": 0.023315
+        },
+        {
+          "gamma": "3/4",
+          "energyTruncated6": 0.242868,
+          "floorTruncated6": 0.200195
+        }
+      ]
+    },
+    {
+      "B": 128,
+      "root6JTruncated6": 0.003571,
+      "compact": [
+        {
+          "gamma": "1/8",
+          "energyTruncated6": 0.004203,
+          "floorTruncated6": 0.000106
+        },
+        {
+          "gamma": "1/4",
+          "energyTruncated6": 0.006071,
+          "floorTruncated6": 0.000381
+        },
+        {
+          "gamma": "1/3",
+          "energyTruncated6": 0.009096,
+          "floorTruncated6": 0.001249
+        },
+        {
+          "gamma": "1/2",
+          "energyTruncated6": 0.0282,
+          "floorTruncated6": 0.011688
+        },
+        {
+          "gamma": "3/4",
+          "energyTruncated6": 0.188606,
+          "floorTruncated6": 0.150161
+        }
+      ]
+    }
+  ],
+  "scope": "finite checks only, beta_N surrogate explicitly distinct from infinite beta; no physical matter, independent referee, actual all-shell cancellation or normality proof"
+}
