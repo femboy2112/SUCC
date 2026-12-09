@@ -1,0 +1,31 @@
+{
+  "action_status": "inverse-designed local 2D dilaton completion",
+  "counts": {
+    "conserved_charge_derivative": 1,
+    "conserved_charge_value": 1,
+    "constant_mutation_metric_rejected": 2,
+    "constant_mutation_scalar_is_blind": 1,
+    "first_law_differential": 1,
+    "flat_linear_control": 1,
+    "generic_box": 1,
+    "generic_dilaton_equation": 1,
+    "generic_metric_equations": 4,
+    "generic_scalar": 1,
+    "native_horizon_discriminant": 1,
+    "native_surface_gravity_squared": 1,
+    "oily_box": 1,
+    "oily_dilaton_equation": 1,
+    "oily_direct_curvature": 1,
+    "oily_einstein_zero": 4,
+    "oily_metric_equations": 4,
+    "radial_primitive": 1,
+    "sign_mutation_metric_rejected": 2,
+    "two_dimensional_einstein_zero": 4
+  },
+  "metric_domain": "y > sqrt(r(r-1)), r >= 2; static chart excludes f=0",
+  "physical_identification": false,
+  "pi_normality_proved": false,
+  "status": "EXACT_SYMBOLIC_CHECKS_PASSED",
+  "sympy_version": "1.14.0",
+  "total_checks": 34
+}
