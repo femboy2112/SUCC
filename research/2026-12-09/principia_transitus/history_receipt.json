@@ -1,0 +1,403 @@
+{
+  "counts": {
+    "formulaChecks": 8193,
+    "isometryChecks": 7140,
+    "rootChecks": 12,
+    "finiteRootEnumeration": 21552,
+    "sourceSteps": 8193,
+    "cosetMembershipChecks": 38080,
+    "lateCollisionChecks": 0,
+    "entropySandwichChecks": 28,
+    "aliasChecks": 4,
+    "aliasAdmissionChecks": 10884
+  },
+  "rows": [
+    {
+      "B": 64,
+      "k": 2,
+      "roots": [
+        "144",
+        "0"
+      ],
+      "tests": [
+        {
+          "j": 0,
+          "early": 0,
+          "bad": 0,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 64,
+          "nonSingleton": 0,
+          "accessBits": 1.8888604236575236e-16,
+          "earlyContributionBits": 0,
+          "upperErrorBits": 0
+        },
+        {
+          "j": 32,
+          "early": 0,
+          "bad": 0,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 64,
+          "nonSingleton": 0,
+          "accessBits": 1.8888604236575236e-16,
+          "earlyContributionBits": 0,
+          "upperErrorBits": 0
+        },
+        {
+          "j": 64,
+          "early": 0,
+          "bad": 1,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 64,
+          "nonSingleton": 0,
+          "accessBits": 1.8888604236575236e-16,
+          "earlyContributionBits": 0,
+          "upperErrorBits": 0.14736507530476972
+        },
+        {
+          "j": 80,
+          "early": 16,
+          "bad": 1,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 49,
+          "nonSingleton": 16,
+          "accessBits": 0.23271860291029775,
+          "earlyContributionBits": 0.23271860291029758,
+          "upperErrorBits": 0.14736507530476972
+        },
+        {
+          "j": 96,
+          "early": 32,
+          "bad": 1,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 33,
+          "nonSingleton": 32,
+          "accessBits": 0.48389966068991463,
+          "earlyContributionBits": 0.4838996606899144,
+          "upperErrorBits": 0.14736507530476972
+        },
+        {
+          "j": 126,
+          "early": 62,
+          "bad": 1,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 3,
+          "nonSingleton": 62,
+          "accessBits": 0.9638248191976031,
+          "earlyContributionBits": 0.9638248191976031,
+          "upperErrorBits": 0.14736507530476972
+        },
+        {
+          "j": 128,
+          "early": 64,
+          "bad": 0,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 1,
+          "nonSingleton": 64,
+          "accessBits": 0.9938614973869914,
+          "earlyContributionBits": 0.9938614973869914,
+          "upperErrorBits": 0
+        }
+      ],
+      "aliasFound": true,
+      "aliasTau": 64
+    },
+    {
+      "B": 256,
+      "k": 2,
+      "roots": [
+        "144",
+        "0"
+      ],
+      "tests": [
+        {
+          "j": 0,
+          "early": 0,
+          "bad": 2,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 256,
+          "nonSingleton": 0,
+          "accessBits": 0,
+          "earlyContributionBits": 0,
+          "upperErrorBits": 0.08153941234324169
+        },
+        {
+          "j": 128,
+          "early": 0,
+          "bad": 2,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 256,
+          "nonSingleton": 0,
+          "accessBits": 0,
+          "earlyContributionBits": 0,
+          "upperErrorBits": 0.08153941234324169
+        },
+        {
+          "j": 256,
+          "early": 0,
+          "bad": 3,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 256,
+          "nonSingleton": 0,
+          "accessBits": 0,
+          "earlyContributionBits": 0,
+          "upperErrorBits": 0.11542085195381277
+        },
+        {
+          "j": 320,
+          "early": 64,
+          "bad": 3,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 193,
+          "nonSingleton": 64,
+          "accessBits": 0.2498344014573871,
+          "earlyContributionBits": 0.2498344014573871,
+          "upperErrorBits": 0.11542085195381277
+        },
+        {
+          "j": 384,
+          "early": 128,
+          "bad": 3,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 129,
+          "nonSingleton": 128,
+          "accessBits": 0.495624280406638,
+          "earlyContributionBits": 0.495624280406638,
+          "upperErrorBits": 0.11542085195381277
+        },
+        {
+          "j": 510,
+          "early": 254,
+          "bad": 2,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 3,
+          "nonSingleton": 254,
+          "accessBits": 0.9916328096400805,
+          "earlyContributionBits": 0.9916328096400805,
+          "upperErrorBits": 0.08153941234324169
+        },
+        {
+          "j": 512,
+          "early": 256,
+          "bad": 0,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 1,
+          "nonSingleton": 256,
+          "accessBits": 0.9992700537166578,
+          "earlyContributionBits": 0.9992700537166578,
+          "upperErrorBits": 0
+        }
+      ],
+      "aliasFound": true,
+      "aliasTau": 255
+    },
+    {
+      "B": 1024,
+      "k": 3,
+      "roots": [
+        "1680",
+        "1536",
+        "0"
+      ],
+      "tests": [
+        {
+          "j": 0,
+          "early": 0,
+          "bad": 2,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 1024,
+          "nonSingleton": 0,
+          "accessBits": 1.7708066471789284e-17,
+          "earlyContributionBits": 0,
+          "upperErrorBits": 0.024299385236084953
+        },
+        {
+          "j": 512,
+          "early": 0,
+          "bad": 2,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 1024,
+          "nonSingleton": 0,
+          "accessBits": 1.7708066471789284e-17,
+          "earlyContributionBits": 0,
+          "upperErrorBits": 0.024299385236084953
+        },
+        {
+          "j": 1024,
+          "early": 0,
+          "bad": 4,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 1024,
+          "nonSingleton": 0,
+          "accessBits": 1.7708066471789284e-17,
+          "earlyContributionBits": 0,
+          "upperErrorBits": 0.04468700625387198
+        },
+        {
+          "j": 1280,
+          "early": 256,
+          "bad": 4,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 769,
+          "nonSingleton": 256,
+          "accessBits": 0.24933300873826864,
+          "earlyContributionBits": 0.24933300873826864,
+          "upperErrorBits": 0.04468700625387198
+        },
+        {
+          "j": 1536,
+          "early": 512,
+          "bad": 3,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 513,
+          "nonSingleton": 512,
+          "accessBits": 0.49956529801977767,
+          "earlyContributionBits": 0.49956529801977767,
+          "upperErrorBits": 0.034733253370704306
+        },
+        {
+          "j": 2045,
+          "early": 1021,
+          "bad": 2,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 4,
+          "nonSingleton": 1021,
+          "accessBits": 0.9969306685828321,
+          "earlyContributionBits": 0.9969306685828321,
+          "upperErrorBits": 0.024299385236084953
+        },
+        {
+          "j": 2048,
+          "early": 1024,
+          "bad": 0,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 1,
+          "nonSingleton": 1024,
+          "accessBits": 0.9998560374613684,
+          "earlyContributionBits": 0.9998560374613684,
+          "upperErrorBits": 0
+        }
+      ],
+      "aliasFound": true,
+      "aliasTau": 1023
+    },
+    {
+      "B": 4096,
+      "k": 3,
+      "roots": [
+        "1680",
+        "1536",
+        "0"
+      ],
+      "tests": [
+        {
+          "j": 0,
+          "early": 0,
+          "bad": 3,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 4096,
+          "nonSingleton": 0,
+          "accessBits": 2.213508308973661e-17,
+          "earlyContributionBits": 0,
+          "upperErrorBits": 0.010149319394846272
+        },
+        {
+          "j": 2048,
+          "early": 0,
+          "bad": 3,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 4096,
+          "nonSingleton": 0,
+          "accessBits": 2.213508308973661e-17,
+          "earlyContributionBits": 0,
+          "upperErrorBits": 0.010149319394846272
+        },
+        {
+          "j": 4096,
+          "early": 0,
+          "bad": 5,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 4096,
+          "nonSingleton": 0,
+          "accessBits": 2.213508308973661e-17,
+          "earlyContributionBits": 0,
+          "upperErrorBits": 0.016015485884171322
+        },
+        {
+          "j": 5120,
+          "early": 1024,
+          "bad": 5,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 3073,
+          "nonSingleton": 1024,
+          "accessBits": 0.24976180871963904,
+          "earlyContributionBits": 0.24976180871963904,
+          "upperErrorBits": 0.016015485884171322
+        },
+        {
+          "j": 6144,
+          "early": 2048,
+          "bad": 3,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 2049,
+          "nonSingleton": 2048,
+          "accessBits": 0.4997325894787926,
+          "earlyContributionBits": 0.4997325894787926,
+          "upperErrorBits": 0.010149319394846272
+        },
+        {
+          "j": 8189,
+          "early": 4093,
+          "bad": 3,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 4,
+          "nonSingleton": 4093,
+          "accessBits": 0.9990635397381104,
+          "earlyContributionBits": 0.9990635397381104,
+          "upperErrorBits": 0.010149319394846272
+        },
+        {
+          "j": 8192,
+          "early": 4096,
+          "bad": 0,
+          "lateCollisions": 0,
+          "earlyExtras": 0,
+          "cosets": 1,
+          "nonSingleton": 4096,
+          "accessBits": 0.99979470085352,
+          "earlyContributionBits": 0.99979470085352,
+          "upperErrorBits": 0
+        }
+      ],
+      "aliasFound": true,
+      "aliasTau": 4096
+    }
+  ],
+  "notes": "Exact BigInt arithmetic for source, roots, coset partition, and collision/admission counts; entropy evaluations are floating diagnostics of declared coherent history states. No physical preparation or selected normality proof."
+}
