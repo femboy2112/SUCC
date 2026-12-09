@@ -1,0 +1,205 @@
+{
+  "split": 792,
+  "tel": 186,
+  "br": 24,
+  "proj": 36,
+  "transport": 12,
+  "step": 133,
+  "counts": 896,
+  "charge": 24,
+  "rows": [
+    {
+      "B": 16,
+      "case": "literal",
+      "L": 0,
+      "bandEnergy": 0.006199181264,
+      "primitive": 0.00618262373,
+      "coarseTV": 0.68359375
+    },
+    {
+      "B": 16,
+      "case": "literal",
+      "L": 1,
+      "bandEnergy": 0.006199181264,
+      "primitive": 0.00618262373,
+      "coarseTV": 0.921875
+    },
+    {
+      "B": 16,
+      "case": "literal",
+      "L": 2,
+      "bandEnergy": 0.006199181264,
+      "primitive": 0.00618262373,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 16,
+      "case": "literal",
+      "L": 3,
+      "bandEnergy": 0.006199181264,
+      "primitive": 0.00618262373,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 16,
+      "case": "lock",
+      "L": 0,
+      "bandEnergy": 0.134174883461,
+      "primitive": 0.133739205455,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 16,
+      "case": "lock",
+      "L": 1,
+      "bandEnergy": 0.134174883461,
+      "primitive": 0.133739205455,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 16,
+      "case": "lock",
+      "L": 2,
+      "bandEnergy": 0.134174883461,
+      "primitive": 0.133739205455,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 16,
+      "case": "lock",
+      "L": 3,
+      "bandEnergy": 0.134174883461,
+      "primitive": 0.133739205455,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 32,
+      "case": "literal",
+      "L": 0,
+      "bandEnergy": 0.004909510901,
+      "primitive": 0.00489302489,
+      "coarseTV": 0.541015625
+    },
+    {
+      "B": 32,
+      "case": "literal",
+      "L": 1,
+      "bandEnergy": 0.004909510901,
+      "primitive": 0.00489302489,
+      "coarseTV": 0.8828125
+    },
+    {
+      "B": 32,
+      "case": "literal",
+      "L": 2,
+      "bandEnergy": 0.004909510901,
+      "primitive": 0.00489302489,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 32,
+      "case": "literal",
+      "L": 3,
+      "bandEnergy": 0.004909510901,
+      "primitive": 0.00489302489,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 32,
+      "case": "lock",
+      "L": 0,
+      "bandEnergy": 0.134621604841,
+      "primitive": 0.13410477872,
+      "coarseTV": 0.916015625
+    },
+    {
+      "B": 32,
+      "case": "lock",
+      "L": 1,
+      "bandEnergy": 0.134621604841,
+      "primitive": 0.13410477872,
+      "coarseTV": 0.916015625
+    },
+    {
+      "B": 32,
+      "case": "lock",
+      "L": 2,
+      "bandEnergy": 0.134621604841,
+      "primitive": 0.13410477872,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 32,
+      "case": "lock",
+      "L": 3,
+      "bandEnergy": 0.134621604841,
+      "primitive": 0.13410477872,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 64,
+      "case": "literal",
+      "L": 0,
+      "bandEnergy": 0.001581299929,
+      "primitive": 0.001574178909,
+      "coarseTV": 0.375
+    },
+    {
+      "B": 64,
+      "case": "literal",
+      "L": 1,
+      "bandEnergy": 0.001581299929,
+      "primitive": 0.001574178909,
+      "coarseTV": 0.8515625
+    },
+    {
+      "B": 64,
+      "case": "literal",
+      "L": 2,
+      "bandEnergy": 0.001581299929,
+      "primitive": 0.001574178909,
+      "coarseTV": 0.931640625
+    },
+    {
+      "B": 64,
+      "case": "literal",
+      "L": 3,
+      "bandEnergy": 0.001581299929,
+      "primitive": 0.001574178909,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 64,
+      "case": "lock",
+      "L": 0,
+      "bandEnergy": 0.136962670702,
+      "primitive": 0.136452050641,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 64,
+      "case": "lock",
+      "L": 1,
+      "bandEnergy": 0.136962670702,
+      "primitive": 0.136452050641,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 64,
+      "case": "lock",
+      "L": 2,
+      "bandEnergy": 0.136962670702,
+      "primitive": 0.136452050641,
+      "coarseTV": 0.9375
+    },
+    {
+      "B": 64,
+      "case": "lock",
+      "L": 3,
+      "bandEnergy": 0.136962670702,
+      "primitive": 0.136452050641,
+      "coarseTV": 0.9375
+    }
+  ],
+  "scope": "Exact integer pair numerators with common denominators, finite divisor-weight kernel and exact coarsened counts. Decimal display only; no asymptotic or RH test."
+}
