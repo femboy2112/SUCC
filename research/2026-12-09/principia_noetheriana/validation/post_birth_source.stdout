@@ -1,0 +1,34 @@
+{
+  "parent": "64c01df4be0608e41989d6b3e8d4a0913256282a PO-02",
+  "exact_counts": {
+    "eight_pulse_blocks": 512,
+    "pulse_class_pairings": 2048,
+    "literal_source_block_equalities": 128,
+    "strict_block_and_neutral_signs": 384,
+    "literal_full_rational_state_charges": 1238,
+    "literal_row_current_charges": 619,
+    "complete_block_native_charges": 149,
+    "depth_one_boundary_failures_detected": 26,
+    "polynomial_cross_multiplication_identities": 5,
+    "positive_tail_enclosure_checks": 128,
+    "negative_tail_enclosure_checks": 128,
+    "unit_sensitive_seed_witnesses": 2829,
+    "long_charge_seed_blind_controls": 2829,
+    "exact_word_crt_reconstructions": 800,
+    "exact_crt_capacity_thresholds": 5
+  },
+  "decisive_mutations": {
+    "premature_finite_neutrality": 1,
+    "negative_last_lane_sign": 32,
+    "real_lift_substituted_for_modular_angle": 2,
+    "discarded_short_unit_residue": 1958,
+    "reversed_seed_witness_sign": 1958,
+    "insufficient_bank_collision_controls": 2
+  },
+  "first_block": {
+    "plus": "47/16",
+    "minus": "-325/112",
+    "neutral_residual": "1/28"
+  },
+  "scope": "Real coefficient resummation, not fixed-prime long-time p-adic convergence or normality."
+}

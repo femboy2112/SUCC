@@ -1,5 +1,22 @@
 # Research claim ledger
 
+## Principia Noetheriana — selected carry interactions (2026-12-09 research draft)
+
+[Dossier](../research/2026-12-09/principia_noetheriana/README.md) ·
+[Scoped claims](../research/2026-12-09/principia_noetheriana/CLAIMS.md) ·
+[Proofs](../research/2026-12-09/principia_noetheriana/THEOREMS.md).
+An additive child of POTESTATIS #804 supplies a uniform digit-interaction
+tail, source-weighted charged projections, boundary-complete Noether-II and
+carry identities, exact post-birth source resummation, and a finite two-sided
+bound on the original thermal negativity. Complete odd-prime fractional
+histories leave an arbitrary finite binary word under shell-dependent dyadic
+seed controls; these controls eventually rejoin the original orbit.
+A native charge/prefix congruence and a unit-sensitive prime witness supply
+an explicit boundary discriminator and a scoped CRT word-recovery threshold.
+The selected signed estimate, actual small-gate representation, raw negativity
+decay, pi normality and RH remain OPEN. No physical QED/QCD identification or
+formal-kernel promotion is made. Existing claims retain their authority.
+
 ## Main XXVII, 2026-12-08
 
 Claim IDs below include their origin so that recurring labels in separate manuscripts remain distinguishable. Authority applies to the displayed claim and hypotheses. The original proof texts, probes and receipts are indexed in the [Principia registry](principia/REGISTRY.md). The [proof spine](principia/PROOF_SPINE.md) gives the dependencies and the all-shell quantifiers.

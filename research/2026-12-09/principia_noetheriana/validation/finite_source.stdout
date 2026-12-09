@@ -1,0 +1,219 @@
+{
+  "parent_commit": "64c01df4be0608e41989d6b3e8d4a0913256282a",
+  "method": "independent Fraction and integer residue/exponent replay",
+  "exact_counts": {
+    "independent_source_recurrence_vs_sum": 1025,
+    "terminal_CRT_split": 6,
+    "integer_harmonic_carry_invisible": 3021,
+    "reverse_digit_and_vertex": 1007,
+    "finite_memory_error_identity": 3962,
+    "binary_alias_odd_integrality": 180,
+    "all_odd_charge_preserving_lock": 1007,
+    "rectangular_exact_row_transfer": 993,
+    "Hadamard_full_rank_exact_gram": 64,
+    "arbitrary_word_guarded_embedding": 64,
+    "local_current_vs_full_fraction": 80,
+    "diagram_vertex_charge_balance": 3200,
+    "pinned_diagram_contraction": 160,
+    "local_gauge_boundary_identity": 160,
+    "Haar_boundary_character_projector": 160
+  },
+  "shells": [
+    {
+      "B": 16,
+      "N": 33,
+      "primary_modulus": 675,
+      "terminal_fraction_sha256": "f82e6dd84ef3a3c0935544e3b8ab3b94a3305480ac9ccbde13972abcef1ebb65",
+      "word_sha256": "f4d8d247de334e4236f5ae22762f676f4a15594fe576f4245c1fe96e64d6569a",
+      "binary_alias_seed_sha256": "ca3e1d28be7c03683646c3ad7a11005385d52529dc01996556403ad07fb0e157",
+      "floating_diagnostics": {
+        "1": {
+          "actual_grouped_mean_abs": 0.17966992515044203,
+          "binary_alias_mean_abs": 0.999628991521617
+        },
+        "7": {
+          "actual_grouped_mean_abs": 0.07896491379992895,
+          "binary_alias_mean_abs": 0.9825695534868968
+        },
+        "16": {
+          "actual_grouped_mean_abs": 0.16499507629589605,
+          "binary_alias_mean_abs": 0.9250699551770373
+        }
+      },
+      "exact_lock_mean_deviation_bound_divided_by_2pi_h": "1/240"
+    },
+    {
+      "B": 32,
+      "N": 65,
+      "primary_modulus": 2025,
+      "terminal_fraction_sha256": "cc971b8d99433a2587422abb1970a5fd8c73e93dbabd9f255595bcc77c07bbf5",
+      "word_sha256": "57715db8bccf8c8aaed98757fa5ea0f3f428051bfb1cfff6e3781be08a207db4",
+      "binary_alias_seed_sha256": "4577b46f56704844ebe5d7bef9bb5f727daae0f6946e6e6235492a360054e65f",
+      "floating_diagnostics": {
+        "1": {
+          "actual_grouped_mean_abs": 0.16393242734981464,
+          "binary_alias_mean_abs": 0.9999029892149035
+        },
+        "7": {
+          "actual_grouped_mean_abs": 0.19553823909069878,
+          "binary_alias_mean_abs": 0.9953557499770918
+        },
+        "16": {
+          "actual_grouped_mean_abs": 0.10670153405968663,
+          "binary_alias_mean_abs": 0.97810960420919
+        }
+      },
+      "exact_lock_mean_deviation_bound_divided_by_2pi_h": "1/480"
+    },
+    {
+      "B": 64,
+      "N": 129,
+      "primary_modulus": 30375,
+      "terminal_fraction_sha256": "3992ab896469108b0783973010321b25f3edbc29bb36ed5b64862071f996da2c",
+      "word_sha256": "8716da42d9bba09c364188bd4e2c4648da196dea23d2b8c4cf25dc55c73e2298",
+      "binary_alias_seed_sha256": "6a63c2a6051aa19e927259085cec4ea2f65c123ed993e871eeb9ca8fb7e15811",
+      "floating_diagnostics": {
+        "1": {
+          "actual_grouped_mean_abs": 0.0907020162272788,
+          "binary_alias_mean_abs": 0.9998883706005677
+        },
+        "7": {
+          "actual_grouped_mean_abs": 0.1486943268215391,
+          "binary_alias_mean_abs": 0.9948254976664977
+        },
+        "16": {
+          "actual_grouped_mean_abs": 0.1123050387180497,
+          "binary_alias_mean_abs": 0.978953442656587
+        }
+      },
+      "exact_lock_mean_deviation_bound_divided_by_2pi_h": "1/960"
+    },
+    {
+      "B": 127,
+      "N": 255,
+      "primary_modulus": 30375,
+      "terminal_fraction_sha256": "23a6be95d39c3d473f70a5d029bd47d1971998b91469987c81ec649635ebc4ab",
+      "word_sha256": "d3966ddad76f92fb8cfa09f342919fb8bdd331314049e8b5e689f7b47edb7473",
+      "binary_alias_seed_sha256": "d93980d582c6546bbdd9f230ccbf4fd4456222db25808377ab0a466b2e770756",
+      "floating_diagnostics": {
+        "1": {
+          "actual_grouped_mean_abs": 0.04193336122576371,
+          "binary_alias_mean_abs": 0.9996884159905081
+        },
+        "7": {
+          "actual_grouped_mean_abs": 0.06559693948068153,
+          "binary_alias_mean_abs": 0.9889623719057457
+        },
+        "16": {
+          "actual_grouped_mean_abs": 0.03411256648092126,
+          "binary_alias_mean_abs": 0.9903764898447369
+        }
+      },
+      "exact_lock_mean_deviation_bound_divided_by_2pi_h": "1/1905"
+    },
+    {
+      "B": 256,
+      "N": 513,
+      "primary_modulus": 50625,
+      "terminal_fraction_sha256": "f5ab40c2a7e7cb5de0f186affd918f7a7a422e1b979d65cdb2f245220cbf479f",
+      "word_sha256": "4526b397a5cdcd7320c1826ac0b491dc1e996bd86cf231a7808c9b913dba7378",
+      "binary_alias_seed_sha256": "1acc9813fb7dc9c6018a35b29b0a90be023e5ccb7204f4d17219284db4986e9a",
+      "floating_diagnostics": {
+        "1": {
+          "actual_grouped_mean_abs": 0.03198270002116161,
+          "binary_alias_mean_abs": 0.9998186681244623
+        },
+        "7": {
+          "actual_grouped_mean_abs": 0.050711678772053105,
+          "binary_alias_mean_abs": 0.993955302058482
+        },
+        "16": {
+          "actual_grouped_mean_abs": 0.028494841609845185,
+          "binary_alias_mean_abs": 0.9966252594757955
+        }
+      },
+      "exact_lock_mean_deviation_bound_divided_by_2pi_h": "1/3840"
+    },
+    {
+      "B": 512,
+      "N": 1025,
+      "primary_modulus": 1366875,
+      "terminal_fraction_sha256": "b91dd53a06dabae4f42c5a09681fb7aa1fe39ec3658d60e47165f661229ab474",
+      "word_sha256": "5665c76fed3744ac56b26c3066d0bb6bb15bb3dbd43691890e8d31a35998f047",
+      "binary_alias_seed_sha256": "a3eaed1b84f715d9062ffcff95d4eb305ed0e8abf5b3a8cd43a15e87e03deebe",
+      "floating_diagnostics": {
+        "1": {
+          "actual_grouped_mean_abs": 0.03014489884833897,
+          "binary_alias_mean_abs": 0.9999732333930874
+        },
+        "7": {
+          "actual_grouped_mean_abs": 0.038541556696488864,
+          "binary_alias_mean_abs": 0.9988249656775829
+        },
+        "16": {
+          "actual_grouped_mean_abs": 0.02869581293856663,
+          "binary_alias_mean_abs": 0.9962993316141735
+        }
+      },
+      "exact_lock_mean_deviation_bound_divided_by_2pi_h": "1/7680"
+    }
+  ],
+  "diagrams": [
+    {
+      "p": 3,
+      "depth": 3,
+      "modulus": 27,
+      "N": 16,
+      "fixtures": 40
+    },
+    {
+      "p": 5,
+      "depth": 2,
+      "modulus": 25,
+      "N": 20,
+      "fixtures": 40
+    },
+    {
+      "p": 7,
+      "depth": 2,
+      "modulus": 49,
+      "N": 20,
+      "fixtures": 40
+    },
+    {
+      "p": 11,
+      "depth": 2,
+      "modulus": 121,
+      "N": 24,
+      "fixtures": 40
+    }
+  ],
+  "mutation_receipts": {
+    "dropped_integer_carry": {
+      "B": 16,
+      "t": 1,
+      "a": 10,
+      "f": 11,
+      "z": 5,
+      "incoming": 0,
+      "outgoing": 1
+    },
+    "dropped_diagram_boundary": {
+      "p": 3,
+      "depth": 3,
+      "fixture": 0,
+      "initial": 24,
+      "net_external_charge": 17,
+      "pinned_exponent": 10,
+      "boundary_deleted_exponent": 7
+    },
+    "wrong_current_orientation": {
+      "p": 3,
+      "depth": 3,
+      "fixture": 0,
+      "pinned_exponent": 10,
+      "reversed_exponent": 23
+    }
+  },
+  "scope": "Finite checks; no selected asymptotic estimate or physical force law. Floating means are diagnostics. The alias changes the zero binary boundary."
+}

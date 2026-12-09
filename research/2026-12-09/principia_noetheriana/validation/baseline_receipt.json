@@ -1,0 +1,44 @@
+[
+  {
+    "command": [
+      "python",
+      "scripts/verify_provenance.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.064,
+    "log": "/workspace/scratch/0ded35fd238c/baseline_logs/gate_0.log"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "exit_code": "timeout_180_seconds",
+    "seconds": 180.023,
+    "log": "/workspace/scratch/0ded35fd238c/baseline_logs/gate_1.log"
+  },
+  {
+    "command": [
+      "python",
+      "scripts/observer_foundations_probe.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.115,
+    "log": "/workspace/scratch/0ded35fd238c/baseline_logs/gate_2.log"
+  },
+  {
+    "command": [
+      "python",
+      "scripts/ordinal_succ_report_probe.py"
+    ],
+    "exit_code": 0,
+    "seconds": 2.126,
+    "log": "/workspace/scratch/0ded35fd238c/baseline_logs/gate_3.log"
+  }
+]
