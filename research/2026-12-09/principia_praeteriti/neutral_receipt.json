@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "kernelIdentities": 202,
+    "neutralPolynomialChecks": 101,
+    "derivativeZeroCongruences": 96,
+    "deepNeutralValuations": 102,
+    "deepChiralValuations": 102,
+    "mutationControls": 96,
+    "integerRailChecks": 257
+  },
+  "rows": [
+    {
+      "n": -128,
+      "nTimesNeutral": 0.9421019611180231
+    },
+    {
+      "n": -64,
+      "nTimesNeutral": 0.9467533258867856
+    },
+    {
+      "n": -32,
+      "nTimesNeutral": 0.9562090092947126
+    },
+    {
+      "n": -16,
+      "nTimesNeutral": 0.9757687920213247
+    },
+    {
+      "n": 16,
+      "nTimesNeutral": 0.9023378256360678
+    },
+    {
+      "n": 32,
+      "nTimesNeutral": 0.9195644990193171
+    },
+    {
+      "n": 64,
+      "nTimesNeutral": 0.9284398574806397
+    },
+    {
+      "n": 128,
+      "nTimesNeutral": 0.93294632266121
+    }
+  ],
+  "notes": "All valuation and rational assertions exact. n-times-neutral numbers floating display only. High-precision derivative residues corroborate the analytic dilogarithm proof; finite tests are not its justification."
+}

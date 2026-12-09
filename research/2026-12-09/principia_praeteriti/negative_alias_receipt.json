@@ -1,0 +1,2033 @@
+{
+  "counts": {
+    "sourceSteps": 2049,
+    "negativeSourceSteps": 205,
+    "admissibleAliases": 132,
+    "negativeRailChecks": 132,
+    "negativeRailMutations": 72,
+    "screenChecks": 132,
+    "wordChecks": 132,
+    "certificateCases": 24,
+    "positiveCertificates": 10,
+    "exhaustedScans": 0
+  },
+  "rows": [
+    {
+      "B": 32,
+      "L": 0,
+      "depthFraction": 0,
+      "logE0PerB": 5.239655059212151,
+      "sieveOrder": 2,
+      "log10RelativeError": 8.918858697302499,
+      "allWordsCertified": false,
+      "found": 0,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        }
+      ]
+    },
+    {
+      "B": 32,
+      "L": 2,
+      "depthFraction": 0.0625,
+      "logE0PerB": 5.239655059212151,
+      "sieveOrder": 2,
+      "log10RelativeError": 11.327098662300658,
+      "allWordsCertified": false,
+      "found": 0,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        }
+      ]
+    },
+    {
+      "B": 32,
+      "L": 4,
+      "depthFraction": 0.125,
+      "logE0PerB": 5.239655059212151,
+      "sieveOrder": 2,
+      "log10RelativeError": 13.735338627611306,
+      "allWordsCertified": false,
+      "found": 0,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        }
+      ]
+    },
+    {
+      "B": 32,
+      "L": 6,
+      "depthFraction": 0.1875,
+      "logE0PerB": 5.239655059212151,
+      "sieveOrder": 2,
+      "log10RelativeError": 16.143578592923138,
+      "allWordsCertified": false,
+      "found": 0,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        }
+      ]
+    },
+    {
+      "B": 64,
+      "L": 0,
+      "depthFraction": 0,
+      "logE0PerB": 5.648656336467786,
+      "sieveOrder": 2,
+      "log10RelativeError": 2.3103779824060737,
+      "allWordsCertified": false,
+      "found": 12,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        }
+      ]
+    },
+    {
+      "B": 64,
+      "L": 4,
+      "depthFraction": 0.0625,
+      "logE0PerB": 5.648656336467786,
+      "sieveOrder": 2,
+      "log10RelativeError": 7.125725391430294,
+      "allWordsCertified": false,
+      "found": 0,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        }
+      ]
+    },
+    {
+      "B": 64,
+      "L": 8,
+      "depthFraction": 0.125,
+      "logE0PerB": 5.648656336467786,
+      "sieveOrder": 2,
+      "log10RelativeError": 11.942205304750496,
+      "allWordsCertified": false,
+      "found": 0,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        }
+      ]
+    },
+    {
+      "B": 64,
+      "L": 12,
+      "depthFraction": 0.1875,
+      "logE0PerB": 5.648656336467786,
+      "sieveOrder": 2,
+      "log10RelativeError": 16.75868523537396,
+      "allWordsCertified": false,
+      "found": 0,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        }
+      ]
+    },
+    {
+      "B": 127,
+      "L": 0,
+      "depthFraction": 0,
+      "logE0PerB": 5.878571250285237,
+      "sieveOrder": 8,
+      "log10RelativeError": -4.1036066469060355,
+      "allWordsCertified": true,
+      "found": 12,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 6
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 4
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 6
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 6
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 5
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        }
+      ]
+    },
+    {
+      "B": 127,
+      "L": 7,
+      "depthFraction": 0.05511811023622047,
+      "logE0PerB": 5.878571250285237,
+      "sieveOrder": 4,
+      "log10RelativeError": -0.6877551557190327,
+      "allWordsCertified": true,
+      "found": 12,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 3
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 4
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 2
+        }
+      ]
+    },
+    {
+      "B": 127,
+      "L": 15,
+      "depthFraction": 0.11811023622047244,
+      "logE0PerB": 5.878571250285237,
+      "sieveOrder": 2,
+      "log10RelativeError": 5.54359270885995,
+      "allWordsCertified": false,
+      "found": 0,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        }
+      ]
+    },
+    {
+      "B": 127,
+      "L": 25,
+      "depthFraction": 0.1968503937007874,
+      "logE0PerB": 5.878571250285237,
+      "sieveOrder": 2,
+      "log10RelativeError": 17.58479077232374,
+      "allWordsCertified": false,
+      "found": 0,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "L": 0,
+      "depthFraction": 0,
+      "logE0PerB": 5.834300329635527,
+      "sieveOrder": 12,
+      "log10RelativeError": -9.881851549122182,
+      "allWordsCertified": true,
+      "found": 12,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 5
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "L": 16,
+      "depthFraction": 0.0625,
+      "logE0PerB": 5.834300329635527,
+      "sieveOrder": 4,
+      "log10RelativeError": -1.4086654103083305,
+      "allWordsCertified": true,
+      "found": 12,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 5
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 5
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 3
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 2
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "L": 32,
+      "depthFraction": 0.125,
+      "logE0PerB": 5.834300329635527,
+      "sieveOrder": 2,
+      "log10RelativeError": 12.665310049841887,
+      "allWordsCertified": false,
+      "found": 0,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "L": 51,
+      "depthFraction": 0.19921875,
+      "logE0PerB": 5.834300329635527,
+      "sieveOrder": 2,
+      "log10RelativeError": 35.54358972030442,
+      "allWordsCertified": false,
+      "found": 0,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        }
+      ]
+    },
+    {
+      "B": 511,
+      "L": 0,
+      "depthFraction": 0,
+      "logE0PerB": 5.9654284915645,
+      "sieveOrder": 34,
+      "log10RelativeError": -40.613742570677495,
+      "allWordsCertified": true,
+      "found": 12,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 7
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        }
+      ]
+    },
+    {
+      "B": 511,
+      "L": 31,
+      "depthFraction": 0.060665362035225046,
+      "logE0PerB": 5.9654284915645,
+      "sieveOrder": 20,
+      "log10RelativeError": -18.59062605552539,
+      "allWordsCertified": true,
+      "found": 12,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 10
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 9
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 5
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 4
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        }
+      ]
+    },
+    {
+      "B": 511,
+      "L": 63,
+      "depthFraction": 0.1232876712328767,
+      "logE0PerB": 5.9654284915645,
+      "sieveOrder": 6,
+      "log10RelativeError": -1.9772283814544582,
+      "allWordsCertified": true,
+      "found": 12,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 3
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 4
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 7
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 23
+        }
+      ]
+    },
+    {
+      "B": 511,
+      "L": 102,
+      "depthFraction": 0.19960861056751467,
+      "logE0PerB": 5.9654284915645,
+      "sieveOrder": 2,
+      "log10RelativeError": 36.536191507683476,
+      "allWordsCertified": false,
+      "found": 0,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        }
+      ]
+    },
+    {
+      "B": 1024,
+      "L": 0,
+      "depthFraction": 0,
+      "logE0PerB": 5.986503511641607,
+      "sieveOrder": 64,
+      "log10RelativeError": -96.14717250049709,
+      "allWordsCertified": true,
+      "found": 12,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 3
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 3
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 4
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        }
+      ]
+    },
+    {
+      "B": 1024,
+      "L": 64,
+      "depthFraction": 0.0625,
+      "logE0PerB": 5.986503511641607,
+      "sieveOrder": 40,
+      "log10RelativeError": -49.59553263119578,
+      "allWordsCertified": true,
+      "found": 12,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 3
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 7
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 4
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 5
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 1
+        }
+      ]
+    },
+    {
+      "B": 1024,
+      "L": 128,
+      "depthFraction": 0.125,
+      "logE0PerB": 5.986503511641607,
+      "sieveOrder": 14,
+      "log10RelativeError": -10.132827083910678,
+      "allWordsCertified": true,
+      "found": 12,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 12
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 4
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 5
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 6
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 1
+        }
+      ]
+    },
+    {
+      "B": 1024,
+      "L": 204,
+      "depthFraction": 0.19921875,
+      "logE0PerB": 5.986503511641607,
+      "sieveOrder": 2,
+      "log10RelativeError": 56.88754797801136,
+      "allWordsCertified": false,
+      "found": 0,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false,
+          "exhausted": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false,
+          "exhausted": false
+        }
+      ]
+    }
+  ],
+  "notes": "Exact BigInt sieve comparisons, constructed interior completed blocks (positive source tail <1/4), actual backward rational-state integrality and one-numerator mutations. Chosen normalized real seed lift; unbounded integer lifts not covered. Log ratios display only."
+}

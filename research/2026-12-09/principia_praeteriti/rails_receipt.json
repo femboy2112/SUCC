@@ -1,0 +1,328 @@
+{
+  "counts": {
+    "sourcePolynomials": 770,
+    "reversedZeros": 256,
+    "signedStates": 770,
+    "railIsometries": 4386,
+    "reanchors": 1944,
+    "positiveMirror": 443,
+    "negativeMirror": 443,
+    "primeChargeValuations": 443,
+    "reciprocity": 443,
+    "primitivePairings": 6943,
+    "cutoffControls": 1
+  },
+  "rows": [
+    {
+      "N": 256,
+      "K": 1,
+      "primes": 5,
+      "plus": 3,
+      "minus": 2,
+      "forwardSurvive": 5,
+      "backwardSurvive": 5,
+      "plusH1MeanAbs": 0.33420983311086877
+    },
+    {
+      "N": 256,
+      "K": 2,
+      "primes": 1,
+      "plus": 0,
+      "minus": 1,
+      "forwardSurvive": 1,
+      "backwardSurvive": 1,
+      "plusH1MeanAbs": null
+    },
+    {
+      "N": 256,
+      "K": 3,
+      "primes": 1,
+      "plus": 0,
+      "minus": 1,
+      "forwardSurvive": 1,
+      "backwardSurvive": 1,
+      "plusH1MeanAbs": null
+    },
+    {
+      "N": 1024,
+      "K": 1,
+      "primes": 17,
+      "plus": 9,
+      "minus": 8,
+      "forwardSurvive": 17,
+      "backwardSurvive": 17,
+      "plusH1MeanAbs": 0.11100458454549532
+    },
+    {
+      "N": 1024,
+      "K": 2,
+      "primes": 5,
+      "plus": 1,
+      "minus": 4,
+      "forwardSurvive": 5,
+      "backwardSurvive": 5,
+      "plusH1MeanAbs": 0.9999999999999999
+    },
+    {
+      "N": 1024,
+      "K": 3,
+      "primes": 2,
+      "plus": 1,
+      "minus": 1,
+      "forwardSurvive": 2,
+      "backwardSurvive": 2,
+      "plusH1MeanAbs": 1
+    },
+    {
+      "N": 1024,
+      "K": 4,
+      "primes": 1,
+      "plus": 0,
+      "minus": 1,
+      "forwardSurvive": 1,
+      "backwardSurvive": 1,
+      "plusH1MeanAbs": null
+    },
+    {
+      "N": 1024,
+      "K": 8,
+      "primes": 1,
+      "plus": 0,
+      "minus": 1,
+      "forwardSurvive": 1,
+      "backwardSurvive": 1,
+      "plusH1MeanAbs": null
+    },
+    {
+      "N": 1024,
+      "K": 9,
+      "primes": 1,
+      "plus": 1,
+      "minus": 0,
+      "forwardSurvive": 1,
+      "backwardSurvive": 1,
+      "plusH1MeanAbs": 1
+    },
+    {
+      "N": 4096,
+      "K": 1,
+      "primes": 55,
+      "plus": 26,
+      "minus": 29,
+      "forwardSurvive": 55,
+      "backwardSurvive": 55,
+      "plusH1MeanAbs": 0.05439497593150295
+    },
+    {
+      "N": 4096,
+      "K": 2,
+      "primes": 16,
+      "plus": 7,
+      "minus": 9,
+      "forwardSurvive": 16,
+      "backwardSurvive": 16,
+      "plusH1MeanAbs": 0.10107254150514826
+    },
+    {
+      "N": 4096,
+      "K": 3,
+      "primes": 4,
+      "plus": 2,
+      "minus": 2,
+      "forwardSurvive": 4,
+      "backwardSurvive": 4,
+      "plusH1MeanAbs": 0.6383642062514531
+    },
+    {
+      "N": 4096,
+      "K": 4,
+      "primes": 5,
+      "plus": 4,
+      "minus": 1,
+      "forwardSurvive": 5,
+      "backwardSurvive": 5,
+      "plusH1MeanAbs": 0.3474887634024206
+    },
+    {
+      "N": 4096,
+      "K": 5,
+      "primes": 2,
+      "plus": 1,
+      "minus": 1,
+      "forwardSurvive": 2,
+      "backwardSurvive": 2,
+      "plusH1MeanAbs": 1
+    },
+    {
+      "N": 4096,
+      "K": 6,
+      "primes": 2,
+      "plus": 2,
+      "minus": 0,
+      "forwardSurvive": 2,
+      "backwardSurvive": 2,
+      "plusH1MeanAbs": 0.471559205899607
+    },
+    {
+      "N": 4096,
+      "K": 7,
+      "primes": 1,
+      "plus": 1,
+      "minus": 0,
+      "forwardSurvive": 1,
+      "backwardSurvive": 1,
+      "plusH1MeanAbs": 0.9999999999999999
+    },
+    {
+      "N": 4096,
+      "K": 8,
+      "primes": 1,
+      "plus": 1,
+      "minus": 0,
+      "forwardSurvive": 1,
+      "backwardSurvive": 1,
+      "plusH1MeanAbs": 1
+    },
+    {
+      "N": 4096,
+      "K": 9,
+      "primes": 1,
+      "plus": 1,
+      "minus": 0,
+      "forwardSurvive": 1,
+      "backwardSurvive": 1,
+      "plusH1MeanAbs": 1
+    },
+    {
+      "N": 4096,
+      "K": 10,
+      "primes": 1,
+      "plus": 1,
+      "minus": 0,
+      "forwardSurvive": 1,
+      "backwardSurvive": 1,
+      "plusH1MeanAbs": 1
+    },
+    {
+      "N": 16384,
+      "K": 1,
+      "primes": 192,
+      "plus": 95,
+      "minus": 97,
+      "forwardSurvive": 192,
+      "backwardSurvive": 192,
+      "plusH1MeanAbs": 0.10367448372879799
+    },
+    {
+      "N": 16384,
+      "K": 2,
+      "primes": 50,
+      "plus": 27,
+      "minus": 23,
+      "forwardSurvive": 50,
+      "backwardSurvive": 50,
+      "plusH1MeanAbs": 0.095048769369241
+    },
+    {
+      "N": 16384,
+      "K": 3,
+      "primes": 24,
+      "plus": 13,
+      "minus": 11,
+      "forwardSurvive": 24,
+      "backwardSurvive": 24,
+      "plusH1MeanAbs": 0.34004660513873153
+    },
+    {
+      "N": 16384,
+      "K": 4,
+      "primes": 15,
+      "plus": 8,
+      "minus": 7,
+      "forwardSurvive": 15,
+      "backwardSurvive": 15,
+      "plusH1MeanAbs": 0.29045099136090735
+    },
+    {
+      "N": 16384,
+      "K": 5,
+      "primes": 10,
+      "plus": 6,
+      "minus": 4,
+      "forwardSurvive": 10,
+      "backwardSurvive": 10,
+      "plusH1MeanAbs": 0.1989350268995248
+    },
+    {
+      "N": 16384,
+      "K": 6,
+      "primes": 11,
+      "plus": 5,
+      "minus": 6,
+      "forwardSurvive": 11,
+      "backwardSurvive": 11,
+      "plusH1MeanAbs": 0.264651259173763
+    },
+    {
+      "N": 16384,
+      "K": 7,
+      "primes": 4,
+      "plus": 2,
+      "minus": 2,
+      "forwardSurvive": 4,
+      "backwardSurvive": 4,
+      "plusH1MeanAbs": 0.9667182269779061
+    },
+    {
+      "N": 16384,
+      "K": 8,
+      "primes": 4,
+      "plus": 2,
+      "minus": 2,
+      "forwardSurvive": 4,
+      "backwardSurvive": 4,
+      "plusH1MeanAbs": 0.8775488815008554
+    },
+    {
+      "N": 16384,
+      "K": 9,
+      "primes": 2,
+      "plus": 1,
+      "minus": 1,
+      "forwardSurvive": 2,
+      "backwardSurvive": 2,
+      "plusH1MeanAbs": 1
+    },
+    {
+      "N": 16384,
+      "K": 10,
+      "primes": 4,
+      "plus": 2,
+      "minus": 2,
+      "forwardSurvive": 4,
+      "backwardSurvive": 4,
+      "plusH1MeanAbs": 0.29516002255340845
+    },
+    {
+      "N": 16384,
+      "K": 11,
+      "primes": 4,
+      "plus": 2,
+      "minus": 2,
+      "forwardSurvive": 4,
+      "backwardSurvive": 4,
+      "plusH1MeanAbs": 0.552934015990081
+    },
+    {
+      "N": 16384,
+      "K": 12,
+      "primes": 1,
+      "plus": 1,
+      "minus": 0,
+      "forwardSurvive": 1,
+      "backwardSurvive": 1,
+      "plusH1MeanAbs": 1
+    }
+  ],
+  "notes": "All arithmetic comparisons exact. Prime-band h=1 magnitudes floating diagnostics only; no inference of asymptotic convergence from finite samples. Negative source is a declared rational continuation, minus family a companion, not original positive orbit."
+}
