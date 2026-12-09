@@ -1,0 +1,32 @@
+{
+  "steps": 2056,
+  "extract": 468,
+  "curved": 24,
+  "grid": 41616,
+  "condition": 27,
+  "mutation": 27,
+  "rows": [
+    {
+      "K": 1,
+      "prime_count": 39,
+      "local_h1": 0.15107206192952788,
+      "full_h1": 0.02697560001996818,
+      "complement_h1": 0.14666810121902032
+    },
+    {
+      "K": 2,
+      "prime_count": 39,
+      "local_h1": 0.1600810390825295,
+      "full_h1": 0.2808714594184825,
+      "complement_h1": 0.13551239513996366
+    },
+    {
+      "K": 4,
+      "prime_count": 39,
+      "local_h1": 0.20459783892249844,
+      "full_h1": 0.16333424371745214,
+      "complement_h1": 0.15535509150733726
+    }
+  ],
+  "scope": "Exact rational native source replay and shifted-grid tests; mean phases ordinary floating diagnostics (from exact rational phases). No numerical GRH or asymptotic test."
+}
