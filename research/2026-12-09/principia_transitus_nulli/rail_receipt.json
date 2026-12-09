@@ -1,0 +1,125 @@
+{
+  "exact": {
+    "frame": 48,
+    "boost": 132,
+    "rail": 18,
+    "geo": 32,
+    "connection": 72,
+    "source": 60
+  },
+  "floating_horizon_cayley": [
+    {
+      "r": 2,
+      "N": 64,
+      "scaled_horizon_derivative": -5.8578667242856834,
+      "target": -6,
+      "relative_phase_im": -0.0006100947495088475
+    },
+    {
+      "r": 2,
+      "N": 256,
+      "scaled_horizon_derivative": -5.964742958567541,
+      "target": -6,
+      "relative_phase_im": -0.00015532570897502752
+    },
+    {
+      "r": 2,
+      "N": 1024,
+      "scaled_horizon_derivative": -5.991204534744877,
+      "target": -6,
+      "relative_phase_im": -0.000039004855819845636
+    },
+    {
+      "r": 2,
+      "N": 4096,
+      "scaled_horizon_derivative": -5.997802332583776,
+      "target": -6,
+      "relative_phase_im": -0.000009762024216647467
+    },
+    {
+      "r": 3,
+      "N": 64,
+      "scaled_horizon_derivative": -9.602812831862666,
+      "target": -10,
+      "relative_phase_im": -0.0006000750827715378
+    },
+    {
+      "r": 3,
+      "N": 256,
+      "scaled_horizon_derivative": -9.901883891034805,
+      "target": -10,
+      "relative_phase_im": -0.00015471077509533832
+    },
+    {
+      "r": 3,
+      "N": 1024,
+      "scaled_horizon_derivative": -9.975556401591348,
+      "target": -10,
+      "relative_phase_im": -0.00003896663479274238
+    },
+    {
+      "r": 3,
+      "N": 4096,
+      "scaled_horizon_derivative": -9.993894625896923,
+      "target": -10,
+      "relative_phase_im": -0.000009759638864207446
+    },
+    {
+      "r": 7,
+      "N": 64,
+      "scaled_horizon_derivative": -23.27198968529143,
+      "target": -26,
+      "relative_phase_im": -0.0005593202778397246
+    },
+    {
+      "r": 7,
+      "N": 256,
+      "scaled_horizon_derivative": -25.332231461686238,
+      "target": -26,
+      "relative_phase_im": -0.00015223072993462728
+    },
+    {
+      "r": 7,
+      "N": 1024,
+      "scaled_horizon_derivative": -25.834449278951812,
+      "target": -26,
+      "relative_phase_im": -0.00003881339214093048
+    },
+    {
+      "r": 7,
+      "N": 4096,
+      "scaled_horizon_derivative": -25.95870768684295,
+      "target": -26,
+      "relative_phase_im": -0.000009750091688058536
+    },
+    {
+      "r": 16,
+      "N": 64,
+      "scaled_horizon_derivative": -46.51249686520867,
+      "target": -62,
+      "relative_phase_im": -0.00046877906174131427
+    },
+    {
+      "r": 16,
+      "N": 256,
+      "scaled_horizon_derivative": -58.156744058487604,
+      "target": -62,
+      "relative_phase_im": -0.00014655801837909664
+    },
+    {
+      "r": 16,
+      "N": 1024,
+      "scaled_horizon_derivative": -61.054811457677964,
+      "target": -62,
+      "relative_phase_im": -0.0000384666063256063
+    },
+    {
+      "r": 16,
+      "N": 4096,
+      "scaled_horizon_derivative": -61.764943085107525,
+      "target": -62,
+      "relative_phase_im": -0.000009728577235867938
+    }
+  ],
+  "scope": "Exact rational matrix and source identities; exponential/chart evaluations floating diagnostics."
+}
