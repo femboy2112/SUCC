@@ -1,0 +1,3 @@
+# PRINCIPIA APERTURAE SPECTRALIS
+
+Additive child of [EXPLICATIONIS #812](https://github.com/femboy2112/SUCC/pull/812), read-only #811/#809/#808/#789. [THEOREMS.md](THEOREMS.md) records external RH/GRH proof status and derives GRH-conditional growing prime-charge aperture, exact remembered-bit/reciprocal phase sign matching, rare-fiber conditional balance, independent actual chronological clock-label aperture via aligned TR-07 blocks, and selected digit-prediction/thermal bounds. [VALIDATION.md](VALIDATION.md) records exact replays and finite diagnostic limitations. No source/main edits, no direct proof of RH or pi normality. The actual charged T-odd transport and selected cancellation remain open.
