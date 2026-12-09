@@ -76,6 +76,5 @@ def probe():
             reads += 1
     return dict(spans=spans,weighted=weighted,allocations_checked=allocations_checked,lifts=lifts,boosts=boosts,reads=reads)
 
-
 if __name__ == '__main__':
     print(json.dumps(probe(),sort_keys=True))

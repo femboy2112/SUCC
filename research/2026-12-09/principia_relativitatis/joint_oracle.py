@@ -30,6 +30,5 @@ def main():
             bands[(A%2,K)]=bands.get((A%2,K),0)+1
     return dict(depth=depth,charge=charge,bands={str(k):x for k,x in bands.items()})
 
-
 if __name__=='__main__':
     print(json.dumps(main(),sort_keys=True))
