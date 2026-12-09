@@ -1,0 +1,997 @@
+{
+  "interval_units": 1000000000,
+  "complex_order": [
+    "real",
+    "imaginary"
+  ],
+  "large_conductor_fixtures": {
+    "congruences": 600,
+    "leading_3_valuation_checks": 15
+  },
+  "samples": [
+    {
+      "shell": 127,
+      "ternary_modulus": 243,
+      "rows": [
+        {
+          "frequency": 1,
+          "clock_banks": [
+            {
+              "binary_bits": 0,
+              "selected_paid_projection": [
+                [
+                  2572467,
+                  2572468
+                ],
+                [
+                  -2835087,
+                  -2835085
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -2344827,
+                  -2344826
+                ],
+                [
+                  57081540,
+                  57081541
+                ]
+              ],
+              "residual_complement_energy": [
+                995747022,
+                995747023
+              ]
+            },
+            {
+              "binary_bits": 1,
+              "selected_paid_projection": [
+                [
+                  6794606,
+                  6794607
+                ],
+                [
+                  -5979777,
+                  -5979776
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -6566966,
+                  -6566965
+                ],
+                [
+                  60226230,
+                  60226231
+                ]
+              ],
+              "residual_complement_energy": [
+                983862125,
+                983862126
+              ]
+            },
+            {
+              "binary_bits": 3,
+              "selected_paid_projection": [
+                [
+                  -20530045,
+                  -20530044
+                ],
+                [
+                  -2297462,
+                  -2297461
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  20757685,
+                  20757686
+                ],
+                [
+                  56543915,
+                  56543916
+                ]
+              ],
+              "residual_complement_energy": [
+                938073635,
+                938073636
+              ]
+            }
+          ],
+          "selected_chirp_complement_pairing": [
+            [
+              227640,
+              227641
+            ],
+            [
+              54246454,
+              54246455
+            ]
+          ],
+          "literal_raw_mean": [
+            [
+              -11483351,
+              -11483350
+            ],
+            [
+              38799738,
+              38799739
+            ]
+          ]
+        },
+        {
+          "frequency": 8,
+          "clock_banks": [
+            {
+              "binary_bits": 0,
+              "selected_paid_projection": [
+                [
+                  -111370,
+                  -111369
+                ],
+                [
+                  -4325271,
+                  -4325270
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -40065582,
+                  -40065581
+                ],
+                [
+                  -170021833,
+                  -170021831
+                ]
+              ],
+              "residual_complement_energy": [
+                990346015,
+                990346016
+              ]
+            },
+            {
+              "binary_bits": 1,
+              "selected_paid_projection": [
+                [
+                  1974664,
+                  1974665
+                ],
+                [
+                  -4759717,
+                  -4759716
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -42151617,
+                  -42151615
+                ],
+                [
+                  -169587386,
+                  -169587385
+                ]
+              ],
+              "residual_complement_energy": [
+                983813491,
+                983813492
+              ]
+            },
+            {
+              "binary_bits": 3,
+              "selected_paid_projection": [
+                [
+                  34309335,
+                  34309336
+                ],
+                [
+                  -11715519,
+                  -11715518
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -74486288,
+                  -74486287
+                ],
+                [
+                  -162631585,
+                  -162631583
+                ]
+              ],
+              "residual_complement_energy": [
+                913401855,
+                913401856
+              ]
+            }
+          ],
+          "selected_chirp_complement_pairing": [
+            [
+              -40176952,
+              -40176951
+            ],
+            [
+              -174347103,
+              -174347102
+            ]
+          ],
+          "literal_raw_mean": [
+            [
+              -30904828,
+              -30904827
+            ],
+            [
+              -194978681,
+              -194978680
+            ]
+          ]
+        },
+        {
+          "frequency": 15,
+          "clock_banks": [
+            {
+              "binary_bits": 0,
+              "selected_paid_projection": [
+                [
+                  1217541,
+                  1217542
+                ],
+                [
+                  359921,
+                  359922
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -33882300,
+                  -33882299
+                ],
+                [
+                  -31115747,
+                  -31115746
+                ]
+              ],
+              "residual_complement_energy": [
+                974399137,
+                974399138
+              ]
+            },
+            {
+              "binary_bits": 1,
+              "selected_paid_projection": [
+                [
+                  -3521676,
+                  -3521674
+                ],
+                [
+                  -1342066,
+                  -1342065
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -29143083,
+                  -29143082
+                ],
+                [
+                  -29413760,
+                  -29413759
+                ]
+              ],
+              "residual_complement_energy": [
+                960652755,
+                960652756
+              ]
+            },
+            {
+              "binary_bits": 3,
+              "selected_paid_projection": [
+                [
+                  -4593949,
+                  -4593948
+                ],
+                [
+                  -18819511,
+                  -18819510
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -28070810,
+                  -28070809
+                ],
+                [
+                  -11936315,
+                  -11936314
+                ]
+              ],
+              "residual_complement_energy": [
+                901114902,
+                901114903
+              ]
+            }
+          ],
+          "selected_chirp_complement_pairing": [
+            [
+              -32664758,
+              -32664757
+            ],
+            [
+              -30755825,
+              -30755824
+            ]
+          ],
+          "literal_raw_mean": [
+            [
+              -31428487,
+              -31428486
+            ],
+            [
+              -60414241,
+              -60414240
+            ]
+          ]
+        }
+      ],
+      "actual_fixed_port_checks": {
+        "congruences": 600,
+        "leading_3_valuation_checks": 0
+      }
+    },
+    {
+      "shell": 257,
+      "ternary_modulus": 81,
+      "rows": [
+        {
+          "frequency": 1,
+          "clock_banks": [
+            {
+              "binary_bits": 0,
+              "selected_paid_projection": [
+                [
+                  611615,
+                  611616
+                ],
+                [
+                  -661630,
+                  -661629
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -26554676,
+                  -26554675
+                ],
+                [
+                  17012035,
+                  17012037
+                ]
+              ],
+              "residual_complement_energy": [
+                993058365,
+                993058366
+              ]
+            },
+            {
+              "binary_bits": 2,
+              "selected_paid_projection": [
+                [
+                  -1723888,
+                  -1723887
+                ],
+                [
+                  85894,
+                  85895
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -24219173,
+                  -24219172
+                ],
+                [
+                  16264512,
+                  16264513
+                ]
+              ],
+              "residual_complement_energy": [
+                983174817,
+                983174818
+              ]
+            },
+            {
+              "binary_bits": 4,
+              "selected_paid_projection": [
+                [
+                  -11204989,
+                  -11204988
+                ],
+                [
+                  10054832,
+                  10054833
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -14738071,
+                  -14738070
+                ],
+                [
+                  6295573,
+                  6295574
+                ]
+              ],
+              "residual_complement_energy": [
+                917515134,
+                917515135
+              ]
+            }
+          ],
+          "selected_chirp_complement_pairing": [
+            [
+              -25943060,
+              -25943059
+            ],
+            [
+              16350406,
+              16350407
+            ]
+          ],
+          "literal_raw_mean": [
+            [
+              -31823690,
+              -31823689
+            ],
+            [
+              10577420,
+              10577421
+            ]
+          ]
+        },
+        {
+          "frequency": 8,
+          "clock_banks": [
+            {
+              "binary_bits": 0,
+              "selected_paid_projection": [
+                [
+                  -365347,
+                  -365346
+                ],
+                [
+                  260358,
+                  260359
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  39051910,
+                  39051912
+                ],
+                [
+                  -69612288,
+                  -69612287
+                ]
+              ],
+              "residual_complement_energy": [
+                998977000,
+                998977001
+              ]
+            },
+            {
+              "binary_bits": 2,
+              "selected_paid_projection": [
+                [
+                  -2523912,
+                  -2523911
+                ],
+                [
+                  -404687,
+                  -404686
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  41210475,
+                  41210477
+                ],
+                [
+                  -68947243,
+                  -68947241
+                ]
+              ],
+              "residual_complement_energy": [
+                988534136,
+                988534137
+              ]
+            },
+            {
+              "binary_bits": 4,
+              "selected_paid_projection": [
+                [
+                  -2930503,
+                  -2930502
+                ],
+                [
+                  13229322,
+                  13229324
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  41617066,
+                  41617068
+                ],
+                [
+                  -82581252,
+                  -82581251
+                ]
+              ],
+              "residual_complement_energy": [
+                958723025,
+                958723026
+              ]
+            }
+          ],
+          "selected_chirp_complement_pairing": [
+            [
+              38686564,
+              38686565
+            ],
+            [
+              -69351929,
+              -69351928
+            ]
+          ],
+          "literal_raw_mean": [
+            [
+              41969859,
+              41969860
+            ],
+            [
+              -69576388,
+              -69576387
+            ]
+          ]
+        },
+        {
+          "frequency": 15,
+          "clock_banks": [
+            {
+              "binary_bits": 0,
+              "selected_paid_projection": [
+                [
+                  -848104,
+                  -848103
+                ],
+                [
+                  -411243,
+                  -411242
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -18485832,
+                  -18485831
+                ],
+                [
+                  -117200694,
+                  -117200693
+                ]
+              ],
+              "residual_complement_energy": [
+                987974310,
+                987974312
+              ]
+            },
+            {
+              "binary_bits": 2,
+              "selected_paid_projection": [
+                [
+                  -483755,
+                  -483753
+                ],
+                [
+                  -2287794,
+                  -2287792
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -18850182,
+                  -18850181
+                ],
+                [
+                  -115324144,
+                  -115324142
+                ]
+              ],
+              "residual_complement_energy": [
+                964895037,
+                964895038
+              ]
+            },
+            {
+              "binary_bits": 4,
+              "selected_paid_projection": [
+                [
+                  -3429962,
+                  -3429961
+                ],
+                [
+                  -3583366,
+                  -3583365
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -15903975,
+                  -15903974
+                ],
+                [
+                  -114028571,
+                  -114028570
+                ]
+              ],
+              "residual_complement_energy": [
+                923153721,
+                923153722
+              ]
+            }
+          ],
+          "selected_chirp_complement_pairing": [
+            [
+              -19333936,
+              -19333935
+            ],
+            [
+              -117611937,
+              -117611936
+            ]
+          ],
+          "literal_raw_mean": [
+            [
+              -10376549,
+              -10376548
+            ],
+            [
+              -109764668,
+              -109764667
+            ]
+          ]
+        }
+      ],
+      "actual_fixed_port_checks": {
+        "congruences": 600,
+        "leading_3_valuation_checks": 0
+      }
+    },
+    {
+      "shell": 769,
+      "ternary_modulus": 2187,
+      "rows": [
+        {
+          "frequency": 1,
+          "clock_banks": [
+            {
+              "binary_bits": 0,
+              "selected_paid_projection": [
+                [
+                  -69329,
+                  -69328
+                ],
+                [
+                  -12647,
+                  -12646
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -5515856,
+                  -5515855
+                ],
+                [
+                  -26043178,
+                  -26043176
+                ]
+              ],
+              "residual_complement_energy": [
+                998483306,
+                998483307
+              ]
+            },
+            {
+              "binary_bits": 2,
+              "selected_paid_projection": [
+                [
+                  -2509998,
+                  -2509997
+                ],
+                [
+                  776762,
+                  776764
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -3075186,
+                  -3075185
+                ],
+                [
+                  -26832587,
+                  -26832586
+                ]
+              ],
+              "residual_complement_energy": [
+                994816482,
+                994816483
+              ]
+            },
+            {
+              "binary_bits": 4,
+              "selected_paid_projection": [
+                [
+                  -861425,
+                  -861424
+                ],
+                [
+                  -1925326,
+                  -1925325
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -4723759,
+                  -4723758
+                ],
+                [
+                  -24130499,
+                  -24130498
+                ]
+              ],
+              "residual_complement_energy": [
+                983146470,
+                983146472
+              ]
+            }
+          ],
+          "selected_chirp_complement_pairing": [
+            [
+              -5585184,
+              -5585183
+            ],
+            [
+              -26055824,
+              -26055823
+            ]
+          ],
+          "literal_raw_mean": [
+            [
+              -4046736,
+              -4046735
+            ],
+            [
+              -25945238,
+              -25945237
+            ]
+          ]
+        },
+        {
+          "frequency": 8,
+          "clock_banks": [
+            {
+              "binary_bits": 0,
+              "selected_paid_projection": [
+                [
+                  -17682,
+                  -17681
+                ],
+                [
+                  58963,
+                  58964
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -7428779,
+                  -7428778
+                ],
+                [
+                  -40524637,
+                  -40524636
+                ]
+              ],
+              "residual_complement_energy": [
+                999690672,
+                999690673
+              ]
+            },
+            {
+              "binary_bits": 2,
+              "selected_paid_projection": [
+                [
+                  2860994,
+                  2860995
+                ],
+                [
+                  2159164,
+                  2159166
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -10307456,
+                  -10307454
+                ],
+                [
+                  -42624838,
+                  -42624837
+                ]
+              ],
+              "residual_complement_energy": [
+                995320255,
+                995320256
+              ]
+            },
+            {
+              "binary_bits": 4,
+              "selected_paid_projection": [
+                [
+                  6195830,
+                  6195831
+                ],
+                [
+                  2185839,
+                  2185840
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  -13642291,
+                  -13642290
+                ],
+                [
+                  -42651513,
+                  -42651511
+                ]
+              ],
+              "residual_complement_energy": [
+                976863445,
+                976863446
+              ]
+            }
+          ],
+          "selected_chirp_complement_pairing": [
+            [
+              -7446461,
+              -7446460
+            ],
+            [
+              -40465673,
+              -40465672
+            ]
+          ],
+          "literal_raw_mean": [
+            [
+              -9774968,
+              -9774967
+            ],
+            [
+              -38398059,
+              -38398058
+            ]
+          ]
+        },
+        {
+          "frequency": 15,
+          "clock_banks": [
+            {
+              "binary_bits": 0,
+              "selected_paid_projection": [
+                [
+                  -154556,
+                  -154555
+                ],
+                [
+                  -187814,
+                  -187813
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  46553425,
+                  46553426
+                ],
+                [
+                  -11355857,
+                  -11355856
+                ]
+              ],
+              "residual_complement_energy": [
+                998841291,
+                998841293
+              ]
+            },
+            {
+              "binary_bits": 2,
+              "selected_paid_projection": [
+                [
+                  627241,
+                  627242
+                ],
+                [
+                  -1451801,
+                  -1451800
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  45771628,
+                  45771629
+                ],
+                [
+                  -10091870,
+                  -10091869
+                ]
+              ],
+              "residual_complement_energy": [
+                997186852,
+                997186853
+              ]
+            },
+            {
+              "binary_bits": 4,
+              "selected_paid_projection": [
+                [
+                  3936515,
+                  3936516
+                ],
+                [
+                  1240492,
+                  1240493
+                ]
+              ],
+              "selected_signed_residual": [
+                [
+                  42462354,
+                  42462355
+                ],
+                [
+                  -12784163,
+                  -12784162
+                ]
+              ],
+              "residual_complement_energy": [
+                982572705,
+                982572706
+              ]
+            }
+          ],
+          "selected_chirp_complement_pairing": [
+            [
+              46398870,
+              46398871
+            ],
+            [
+              -11543670,
+              -11543669
+            ]
+          ],
+          "literal_raw_mean": [
+            [
+              47364145,
+              47364146
+            ],
+            [
+              -12316721,
+              -12316720
+            ]
+          ]
+        }
+      ],
+      "actual_fixed_port_checks": {
+        "congruences": 600,
+        "leading_3_valuation_checks": 12
+      }
+    }
+  ]
+}

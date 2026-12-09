@@ -1,0 +1,227 @@
+[
+  {
+    "shell": 34,
+    "packet_certifies_distinctness": true,
+    "same_denominator_primary_checks": 34,
+    "half_blocks": [
+      {
+        "start": 34,
+        "zero_seed": {
+          "pairs": 136,
+          "distinct": 136,
+          "exterior_gcd_checks": 120,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 92
+        },
+        "near_lock": {
+          "pairs": 136,
+          "distinct": 136,
+          "exterior_gcd_checks": 0,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 0
+        }
+      },
+      {
+        "start": 51,
+        "zero_seed": {
+          "pairs": 136,
+          "distinct": 136,
+          "exterior_gcd_checks": 120,
+          "cross_lag_certified": true,
+          "distinct_factor_numerators": 136,
+          "weighted_defect_floor": 89
+        },
+        "near_lock": {
+          "pairs": 136,
+          "distinct": 136,
+          "exterior_gcd_checks": 0,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 0
+        }
+      }
+    ]
+  },
+  {
+    "shell": 66,
+    "packet_certifies_distinctness": true,
+    "same_denominator_primary_checks": 66,
+    "half_blocks": [
+      {
+        "start": 66,
+        "zero_seed": {
+          "pairs": 528,
+          "distinct": 528,
+          "exterior_gcd_checks": 496,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 343
+        },
+        "near_lock": {
+          "pairs": 528,
+          "distinct": 528,
+          "exterior_gcd_checks": 0,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 0
+        }
+      },
+      {
+        "start": 99,
+        "zero_seed": {
+          "pairs": 528,
+          "distinct": 528,
+          "exterior_gcd_checks": 496,
+          "cross_lag_certified": true,
+          "distinct_factor_numerators": 528,
+          "weighted_defect_floor": 341
+        },
+        "near_lock": {
+          "pairs": 528,
+          "distinct": 528,
+          "exterior_gcd_checks": 0,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 0
+        }
+      }
+    ]
+  },
+  {
+    "shell": 128,
+    "packet_certifies_distinctness": true,
+    "same_denominator_primary_checks": 128,
+    "half_blocks": [
+      {
+        "start": 128,
+        "zero_seed": {
+          "pairs": 2016,
+          "distinct": 2016,
+          "exterior_gcd_checks": 1953,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 1345
+        },
+        "near_lock": {
+          "pairs": 2016,
+          "distinct": 2016,
+          "exterior_gcd_checks": 0,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 0
+        }
+      },
+      {
+        "start": 192,
+        "zero_seed": {
+          "pairs": 2016,
+          "distinct": 2016,
+          "exterior_gcd_checks": 1953,
+          "cross_lag_certified": true,
+          "distinct_factor_numerators": 2016,
+          "weighted_defect_floor": 1331
+        },
+        "near_lock": {
+          "pairs": 2016,
+          "distinct": 2016,
+          "exterior_gcd_checks": 0,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 0
+        }
+      }
+    ]
+  },
+  {
+    "shell": 258,
+    "packet_certifies_distinctness": true,
+    "same_denominator_primary_checks": 258,
+    "half_blocks": [
+      {
+        "start": 258,
+        "zero_seed": {
+          "pairs": 8256,
+          "distinct": 8256,
+          "exterior_gcd_checks": 8128,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 5478
+        },
+        "near_lock": {
+          "pairs": 8256,
+          "distinct": 8256,
+          "exterior_gcd_checks": 0,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 0
+        }
+      },
+      {
+        "start": 387,
+        "zero_seed": {
+          "pairs": 8256,
+          "distinct": 8256,
+          "exterior_gcd_checks": 8128,
+          "cross_lag_certified": true,
+          "distinct_factor_numerators": 8256,
+          "weighted_defect_floor": 5498
+        },
+        "near_lock": {
+          "pairs": 8256,
+          "distinct": 8256,
+          "exterior_gcd_checks": 0,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 0
+        }
+      }
+    ]
+  },
+  {
+    "shell": 512,
+    "packet_certifies_distinctness": true,
+    "same_denominator_primary_checks": 512,
+    "half_blocks": [
+      {
+        "start": 512,
+        "zero_seed": {
+          "pairs": 32640,
+          "distinct": 32640,
+          "exterior_gcd_checks": 32385,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 21753
+        },
+        "near_lock": {
+          "pairs": 32640,
+          "distinct": 32640,
+          "exterior_gcd_checks": 0,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 0
+        }
+      },
+      {
+        "start": 768,
+        "zero_seed": {
+          "pairs": 32640,
+          "distinct": 32640,
+          "exterior_gcd_checks": 32385,
+          "cross_lag_certified": true,
+          "distinct_factor_numerators": 32640,
+          "weighted_defect_floor": 21770
+        },
+        "near_lock": {
+          "pairs": 32640,
+          "distinct": 32640,
+          "exterior_gcd_checks": 0,
+          "cross_lag_certified": false,
+          "distinct_factor_numerators": 0,
+          "weighted_defect_floor": 0
+        }
+      }
+    ]
+  }
+]
