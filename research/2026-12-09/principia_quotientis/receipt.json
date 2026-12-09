@@ -1,0 +1,178 @@
+{
+  "counts": {
+    "prehistoryGauge": 5328,
+    "fibers": 42,
+    "stride": 44,
+    "frequency": 528,
+    "rootProjector": 264,
+    "sourceSteps": 257,
+    "quotient": 1468,
+    "carry": 1468,
+    "entropy": 20,
+    "finiteLock": 367,
+    "finiteLift": 20
+  },
+  "rows": [
+    {
+      "B": 16,
+      "q": 3,
+      "period": 1,
+      "entropyDifference": 0,
+      "entropyBound": 0.6931471805599453,
+      "toyLiftBound": 0.8334681066565289
+    },
+    {
+      "B": 16,
+      "q": 7,
+      "period": 3,
+      "entropyDifference": 0,
+      "entropyBound": 1.7879274065678934,
+      "toyLiftBound": 1.1936076134381244
+    },
+    {
+      "B": 16,
+      "q": 16,
+      "period": 1,
+      "entropyDifference": 0,
+      "entropyBound": 0.6931471805599453,
+      "toyLiftBound": 0.9484896620261444
+    },
+    {
+      "B": 16,
+      "q": 25,
+      "period": 5,
+      "entropyDifference": 0,
+      "entropyBound": 2.2952030960186716,
+      "toyLiftBound": 1.6476454704028143
+    },
+    {
+      "B": 32,
+      "q": 3,
+      "period": 1,
+      "entropyDifference": 0.0433216987849967,
+      "entropyBound": 0.6931471805599453,
+      "toyLiftBound": 0.7303425651142333
+    },
+    {
+      "B": 32,
+      "q": 7,
+      "period": 3,
+      "entropyDifference": 4.440892098500626e-16,
+      "entropyBound": 1.7907722417501528,
+      "toyLiftBound": 0.8640926915785624
+    },
+    {
+      "B": 32,
+      "q": 16,
+      "period": 1,
+      "entropyDifference": 0,
+      "entropyBound": 0.6931471805599453,
+      "toyLiftBound": 0.7882407979608581
+    },
+    {
+      "B": 32,
+      "q": 25,
+      "period": 5,
+      "entropyDifference": 4.440892098500626e-16,
+      "entropyBound": 2.2996826917071913,
+      "toyLiftBound": 1.024736766144788
+    },
+    {
+      "B": 64,
+      "q": 3,
+      "period": 1,
+      "entropyDifference": 0.0514974510313162,
+      "entropyBound": 0.6931471805599453,
+      "toyLiftBound": 0.6253253434417358
+    },
+    {
+      "B": 64,
+      "q": 7,
+      "period": 3,
+      "entropyDifference": 0.05149745103131664,
+      "entropyBound": 1.7915165708216998,
+      "toyLiftBound": 0.7093090985198676
+    },
+    {
+      "B": 64,
+      "q": 16,
+      "period": 1,
+      "entropyDifference": 0,
+      "entropyBound": 0.6931471805599453,
+      "toyLiftBound": 0.6573987535813854
+    },
+    {
+      "B": 64,
+      "q": 25,
+      "period": 5,
+      "entropyDifference": 0.021660849392499237,
+      "entropyBound": 2.302088914146869,
+      "toyLiftBound": 0.8215443537870221
+    },
+    {
+      "B": 127,
+      "q": 3,
+      "period": 1,
+      "entropyDifference": 0.10648146092604804,
+      "entropyBound": 0.6931471805599453,
+      "toyLiftBound": 0.5778885391030575
+    },
+    {
+      "B": 127,
+      "q": 7,
+      "period": 3,
+      "entropyDifference": 0.06693871052671874,
+      "entropyBound": 1.7916976299269924,
+      "toyLiftBound": 0.6224715832385095
+    },
+    {
+      "B": 127,
+      "q": 16,
+      "period": 1,
+      "entropyDifference": 0,
+      "entropyBound": 0.6931471805599453,
+      "toyLiftBound": 0.5955535998728835
+    },
+    {
+      "B": 127,
+      "q": 25,
+      "period": 5,
+      "entropyDifference": 0.010915703630862694,
+      "entropyBound": 2.302399567473402,
+      "toyLiftBound": 0.694126371058553
+    },
+    {
+      "B": 128,
+      "q": 3,
+      "period": 1,
+      "entropyDifference": 0.12056787533197255,
+      "entropyBound": 0.6931471805599453,
+      "toyLiftBound": 0.5803463288183328
+    },
+    {
+      "B": 128,
+      "q": 7,
+      "period": 3,
+      "entropyDifference": 0.07724617654697497,
+      "entropyBound": 1.7916982732487199,
+      "toyLiftBound": 0.6268849915461907
+    },
+    {
+      "B": 128,
+      "q": 16,
+      "period": 1,
+      "entropyDifference": 0,
+      "entropyBound": 0.6931471805599453,
+      "toyLiftBound": 0.5955511095235936
+    },
+    {
+      "B": 128,
+      "q": 25,
+      "period": 5,
+      "entropyDifference": 0.010830424696250951,
+      "entropyBound": 2.3024014975335807,
+      "toyLiftBound": 0.6974492296397508
+    }
+  ],
+  "scope": "Exact modular, source, carry and lock assertions. Entropy and toy Weyl inequalities use floating diagnostics, not certificates of the asymptotic claims."
+}
