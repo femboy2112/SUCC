@@ -9,6 +9,8 @@ $$
 
 In the limiting Gamma dilation experiment the same number is the minimum one-observation relative variance for unbiased estimation of scale. In the positive amplitude it is also the coefficient in $[D/r,Q/r]=-i(Q/r)/r$. The choice of dimensionless observables matters. Clock affinity gives this normalization an operational interpretation. The two raw clocks exist before a preparation phase or a finite rotor resolution is chosen. [Native-clock derivation](AFFINE_SEAM.md) · [Quantum metrology](WEYL_METROLOGY.md)
 
+**The same rank sets the spectral threshold.** For the native mixed-lag mass $Z_n$, the exponent in $Z_n\asymp n^{-r}$ is $r=1/\hbar_{\rm OM}$. A phase probe resolves an order-one moving profile at frequency of order $B^r$ on the shell $B\le n<2B$. A single fixed unit lag therefore gives both $\hbar_{\rm OM}=1/3$ and the critical amplification $32B^3$. The paper proves the connection for every fixed lag list and gives the corresponding signed normality test. [Rank and action theorem](RANK_AND_ACTION.md)
+
 The causal source is the positive Oily–Macaroni representation of the authentic four-lane BBP tail. The observer can measure a coordinate, a grade, its resolved loop labels, or a coherent phase. These choices have different sufficient statistics. The finite unit-area torus has the convention $2\pi\hbar_q=1/q$ (one cell of area $1/q$). The rank alone leaves the rotor sampling interval, phase character and twist undetermined. For the normalized log-scale step, a radian character produces $e^{i/r}$, with no exact finite matrix representation, while a turn character yields $e^{2\pi i/r}$ and $r$-dimensional fibers. A physical Planck action would require an additional dimensional calibration. [Weyl fibers and twisted trace](WEYL_METROLOGY.md) · [Finite periodic Green rotor, sibling #762](https://github.com/femboy2112/SUCC/blob/9a071699945287b45766278ca533e8a5953e8d59/research/2026-12-08/rotor_shuffle/FINITE_ROTOR.md)
 
 ## Results and their scope
@@ -48,3 +50,6 @@ From the repository root, run the following commands with the repository's Pytho
 | `PYTHONPATH=. python research/2026-12-08/principia_operatoris_iii/observer_replay.py` | [observer_receipt.json](observer_receipt.json) |
 | `python research/2026-12-08/principia_operatoris_iii/revival_probe.py` | [revival_receipt.json](revival_receipt.json) |
 | `python research/2026-12-08/principia_operatoris_iii/oily_clock_probe.py` | [oily_clock_results.json](oily_clock_results.json) |
+| `python research/2026-12-08/principia_operatoris_iii/grade_clock_probe.py` | [Cross-rank phase and next-tick intervals](grade_clock_receipt.json) |
+
+The local repository regression suite ran 15,092 tests with two skips. The provenance, observer-foundations and ordinal-observer scripts completed successfully. The seven research probes replay separately because this research directory is outside unittest discovery. All changes in the draft are research files.
