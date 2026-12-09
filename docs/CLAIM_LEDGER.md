@@ -1339,3 +1339,20 @@ and held-out predictor failures. The selected current-block cancellation
 estimate, pi normality and physical field identification remain OPEN / not
 claimed. See the packet's validation record for completed gates and CI scope;
 no imported archive or earlier theorem status is rewritten.
+
+## Principia Disintegrationis — causal rails and authenticated information (2026-12-09)
+
+The [research packet](../research/2026-12-09/principia_disintegrationis/README.md)
+and [scoped ledger](../research/2026-12-09/principia_disintegrationis/CLAIMS.md)
+connect #820's genuine prime charts, #821's full-carrier observation repair,
+and #822's actual bounded-current decoder. A new paid asymptotic chart theorem
+shows that authentic output records reveal little about either rail separately
+while forcing nearly maximal conditional joint dependence. Exact derivations
+also give a reversible digit-history register, the Green-power identity
+`1/6 = unresolved + resolved-between-records + mean-energy`, a protected signed
+diagonal under balanced rail channels, and unique transported spectral births.
+Exact carry/information identities and separately implemented finite probes
+retain source, sign, offset, lock and sample-budget controls. Selected
+chronological cancellation and pi normality remain OPEN; observer refinement
+does not change an existing sample's mean energy. Validation and source scope
+are recorded in the packet; no imported archive or earlier status is rewritten.

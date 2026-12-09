@@ -1,0 +1,162 @@
+{
+  "artifact_checks": {
+    "executed_code_hashes_match": true,
+    "local_markdown_link_targets_exist": 16,
+    "parent_catalog_warning_list_unchanged": true,
+    "python_sources_parsed": 4
+  },
+  "exact_probes": [
+    {
+      "counts": {
+        "actual_gluing": 47,
+        "current_tapes": 4,
+        "direct_cyclotomic_B1": 2864,
+        "direct_pushforward_histograms": 36,
+        "exact_transported_phase": 37600,
+        "grid_invisible_character_checks": 13536,
+        "literal_fraction_source_steps": 99,
+        "orthogonal_energy_sums": 188,
+        "transported_band_energy_terms": 2396,
+        "unique_birth_selection": 37600
+      },
+      "program": "spectral_birth_probe.py",
+      "program_sha256": "61f01ad767a930835cee520e7a57e239547d9d7714cf2cd630bd7e656a4908ea",
+      "receipt": "spectral_birth_receipt.json",
+      "receipt_sha256": "27e3ee710e11d48f437c0bf750647d48f943ee8dd0076fc69d1c9a36e1d9f123",
+      "status": "PASS"
+    },
+    {
+      "counts": {
+        "direct_bernoulli_birth_norms": 12,
+        "direct_bernoulli_orthogonality_checks": 14,
+        "direct_measure_duhamel_identities": 6,
+        "direct_screen_green_checks": 4,
+        "direct_transported_atoms": 8984,
+        "direct_transported_character_checks": 152,
+        "exact_green_conditional_variance_controls": 3,
+        "known_lock_variance_controls": 1,
+        "periodic_decoder_tail_controls": 36
+      },
+      "program": "birth_audit.py",
+      "program_sha256": "a62abf7a8ffeb711f2996045805ed82e275552a7a87e869b6424f71ecbf506af",
+      "receipt": "birth_audit_receipt.json",
+      "receipt_sha256": "029f8f7b013d64d176523f9e5d75f1c5c0874a96a55780be7b5df17a8d4e2b18",
+      "status": "VERIFIED_FINITE_EXACT"
+    },
+    {
+      "counts": {
+        "affine_character_source_pullbacks": 9984,
+        "authenticated_completed_digit_certificates": 64,
+        "authenticated_history_memory_words": 250,
+        "balanced_channel_vertices": 522240,
+        "binary_projection_transport_cutoffs": 624,
+        "carry_drop_mutation_rejections": 16,
+        "distinct_past_branch_controls": 96,
+        "exact_authenticated_carry_vertices": 3840,
+        "exact_balanced_character_projectors": 340,
+        "exact_binary_observation_partitions": 30,
+        "exact_green_histogram_pairs": 710022,
+        "exact_independent_character_projectors": 340,
+        "finite_memory_initial_root_forgetting": 5568,
+        "finite_word_balance_and_saturation_controls": 3,
+        "hidden_seed_forward_real_invariance": 480,
+        "independent_channel_vertices": 491520,
+        "independent_uniform_fiber_counts": 2048,
+        "indistinguishable_finite_prefixes": 578,
+        "literal_crt_vertices": 1920,
+        "literal_source_steps": 1025,
+        "missing_source_offset_mutation_failures": 400,
+        "natural_history_inverse_steps": 1536,
+        "normal_nonnormal_continuation_pairs": 2,
+        "same_future_distinct_hidden_root_controls": 6,
+        "source_corrected_hidden_ports": 480,
+        "three_rail_diagonal_projectors": 64
+      },
+      "program": "rails_probe.py",
+      "program_sha256": "28120d0353d0ac4e52ab367d5a42424be56a94db5a0dcf96591491e317fdd67c",
+      "receipt": "rails_receipt.json",
+      "receipt_sha256": "71ef7f1bee940b281ad2c32ba7041a56636573f071d5d626a0fd9b3f756de64a",
+      "status": "VERIFIED_FINITE_EXACT"
+    },
+    {
+      "counts": {
+        "closed_form_exact_controls": 13,
+        "exact_carry_information_decomposition": 49,
+        "exact_carry_vertices": 24256,
+        "exact_conditional_balance": 49,
+        "exact_observer_correction": 49,
+        "exact_transcript_change_identity": 49,
+        "full_clock_zero_uncertainty_controls": 9,
+        "independent_CRT_proxy_checks": 224,
+        "literal_fraction_source_steps": 257
+      },
+      "program": "entropy_probe.py",
+      "program_sha256": "2688a8f93a498bdc5922d72449e1cf8956b58b2404b34c9807361abce709452f",
+      "receipt": "entropy_receipt.json",
+      "receipt_sha256": "c9949d9224b307a0f366fbfb0ffdfec2d9c3c106f23caef643d9c9aae8eaedd4",
+      "status": "passed"
+    }
+  ],
+  "frozen_proof_sha256": {
+    "CURRENT_CHART.md": "f2b2b101ee4fecf9a61bf70125b4cceb91c59ebf5195b0ecca53233e4b47247c",
+    "INFORMATION.md": "35d16678404c5ceaf396c209d62a6bade5429ad23b3ba5d181b5be19df8ceb06",
+    "TRANSFER.md": "4144efdf0e885e4f153ad5eecd904867cf5e73a884d876028f60992be8d44a77"
+  },
+  "hosted_ci": {
+    "new_commit_state": "not_yet_published_at_receipt_creation",
+    "no_future_success_claimed": true,
+    "parent_commit": "b176eb20da6843a4adcc360862988fed712c1a60",
+    "parent_pull_request": 822,
+    "parent_workflows_observed_successful": 4
+  },
+  "not_established": [
+    "effective finite onset for the current-chart estimate",
+    "source-specific chronological signed-current cancellation",
+    "pi normality",
+    "physical quantum or gravitational identification"
+  ],
+  "parent_commit": "b176eb20da6843a4adcc360862988fed712c1a60",
+  "python": "3.12.16",
+  "required_gates": [
+    {
+      "byte_identical_archives": 17,
+      "command": "python scripts/verify_provenance.py",
+      "exit_code": 0,
+      "items": 72,
+      "namespace_migrations": 55,
+      "output": "provenance_gate.log"
+    },
+    {
+      "command": "python -m unittest discover -s tests -p 'test_*.py'",
+      "duration_seconds": 1756.47,
+      "exit_code": 0,
+      "output": "full_suite_gate.log",
+      "runs_this_task": 1,
+      "scope": "inherited runtime/test tree; no runtime or test changes in packet",
+      "skipped": 2,
+      "tests_run": 15092
+    },
+    {
+      "command": "python scripts/observer_foundations_probe.py",
+      "exit_code": 0,
+      "output": "observer_gate.log"
+    },
+    {
+      "command": "python scripts/ordinal_succ_report_probe.py",
+      "exit_code": 0,
+      "output": "ordinal_gate.log"
+    },
+    {
+      "command": "python scripts/build_math_memory.py --check",
+      "exit_code": 0,
+      "output": "catalog_gate.log",
+      "previous_source_documents": 4300,
+      "source_documents": 4316,
+      "warnings": 178,
+      "warnings_bytewise_equal_as_json_to_parent": true
+    }
+  ],
+  "research_date": "2026-12-09",
+  "review_scope": "Root plus three same-model delegates with distinct arithmetic, information, Fourier and finite-measure derivations; not independent external referees or formal verification.",
+  "schema_version": 1
+}

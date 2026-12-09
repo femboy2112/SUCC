@@ -1,0 +1,139 @@
+{
+  "status": "VERIFIED_FINITE_EXACT",
+  "counts": {
+    "direct_transported_atoms": 8984,
+    "direct_measure_duhamel_identities": 6,
+    "direct_transported_character_checks": 152,
+    "direct_bernoulli_birth_norms": 12,
+    "direct_bernoulli_orthogonality_checks": 14,
+    "direct_screen_green_checks": 4,
+    "periodic_decoder_tail_controls": 36,
+    "exact_green_conditional_variance_controls": 3,
+    "known_lock_variance_controls": 1
+  },
+  "rows": [
+    {
+      "base": 2,
+      "screen": 5,
+      "control": "source_or_signed_control",
+      "modulus": 32,
+      "final_screen": 21,
+      "integer_currents": {
+        "1": -4,
+        "2": 7,
+        "3": -10,
+        "4": 13
+      },
+      "birth_energies": [
+        "0",
+        "1/8",
+        "5/128",
+        "5/2048"
+      ]
+    },
+    {
+      "base": 2,
+      "screen": 5,
+      "control": "zero_current_lock",
+      "modulus": 32,
+      "final_screen": 0,
+      "integer_currents": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "birth_energies": [
+        "0",
+        "1/8",
+        "5/128",
+        "5/2048"
+      ]
+    },
+    {
+      "base": 4,
+      "screen": 3,
+      "control": "source_or_signed_control",
+      "modulus": 64,
+      "final_screen": 7,
+      "integer_currents": {
+        "1": -4,
+        "2": 7
+      },
+      "birth_energies": [
+        "5/32",
+        "85/8192"
+      ]
+    },
+    {
+      "base": 4,
+      "screen": 3,
+      "control": "zero_current_lock",
+      "modulus": 64,
+      "final_screen": 0,
+      "integer_currents": {
+        "1": 0,
+        "2": 0
+      },
+      "birth_energies": [
+        "5/32",
+        "85/8192"
+      ]
+    },
+    {
+      "base": 16,
+      "screen": 3,
+      "control": "source_or_signed_control",
+      "modulus": 4096,
+      "final_screen": 1853,
+      "integer_currents": {
+        "1": 182,
+        "2": 317
+      },
+      "birth_energies": []
+    },
+    {
+      "base": 16,
+      "screen": 3,
+      "control": "zero_current_lock",
+      "modulus": 4096,
+      "final_screen": 0,
+      "integer_currents": {
+        "1": 0,
+        "2": 0
+      },
+      "birth_energies": []
+    }
+  ],
+  "conditional_variance_controls": [
+    {
+      "L": 1,
+      "R": "42352590476808961564/64886601432619131175521",
+      "V": "209134813349913111530/64886601432619131175521",
+      "J": "63942840731059/392791324966362",
+      "epsilon": "263/33280"
+    },
+    {
+      "L": 2,
+      "R": "713020885/281475010265089",
+      "V": "49658770157000989/12820905242564538861",
+      "J": "63942840731059/392791324966362",
+      "epsilon": "263/8519680"
+    },
+    {
+      "L": 3,
+      "R": "0",
+      "V": "761190048334/196395662483181",
+      "J": "63942840731059/392791324966362",
+      "epsilon": "263/2181038080"
+    },
+    {
+      "control": "known_zero_lock",
+      "R": "0",
+      "V": "0",
+      "J": "1/6"
+    }
+  ],
+  "target_sha256": "61f01ad767a930835cee520e7a57e239547d9d7714cf2cd630bd7e656a4908ea",
+  "scope": "Independent direct signed-histogram pushforwards and cyclotomic checks; no distribution or asymptotic inference."
+}

@@ -1,0 +1,26 @@
+{
+  "arithmetic": "exact integers and Fraction; cyclotomic coefficient vectors",
+  "counts": {
+    "actual_gluing": 47,
+    "current_tapes": 4,
+    "direct_cyclotomic_B1": 2864,
+    "direct_pushforward_histograms": 36,
+    "exact_transported_phase": 37600,
+    "grid_invisible_character_checks": 13536,
+    "literal_fraction_source_steps": 99,
+    "orthogonal_energy_sums": 188,
+    "transported_band_energy_terms": 2396,
+    "unique_birth_selection": 37600
+  },
+  "max_screen": 48,
+  "mutations": {
+    "wrong_birth_index_detected": 4792,
+    "wrong_current_sign_detected": 8126,
+    "wrong_transport_multiplier_detected": 8640
+  },
+  "parent_commit": "b176eb20da6843a4adcc360862988fed712c1a60",
+  "python": "3.12.16",
+  "scope": "Finite identities and controls only. A single-screen phase or Green norm is not an asymptotic time-average bound.",
+  "source_sha256": "61f01ad767a930835cee520e7a57e239547d9d7714cf2cd630bd7e656a4908ea",
+  "status": "PASS"
+}
