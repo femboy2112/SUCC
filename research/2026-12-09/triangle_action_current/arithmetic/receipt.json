@@ -1,0 +1,508 @@
+{
+  "arithmetic": "integer and Fraction only",
+  "controls": {
+    "coherent_lock_mass": "5/8",
+    "constant_complement_null": true,
+    "correct_current": [
+      "5/8",
+      "0"
+    ],
+    "exact_phase_mutations_rejected": 2,
+    "missing_doubled_displacement": [
+      "5/4",
+      "0"
+    ],
+    "outside_support_rejected": true,
+    "reversed_sign_current": [
+      "15/8",
+      "0"
+    ],
+    "wrong_first_moment_rejected": true
+  },
+  "current_identities": [
+    {
+      "B": 32,
+      "H": 4,
+      "certified_envelope_bound": "9",
+      "exact_max_envelope": "15/32",
+      "order": 1,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 128,
+      "stride": 1,
+      "support_points": 23,
+      "window_mass": "5/8"
+    },
+    {
+      "B": 32,
+      "H": 2,
+      "certified_envelope_bound": "9",
+      "exact_max_envelope": "27/64",
+      "order": 1,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 64,
+      "stride": 3,
+      "support_points": 23,
+      "window_mass": "5/8"
+    },
+    {
+      "B": 32,
+      "H": 2,
+      "certified_envelope_bound": "45/2",
+      "exact_max_envelope": "75/512",
+      "order": 2,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 64,
+      "stride": 1,
+      "support_points": 23,
+      "window_mass": "5/8"
+    },
+    {
+      "B": 32,
+      "H": 2,
+      "certified_envelope_bound": "1155/4",
+      "exact_max_envelope": "735/4096",
+      "order": 3,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 64,
+      "stride": 1,
+      "support_points": 23,
+      "window_mass": "5/8"
+    },
+    {
+      "B": 64,
+      "H": 7,
+      "certified_envelope_bound": "9",
+      "exact_max_envelope": "123/256",
+      "order": 1,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 448,
+      "stride": 1,
+      "support_points": 47,
+      "window_mass": "5/8"
+    },
+    {
+      "B": 64,
+      "H": 3,
+      "certified_envelope_bound": "9",
+      "exact_max_envelope": "117/256",
+      "order": 1,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 192,
+      "stride": 3,
+      "support_points": 47,
+      "window_mass": "5/8"
+    },
+    {
+      "B": 64,
+      "H": 4,
+      "certified_envelope_bound": "405/8",
+      "exact_max_envelope": "1667/8192",
+      "order": 2,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 256,
+      "stride": 1,
+      "support_points": 47,
+      "window_mass": "5/8"
+    },
+    {
+      "B": 64,
+      "H": 2,
+      "certified_envelope_bound": "405/8",
+      "exact_max_envelope": "8483/32768",
+      "order": 2,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 128,
+      "stride": 3,
+      "support_points": 47,
+      "window_mass": "5/8"
+    },
+    {
+      "B": 64,
+      "H": 3,
+      "certified_envelope_bound": "1155/4",
+      "exact_max_envelope": "50505/262144",
+      "order": 3,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 192,
+      "stride": 1,
+      "support_points": 47,
+      "window_mass": "5/8"
+    },
+    {
+      "B": 127,
+      "H": 7,
+      "certified_envelope_bound": "576/127",
+      "exact_max_envelope": "559392/2048383",
+      "order": 1,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 889,
+      "stride": 1,
+      "support_points": 96,
+      "window_mass": "162588960/260144641"
+    },
+    {
+      "B": 127,
+      "H": 5,
+      "certified_envelope_bound": "1152/127",
+      "exact_max_envelope": "979776/2048383",
+      "order": 1,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 635,
+      "stride": 3,
+      "support_points": 96,
+      "window_mass": "162588960/260144641"
+    },
+    {
+      "B": 127,
+      "H": 7,
+      "certified_envelope_bound": "829440/16129",
+      "exact_max_envelope": "46133943106/231268585849",
+      "order": 2,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 889,
+      "stride": 1,
+      "support_points": 96,
+      "window_mass": "2622421395360/4195872914689"
+    },
+    {
+      "B": 127,
+      "H": 3,
+      "certified_envelope_bound": "829440/16129",
+      "exact_max_envelope": "21222064736/99115108221",
+      "order": 2,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 381,
+      "stride": 3,
+      "support_points": 96,
+      "window_mass": "2622421395360/4195872914689"
+    },
+    {
+      "B": 127,
+      "H": 5,
+      "certified_envelope_bound": "605552640/2048383",
+      "exact_max_envelope": "90923631181824/532875860165503",
+      "order": 3,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 635,
+      "stride": 1,
+      "support_points": 96,
+      "window_mass": "42297026621031840/67675234241018881"
+    },
+    {
+      "B": 127,
+      "H": 2,
+      "certified_envelope_bound": "255467520/2048383",
+      "exact_max_envelope": "75018792038400/532875860165503",
+      "order": 3,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 254,
+      "stride": 3,
+      "support_points": 96,
+      "window_mass": "42297026621031840/67675234241018881"
+    },
+    {
+      "B": 257,
+      "H": 7,
+      "certified_envelope_bound": "576/257",
+      "exact_max_envelope": "2356512/16974593",
+      "order": 1,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 1799,
+      "stride": 1,
+      "support_points": 192,
+      "window_mass": "2726546880/4362470401"
+    },
+    {
+      "B": 257,
+      "H": 7,
+      "certified_envelope_bound": "1728/257",
+      "exact_max_envelope": "6556896/16974593",
+      "order": 1,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 1799,
+      "stride": 3,
+      "support_points": 192,
+      "window_mass": "2726546880/4362470401"
+    },
+    {
+      "B": 257,
+      "H": 7,
+      "certified_envelope_bound": "829440/66049",
+      "exact_max_envelope": "73833761280/1121154893057",
+      "order": 2,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 1799,
+      "stride": 1,
+      "support_points": 192,
+      "window_mass": "180085508886720/288136807515649"
+    },
+    {
+      "B": 257,
+      "H": 6,
+      "certified_envelope_bound": "5184000/66049",
+      "exact_max_envelope": "881797547680/3363464679171",
+      "order": 2,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 1542,
+      "stride": 3,
+      "support_points": 192,
+      "window_mass": "180085508886720/288136807515649"
+    },
+    {
+      "B": 257,
+      "H": 7,
+      "certified_envelope_bound": "2043740160/16974593",
+      "exact_max_envelope": "5914907533762560/74051159531521793",
+      "order": 3,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 1799,
+      "stride": 1,
+      "support_points": 192,
+      "window_mass": "11894467459394393280/19031147999601100801"
+    },
+    {
+      "B": 257,
+      "H": 4,
+      "certified_envelope_bound": "6897623040/16974593",
+      "exact_max_envelope": "16342168723292160/74051159531521793",
+      "order": 3,
+      "phase_measure_identity": true,
+      "pointwise_difference_checks": 1028,
+      "stride": 3,
+      "support_points": 192,
+      "window_mass": "11894467459394393280/19031147999601100801"
+    }
+  ],
+  "exponent_checks": [
+    {
+      "one_H": [
+        "8/9",
+        "-2/3",
+        "2/9"
+      ],
+      "one_error": [
+        "-1/9",
+        "1/3",
+        "2/9"
+      ],
+      "order": 1,
+      "two_H": [
+        "9/10",
+        "-4/5",
+        "1/5"
+      ],
+      "two_error": [
+        "-1/10",
+        "1/5",
+        "1/5"
+      ]
+    },
+    {
+      "one_H": [
+        "14/15",
+        "-4/5",
+        "2/15"
+      ],
+      "one_error": [
+        "-2/15",
+        "2/5",
+        "4/15"
+      ],
+      "order": 2,
+      "two_H": [
+        "17/18",
+        "-8/9",
+        "1/9"
+      ],
+      "two_error": [
+        "-1/9",
+        "2/9",
+        "2/9"
+      ]
+    },
+    {
+      "one_H": [
+        "20/21",
+        "-6/7",
+        "2/21"
+      ],
+      "one_error": [
+        "-1/7",
+        "3/7",
+        "2/7"
+      ],
+      "order": 3,
+      "two_H": [
+        "25/26",
+        "-12/13",
+        "1/13"
+      ],
+      "two_error": [
+        "-3/26",
+        "3/13",
+        "3/13"
+      ]
+    },
+    {
+      "one_H": [
+        "26/27",
+        "-8/9",
+        "2/27"
+      ],
+      "one_error": [
+        "-4/27",
+        "4/9",
+        "8/27"
+      ],
+      "order": 4,
+      "two_H": [
+        "33/34",
+        "-16/17",
+        "1/17"
+      ],
+      "two_error": [
+        "-2/17",
+        "4/17",
+        "4/17"
+      ]
+    },
+    {
+      "one_H": [
+        "32/33",
+        "-10/11",
+        "2/33"
+      ],
+      "one_error": [
+        "-5/33",
+        "5/11",
+        "10/33"
+      ],
+      "order": 5,
+      "two_H": [
+        "41/42",
+        "-20/21",
+        "1/21"
+      ],
+      "two_error": [
+        "-5/42",
+        "5/21",
+        "5/21"
+      ]
+    },
+    {
+      "one_H": [
+        "38/39",
+        "-12/13",
+        "2/39"
+      ],
+      "one_error": [
+        "-2/13",
+        "6/13",
+        "4/13"
+      ],
+      "order": 6,
+      "two_H": [
+        "49/50",
+        "-24/25",
+        "1/25"
+      ],
+      "two_error": [
+        "-3/25",
+        "6/25",
+        "6/25"
+      ]
+    },
+    {
+      "one_H": [
+        "44/45",
+        "-14/15",
+        "2/45"
+      ],
+      "one_error": [
+        "-7/45",
+        "7/15",
+        "14/45"
+      ],
+      "order": 7,
+      "two_H": [
+        "57/58",
+        "-28/29",
+        "1/29"
+      ],
+      "two_error": [
+        "-7/58",
+        "7/29",
+        "7/29"
+      ]
+    },
+    {
+      "one_H": [
+        "50/51",
+        "-16/17",
+        "2/51"
+      ],
+      "one_error": [
+        "-8/51",
+        "8/17",
+        "16/51"
+      ],
+      "order": 8,
+      "two_H": [
+        "65/66",
+        "-32/33",
+        "1/33"
+      ],
+      "two_error": [
+        "-4/33",
+        "8/33",
+        "8/33"
+      ]
+    }
+  ],
+  "moment_checks": {
+    "k2_derivative_coefficient_bound": 360,
+    "moment_equalities": 15,
+    "polynomial_equalities": 504
+  },
+  "scope": "finite identities and calibrated mutations; no selected-current or normality estimate",
+  "source": "literal four-lane recurrence; zero seed; no imported pi digits",
+  "source_charts": [
+    {
+      "B": 32,
+      "N": 65,
+      "primary_replays": 260,
+      "source_formula_checks": 65,
+      "state_sha256": "cc971b8d99433a2587422abb1970a5fd8c73e93dbabd9f255595bcc77c07bbf5",
+      "terminal_ports": 74,
+      "terminal_transport_checks": 32
+    },
+    {
+      "B": 64,
+      "N": 129,
+      "primary_replays": 516,
+      "source_formula_checks": 129,
+      "state_sha256": "3992ab896469108b0783973010321b25f3edbc29bb36ed5b64862071f996da2c",
+      "terminal_ports": 133,
+      "terminal_transport_checks": 64
+    },
+    {
+      "B": 127,
+      "N": 255,
+      "primary_replays": 1020,
+      "source_formula_checks": 255,
+      "state_sha256": "23a6be95d39c3d473f70a5d029bd47d1971998b91469987c81ec649635ebc4ab",
+      "terminal_ports": 236,
+      "terminal_transport_checks": 127
+    },
+    {
+      "B": 257,
+      "N": 515,
+      "primary_replays": 2060,
+      "source_formula_checks": 515,
+      "state_sha256": "bbbf792d8cb04c7d3eaf652ad5a7d5012ab9757dfef3ecfcef913caf77fbc99a",
+      "terminal_ports": 434,
+      "terminal_transport_checks": 257
+    }
+  ],
+  "status": "all exact finite checks passed"
+}

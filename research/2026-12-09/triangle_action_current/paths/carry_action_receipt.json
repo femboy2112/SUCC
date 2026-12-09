@@ -1,0 +1,228 @@
+{
+  "status": "PASS",
+  "source_sha256": "a89b2941c20eaf5ae90e5d45e3dfcc161b929b751eca0d5ab4a936d3cb1dfd4b",
+  "method": "exact Fraction phase dictionaries; independent occupation enumeration; prime cyclotomic mutation controls",
+  "counts": {
+    "exact_all_flux_dictionary_equalities": 108,
+    "selected_seed_equalities": 324,
+    "neutral_boundary_equalities": 108,
+    "four_lane_source_equalities": 34,
+    "actual_bbp_all_flux_equalities": 36,
+    "neutral_path_budget_checks": 15731,
+    "nontrivial_neutral_path_budget_checks": 6896,
+    "inherited_first_resonance_recoveries": 4,
+    "beyond_first_resonance_equalities": 4,
+    "boundary_projection_mutation_detected": 1,
+    "omit_terminal_mutation_detected_cyclotomically": 1,
+    "reverse_source_mutation_detected_cyclotomically": 1,
+    "constant_source_exact_nulls": 4,
+    "actual_source_carry_budget_checks": 35415,
+    "actual_source_nontrivial_budget_checks": 15252,
+    "sharp_integer_budget_attaining_controls": 27,
+    "overstrengthened_budget_mutations_refuted_exactly": 12
+  },
+  "carry_budget_cases": [
+    {
+      "base": 2,
+      "order_k": 3,
+      "maximum_carry_l1": 2
+    },
+    {
+      "base": 3,
+      "order_k": 4,
+      "maximum_carry_l1": 2
+    },
+    {
+      "base": 5,
+      "order_k": 6,
+      "maximum_carry_l1": 2
+    },
+    {
+      "base": 16,
+      "order_k": 17,
+      "maximum_carry_l1": 2
+    },
+    {
+      "base": 2,
+      "order_k": 8,
+      "maximum_carry_l1": 6
+    },
+    {
+      "base": 3,
+      "order_k": 10,
+      "maximum_carry_l1": 6
+    },
+    {
+      "base": 5,
+      "order_k": 13,
+      "maximum_carry_l1": 4
+    },
+    {
+      "base": 16,
+      "order_k": 32,
+      "maximum_carry_l1": 2
+    }
+  ],
+  "sharp_integer_budget_attaining_fixtures": [
+    {
+      "base": 2,
+      "positive_carry_mass": 1,
+      "minimum_balanced_order_k": 3,
+      "exact_action_absolute": "5/11",
+      "reverse_triangle_slack": 4
+    },
+    {
+      "base": 2,
+      "positive_carry_mass": 2,
+      "minimum_balanced_order_k": 4,
+      "exact_action_absolute": "10/11",
+      "reverse_triangle_slack": 4
+    },
+    {
+      "base": 2,
+      "positive_carry_mass": 3,
+      "minimum_balanced_order_k": 5,
+      "exact_action_absolute": "15/11",
+      "reverse_triangle_slack": 4
+    },
+    {
+      "base": 3,
+      "positive_carry_mass": 1,
+      "minimum_balanced_order_k": 4,
+      "exact_action_absolute": "5/11",
+      "reverse_triangle_slack": 4
+    },
+    {
+      "base": 3,
+      "positive_carry_mass": 2,
+      "minimum_balanced_order_k": 6,
+      "exact_action_absolute": "10/11",
+      "reverse_triangle_slack": 4
+    },
+    {
+      "base": 3,
+      "positive_carry_mass": 3,
+      "minimum_balanced_order_k": 8,
+      "exact_action_absolute": "15/11",
+      "reverse_triangle_slack": 4
+    },
+    {
+      "base": 5,
+      "positive_carry_mass": 1,
+      "minimum_balanced_order_k": 6,
+      "exact_action_absolute": "5/11",
+      "reverse_triangle_slack": 4
+    },
+    {
+      "base": 5,
+      "positive_carry_mass": 2,
+      "minimum_balanced_order_k": 10,
+      "exact_action_absolute": "10/11",
+      "reverse_triangle_slack": 4
+    },
+    {
+      "base": 5,
+      "positive_carry_mass": 3,
+      "minimum_balanced_order_k": 14,
+      "exact_action_absolute": "15/11",
+      "reverse_triangle_slack": 4
+    },
+    {
+      "base": 16,
+      "positive_carry_mass": 1,
+      "minimum_balanced_order_k": 17,
+      "exact_action_absolute": "5/11",
+      "reverse_triangle_slack": 4
+    },
+    {
+      "base": 16,
+      "positive_carry_mass": 2,
+      "minimum_balanced_order_k": 32,
+      "exact_action_absolute": "10/11",
+      "reverse_triangle_slack": 4
+    },
+    {
+      "base": 16,
+      "positive_carry_mass": 3,
+      "minimum_balanced_order_k": 47,
+      "exact_action_absolute": "15/11",
+      "reverse_triangle_slack": 4
+    }
+  ],
+  "floating_diagnostics_not_certificates": [
+    {
+      "base": 2,
+      "k": 5,
+      "scale": 1,
+      "relative_defect_float": 0.0026415688014522105,
+      "proved_upper_bound_evaluated_float": 0.4353810391618676,
+      "sharp_carry_upper_bound_evaluated_float": 0.1567371740982723
+    },
+    {
+      "base": 2,
+      "k": 5,
+      "scale": 13,
+      "relative_defect_float": 1.566410788081837e-05,
+      "proved_upper_bound_evaluated_float": 0.0025762191666382703,
+      "sharp_carry_upper_bound_evaluated_float": 0.0009274388999897773
+    },
+    {
+      "base": 3,
+      "k": 7,
+      "scale": 1,
+      "relative_defect_float": 0.001307563863831252,
+      "proved_upper_bound_evaluated_float": 0.2133367091893151,
+      "sharp_carry_upper_bound_evaluated_float": 0.06966096626589881
+    },
+    {
+      "base": 3,
+      "k": 7,
+      "scale": 13,
+      "relative_defect_float": 7.753241116233926e-06,
+      "proved_upper_bound_evaluated_float": 0.0012623473916527524,
+      "sharp_carry_upper_bound_evaluated_float": 0.0004121950666621232
+    },
+    {
+      "base": 16,
+      "k": 17,
+      "scale": 1,
+      "relative_defect_float": 1.3318499643437632e-18,
+      "proved_upper_bound_evaluated_float": 0.022368910278716396,
+      "sharp_carry_upper_bound_evaluated_float": 0.017415241566474702
+    },
+    {
+      "base": 16,
+      "k": 17,
+      "scale": 13,
+      "relative_defect_float": 7.890372800004408e-21,
+      "proved_upper_bound_evaluated_float": 0.0001323604158503929,
+      "sharp_carry_upper_bound_evaluated_float": 0.0001030487666655308
+    },
+    {
+      "base": 16,
+      "k": 32,
+      "scale": 1,
+      "relative_defect_float": 1.4256994498508287e-09,
+      "proved_upper_bound_evaluated_float": 0.07925869939586709,
+      "sharp_carry_upper_bound_evaluated_float": 0.06966096626589881
+    },
+    {
+      "base": 16,
+      "k": 32,
+      "scale": 13,
+      "relative_defect_float": 8.453096594603393e-12,
+      "proved_upper_bound_evaluated_float": 0.0004689863869577935,
+      "sharp_carry_upper_bound_evaluated_float": 0.0004121950666621232
+    }
+  ],
+  "boundary_control": {
+    "selected_zero_seed_second_moment": 16,
+    "neutral_seed_ensemble_second_moment": 4
+  },
+  "limits": [
+    "finite validation only",
+    "no selected asymptotic cancellation",
+    "no physical quantization",
+    "full repo gates handled separately"
+  ]
+}
