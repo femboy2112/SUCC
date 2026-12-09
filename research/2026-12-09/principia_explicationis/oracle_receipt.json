@@ -1,0 +1,113 @@
+{
+  "counts": {
+    "chiral_checks": 168,
+    "fold_cells": 84,
+    "fold_members": 336,
+    "past_bit_cells": 126,
+    "past_bit_cross_branch": 504,
+    "past_bit_members": 504,
+    "positive_source_transitions": 2047
+  },
+  "example": {
+    "clock_modulus": 1024,
+    "current_neutral_bits": 17,
+    "current_neutral_value": 29696,
+    "past_bit_index_zero_based": 9,
+    "past_bits_by_clock": {
+      "16": 0,
+      "496": 1
+    },
+    "possible_clock_residues": [
+      16,
+      496
+    ],
+    "remembered_lag": 2
+  },
+  "rows": [
+    {
+      "T": 4,
+      "ell": 3,
+      "fibers": 1,
+      "m": 7,
+      "r": 1
+    },
+    {
+      "T": 6,
+      "ell": 5,
+      "fibers": 4,
+      "m": 9,
+      "r": 1
+    },
+    {
+      "T": 8,
+      "ell": 7,
+      "fibers": 16,
+      "m": 11,
+      "r": 1
+    },
+    {
+      "T": 5,
+      "ell": 4,
+      "fibers": 1,
+      "m": 9,
+      "r": 2
+    },
+    {
+      "T": 7,
+      "ell": 6,
+      "fibers": 4,
+      "m": 11,
+      "r": 2
+    },
+    {
+      "T": 9,
+      "ell": 8,
+      "fibers": 16,
+      "m": 13,
+      "r": 2
+    },
+    {
+      "T": 6,
+      "ell": 5,
+      "fibers": 1,
+      "m": 11,
+      "r": 3
+    },
+    {
+      "T": 8,
+      "ell": 7,
+      "fibers": 4,
+      "m": 13,
+      "r": 3
+    },
+    {
+      "T": 10,
+      "ell": 9,
+      "fibers": 16,
+      "m": 15,
+      "r": 3
+    },
+    {
+      "T": 7,
+      "ell": 6,
+      "fibers": 1,
+      "m": 13,
+      "r": 4
+    },
+    {
+      "T": 9,
+      "ell": 8,
+      "fibers": 4,
+      "m": 15,
+      "r": 4
+    },
+    {
+      "T": 11,
+      "ell": 10,
+      "fibers": 16,
+      "m": 17,
+      "r": 4
+    }
+  ],
+  "scope": "Exact literal rational poles reduced in a forward recurrence; finite modular replay only."
+}

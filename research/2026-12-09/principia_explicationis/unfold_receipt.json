@@ -1,0 +1,124 @@
+{
+  "counts": {
+    "finiteFoldCells": 84,
+    "finiteFoldMembers": 336,
+    "branchSeparations": 168,
+    "chartSquares": 56,
+    "chartIsometryPairs": 196,
+    "exactReconstructionResidues": 25,
+    "exactReconstructionFailures": 0,
+    "retrodictionFilters": 25600,
+    "retrodictionMutations": 20
+  },
+  "rows": [
+    {
+      "r": 1,
+      "neutralBits": 7,
+      "unwrappedBits": 3,
+      "enumeratedBits": 4,
+      "fibers": 1,
+      "pointsPerFiber": 4,
+      "pointsPerBranch": 2
+    },
+    {
+      "r": 1,
+      "neutralBits": 9,
+      "unwrappedBits": 5,
+      "enumeratedBits": 6,
+      "fibers": 4,
+      "pointsPerFiber": 4,
+      "pointsPerBranch": 2
+    },
+    {
+      "r": 1,
+      "neutralBits": 11,
+      "unwrappedBits": 7,
+      "enumeratedBits": 8,
+      "fibers": 16,
+      "pointsPerFiber": 4,
+      "pointsPerBranch": 2
+    },
+    {
+      "r": 2,
+      "neutralBits": 9,
+      "unwrappedBits": 4,
+      "enumeratedBits": 5,
+      "fibers": 1,
+      "pointsPerFiber": 4,
+      "pointsPerBranch": 2
+    },
+    {
+      "r": 2,
+      "neutralBits": 11,
+      "unwrappedBits": 6,
+      "enumeratedBits": 7,
+      "fibers": 4,
+      "pointsPerFiber": 4,
+      "pointsPerBranch": 2
+    },
+    {
+      "r": 2,
+      "neutralBits": 13,
+      "unwrappedBits": 8,
+      "enumeratedBits": 9,
+      "fibers": 16,
+      "pointsPerFiber": 4,
+      "pointsPerBranch": 2
+    },
+    {
+      "r": 3,
+      "neutralBits": 11,
+      "unwrappedBits": 5,
+      "enumeratedBits": 6,
+      "fibers": 1,
+      "pointsPerFiber": 4,
+      "pointsPerBranch": 2
+    },
+    {
+      "r": 3,
+      "neutralBits": 13,
+      "unwrappedBits": 7,
+      "enumeratedBits": 8,
+      "fibers": 4,
+      "pointsPerFiber": 4,
+      "pointsPerBranch": 2
+    },
+    {
+      "r": 3,
+      "neutralBits": 15,
+      "unwrappedBits": 9,
+      "enumeratedBits": 10,
+      "fibers": 16,
+      "pointsPerFiber": 4,
+      "pointsPerBranch": 2
+    },
+    {
+      "r": 4,
+      "neutralBits": 13,
+      "unwrappedBits": 6,
+      "enumeratedBits": 7,
+      "fibers": 1,
+      "pointsPerFiber": 4,
+      "pointsPerBranch": 2
+    },
+    {
+      "r": 4,
+      "neutralBits": 15,
+      "unwrappedBits": 8,
+      "enumeratedBits": 9,
+      "fibers": 4,
+      "pointsPerFiber": 4,
+      "pointsPerBranch": 2
+    },
+    {
+      "r": 4,
+      "neutralBits": 17,
+      "unwrappedBits": 10,
+      "enumeratedBits": 11,
+      "fibers": 16,
+      "pointsPerFiber": 4,
+      "pointsPerBranch": 2
+    }
+  ],
+  "notes": "Exact modular replay on the actual rational four-pole rails; no statistical or limiting inference. The branch bit is of (F_plus-F_minus)/2, not an assumption of physical access."
+}
