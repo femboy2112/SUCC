@@ -64,7 +64,7 @@ uniformly over j,K satisfying PT-APERTURE. The rational correction is absorbed b
 Corollary: for K->infinity with K<=C loglog N and j=0, all fixed mixed Fourier coefficients with h!=0 vanish, even if the backward marginal does not converge. By compactness of the circle product, every limiting joint law of the actual forward/backward prime labels on either eta band has Haar forward marginal independent of its own backward marginal: Fourier uniqueness gives the product law, since its h=0 coefficients are the backward marginal and all h!=0 coefficients vanish. This is source-selected averaging over a defined prime band, NOT over arbitrary seed defects or over the chronological late shell.
 
 Connection to the actual signed primordial vertex: for N=2B+1, these primes are born by B for sufficiently large B, and survive by PT-05; with retained bank 3,5 they are omitted depth-one charges. When K=1 they belong to the large-prime regime of OR-02 (up to its optional order cutoff); for larger K they can be a separately declared mesoscopic omitted bank, since p need not exceed B. Define
-    M_(N,K)=sum_(p in B(N,K))1/(p-1) ~ Li-band-mass/N times K,
+    M_(N,K)=sum_(p in B(N,K))1/(p-1) (comparable to Li-band-mass times K/N),
     V_(N,K,j)(h)=prod_(p in B(N,K)) [1+e(h b^j f_p/p)/(p-1)],
     f_p=-c_p^+(N).
 Here M is of order 1/(K log N). These are exactly the local full-order admission coefficient factors NO-08 for this bank, with calibrated terminal roots and a common EARLY transport clock j. PT-SIGNED at k=0 with sign -h bounds their weighted first-order sum by O_A(M log^(-A) N). Because |e(...)/(p-1)|<=1/(p-1), the convergent logarithm series gives
