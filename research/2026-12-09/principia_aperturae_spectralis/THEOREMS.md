@@ -23,9 +23,8 @@ GRH INPUT: for Dirichlet characters mod d,
 uniformly x>=2. This is the standard GRH explicit-formula bound for psi(x,chi) with prime powers removed (O(sqrt(x) log^2 x)); see Kedlaya analytic number theory notes https://kskedlaya.org/ant/chap-errorbounds2.html and https://kokunoyumeto.github.io/open-math-courses-public/courses/NT-DIRL/NT-DIRL-08.html (Theorem 6.1). Imprimitive character corrections are included in the uniform bound. Normalize Fourier coefficients on U_d by 1/phi(d). If F has support of density mu and |F|<=1 then Parseval and Cauchy-Schwarz give
     sum_chi |Fhat(chi)|<=sqrt(phi(d)*mu).
 Using the GRH input at both band endpoints (also any intermediate upper endpoint) gives
-    |sum_(p in I) log p (F(p)-Fhat(1))|
-       << sqrt(phi(d)*mu*X) log^2(dX)
-for zero-mean F; for nonzero mean use the corresponding Li/weighted-length main term, not subtract Fhat(1) at each integer. In particular a support indicator of density mu has log-weight sum mu |I|+O(sqrt(phi(d)*mu*X) log^2(dX)). This latter statement includes the principal error via the same Fourier bound. If d<X lower band endpoint, all primes in band are coprime to d; our asymptotic aperture below ensures this, and otherwise the hypotheses must require p coprime and retain excluded primes.
+    sum_(p in I) log p F(p) = Fhat(1) |I|
+       + O(sqrt(phi(d)*mu*X) log^2(dX)). In particular a support indicator of density mu has log-weight sum mu |I|+O(sqrt(phi(d)*mu*X) log^2(dX)). This latter statement includes the principal error via the same Fourier bound. If d<X lower band endpoint, all primes in band are coprime to d; our asymptotic aperture below ensures this, and otherwise the hypotheses must require p coprime and retain excluded primes.
 
 Use F=f e(-a u^(-1)/d), zero principal; full chosen eta class has constant reference density. Pay e(z/p)-1=O(|z|/X), hence for log-weighted mean over that actual eta band:
     |mean f(p) e([z]_p/p)| << K sqrt(d/X) log^2(dX)+|z|/X. (AS-PRIME)
