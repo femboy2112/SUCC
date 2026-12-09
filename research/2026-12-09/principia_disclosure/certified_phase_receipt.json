@@ -1,0 +1,105 @@
+{
+  "sourceSteps": 2049,
+  "exactTrigPhaseChecks": 5376,
+  "exactSingletonFlagChecks": 1344,
+  "coordinateError": "1/4096",
+  "results": [
+    {
+      "B": 64,
+      "h": 1,
+      "label": "selected",
+      "lowerNumerator": "91834",
+      "upperNumerator": "92525",
+      "denominator": "1000000"
+    },
+    {
+      "B": 64,
+      "h": 7,
+      "label": "selected",
+      "lowerNumerator": "152282",
+      "upperNumerator": "152915",
+      "denominator": "1000000"
+    },
+    {
+      "B": 64,
+      "h": 1,
+      "label": "alias",
+      "lowerNumerator": "999673",
+      "upperNumerator": "1000000",
+      "denominator": "1000000"
+    },
+    {
+      "B": 64,
+      "h": 7,
+      "label": "alias",
+      "lowerNumerator": "995883",
+      "upperNumerator": "996377",
+      "denominator": "1000000"
+    },
+    {
+      "B": 256,
+      "h": 1,
+      "label": "selected",
+      "lowerNumerator": "31487",
+      "upperNumerator": "32128",
+      "denominator": "1000000"
+    },
+    {
+      "B": 256,
+      "h": 7,
+      "label": "selected",
+      "lowerNumerator": "45533",
+      "upperNumerator": "46086",
+      "denominator": "1000000"
+    },
+    {
+      "B": 256,
+      "h": 1,
+      "label": "alias",
+      "lowerNumerator": "999737",
+      "upperNumerator": "1000000",
+      "denominator": "1000000"
+    },
+    {
+      "B": 256,
+      "h": 7,
+      "label": "alias",
+      "lowerNumerator": "998868",
+      "upperNumerator": "999358",
+      "denominator": "1000000"
+    },
+    {
+      "B": 1024,
+      "h": 1,
+      "label": "selected",
+      "lowerNumerator": "13838",
+      "upperNumerator": "14418",
+      "denominator": "1000000"
+    },
+    {
+      "B": 1024,
+      "h": 7,
+      "label": "selected",
+      "lowerNumerator": "7882",
+      "upperNumerator": "8460",
+      "denominator": "1000000"
+    },
+    {
+      "B": 1024,
+      "h": 1,
+      "label": "alias",
+      "lowerNumerator": "999751",
+      "upperNumerator": "1000000",
+      "denominator": "1000000"
+    },
+    {
+      "B": 1024,
+      "h": 7,
+      "label": "alias",
+      "lowerNumerator": "999533",
+      "upperNumerator": "1000000",
+      "denominator": "1000000"
+    }
+  ],
+  "notes": "Rigorous rational enclosures using alternating Machin intervals, exact phase grid rounding, degree-20 Taylor numerators with common denominator and uniform analytic remainder, then integer square-root outward rounding. No floating-point decision of a target verdict."
+}
