@@ -1,0 +1,122 @@
+{
+  "exact": {
+    "loop": 256,
+    "high": 42,
+    "tail": 126,
+    "rigid": 960,
+    "divis": 12,
+    "aperture": 6980,
+    "negative": 120
+  },
+  "diagnostics": [
+    {
+      "B": 8,
+      "actual_loop_abs": 0.32472824129566025,
+      "lock_loop_abs": 0.999999094476199,
+      "actual_TFD_neg_M12": 0.29056208333079,
+      "lock_TFD_neg_M12": 0.9992624219717893,
+      "bridge": [
+        {
+          "j": 8,
+          "early": 0,
+          "bad": 0,
+          "pair": 0
+        },
+        {
+          "j": 12,
+          "early": 4,
+          "bad": 0,
+          "pair": 0.08513989521086897
+        },
+        {
+          "j": 16,
+          "early": 8,
+          "bad": 0,
+          "pair": 0.4472757846525136
+        }
+      ]
+    },
+    {
+      "B": 16,
+      "actual_loop_abs": 0.3169159628674753,
+      "lock_loop_abs": 0.9999999588411762,
+      "actual_TFD_neg_M12": 0.2559172448414861,
+      "lock_TFD_neg_M12": 0.9992675144042212,
+      "bridge": [
+        {
+          "j": 16,
+          "early": 0,
+          "bad": 0,
+          "pair": 0
+        },
+        {
+          "j": 24,
+          "early": 8,
+          "bad": 0,
+          "pair": 0.11676899258161987
+        },
+        {
+          "j": 32,
+          "early": 16,
+          "bad": 0,
+          "pair": 0.4497821362398905
+        }
+      ]
+    },
+    {
+      "B": 32,
+      "actual_loop_abs": 0.13090740777759896,
+      "lock_loop_abs": 0.9999999984746385,
+      "actual_TFD_neg_M12": 0.1277660293136505,
+      "lock_TFD_neg_M12": 0.9992677479084683,
+      "bridge": [
+        {
+          "j": 32,
+          "early": 0,
+          "bad": 0,
+          "pair": 0
+        },
+        {
+          "j": 48,
+          "early": 16,
+          "bad": 0,
+          "pair": 0.12202777460288607
+        },
+        {
+          "j": 64,
+          "early": 32,
+          "bad": 0,
+          "pair": 0.4914316252944743
+        }
+      ]
+    },
+    {
+      "B": 64,
+      "actual_loop_abs": 0.06381972309873143,
+      "lock_loop_abs": 0.9999999999483669,
+      "actual_TFD_neg_M12": 0.09758823649335506,
+      "lock_TFD_neg_M12": 0.9992677565910869,
+      "bridge": [
+        {
+          "j": 64,
+          "early": 0,
+          "bad": 0,
+          "pair": 0
+        },
+        {
+          "j": 96,
+          "early": 32,
+          "bad": 0,
+          "pair": 0.12398114325757746
+        },
+        {
+          "j": 128,
+          "early": 64,
+          "bad": 0,
+          "pair": 0.4979635214718014
+        }
+      ]
+    }
+  ],
+  "scope": "Exact rational and integer checks; actual phase, pair concurrence and TFD numerical diagnostics use rounded phases and ordinary floating trigonometry. The proof, not these finite observations, establishes equivalences."
+}
