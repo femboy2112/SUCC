@@ -1,0 +1,198 @@
+{
+  "counts": {
+    "sourceSteps": 513,
+    "crtVertices": 496,
+    "kernelPairs": 175584,
+    "causalEnergyChecks": 20,
+    "causalOraclePairs": 51744,
+    "periodicRecurrenceChecks": 3968,
+    "periodicCompositionChecks": 1984,
+    "periodicDissipationChecks": 20,
+    "periodicOraclePairs": 32768,
+    "dcRetentions": 40,
+    "highpassFalsePasses": 5
+  },
+  "rows": [
+    {
+      "B": 16,
+      "H": 4,
+      "name": "raw",
+      "globalGreenE12": "5748341568",
+      "causalBandE12": "17659771595",
+      "periodicShortE12": "49517832622",
+      "periodicLongE12": "18288142153"
+    },
+    {
+      "B": 16,
+      "H": 4,
+      "name": "grouped",
+      "globalGreenE12": "5913409572",
+      "causalBandE12": "17752793347",
+      "periodicShortE12": "49878697265",
+      "periodicLongE12": "18509445850"
+    },
+    {
+      "B": 16,
+      "H": 4,
+      "name": "lock",
+      "globalGreenE12": "164478878659",
+      "causalBandE12": "130331301042",
+      "periodicShortE12": "165147617359",
+      "periodicLongE12": "164689313985"
+    },
+    {
+      "B": 16,
+      "H": 4,
+      "name": "constant",
+      "globalGreenE12": "166666666666",
+      "causalBandE12": "131310330800",
+      "periodicShortE12": "166666666666",
+      "periodicLongE12": "166666666666"
+    },
+    {
+      "B": 32,
+      "H": 5,
+      "name": "raw",
+      "globalGreenE12": "4846451117",
+      "causalBandE12": "16472377859",
+      "periodicShortE12": "54931500067",
+      "periodicLongE12": "18402839989"
+    },
+    {
+      "B": 32,
+      "H": 5,
+      "name": "grouped",
+      "globalGreenE12": "4933796407",
+      "causalBandE12": "16469954400",
+      "periodicShortE12": "55196428258",
+      "periodicLongE12": "18831486558"
+    },
+    {
+      "B": 32,
+      "H": 5,
+      "name": "lock",
+      "globalGreenE12": "165856803294",
+      "causalBandE12": "143168932939",
+      "periodicShortE12": "166124989778",
+      "periodicLongE12": "165930344423"
+    },
+    {
+      "B": 32,
+      "H": 5,
+      "name": "constant",
+      "globalGreenE12": "166666666666",
+      "causalBandE12": "143536858370",
+      "periodicShortE12": "166666666666",
+      "periodicLongE12": "166666666666"
+    },
+    {
+      "B": 64,
+      "H": 8,
+      "name": "raw",
+      "globalGreenE12": "1372313697",
+      "causalBandE12": "14180300631",
+      "periodicShortE12": "27417531014",
+      "periodicLongE12": "13557397380"
+    },
+    {
+      "B": 64,
+      "H": 8,
+      "name": "grouped",
+      "globalGreenE12": "1336893106",
+      "causalBandE12": "14151239705",
+      "periodicShortE12": "27443865826",
+      "periodicLongE12": "13558001580"
+    },
+    {
+      "B": 64,
+      "H": 8,
+      "name": "lock",
+      "globalGreenE12": "166050347458",
+      "causalBandE12": "146935643684",
+      "periodicShortE12": "166137685917",
+      "periodicLongE12": "166085923513"
+    },
+    {
+      "B": 64,
+      "H": 8,
+      "name": "constant",
+      "globalGreenE12": "166666666666",
+      "causalBandE12": "147226000648",
+      "periodicShortE12": "166666666666",
+      "periodicLongE12": "166666666666"
+    },
+    {
+      "B": 128,
+      "H": 11,
+      "name": "raw",
+      "globalGreenE12": "516201681",
+      "causalBandE12": "7176869382",
+      "periodicShortE12": "16603695241",
+      "periodicLongE12": "7056919757"
+    },
+    {
+      "B": 128,
+      "H": 11,
+      "name": "grouped",
+      "globalGreenE12": "498573218",
+      "causalBandE12": "7176377561",
+      "periodicShortE12": "16636392392",
+      "periodicLongE12": "7089921466"
+    },
+    {
+      "B": 128,
+      "H": 11,
+      "name": "lock",
+      "globalGreenE12": "165995471115",
+      "causalBandE12": "152705258728",
+      "periodicShortE12": "166072639019",
+      "periodicLongE12": "166025607938"
+    },
+    {
+      "B": 128,
+      "H": 11,
+      "name": "constant",
+      "globalGreenE12": "166666666666",
+      "causalBandE12": "153025862290",
+      "periodicShortE12": "166666666666",
+      "periodicLongE12": "166666666666"
+    },
+    {
+      "B": 256,
+      "H": 16,
+      "name": "raw",
+      "globalGreenE12": "406132105",
+      "causalBandE12": "4413499769",
+      "periodicShortE12": "9777849548",
+      "periodicLongE12": "4579134846"
+    },
+    {
+      "B": 256,
+      "H": 16,
+      "name": "grouped",
+      "globalGreenE12": "416213507",
+      "causalBandE12": "4398831074",
+      "periodicShortE12": "9748304543",
+      "periodicLongE12": "4565927413"
+    },
+    {
+      "B": 256,
+      "H": 16,
+      "name": "lock",
+      "globalGreenE12": "166281195649",
+      "causalBandE12": "156399416797",
+      "periodicShortE12": "166308280441",
+      "periodicLongE12": "166293526145"
+    },
+    {
+      "B": 256,
+      "H": 16,
+      "name": "constant",
+      "globalGreenE12": "166666666666",
+      "causalBandE12": "156586022178",
+      "periodicShortE12": "166666666666",
+      "periodicLongE12": "166666666666"
+    }
+  ],
+  "notes": "All assertions exact integer/rational. E12 values are truncated energy times 10^12; raw=literal rational terminal approximation, grouped=authenticated CRT projection, lock=changed seed control. Circular steady state is a finite wrapped fixture, not actual periodicity."
+}
