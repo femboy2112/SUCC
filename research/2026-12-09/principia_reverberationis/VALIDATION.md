@@ -18,7 +18,7 @@ Requires Python, NumPy, SciPy. Archive uses fixed timestamp, owner/group zero. N
 Exact Python assertions: 150 raw/difference Gram basis identities, 30 innovation pivot scalings, 12 positive transfer Gram tests; 2720 exhaustive finite fourth-root phase energy inequalities and 2720 Gamma transport comparisons, 10880 finite partition/energy aperture bounds (all, singleton, parity, split), 108 exact Laplace integrals of Laguerre modes, 513 original source transitions, 2 exact old-charge terminal denominator/primary/binary screen and zero interior block controls, 960 exact shifted coset-label memberships. Six scaled Ritz spectra n=1,8,32,128,512,2048 and 16 actual/alias phase diagnostics at B=64,256 for h=1,7, k=1,2; two Gauss-Laguerre quadrature orders compared, normalized modal sums and rigorous analytic truncation bounds checked in floating arithmetic. These are diagnostics, NOT interval certificates or infinite normality evidence. The source recurrence and alias/coset decisions are exact. At n=2048 the scaled innovation ratios to r!(r+1)! for r=0..4 are approximately [1,.9976877,.9924724,.9844030,.9735527]; the scaled Ritz roots are [0.6157742,2.1078947,4.5969699,8.3660949,14.1838782] compared with L_5^1 roots [0.6170309,2.1129660,4.6108332,8.3990670,14.2601031]. The proof does not fit those values.
 
 Selected and hostile comparison, k=1,h=1 (rounded floating):
-| B | phase history | |W| | E^B (early) | E^2B (full) |
+| B | phase history | abs(W) | E^B (early) | E^2B (full) |
 |---:|---|---:|---:|---:|
 |64|actual|0.092182945|0.0070545444|0.0051680480|
 |64|zero-word alias|0.999917732|0.0070545444|0.3384172146|
