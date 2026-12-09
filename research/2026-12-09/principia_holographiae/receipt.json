@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "counts": {
+    "referenceFiber": 4064,
+    "inclusionExclusion": 4064,
+    "sourceSteps": 2049,
+    "sourceOdd": 2049,
+    "births": 1212,
+    "screenAlias": 6,
+    "screenVertices": 2014,
+    "screenDigits": 2008,
+    "conditionalHistograms": 18,
+    "intervalDFT": 2940,
+    "weightedProjection": 72,
+    "entropyChain": 18,
+    "gravityNull": 63
+  },
+  "rows": [
+    {
+      "B": 32,
+      "logDenPerB": 11.64807026,
+      "logRealityPerB": 11.41015386,
+      "hiddenUnitLowerLogPerB": 8.60517333,
+      "hiddenUnitUpperLogPerB": 8.60517333,
+      "omittedPrimeCount": 72,
+      "alias": true,
+      "extraReadoutModulus": "5929",
+      "labels": [
+        {
+          "J": 1,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 560,
+          "TVdenominator": 1024,
+          "TV": 0.546875,
+          "conditionalEntropy": 1.94086892,
+          "conditionalMI": 0.65053702
+        },
+        {
+          "J": 4,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 860,
+          "TVdenominator": 1024,
+          "TV": 0.83984375,
+          "conditionalEntropy": 0.87789961,
+          "conditionalMI": 0.94161174
+        },
+        {
+          "J": 16,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 948,
+          "TVdenominator": 1024,
+          "TV": 0.92578125,
+          "conditionalEntropy": 0.1299651,
+          "conditionalMI": 0.56318208
+        }
+      ]
+    },
+    {
+      "B": 64,
+      "logDenPerB": 11.97863501,
+      "logRealityPerB": 11.81736353,
+      "hiddenUnitLowerLogPerB": 9.02729742,
+      "hiddenUnitUpperLogPerB": 9.02729742,
+      "omittedPrimeCount": 131,
+      "alias": true,
+      "extraReadoutModulus": "41503",
+      "labels": [
+        {
+          "J": 1,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 784,
+          "TVdenominator": 2048,
+          "TV": 0.3828125,
+          "conditionalEntropy": 2.22673426,
+          "conditionalMI": 0.388352
+        },
+        {
+          "J": 4,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 1548,
+          "TVdenominator": 2048,
+          "TV": 0.75585938,
+          "conditionalEntropy": 1.25332679,
+          "conditionalMI": 1.01819598
+        },
+        {
+          "J": 16,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 1832,
+          "TVdenominator": 2048,
+          "TV": 0.89453125,
+          "conditionalEntropy": 0.43077405,
+          "conditionalMI": 0.78223352
+        }
+      ]
+    },
+    {
+      "B": 127,
+      "logDenPerB": 11.82846103,
+      "logRealityPerB": 11.74719036,
+      "hiddenUnitLowerLogPerB": 8.96499758,
+      "hiddenUnitUpperLogPerB": 8.96499758,
+      "omittedPrimeCount": 234,
+      "alias": true,
+      "extraReadoutModulus": "41503",
+      "labels": [
+        {
+          "J": 1,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 1170,
+          "TVdenominator": 4064,
+          "TV": 0.2878937,
+          "conditionalEntropy": 2.47166566,
+          "conditionalMI": 0.20213173
+        },
+        {
+          "J": 4,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 2250,
+          "TVdenominator": 4064,
+          "TV": 0.55364173,
+          "conditionalEntropy": 1.86980921,
+          "conditionalMI": 0.60012671
+        },
+        {
+          "J": 16,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 3404,
+          "TVdenominator": 4064,
+          "TV": 0.83759843,
+          "conditionalEntropy": 0.85919238,
+          "conditionalMI": 0.95358785
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "logDenPerB": 11.96388987,
+      "logRealityPerB": 11.92157658,
+      "hiddenUnitLowerLogPerB": 9.14381617,
+      "hiddenUnitUpperLogPerB": 9.14381617,
+      "omittedPrimeCount": 432,
+      "alias": true,
+      "extraReadoutModulus": "3195731",
+      "labels": [
+        {
+          "J": 1,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 1594,
+          "TVdenominator": 8192,
+          "TV": 0.19458008,
+          "conditionalEntropy": 2.65125495,
+          "conditionalMI": 0.098186
+        },
+        {
+          "J": 4,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 3090,
+          "TVdenominator": 8192,
+          "TV": 0.37719727,
+          "conditionalEntropy": 2.2418146,
+          "conditionalMI": 0.40540967
+        },
+        {
+          "J": 16,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 5988,
+          "TVdenominator": 8192,
+          "TV": 0.73095703,
+          "conditionalEntropy": 1.35828546,
+          "conditionalMI": 0.90611851
+        }
+      ]
+    },
+    {
+      "B": 511,
+      "logDenPerB": 12.04195887,
+      "logRealityPerB": 12.01431105,
+      "hiddenUnitLowerLogPerB": 9.23895234,
+      "hiddenUnitUpperLogPerB": 9.23895234,
+      "omittedPrimeCount": 794,
+      "alias": true,
+      "extraReadoutModulus": "3195731",
+      "labels": [
+        {
+          "J": 1,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 2116,
+          "TVdenominator": 16352,
+          "TV": 0.12940313,
+          "conditionalEntropy": 2.72050383,
+          "conditionalMI": 0.0391116
+        },
+        {
+          "J": 4,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 4590,
+          "TVdenominator": 16352,
+          "TV": 0.28069961,
+          "conditionalEntropy": 2.49397422,
+          "conditionalMI": 0.22240936
+        },
+        {
+          "J": 16,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 9360,
+          "TVdenominator": 16352,
+          "TV": 0.57240705,
+          "conditionalEntropy": 1.82808451,
+          "conditionalMI": 0.69913569
+        }
+      ]
+    },
+    {
+      "B": 1024,
+      "logDenPerB": 11.96404224,
+      "logRealityPerB": 11.94867362,
+      "hiddenUnitLowerLogPerB": 9.1746333,
+      "hiddenUnitUpperLogPerB": 9.1746333,
+      "omittedPrimeCount": 1456,
+      "alias": true,
+      "extraReadoutModulus": "35153041",
+      "labels": [
+        {
+          "J": 1,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 2728,
+          "TVdenominator": 32768,
+          "TV": 0.08325195,
+          "conditionalEntropy": 2.75128933,
+          "conditionalMI": 0.0166085
+        },
+        {
+          "J": 4,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 6152,
+          "TVdenominator": 32768,
+          "TV": 0.18774414,
+          "conditionalEntropy": 2.65289946,
+          "conditionalMI": 0.08387224
+        },
+        {
+          "J": 16,
+          "M": 16,
+          "K": 4,
+          "TVnumerator": 12768,
+          "TVdenominator": 32768,
+          "TV": 0.38964844,
+          "conditionalEntropy": 2.21494209,
+          "conditionalMI": 0.4191979
+        }
+      ]
+    }
+  ],
+  "notes": "Exact integer source, unit-fiber, CRT, visible word and null algebra. Entropies, logarithms and DFT checks are floating diagnostics. Aliases change the rational seed with the same forcing and exact terminal reduced denominator; they share the grouped proxy, not the full real phase. The first attempted probe incorrectly omitted Q multiplying u at the common denominator and aborted; corrected above."
+}
