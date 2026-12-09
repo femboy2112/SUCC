@@ -1,0 +1,184 @@
+{
+  "status": "PASS",
+  "method": "exact BigInt arithmetic, directed integer intervals for log Euler moments",
+  "lcm_clock_checks": 255,
+  "prime_power_events": 70,
+  "reflection_projection_checks": 128,
+  "coherent_backward_subsequence_checks": 315,
+  "source_exponent": 513,
+  "paired_exponent": 515,
+  "cutoff": 128,
+  "decimal_scale_digits": 1400,
+  "decoded": [
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      13,
+      1
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      17,
+      1
+    ],
+    [
+      19,
+      1
+    ],
+    [
+      23,
+      1
+    ],
+    [
+      25,
+      2
+    ],
+    [
+      27,
+      3
+    ],
+    [
+      29,
+      1
+    ],
+    [
+      31,
+      1
+    ],
+    [
+      32,
+      5
+    ],
+    [
+      37,
+      1
+    ],
+    [
+      41,
+      1
+    ],
+    [
+      43,
+      1
+    ],
+    [
+      47,
+      1
+    ],
+    [
+      49,
+      2
+    ],
+    [
+      53,
+      1
+    ],
+    [
+      59,
+      1
+    ],
+    [
+      61,
+      1
+    ],
+    [
+      64,
+      6
+    ]
+  ],
+  "mutation_added_6": [
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      7,
+      1
+    ]
+  ],
+  "mutation_deleted_9": [
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      13,
+      1
+    ]
+  ],
+  "insufficient_precision": "no certified clock",
+  "limits": "finite forward-moment oracle, not a numerical evaluation of negative zeta derivatives; no full repo gates, no RH or normality proof"
+}
