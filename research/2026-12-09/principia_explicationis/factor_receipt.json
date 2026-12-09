@@ -1,0 +1,71 @@
+{
+  "checks": 8192,
+  "local": 240,
+  "examples": [
+    {
+      "n": 12,
+      "k": 3,
+      "count": "18",
+      "factors": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 60,
+      "k": 3,
+      "count": "54",
+      "factors": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 360,
+      "k": 3,
+      "count": "180",
+      "factors": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 1024,
+      "k": 3,
+      "count": "66",
+      "factors": [
+        [
+          2,
+          10
+        ]
+      ]
+    }
+  ],
+  "scope": "Exact divisor-convolution vs prime occupation multiplicity; no numeric evaluation of zeta or near-critical entropy."
+}
