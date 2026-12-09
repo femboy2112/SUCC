@@ -1,0 +1,146 @@
+{
+  "revivals": {
+    "quarter_error": 7.850462293418876e-16,
+    "incoherent_max_density_gap": 2.6307152070446027,
+    "complex_conjugate_coefficients_error": 2.3987563546821056,
+    "tested_denominators_through": 300,
+    "matching_denominators": [
+      128,
+      256
+    ]
+  },
+  "actual_raw_shell": {
+    "B": 11,
+    "raw_energy_exact": "40034421656266060660456170813459369904566563805620698217037205252442290887037940479263735458615717515471/2715656762399879503066365825161591903322846666408562179004595872667072207650964067021874153868755947206250",
+    "projected_energy_exact": "940764118957437606306705528060739941602969561802706807/64064668887903927727983299026898741368447951736117184000",
+    "truncation_cutoff": 1024,
+    "averaged_revival": 0.01467605554617255,
+    "spectral_tail_observed": 8.54573700154529e-06,
+    "spectral_tail_bound": 9.894646840072048e-05,
+    "radix_defect_measured": 0.013627885849918817,
+    "radix_defect_upper": 0.3329081970993096,
+    "raw_completed_max_distance": 0.00011968016153041223,
+    "raw_completed_distance_upper": 0.00012484394506866417,
+    "completion_precision_turns": 2.301457674282061e-85
+  },
+  "known_preparations": [
+    {
+      "J": 0.0,
+      "coherent_projector_grid": 0.5,
+      "coherent_exact": 0.5,
+      "dephased_projector_grid": 0.5
+    },
+    {
+      "J": 0.21875,
+      "coherent_projector_grid": 0.7338535657472947,
+      "coherent_exact": 0.7338535866733713,
+      "dephased_projector_grid": 0.609375
+    },
+    {
+      "J": 0.5,
+      "coherent_projector_grid": 0.8535533905932737,
+      "coherent_exact": 0.8535533905932737,
+      "dephased_projector_grid": 0.75
+    }
+  ],
+  "passband": [
+    {
+      "h": 1,
+      "M": 3,
+      "B": 11,
+      "observed_mode": 0.13699311364084435,
+      "bound": 1229.229026845108,
+      "Bessel_sum_with_quadrature_allowance": 0.07381639574554065,
+      "Bessel_budget": 2.066666666666667,
+      "constant_shift_locked_sum": 3,
+      "chronology_error": 0.0,
+      "permuted_chronology_error": 1.9645743881815045,
+      "transport": [
+        {
+          "k": 1,
+          "raw_signed_mode": 0.3092427678437585,
+          "common_clock_coefficient_abs": 0.23859776972164576,
+          "reindex_gap": 6.369057972232327e-17,
+          "cell_integral_gap": 0.06410452663603505,
+          "midpoint_error_bound": 0.0007567043032224586
+        },
+        {
+          "k": 16,
+          "raw_signed_mode": 0.28317428858998855,
+          "common_clock_coefficient_abs": 0.1275925028282287,
+          "reindex_gap": 0.05306096694287203,
+          "cell_integral_gap": 0.3234076847245901,
+          "midpoint_error_bound": 0.0007934284240652377
+        },
+        {
+          "k": 256,
+          "raw_signed_mode": 0.19953117692270414,
+          "common_clock_coefficient_abs": 0.005748996124499351,
+          "reindex_gap": 0.5615293749205673,
+          "cell_integral_gap": 0.2681196509457123,
+          "midpoint_error_bound": 0.0007996042069142681
+        }
+      ],
+      "native_shift_vs_surrogate": 0.21199166795400395,
+      "shift_approximation_radius": 1.9310889629648438e-27,
+      "max_orbit_phase_error_for_measured_modes": 3.7018841713010556e-82,
+      "native_truncated_energy": 0.033981450460617686,
+      "native_energy_error_upper": 7.724355851859375e-27,
+      "Helstrom_on_native_approximation": {
+        "J": 0.033981450460617686,
+        "coherent_projector_grid": 0.5921702893439923,
+        "coherent_exact": 0.5921702913912852,
+        "dephased_projector_grid": 0.5169907252303089
+      }
+    },
+    {
+      "h": -2,
+      "M": 3,
+      "B": 11,
+      "observed_mode": 0.5852317002435418,
+      "bound": 2456.900787656411,
+      "Bessel_sum_with_quadrature_allowance": 0.008057801361859808,
+      "Bessel_budget": 2.066666666666667,
+      "constant_shift_locked_sum": 3,
+      "chronology_error": 0.0,
+      "permuted_chronology_error": 1.9999996187835933,
+      "transport": [
+        {
+          "k": -2,
+          "raw_signed_mode": 0.5281466458069685,
+          "common_clock_coefficient_abs": 0.07528862534236268,
+          "reindex_gap": 1.9279638981753172e-16,
+          "cell_integral_gap": 0.15298638570267112,
+          "midpoint_error_bound": 0.0007425638167728433
+        },
+        {
+          "k": -32,
+          "raw_signed_mode": 0.5619022965631518,
+          "common_clock_coefficient_abs": 0.046581366646512974,
+          "reindex_gap": 0.25051439384838525,
+          "cell_integral_gap": 0.32003422519071806,
+          "midpoint_error_bound": 0.0007961775802988179
+        },
+        {
+          "k": -512,
+          "raw_signed_mode": 0.7504896561892349,
+          "common_clock_coefficient_abs": 0.004894775630087939,
+          "reindex_gap": 0.526074821421032,
+          "cell_integral_gap": 0.3152432799812542,
+          "midpoint_error_bound": 0.0007997779032500567
+        }
+      ],
+      "native_shift_vs_surrogate": 0.21199166795400395,
+      "shift_approximation_radius": 1.9310889629648438e-27,
+      "max_orbit_phase_error_for_measured_modes": 7.403768342602111e-82,
+      "native_truncated_energy": 0.033981450460617686,
+      "native_energy_error_upper": 7.724355851859375e-27,
+      "Helstrom_on_native_approximation": {
+        "J": 0.033981450460617686,
+        "coherent_projector_grid": 0.5921702893439923,
+        "coherent_exact": 0.5921702913912852,
+        "dephased_projector_grid": 0.5169907252303089
+      }
+    }
+  ]
+}
