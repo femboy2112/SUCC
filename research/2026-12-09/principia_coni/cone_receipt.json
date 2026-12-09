@@ -1,0 +1,79 @@
+{
+  "counts": {
+    "sourceSteps": 1024,
+    "screenVertices": 720,
+    "causalUpdates": 8640,
+    "characteristicPlaquettes": 7296,
+    "anchorReadouts": 720,
+    "screenMutationChecks": 48,
+    "binomialDivisibility": 256,
+    "crtScreenRoundtrips": 124,
+    "conductorCoverage": 2108,
+    "normalizedProjectionChecks": 720,
+    "ramanujanChecks": 106116,
+    "divisorRegroupings": 36
+  },
+  "rows": [
+    {
+      "B": 17,
+      "primitiveDC": "289",
+      "primitiveParity": "1"
+    },
+    {
+      "B": 17,
+      "primitiveDC": "1",
+      "primitiveParity": "289"
+    },
+    {
+      "B": 17,
+      "primitiveDC": "9",
+      "primitiveParity": "1"
+    },
+    {
+      "B": 32,
+      "primitiveDC": "1024",
+      "primitiveParity": "0"
+    },
+    {
+      "B": 32,
+      "primitiveDC": "0",
+      "primitiveParity": "1024"
+    },
+    {
+      "B": 32,
+      "primitiveDC": "4",
+      "primitiveParity": "4"
+    },
+    {
+      "B": 63,
+      "primitiveDC": "3969",
+      "primitiveParity": "1"
+    },
+    {
+      "B": 63,
+      "primitiveDC": "1",
+      "primitiveParity": "3969"
+    },
+    {
+      "B": 63,
+      "primitiveDC": "81",
+      "primitiveParity": "1"
+    },
+    {
+      "B": 128,
+      "primitiveDC": "16384",
+      "primitiveParity": "0"
+    },
+    {
+      "B": 128,
+      "primitiveDC": "0",
+      "primitiveParity": "16384"
+    },
+    {
+      "B": 128,
+      "primitiveDC": "196",
+      "primitiveParity": "4"
+    }
+  ],
+  "notes": "All integer assertions exact. Modular rail is fixed native source/companion continuation. Point mutation is a countermodel within the larger wave Cauchy-data family, not a second authentic rail. No simulated physical geometry or normality inference."
+}
