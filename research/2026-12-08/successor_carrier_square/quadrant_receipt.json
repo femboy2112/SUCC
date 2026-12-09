@@ -1,0 +1,86 @@
+{
+  "grid_denominator": 100000000000000,
+  "clock_geometric_terms": 13,
+  "boundary_geometric_terms": 240,
+  "infinite_anchored_square": [
+    21264653858318,
+    21264653858320
+  ],
+  "finite_cutoffs": [
+    {
+      "cutoff": 1,
+      "anchored_rows_1_to_N_grades_0_to_N": [
+        1379564583569,
+        1379564583570
+      ],
+      "origin_column_0_to_N": [
+        38443976144226,
+        38443976144227
+      ],
+      "whole_origin_square_0_to_N": [
+        39823540727795,
+        39823540727796
+      ]
+    },
+    {
+      "cutoff": 4,
+      "anchored_rows_1_to_N_grades_0_to_N": [
+        3364843399459,
+        3364843399460
+      ],
+      "origin_column_0_to_N": [
+        92045040472128,
+        92045040472129
+      ],
+      "whole_origin_square_0_to_N": [
+        95409883871588,
+        95409883871589
+      ]
+    },
+    {
+      "cutoff": 16,
+      "anchored_rows_1_to_N_grades_0_to_N": [
+        5568904322745,
+        5568904322746
+      ],
+      "origin_column_0_to_N": [
+        287531512352132,
+        287531512352134
+      ],
+      "whole_origin_square_0_to_N": [
+        293100416674878,
+        293100416674879
+      ]
+    },
+    {
+      "cutoff": 64,
+      "anchored_rows_1_to_N_grades_0_to_N": [
+        7723707125500,
+        7723707125501
+      ],
+      "origin_column_0_to_N": [
+        973983913532800,
+        973983913532801
+      ],
+      "whole_origin_square_0_to_N": [
+        981707620658301,
+        981707620658302
+      ]
+    },
+    {
+      "cutoff": 256,
+      "anchored_rows_1_to_N_grades_0_to_N": [
+        9712378328106,
+        9712378328107
+      ],
+      "origin_column_0_to_N": [
+        3333728500402434,
+        3333728500402436
+      ],
+      "whole_origin_square_0_to_N": [
+        3343440878730541,
+        3343440878730543
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "interval_denominator": 1000000000000,
+  "geometric_terms": 10,
+  "locked_completed_exact": "1/6",
+  "experiments": [
+    {
+      "anchor": 0,
+      "rows": [
+        {
+          "depth": 2,
+          "selected_raw_interval": [
+            155938768367,
+            155938768368
+          ],
+          "locked_raw_interval": [
+            154925315647,
+            154925315649
+          ],
+          "diagonal_pair_mass_truncated": [
+            912612110733,
+            912612110734
+          ],
+          "expected_squared_lag_over_depth_truncated": [
+            56392549280,
+            56392549281
+          ]
+        },
+        {
+          "depth": 7,
+          "selected_raw_interval": [
+            145609502391,
+            145609502393
+          ],
+          "locked_raw_interval": [
+            150986694658,
+            150986694660
+          ],
+          "diagonal_pair_mass_truncated": [
+            839155253677,
+            839155253678
+          ],
+          "expected_squared_lag_over_depth_truncated": [
+            56392549280,
+            56392549281
+          ]
+        },
+        {
+          "depth": 16,
+          "selected_raw_interval": [
+            136985179079,
+            136985179081
+          ],
+          "locked_raw_interval": [
+            150065645031,
+            150065645033
+          ],
+          "diagonal_pair_mass_truncated": [
+            783145775265,
+            783145775266
+          ],
+          "expected_squared_lag_over_depth_truncated": [
+            56392549280,
+            56392549281
+          ]
+        },
+        {
+          "depth": 32,
+          "selected_raw_interval": [
+            128837053260,
+            128837053262
+          ],
+          "locked_raw_interval": [
+            150073585794,
+            150073585796
+          ],
+          "diagonal_pair_mass_truncated": [
+            734388247513,
+            734388247514
+          ],
+          "expected_squared_lag_over_depth_truncated": [
+            56392549280,
+            56392549281
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": 1,
+      "rows": [
+        {
+          "depth": 2,
+          "selected_raw_interval": [
+            127514762845,
+            127514762846
+          ],
+          "locked_raw_interval": [
+            164546352360,
+            164546352362
+          ],
+          "diagonal_pair_mass_truncated": [
+            533092994492,
+            533092994493
+          ],
+          "expected_squared_lag_over_depth_truncated": [
+            333103541772,
+            333103541773
+          ]
+        },
+        {
+          "depth": 7,
+          "selected_raw_interval": [
+            70034014418,
+            70034014419
+          ],
+          "locked_raw_interval": [
+            165043585560,
+            165043585562
+          ],
+          "diagonal_pair_mass_truncated": [
+            316808703081,
+            316808703082
+          ],
+          "expected_squared_lag_over_depth_truncated": [
+            333103541772,
+            333103541773
+          ]
+        },
+        {
+          "depth": 16,
+          "selected_raw_interval": [
+            49618800869,
+            49618800870
+          ],
+          "locked_raw_interval": [
+            165677827002,
+            165677827004
+          ],
+          "diagonal_pair_mass_truncated": [
+            214662801734,
+            214662801735
+          ],
+          "expected_squared_lag_over_depth_truncated": [
+            333103541772,
+            333103541773
+          ]
+        },
+        {
+          "depth": 32,
+          "selected_raw_interval": [
+            33144367819,
+            33144367820
+          ],
+          "locked_raw_interval": [
+            166095175201,
+            166095175203
+          ],
+          "diagonal_pair_mass_truncated": [
+            152991309970,
+            152991309971
+          ],
+          "expected_squared_lag_over_depth_truncated": [
+            333103541772,
+            333103541773
+          ]
+        }
+      ]
+    }
+  ]
+}
