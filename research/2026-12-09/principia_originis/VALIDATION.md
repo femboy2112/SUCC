@@ -20,3 +20,5 @@ Replay:
     python independent_oracle.py
 
 The independent implementation is not an independent external referee or proof assistant. Numerical diagnostics do not supply a selected upper bound. The root suite, repository-wide provenance replay, Lean and CI were not run on this candidate. Historical source files, main and parent remain unchanged. No claim of mathematical priority. Draft for review only.
+
+Read-back review: the finite actual bank is retrospectively filtered by terminal survival; its local weights are independent of terminal forbidden roots. OR-03 explicitly records an advance-specified bank variant with eventual survival from PF-05. This is not a demonstration of a physically generated prior.

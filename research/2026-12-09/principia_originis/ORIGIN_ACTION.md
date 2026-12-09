@@ -30,7 +30,7 @@ Finite path-operator derivation: work in the single prepared terminal grid G_N o
     t^H, H=H_origin(k)=sum_p 1_(k_p!=0), t=exp(-beta), beta>=0.
 Equivalently H is a sum of commuting positive projection operators in the prepared seed representation; e^(-beta H/2) on a uniform coherent preparation gives squared amplitudes proportional to t^H. This is a dimensionless declared soft regularization of the actual admission tests, not a derived physical Hamiltonian or temperature. The chronological placement of the projector is source-derived; the choice of equal penalty and exponential weighting is explicitly a modeling choice. No randomization of the literal selected path.
 
-### Exact terminal unit calibration without future-dependent preparation
+### Separate chronological filtering from retrospective terminal calibration
 
 Define the actual terminal p-charge
     c_p=[A(q/p)^-1]_p.
@@ -40,7 +40,7 @@ The forbidden value is nonzero since p||q. All other prime-primary depths and th
     -f_p = [sum_(n=n_p)^N 16^-n (p g(n))]_p,
 where evaluation is p-integral and terms with p not dividing den g(n) vanish. This is p times the rescaled original recurrence; p^2>8N ensures the stated integral domain.
 
-It would be incorrect to claim this terminal-unit restriction is itself a locally generated prebirth action, since it uses the terminal condition. Instead form the CAUSAL reference prior on ALL k_p, independently, with zero weight factor 1 and each nonzero weight t. Its partition is prod_p [1+(p-1)t]. The probability of the terminal forbidden root at each p is
+It would be incorrect to claim this terminal-unit restriction is itself a locally generated prebirth action, since it uses the terminal condition. For a fixed declared bank form the prebirth reference prior on ALL k_p, independently, with zero weight factor 1 and each nonzero weight t. The finite bank in OR-02 itself uses terminal survival and is a retrospective choice of experiment. For an advance-specified bank one may instead choose primes by their first-birth address, p>B, p^2>8N, order cutoff, and an explicitly excluded list of retained prime names. PF-05 guarantees survival of every such prime at N for all sufficiently large B. The local projector and its weight require no terminal residue f_p; terminal calibration is a separate final operation. This distinction prevents promoting a retrospectively selected finite bank into an actual autonomous prehistory. Its partition is prod_p [1+(p-1)t]. The probability of the terminal forbidden root at each p is
     t/[1+(p-1)t] <= 1/p   (0<=t<=1).
 Hence total probability of ANY terminal rejection is <=sum_(p in P_B)1/p=O(1/log B), uniformly in beta>=0. Conditioning on all terminal unit constraints yields exactly the independent allowed-charge ensemble with partition
     Z_B(t)=prod_(p in P_B)[1+(p-2)t].                        (OR-PARTITION)
