@@ -1,0 +1,175 @@
+{
+  "checks": {
+    "BBP and Machin floor": 3,
+    "FFT and lag support": 3,
+    "Machin bracket": 1,
+    "Taylor remainder": 1,
+    "ambiguous bins enclosed": 5,
+    "cutoff boundary ambiguous": 1,
+    "direct signed overlap": 640,
+    "independent Machin digits": 3,
+    "integer Parseval enclosure": 640,
+    "integer carry": 3,
+    "one third power schedule": 3,
+    "quarter turn": 4,
+    "reflected sign mutation": 1,
+    "zero omitted": 1
+  },
+  "rows": [
+    {
+      "B": 128,
+      "H": 5,
+      "R": 8,
+      "charts": {
+        "lock_3": {
+          "clipped": [
+            119671,
+            119672
+          ],
+          "deleted": [
+            8437,
+            8438
+          ],
+          "kept_or_ambiguous": 2595
+        },
+        "lock_5": {
+          "clipped": [
+            31850,
+            31851
+          ],
+          "deleted": [
+            671,
+            672
+          ],
+          "kept_or_ambiguous": 1018
+        },
+        "selected_3": {
+          "clipped": [
+            -3241,
+            -3240
+          ],
+          "deleted": [
+            -1712,
+            -1711
+          ],
+          "kept_or_ambiguous": 2957
+        },
+        "selected_5": {
+          "clipped": [
+            -4071,
+            -4070
+          ],
+          "deleted": [
+            -2999,
+            -2998
+          ],
+          "kept_or_ambiguous": 1289
+        }
+      }
+    },
+    {
+      "B": 512,
+      "H": 8,
+      "R": 8,
+      "charts": {
+        "lock_3": {
+          "clipped": [
+            134331,
+            134332
+          ],
+          "deleted": [
+            32280,
+            32281
+          ],
+          "kept_or_ambiguous": 21546
+        },
+        "lock_5": {
+          "clipped": [
+            39620,
+            39621
+          ],
+          "deleted": [
+            939,
+            940
+          ],
+          "kept_or_ambiguous": 7099
+        },
+        "selected_3": {
+          "clipped": [
+            -582,
+            -581
+          ],
+          "deleted": [
+            -394,
+            -392
+          ],
+          "kept_or_ambiguous": 22710
+        },
+        "selected_5": {
+          "clipped": [
+            -373,
+            -372
+          ],
+          "deleted": [
+            -235,
+            -234
+          ],
+          "kept_or_ambiguous": 8453
+        }
+      }
+    },
+    {
+      "B": 1024,
+      "H": 10,
+      "R": 8,
+      "charts": {
+        "lock_3": {
+          "clipped": [
+            134060,
+            134062
+          ],
+          "deleted": [
+            10463,
+            10464
+          ],
+          "kept_or_ambiguous": 45634
+        },
+        "lock_5": {
+          "clipped": [
+            122859,
+            122860
+          ],
+          "deleted": [
+            3297,
+            3298
+          ],
+          "kept_or_ambiguous": 32078
+        },
+        "selected_3": {
+          "clipped": [
+            84,
+            85
+          ],
+          "deleted": [
+            408,
+            409
+          ],
+          "kept_or_ambiguous": 49070
+        },
+        "selected_5": {
+          "clipped": [
+            304,
+            305
+          ],
+          "deleted": [
+            237,
+            239
+          ],
+          "kept_or_ambiguous": 35908
+        }
+      }
+    }
+  ],
+  "scale": 1000000,
+  "scope": "Finite SP-5 signed statistic, symmetric +/- h. Deleted removes floor(B/R) largest computed complementary powers per positive (d,h), ties by index, negatives reflected."
+}
