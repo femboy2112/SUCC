@@ -1,0 +1,254 @@
+{
+  "counts": {
+    "nativeTransitions": 8193,
+    "oddPrimeBirthThresholds": 5100,
+    "lowChargePrecisionChecks": 1952,
+    "firstPhaseDefects": 352,
+    "relativeShiftCosets": 368,
+    "finiteAlgebraSupportChecks": 35000,
+    "borweinIntegerChecks": 79,
+    "aliasActivationChecks": 10888,
+    "aliasScreenChecks": 4,
+    "groupedPhaseIdentities": 21760,
+    "entropyWitnessChecks": 16
+  },
+  "rows": [
+    {
+      "B": 64,
+      "H": 8,
+      "m": 8,
+      "ports": [
+        {
+          "p": 3,
+          "depth": 5
+        },
+        {
+          "p": 5,
+          "depth": 3
+        }
+      ],
+      "aliasActivation": 64,
+      "aliasFound": true,
+      "data": [
+        {
+          "h": 1,
+          "label": "selected",
+          "delta": 0.3437467308,
+          "primaryEntropyBits": 2.324441364,
+          "complementEntropyBits": 2.182868779,
+          "absPairing": 0.09070201623,
+          "entropyLowerBoundBits": 0,
+          "echoEntropyBits": 0.9940574142
+        },
+        {
+          "h": 1,
+          "label": "zero-word alias",
+          "delta": 0.3437467308,
+          "primaryEntropyBits": 2.324441364,
+          "complementEntropyBits": 2.319774455,
+          "absPairing": 0.9994322631,
+          "entropyLowerBoundBits": 1.526091488,
+          "echoEntropyBits": 0.003754154708
+        },
+        {
+          "h": 7,
+          "label": "selected",
+          "delta": 0.3249596671,
+          "primaryEntropyBits": 2.359718288,
+          "complementEntropyBits": 2.27834632,
+          "absPairing": 0.1486943268,
+          "entropyLowerBoundBits": 0,
+          "echoEntropyBits": 0.9839917062
+        },
+        {
+          "h": 7,
+          "label": "zero-word alias",
+          "delta": 0.3249596671,
+          "primaryEntropyBits": 2.359718288,
+          "complementEntropyBits": 2.371962188,
+          "absPairing": 0.9792696891,
+          "entropyLowerBoundBits": 1.308130077,
+          "echoEntropyBits": 0.08320428109
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "H": 16,
+      "m": 16,
+      "ports": [
+        {
+          "p": 3,
+          "depth": 4
+        },
+        {
+          "p": 5,
+          "depth": 4
+        }
+      ],
+      "aliasActivation": 255,
+      "aliasFound": true,
+      "data": [
+        {
+          "h": 1,
+          "label": "selected",
+          "delta": 0.2095400742,
+          "primaryEntropyBits": 3.313512253,
+          "complementEntropyBits": 3.316939426,
+          "absPairing": 0.03198270002,
+          "entropyLowerBoundBits": 0,
+          "echoEntropyBits": 0.9992620128
+        },
+        {
+          "h": 1,
+          "label": "zero-word alias",
+          "delta": 0.2095400742,
+          "primaryEntropyBits": 3.313512253,
+          "complementEntropyBits": 3.31319999,
+          "absPairing": 0.9999853195,
+          "entropyLowerBoundBits": 2.254151305,
+          "echoEntropyBits": 0.0001357832122
+        },
+        {
+          "h": 7,
+          "label": "selected",
+          "delta": 0.175538291,
+          "primaryEntropyBits": 3.441617047,
+          "complementEntropyBits": 3.326335854,
+          "absPairing": 0.05071167877,
+          "entropyLowerBoundBits": 0,
+          "echoEntropyBits": 0.9981441331
+        },
+        {
+          "h": 7,
+          "label": "zero-word alias",
+          "delta": 0.175538291,
+          "primaryEntropyBits": 3.441617047,
+          "complementEntropyBits": 3.44067447,
+          "absPairing": 0.9993017196,
+          "entropyLowerBoundBits": 2.491384355,
+          "echoEntropyBits": 0.004513108057
+        }
+      ]
+    },
+    {
+      "B": 1024,
+      "H": 32,
+      "m": 32,
+      "ports": [
+        {
+          "p": 3,
+          "depth": 7
+        },
+        {
+          "p": 5,
+          "depth": 5
+        }
+      ],
+      "aliasActivation": 1023,
+      "aliasFound": true,
+      "data": [
+        {
+          "h": 1,
+          "label": "selected",
+          "delta": 0.1037474977,
+          "primaryEntropyBits": 4.317441801,
+          "complementEntropyBits": 4.296762966,
+          "absPairing": 0.01407050081,
+          "entropyLowerBoundBits": 0,
+          "echoEntropyBits": 0.9998571836
+        },
+        {
+          "h": 1,
+          "label": "zero-word alias",
+          "delta": 0.1037474977,
+          "primaryEntropyBits": 4.317441801,
+          "complementEntropyBits": 4.317298312,
+          "absPairing": 0.9999780461,
+          "entropyLowerBoundBits": 3.268009119,
+          "echoEntropyBits": 0.0001966829714
+        },
+        {
+          "h": 7,
+          "label": "selected",
+          "delta": 0.1099687342,
+          "primaryEntropyBits": 4.268308819,
+          "complementEntropyBits": 4.272316019,
+          "absPairing": 0.008514344721,
+          "entropyLowerBoundBits": 0,
+          "echoEntropyBits": 0.999947706
+        },
+        {
+          "h": 7,
+          "label": "zero-word alias",
+          "delta": 0.1099687342,
+          "primaryEntropyBits": 4.268308819,
+          "complementEntropyBits": 4.271464901,
+          "absPairing": 0.9991035014,
+          "entropyLowerBoundBits": 3.160191506,
+          "echoEntropyBits": 0.005632603411
+        }
+      ]
+    },
+    {
+      "B": 4096,
+      "H": 64,
+      "m": 64,
+      "ports": [
+        {
+          "p": 3,
+          "depth": 9
+        },
+        {
+          "p": 5,
+          "depth": 5
+        }
+      ],
+      "aliasActivation": 4096,
+      "aliasFound": true,
+      "data": [
+        {
+          "h": 1,
+          "label": "selected",
+          "delta": 0.05775226462,
+          "primaryEntropyBits": 5.274673267,
+          "complementEntropyBits": 5.293309182,
+          "absPairing": 0.0168561012,
+          "entropyLowerBoundBits": 0,
+          "echoEntropyBits": 0.9997950352
+        },
+        {
+          "h": 1,
+          "label": "zero-word alias",
+          "delta": 0.05775226462,
+          "primaryEntropyBits": 5.274673267,
+          "complementEntropyBits": 5.274677803,
+          "absPairing": 0.999999153,
+          "entropyLowerBoundBits": 4.113936783,
+          "echoEntropyBits": 0.00000957648397
+        },
+        {
+          "h": 7,
+          "label": "selected",
+          "delta": 0.05945987681,
+          "primaryEntropyBits": 5.280379976,
+          "complementEntropyBits": 5.281817027,
+          "absPairing": 0.007299195162,
+          "entropyLowerBoundBits": 0,
+          "echoEntropyBits": 0.9999615675
+        },
+        {
+          "h": 7,
+          "label": "zero-word alias",
+          "delta": 0.05945987681,
+          "primaryEntropyBits": 5.280379976,
+          "complementEntropyBits": 5.279963777,
+          "absPairing": 0.9999596297,
+          "entropyLowerBoundBits": 4.070396716,
+          "echoEntropyBits": 0.0003439354165
+        }
+      ]
+    }
+  ],
+  "notes": "BigInt exact source, support, congruence and alias assertions; realification Jacobi spectra and entropies are floating diagnostics, not interval certificates. Coherent phase states are explicitly prepared mathematical registers, not physical entanglement of the deterministic arithmetic basis state."
+}
