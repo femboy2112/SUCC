@@ -1,0 +1,90 @@
+{
+  "checks": {
+    "conditional low digits": 20,
+    "deficit plus information": 5,
+    "endpoint comparison": 15,
+    "input ranges": 5,
+    "joint mass": 5,
+    "literal radix action": 5,
+    "path Green lower bound": 15,
+    "period reveals every phase": 1,
+    "record refinement": 15,
+    "reverse-chain log cancellation": 5,
+    "translated uniform orbit": 1,
+    "uniform hard pairs": 1,
+    "wrong high digits detected": 2
+  },
+  "rows": [
+    {
+      "B": 15,
+      "L": 4,
+      "high_digit_failures": 3,
+      "label_J": 6666666666,
+      "name": "grid",
+      "path_J": [
+        6666666666,
+        6666666666,
+        6666666666
+      ],
+      "root_J": 740740740,
+      "span": 3
+    },
+    {
+      "B": 32,
+      "L": 4,
+      "high_digit_failures": 0,
+      "label_J": 166666666666,
+      "name": "zero lock",
+      "path_J": [
+        166666666666,
+        166666666666,
+        166666666666
+      ],
+      "root_J": 166666666666,
+      "span": 3
+    },
+    {
+      "B": 256,
+      "L": 4,
+      "high_digit_failures": 3,
+      "label_J": 166666666666,
+      "name": "de Bruijn period",
+      "path_J": [
+        166666666666,
+        166666666666,
+        166666666666
+      ],
+      "root_J": 5103264,
+      "span": 3
+    },
+    {
+      "B": 31,
+      "L": 4,
+      "high_digit_failures": 3,
+      "label_J": 45477477761,
+      "name": "rational leader",
+      "path_J": [
+        45477477761,
+        48441628515,
+        44386596611
+      ],
+      "root_J": 3833957297,
+      "span": 3
+    },
+    {
+      "B": 64,
+      "L": 4,
+      "high_digit_failures": 3,
+      "label_J": 16807787941,
+      "name": "rational leader",
+      "path_J": [
+        16807787941,
+        16514441658,
+        16358725694
+      ],
+      "root_J": 1372313697,
+      "span": 3
+    }
+  ],
+  "scope": "Exact finite checks. J entries floored in units 1e-12. Leader labels are n mod 8. No completion tail added."
+}

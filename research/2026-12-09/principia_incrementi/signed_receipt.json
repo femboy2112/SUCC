@@ -1,0 +1,710 @@
+{
+  "banks": [
+    {
+      "B": 128,
+      "Q": 30375,
+      "count": 104,
+      "levels": [
+        {
+          "M": 4,
+          "actual": {
+            "maximum": 38,
+            "middle": [
+              16,
+              18
+            ],
+            "minimum": 4
+          },
+          "locked_pairs": {
+            "G": {
+              "maximum": 1000000000000,
+              "middle": [
+                1000000000000,
+                1000000000000
+              ],
+              "minimum": 969161184210
+            },
+            "off": {
+              "maximum": 984375000000,
+              "middle": [
+                984375000000,
+                984375000000
+              ],
+              "minimum": 953536184210
+            }
+          },
+          "selected_pairs": {
+            "G": {
+              "maximum": 126371606334,
+              "middle": [
+                24980020342,
+                25299077964
+              ],
+              "minimum": 995670995
+            },
+            "off": {
+              "maximum": 95121606334,
+              "middle": [
+                -6269979658,
+                -5950922036
+              ],
+              "minimum": -30254329005
+            }
+          },
+          "zero_winding": {
+            "maximum": 128,
+            "middle": [
+              128,
+              128
+            ],
+            "minimum": 126
+          }
+        },
+        {
+          "M": 16,
+          "actual": {
+            "maximum": 50,
+            "middle": [
+              34,
+              34
+            ],
+            "minimum": 20
+          },
+          "locked_pairs": {
+            "G": {
+              "maximum": 1000000000000,
+              "middle": [
+                969262295081,
+                969262295081
+              ],
+              "minimum": 939423076923
+            },
+            "off": {
+              "maximum": 984375000000,
+              "middle": [
+                953637295081,
+                953637295081
+              ],
+              "minimum": 923798076923
+            }
+          },
+          "selected_pairs": {
+            "G": {
+              "maximum": 210669191919,
+              "middle": [
+                120028409090,
+                120596677627
+              ],
+              "minimum": 45108450577
+            },
+            "off": {
+              "maximum": 85669191919,
+              "middle": [
+                -4971590910,
+                -4403322373
+              ],
+              "minimum": -79891549423
+            }
+          },
+          "zero_winding": {
+            "maximum": 128,
+            "middle": [
+              126,
+              126
+            ],
+            "minimum": 124
+          }
+        },
+        {
+          "M": 64,
+          "actual": {
+            "maximum": 84,
+            "middle": [
+              64,
+              64
+            ],
+            "minimum": 48
+          },
+          "locked_pairs": {
+            "G": {
+              "maximum": 1000000000000,
+              "middle": [
+                1000000000000,
+                1000000000000
+              ],
+              "minimum": 969161184210
+            },
+            "off": {
+              "maximum": 984375000000,
+              "middle": [
+                976562500000,
+                976562500000
+              ],
+              "minimum": 945723684210
+            }
+          },
+          "selected_pairs": {
+            "G": {
+              "maximum": 554687500000,
+              "middle": [
+                404166666666,
+                404687500000
+              ],
+              "minimum": 277604166666
+            },
+            "off": {
+              "maximum": 125000000000,
+              "middle": [
+                -26562500000,
+                -26041666667
+              ],
+              "minimum": -152083333334
+            }
+          },
+          "zero_winding": {
+            "maximum": 128,
+            "middle": [
+              128,
+              128
+            ],
+            "minimum": 126
+          }
+        }
+      ],
+      "p_max": 1021,
+      "p_min": 131
+    },
+    {
+      "B": 512,
+      "Q": 1366875,
+      "count": 339,
+      "levels": [
+        {
+          "M": 4,
+          "actual": {
+            "maximum": 82,
+            "middle": [
+              34,
+              34
+            ],
+            "minimum": 4
+          },
+          "locked_pairs": {
+            "G": {
+              "maximum": 1000000000000,
+              "middle": [
+                1000000000000,
+                1000000000000
+              ],
+              "minimum": 992215106007
+            },
+            "off": {
+              "maximum": 996093750000,
+              "middle": [
+                996093750000,
+                996093750000
+              ],
+              "minimum": 988308856007
+            }
+          },
+          "selected_pairs": {
+            "G": {
+              "maximum": 29184901258,
+              "middle": [
+                6004804171,
+                6004804171
+              ],
+              "minimum": 164291643
+            },
+            "off": {
+              "maximum": 21372401258,
+              "middle": [
+                -1807695829,
+                -1807695829
+              ],
+              "minimum": -7648208357
+            }
+          },
+          "zero_winding": {
+            "maximum": 512,
+            "middle": [
+              512,
+              512
+            ],
+            "minimum": 510
+          }
+        },
+        {
+          "M": 16,
+          "actual": {
+            "maximum": 110,
+            "middle": [
+              68,
+              68
+            ],
+            "minimum": 38
+          },
+          "locked_pairs": {
+            "G": {
+              "maximum": 1000000000000,
+              "middle": [
+                992219917012,
+                992219917012
+              ],
+              "minimum": 984489468864
+            },
+            "off": {
+              "maximum": 996093750000,
+              "middle": [
+                988313667012,
+                988313667012
+              ],
+              "minimum": 980583218864
+            }
+          },
+          "selected_pairs": {
+            "G": {
+              "maximum": 63659845893,
+              "middle": [
+                27449595877,
+                27449595877
+              ],
+              "minimum": 9953756501
+            },
+            "off": {
+              "maximum": 32409845893,
+              "middle": [
+                -3800404123,
+                -3800404123
+              ],
+              "minimum": -21296243499
+            }
+          },
+          "zero_winding": {
+            "maximum": 512,
+            "middle": [
+              510,
+              510
+            ],
+            "minimum": 508
+          }
+        },
+        {
+          "M": 64,
+          "actual": {
+            "maximum": 178,
+            "middle": [
+              140,
+              140
+            ],
+            "minimum": 102
+          },
+          "locked_pairs": {
+            "G": {
+              "maximum": 1000000000000,
+              "middle": [
+                1000000000000,
+                1000000000000
+              ],
+              "minimum": 984495656370
+            },
+            "off": {
+              "maximum": 996093750000,
+              "middle": [
+                994140625000,
+                994140625000
+              ],
+              "minimum": 980589406370
+            }
+          },
+          "selected_pairs": {
+            "G": {
+              "maximum": 179348956037,
+              "middle": [
+                118714934781,
+                118714934781
+              ],
+              "minimum": 62970124493
+            },
+            "off": {
+              "maximum": 54348956037,
+              "middle": [
+                -6285065219,
+                -6285065219
+              ],
+              "minimum": -62029875507
+            }
+          },
+          "zero_winding": {
+            "maximum": 512,
+            "middle": [
+              512,
+              512
+            ],
+            "minimum": 508
+          }
+        }
+      ],
+      "p_max": 4093,
+      "p_min": 521
+    },
+    {
+      "B": 1024,
+      "Q": 6834375,
+      "count": 625,
+      "levels": [
+        {
+          "M": 4,
+          "actual": {
+            "maximum": 118,
+            "middle": [
+              48,
+              48
+            ],
+            "minimum": 8
+          },
+          "locked_pairs": {
+            "G": {
+              "maximum": 1000000000000,
+              "middle": [
+                1000000000000,
+                1000000000000
+              ],
+              "minimum": 996100579108
+            },
+            "off": {
+              "maximum": 998046875000,
+              "middle": [
+                998046875000,
+                998046875000
+              ],
+              "minimum": 994147454108
+            }
+          },
+          "selected_pairs": {
+            "G": {
+              "maximum": 17420767965,
+              "middle": [
+                3216629695,
+                3216629695
+              ],
+              "minimum": 100420219
+            },
+            "off": {
+              "maximum": 13514517965,
+              "middle": [
+                -689620305,
+                -689620305
+              ],
+              "minimum": -3805829781
+            }
+          },
+          "zero_winding": {
+            "maximum": 1024,
+            "middle": [
+              1024,
+              1024
+            ],
+            "minimum": 1022
+          }
+        },
+        {
+          "M": 16,
+          "actual": {
+            "maximum": 170,
+            "middle": [
+              100,
+              100
+            ],
+            "minimum": 50
+          },
+          "locked_pairs": {
+            "G": {
+              "maximum": 1000000000000,
+              "middle": [
+                996101738241,
+                996101738241
+              ],
+              "minimum": 992216064899
+            },
+            "off": {
+              "maximum": 998046875000,
+              "middle": [
+                994148613241,
+                994148613241
+              ],
+              "minimum": 990262939899
+            }
+          },
+          "selected_pairs": {
+            "G": {
+              "maximum": 41950441187,
+              "middle": [
+                14666986951,
+                14666986951
+              ],
+              "minimum": 3534083751
+            },
+            "off": {
+              "maximum": 26325441187,
+              "middle": [
+                -958013049,
+                -958013049
+              ],
+              "minimum": -12090916249
+            }
+          },
+          "zero_winding": {
+            "maximum": 1024,
+            "middle": [
+              1022,
+              1022
+            ],
+            "minimum": 1020
+          }
+        },
+        {
+          "M": 64,
+          "actual": {
+            "maximum": 262,
+            "middle": [
+              204,
+              204
+            ],
+            "minimum": 148
+          },
+          "locked_pairs": {
+            "G": {
+              "maximum": 1000000000000,
+              "middle": [
+                1000000000000,
+                1000000000000
+              ],
+              "minimum": 992216275322
+            },
+            "off": {
+              "maximum": 998046875000,
+              "middle": [
+                997070312500,
+                997070312500
+              ],
+              "minimum": 990263150322
+            }
+          },
+          "selected_pairs": {
+            "G": {
+              "maximum": 98753144093,
+              "middle": [
+                62811043762,
+                62811043762
+              ],
+              "minimum": 36615733773
+            },
+            "off": {
+              "maximum": 36253144093,
+              "middle": [
+                311043762,
+                311043762
+              ],
+              "minimum": -25884266227
+            }
+          },
+          "zero_winding": {
+            "maximum": 1024,
+            "middle": [
+              1024,
+              1024
+            ],
+            "minimum": 1020
+          }
+        }
+      ],
+      "p_max": 8161,
+      "p_min": 1031
+    },
+    {
+      "B": 2048,
+      "Q": 6834375,
+      "count": 1151,
+      "levels": [
+        {
+          "M": 4,
+          "actual": {
+            "maximum": 162,
+            "middle": [
+              72,
+              72
+            ],
+            "minimum": 12
+          },
+          "locked_pairs": {
+            "G": {
+              "maximum": 1000000000000,
+              "middle": [
+                1000000000000,
+                1000000000000
+              ],
+              "minimum": 998048675115
+            },
+            "off": {
+              "maximum": 999023437500,
+              "middle": [
+                999023437500,
+                999023437500
+              ],
+              "minimum": 997072112615
+            }
+          },
+          "selected_pairs": {
+            "G": {
+              "maximum": 9289089002,
+              "middle": [
+                1753086029,
+                1753086029
+              ],
+              "minimum": 42648831
+            },
+            "off": {
+              "maximum": 7335964002,
+              "middle": [
+                -200038971,
+                -200038971
+              ],
+              "minimum": -1910476169
+            }
+          },
+          "zero_winding": {
+            "maximum": 2048,
+            "middle": [
+              2048,
+              2048
+            ],
+            "minimum": 2046
+          }
+        },
+        {
+          "M": 16,
+          "actual": {
+            "maximum": 244,
+            "middle": [
+              148,
+              148
+            ],
+            "minimum": 76
+          },
+          "locked_pairs": {
+            "G": {
+              "maximum": 1000000000000,
+              "middle": [
+                998048841893,
+                998048841893
+              ],
+              "minimum": 996101106403
+            },
+            "off": {
+              "maximum": 999023437500,
+              "middle": [
+                997072279393,
+                997072279393
+              ],
+              "minimum": 995124543903
+            }
+          },
+          "selected_pairs": {
+            "G": {
+              "maximum": 19023700780,
+              "middle": [
+                8060517276,
+                8060517276
+              ],
+              "minimum": 2221677906
+            },
+            "off": {
+              "maximum": 11211200780,
+              "middle": [
+                248017276,
+                248017276
+              ],
+              "minimum": -5590822094
+            }
+          },
+          "zero_winding": {
+            "maximum": 2048,
+            "middle": [
+              2046,
+              2046
+            ],
+            "minimum": 2044
+          }
+        },
+        {
+          "M": 64,
+          "actual": {
+            "maximum": 360,
+            "middle": [
+              282,
+              282
+            ],
+            "minimum": 196
+          },
+          "locked_pairs": {
+            "G": {
+              "maximum": 1000000000000,
+              "middle": [
+                1000000000000,
+                1000000000000
+              ],
+              "minimum": 996101065074
+            },
+            "off": {
+              "maximum": 999023437500,
+              "middle": [
+                998535156250,
+                998535156250
+              ],
+              "minimum": 995124502574
+            }
+          },
+          "selected_pairs": {
+            "G": {
+              "maximum": 44983964143,
+              "middle": [
+                29827627325,
+                29827627325
+              ],
+              "minimum": 16542511294
+            },
+            "off": {
+              "maximum": 13733964143,
+              "middle": [
+                -1422372675,
+                -1422372675
+              ],
+              "minimum": -14707488706
+            }
+          },
+          "zero_winding": {
+            "maximum": 2048,
+            "middle": [
+              2048,
+              2048
+            ],
+            "minimum": 2044
+          }
+        }
+      ],
+      "p_max": 16381,
+      "p_min": 2053
+    }
+  ],
+  "checks": {
+    "authenticated word and mutation": 2219,
+    "collision split": 13316,
+    "count parity": 13314,
+    "direct extraction": 8876,
+    "independent uniform": 1,
+    "locked null phase": 1,
+    "zero winding floor": 6657
+  },
+  "scope": "HR-3 numerator, divide by B. Full CH-1 finite bank with gamma=1/4. Central order statistics retained. G and off floored in 1e-12."
+}
