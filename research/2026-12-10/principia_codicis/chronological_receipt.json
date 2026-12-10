@@ -1,0 +1,49 @@
+{
+  "scope": "Chronological prefix-only finite forecasts using authenticated future forcing evaluations; held-out clocks are independent implementation comparisons, not stochastic validation or an infinite proof. Exact rational intervals for completed character turns, not exact completed pi digits.",
+  "counts": {
+    "literal_positive_rewrite": 560,
+    "tail_term_upper": 560,
+    "prefix_authentication": 5,
+    "heldout_state_forecast": 3105,
+    "heldout_compiled_word": 270,
+    "certificate_exact_width": 270,
+    "deep_tail_nested_certificate": 270,
+    "eight_step_interval_tight": 270,
+    "echo_unreduced_charge": 90,
+    "changed_seed_transport": 270,
+    "lattice_charge_constant": 20,
+    "off_lattice_charge_alias": 20
+  },
+  "rows": [
+    {
+      "prefix": 32,
+      "forecasts": 54,
+      "maximum_interval_width": "1280347987/32678937112831988858880",
+      "width_upper_decimal": 3.9179609256e-14
+    },
+    {
+      "prefix": 64,
+      "forecasts": 54,
+      "maximum_interval_width": "29605433623/2402291124997235838812160",
+      "width_upper_decimal": 1.2323832575e-14
+    },
+    {
+      "prefix": 128,
+      "forecasts": 54,
+      "maximum_interval_width": "14567485615/4169347624933592678793216",
+      "width_upper_decimal": 3.493948436e-15
+    },
+    {
+      "prefix": 256,
+      "forecasts": 54,
+      "maximum_interval_width": "434987995511/466150729461408017984520192",
+      "width_upper_decimal": 9.33148803e-16
+    },
+    {
+      "prefix": 512,
+      "forecasts": 54,
+      "maximum_interval_width": "226913663886149/940262838829513410377039216640",
+      "width_upper_decimal": 2.41330035e-16
+    }
+  ]
+}
