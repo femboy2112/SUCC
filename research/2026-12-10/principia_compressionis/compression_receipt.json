@@ -1,0 +1,317 @@
+{
+  "scope": "Exact standalone BigInt/Fraction-pair replay; no native suite or independent referee",
+  "counts": {
+    "nilpotent_tail": 38,
+    "walk_vs_elimination": 2210,
+    "order_independence": 2210,
+    "gamma_mirror": 2210,
+    "mirror_elimination": 2210,
+    "markov_vs_walk": 2210,
+    "hankel_upper_bound": 39,
+    "full_hidden_memory": 13,
+    "static_rank_one": 13,
+    "longest_successor_path": 13,
+    "static_delay_alias": 1,
+    "source_first": 1,
+    "source_second": 1,
+    "source_path_expansion": 32,
+    "full_tape_rank": 32,
+    "chronological_cross_rank": 496,
+    "endpoint_forcing_alias": 31,
+    "post_mutation_rejoins": 496,
+    "authenticated_boundary_composition": 30,
+    "boundary_seed_detected": 30
+  },
+  "cases": [
+    {
+      "N": 3,
+      "boundary": [
+        1,
+        3
+      ],
+      "static_rank": 1,
+      "hankel_rank": 1,
+      "walk_polynomial": [
+        "0",
+        "1",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "N": 4,
+      "boundary": [
+        1,
+        4
+      ],
+      "static_rank": 1,
+      "hankel_rank": 2,
+      "walk_polynomial": [
+        "0",
+        "1",
+        "3",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "N": 5,
+      "boundary": [
+        1,
+        5
+      ],
+      "static_rank": 1,
+      "hankel_rank": 3,
+      "walk_polynomial": [
+        "0",
+        "1",
+        "1",
+        "3",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "N": 6,
+      "boundary": [
+        1,
+        6
+      ],
+      "static_rank": 1,
+      "hankel_rank": 4,
+      "walk_polynomial": [
+        "0",
+        "1",
+        "4",
+        "3",
+        "3",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "N": 7,
+      "boundary": [
+        1,
+        7
+      ],
+      "static_rank": 1,
+      "hankel_rank": 5,
+      "walk_polynomial": [
+        "0",
+        "1",
+        "1",
+        "4",
+        "3",
+        "3",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "N": 8,
+      "boundary": [
+        1,
+        8
+      ],
+      "static_rank": 1,
+      "hankel_rank": 6,
+      "walk_polynomial": [
+        "0",
+        "1",
+        "4",
+        "4",
+        "6",
+        "3",
+        "3",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "N": 9,
+      "boundary": [
+        1,
+        9
+      ],
+      "static_rank": 1,
+      "hankel_rank": 7,
+      "walk_polynomial": [
+        "0",
+        "1",
+        "2",
+        "6",
+        "4",
+        "6",
+        "3",
+        "3",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "N": 10,
+      "boundary": [
+        1,
+        10
+      ],
+      "static_rank": 1,
+      "hankel_rank": 8,
+      "walk_polynomial": [
+        "0",
+        "1",
+        "4",
+        "3",
+        "9",
+        "6",
+        "6",
+        "3",
+        "3",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "N": 11,
+      "boundary": [
+        1,
+        11
+      ],
+      "static_rank": 1,
+      "hankel_rank": 9,
+      "walk_polynomial": [
+        "0",
+        "1",
+        "1",
+        "4",
+        "3",
+        "9",
+        "6",
+        "6",
+        "3",
+        "3",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "N": 12,
+      "boundary": [
+        1,
+        12
+      ],
+      "static_rank": 1,
+      "hankel_rank": 10,
+      "walk_polynomial": [
+        "0",
+        "1",
+        "6",
+        "10",
+        "9",
+        "6",
+        "11",
+        "6",
+        "6",
+        "3",
+        "3",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "N": 13,
+      "boundary": [
+        1,
+        13
+      ],
+      "static_rank": 1,
+      "hankel_rank": 11,
+      "walk_polynomial": [
+        "0",
+        "1",
+        "1",
+        "6",
+        "10",
+        "9",
+        "6",
+        "11",
+        "6",
+        "6",
+        "3",
+        "3",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "N": 14,
+      "boundary": [
+        1,
+        14
+      ],
+      "static_rank": 1,
+      "hankel_rank": 12,
+      "walk_polynomial": [
+        "0",
+        "1",
+        "4",
+        "2",
+        "10",
+        "13",
+        "12",
+        "8",
+        "11",
+        "6",
+        "6",
+        "3",
+        "3",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "N": 15,
+      "boundary": [
+        1,
+        15
+      ],
+      "static_rank": 1,
+      "hankel_rank": 13,
+      "walk_polynomial": [
+        "0",
+        "1",
+        "3",
+        "7",
+        "5",
+        "12",
+        "13",
+        "12",
+        "8",
+        "11",
+        "6",
+        "6",
+        "3",
+        "3",
+        "2",
+        "0"
+      ]
+    }
+  ],
+  "mutations": {
+    "static_delay_alias": {
+      "direct": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "hidden": [
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    }
+  },
+  "source_steps": 32
+}
