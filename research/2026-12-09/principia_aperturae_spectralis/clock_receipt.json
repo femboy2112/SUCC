@@ -1,0 +1,389 @@
+{
+  "steps": 1025,
+  "clockLabels": 9216,
+  "predChecks": 9216,
+  "phaseChecks": 76,
+  "rows": [
+    {
+      "B": 32,
+      "M": 4,
+      "case": "actual",
+      "mode_error": 0.75,
+      "entropy_nats": 1.7761896501848593,
+      "primary_projection": 0.35484438382163613,
+      "signed_return": 0.1639324273498143,
+      "predicted_return": 0.09553743436761009
+    },
+    {
+      "B": 32,
+      "M": 8,
+      "case": "actual",
+      "mode_error": 0.625,
+      "entropy_nats": 1.2130075659799038,
+      "primary_projection": 0.5100814416760779,
+      "signed_return": 0.1639324273498143,
+      "predicted_return": 0.12332982111189497
+    },
+    {
+      "B": 32,
+      "M": 4,
+      "case": "lock",
+      "mode_error": 0.75,
+      "entropy_nats": 1.759838145692217,
+      "primary_projection": 0.35484438382163613,
+      "signed_return": 0.9999029892149034,
+      "predicted_return": 0.26960051597685925
+    },
+    {
+      "B": 32,
+      "M": 8,
+      "case": "lock",
+      "mode_error": 0.6875,
+      "entropy_nats": 1.2996509635498967,
+      "primary_projection": 0.5100814416760779,
+      "signed_return": 0.9999029892149034,
+      "predicted_return": 0.3734999435594602
+    },
+    {
+      "B": 64,
+      "M": 4,
+      "case": "actual",
+      "mode_error": 0.8125,
+      "entropy_nats": 2.2498619294733566,
+      "primary_projection": 0.24667498062761303,
+      "signed_return": 0.09070201622727862,
+      "predicted_return": 0.06160819989074103
+    },
+    {
+      "B": 64,
+      "M": 8,
+      "case": "actual",
+      "mode_error": 0.75,
+      "entropy_nats": 1.7814989950847169,
+      "primary_projection": 0.3598959954340565,
+      "signed_return": 0.09070201622727862,
+      "predicted_return": 0.08505947460142305
+    },
+    {
+      "B": 64,
+      "M": 16,
+      "case": "actual",
+      "mode_error": 0.609375,
+      "entropy_nats": 1.1831709643410842,
+      "primary_projection": 0.4936314890442731,
+      "signed_return": 0.09070201622727862,
+      "predicted_return": 0.13905067350467842
+    },
+    {
+      "B": 64,
+      "M": 4,
+      "case": "lock",
+      "mode_error": 0.828125,
+      "entropy_nats": 2.263347026619534,
+      "primary_projection": 0.24667498062761303,
+      "signed_return": 0.9998883706005678,
+      "predicted_return": 0.16319086987500267
+    },
+    {
+      "B": 64,
+      "M": 8,
+      "case": "lock",
+      "mode_error": 0.734375,
+      "entropy_nats": 1.8031598444772152,
+      "primary_projection": 0.3598959954340565,
+      "signed_return": 0.9998883706005678,
+      "predicted_return": 0.23388653770711795
+    },
+    {
+      "B": 64,
+      "M": 16,
+      "case": "lock",
+      "mode_error": 0.640625,
+      "entropy_nats": 1.2130075659799036,
+      "primary_projection": 0.4936314890442731,
+      "signed_return": 0.9998883706005678,
+      "predicted_return": 0.3877301990315394
+    },
+    {
+      "B": 128,
+      "M": 4,
+      "case": "actual",
+      "mode_error": 0.8515625,
+      "entropy_nats": 2.560325310694691,
+      "primary_projection": 0.15751210211901193,
+      "signed_return": 0.04082625072238674,
+      "predicted_return": 0.052244462350386316
+    },
+    {
+      "B": 128,
+      "M": 8,
+      "case": "actual",
+      "mode_error": 0.828125,
+      "entropy_nats": 2.3189323537740147,
+      "primary_projection": 0.2522882791465995,
+      "signed_return": 0.04082625072238674,
+      "predicted_return": 0.1575975745793694
+    },
+    {
+      "B": 128,
+      "M": 16,
+      "case": "actual",
+      "mode_error": 0.75,
+      "entropy_nats": 1.8411721983623577,
+      "primary_projection": 0.2923590453919076,
+      "signed_return": 0.04082625072238674,
+      "predicted_return": 0.031846634464518575
+    },
+    {
+      "B": 128,
+      "M": 32,
+      "case": "actual",
+      "mode_error": 0.6875,
+      "entropy_nats": 1.2847326627304891,
+      "primary_projection": 0.44072754630768707,
+      "signed_return": 0.04082625072238674,
+      "predicted_return": 0.04909493040274311
+    },
+    {
+      "B": 128,
+      "M": 4,
+      "case": "lock",
+      "mode_error": 0.8671875,
+      "entropy_nats": 2.5509280896716735,
+      "primary_projection": 0.15751210211901193,
+      "signed_return": 0.999726790526507,
+      "predicted_return": 0.12862811059296972
+    },
+    {
+      "B": 128,
+      "M": 8,
+      "case": "lock",
+      "mode_error": 0.84375,
+      "entropy_nats": 2.297271504381517,
+      "primary_projection": 0.2522882791465995,
+      "signed_return": 0.999726790526507,
+      "predicted_return": 0.04551748329110253
+    },
+    {
+      "B": 128,
+      "M": 16,
+      "case": "lock",
+      "mode_error": 0.7578125,
+      "entropy_nats": 1.8411721983623575,
+      "primary_projection": 0.2923590453919076,
+      "signed_return": 0.999726790526507,
+      "predicted_return": 0.22711085878973325
+    },
+    {
+      "B": 128,
+      "M": 32,
+      "case": "lock",
+      "mode_error": 0.6953125,
+      "entropy_nats": 1.3104813882461481,
+      "primary_projection": 0.44072754630768707,
+      "signed_return": 0.999726790526507,
+      "predicted_return": 0.14882809712303122
+    },
+    {
+      "B": 256,
+      "M": 4,
+      "case": "actual",
+      "mode_error": 0.88671875,
+      "entropy_nats": 2.655393045933116,
+      "primary_projection": 0.11357534723683134,
+      "signed_return": 0.031982700021161714,
+      "predicted_return": 0.07171091008029135
+    },
+    {
+      "B": 256,
+      "M": 8,
+      "case": "actual",
+      "mode_error": 0.859375,
+      "entropy_nats": 2.496305115124996,
+      "primary_projection": 0.14644681889381056,
+      "signed_return": 0.031982700021161714,
+      "predicted_return": 0.06471146767336226
+    },
+    {
+      "B": 256,
+      "M": 16,
+      "case": "actual",
+      "mode_error": 0.8125,
+      "entropy_nats": 2.21798138977296,
+      "primary_projection": 0.19740753857633314,
+      "signed_return": 0.031982700021161714,
+      "predicted_return": 0.04626775694458673
+    },
+    {
+      "B": 256,
+      "M": 32,
+      "case": "actual",
+      "mode_error": 0.74609375,
+      "entropy_nats": 1.80050517202729,
+      "primary_projection": 0.28212014059698437,
+      "signed_return": 0.031982700021161714,
+      "predicted_return": 0.0730208929230108
+    },
+    {
+      "B": 256,
+      "M": 64,
+      "case": "actual",
+      "mode_error": 0.671875,
+      "entropy_nats": 1.2759461760958213,
+      "primary_projection": 0.42794690262132995,
+      "signed_return": 0.031982700021161714,
+      "predicted_return": 0.024123280648200095
+    },
+    {
+      "B": 256,
+      "M": 4,
+      "case": "lock",
+      "mode_error": 0.859375,
+      "entropy_nats": 2.6439079288143965,
+      "primary_projection": 0.11357534723683134,
+      "signed_return": 0.9998186681244623,
+      "predicted_return": 0.07048733352196275
+    },
+    {
+      "B": 256,
+      "M": 8,
+      "case": "lock",
+      "mode_error": 0.8515625,
+      "entropy_nats": 2.526141716763815,
+      "primary_projection": 0.14644681889381056,
+      "signed_return": 0.9998186681244623,
+      "predicted_return": 0.0647959745937822
+    },
+    {
+      "B": 256,
+      "M": 16,
+      "case": "lock",
+      "mode_error": 0.8125,
+      "entropy_nats": 2.256944816071351,
+      "primary_projection": 0.19740753857633314,
+      "signed_return": 0.9998186681244623,
+      "predicted_return": 0.07511982400598229
+    },
+    {
+      "B": 256,
+      "M": 32,
+      "case": "lock",
+      "mode_error": 0.73828125,
+      "entropy_nats": 1.793046021617585,
+      "primary_projection": 0.28212014059698437,
+      "signed_return": 0.9998186681244623,
+      "predicted_return": 0.17962924245637318
+    },
+    {
+      "B": 256,
+      "M": 64,
+      "case": "lock",
+      "mode_error": 0.671875,
+      "entropy_nats": 1.2759461760958213,
+      "primary_projection": 0.42794690262132995,
+      "signed_return": 0.9998186681244623,
+      "predicted_return": 0.24453198067039636
+    },
+    {
+      "B": 512,
+      "M": 4,
+      "case": "actual",
+      "mode_error": 0.900390625,
+      "entropy_nats": 2.7133821771153155,
+      "primary_projection": 0.09001017352625598,
+      "signed_return": 0.03014489884833901,
+      "predicted_return": 0.0556302190603343
+    },
+    {
+      "B": 512,
+      "M": 8,
+      "case": "actual",
+      "mode_error": 0.880859375,
+      "entropy_nats": 2.6556846730056956,
+      "primary_projection": 0.12171627854342021,
+      "signed_return": 0.03014489884833901,
+      "predicted_return": 0.04265158659183504
+    },
+    {
+      "B": 512,
+      "M": 16,
+      "case": "actual",
+      "mode_error": 0.853515625,
+      "entropy_nats": 2.52434552703108,
+      "primary_projection": 0.19767367009432554,
+      "signed_return": 0.03014489884833901,
+      "predicted_return": 0.0473773627479144
+    },
+    {
+      "B": 512,
+      "M": 32,
+      "case": "actual",
+      "mode_error": 0.8125,
+      "entropy_nats": 2.2188681606220264,
+      "primary_projection": 0.23318748395067423,
+      "signed_return": 0.03014489884833901,
+      "predicted_return": 0.08127429651637677
+    },
+    {
+      "B": 512,
+      "M": 64,
+      "case": "actual",
+      "mode_error": 0.73828125,
+      "entropy_nats": 1.7724071412558624,
+      "primary_projection": 0.3354372609421963,
+      "signed_return": 0.03014489884833901,
+      "predicted_return": 0.016814233223123254
+    },
+    {
+      "B": 512,
+      "M": 4,
+      "case": "lock",
+      "mode_error": 0.900390625,
+      "entropy_nats": 2.709085082978095,
+      "primary_projection": 0.09001017352625598,
+      "signed_return": 0.9999732333930874,
+      "predicted_return": 0.05684156124268806
+    },
+    {
+      "B": 512,
+      "M": 8,
+      "case": "lock",
+      "mode_error": 0.884765625,
+      "entropy_nats": 2.655009724698664,
+      "primary_projection": 0.12171627854342021,
+      "signed_return": 0.9999732333930874,
+      "predicted_return": 0.06739998635665491
+    },
+    {
+      "B": 512,
+      "M": 16,
+      "case": "lock",
+      "mode_error": 0.8515625,
+      "entropy_nats": 2.4823085559853806,
+      "primary_projection": 0.19767367009432554,
+      "signed_return": 0.9999732333930874,
+      "predicted_return": 0.12497648843110735
+    },
+    {
+      "B": 512,
+      "M": 32,
+      "case": "lock",
+      "mode_error": 0.802734375,
+      "entropy_nats": 2.201958855465171,
+      "primary_projection": 0.23318748395067423,
+      "signed_return": 0.9999732333930874,
+      "predicted_return": 0.12461878119023695
+    },
+    {
+      "B": 512,
+      "M": 64,
+      "case": "lock",
+      "mode_error": 0.751953125,
+      "entropy_nats": 1.8106719286110413,
+      "primary_projection": 0.3354372609421963,
+      "signed_return": 0.9999732333930874,
+      "predicted_return": 0.1880239184131786
+    }
+  ],
+  "scope": "Exact source, CRT and digit error tests; entropy/phase magnitudes floating diagnostics. H=B/2 aligned illustrative cut, not asymptotic TR-07 schedule."
+}
