@@ -21,7 +21,7 @@ python -m unittest discover -s tests -p 'test_*.py'
 | `verify_provenance.py` | **PASS** (rc=0) — `SOURCE_PROVENANCE_VERIFIED`; 72 items, 17 byte-identical research archives, 55 mechanical namespace migrations; `establishes_mathematical_truth: false` (provenance is not a proof of mathematical truth, by design). |
 | `observer_foundations_probe.py` | **PASS** (rc=0) — finite-survival claims are not universal proofs (`false`), first observed counterexample at prefix 19; honest open/refuted labels preserved. |
 | `ordinal_succ_report_probe.py` | **PASS** (rc=0) — exact-rational covariance report; `positive_definiteness_proved: false` (not asserted from finite evaluation). |
-| `unittest discover` (full suite) | Running `nice`'d in the integration worktree; result to be recorded here and on the integration PR on completion. Not merged to main until this gate passes. |
+| `unittest discover` (full suite) | **PASS** (rc=0) — `Ran 15092 tests in 2608s`, `OK`; 0 failures, 0 errors. Run with `PYTHONPATH` set, not `python -I`. |
 
 ## Scope and boundary
 
