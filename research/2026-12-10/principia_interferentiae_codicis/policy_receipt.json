@@ -1,0 +1,86 @@
+{
+  "scope": "Constructed coherent selector targets, exact deterministic minimax over declared static character menus. No learned prior or native signed cancellation claim.",
+  "counts": {
+    "selector_global_support_full": 2,
+    "strict_worst_case_adaptive_gap": 2,
+    "adaptive_query_order": 2,
+    "explicit_candidate_set_minimax": 2,
+    "conditional_policy_selects_relevant_branch": 5,
+    "selector_fourier_semantics": 240,
+    "adaptive_branch_decoded": 240,
+    "missing_port_impossible_worst_case": 7,
+    "arbitrary_bank_minimax_oracle": 40,
+    "adaptive_never_worse_than_fixed": 40,
+    "lifted_native_target_quotient": 6,
+    "lifted_native_adaptive_gap": 6,
+    "lifted_native_selected_decode": 6
+  },
+  "reports": [
+    {
+      "selector": 2,
+      "modulus": "30",
+      "worst_case_adaptive": 2,
+      "nonadaptive": 3,
+      "states_checked": 30,
+      "memo_states": 72
+    },
+    {
+      "selector": 3,
+      "modulus": "210",
+      "worst_case_adaptive": 2,
+      "nonadaptive": 4,
+      "states_checked": 210,
+      "memo_states": 576
+    }
+  ],
+  "native": [
+    {
+      "B": 8,
+      "Mbits": 42,
+      "branch": 1,
+      "retained_modulus": "10",
+      "worst_case_adaptive": 2,
+      "fixed": 3
+    },
+    {
+      "B": 16,
+      "Mbits": 74,
+      "branch": 1,
+      "retained_modulus": "10",
+      "worst_case_adaptive": 2,
+      "fixed": 3
+    },
+    {
+      "B": 32,
+      "Mbits": 139,
+      "branch": 1,
+      "retained_modulus": "10",
+      "worst_case_adaptive": 2,
+      "fixed": 3
+    },
+    {
+      "B": 64,
+      "Mbits": 271,
+      "branch": 1,
+      "retained_modulus": "10",
+      "worst_case_adaptive": 2,
+      "fixed": 3
+    },
+    {
+      "B": 128,
+      "Mbits": 527,
+      "branch": 1,
+      "retained_modulus": "10",
+      "worst_case_adaptive": 2,
+      "fixed": 3
+    },
+    {
+      "B": 256,
+      "Mbits": 1040,
+      "branch": 0,
+      "retained_modulus": "6",
+      "worst_case_adaptive": 2,
+      "fixed": 3
+    }
+  ]
+}

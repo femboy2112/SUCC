@@ -1,0 +1,303 @@
+{
+  "scope": "Exact BigInt/rational standalone finite probes; no full repository suite, no CI or independent referee",
+  "counts": {
+    "typed_composition": 4,
+    "reject_dangling": 1,
+    "reject_implicit_copy": 1,
+    "reject_sort_alias": 1,
+    "reject_dimension_alias": 1,
+    "source_first": 1,
+    "source_second": 1,
+    "odd_conductor": 24,
+    "literal_birth_step": 24,
+    "birth_phase_telescopes": 408,
+    "bbp_charge": 605,
+    "scalar_echo_all_inputs": 12285,
+    "typed_delta_path": 351,
+    "permutation_iff_unit": 5,
+    "gamma_matrix_unit": 36,
+    "gamma_reverse_product": 216,
+    "gamma_involution": 36,
+    "inverse_cap_snake": 6,
+    "dagger_cap_not_snake": 6,
+    "activation_schur": 551,
+    "connected_pairing_count": 56,
+    "wick_connected_vs_raw_log": 16,
+    "wick_vs_matrix_effective_action": 16,
+    "seed_mutation_detected": 1,
+    "order_mutation_detected": 1,
+    "transpose_mutation_detected": 1
+  },
+  "mutations": {
+    "source_reorder": 600,
+    "seed_erasure": 480,
+    "plain_transpose": 30
+  },
+  "bbp_two_step_conductor": "4095",
+  "series": [
+    [
+      {
+        "eta_power": 2,
+        "coefficient": "-1/1",
+        "connected": [
+          {
+            "a": 2,
+            "b": 0,
+            "count": 1
+          },
+          {
+            "a": 0,
+            "b": 1,
+            "count": 1
+          }
+        ]
+      },
+      {
+        "eta_power": 4,
+        "coefficient": "14/1",
+        "connected": [
+          {
+            "a": 2,
+            "b": 1,
+            "count": 2
+          },
+          {
+            "a": 0,
+            "b": 2,
+            "count": 2
+          }
+        ]
+      },
+      {
+        "eta_power": 6,
+        "coefficient": "-314/3",
+        "connected": [
+          {
+            "a": 2,
+            "b": 2,
+            "count": 8
+          },
+          {
+            "a": 0,
+            "b": 3,
+            "count": 8
+          }
+        ]
+      },
+      {
+        "eta_power": 8,
+        "coefficient": "733/1",
+        "connected": [
+          {
+            "a": 2,
+            "b": 3,
+            "count": 48
+          },
+          {
+            "a": 0,
+            "b": 4,
+            "count": 48
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "eta_power": 2,
+        "coefficient": "-28/3",
+        "connected": [
+          {
+            "a": 2,
+            "b": 0,
+            "count": 1
+          },
+          {
+            "a": 0,
+            "b": 1,
+            "count": 1
+          }
+        ]
+      },
+      {
+        "eta_power": 4,
+        "coefficient": "295/36",
+        "connected": [
+          {
+            "a": 2,
+            "b": 1,
+            "count": 2
+          },
+          {
+            "a": 0,
+            "b": 2,
+            "count": 2
+          }
+        ]
+      },
+      {
+        "eta_power": 6,
+        "coefficient": "-838/81",
+        "connected": [
+          {
+            "a": 2,
+            "b": 2,
+            "count": 8
+          },
+          {
+            "a": 0,
+            "b": 3,
+            "count": 8
+          }
+        ]
+      },
+      {
+        "eta_power": 8,
+        "coefficient": "16621/648",
+        "connected": [
+          {
+            "a": 2,
+            "b": 3,
+            "count": 48
+          },
+          {
+            "a": 0,
+            "b": 4,
+            "count": 48
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "eta_power": 2,
+        "coefficient": "-2/1",
+        "connected": [
+          {
+            "a": 2,
+            "b": 0,
+            "count": 1
+          },
+          {
+            "a": 0,
+            "b": 1,
+            "count": 1
+          }
+        ]
+      },
+      {
+        "eta_power": 4,
+        "coefficient": "60/1",
+        "connected": [
+          {
+            "a": 2,
+            "b": 1,
+            "count": 2
+          },
+          {
+            "a": 0,
+            "b": 2,
+            "count": 2
+          }
+        ]
+      },
+      {
+        "eta_power": 6,
+        "coefficient": "-864/1",
+        "connected": [
+          {
+            "a": 2,
+            "b": 2,
+            "count": 8
+          },
+          {
+            "a": 0,
+            "b": 3,
+            "count": 8
+          }
+        ]
+      },
+      {
+        "eta_power": 8,
+        "coefficient": "11232/1",
+        "connected": [
+          {
+            "a": 2,
+            "b": 3,
+            "count": 48
+          },
+          {
+            "a": 0,
+            "b": 4,
+            "count": 48
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "eta_power": 2,
+        "coefficient": "0/1",
+        "connected": [
+          {
+            "a": 2,
+            "b": 0,
+            "count": 1
+          },
+          {
+            "a": 0,
+            "b": 1,
+            "count": 1
+          }
+        ]
+      },
+      {
+        "eta_power": 4,
+        "coefficient": "0/1",
+        "connected": [
+          {
+            "a": 2,
+            "b": 1,
+            "count": 2
+          },
+          {
+            "a": 0,
+            "b": 2,
+            "count": 2
+          }
+        ]
+      },
+      {
+        "eta_power": 6,
+        "coefficient": "0/1",
+        "connected": [
+          {
+            "a": 2,
+            "b": 2,
+            "count": 8
+          },
+          {
+            "a": 0,
+            "b": 3,
+            "count": 8
+          }
+        ]
+      },
+      {
+        "eta_power": 8,
+        "coefficient": "0/1",
+        "connected": [
+          {
+            "a": 2,
+            "b": 3,
+            "count": 48
+          },
+          {
+            "a": 0,
+            "b": 4,
+            "count": 48
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,19 @@
+# PRINCIPIA SPECTROSCOPIA — path-of-paths resonance and observer-relative causal complexity
+
+2026-12-10. Additive research-only child of [Compressionis #844](https://github.com/femboy2112/SUCC/pull/844) at `ef541fee53af74dcc36061edb1fc7104e0b58415`. [Diagrammatica #843](https://github.com/femboy2112/SUCC/pull/843) complete documentation pinned at 597866901505d203d1b017b3a232c55279559b03 (read-only reference, not all prose inherited). No source, main, workflow or existing file modifications.
+
+Author's hypothesis: a talisman explores superposed paths of paths, guides the observer by locally most resonant continuation, and thus follows a globally useful computational geodesic like a branching lightning leader whose local choices are guided by a globally constrained field. Distinguish the immutable original BBP path from the controller's probe-selection path; distinguish shortest path, maximum individual path weight, total positive continuation mass, and complex amplitudes. These are four different readers of the same marked path grammar.
+
+| ID | Claim | Authority |
+|---|---|---|
+| SS-01 | Unique macro-path parsing, positive continuation and exact Bellman/Doob fixed points | Classical finite proof |
+| SS-02 | Global shortest/MAP path via backward value, greedy mass counterexample, approximate-value regret | Classical proof + executed controls |
+| SS-03 | Coherent branch amplitudes, interference and context obstruction to path probabilities | Finite proof + controls |
+| SS-04 | Shared-state complexity spectrum via singular values and Gram/Ky Fan bound, adaptive common subspace | Finite linear algebra proof |
+| SS-05 | Actual complementary BBP common-rank sufficient normality gate and necessary memory on biased lag banks | Conditional source-specific theorem using inherited primary estimates; premise OPEN |
+| SS-06 | Native signed Green/carry winding replay, finite common-record aperture spectroscopy, matched lock | Exact finite checks, bounded phasor approximations; no asymptotic inference |
+| SS-07 | Operational talisman controller, certified decision tree and next falsifier | Model / proposed research |
+
+Read [PATHS.md](PATHS.md), [SPECTRUM.md](SPECTRUM.md), [NATIVE.md](NATIVE.md), [NEXT.md](NEXT.md), [VALIDATION.md](VALIDATION.md). Run node spectroscopy_probe.js; raw receipt is spectroscopy_receipt.json.
+
+Lineage: [October lightning/history-DtN](https://github.com/femboy2112/SUCC/blob/a050f794e65363fd52d619068240e853390bd98a/research/2026-10-22/HISTORY_DEPENDENT_DTN_SUCC_FUCC.md) (global field, local updates, retained material history); [realized path dynamics](https://github.com/femboy2112/SUCC/blob/a050f794e65363fd52d619068240e853390bd98a/research/2026-10-31/realized_path_dynamics/PROOFS.md) (Doob Gibbs value and history alias); [Trinitatis #833](https://github.com/femboy2112/SUCC/blob/4c41f6e05742f71acbc764eaf01623240626db27/research/2026-12-09/principia_trinitatis/RESONATOR.md) (reciprocal retarded oscillator memory, phase-coded work); [Vacui #827](https://github.com/femboy2112/SUCC/pull/827) (observation steering, not source change); [Communionis #818](https://github.com/femboy2112/SUCC/blob/8ff7af641e65c45b4503fa99e7cefb8444503dc2/research/2026-12-09/principia_communionis/ECHO.md) (actual signed Green gate and primary aperture); [Interferentiae #820](https://github.com/femboy2112/SUCC/blob/3e936ce6e62020e7f18807d886cbf4ac4a0def4a/research/2026-12-09/principia_interferentiae/JOINING.md) (common record Gram method); [Incrementi #825](https://github.com/femboy2112/SUCC/pull/825), [Transversalis #822](https://github.com/femboy2112/SUCC/pull/822), [Ramificationis #824](https://github.com/femboy2112/SUCC/pull/824). All are scoped donors, not claims of independent source witnesses. No physical lightning law, QED/GR, quantum speedup, pi normality or RH proved.
