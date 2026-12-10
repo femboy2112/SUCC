@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "method": "exact BigInt fractions, authenticated literal/grouped forcing, CRT character phases, rational mesh shift and root-group controls",
+  "counts": {
+    "sourceSteps": 512,
+    "seedDifferences": 512,
+    "clockIsometryPairs": 757304,
+    "uniformBinaryBanks": 8,
+    "commutatorPhases": 3072,
+    "oddClockFixedCharacter": 256,
+    "cocyclePhases": 3072,
+    "bandShiftChecks": 4320,
+    "bandOrthogonalMeshChecks": 225,
+    "admissionGcd": 6,
+    "binaryTwirlPhases": 2040,
+    "paidReadoutBounds": 592
+  },
+  "scope": "finite exact algebraic checks; no numerical scattering, local implementation of kicks, empirical gravitational calibration, or normality proof"
+}
