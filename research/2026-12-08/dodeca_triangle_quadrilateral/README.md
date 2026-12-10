@@ -1,0 +1,11 @@
+# DODECA — common 3/4 clock, arithmetic deficit and the extruded BBP triangle
+
+Research-only, 2026-12-08. Author's hypothesis: a fourth observation makes a new categorical cycle boundary; retain wrap count; a three-cycle and four-cycle synchronize at 12; recover the older extruded triangle. Pinned parent Main XXVII `a050f794e65363fd52d619068240e853390bd98a`. All changes additive in this directory; no change to source, zero seed, canonical claims, CI, or formal code.
+
+- [THEOREMS.md](THEOREMS.md): exact prime deficit, cyclic observer rank, source-native twelve-slot address and affine clock, four-pole deletion and extruded residual theorem.
+- [NEXT.md](NEXT.md): hostile controls, discrimination and the remaining selected-source problem.
+- probe.js: exact BigInt rational checks; independent.py: native Fraction alternative, direct inventory sums and chronological replay. Receipts record finite scope only.
+- [Old time extrusion](https://github.com/femboy2112/SUCC/blob/a050f794e65363fd52d619068240e853390bd98a/research/2026-10-30/time_extrusion/TIME_EXTRUDED_TRIANGLE.md), [Spacetime Triangle](https://github.com/femboy2112/SUCC/blob/a050f794e65363fd52d619068240e853390bd98a/research/2026-10-30/spacetime_triangle/RESEARCH.md), [Fibonacci Circle Triangle](https://github.com/femboy2112/SUCC/blob/a050f794e65363fd52d619068240e853390bd98a/research/2026-11-08/fibonacci_circle_triangle/PROOFS.md), [Riemann sphere #442](https://github.com/femboy2112/SUCC/pull/442).
+- Read-only contemporary donors [#756](https://github.com/femboy2112/SUCC/pull/756), [#757](https://github.com/femboy2112/SUCC/pull/757), [#758](https://github.com/femboy2112/SUCC/pull/758), [#661](https://github.com/femboy2112/SUCC/pull/661). See [frontier](https://github.com/femboy2112/SUCC/blob/a050f794e65363fd52d619068240e853390bd98a/docs/PI_NORMALITY_FRONTIER.md).
+
+Run `node probe.js` and `python independent.py`. JS probe executed in exact BigInt JS, Python script executed natively (Fraction); no full root/provenance/Lean/CI claim. No selected TARGET PS, R0/R1, π normality or RH proof. The primary advance is an exact, source-specific way to distinguish a four-pole object from a three-pole observer model that shares its first three Laurent moment observations, even after extruding through the original Pascal sensor.
