@@ -1,0 +1,128 @@
+{
+  "scope": "Declared finite Boolean domain and exact rational/finite examples; not full compiler, physical observation, or general decision procedure",
+  "counts": {
+    "necessity": 1,
+    "refuted": 1,
+    "contingent": 1,
+    "no_explosion": 1,
+    "timeout_not_necessity": 1,
+    "timeout_not_impossibility": 1,
+    "incomplete_countermodel_pair": 1,
+    "reject_bad_literal": 1,
+    "reject_unknown_field_even_dead_branch": 1,
+    "reject_duplicate_schema": 1,
+    "all_minimal_cores": 1,
+    "deletion_countermodel": 4,
+    "empty_core": 1,
+    "inconsistent_core_rejected": 1,
+    "decoder_factorization": 2048,
+    "local_knowledge": 6912,
+    "probe_pair_bound": 27648,
+    "fiber_countermodel": 1730,
+    "out_of_model_not_false": 1,
+    "empty_not_identified": 1,
+    "within_dictionary_identified": 2,
+    "cross_dictionary_ambiguous": 1,
+    "calibration_repairs": 1,
+    "same_observational_law": 1,
+    "condition_vs_intervention": 2,
+    "intervention_splits_causal_models": 2,
+    "boost_normalization": 57,
+    "light_speed_forward": 57,
+    "light_speed_backward": 57,
+    "invariant_interval": 285,
+    "reception_on_train": 285,
+    "proper_time": 285,
+    "null_signal": 285,
+    "reception_order": 285,
+    "coordinate_order": 285,
+    "reject_invalid_timelike": 3,
+    "named_train_fixture": 1,
+    "bell_Z_indistinguishable": 1,
+    "bell_X_joint_distinguishes": 1,
+    "bell_local_marginals": 2
+  },
+  "cores": {
+    "verdict": "NECESSARY",
+    "cores": [
+      {
+        "indices": [
+          0,
+          2
+        ],
+        "deletions": [
+          {
+            "removed": 0,
+            "witness": {
+              "F": false,
+              "G": false,
+              "H": true
+            }
+          },
+          {
+            "removed": 2,
+            "witness": {
+              "F": true,
+              "G": false,
+              "H": false
+            }
+          }
+        ]
+      },
+      {
+        "indices": [
+          1,
+          2
+        ],
+        "deletions": [
+          {
+            "removed": 1,
+            "witness": {
+              "F": false,
+              "G": false,
+              "H": true
+            }
+          },
+          {
+            "removed": 2,
+            "witness": {
+              "F": false,
+              "G": true,
+              "H": false
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "train": {
+    "beta": "3/5",
+    "L_light_seconds": "4/1",
+    "front_strike": "-3/1",
+    "rear_strike": "3/1",
+    "front_reception": "2/1",
+    "rear_reception": "8/1"
+  },
+  "bell": {
+    "z_denominator": 2,
+    "z_numerators": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "x_denominator": 8,
+    "plus": [
+      4,
+      0,
+      0,
+      4
+    ],
+    "minus": [
+      0,
+      4,
+      4,
+      0
+    ]
+  }
+}
