@@ -1,0 +1,115 @@
+{
+  "exact_information_controls": [
+    {
+      "tangent": [
+        0,
+        1
+      ],
+      "split": 8,
+      "grade": 4,
+      "omitted_information_below": "1e-17 at grade 80"
+    },
+    {
+      "tangent": [
+        1,
+        1
+      ],
+      "split": 16,
+      "grade": 16,
+      "omitted_information_below": "1e-17 at grade 80"
+    },
+    {
+      "tangent": [
+        1,
+        -1
+      ],
+      "split": 16,
+      "grade": 0,
+      "omitted_information_below": "1e-17 at grade 80"
+    },
+    {
+      "tangent": [
+        2,
+        -3
+      ],
+      "split": 104,
+      "grade": 4,
+      "omitted_information_below": "1e-17 at grade 80"
+    }
+  ],
+  "positive_coherent_ratio_squared": "3/4",
+  "mutation": "opposite ratio sign, identical grade probabilities",
+  "quadrature_diagnostics": [
+    {
+      "lags": [],
+      "clocks": [
+        24,
+        240,
+        2400
+      ],
+      "scaled_covariance_over_limit_K_L": [
+        [
+          0.9196658075070072,
+          0.8839915323402481
+        ],
+        [
+          0.9914669646188606,
+          0.9871377801042163
+        ],
+        [
+          0.9991412374649701,
+          0.9986995217856125
+        ]
+      ]
+    },
+    {
+      "lags": [
+        1
+      ],
+      "clocks": [
+        24,
+        240,
+        2400
+      ],
+      "scaled_covariance_over_limit_K_L": [
+        [
+          0.8615623112205222,
+          0.8282071062880024
+        ],
+        [
+          0.9845738999596554,
+          0.9800513132454536
+        ],
+        [
+          0.9984395128286574,
+          0.9979724480497579
+        ]
+      ]
+    },
+    {
+      "lags": [
+        2,
+        5
+      ],
+      "clocks": [
+        24,
+        240,
+        2400
+      ],
+      "scaled_covariance_over_limit_K_L": [
+        [
+          0.6518685826422207,
+          0.6794227625329284
+        ],
+        [
+          0.948831234980638,
+          0.9538919243316807
+        ],
+        [
+          0.994637958991472,
+          0.9951805547229303
+        ]
+      ]
+    }
+  ]
+}

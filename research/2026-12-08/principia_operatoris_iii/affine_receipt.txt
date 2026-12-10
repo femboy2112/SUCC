@@ -1,0 +1,15 @@
+Exact rational cubic kernel expansion, lag coefficients and Gamma projections passed for five fixed lag lists.
+FLOAT fixed lag n=100 linear rescaled/limit=0.93333103960214
+FLOAT fixed lag n=1000 linear rescaled/limit=0.992979166615
+FLOAT fixed lag n=4000 linear rescaled/limit=0.99823699079041
+FLOAT fixed lag n=100 log rescaled/limit=0.88540470526335
+FLOAT fixed lag n=1000 log rescaled/limit=0.98759134885555
+FLOAT fixed lag n=4000 log rescaled/limit=0.99687647625768
+FLOAT macroscopic n=100 delta=0.0050389994953943 limit=0.0051066274791237
+FLOAT macroscopic n=1000 delta=0.0050994724673448 limit=0.0051066274791237
+RATIONAL adjacent n=4096 lags=() n^2*(1-H^2) in (0.499771217, 0.499771219), limit=1/2
+RATIONAL doubled n=4096 lags=() H^2 in (0.790151580, 0.790151582), limit=64/81
+RATIONAL adjacent n=4096 lags=(1,) n^2*(1-H^2) in (0.749473932, 0.749473934), limit=3/4
+RATIONAL doubled n=4096 lags=(1,) H^2 in (0.702412305, 0.702412307), limit=512/729
+RATIONAL adjacent n=4096 lags=(1, 3) n^2*(1-H^2) in (0.998568020, 0.998568022), limit=1
+RATIONAL doubled n=4096 lags=(1, 3) H^2 in (0.624542517, 0.624542519), limit=4096/6561

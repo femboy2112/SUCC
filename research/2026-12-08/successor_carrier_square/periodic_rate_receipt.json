@@ -1,0 +1,42 @@
+{
+  "periodic_same_forcing_controls": [
+    {
+      "completed_phase": "1/17",
+      "period": 2,
+      "energy": "199/1734",
+      "limiting_G_over_X": "15/289"
+    },
+    {
+      "completed_phase": "1/289",
+      "period": 34,
+      "energy": "199/501126",
+      "limiting_G_over_X": "13887/83521"
+    },
+    {
+      "completed_phase": "1/4913",
+      "period": 578,
+      "energy": "199/144825414",
+      "limiting_G_over_X": "4022895/24137569"
+    }
+  ],
+  "de_bruijn_controls": [
+    {
+      "word_order": 1,
+      "period": 16,
+      "distinct_verified_words": 16,
+      "P_squared_energy_enclosure_1e_minus_12": [
+        347263907044,
+        347263907045
+      ]
+    },
+    {
+      "word_order": 2,
+      "period": 256,
+      "distinct_verified_words": 256,
+      "P_squared_energy_enclosure_1e_minus_12": [
+        334447570741,
+        334447570742
+      ]
+    }
+  ]
+}

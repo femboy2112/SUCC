@@ -1,0 +1,725 @@
+{
+  "four_lane_terms": 12,
+  "interval_denominator": 1000000000000,
+  "normalized_mass_definition": "n**r * J_n / C",
+  "native_shift_definition": "integer_clock * J_n",
+  "locked_energies": {
+    "3": "7/32",
+    "4": "47/288"
+  },
+  "fixtures": [
+    {
+      "lags": [],
+      "rank": 2,
+      "C": "1/64",
+      "relative_error_at_most_D_over_n": "7/8",
+      "shells": [
+        {
+          "B": 32,
+          "integer_clock": 65536,
+          "readings": [
+            {
+              "n": 32,
+              "normalized_mass": [
+                973461883513,
+                973461883514
+              ],
+              "native_shift": [
+                973461883513,
+                973461883514
+              ],
+              "target_shift": "1"
+            },
+            {
+              "n": 40,
+              "normalized_mass": [
+                978644724992,
+                978644724993
+              ],
+              "native_shift": [
+                626332623994,
+                626332623995
+              ],
+              "target_shift": "16/25"
+            },
+            {
+              "n": 48,
+              "normalized_mass": [
+                982133694138,
+                982133694139
+              ],
+              "native_shift": [
+                436503864061,
+                436503864062
+              ],
+              "target_shift": "4/9"
+            },
+            {
+              "n": 63,
+              "normalized_mass": [
+                986323113446,
+                986323113447
+              ],
+              "native_shift": [
+                254470866255,
+                254470866256
+              ],
+              "target_shift": "1024/3969"
+            }
+          ],
+          "first_difference_clock": 2097152,
+          "max_step_error_upper_grid_units": 164191814810
+        },
+        {
+          "B": 512,
+          "integer_clock": 16777216,
+          "readings": [
+            {
+              "n": 512,
+              "normalized_mass": [
+                998294285252,
+                998294285253
+              ],
+              "native_shift": [
+                998294285252,
+                998294285253
+              ],
+              "target_shift": "1"
+            },
+            {
+              "n": 640,
+              "normalized_mass": [
+                998634906162,
+                998634906163
+              ],
+              "native_shift": [
+                639126339944,
+                639126339945
+              ],
+              "target_shift": "16/25"
+            },
+            {
+              "n": 768,
+              "normalized_mass": [
+                998862131526,
+                998862131527
+              ],
+              "native_shift": [
+                443938725122,
+                443938725123
+              ],
+              "target_shift": "4/9"
+            },
+            {
+              "n": 1023,
+              "normalized_mass": [
+                999145492615,
+                999145492616
+              ],
+              "native_shift": [
+                250274952740,
+                250274952741
+              ],
+              "target_shift": "262144/1046529"
+            }
+          ],
+          "first_difference_clock": 8589934592,
+          "max_step_error_upper_grid_units": 10938137960
+        },
+        {
+          "B": 4096,
+          "integer_clock": 1073741824,
+          "readings": [
+            {
+              "n": 4096,
+              "normalized_mass": [
+                999786428158,
+                999786428159
+              ],
+              "native_shift": [
+                999786428158,
+                999786428159
+              ],
+              "target_shift": "1"
+            },
+            {
+              "n": 5120,
+              "normalized_mass": [
+                999829134336,
+                999829134337
+              ],
+              "native_shift": [
+                639890645975,
+                639890645976
+              ],
+              "target_shift": "16/25"
+            },
+            {
+              "n": 6144,
+              "normalized_mass": [
+                999857607396,
+                999857607397
+              ],
+              "native_shift": [
+                444381158842,
+                444381158843
+              ],
+              "target_shift": "4/9"
+            },
+            {
+              "n": 8191,
+              "normalized_mass": [
+                999893188243,
+                999893188244
+              ],
+              "native_shift": [
+                250034336874,
+                250034336875
+              ],
+              "target_shift": "16777216/67092481"
+            }
+          ],
+          "first_difference_clock": 4398046511104,
+          "max_step_error_upper_grid_units": 1372535192
+        }
+      ]
+    },
+    {
+      "lags": [
+        1
+      ],
+      "rank": 3,
+      "C": "1/32",
+      "relative_error_at_most_D_over_n": "45/16",
+      "shells": [
+        {
+          "B": 32,
+          "integer_clock": 1048576,
+          "readings": [
+            {
+              "n": 32,
+              "normalized_mass": [
+                917904092595,
+                917904092596
+              ],
+              "native_shift": [
+                917904092595,
+                917904092596
+              ],
+              "target_shift": "1"
+            },
+            {
+              "n": 40,
+              "normalized_mass": [
+                933444548707,
+                933444548708
+              ],
+              "native_shift": [
+                477923608938,
+                477923608939
+              ],
+              "target_shift": "64/125"
+            },
+            {
+              "n": 48,
+              "normalized_mass": [
+                944038248466,
+                944038248467
+              ],
+              "native_shift": [
+                279715036582,
+                279715036583
+              ],
+              "target_shift": "8/27"
+            },
+            {
+              "n": 63,
+              "normalized_mass": [
+                956901189969,
+                956901189970
+              ],
+              "native_shift": [
+                125399377688,
+                125399377689
+              ],
+              "target_shift": "32768/250047"
+            }
+          ],
+          "first_difference_clock": 33554432,
+          "max_step_error_upper_grid_units": 477764120665
+        },
+        {
+          "B": 512,
+          "integer_clock": 4294967296,
+          "readings": [
+            {
+              "n": 512,
+              "normalized_mass": [
+                994530931020,
+                994530931021
+              ],
+              "native_shift": [
+                994530931020,
+                994530931021
+              ],
+              "target_shift": "1"
+            },
+            {
+              "n": 640,
+              "normalized_mass": [
+                995620902917,
+                995620902918
+              ],
+              "native_shift": [
+                509757902293,
+                509757902294
+              ],
+              "target_shift": "64/125"
+            },
+            {
+              "n": 768,
+              "normalized_mass": [
+                996348614970,
+                996348614971
+              ],
+              "native_shift": [
+                295214404435,
+                295214404436
+              ],
+              "target_shift": "8/27"
+            },
+            {
+              "n": 1023,
+              "normalized_mass": [
+                997256781724,
+                997256781725
+              ],
+              "native_shift": [
+                125023018512,
+                125023018513
+              ],
+              "target_shift": "134217728/1070599167"
+            }
+          ],
+          "first_difference_clock": 2199023255552,
+          "max_step_error_upper_grid_units": 33426830049
+        },
+        {
+          "B": 4096,
+          "integer_clock": 2199023255552,
+          "readings": [
+            {
+              "n": 4096,
+              "normalized_mass": [
+                999313732404,
+                999313732405
+              ],
+              "native_shift": [
+                999313732404,
+                999313732405
+              ],
+              "target_shift": "1"
+            },
+            {
+              "n": 5120,
+              "normalized_mass": [
+                999450925483,
+                999450925484
+              ],
+              "native_shift": [
+                511718873847,
+                511718873848
+              ],
+              "target_shift": "64/125"
+            },
+            {
+              "n": 6144,
+              "normalized_mass": [
+                999542404319,
+                999542404320
+              ],
+              "native_shift": [
+                296160712390,
+                296160712391
+              ],
+              "target_shift": "8/27"
+            },
+            {
+              "n": 8191,
+              "normalized_mass": [
+                999656729858,
+                999656729859
+              ],
+              "native_shift": [
+                125002863060,
+                125002863061
+              ],
+              "target_shift": "68719476736/549554511871"
+            }
+          ],
+          "first_difference_clock": 9007199254740992,
+          "max_step_error_upper_grid_units": 4207266417
+        }
+      ]
+    },
+    {
+      "lags": [
+        1,
+        3
+      ],
+      "rank": 4,
+      "C": "9/32",
+      "relative_error_at_most_D_over_n": "39/4",
+      "shells": [
+        {
+          "B": 32,
+          "integer_clock": 3728270,
+          "readings": [
+            {
+              "n": 32,
+              "normalized_mass": [
+                751387293492,
+                751387293493
+              ],
+              "native_shift": [
+                751387248705,
+                751387248706
+              ],
+              "target_shift": "1"
+            },
+            {
+              "n": 40,
+              "normalized_mass": [
+                793366366030,
+                793366366031
+              ],
+              "native_shift": [
+                324962844156,
+                324962844157
+              ],
+              "target_shift": "256/625"
+            },
+            {
+              "n": 48,
+              "normalized_mass": [
+                823250252899,
+                823250252900
+              ],
+              "native_shift": [
+                162617324213,
+                162617324214
+              ],
+              "target_shift": "16/81"
+            },
+            {
+              "n": 63,
+              "normalized_mass": [
+                860983981481,
+                860983981482
+              ],
+              "native_shift": [
+                57310310458,
+                57310310459
+              ],
+              "target_shift": "1048576/15752961"
+            }
+          ],
+          "first_difference_clock": 119304647,
+          "max_step_error_upper_grid_units": 1389417049002
+        },
+        {
+          "B": 512,
+          "integer_clock": 244335917284,
+          "readings": [
+            {
+              "n": 512,
+              "normalized_mass": [
+                981215947023,
+                981215947024
+              ],
+              "native_shift": [
+                981215947025,
+                981215947026
+              ],
+              "target_shift": "1"
+            },
+            {
+              "n": 640,
+              "normalized_mass": [
+                984931730140,
+                984931730141
+              ],
+              "native_shift": [
+                403428036666,
+                403428036667
+              ],
+              "target_shift": "256/625"
+            },
+            {
+              "n": 768,
+              "normalized_mass": [
+                987420223731,
+                987420223732
+              ],
+              "native_shift": [
+                195045970120,
+                195045970121
+              ],
+              "target_shift": "16/81"
+            },
+            {
+              "n": 1023,
+              "normalized_mass": [
+                990534455161,
+                990534455162
+              ],
+              "native_shift": [
+                62150824708,
+                62150824709
+              ],
+              "target_shift": "68719476736/1095222947841"
+            }
+          ],
+          "first_difference_clock": 125099989649180,
+          "max_step_error_upper_grid_units": 112574831157
+        },
+        {
+          "B": 4096,
+          "integer_clock": 1000799917193444,
+          "readings": [
+            {
+              "n": 4096,
+              "normalized_mass": [
+                997623717415,
+                997623717416
+              ],
+              "native_shift": [
+                997623717415,
+                997623717416
+              ],
+              "target_shift": "1"
+            },
+            {
+              "n": 5120,
+              "normalized_mass": [
+                998098320564,
+                998098320565
+              ],
+              "native_shift": [
+                408821072103,
+                408821072104
+              ],
+              "target_shift": "256/625"
+            },
+            {
+              "n": 6144,
+              "normalized_mass": [
+                998414903971,
+                998414903972
+              ],
+              "native_shift": [
+                197217758809,
+                197217758810
+              ],
+              "target_shift": "16/81"
+            },
+            {
+              "n": 8191,
+              "normalized_mass": [
+                998810692301,
+                998810692302
+              ],
+              "native_shift": [
+                62456158856,
+                62456158857
+              ],
+              "target_shift": "281474976710656/4501401006735361"
+            }
+          ],
+          "first_difference_clock": 4099276460824344804,
+          "max_step_error_upper_grid_units": 14308853999
+        }
+      ]
+    },
+    {
+      "lags": [
+        2,
+        3,
+        5
+      ],
+      "rank": 5,
+      "C": "45/4",
+      "relative_error_at_most_D_over_n": "435/16",
+      "shells": [
+        {
+          "B": 32,
+          "integer_clock": 2982616,
+          "readings": [
+            {
+              "n": 32,
+              "normalized_mass": [
+                472596685951,
+                472596685952
+              ],
+              "native_shift": [
+                472596657782,
+                472596657783
+              ],
+              "target_shift": "1"
+            },
+            {
+              "n": 40,
+              "normalized_mass": [
+                541464490379,
+                541464490380
+              ],
+              "native_shift": [
+                177427073632,
+                177427073633
+              ],
+              "target_shift": "1024/3125"
+            },
+            {
+              "n": 48,
+              "normalized_mass": [
+                594896662507,
+                594896662508
+              ],
+              "native_shift": [
+                78340296566,
+                78340296567
+              ],
+              "target_shift": "32/243"
+            },
+            {
+              "n": 63,
+              "normalized_mass": [
+                668001035875,
+                668001035876
+              ],
+              "native_shift": [
+                22585216310,
+                22585216311
+              ],
+              "target_shift": "33554432/992436543"
+            }
+          ],
+          "first_difference_clock": 95443718,
+          "max_step_error_upper_grid_units": 3108388648551
+        },
+        {
+          "B": 512,
+          "integer_clock": 3127499741230,
+          "readings": [
+            {
+              "n": 512,
+              "normalized_mass": [
+                948723505612,
+                948723505613
+              ],
+              "native_shift": [
+                948723505612,
+                948723505613
+              ],
+              "target_shift": "1"
+            },
+            {
+              "n": 640,
+              "normalized_mass": [
+                958693758909,
+                958693758910
+              ],
+              "native_shift": [
+                314144770919,
+                314144770920
+              ],
+              "target_shift": "1024/3125"
+            },
+            {
+              "n": 768,
+              "normalized_mass": [
+                965418225588,
+                965418225589
+              ],
+              "native_shift": [
+                127133264275,
+                127133264276
+              ],
+              "target_shift": "32/243"
+            },
+            {
+              "n": 1023,
+              "normalized_mass": [
+                973887377832,
+                973887377833
+              ],
+              "native_shift": [
+                30583020333,
+                30583020334
+              ],
+              "target_shift": "35184372088832/1120413075641343"
+            }
+          ],
+          "first_difference_clock": 1601279867509510,
+          "max_step_error_upper_grid_units": 332983366458
+        },
+        {
+          "B": 4096,
+          "integer_clock": 102481911520608620,
+          "readings": [
+            {
+              "n": 4096,
+              "normalized_mass": [
+                993391668733,
+                993391668734
+              ],
+              "native_shift": [
+                993391668733,
+                993391668734
+              ],
+              "target_shift": "1"
+            },
+            {
+              "n": 5120,
+              "normalized_mass": [
+                994708670140,
+                994708670141
+              ],
+              "native_shift": [
+                325946137031,
+                325946137032
+              ],
+              "target_shift": "1024/3125"
+            },
+            {
+              "n": 6144,
+              "normalized_mass": [
+                995587963666,
+                995587963667
+              ],
+              "native_shift": [
+                131106233898,
+                131106233899
+              ],
+              "target_shift": "32/243"
+            },
+            {
+              "n": 8191,
+              "normalized_mass": [
+                996688134043,
+                996688134044
+              ],
+              "native_shift": [
+                31165521470,
+                31165521471
+              ],
+              "target_shift": "1152921504606846976/36870975646169341951"
+            }
+          ],
+          "first_difference_clock": 419765909588412907884,
+          "max_step_error_upper_grid_units": 43247069300
+        }
+      ]
+    }
+  ]
+}
