@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "scope": "floating ODE diagnostic only, not interval certificate or full PDE evolution",
+  "rank": 2,
+  "beta": 0.006756756756756757,
+  "kappa": 0.42857142857142855,
+  "excitation_flux": 0.0002,
+  "source_clocks": [
+    16,
+    17,
+    18,
+    19
+  ],
+  "exact_phase_arguments": [
+    "14656/131285",
+    "2522239/4214903",
+    "279705/3200183",
+    "92432/159877"
+  ],
+  "rows": [
+    {
+      "reference": 0.0,
+      "zero_flux": false,
+      "probabilities": [
+        0.8819622343758775,
+        0.09257519534164765,
+        0.9264795310829576,
+        0.059068173178470906
+      ],
+      "calibrated_flux": 0.00039201702679560104,
+      "ratio_end": 0.9997722405206136,
+      "kappa_I": 0.0004555048202176308,
+      "max_formulation_difference": 7.882583474838611e-15,
+      "finite_bound_check": "PASS (floating)"
+    },
+    {
+      "reference": 3.141592653589793,
+      "zero_flux": false,
+      "probabilities": [
+        0.11803776562412266,
+        0.9074248046583524,
+        0.0735204689170425,
+        0.940931826821529
+      ],
+      "calibrated_flux": 0.0004079829732042076,
+      "ratio_end": 0.9998353828925985,
+      "kappa_I": 0.0003292257584268191,
+      "max_formulation_difference": 8.326672684688674e-15,
+      "finite_bound_check": "PASS (floating)"
+    },
+    {
+      "reference": 1.5707963267948966,
+      "zero_flux": false,
+      "probabilities": [
+        0.8226528343445743,
+        0.2101637901346634,
+        0.7609889069812368,
+        0.2642477484819517
+      ],
+      "calibrated_flux": 0.0004116106559882993,
+      "ratio_end": 0.9997733329657628,
+      "kappa_I": 0.00045331896372358084,
+      "max_formulation_difference": 7.438494264988549e-15,
+      "finite_bound_check": "PASS (floating)"
+    },
+    {
+      "reference": 4.71238898038469,
+      "zero_flux": false,
+      "probabilities": [
+        0.1773471656554258,
+        0.7898362098653366,
+        0.2390110930187631,
+        0.7357522515180484
+      ],
+      "calibrated_flux": 0.00038838934401150943,
+      "ratio_end": 0.9998342897748103,
+      "kappa_I": 0.00033141161492086964,
+      "max_formulation_difference": 6.439293542825908e-15,
+      "finite_bound_check": "PASS (floating)"
+    },
+    {
+      "reference": 0.0,
+      "zero_flux": true,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "calibrated_flux": 0.0,
+      "ratio_end": 1.0,
+      "kappa_I": 0.0,
+      "max_formulation_difference": 1.3322676295501878e-15,
+      "finite_bound_check": "PASS (floating)"
+    }
+  ]
+}
