@@ -1,0 +1,300 @@
+{
+  "counts": {
+    "sourceSteps": 8193,
+    "lagValuations": 390,
+    "echoConductors": 1365,
+    "auxiliaryLagBounds": 184205,
+    "finiteConstantDriverCases": 12155,
+    "exactCRT": 516,
+    "exactEchoVertices": 5483,
+    "transportIdentities": 5483,
+    "greenCellSums": 194752,
+    "bruteGreenCells": 4240,
+    "greenCrossBounds": 3670,
+    "greenWindowChecks": 6,
+    "phaseEchoDecompositions": 22640
+  },
+  "rows": [
+    {
+      "B": 32,
+      "H": 5,
+      "Q3": 81,
+      "Q5": 25,
+      "finiteConstantCases": 490,
+      "actual": {
+        "lagGreenResidual": -0.003103328103162103,
+        "lagGreenPredictable": -0.0005935544590963983,
+        "windowGreen": 0.03001420569170882,
+        "lagGreenRaw": -0.0036968825622585013,
+        "rawMin": -0.015871052481094515,
+        "rawMax": 0.003212534624559089,
+        "firstEcho": {
+          "d": 1,
+          "raw": -0.011396436590328978,
+          "predictable": -0.0026789559666689344,
+          "residual": -0.008717480623660043
+        },
+        "lastEcho": {
+          "d": 4,
+          "raw": -0.015871052481094515,
+          "predictable": -0.0020735854549953662,
+          "residual": -0.013797467026099148
+        }
+      },
+      "lock": {
+        "lagGreenResidual": 0.10030169649182094,
+        "lagGreenPredictable": 0.024072441416434134,
+        "windowGreen": 0.16652805231038384,
+        "lagGreenRaw": 0.12437413790825508,
+        "rawMin": 0.1426431488469686,
+        "rawMax": 0.1614401543882299,
+        "firstEcho": {
+          "d": 1,
+          "raw": 0.1614401543882299,
+          "predictable": 0.025879554593392185,
+          "residual": 0.1355605997948377
+        },
+        "lastEcho": {
+          "d": 4,
+          "raw": 0.1426431488469686,
+          "predictable": 0.02332311647541022,
+          "residual": 0.11932003237155839
+        }
+      },
+      "singleHarmonic": [
+        {
+          "h": 1,
+          "lock": false,
+          "meanAbs": 0.16393242734981464,
+          "signedLagResidual": -0.02563453818930103
+        },
+        {
+          "h": 1,
+          "lock": true,
+          "meanAbs": 0.9999029892149034,
+          "signedLagResidual": 0.6355552498179718
+        },
+        {
+          "h": 7,
+          "lock": false,
+          "meanAbs": 0.19553823909069884,
+          "signedLagResidual": 0.027314013716677812
+        },
+        {
+          "h": 7,
+          "lock": true,
+          "meanAbs": 0.9953557499770916,
+          "signedLagResidual": 0.6078078530138594
+        }
+      ]
+    },
+    {
+      "B": 64,
+      "H": 8,
+      "Q3": 243,
+      "Q5": 125,
+      "finiteConstantCases": 693,
+      "actual": {
+        "lagGreenResidual": 0.003796088459708689,
+        "lagGreenPredictable": 0.0010119306233990237,
+        "windowGreen": 0.02552193121330034,
+        "lagGreenRaw": 0.004808019083107713,
+        "rawMin": -0.0010796253904971095,
+        "rawMax": 0.013363271146878434,
+        "firstEcho": {
+          "d": 1,
+          "raw": -0.0010796253904971095,
+          "predictable": 0.0009980904726475768,
+          "residual": -0.0020777158631446863
+        },
+        "lastEcho": {
+          "d": 7,
+          "raw": 0.0036155790474223163,
+          "predictable": 0.0005447080499009666,
+          "residual": 0.0030708709975213497
+        }
+      },
+      "lock": {
+        "lagGreenResidual": 0.11921854818913934,
+        "lagGreenPredictable": 0.019181164616132035,
+        "windowGreen": 0.1665947831913182,
+        "lagGreenRaw": 0.13839971280527136,
+        "rawMin": 0.14816064686908254,
+        "rawMax": 0.16317133262205966,
+        "firstEcho": {
+          "d": 1,
+          "raw": 0.16317133262205966,
+          "predictable": 0.025977241890784382,
+          "residual": 0.13719409073127528
+        },
+        "lastEcho": {
+          "d": 7,
+          "raw": 0.14816064686908254,
+          "predictable": 0.023100384574992867,
+          "residual": 0.12506026229408967
+        }
+      },
+      "singleHarmonic": [
+        {
+          "h": 1,
+          "lock": false,
+          "meanAbs": 0.0907020162272788,
+          "signedLagResidual": 0.04947094800154593
+        },
+        {
+          "h": 1,
+          "lock": true,
+          "meanAbs": 0.9998883706005678,
+          "signedLagResidual": 0.716214212340828
+        },
+        {
+          "h": 7,
+          "lock": false,
+          "meanAbs": 0.14869432682153913,
+          "signedLagResidual": 0.0068777837668433225
+        },
+        {
+          "h": 7,
+          "lock": true,
+          "meanAbs": 0.9948254976664977,
+          "signedLagResidual": 0.7092149615199024
+        }
+      ]
+    },
+    {
+      "B": 128,
+      "H": 11,
+      "Q3": 243,
+      "Q5": 125,
+      "finiteConstantCases": 2529,
+      "actual": {
+        "lagGreenResidual": -0.0018797815074802601,
+        "lagGreenPredictable": -0.00019831870723397202,
+        "windowGreen": 0.013991416909370006,
+        "lagGreenRaw": -0.0020781002147142323,
+        "rawMin": -0.011851842715794772,
+        "rawMax": 0.00758812561250221,
+        "firstEcho": {
+          "d": 1,
+          "raw": -0.0056615415209878926,
+          "predictable": -0.0005165998699329849,
+          "residual": -0.005144941651054908
+        },
+        "lastEcho": {
+          "d": 10,
+          "raw": -0.007329515228500608,
+          "predictable": -0.0008192121087413429,
+          "residual": -0.006510303119759265
+        }
+      },
+      "lock": {
+        "lagGreenResidual": 0.12893575109618088,
+        "lagGreenPredictable": 0.016792307352506974,
+        "windowGreen": 0.16660762158887996,
+        "lagGreenRaw": 0.14572805844868786,
+        "rawMin": 0.1516705790446094,
+        "rawMax": 0.16453714765802677,
+        "firstEcho": {
+          "d": 1,
+          "raw": 0.16453714765802677,
+          "predictable": 0.017315047737388463,
+          "residual": 0.1472220999206383
+        },
+        "lastEcho": {
+          "d": 10,
+          "raw": 0.1516705790446094,
+          "predictable": 0.017567908402806594,
+          "residual": 0.1341026706418028
+        }
+      },
+      "singleHarmonic": [
+        {
+          "h": 1,
+          "lock": false,
+          "meanAbs": 0.040826250722386805,
+          "signedLagResidual": -0.013645584480660784
+        },
+        {
+          "h": 1,
+          "lock": true,
+          "meanAbs": 0.999726790526507,
+          "signedLagResidual": 0.7766811026771306
+        },
+        {
+          "h": 7,
+          "lock": false,
+          "meanAbs": 0.06310457571361482,
+          "signedLagResidual": -0.029883028346027195
+        },
+        {
+          "h": 7,
+          "lock": true,
+          "meanAbs": 0.9899336102457895,
+          "signedLagResidual": 0.774747647099689
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "H": 16,
+      "Q3": 81,
+      "Q5": 625,
+      "finiteConstantCases": 7327,
+      "singleHarmonic": [
+        {
+          "h": 1,
+          "lock": false,
+          "meanAbs": 0.03198270002116167,
+          "signedLagResidual": -0.011812321898898463
+        },
+        {
+          "h": 1,
+          "lock": true,
+          "meanAbs": 0.9998186681244623,
+          "signedLagResidual": 0.8206057327168998
+        },
+        {
+          "h": 7,
+          "lock": false,
+          "meanAbs": 0.050711678772053084,
+          "signedLagResidual": -0.014806677190536754
+        },
+        {
+          "h": 7,
+          "lock": true,
+          "meanAbs": 0.9939553020584819,
+          "signedLagResidual": 0.8185282949938962
+        }
+      ]
+    },
+    {
+      "B": 512,
+      "H": 22,
+      "Q3": 2187,
+      "Q5": 625,
+      "finiteConstantCases": 946
+    },
+    {
+      "B": 1024,
+      "H": 32,
+      "Q3": 2187,
+      "Q5": 3125,
+      "finiteConstantCases": 54
+    },
+    {
+      "B": 2048,
+      "H": 45,
+      "Q3": 2187,
+      "Q5": 3125,
+      "finiteConstantCases": 61
+    },
+    {
+      "B": 4096,
+      "H": 64,
+      "Q3": 19683,
+      "Q5": 3125,
+      "finiteConstantCases": 55
+    }
+  ],
+  "notes": "Exact BigInt lag valuations, conductor bounds, grouped phase/transport identities and rational Green cell/window tests; phase Cauchy checks and zeta-weighted diagnostics are floating. Finite constant-driver cases retained, not deleted."
+}

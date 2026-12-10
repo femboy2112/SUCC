@@ -1,0 +1,94 @@
+{
+  "counts": {
+    "sourceTransitions": 257,
+    "phaseVertices": 240,
+    "greenCells": 33004,
+    "pairOracles": 2620,
+    "lockCells": 11000,
+    "singletonControls": 16,
+    "sparseCompletionControls": 312
+  },
+  "rows": [
+    {
+      "B": 16,
+      "c": 1,
+      "tail": 0.3055905535015693,
+      "baseline": 0.050931758916928214,
+      "primaryGreen": 0.08437979236455093,
+      "actualGreen": 0.0723426345797994,
+      "lockedGreen": 0.16533304008955738,
+      "actualM1Green": 0.005913409572463369
+    },
+    {
+      "B": 16,
+      "c": 2,
+      "tail": 0.09528256656553014,
+      "baseline": 0.01588042776092169,
+      "primaryGreen": 0.05272845384939929,
+      "actualGreen": 0.03561508039303701,
+      "lockedGreen": 0.1648483846677941,
+      "actualM1Green": 0.005913409572463369
+    },
+    {
+      "B": 32,
+      "c": 1,
+      "tail": 0.31517452231750664,
+      "baseline": 0.052529087052917776,
+      "primaryGreen": 0.07343623847782982,
+      "actualGreen": 0.07252259008605207,
+      "lockedGreen": 0.1661759669135826,
+      "actualM1Green": 0.004933796407265371
+    },
+    {
+      "B": 32,
+      "c": 2,
+      "tail": 0.10067618258018007,
+      "baseline": 0.016779363763363347,
+      "primaryGreen": 0.03642824521842661,
+      "actualGreen": 0.03535948560411638,
+      "lockedGreen": 0.16599406248819368,
+      "actualM1Green": 0.004933796407265371
+    },
+    {
+      "B": 64,
+      "c": 1,
+      "tail": 0.32247830816733625,
+      "baseline": 0.05374638469455604,
+      "primaryGreen": 0.06988833722495083,
+      "actualGreen": 0.06879532499546097,
+      "lockedGreen": 0.166292789765569,
+      "actualM1Green": 0.001336893106408913
+    },
+    {
+      "B": 64,
+      "c": 2,
+      "tail": 0.1049905239691668,
+      "baseline": 0.017498420661527802,
+      "primaryGreen": 0.03187733529651681,
+      "actualGreen": 0.030564888140631637,
+      "lockedGreen": 0.1661529560335155,
+      "actualM1Green": 0.001336893106408913
+    },
+    {
+      "B": 128,
+      "c": 1,
+      "tail": 0.32813832935565285,
+      "baseline": 0.05468972155927548,
+      "primaryGreen": 0.0687692777908728,
+      "actualGreen": 0.06808438861836463,
+      "lockedGreen": 0.16625811792965187,
+      "actualM1Green": 0.0004985732187257849
+    },
+    {
+      "B": 128,
+      "c": 2,
+      "tail": 0.10844678296255794,
+      "baseline": 0.01807446382709299,
+      "primaryGreen": 0.030331619392363007,
+      "actualGreen": 0.029410804624170644,
+      "lockedGreen": 0.16610467620321975,
+      "actualM1Green": 0.0004985732187257849
+    }
+  ],
+  "notes": "Rational Bernoulli Green energies and independent pair oracle exact. Noninteger zeta weight and displayed ratios floating diagnostics. Sparse schedule finite control only."
+}

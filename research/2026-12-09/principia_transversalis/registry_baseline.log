@@ -1,0 +1,35 @@
+test_fake_source_identity_is_rejected (test_round2_registry.ActualGraphControls.test_fake_source_identity_is_rejected) ... ok
+test_inherited_hypothesis_deletion_is_rejected (test_round2_registry.ActualGraphControls.test_inherited_hypothesis_deletion_is_rejected) ... ok
+test_paper_forward_proof_cannot_become_kernel (test_round2_registry.ActualGraphControls.test_paper_forward_proof_cannot_become_kernel) ... ok
+test_real_graph_retains_history_and_checks_new_sources (test_round2_registry.ActualGraphControls.test_real_graph_retains_history_and_checks_new_sources) ... ERROR
+test_stale_kernel_evidence_is_rejected (test_round2_registry.ActualGraphControls.test_stale_kernel_evidence_is_rejected) ... ok
+test_topology_mutation_is_rejected (test_round2_registry.ActualGraphControls.test_topology_mutation_is_rejected) ... ok
+
+======================================================================
+ERROR: test_real_graph_retains_history_and_checks_new_sources (test_round2_registry.ActualGraphControls.test_real_graph_retains_history_and_checks_new_sources)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/b33154e4ed0b/SUCC/observational_succ/institute_audit.py", line 91, in audit_registry
+    commit_kind = subprocess.check_output(["git", "cat-file", "-t", commit],
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'cat-file', '-t', '610efacf02556e1c5922bc5d4e87d0087f19b446']' returned non-zero exit status 128.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/b33154e4ed0b/SUCC/tests/test_round2_registry.py", line 25, in test_real_graph_retains_history_and_checks_new_sources
+    out=audit_registry(self.graph,ROOT)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/b33154e4ed0b/SUCC/observational_succ/institute_audit.py", line 98, in audit_registry
+    raise CapsuleError("Missing pinned Git source object") from exc
+observational_succ.source_proof_certificate.CapsuleError: Missing pinned Git source object
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.070s
+
+FAILED (errors=1)

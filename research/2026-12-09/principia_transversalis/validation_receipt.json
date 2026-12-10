@@ -1,0 +1,102 @@
+{
+  "parent_commit": "8ff7af641e65c45b4503fa99e7cefb8444503dc2",
+  "python": "3.12.16",
+  "required_gates": [
+    {
+      "command": "python scripts/verify_provenance.py",
+      "exit_code": 0,
+      "scope": "72 imported manifest entries"
+    },
+    {
+      "command": "python scripts/observer_foundations_probe.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python scripts/ordinal_succ_report_probe.py",
+      "exit_code": 0
+    }
+  ],
+  "catalog": {
+    "inherited_stale": true,
+    "inherited_missing_source_documents": 171,
+    "new_packet_documents": 13,
+    "source_documents_after_regeneration": 4300,
+    "freshness_check_exit_code": 0
+  },
+  "full_suite": {
+    "command": "python -m unittest discover -s tests -p 'test_*.py'",
+    "status": "COMPLETED_WITH_TWO_REPAIRED_ENVIRONMENT_ERRORS",
+    "discovered_tests": 15092,
+    "exit_code": 1,
+    "tests_run": 15092,
+    "passed": 15088,
+    "errors": 2,
+    "skipped": 2,
+    "seconds": 1899.265,
+    "rerun_policy": "No second full run; affected modules rerun after repairing observed setup defects."
+  },
+  "paper_review": "same-model delegated and root derivations; no external referee or formal proof",
+  "asymptotic_selected_decay": "OPEN",
+  "environment_repairs": [
+    {
+      "symptom": "ModuleNotFoundError: observational_succ in scripts/meta_choice_descent_probe.py",
+      "action": "python -m pip install --no-deps --no-build-isolation -e .",
+      "installation_exit_code": 0,
+      "focused_module": "test_eodcs_meta_choice_descent.py",
+      "tests": 11,
+      "rerun_exit_code": 0
+    },
+    {
+      "symptom": "CapsuleError: Missing pinned Git source object in test_round2_registry.py",
+      "action": "git fetch --depth=1 origin <three exact pinned commits>",
+      "fetched_commits": [
+        "610efacf02556e1c5922bc5d4e87d0087f19b446",
+        "e42096ec0186228dd0f748767599e470f2ca2e1d",
+        "f309d9104ba480c1999c962af1df7c50f19e1bfe"
+      ],
+      "fetch_exit_code": 0,
+      "focused_module": "test_round2_registry.py",
+      "tests": 6,
+      "rerun_exit_code": 0
+    }
+  ],
+  "parent_workflows": {
+    "status": "all four completed successfully",
+    "run_ids": [
+      48411831795,
+      48411831833,
+      48411831844,
+      48411831949
+    ]
+  },
+  "logs": {
+    "catalog_final_check.log": {
+      "bytes": 2856,
+      "sha256": "723c596f3e3d122ed4167ce31d8f1dc83b107766dd4debbcac4f1c283268cbdf"
+    },
+    "catalog_final_write.log": {
+      "bytes": 2856,
+      "sha256": "723c596f3e3d122ed4167ce31d8f1dc83b107766dd4debbcac4f1c283268cbdf"
+    },
+    "focused_baseline.log": {
+      "bytes": 2781,
+      "sha256": "36c8d53973d90446c248af353a21eb83670ff576675e3de41068f0dd9485609a"
+    },
+    "focused_repaired.log": {
+      "bytes": 1869,
+      "sha256": "ef14560dbcd6b5fe18e28fe8709546ce4fdd889f292f9a9dd069cc9d492dcc13"
+    },
+    "full_suite.log": {
+      "bytes": 19358,
+      "sha256": "5c57869b8a1f312efd63812ebfe8a3660456e926edadd13795c209d3b8920d4f"
+    },
+    "registry_baseline.log": {
+      "bytes": 2722,
+      "sha256": "29814f7d731d248760726cb3cee183ca241ad1e706481336e654e57e628fc532"
+    },
+    "registry_repaired.log": {
+      "bytes": 918,
+      "sha256": "cd0477add0a9dccbdca181f526bee8d9d9a3384755fd4b6e1dc89251facc997c"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "arithmetic": "Python int and fractions.Fraction only",
+  "counts": {
+    "actual_aperture_gluing": 512,
+    "all_pair_green_transport": 4,
+    "biased_periodic_current_controls": 63,
+    "certified_completed_carry_digits": 51,
+    "crt_screen_identities": 513,
+    "current_block_green_certificate": 9,
+    "current_fraction_vs_integer": 512,
+    "direct_bernoulli_pair_kernels": 1544,
+    "driven_error_transport": 184,
+    "dyadic_seed_exact_readouts": 30,
+    "error_memory_cutoff": 173,
+    "finite_carry_coboundary": 51,
+    "finite_current_memory": 511,
+    "finite_local_decoder_bounds": 4032,
+    "independent_forcing_identities": 1027,
+    "infinite_decoder_finite_telescope": 4032,
+    "initial_difference_transport": 45158,
+    "literal_source_steps": 1027,
+    "lock_source_error_identity": 511,
+    "nonperiodic_biased_current_gluing": 63,
+    "parity_local_decoder": 511,
+    "rational_leader_transport_bounds": 8,
+    "real_normalized_gluing": 512,
+    "seed_tail_current_comparisons": 420,
+    "sharp_dyadic_aperture_boundary": 30,
+    "sharp_extinction_times": 45158,
+    "thue_morse_difference_identity": 4096,
+    "wrong_clock_multiplier_detected": 512,
+    "wrong_current_sign_detected": 512,
+    "wrong_primary_sign_detected": 512
+  },
+  "current_max": 503,
+  "current_min": 13,
+  "current_tape_sha256": "f8aacf33ca900585c42db139ff0837b9aec29d393fbcabe4e22c531885181f1b",
+  "current_zeros": [],
+  "first_32_currents": [
+    182,
+    317,
+    255,
+    211,
+    397,
+    131,
+    349,
+    285,
+    382,
+    279,
+    434,
+    50,
+    406,
+    192,
+    261,
+    155,
+    393,
+    329,
+    256,
+    111,
+    339,
+    234,
+    304,
+    122,
+    192,
+    174,
+    245,
+    216,
+    152,
+    91,
+    266,
+    268
+  ],
+  "gamma_3": [
+    121643419,
+    23546985
+  ],
+  "gamma_9": [
+    18463811939,
+    27402594219
+  ],
+  "initial_screen": {
+    "B": 1,
+    "v": 15
+  },
+  "limitations": [
+    "Full root regression suite is not run by this standalone probe.",
+    "Positive finite density of nonzero current is not an asymptotic theorem.",
+    "Fixed-period current control changes the authentic source current.",
+    "Independent algorithmic checks do not constitute an external mathematical referee."
+  ],
+  "max_shell": 512,
+  "mutations": "wrong current sign, wrong multiplier, wrong primary sign detected; initial residue errors correctly disappear",
+  "python": "3.12.16",
+  "scope": "Exact source, CRT, current and gluing identities; no normality or asymptotic decay inference.",
+  "seed_tail_controls": [
+    {
+      "dyadic": true,
+      "matches": 60,
+      "mismatches": 0,
+      "seed": "1"
+    },
+    {
+      "dyadic": true,
+      "matches": 60,
+      "mismatches": 0,
+      "seed": "1/16"
+    },
+    {
+      "dyadic": true,
+      "matches": 60,
+      "mismatches": 0,
+      "seed": "1/1048576"
+    },
+    {
+      "dyadic": true,
+      "matches": 60,
+      "mismatches": 0,
+      "seed": "3/65536"
+    },
+    {
+      "dyadic": false,
+      "matches": 0,
+      "mismatches": 60,
+      "seed": "1/3"
+    },
+    {
+      "dyadic": false,
+      "matches": 0,
+      "mismatches": 60,
+      "seed": "1/7"
+    },
+    {
+      "dyadic": false,
+      "matches": 0,
+      "mismatches": 60,
+      "seed": "5/37"
+    }
+  ],
+  "source_sha256": "6b97c61b21f0c4a43aa51ada4542b7c0313e41deff2e50b68cb2929ab223f49c",
+  "status": "VERIFIED_FINITE"
+}

@@ -1,0 +1,314 @@
+{
+  "steps": 522,
+  "diamonds": 1716,
+  "lagChecks": 30,
+  "retrodictions": 132,
+  "pairChecks": 380,
+  "energyChecks": 944,
+  "transportChecks": 224,
+  "partitionChecks": 60,
+  "controls": 34,
+  "rows": [
+    {
+      "B": 16,
+      "L": 4,
+      "case": "literal",
+      "localGreen": 0.032505632109,
+      "globalGreen": 0.005748265652,
+      "paidError": 6.64367e-7,
+      "maxBlockGreen": 0.046564711934,
+      "badMass": 0.25
+    },
+    {
+      "B": 16,
+      "L": 8,
+      "case": "literal",
+      "localGreen": 0.013451391556,
+      "globalGreen": 0.005748265652,
+      "paidError": 2.82444e-7,
+      "maxBlockGreen": 0.014766561095,
+      "badMass": 0
+    },
+    {
+      "B": 16,
+      "L": 16,
+      "case": "literal",
+      "localGreen": 0.005748270123,
+      "globalGreen": 0.005748265652,
+      "paidError": 1.04442e-7,
+      "maxBlockGreen": 0.005748270123,
+      "badMass": 0
+    },
+    {
+      "B": 16,
+      "L": 4,
+      "case": "dyadic-lock",
+      "localGreen": 0.163145732774,
+      "globalGreen": 0.162102211477,
+      "paidError": 6.64367e-7,
+      "maxBlockGreen": 0.166666511726,
+      "badMass": 1
+    },
+    {
+      "B": 16,
+      "L": 8,
+      "case": "dyadic-lock",
+      "localGreen": 0.162450106458,
+      "globalGreen": 0.162102211477,
+      "paidError": 2.82444e-7,
+      "maxBlockGreen": 0.166666366735,
+      "badMass": 1
+    },
+    {
+      "B": 16,
+      "L": 16,
+      "case": "dyadic-lock",
+      "localGreen": 0.16210230024,
+      "globalGreen": 0.162102211477,
+      "paidError": 1.04442e-7,
+      "maxBlockGreen": 0.16210230024,
+      "badMass": 1
+    },
+    {
+      "B": 32,
+      "L": 4,
+      "case": "literal",
+      "localGreen": 0.042489606418,
+      "globalGreen": 0.004846434186,
+      "paidError": 1.97519e-7,
+      "maxBlockGreen": 0.087063207593,
+      "badMass": 0.375
+    },
+    {
+      "B": 32,
+      "L": 8,
+      "case": "literal",
+      "localGreen": 0.018331949345,
+      "globalGreen": 0.004846434186,
+      "paidError": 9.0485e-8,
+      "maxBlockGreen": 0.023092794176,
+      "badMass": 0
+    },
+    {
+      "B": 32,
+      "L": 16,
+      "case": "literal",
+      "localGreen": 0.009036195376,
+      "globalGreen": 0.004846434186,
+      "paidError": 3.8164e-8,
+      "maxBlockGreen": 0.013900826821,
+      "badMass": 0
+    },
+    {
+      "B": 32,
+      "L": 32,
+      "case": "literal",
+      "localGreen": 0.004846435212,
+      "globalGreen": 0.004846434186,
+      "paidError": 1.3932e-8,
+      "maxBlockGreen": 0.004846435212,
+      "badMass": 0
+    },
+    {
+      "B": 32,
+      "L": 4,
+      "case": "dyadic-lock",
+      "localGreen": 0.163719040003,
+      "globalGreen": 0.162699677065,
+      "paidError": 1.97519e-7,
+      "maxBlockGreen": 0.166666564189,
+      "badMass": 1
+    },
+    {
+      "B": 32,
+      "L": 8,
+      "case": "dyadic-lock",
+      "localGreen": 0.163136591048,
+      "globalGreen": 0.162699677065,
+      "paidError": 9.0485e-8,
+      "maxBlockGreen": 0.166666605301,
+      "badMass": 1
+    },
+    {
+      "B": 32,
+      "L": 16,
+      "case": "dyadic-lock",
+      "localGreen": 0.162845322232,
+      "globalGreen": 0.162699677065,
+      "paidError": 3.8164e-8,
+      "maxBlockGreen": 0.166666622075,
+      "badMass": 1
+    },
+    {
+      "B": 32,
+      "L": 32,
+      "case": "dyadic-lock",
+      "localGreen": 0.16269968875,
+      "globalGreen": 0.162699677065,
+      "paidError": 1.3932e-8,
+      "maxBlockGreen": 0.16269968875,
+      "badMass": 1
+    },
+    {
+      "B": 64,
+      "L": 4,
+      "case": "literal",
+      "localGreen": 0.042221066117,
+      "globalGreen": 0.001372315756,
+      "paidError": 5.4144e-8,
+      "maxBlockGreen": 0.081164255476,
+      "badMass": 0.375
+    },
+    {
+      "B": 64,
+      "L": 8,
+      "case": "literal",
+      "localGreen": 0.031061601545,
+      "globalGreen": 0.001372315756,
+      "paidError": 2.5871e-8,
+      "maxBlockGreen": 0.075428351823,
+      "badMass": 0.25
+    },
+    {
+      "B": 64,
+      "L": 16,
+      "case": "literal",
+      "localGreen": 0.011272365745,
+      "globalGreen": 0.001372315756,
+      "paidError": 1.1824e-8,
+      "maxBlockGreen": 0.023383542113,
+      "badMass": 0
+    },
+    {
+      "B": 64,
+      "L": 32,
+      "case": "literal",
+      "localGreen": 0.006388043741,
+      "globalGreen": 0.001372315756,
+      "paidError": 4.966e-9,
+      "maxBlockGreen": 0.007248482319,
+      "badMass": 0
+    },
+    {
+      "B": 64,
+      "L": 4,
+      "case": "dyadic-lock",
+      "localGreen": 0.165858149212,
+      "globalGreen": 0.165558574754,
+      "paidError": 5.4144e-8,
+      "maxBlockGreen": 0.166666643325,
+      "badMass": 1
+    },
+    {
+      "B": 64,
+      "L": 8,
+      "case": "dyadic-lock",
+      "localGreen": 0.165698389087,
+      "globalGreen": 0.165558574754,
+      "paidError": 2.5871e-8,
+      "maxBlockGreen": 0.166666652689,
+      "badMass": 1
+    },
+    {
+      "B": 64,
+      "L": 16,
+      "case": "dyadic-lock",
+      "localGreen": 0.165618495665,
+      "globalGreen": 0.165558574754,
+      "paidError": 1.1824e-8,
+      "maxBlockGreen": 0.166666658005,
+      "badMass": 1
+    },
+    {
+      "B": 64,
+      "L": 32,
+      "case": "dyadic-lock",
+      "localGreen": 0.165578549538,
+      "globalGreen": 0.165558574754,
+      "paidError": 4.966e-9,
+      "maxBlockGreen": 0.16666666059,
+      "badMass": 1
+    },
+    {
+      "B": 128,
+      "L": 4,
+      "case": "literal",
+      "localGreen": 0.036734367331,
+      "globalGreen": 0.000516201931,
+      "paidError": 1.4194e-8,
+      "maxBlockGreen": 0.091593992269,
+      "badMass": 0.375
+    },
+    {
+      "B": 128,
+      "L": 8,
+      "case": "literal",
+      "localGreen": 0.019080698526,
+      "globalGreen": 0.000516201931,
+      "paidError": 6.935e-9,
+      "maxBlockGreen": 0.057106551736,
+      "badMass": 0.125
+    },
+    {
+      "B": 128,
+      "L": 16,
+      "case": "literal",
+      "localGreen": 0.009762149504,
+      "globalGreen": 0.000516201931,
+      "paidError": 3.311e-9,
+      "maxBlockGreen": 0.027048712424,
+      "badMass": 0
+    },
+    {
+      "B": 128,
+      "L": 32,
+      "case": "literal",
+      "localGreen": 0.003434018507,
+      "globalGreen": 0.000516201931,
+      "paidError": 1.511e-9,
+      "maxBlockGreen": 0.007391668083,
+      "badMass": 0
+    },
+    {
+      "B": 128,
+      "L": 4,
+      "case": "dyadic-lock",
+      "localGreen": 0.16556659429,
+      "globalGreen": 0.165145355823,
+      "paidError": 1.4194e-8,
+      "maxBlockGreen": 0.166666661096,
+      "badMass": 1
+    },
+    {
+      "B": 128,
+      "L": 8,
+      "case": "dyadic-lock",
+      "localGreen": 0.165349204295,
+      "globalGreen": 0.165145355823,
+      "paidError": 6.935e-9,
+      "maxBlockGreen": 0.16666666333,
+      "badMass": 1
+    },
+    {
+      "B": 128,
+      "L": 16,
+      "case": "dyadic-lock",
+      "localGreen": 0.16524048503,
+      "globalGreen": 0.165145355823,
+      "paidError": 3.311e-9,
+      "maxBlockGreen": 0.166666664736,
+      "badMass": 1
+    },
+    {
+      "B": 128,
+      "L": 32,
+      "case": "dyadic-lock",
+      "localGreen": 0.165186125578,
+      "globalGreen": 0.165145355823,
+      "paidError": 1.511e-9,
+      "maxBlockGreen": 0.166666665518,
+      "badMass": 1
+    }
+  ],
+  "scope": "Exact BigInt rational accept/reject tests; displayed decimals truncated. Finite local/global Green energies, not asymptotic evidence."
+}

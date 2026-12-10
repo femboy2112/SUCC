@@ -1329,3 +1329,17 @@ See [research note](../research/2026-11-26/grokking_abiogenesis/RESEARCH_NOTE.md
 ## Principia Reflexiva — recursive dual completion and first-cause nucleation (2026-11-26)
 
 See the [dossier](../research/2026-11-26/principia_reflexiva/README.md), [local claim ledger](../research/2026-11-26/principia_reflexiva/CLAIMS.md) and [validation](../research/2026-11-26/principia_reflexiva/VALIDATION.md). PRF-01–16 give scoped classical/PROVED LOCAL finite certificate hazard bounds, fair countable search, marked Pontryagin/Bohr double completion, Gamma/Mellin transport, norm-controlled FUCC root projection, finite exact matrix units, optional graded braiding, and an always-forward finite-bit analytic clock with a.s. open-cylinder hitting and Haar empirical convergence. PRF-17 universal recursion/neural mechanism remains HYPOTHESIS; PRF-18 unconditional movement/positive-probability implication REFUTED by summable hazards, transient tree and exact-target counterexamples; PRF-19 original BBP signed chronological gate and native RH closure remain OPEN. Standalone JS exact checks and independently executed Python Fraction oracle are retained; full repo gates and Lean not run. No prior status, frozen source or main alteration.
+
+
+## Principia Transversalis — authenticated complementary cross-spectrum (2026-12-09)
+
+The [research packet](../research/2026-12-09/principia_transversalis/README.md)
+and its [scoped ledger](../research/2026-12-09/principia_transversalis/CLAIMS.md)
+add exact source-current gluing and finite forgetting, positive local-current
+phase decoding, rational-seed tail authentication, a relative-registration
+scarcity theorem, and optimal-order finite near-DC localization. Exact and
+interval probes retain raw receipts, wrong-sign and changed-source controls,
+and held-out predictor failures. The selected current-block cancellation
+estimate, pi normality and physical field identification remain OPEN / not
+claimed. See the packet's validation record for completed gates and CI scope;
+no imported archive or earlier theorem status is rewritten.

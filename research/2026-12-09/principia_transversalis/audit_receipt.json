@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "authentic_gluing": 31,
+    "decharging": 32,
+    "gamma_bounds": 2,
+    "independent_current_evaluation": 31,
+    "independent_gamma_fraction_checks": 2,
+    "literal_fraction_steps": 66,
+    "memory_formula": 31,
+    "nonperiodicity_valuation_witnesses": 64,
+    "sharp_forgetting_instances": 643,
+    "thue_morse_current_controls": 127
+  },
+  "exact_arithmetic": "Python fractions and integers",
+  "mutation_rejections": {
+    "wrong_current_sign": 31,
+    "wrong_shell_step": 31
+  },
+  "scope": "finite independent-method controls; no asymptotic source decay or full suite claim",
+  "status": "passed"
+}
