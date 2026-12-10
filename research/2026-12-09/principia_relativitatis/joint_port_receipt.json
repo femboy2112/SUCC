@@ -1,0 +1,1387 @@
+{
+  "schema": 1,
+  "counts": {
+    "depth": 16385,
+    "orientation": 16382,
+    "complete": 1800,
+    "derivatives": 989306,
+    "resonanceChecks": 302,
+    "pairChecks": 84,
+    "vdChecks": 78
+  },
+  "rows": [
+    {
+      "B": 64,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 1,
+      "mean": 0.117876318,
+      "conditionalPower": 0.013894826,
+      "constantLagPeriod": 135,
+      "hasConstantLags": false
+    },
+    {
+      "B": 64,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 15,
+      "mean": 0.117876318,
+      "conditionalPower": 0.224087231,
+      "constantLagPeriod": 135,
+      "hasConstantLags": false
+    },
+    {
+      "B": 64,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 16,
+      "mean": 0.117876318,
+      "conditionalPower": 0.312493712,
+      "constantLagPeriod": 135,
+      "hasConstantLags": false
+    },
+    {
+      "B": 64,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 1,
+      "mean": 0.082023296,
+      "conditionalPower": 0.006727821,
+      "constantLagPeriod": 135,
+      "hasConstantLags": false
+    },
+    {
+      "B": 64,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 15,
+      "mean": 0.082023296,
+      "conditionalPower": 0.211296104,
+      "constantLagPeriod": 135,
+      "hasConstantLags": false
+    },
+    {
+      "B": 64,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 16,
+      "mean": 0.082023296,
+      "conditionalPower": 0.209074161,
+      "constantLagPeriod": 135,
+      "hasConstantLags": false
+    },
+    {
+      "B": 64,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 81,
+      "Q5": 25,
+      "J": 1,
+      "mean": 0.021858363,
+      "conditionalPower": 0.000477788,
+      "constantLagPeriod": 9,
+      "hasConstantLags": true
+    },
+    {
+      "B": 64,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 81,
+      "Q5": 25,
+      "J": 15,
+      "mean": 0.021858363,
+      "conditionalPower": 0.162272766,
+      "constantLagPeriod": 9,
+      "hasConstantLags": true
+    },
+    {
+      "B": 64,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 81,
+      "Q5": 25,
+      "J": 16,
+      "mean": 0.021858363,
+      "conditionalPower": 0.263160707,
+      "constantLagPeriod": 9,
+      "hasConstantLags": true
+    },
+    {
+      "B": 127,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 1,
+      "mean": 0.106967604,
+      "conditionalPower": 0.011442068,
+      "constantLagPeriod": 135,
+      "hasConstantLags": false
+    },
+    {
+      "B": 127,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 15,
+      "mean": 0.106967604,
+      "conditionalPower": 0.114209824,
+      "constantLagPeriod": 135,
+      "hasConstantLags": false
+    },
+    {
+      "B": 127,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 16,
+      "mean": 0.106967604,
+      "conditionalPower": 0.159131168,
+      "constantLagPeriod": 135,
+      "hasConstantLags": false
+    },
+    {
+      "B": 127,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 1,
+      "mean": 0.070281205,
+      "conditionalPower": 0.004939448,
+      "constantLagPeriod": 135,
+      "hasConstantLags": false
+    },
+    {
+      "B": 127,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 15,
+      "mean": 0.070281205,
+      "conditionalPower": 0.113685998,
+      "constantLagPeriod": 135,
+      "hasConstantLags": false
+    },
+    {
+      "B": 127,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 16,
+      "mean": 0.070281205,
+      "conditionalPower": 0.118730665,
+      "constantLagPeriod": 135,
+      "hasConstantLags": false
+    },
+    {
+      "B": 127,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 81,
+      "Q5": 25,
+      "J": 1,
+      "mean": 0.012375663,
+      "conditionalPower": 0.000153157,
+      "constantLagPeriod": 9,
+      "hasConstantLags": true
+    },
+    {
+      "B": 127,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 81,
+      "Q5": 25,
+      "J": 15,
+      "mean": 0.012375663,
+      "conditionalPower": 0.007874016,
+      "constantLagPeriod": 9,
+      "hasConstantLags": true
+    },
+    {
+      "B": 127,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 81,
+      "Q5": 25,
+      "J": 16,
+      "mean": 0.012375663,
+      "conditionalPower": 0.123563969,
+      "constantLagPeriod": 9,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 81,
+      "Q5": 625,
+      "J": 1,
+      "mean": 0.046265491,
+      "conditionalPower": 0.002140496,
+      "constantLagPeriod": 225,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 81,
+      "Q5": 625,
+      "J": 15,
+      "mean": 0.046265491,
+      "conditionalPower": 0.045037139,
+      "constantLagPeriod": 225,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 81,
+      "Q5": 625,
+      "J": 16,
+      "mean": 0.046265491,
+      "conditionalPower": 0.045815948,
+      "constantLagPeriod": 225,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 81,
+      "Q5": 625,
+      "J": 64,
+      "mean": 0.046265491,
+      "conditionalPower": 0.232949295,
+      "constantLagPeriod": 225,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 81,
+      "Q5": 625,
+      "J": 1,
+      "mean": 0.045225952,
+      "conditionalPower": 0.002045387,
+      "constantLagPeriod": 225,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 81,
+      "Q5": 625,
+      "J": 15,
+      "mean": 0.045225952,
+      "conditionalPower": 0.071406354,
+      "constantLagPeriod": 225,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 81,
+      "Q5": 625,
+      "J": 16,
+      "mean": 0.045225952,
+      "conditionalPower": 0.056643996,
+      "constantLagPeriod": 225,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 81,
+      "Q5": 625,
+      "J": 64,
+      "mean": 0.045225952,
+      "conditionalPower": 0.262116762,
+      "constantLagPeriod": 225,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 27,
+      "Q5": 125,
+      "J": 1,
+      "mean": 0.029813704,
+      "conditionalPower": 0.000888857,
+      "constantLagPeriod": 15,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 27,
+      "Q5": 125,
+      "J": 15,
+      "mean": 0.029813704,
+      "conditionalPower": 0.014045885,
+      "constantLagPeriod": 15,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 27,
+      "Q5": 125,
+      "J": 16,
+      "mean": 0.029813704,
+      "conditionalPower": 0.068733934,
+      "constantLagPeriod": 15,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 27,
+      "Q5": 125,
+      "J": 64,
+      "mean": 0.029813704,
+      "conditionalPower": 0.247826012,
+      "constantLagPeriod": 15,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 9,
+      "Q5": 25,
+      "J": 1,
+      "mean": 0.00390625,
+      "conditionalPower": 0.000015259,
+      "constantLagPeriod": 1,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 9,
+      "Q5": 25,
+      "J": 15,
+      "mean": 0.00390625,
+      "conditionalPower": 1,
+      "constantLagPeriod": 1,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 9,
+      "Q5": 25,
+      "J": 16,
+      "mean": 0.00390625,
+      "conditionalPower": 0.00390625,
+      "constantLagPeriod": 1,
+      "hasConstantLags": true
+    },
+    {
+      "B": 256,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 9,
+      "Q5": 25,
+      "J": 64,
+      "mean": 0.00390625,
+      "conditionalPower": 0.373664737,
+      "constantLagPeriod": 1,
+      "hasConstantLags": true
+    },
+    {
+      "B": 511,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 2187,
+      "Q5": 625,
+      "J": 1,
+      "mean": 0.053807064,
+      "conditionalPower": 0.0028952,
+      "constantLagPeriod": 6075,
+      "hasConstantLags": false
+    },
+    {
+      "B": 511,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 2187,
+      "Q5": 625,
+      "J": 15,
+      "mean": 0.053807064,
+      "conditionalPower": 0.031729223,
+      "constantLagPeriod": 6075,
+      "hasConstantLags": false
+    },
+    {
+      "B": 511,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 2187,
+      "Q5": 625,
+      "J": 16,
+      "mean": 0.053807064,
+      "conditionalPower": 0.041634935,
+      "constantLagPeriod": 6075,
+      "hasConstantLags": false
+    },
+    {
+      "B": 511,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 2187,
+      "Q5": 625,
+      "J": 64,
+      "mean": 0.053807064,
+      "conditionalPower": 0.130974138,
+      "constantLagPeriod": 6075,
+      "hasConstantLags": false
+    },
+    {
+      "B": 511,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 2187,
+      "Q5": 625,
+      "J": 1,
+      "mean": 0.032800593,
+      "conditionalPower": 0.001075879,
+      "constantLagPeriod": 6075,
+      "hasConstantLags": false
+    },
+    {
+      "B": 511,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 2187,
+      "Q5": 625,
+      "J": 15,
+      "mean": 0.032800593,
+      "conditionalPower": 0.027650307,
+      "constantLagPeriod": 6075,
+      "hasConstantLags": false
+    },
+    {
+      "B": 511,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 2187,
+      "Q5": 625,
+      "J": 16,
+      "mean": 0.032800593,
+      "conditionalPower": 0.024140435,
+      "constantLagPeriod": 6075,
+      "hasConstantLags": false
+    },
+    {
+      "B": 511,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 2187,
+      "Q5": 625,
+      "J": 64,
+      "mean": 0.032800593,
+      "conditionalPower": 0.118956986,
+      "constantLagPeriod": 6075,
+      "hasConstantLags": false
+    },
+    {
+      "B": 511,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 729,
+      "Q5": 125,
+      "J": 1,
+      "mean": 0.054436123,
+      "conditionalPower": 0.002963291,
+      "constantLagPeriod": 405,
+      "hasConstantLags": true
+    },
+    {
+      "B": 511,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 729,
+      "Q5": 125,
+      "J": 15,
+      "mean": 0.054436123,
+      "conditionalPower": 0.036192641,
+      "constantLagPeriod": 405,
+      "hasConstantLags": true
+    },
+    {
+      "B": 511,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 729,
+      "Q5": 125,
+      "J": 16,
+      "mean": 0.054436123,
+      "conditionalPower": 0.032996173,
+      "constantLagPeriod": 405,
+      "hasConstantLags": true
+    },
+    {
+      "B": 511,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 729,
+      "Q5": 125,
+      "J": 64,
+      "mean": 0.054436123,
+      "conditionalPower": 0.129463839,
+      "constantLagPeriod": 405,
+      "hasConstantLags": true
+    },
+    {
+      "B": 511,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 243,
+      "Q5": 25,
+      "J": 1,
+      "mean": 0.037696574,
+      "conditionalPower": 0.001421032,
+      "constantLagPeriod": 27,
+      "hasConstantLags": true
+    },
+    {
+      "B": 511,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 243,
+      "Q5": 25,
+      "J": 15,
+      "mean": 0.037696574,
+      "conditionalPower": 0.0057644,
+      "constantLagPeriod": 27,
+      "hasConstantLags": true
+    },
+    {
+      "B": 511,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 243,
+      "Q5": 25,
+      "J": 16,
+      "mean": 0.037696574,
+      "conditionalPower": 0.041316032,
+      "constantLagPeriod": 27,
+      "hasConstantLags": true
+    },
+    {
+      "B": 511,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 243,
+      "Q5": 25,
+      "J": 64,
+      "mean": 0.037696574,
+      "conditionalPower": 0.129642861,
+      "constantLagPeriod": 27,
+      "hasConstantLags": true
+    },
+    {
+      "B": 1024,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 1,
+      "mean": 0.016463763,
+      "conditionalPower": 0.000271055,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 1024,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 15,
+      "mean": 0.016463763,
+      "conditionalPower": 0.015432849,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 1024,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 16,
+      "mean": 0.016463763,
+      "conditionalPower": 0.016731558,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 1024,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 64,
+      "mean": 0.016463763,
+      "conditionalPower": 0.071139409,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 1024,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 1,
+      "mean": 0.020073193,
+      "conditionalPower": 0.000402933,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 1024,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 15,
+      "mean": 0.020073193,
+      "conditionalPower": 0.012982677,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 1024,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 16,
+      "mean": 0.020073193,
+      "conditionalPower": 0.008921135,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 1024,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 64,
+      "mean": 0.020073193,
+      "conditionalPower": 0.059362798,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 1024,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 729,
+      "Q5": 625,
+      "J": 1,
+      "mean": 0.042552045,
+      "conditionalPower": 0.001810677,
+      "constantLagPeriod": 2025,
+      "hasConstantLags": false
+    },
+    {
+      "B": 1024,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 729,
+      "Q5": 625,
+      "J": 15,
+      "mean": 0.042552045,
+      "conditionalPower": 0.014576918,
+      "constantLagPeriod": 2025,
+      "hasConstantLags": false
+    },
+    {
+      "B": 1024,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 729,
+      "Q5": 625,
+      "J": 16,
+      "mean": 0.042552045,
+      "conditionalPower": 0.014410844,
+      "constantLagPeriod": 2025,
+      "hasConstantLags": false
+    },
+    {
+      "B": 1024,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 729,
+      "Q5": 625,
+      "J": 64,
+      "mean": 0.042552045,
+      "conditionalPower": 0.066202747,
+      "constantLagPeriod": 2025,
+      "hasConstantLags": false
+    },
+    {
+      "B": 1024,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 1,
+      "mean": 0.008360412,
+      "conditionalPower": 0.000069896,
+      "constantLagPeriod": 135,
+      "hasConstantLags": true
+    },
+    {
+      "B": 1024,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 15,
+      "mean": 0.008360412,
+      "conditionalPower": 0.000627049,
+      "constantLagPeriod": 135,
+      "hasConstantLags": true
+    },
+    {
+      "B": 1024,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 16,
+      "mean": 0.008360412,
+      "conditionalPower": 0.014650632,
+      "constantLagPeriod": 135,
+      "hasConstantLags": true
+    },
+    {
+      "B": 1024,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 64,
+      "mean": 0.008360412,
+      "conditionalPower": 0.062441314,
+      "constantLagPeriod": 135,
+      "hasConstantLags": true
+    },
+    {
+      "B": 2048,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 1,
+      "mean": 0.028886318,
+      "conditionalPower": 0.000834419,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 2048,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 15,
+      "mean": 0.028886318,
+      "conditionalPower": 0.009038956,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 2048,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 16,
+      "mean": 0.028886318,
+      "conditionalPower": 0.01490295,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 2048,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 64,
+      "mean": 0.028886318,
+      "conditionalPower": 0.033478776,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 2048,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 1,
+      "mean": 0.028739525,
+      "conditionalPower": 0.00082596,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 2048,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 15,
+      "mean": 0.028739525,
+      "conditionalPower": 0.007062569,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 2048,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 16,
+      "mean": 0.028739525,
+      "conditionalPower": 0.005881209,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 2048,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 2187,
+      "Q5": 3125,
+      "J": 64,
+      "mean": 0.028739525,
+      "conditionalPower": 0.028869271,
+      "constantLagPeriod": 30375,
+      "hasConstantLags": false
+    },
+    {
+      "B": 2048,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 729,
+      "Q5": 625,
+      "J": 1,
+      "mean": 0.022441291,
+      "conditionalPower": 0.000503612,
+      "constantLagPeriod": 2025,
+      "hasConstantLags": true
+    },
+    {
+      "B": 2048,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 729,
+      "Q5": 625,
+      "J": 15,
+      "mean": 0.022441291,
+      "conditionalPower": 0.007842305,
+      "constantLagPeriod": 2025,
+      "hasConstantLags": true
+    },
+    {
+      "B": 2048,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 729,
+      "Q5": 625,
+      "J": 16,
+      "mean": 0.022441291,
+      "conditionalPower": 0.00700302,
+      "constantLagPeriod": 2025,
+      "hasConstantLags": true
+    },
+    {
+      "B": 2048,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 729,
+      "Q5": 625,
+      "J": 64,
+      "mean": 0.022441291,
+      "conditionalPower": 0.028940402,
+      "constantLagPeriod": 2025,
+      "hasConstantLags": true
+    },
+    {
+      "B": 2048,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 1,
+      "mean": 0.003931194,
+      "conditionalPower": 0.000015454,
+      "constantLagPeriod": 135,
+      "hasConstantLags": true
+    },
+    {
+      "B": 2048,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 15,
+      "mean": 0.003931194,
+      "conditionalPower": 0.000088962,
+      "constantLagPeriod": 135,
+      "hasConstantLags": true
+    },
+    {
+      "B": 2048,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 16,
+      "mean": 0.003931194,
+      "conditionalPower": 0.008046878,
+      "constantLagPeriod": 135,
+      "hasConstantLags": true
+    },
+    {
+      "B": 2048,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 243,
+      "Q5": 125,
+      "J": 64,
+      "mean": 0.003931194,
+      "conditionalPower": 0.03135316,
+      "constantLagPeriod": 135,
+      "hasConstantLags": true
+    },
+    {
+      "B": 8192,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 19683,
+      "Q5": 15625,
+      "J": 1,
+      "mean": 0.015512403,
+      "conditionalPower": 0.000240635,
+      "constantLagPeriod": 1366875,
+      "hasConstantLags": false
+    },
+    {
+      "B": 8192,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 19683,
+      "Q5": 15625,
+      "J": 15,
+      "mean": 0.015512403,
+      "conditionalPower": 0.00228021,
+      "constantLagPeriod": 1366875,
+      "hasConstantLags": false
+    },
+    {
+      "B": 8192,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 19683,
+      "Q5": 15625,
+      "J": 16,
+      "mean": 0.015512403,
+      "conditionalPower": 0.002830708,
+      "constantLagPeriod": 1366875,
+      "hasConstantLags": false
+    },
+    {
+      "B": 8192,
+      "hs": [
+        1,
+        1
+      ],
+      "Q3": 19683,
+      "Q5": 15625,
+      "J": 64,
+      "mean": 0.015512403,
+      "conditionalPower": 0.010554403,
+      "constantLagPeriod": 1366875,
+      "hasConstantLags": false
+    },
+    {
+      "B": 8192,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 19683,
+      "Q5": 15625,
+      "J": 1,
+      "mean": 0.000765262,
+      "conditionalPower": 5.86e-7,
+      "constantLagPeriod": 1366875,
+      "hasConstantLags": false
+    },
+    {
+      "B": 8192,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 19683,
+      "Q5": 15625,
+      "J": 15,
+      "mean": 0.000765262,
+      "conditionalPower": 0.00154339,
+      "constantLagPeriod": 1366875,
+      "hasConstantLags": false
+    },
+    {
+      "B": 8192,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 19683,
+      "Q5": 15625,
+      "J": 16,
+      "mean": 0.000765262,
+      "conditionalPower": 0.001823803,
+      "constantLagPeriod": 1366875,
+      "hasConstantLags": false
+    },
+    {
+      "B": 8192,
+      "hs": [
+        1,
+        -2
+      ],
+      "Q3": 19683,
+      "Q5": 15625,
+      "J": 64,
+      "mean": 0.000765262,
+      "conditionalPower": 0.007409931,
+      "constantLagPeriod": 1366875,
+      "hasConstantLags": false
+    },
+    {
+      "B": 8192,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 6561,
+      "Q5": 3125,
+      "J": 1,
+      "mean": 0.012546061,
+      "conditionalPower": 0.000157404,
+      "constantLagPeriod": 91125,
+      "hasConstantLags": false
+    },
+    {
+      "B": 8192,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 6561,
+      "Q5": 3125,
+      "J": 15,
+      "mean": 0.012546061,
+      "conditionalPower": 0.001809751,
+      "constantLagPeriod": 91125,
+      "hasConstantLags": false
+    },
+    {
+      "B": 8192,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 6561,
+      "Q5": 3125,
+      "J": 16,
+      "mean": 0.012546061,
+      "conditionalPower": 0.003037119,
+      "constantLagPeriod": 91125,
+      "hasConstantLags": false
+    },
+    {
+      "B": 8192,
+      "hs": [
+        3,
+        5
+      ],
+      "Q3": 6561,
+      "Q5": 3125,
+      "J": 64,
+      "mean": 0.012546061,
+      "conditionalPower": 0.00873037,
+      "constantLagPeriod": 91125,
+      "hasConstantLags": false
+    },
+    {
+      "B": 8192,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 2187,
+      "Q5": 625,
+      "J": 1,
+      "mean": 0.009156636,
+      "conditionalPower": 0.000083844,
+      "constantLagPeriod": 6075,
+      "hasConstantLags": true
+    },
+    {
+      "B": 8192,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 2187,
+      "Q5": 625,
+      "J": 15,
+      "mean": 0.009156636,
+      "conditionalPower": 0.001694392,
+      "constantLagPeriod": 6075,
+      "hasConstantLags": true
+    },
+    {
+      "B": 8192,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 2187,
+      "Q5": 625,
+      "J": 16,
+      "mean": 0.009156636,
+      "conditionalPower": 0.00170989,
+      "constantLagPeriod": 6075,
+      "hasConstantLags": true
+    },
+    {
+      "B": 8192,
+      "hs": [
+        9,
+        -25
+      ],
+      "Q3": 2187,
+      "Q5": 625,
+      "J": 64,
+      "mean": 0.009156636,
+      "conditionalPower": 0.007207134,
+      "constantLagPeriod": 6075,
+      "hasConstantLags": true
+    }
+  ],
+  "notes": "Depth, charge, complete cyclotomic correlations and lag conductors use exact integers. Incomplete mean and finite CS/pair identities use floating diagnostics, not intervals or numerical certificates of the asymptotic."
+}

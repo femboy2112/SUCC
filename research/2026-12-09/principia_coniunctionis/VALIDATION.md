@@ -1,0 +1,27 @@
+# Verification and scope ledger
+
+## Actual execution
+
+1. probe.js ran in the research session using exact BigInt fractions. Counts in receipt.json: 16 native finite-posterior fixtures, 16 authentic-vs-three-pole curvature discriminations at matched coordinates, 256 direct metric inverse entries, 256 warped Ricci comparisons and 256 full local Einstein components, 16 positive-matter checks. Across 24 exact Gamma-exterior samples (four ranks, six offsets including the horizon), positive coefficients, radial and tangential flux equality and wrong-kinetic-coupling controls; four two-point trace-calibration recoveries and four horizon controls. 40 literal original-source recurrence steps and 40 changed-seed checks, 960 each direct and inverse transported rational-character phases. The actual native posterior jets use exact finite Laplace sums, not Gamma approximations. The local full field equations follow from the displayed identities and Bianchi; the finite center tests are not a separate numerical integration of scalar evolution. The trace recoveries are pointwise synthetic, not independent physical measurements or tube quadrature.
+2. oracle.py ran in Python with SymPy 1.14.0. It independently contracts all 4D Christoffels with arbitrary c,h,beta,kappa,q,Lambda, checks all 16 Einstein equations, four Maxwell equations, scalar equation, four divergence equations, three directional Ricci/energy identities, three integral derivative identities, two wave-potential identities and one focusing identity. The initial run failed only the symbolic arccos derivative simplification due to undeclared y>0; the actual domain is y>sqrt(c), so the corrected variable assumption was set and every check replayed successfully. The receipt is the final run's stdout.
+3. ambient_oracle.py ran in SymPy 1.14.0. It uses actual Gamma point jets with symbolic P,T,U, independently computes Hessian Ricci and directly contracts the 4D warped metric jets, checks trace reversal and all 16 Einstein equations, and certifies the actual polygamma signs by rational integral tails. No physical observation or external referee. The symbolic and rational implementations share the specified model and research provenance.
+4. No root checkout, full unittest suite, provenance/observer-foundations/ordinal gates, Lean formalization or completed hosted CI claim is made for this additive packet. No runtime physics simulation, quantum state computation or numerical geodesic integration was performed. The spectrum result is a paper proof via cutoff and Weyl sequences. No source edits, archive modification, main merge, manual CI rerun or release.
+
+## Claim ledger
+
+| ID | Status and hypotheses | Next discriminating probe |
+|---|---|---|
+| CJ-01 | DISCLOSED: necessary area growth and horizon bound for stationary spherical NEC lifts of fixed-rank limiting base | Nonstationary/grade-active globally extended model |
+| CJ-02 | DISCLOSED: exact all-exterior scalar–magnetic Einstein solution, DEC, smooth local horizon, declared area law and inverse-designed coefficients | Derive independently from native signed fields, test alternative warps and same-forcing seed |
+| CJ-03A | DISCLOSED local exact finite posterior completion, smooth patch, two coordinate scalars plus magnetic field | Global finite-clock metric and constitutive transport, fourth-pole and seed controls |
+| CJ-03B | DISCLOSED local grade-active 3+1 existence for given Lorentz metric; native anchor symbolically verified with positive H,V | Actual grade evolution, global positivity, relation to fixed-grade lift |
+| CJ-04 | DISCLOSED exact volume/curvature primitives, dual-form and focusing/ratio calibration under independent units | Independent signed field stress, multi-region holdout with fixed coupling |
+| CJ-05 | DISCLOSED classical normalization and same-source seed blindness | New phase/energy calibration that breaks degeneracy |
+| CJ-06 | DISCLOSED static linear probe operator and spectral theorem, Schrödinger/Heisenberg, low Killing-energy Weyl packets | True dynamical coupled perturbations, physical state and renormalized backreaction |
+| CJ-07 | DISCLOSED exact affine-source unitary character dynamics; source-frame relation and continuous-affine interpolation obstruction | Authenticated geometric/field intertwiner, retained boundary and independent hbar calibration |
+| Native Einstein-matter/quantum theory | OPEN / UNVERIFIED | One source-derived action and geometry with reciprocal O/T/R reaction, directional stress, actual source-preserving quantization |
+| Selected signed cancellation and pi normality | OPEN | Original selected complementary signed estimate, not just geometry, spectral analogy or carrier completeness |
+
+Refuted within stated classes: affine-radius positive stationary NEC exterior; fixed geometric traces or positive-posterior geometry determine the gravitational normalization or signed seed; all positive-frequency modes have a positive Killing-energy gap; continuous affine-carrier automorphisms interpolate the native radix step; the chosen bounded log and unbounded wave generator are identical under unitary equivalence. No physical QG, RH or pi-normality proof.
+
+Historical actions/curvature, original source contracts and main are unchanged. Both the local inverse design and the full exterior solution are existence constructions. The user request was to work on preserving the triangle and aspire toward full quantum dynamics; the independent action/clock derivation and operational source-map tests remain the load-bearing work.

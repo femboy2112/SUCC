@@ -1,0 +1,162 @@
+[
+  {
+    "B": 32,
+    "D_bits": 529,
+    "large_primary_checks": 4158,
+    "small_D_bits": 48,
+    "blocks": [
+      {
+        "packet_primes": 15,
+        "packet_bits": 109,
+        "primary_clock_checks": 240,
+        "negative": 1761,
+        "positive": 0,
+        "zero": 39,
+        "extra_prime_hits": 3,
+        "decoded_lags": 15,
+        "distinct_spline_values": 120
+      },
+      {
+        "packet_primes": 25,
+        "packet_bits": 193,
+        "primary_clock_checks": 400,
+        "negative": 2958,
+        "positive": 0,
+        "zero": 42,
+        "extra_prime_hits": 3,
+        "decoded_lags": 15,
+        "distinct_spline_values": 120
+      }
+    ],
+    "complement_bits": 298,
+    "locked_lower_floors": [
+      19,
+      19
+    ],
+    "diffuse_upper_ceilings": [
+      1,
+      1
+    ],
+    "word_controls": 18
+  },
+  {
+    "B": 64,
+    "D_bits": 1102,
+    "large_primary_checks": 15621,
+    "small_D_bits": 83,
+    "blocks": [
+      {
+        "packet_primes": 25,
+        "packet_bits": 209,
+        "primary_clock_checks": 800,
+        "negative": 12106,
+        "positive": 1,
+        "zero": 293,
+        "extra_prime_hits": 7,
+        "decoded_lags": 31,
+        "distinct_spline_values": 496
+      },
+      {
+        "packet_primes": 51,
+        "packet_bits": 440,
+        "primary_clock_checks": 1632,
+        "negative": 24968,
+        "positive": 2,
+        "zero": 326,
+        "extra_prime_hits": 5,
+        "decoded_lags": 31,
+        "distinct_spline_values": 496
+      }
+    ],
+    "complement_bits": 616,
+    "locked_lower_floors": [
+      81,
+      81
+    ],
+    "diffuse_upper_ceilings": [
+      1,
+      2
+    ],
+    "word_controls": 18
+  },
+  {
+    "B": 128,
+    "D_bits": 2177,
+    "large_primary_checks": 57120,
+    "small_D_bits": 115,
+    "blocks": [
+      {
+        "packet_primes": 51,
+        "packet_bits": 473,
+        "primary_clock_checks": 3264,
+        "negative": 101879,
+        "positive": 1,
+        "zero": 936,
+        "extra_prime_hits": 16,
+        "decoded_lags": 63,
+        "distinct_spline_values": 2016
+      },
+      {
+        "packet_primes": 89,
+        "packet_bits": 860,
+        "primary_clock_checks": 5696,
+        "negative": 177988,
+        "positive": 5,
+        "zero": 1431,
+        "extra_prime_hits": 10,
+        "decoded_lags": 63,
+        "distinct_spline_values": 2016
+      }
+    ],
+    "complement_bits": 1191,
+    "locked_lower_floors": [
+      333,
+      333
+    ],
+    "diffuse_upper_ceilings": [
+      3,
+      3
+    ],
+    "word_controls": 18
+  },
+  {
+    "B": 256,
+    "D_bits": 4416,
+    "large_primary_checks": 213087,
+    "small_D_bits": 174,
+    "blocks": [
+      {
+        "packet_primes": 94,
+        "packet_bits": 962,
+        "primary_clock_checks": 12032,
+        "negative": 760016,
+        "positive": 2,
+        "zero": 4014,
+        "extra_prime_hits": 20,
+        "decoded_lags": 127,
+        "distinct_spline_values": 8128
+      },
+      {
+        "packet_primes": 168,
+        "packet_bits": 1796,
+        "primary_clock_checks": 21504,
+        "negative": 1359818,
+        "positive": 3,
+        "zero": 5683,
+        "extra_prime_hits": 22,
+        "decoded_lags": 127,
+        "distinct_spline_values": 8128
+      }
+    ],
+    "complement_bits": 2346,
+    "locked_lower_floors": [
+      1349,
+      1349
+    ],
+    "diffuse_upper_ceilings": [
+      6,
+      6
+    ],
+    "word_controls": 18
+  }
+]

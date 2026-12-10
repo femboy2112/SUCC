@@ -1,0 +1,9 @@
+# EG-11 — Euler–Mascheroni is the first cutoff transport differential
+
+Exploratory paper corollary of EG-09/10, not a new numerical experiment. On the positive real scaling parameter u, write f(u)=1-exp(-u) for the normalized chronological cutoff response, and g(u)=exp(-E1(u)) for the normalized prime cutoff response, where E1(u)=int_u^infty exp(-t)/t dt. Both are strictly increasing bijections from (0,infinity) to (0,1). Their unique matched-scale transport is v(u)=-log(1-g(u)), so f(v(u))=g(u). This is an explicit calibration of the LIMIT curves, not a uniform finite-cutoff or digit-distribution theorem.
+
+The classical E1 expansion (NIST DLMF 6.6.2, https://dlmf.nist.gov/6.6.E2) gives E1(u)=-gamma-log u+u+O(u²). Thus g(u)=exp(gamma)u(1-u+O(u²)), while f(u)=u+O(u²). Consequently
+    v(u)/u -> exp(gamma)  as u downarrow 0.
+The first differential at the omitted-germ seam records Euler–Mascheroni as a scale factor between the prime-cutoff and chronological-cutoff protocols. At large u, integration by parts gives E1(u)=exp(-u)/u (1+O(1/u)); hence v(u)=u+log u+O(1/u). The two cutoff maps are not related by one constant dilation. The small-u slope is a classical consequence of the exponential integral, here derived as the transport for the actual signed BBP continuation grade. The asymptotic u->0 or u->infinity follows AFTER the compact positive-u cutoff limits of EG-10. No unproved interchange of shrinking-u and prime cutoff is used.
+
+The signed coefficient kappa_m is common to both observation protocols, with their normalizations as declared in EULER_SEAM.md. The gamma transport is not a statement that all Euler factors have a common imaginary phase or that pi's selected orbit is generic.

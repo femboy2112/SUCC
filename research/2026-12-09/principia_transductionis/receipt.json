@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "method": "exact BigInt fractions, direct four-pole and regrouped source, independent CRT and finite odd register phase, rational probability/budget and recoil controls",
+  "N": 160,
+  "denominatorBits": 1825,
+  "registerBits": 1845,
+  "counts": {
+    "sourceSteps": 160,
+    "phasePorts": 7040,
+    "affinePhaseIdentities": 7040,
+    "registerUpdates": 640,
+    "inverseSteps": 640,
+    "seedDistinctions": 160,
+    "parityHolonomies": 160,
+    "sourceBounds": 160,
+    "tailBounds": 6,
+    "quadratureControls": 7,
+    "energyControls": 21,
+    "recoilControls": 16,
+    "massTomography": 36,
+    "contrastControls": 21,
+    "frozenRatioControls": 6
+  },
+  "tailBounds": [
+    {
+      "N": 16,
+      "upperRational": "550546875/694451912",
+      "decimalUpperTruncated9": 0.792778975
+    },
+    {
+      "N": 32,
+      "upperRational": "221203125/2657665976",
+      "decimalUpperTruncated9": 0.083232101
+    },
+    {
+      "N": 64,
+      "upperRational": "388854675/40791677192",
+      "decimalUpperTruncated9": 0.009532696
+    },
+    {
+      "N": 128,
+      "upperRational": "656046875/575231089608",
+      "decimalUpperTruncated9": 0.001140492
+    },
+    {
+      "N": 160,
+      "upperRational": "595870171875/1029436782017672",
+      "decimalUpperTruncated9": 0.000578831
+    },
+    {
+      "N": 256,
+      "upperRational": "135529453125/971762298850616",
+      "decimalUpperTruncated9": 0.000139467
+    }
+  ],
+  "scope": "finite algebra checks; tail bounds use paper inequalities and pi<22/7. No physical photon, random outcome experiment, ODE integration, root gates, or normality proof."
+}

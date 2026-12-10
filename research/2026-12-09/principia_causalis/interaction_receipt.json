@@ -1,0 +1,538 @@
+{
+  "schema": 1,
+  "exact_aliases": 15,
+  "exact_transport_checks": 5940,
+  "rows": [
+    {
+      "B": 32,
+      "bank": [
+        3,
+        5
+      ],
+      "free_log_height_ratio": 2.0260150629282583,
+      "terminal_mean": 0.16571447238785178,
+      "selected": {
+        "A_min_entropy": 1.9151590542079593,
+        "F_effective_support": 25.580216549672535,
+        "absolute_mass": 0.6788581929692498,
+        "after_top8": 0.1004025369613091,
+        "coherence": 0.23964791986211423,
+        "max_A_fourier_probability": 0.14731839911132646,
+        "mean": 0.16268695382643444,
+        "rank90": 21,
+        "top8_paid": 0.8546983993032282,
+        "top8_signed": 0.09157151477979093
+      },
+      "alias": {
+        "A_min_entropy": 1.9151590542079593,
+        "F_effective_support": 21.0705825754735,
+        "absolute_mass": 0.9803081640030924,
+        "after_top8": 0.2524515304985972,
+        "coherence": 0.9809072502570355,
+        "max_A_fourier_probability": 0.14731839911132646,
+        "mean": 0.9615913855567964,
+        "rank90": 13,
+        "top8_paid": 0.8546983993032282,
+        "top8_signed": 0.710679304710586
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 32,
+      "bank": [
+        3,
+        5,
+        7
+      ],
+      "free_log_height_ratio": 2.0044200250662767,
+      "terminal_mean": 0.16571447238785178,
+      "selected": {
+        "A_min_entropy": 2.01991270795662,
+        "F_effective_support": 26.96828177229138,
+        "absolute_mass": 0.6795774956402906,
+        "after_top8": 0.060843331672148594,
+        "coherence": 0.25254406822438896,
+        "max_A_fourier_probability": 0.13266704535215953,
+        "mean": 0.17162326542274092,
+        "rank90": 22,
+        "top8_paid": 0.8686726453023975,
+        "top8_signed": 0.11114596122717542
+      },
+      "alias": {
+        "A_min_entropy": 2.01991270795662,
+        "F_effective_support": 19.336539069512593,
+        "absolute_mass": 0.9901442536958964,
+        "after_top8": 0.21144881539061025,
+        "coherence": 0.9687950789550811,
+        "max_A_fourier_probability": 0.13266704535215953,
+        "mean": 0.9592468804362358,
+        "rank90": 13,
+        "top8_paid": 0.8686726453023975,
+        "top8_signed": 0.7478001563456366
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 32,
+      "bank": [
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "free_log_height_ratio": 1.9493440917064426,
+      "terminal_mean": 0.16571447238785178,
+      "selected": {
+        "A_min_entropy": 1.563559285710351,
+        "F_effective_support": 25.696647928649064,
+        "absolute_mass": 0.6872280492233255,
+        "after_top8": 0.10122786644774975,
+        "coherence": 0.26811958894561944,
+        "max_A_fourier_probability": 0.20938946636347258,
+        "mean": 0.18425930206965796,
+        "rank90": 22,
+        "top8_paid": 0.7894544861299256,
+        "top8_signed": 0.10906940055686941
+      },
+      "alias": {
+        "A_min_entropy": 1.563559285710351,
+        "F_effective_support": 23.39502656156444,
+        "absolute_mass": 0.9959174839971814,
+        "after_top8": 0.3546423732231244,
+        "coherence": 0.9944639713232215,
+        "max_A_fourier_probability": 0.20938946636347258,
+        "mean": 0.9904040562460679,
+        "rank90": 19,
+        "top8_paid": 0.7894544861299256,
+        "top8_signed": 0.6357616867547868
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 64,
+      "bank": [
+        3,
+        5
+      ],
+      "free_log_height_ratio": 2.1145862641919253,
+      "terminal_mean": 0.09219719140396208,
+      "selected": {
+        "A_min_entropy": 2.87755640899778,
+        "F_effective_support": 50.20676679539729,
+        "absolute_mass": 0.8081322530025391,
+        "after_top8": 0.0875171460340958,
+        "coherence": 0.0801104042499469,
+        "max_A_fourier_probability": 0.05627210096628023,
+        "mean": 0.06473980147545377,
+        "rank90": 43,
+        "top8_paid": 0.5929833370843041,
+        "top8_signed": 0.15223233916180698
+      },
+      "alias": {
+        "A_min_entropy": 2.87755640899778,
+        "F_effective_support": 51.6660306255369,
+        "absolute_mass": 0.9806876850392272,
+        "after_top8": 0.6260944660217276,
+        "coherence": 0.9821760596697487,
+        "max_A_fourier_probability": 0.05627210096628023,
+        "mean": 0.9632079662584758,
+        "rank90": 40,
+        "top8_paid": 0.5929833370843041,
+        "top8_signed": 0.3373613834637519
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 64,
+      "bank": [
+        3,
+        5,
+        7
+      ],
+      "free_log_height_ratio": 2.09826443324973,
+      "terminal_mean": 0.09219719140396208,
+      "selected": {
+        "A_min_entropy": 2.7165967562869135,
+        "F_effective_support": 53.55811860774462,
+        "absolute_mass": 0.7991220640146195,
+        "after_top8": 0.08489385630557,
+        "coherence": 0.08029764210906823,
+        "max_A_fourier_probability": 0.06609932418631906,
+        "mean": 0.06416761749770583,
+        "rank90": 43,
+        "top8_paid": 0.6174659832839159,
+        "top8_signed": 0.028944100247568806
+      },
+      "alias": {
+        "A_min_entropy": 2.7165967562869135,
+        "F_effective_support": 51.28887079469573,
+        "absolute_mass": 0.9734749456177805,
+        "after_top8": 0.5829748351773549,
+        "coherence": 0.9776596408740207,
+        "max_A_fourier_probability": 0.06609932418631906,
+        "mean": 0.9517271657325361,
+        "rank90": 39,
+        "top8_paid": 0.6174659832839159,
+        "top8_signed": 0.36946479172200286
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 64,
+      "bank": [
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "free_log_height_ratio": 2.0705129939598916,
+      "terminal_mean": 0.09219719140396208,
+      "selected": {
+        "A_min_entropy": 2.5780330202803086,
+        "F_effective_support": 49.86113069777862,
+        "absolute_mass": 0.8088452976392548,
+        "after_top8": 0.062212891949544984,
+        "coherence": 0.07967456480436974,
+        "max_A_fourier_probability": 0.07592319663335553,
+        "mean": 0.06444439708346854,
+        "rank90": 44,
+        "top8_paid": 0.6151490463343599,
+        "top8_signed": 0.02611628859306942
+      },
+      "alias": {
+        "A_min_entropy": 2.5780330202803086,
+        "F_effective_support": 50.980022764643834,
+        "absolute_mass": 0.9899749717314156,
+        "after_top8": 0.6086141378931494,
+        "coherence": 0.9926374437212316,
+        "max_A_fourier_probability": 0.07592319663335553,
+        "mean": 0.982686225287471,
+        "rank90": 38,
+        "top8_paid": 0.6151490463343599,
+        "top8_signed": 0.37441008470669107
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 127,
+      "bank": [
+        3,
+        5
+      ],
+      "free_log_height_ratio": 2.1101440053566995,
+      "terminal_mean": 0.04046453188861401,
+      "selected": {
+        "A_min_entropy": 3.838323043424203,
+        "F_effective_support": 99.34893511173568,
+        "absolute_mass": 0.8446476349132895,
+        "after_top8": 0.030922405002197534,
+        "coherence": 0.06301665606496117,
+        "max_A_fourier_probability": 0.021529675420077856,
+        "mean": 0.05322686950541365,
+        "rank90": 90,
+        "top8_paid": 0.38303373428605325,
+        "top8_signed": 0.02860380932959043
+      },
+      "alias": {
+        "A_min_entropy": 3.838323043424203,
+        "F_effective_support": 113.3346146296455,
+        "absolute_mass": 0.984790172593184,
+        "after_top8": 0.8281145411246095,
+        "coherence": 0.9844209156287311,
+        "max_A_fourier_probability": 0.021529675420077856,
+        "mean": 0.9694480434063584,
+        "rank90": 91,
+        "top8_paid": 0.38303373428605325,
+        "top8_signed": 0.1413342173947109
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 127,
+      "bank": [
+        3,
+        5,
+        7
+      ],
+      "free_log_height_ratio": 2.1018870791153534,
+      "terminal_mean": 0.04046453188861401,
+      "selected": {
+        "A_min_entropy": 3.078123064455682,
+        "F_effective_support": 101.45045563008016,
+        "absolute_mass": 0.8163825408172645,
+        "after_top8": 0.042835586243298196,
+        "coherence": 0.06237645404471491,
+        "max_A_fourier_probability": 0.046045600216746654,
+        "mean": 0.05092304804019569,
+        "rank90": 86,
+        "top8_paid": 0.4806895027011258,
+        "top8_signed": 0.0247738048913996
+      },
+      "alias": {
+        "A_min_entropy": 3.078123064455682,
+        "F_effective_support": 101.4403646939207,
+        "absolute_mass": 0.9857244562067694,
+        "after_top8": 0.7365321604117477,
+        "coherence": 0.9827722241712457,
+        "max_A_fourier_probability": 0.046045600216746654,
+        "mean": 0.9687426160890245,
+        "rank90": 79,
+        "top8_paid": 0.4806895027011258,
+        "top8_signed": 0.23233795812514785
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 127,
+      "bank": [
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "free_log_height_ratio": 2.0914759977865147,
+      "terminal_mean": 0.04046453188861401,
+      "selected": {
+        "A_min_entropy": 2.89811521065758,
+        "F_effective_support": 97.22494745117123,
+        "absolute_mass": 0.7793746578257517,
+        "after_top8": 0.0937531999001766,
+        "coherence": 0.062760709087326,
+        "max_A_fourier_probability": 0.055127025029678825,
+        "mean": 0.04891410616983625,
+        "rank90": 83,
+        "top8_paid": 0.5296918497591222,
+        "top8_signed": 0.05827144824608691
+      },
+      "alias": {
+        "A_min_entropy": 2.89811521065758,
+        "F_effective_support": 94.06656447882627,
+        "absolute_mass": 0.9913093797833091,
+        "after_top8": 0.7024063503260942,
+        "coherence": 0.9918213115877339,
+        "max_A_fourier_probability": 0.055127025029678825,
+        "mean": 0.9832017692459046,
+        "rank90": 70,
+        "top8_paid": 0.5296918497591222,
+        "top8_signed": 0.2807969413790602
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 256,
+      "bank": [
+        3,
+        5
+      ],
+      "free_log_height_ratio": 2.1457090886379535,
+      "terminal_mean": 0.031807996686601815,
+      "selected": {
+        "A_min_entropy": 4.600156135940453,
+        "F_effective_support": 203.50693873084583,
+        "absolute_mass": 0.8552467283025662,
+        "after_top8": 0.02135674632023139,
+        "coherence": 0.032313947041165504,
+        "max_A_fourier_probability": 0.010050266414323935,
+        "mean": 0.02763639748549919,
+        "rank90": 183,
+        "top8_paid": 0.270641382363357,
+        "top8_signed": 0.007205428243073344
+      },
+      "alias": {
+        "A_min_entropy": 4.600156135940453,
+        "F_effective_support": 233.6061518766286,
+        "absolute_mass": 0.9973517096407418,
+        "after_top8": 0.9235132381954659,
+        "coherence": 0.9974555516950843,
+        "max_A_fourier_probability": 0.010050266414323935,
+        "mean": 0.9948139997737416,
+        "rank90": 188,
+        "top8_paid": 0.270641382363357,
+        "top8_signed": 0.07130504590111042
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 256,
+      "bank": [
+        3,
+        5,
+        7
+      ],
+      "free_log_height_ratio": 2.140236661889303,
+      "terminal_mean": 0.031807996686601815,
+      "selected": {
+        "A_min_entropy": 3.7685418531219255,
+        "F_effective_support": 194.82930096785637,
+        "absolute_mass": 0.7786889748406156,
+        "after_top8": 0.04681830214658345,
+        "coherence": 0.03496695276581904,
+        "max_A_fourier_probability": 0.023085701099816686,
+        "mean": 0.027228380602515857,
+        "rank90": 173,
+        "top8_paid": 0.37055636264729636,
+        "top8_signed": 0.019829058177434186
+      },
+      "alias": {
+        "A_min_entropy": 3.7685418531219255,
+        "F_effective_support": 203.8606745057531,
+        "absolute_mass": 0.9965352541765742,
+        "after_top8": 0.8562003592428269,
+        "coherence": 0.9963870847466694,
+        "max_A_fourier_probability": 0.023085701099816686,
+        "mean": 0.9929348567562779,
+        "rank90": 153,
+        "top8_paid": 0.37055636264729636,
+        "top8_signed": 0.13673456651570298
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 256,
+      "bank": [
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "free_log_height_ratio": 2.1297690137361185,
+      "terminal_mean": 0.031807996686601815,
+      "selected": {
+        "A_min_entropy": 3.425168190346919,
+        "F_effective_support": 197.31194447192226,
+        "absolute_mass": 0.7777177112027,
+        "after_top8": 0.028853968759721862,
+        "coherence": 0.03396970841525145,
+        "max_A_fourier_probability": 0.03254380697459302,
+        "mean": 0.026418843878932455,
+        "rank90": 172,
+        "top8_paid": 0.4121693911021314,
+        "top8_signed": 0.0027203003776491087
+      },
+      "alias": {
+        "A_min_entropy": 3.425168190346919,
+        "F_effective_support": 195.63680759650347,
+        "absolute_mass": 0.9959014150835044,
+        "after_top8": 0.8246754722186742,
+        "coherence": 0.9953605934383293,
+        "max_A_fourier_probability": 0.03254380697459302,
+        "mean": 0.9912810235235888,
+        "rank90": 146,
+        "top8_paid": 0.4121693911021314,
+        "top8_signed": 0.16661565447279789
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 511,
+      "bank": [
+        3,
+        5
+      ],
+      "free_log_height_ratio": 2.1645054602798335,
+      "terminal_mean": 0.03298322427205075,
+      "selected": {
+        "A_min_entropy": 4.355085425695074,
+        "F_effective_support": 404.9807824841586,
+        "absolute_mass": 0.7897279212368898,
+        "after_top8": 0.016999909198571892,
+        "coherence": 0.03552507300082794,
+        "max_A_fourier_probability": 0.012841342556708484,
+        "mean": 0.028055142052732608,
+        "rank90": 346,
+        "top8_paid": 0.2711156845616696,
+        "top8_signed": 0.011087649550579991
+      },
+      "alias": {
+        "A_min_entropy": 4.355085425695074,
+        "F_effective_support": 406.1376948085913,
+        "absolute_mass": 0.9966405104464,
+        "after_top8": 0.9191835367665256,
+        "coherence": 0.9962240544960911,
+        "max_A_fourier_probability": 0.012841342556708484,
+        "mean": 0.9928772501919665,
+        "rank90": 301,
+        "top8_paid": 0.2711156845616696,
+        "top8_signed": 0.0736985219414878
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 511,
+      "bank": [
+        3,
+        5,
+        7
+      ],
+      "free_log_height_ratio": 2.161761222819367,
+      "terminal_mean": 0.03298322427205075,
+      "selected": {
+        "A_min_entropy": 4.240402847162749,
+        "F_effective_support": 414.0339321784269,
+        "absolute_mass": 0.8012103152010976,
+        "after_top8": 0.031043857326676787,
+        "coherence": 0.034099929615415255,
+        "max_A_fourier_probability": 0.01440178895453338,
+        "mean": 0.027321215355502103,
+        "rank90": 348,
+        "top8_paid": 0.2894223435578773,
+        "top8_signed": 0.004544648556764155
+      },
+      "alias": {
+        "A_min_entropy": 4.240402847162749,
+        "F_effective_support": 406.6754656782707,
+        "absolute_mass": 0.9959609984235074,
+        "after_top8": 0.9092117675123682,
+        "coherence": 0.9963569340766724,
+        "max_A_fourier_probability": 0.01440178895453338,
+        "mean": 0.9923326468491873,
+        "rank90": 307,
+        "top8_paid": 0.2894223435578773,
+        "top8_signed": 0.0831218173597448
+      },
+      "alias_terminal_mean": 1
+    },
+    {
+      "B": 511,
+      "bank": [
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "free_log_height_ratio": 2.1565120502850714,
+      "terminal_mean": 0.03298322427205075,
+      "selected": {
+        "A_min_entropy": 4.374185322534689,
+        "F_effective_support": 401.5557067295062,
+        "absolute_mass": 0.7951017641459336,
+        "after_top8": 0.023961899787917,
+        "coherence": 0.03335035938469321,
+        "max_A_fourier_probability": 0.012598401696754727,
+        "mean": 0.026516929581670463,
+        "rank90": 339,
+        "top8_paid": 0.2658272007813252,
+        "top8_signed": 0.003782613387304777
+      },
+      "alias": {
+        "A_min_entropy": 4.374185322534689,
+        "F_effective_support": 405.8235209981302,
+        "absolute_mass": 0.9980768753019627,
+        "after_top8": 0.9254676917415987,
+        "coherence": 0.9977790674034537,
+        "max_A_fourier_probability": 0.012598401696754727,
+        "mean": 0.9958602138357454,
+        "rank90": 301,
+        "top8_paid": 0.2658272007813252,
+        "top8_signed": 0.0704037412144108
+      },
+      "alias_terminal_mean": 1
+    }
+  ],
+  "receipt_note": "Transcribed/re-serialized finite stdout statistics; exact source files and original receipt bytes retained locally. Floating values diagnostic only."
+}

@@ -1,0 +1,71 @@
+{
+  "reverse_preimage_identities": 204,
+  "shells": [
+    {
+      "B": 16,
+      "L": 8,
+      "packet_primes": 6,
+      "packet_bits": 40,
+      "source_primary_checks": 96,
+      "crt_checks": 8,
+      "kernel_checks": 28,
+      "negative_prime_factor_checks": 167,
+      "product_factors": 28,
+      "log_product_diagnostic": 0.216352629937271,
+      "lower_diagnostic": 0.11117402570211958
+    },
+    {
+      "B": 32,
+      "L": 16,
+      "packet_primes": 10,
+      "packet_bits": 76,
+      "source_primary_checks": 320,
+      "crt_checks": 16,
+      "kernel_checks": 120,
+      "negative_prime_factor_checks": 1183,
+      "product_factors": 120,
+      "log_product_diagnostic": 0.5842175498529802,
+      "lower_diagnostic": 0.3005163420451858
+    },
+    {
+      "B": 64,
+      "L": 32,
+      "packet_primes": 20,
+      "packet_bits": 170,
+      "source_primary_checks": 1280,
+      "crt_checks": 32,
+      "kernel_checks": 496,
+      "negative_prime_factor_checks": 9711,
+      "product_factors": 496,
+      "log_product_diagnostic": 1.8535334141153927,
+      "lower_diagnostic": 0.9603874144825472
+    },
+    {
+      "B": 128,
+      "L": 64,
+      "packet_primes": 37,
+      "packet_bits": 354,
+      "source_primary_checks": 4736,
+      "crt_checks": 64,
+      "kernel_checks": 2016,
+      "negative_prime_factor_checks": 74043,
+      "product_factors": 2016,
+      "log_product_diagnostic": 3.842463195397778,
+      "lower_diagnostic": 1.9956489830455024
+    },
+    {
+      "B": 256,
+      "L": 128,
+      "packet_primes": 66,
+      "packet_bits": 696,
+      "source_primary_checks": 16896,
+      "crt_checks": 128,
+      "kernel_checks": 8128,
+      "negative_prime_factor_checks": 533230,
+      "product_factors": 8128,
+      "log_product_diagnostic": 7.426777646010688,
+      "lower_diagnostic": 3.8477568469879095
+    }
+  ],
+  "scope": "Exact rational/modular identities. log1p and displayed log bounds are floating diagnostics; no selected asymptotic assertion."
+}

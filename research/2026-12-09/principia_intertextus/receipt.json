@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "counts": {
+    "posteriorMomentIdentities": 108,
+    "FisherBounds": 30,
+    "subcriticalFocusingBounds": 90,
+    "explicitSupercriticalWitnesses": 6,
+    "sourceSteps": 32,
+    "phaseIdentities": 256,
+    "dilationLabels": 256,
+    "FejerOverlapChecks": 300,
+    "bandEnergyChecks": 64,
+    "finiteOrbitSparsity": 42
+  },
+  "scope": "exact rational posterior, Hardy and signed phase checks; finite Fourier combinatorics. Math.log only finite orbit bound in test. No numerical ODE/scattering simulation or empirical gravitational calibration."
+}

@@ -1,0 +1,139 @@
+{
+  "clock_permutation_checks": 8190,
+  "direct_solenoid_checks": 506,
+  "shells": [
+    {
+      "B": 64,
+      "E_raw": 0.000740177228,
+      "D_two": 0.063270283539,
+      "D_shift": 0.063257642538,
+      "primitive": 0.033005976783,
+      "J_depth2": 0.324912665911,
+      "field_checks": 256,
+      "pair_checks": 32,
+      "twirl_checks": 16,
+      "forcing_eta": 0.000964621083,
+      "primes": 10,
+      "primary_checks": 640,
+      "packet": [
+        421
+      ],
+      "packet_period": 105,
+      "joint_period_bits": 36,
+      "conditional_total_correlation_per_B": {
+        "1": 0.49396182,
+        "16": 0.19494764,
+        "2": 0.42166996
+      }
+    },
+    {
+      "B": 128,
+      "E_raw": 0.000548204933,
+      "D_two": 0.038840088548,
+      "D_shift": 0.038841639721,
+      "primitive": 0.018679552748,
+      "J_depth2": 0.33834950381,
+      "field_checks": 512,
+      "pair_checks": 32,
+      "twirl_checks": 16,
+      "forcing_eta": 0.000227283271,
+      "primes": 20,
+      "primary_checks": 2560,
+      "packet": [
+        877
+      ],
+      "packet_period": 219,
+      "joint_period_bits": 103,
+      "conditional_total_correlation_per_B": {
+        "1": 0.66330325,
+        "16": 0.28192288,
+        "2": 0.57784939
+      }
+    },
+    {
+      "B": 256,
+      "E_raw": 0.00040176988,
+      "D_two": 0.021646124942,
+      "D_shift": 0.021646975848,
+      "primitive": 0.010282867012,
+      "J_depth2": 0.33334342827,
+      "field_checks": 1024,
+      "pair_checks": 0,
+      "twirl_checks": 0,
+      "forcing_eta": 5.5198174e-05,
+      "primes": 33,
+      "primary_checks": 8448,
+      "packet": [
+        1741
+      ],
+      "packet_period": 435,
+      "joint_period_bits": 152,
+      "conditional_total_correlation_per_B": {
+        "1": 0.60556457,
+        "16": 0.34352753,
+        "4": 0.49062634
+      }
+    },
+    {
+      "B": 512,
+      "E_raw": 0.000208313864,
+      "D_two": 0.010439287177,
+      "D_shift": 0.010439263818,
+      "primitive": 0.004476641903,
+      "J_depth2": 0.168759278575,
+      "field_checks": 2048,
+      "pair_checks": 0,
+      "twirl_checks": 0,
+      "forcing_eta": 1.360321e-05,
+      "primes": 63,
+      "primary_checks": 378,
+      "packet": [
+        3581
+      ],
+      "packet_period": 895,
+      "joint_period_bits": 315,
+      "conditional_total_correlation_per_B": {
+        "1": 0.67201618,
+        "16": 0.41276364,
+        "4": 0.56092935
+      }
+    },
+    {
+      "B": 1024,
+      "E_raw": 6.8378478e-05,
+      "D_two": 0.004781614217,
+      "D_shift": 0.004781606006,
+      "primitive": 0.002559035946,
+      "J_depth2": 0.08861601187,
+      "field_checks": 4096,
+      "pair_checks": 0,
+      "twirl_checks": 0,
+      "forcing_eta": 3.376654e-06,
+      "primes": 114,
+      "primary_checks": 684,
+      "packet": [
+        7109
+      ],
+      "packet_period": 1777,
+      "joint_period_bits": 564,
+      "conditional_total_correlation_per_B": {
+        "1": 0.68910826,
+        "16": 0.45051843,
+        "4": 0.5851362
+      }
+    }
+  ],
+  "changed_seed_lock": {
+    "B": 128,
+    "E_raw": 0.166663295664,
+    "D_two": 0.335908421802,
+    "D_shift": 0.335930987187,
+    "primitive": 0.166012572119,
+    "J_depth2": 0.33834950381,
+    "field_checks": 512,
+    "pair_checks": 32,
+    "twirl_checks": 16,
+    "forcing_eta": 0.000227283271
+  },
+  "notes": "All arithmetic tests above are exact except entropy/log and decimal displays. Finite samples, no asymptotic inference."
+}

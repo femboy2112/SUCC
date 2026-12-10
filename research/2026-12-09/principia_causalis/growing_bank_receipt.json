@@ -1,0 +1,978 @@
+{
+  "schema": 1,
+  "counts": {
+    "budgetCases": 14,
+    "budgetPass": 14,
+    "primaryChecks": 25,
+    "driverChecks": 134946,
+    "lagChecks": 269892,
+    "scheduleChecks": 2268,
+    "cubeChecks": 4050,
+    "polyChecks": 1944,
+    "driverLossChecks": 648,
+    "finiteSurvives": 71,
+    "outside": 243,
+    "transportChecks": 5946,
+    "groupChecks": 69,
+    "frameChecks": 141
+  },
+  "budgets": [
+    {
+      "bits": 128,
+      "m": 5,
+      "driver": 3,
+      "spanBits": 103,
+      "Hbits": 7,
+      "survives": true,
+      "fits": true
+    },
+    {
+      "bits": 128,
+      "m": 5,
+      "driver": 5,
+      "spanBits": 104,
+      "Hbits": 7,
+      "survives": true,
+      "fits": true
+    },
+    {
+      "bits": 256,
+      "m": 5,
+      "driver": 3,
+      "spanBits": 213,
+      "Hbits": 13,
+      "survives": true,
+      "fits": true
+    },
+    {
+      "bits": 256,
+      "m": 5,
+      "driver": 5,
+      "spanBits": 216,
+      "Hbits": 13,
+      "survives": true,
+      "fits": true
+    },
+    {
+      "bits": 512,
+      "m": 6,
+      "driver": 3,
+      "spanBits": 441,
+      "Hbits": 22,
+      "survives": true,
+      "fits": true
+    },
+    {
+      "bits": 512,
+      "m": 6,
+      "driver": 5,
+      "spanBits": 442,
+      "Hbits": 22,
+      "survives": true,
+      "fits": true
+    },
+    {
+      "bits": 1024,
+      "m": 7,
+      "driver": 3,
+      "spanBits": 908,
+      "Hbits": 37,
+      "survives": true,
+      "fits": true
+    },
+    {
+      "bits": 1024,
+      "m": 7,
+      "driver": 5,
+      "spanBits": 909,
+      "Hbits": 37,
+      "survives": true,
+      "fits": true
+    },
+    {
+      "bits": 2048,
+      "m": 8,
+      "driver": 3,
+      "spanBits": 1852,
+      "Hbits": 65,
+      "survives": true,
+      "fits": true
+    },
+    {
+      "bits": 2048,
+      "m": 8,
+      "driver": 5,
+      "spanBits": 1851,
+      "Hbits": 65,
+      "survives": true,
+      "fits": true
+    },
+    {
+      "bits": 4096,
+      "m": 9,
+      "driver": 3,
+      "spanBits": 3746,
+      "Hbits": 114,
+      "survives": true,
+      "fits": true
+    },
+    {
+      "bits": 4096,
+      "m": 9,
+      "driver": 5,
+      "spanBits": 3747,
+      "Hbits": 114,
+      "survives": true,
+      "fits": true
+    },
+    {
+      "bits": 8192,
+      "m": 9,
+      "driver": 3,
+      "spanBits": 7503,
+      "Hbits": 228,
+      "survives": true,
+      "fits": true
+    },
+    {
+      "bits": 8192,
+      "m": 9,
+      "driver": 5,
+      "spanBits": 7504,
+      "Hbits": 228,
+      "survives": true,
+      "fits": true
+    }
+  ],
+  "rows": [
+    {
+      "B": 64,
+      "m": 2,
+      "Q3": 243,
+      "Q5": 125,
+      "twistedMean": 0.104846073,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.010992699
+        },
+        {
+          "J": 3,
+          "power": 0.070881109
+        },
+        {
+          "J": 5,
+          "power": 0.075423412
+        },
+        {
+          "J": 15,
+          "power": 0.226788039
+        },
+        {
+          "J": 16,
+          "power": 0.25865884
+        },
+        {
+          "J": 8,
+          "power": 0.117833438
+        }
+      ],
+      "sameHarmonicPair": 0.064739801,
+      "terminalSuffixMean": 0.092197191,
+      "maxFourierProbability": 0.056272101,
+      "fourierCollision": 0.02776063
+    },
+    {
+      "B": 64,
+      "m": 3,
+      "Q3": 243,
+      "Q5": 125,
+      "twistedMean": 0.109411089,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.011970786
+        },
+        {
+          "J": 3,
+          "power": 0.048065949
+        },
+        {
+          "J": 5,
+          "power": 0.049251429
+        },
+        {
+          "J": 15,
+          "power": 0.194514986
+        },
+        {
+          "J": 16,
+          "power": 0.264370344
+        },
+        {
+          "J": 8,
+          "power": 0.059708598
+        }
+      ],
+      "sameHarmonicPair": 0.064167617,
+      "terminalSuffixMean": 0.092197191,
+      "maxFourierProbability": 0.066099324,
+      "fourierCollision": 0.029729947
+    },
+    {
+      "B": 64,
+      "m": 5,
+      "Q3": 243,
+      "Q5": 125,
+      "twistedMean": 0.136296448,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.018576722
+        },
+        {
+          "J": 3,
+          "power": 0.097259294
+        },
+        {
+          "J": 5,
+          "power": 0.028373599
+        },
+        {
+          "J": 15,
+          "power": 0.201167199
+        },
+        {
+          "J": 16,
+          "power": 0.206379475
+        },
+        {
+          "J": 8,
+          "power": 0.115538654
+        }
+      ],
+      "sameHarmonicPair": 0.064444397,
+      "terminalSuffixMean": 0.092197191,
+      "maxFourierProbability": 0.061799359,
+      "fourierCollision": 0.029791042
+    },
+    {
+      "B": 127,
+      "m": 2,
+      "Q3": 243,
+      "Q5": 125,
+      "twistedMean": 0.073394751,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.00538679
+        },
+        {
+          "J": 3,
+          "power": 0.018650368
+        },
+        {
+          "J": 5,
+          "power": 0.021831912
+        },
+        {
+          "J": 15,
+          "power": 0.137157936
+        },
+        {
+          "J": 16,
+          "power": 0.129775048
+        },
+        {
+          "J": 11,
+          "power": 0.058599735
+        }
+      ],
+      "sameHarmonicPair": 0.05322687,
+      "terminalSuffixMean": 0.040464532,
+      "maxFourierProbability": 0.021529675,
+      "fourierCollision": 0.010646625
+    },
+    {
+      "B": 127,
+      "m": 3,
+      "Q3": 243,
+      "Q5": 125,
+      "twistedMean": 0.027821581,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.00077404
+        },
+        {
+          "J": 3,
+          "power": 0.010729647
+        },
+        {
+          "J": 5,
+          "power": 0.02091716
+        },
+        {
+          "J": 15,
+          "power": 0.079185778
+        },
+        {
+          "J": 16,
+          "power": 0.110457568
+        },
+        {
+          "J": 11,
+          "power": 0.075561102
+        }
+      ],
+      "sameHarmonicPair": 0.050923048,
+      "terminalSuffixMean": 0.040464532,
+      "maxFourierProbability": 0.0460456,
+      "fourierCollision": 0.015378143
+    },
+    {
+      "B": 127,
+      "m": 5,
+      "Q3": 243,
+      "Q5": 125,
+      "twistedMean": 0.099266575,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.009853853
+        },
+        {
+          "J": 3,
+          "power": 0.018862755
+        },
+        {
+          "J": 5,
+          "power": 0.079495835
+        },
+        {
+          "J": 15,
+          "power": 0.118844245
+        },
+        {
+          "J": 16,
+          "power": 0.086404863
+        },
+        {
+          "J": 11,
+          "power": 0.098500579
+        }
+      ],
+      "sameHarmonicPair": 0.048914106,
+      "terminalSuffixMean": 0.040464532,
+      "maxFourierProbability": 0.037247143,
+      "fourierCollision": 0.015536853
+    },
+    {
+      "B": 256,
+      "m": 2,
+      "Q3": 81,
+      "Q5": 625,
+      "twistedMean": 0.067313166,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.004531062
+        },
+        {
+          "J": 3,
+          "power": 0.007738543
+        },
+        {
+          "J": 5,
+          "power": 0.015429128
+        },
+        {
+          "J": 15,
+          "power": 0.056946426
+        },
+        {
+          "J": 16,
+          "power": 0.061680165
+        }
+      ],
+      "sameHarmonicPair": 0.027636397,
+      "terminalSuffixMean": 0.031807997,
+      "maxFourierProbability": 0.010050266,
+      "fourierCollision": 0.005033739
+    },
+    {
+      "B": 256,
+      "m": 3,
+      "Q3": 81,
+      "Q5": 625,
+      "twistedMean": 0.024192202,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.000585263
+        },
+        {
+          "J": 3,
+          "power": 0.012293575
+        },
+        {
+          "J": 5,
+          "power": 0.025774698
+        },
+        {
+          "J": 15,
+          "power": 0.080560506
+        },
+        {
+          "J": 16,
+          "power": 0.046470736
+        }
+      ],
+      "sameHarmonicPair": 0.027228381,
+      "terminalSuffixMean": 0.031807997,
+      "maxFourierProbability": 0.023085701,
+      "fourierCollision": 0.007612023
+    },
+    {
+      "B": 256,
+      "m": 5,
+      "Q3": 81,
+      "Q5": 625,
+      "twistedMean": 0.054706574,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.002992809
+        },
+        {
+          "J": 3,
+          "power": 0.008808224
+        },
+        {
+          "J": 5,
+          "power": 0.013544972
+        },
+        {
+          "J": 15,
+          "power": 0.040626272
+        },
+        {
+          "J": 16,
+          "power": 0.06527328
+        }
+      ],
+      "sameHarmonicPair": 0.026418844,
+      "terminalSuffixMean": 0.031807997,
+      "maxFourierProbability": 0.020370151,
+      "fourierCollision": 0.007594297
+    },
+    {
+      "B": 511,
+      "m": 2,
+      "Q3": 2187,
+      "Q5": 625,
+      "twistedMean": 0.039869992,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.001589616
+        },
+        {
+          "J": 3,
+          "power": 0.006599808
+        },
+        {
+          "J": 5,
+          "power": 0.017471424
+        },
+        {
+          "J": 15,
+          "power": 0.035005726
+        },
+        {
+          "J": 16,
+          "power": 0.029944986
+        },
+        {
+          "J": 22,
+          "power": 0.055213689
+        }
+      ],
+      "sameHarmonicPair": 0.028055142,
+      "terminalSuffixMean": 0.032983224
+    },
+    {
+      "B": 511,
+      "m": 3,
+      "Q3": 2187,
+      "Q5": 625,
+      "twistedMean": 0.057890681,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.003351331
+        },
+        {
+          "J": 3,
+          "power": 0.005033332
+        },
+        {
+          "J": 5,
+          "power": 0.007969203
+        },
+        {
+          "J": 15,
+          "power": 0.022669261
+        },
+        {
+          "J": 16,
+          "power": 0.028987008
+        },
+        {
+          "J": 22,
+          "power": 0.047642737
+        }
+      ],
+      "sameHarmonicPair": 0.027321215,
+      "terminalSuffixMean": 0.032983224
+    },
+    {
+      "B": 511,
+      "m": 5,
+      "Q3": 2187,
+      "Q5": 625,
+      "twistedMean": 0.05528083,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.00305597
+        },
+        {
+          "J": 3,
+          "power": 0.010393732
+        },
+        {
+          "J": 5,
+          "power": 0.010869316
+        },
+        {
+          "J": 15,
+          "power": 0.041800902
+        },
+        {
+          "J": 16,
+          "power": 0.027512668
+        },
+        {
+          "J": 22,
+          "power": 0.044938613
+        }
+      ],
+      "sameHarmonicPair": 0.02651693,
+      "terminalSuffixMean": 0.032983224
+    },
+    {
+      "B": 1024,
+      "m": 2,
+      "Q3": 2187,
+      "Q5": 3125,
+      "twistedMean": 0.047567349,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.002262653
+        },
+        {
+          "J": 3,
+          "power": 0.003268155
+        },
+        {
+          "J": 5,
+          "power": 0.005794818
+        },
+        {
+          "J": 15,
+          "power": 0.014047359
+        },
+        {
+          "J": 16,
+          "power": 0.014957952
+        },
+        {
+          "J": 32,
+          "power": 0.033975365
+        }
+      ],
+      "sameHarmonicPair": 0.013865691,
+      "terminalSuffixMean": 0.014126854
+    },
+    {
+      "B": 1024,
+      "m": 3,
+      "Q3": 2187,
+      "Q5": 3125,
+      "twistedMean": 0.073328874,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.005377124
+        },
+        {
+          "J": 3,
+          "power": 0.006623712
+        },
+        {
+          "J": 5,
+          "power": 0.010628604
+        },
+        {
+          "J": 15,
+          "power": 0.018530476
+        },
+        {
+          "J": 16,
+          "power": 0.014987882
+        },
+        {
+          "J": 32,
+          "power": 0.032934848
+        }
+      ],
+      "sameHarmonicPair": 0.014208381,
+      "terminalSuffixMean": 0.014126854
+    },
+    {
+      "B": 1024,
+      "m": 5,
+      "Q3": 2187,
+      "Q5": 3125,
+      "twistedMean": 0.016304657,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.000265842
+        },
+        {
+          "J": 3,
+          "power": 0.003118714
+        },
+        {
+          "J": 5,
+          "power": 0.002627868
+        },
+        {
+          "J": 15,
+          "power": 0.012093648
+        },
+        {
+          "J": 16,
+          "power": 0.020800441
+        },
+        {
+          "J": 32,
+          "power": 0.033543485
+        }
+      ],
+      "sameHarmonicPair": 0.014757485,
+      "terminalSuffixMean": 0.014126854
+    },
+    {
+      "B": 2048,
+      "m": 2,
+      "Q3": 2187,
+      "Q5": 3125,
+      "twistedMean": 0.030801422,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.000948728
+        },
+        {
+          "J": 3,
+          "power": 0.001651182
+        },
+        {
+          "J": 5,
+          "power": 0.004708902
+        },
+        {
+          "J": 15,
+          "power": 0.010151731
+        },
+        {
+          "J": 16,
+          "power": 0.006913967
+        },
+        {
+          "J": 45,
+          "power": 0.023000436
+        }
+      ]
+    },
+    {
+      "B": 2048,
+      "m": 3,
+      "Q3": 2187,
+      "Q5": 3125,
+      "twistedMean": 0.031702395,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.001005042
+        },
+        {
+          "J": 3,
+          "power": 0.001948687
+        },
+        {
+          "J": 5,
+          "power": 0.001290566
+        },
+        {
+          "J": 15,
+          "power": 0.004020243
+        },
+        {
+          "J": 16,
+          "power": 0.011809398
+        },
+        {
+          "J": 45,
+          "power": 0.023173258
+        }
+      ]
+    },
+    {
+      "B": 2048,
+      "m": 5,
+      "Q3": 2187,
+      "Q5": 3125,
+      "twistedMean": 0.013000094,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.000169002
+        },
+        {
+          "J": 3,
+          "power": 0.000975951
+        },
+        {
+          "J": 5,
+          "power": 0.002666607
+        },
+        {
+          "J": 15,
+          "power": 0.007965249
+        },
+        {
+          "J": 16,
+          "power": 0.00361171
+        },
+        {
+          "J": 45,
+          "power": 0.021985966
+        }
+      ]
+    },
+    {
+      "B": 8192,
+      "m": 2,
+      "Q3": 19683,
+      "Q5": 15625,
+      "twistedMean": 0.013331929,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.00017774
+        },
+        {
+          "J": 3,
+          "power": 0.000475857
+        },
+        {
+          "J": 5,
+          "power": 0.000488315
+        },
+        {
+          "J": 15,
+          "power": 0.001626423
+        },
+        {
+          "J": 16,
+          "power": 0.002842226
+        },
+        {
+          "J": 90,
+          "power": 0.009803373
+        }
+      ]
+    },
+    {
+      "B": 8192,
+      "m": 3,
+      "Q3": 19683,
+      "Q5": 15625,
+      "twistedMean": 0.004372881,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.000019122
+        },
+        {
+          "J": 3,
+          "power": 0.000244169
+        },
+        {
+          "J": 5,
+          "power": 0.000526883
+        },
+        {
+          "J": 15,
+          "power": 0.001535375
+        },
+        {
+          "J": 16,
+          "power": 0.001593924
+        },
+        {
+          "J": 90,
+          "power": 0.011266704
+        }
+      ]
+    },
+    {
+      "B": 8192,
+      "m": 5,
+      "Q3": 19683,
+      "Q5": 15625,
+      "twistedMean": 0.006361221,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.000040465
+        },
+        {
+          "J": 3,
+          "power": 0.00018218
+        },
+        {
+          "J": 5,
+          "power": 0.00034413
+        },
+        {
+          "J": 15,
+          "power": 0.001263462
+        },
+        {
+          "J": 16,
+          "power": 0.002102934
+        },
+        {
+          "J": 90,
+          "power": 0.01137196
+        }
+      ]
+    },
+    {
+      "B": 32768,
+      "m": 2,
+      "Q3": 59049,
+      "Q5": 78125,
+      "twistedMean": 0.004763078,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.000022687
+        },
+        {
+          "J": 3,
+          "power": 0.000047096
+        },
+        {
+          "J": 5,
+          "power": 0.000180541
+        },
+        {
+          "J": 15,
+          "power": 0.000414342
+        },
+        {
+          "J": 16,
+          "power": 0.000437263
+        },
+        {
+          "J": 181,
+          "power": 0.0056459
+        }
+      ]
+    },
+    {
+      "B": 32768,
+      "m": 3,
+      "Q3": 59049,
+      "Q5": 78125,
+      "twistedMean": 0.005747235,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.000033031
+        },
+        {
+          "J": 3,
+          "power": 0.000091357
+        },
+        {
+          "J": 5,
+          "power": 0.000211493
+        },
+        {
+          "J": 15,
+          "power": 0.000553197
+        },
+        {
+          "J": 16,
+          "power": 0.000279075
+        },
+        {
+          "J": 181,
+          "power": 0.005689091
+        }
+      ]
+    },
+    {
+      "B": 32768,
+      "m": 5,
+      "Q3": 59049,
+      "Q5": 78125,
+      "twistedMean": 0.005410461,
+      "conditionals": [
+        {
+          "J": 1,
+          "power": 0.000029273
+        },
+        {
+          "J": 3,
+          "power": 0.000214222
+        },
+        {
+          "J": 5,
+          "power": 0.000076241
+        },
+        {
+          "J": 15,
+          "power": 0.000539552
+        },
+        {
+          "J": 16,
+          "power": 0.000448404
+        },
+        {
+          "J": 181,
+          "power": 0.005755557
+        }
+      ]
+    }
+  ],
+  "notes": "Exact integer driver, conductor, schedule, cube, polynomial and CRT assertions. Large budget fixtures are synthetic, not actual selected source. Small-shell schedules can fail the asymptotic horizon or driver-depth budget; counts preserved, not deleted. Conditional powers, Fourier measurements and selected means are floating diagnostics only. The twisted bank uses mixed nuisance harmonics; sameHarmonicPair uses the original h=1 at every extracted port."
+}

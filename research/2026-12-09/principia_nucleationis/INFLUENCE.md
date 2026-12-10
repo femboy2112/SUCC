@@ -1,0 +1,22 @@
+# NU-05–06 — exact shared-vacuum influence and causal work accounting
+
+Use the fixed ambient finite horizon of NU-02 and #783 HO-06's original retarded path action. The only physical analogy is an open subsystem coupled to a prepared background. A finite character influence is not a stress tensor, physical probability amplitude over actual alternative pi histories, or derived 3D gravitational matter action.
+
+## NU-05. Hidden Fourier lifts give an exact nonlocal response
+
+Fix m<=N, K=K_N, L=K_m, M=K/L. Suppose the observer knows a Fourier label k0 mod L; use representative 0<=k0<L. As a REFERENCE experiment, put equal conditional weights on the compatible global Fourier labels k=k0+jL, j=0,...,M-1. Given two histories in the ambient grid, let Delta in Z/K be their total signed accumulated displacement. It may include a sum of signed increments or of explicitly inserted charge observations transported to the common terminal grid. Keep a SINGLE hidden k along the whole history. Finite orthogonality gives
+    I_m(Delta;k0)=(1/M) sum_j e((k0+jL)Delta/K)
+                 =e(k0 Delta/K) 1_(M|Delta).
+This is the exact characteristic functional obtained by eliminating the hidden lift coordinate. It is generally not the product of the per-clock characteristics. In particular for d not divisible by M, I(d)=I(-d)=0 but I(d+(-d))=1. Redrawing the hidden coordinate independently at each step would delete exact causal-return contributions.
+
+The reference family is consistent under refinement: with uniform lifts, conditional expectation of I_m onto k mod K_l (l<=m) equals I_l by the tower identity. All cancellations use the stated common phase basis and signs. For arbitrary endpoint labels X_i of histories, the influence matrix I_m(X_i-X_j;k0) is a Gram matrix, positive semidefinite. Group the X_i by their residue mod M. Each block is rank one, with nonzero eigenvalue the number of labels in the block (the entries factor as e(k0 X_i/K) times the conjugate for X_j). The rank is the number of occupied residue classes. Thus exact zero responses and relative negative/complex phases are compatible with a positive normalized hidden ensemble. They do not imply negative physical energy.
+
+This is an exact nonlocal finite effective *influence functional*. Its logarithm need not be a finite scalar action where it vanishes. The full dynamical path representation retains the actual x_0=0 and the source constraints, as in HO-05/06; this reference elimination does not replace that state by a uniform mixture. It is a possible instrument for studying coupled histories, not a claim that nature actually averages these labels. An arbitrary nonuniform hidden lift law produces its finite Fourier transform instead, and identical geometry does not fix that law.
+
+## NU-06. Distinguish boundary activation from energy creation
+
+For a finite unitary realization on the prepared grid, let H_total be a declared Hermitian generator and A(t) a differentiable observable for the currently activated subsystem. In units hbar=1, Schrödinger evolution gives
+    d <A(t)>/dt = <partial_t A> + i <[H_total,A]>.
+The explicit-time term is the changing observation/coupling; the commutator is transfer under the generator. This elementary identity is not independent conservation of the observer, talisman and reality sectors, and A is not automatically an energy. Discrete clock changes have the corresponding exact difference: <psi_n|A_n|psi_n>-<psi_(n-1)|A_(n-1)|psi_(n-1)> equals <psi_(n-1)|[U_n^* A_n U_n-A_(n-1)]|psi_(n-1)>. The ambient state evolution is norm-preserving; the changing accessible rank is not physical work by itself. A physical energy assignment requires a calibrated Hamiltonian and time/metric scale.
+
+The user proposes a nucleation in a deeper vacuum, with the carrier's front respecting a deeper causal clock. NU-01–05 show an exact arithmetic realization with fixed prepared space and ordered activation; its causal steps and boundary record can carry nonlocal memory. No claim of spatially local propagation from the bare group tower. A field theory that generates this tower would have to reproduce its native source increments and selection, rather than merely choosing a potential or an arbitrary hidden law. The clock-only gravity no-go in GRAVITY.md and the reference concentration in SELECTION.md are concrete tests of that missing mechanism. In particular none of these reference eliminations supplies the selected upper bound in HG-RESIDUAL.

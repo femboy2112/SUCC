@@ -1,0 +1,85 @@
+{
+  "abel": [
+    {
+      "anti_diagonal_bounds": 5,
+      "enclosure_radius_rounded_up_in_units_of_1e-15": 310226572620,
+      "lift": 33,
+      "longer_direct_replay_clock": 76,
+      "odd_prime_coordinates": 66,
+      "phase_identities": 55,
+      "scale": 7,
+      "terminal_clock": 55
+    },
+    {
+      "anti_diagonal_bounds": 5,
+      "enclosure_radius_rounded_up_in_units_of_1e-15": 79227906476,
+      "lift": 81,
+      "longer_direct_replay_clock": 211,
+      "odd_prime_coordinates": 162,
+      "phase_identities": 160,
+      "scale": 17,
+      "terminal_clock": 160
+    },
+    {
+      "anti_diagonal_bounds": 5,
+      "enclosure_radius_rounded_up_in_units_of_1e-15": 7474674654,
+      "lift": 162,
+      "longer_direct_replay_clock": 458,
+      "odd_prime_coordinates": 326,
+      "phase_identities": 365,
+      "scale": 31,
+      "terminal_clock": 365
+    }
+  ],
+  "high_winding_controls": [
+    {
+      "retained_frozen_primes": 6,
+      "scale": 17,
+      "targets_checked": 3
+    },
+    {
+      "retained_frozen_primes": 20,
+      "scale": 64,
+      "targets_checked": 3
+    }
+  ],
+  "same_forcing_controls": [
+    {
+      "complement_bit_length": 74,
+      "extra_binary_radix_digits": 2,
+      "nontrivial_energy_separation_certified": "greater than 1/10",
+      "prime_register_checks_across_both_histories": 1904,
+      "retained_frozen_primes": 6,
+      "retained_odd_prime_coordinates": 28,
+      "scale": 17
+    },
+    {
+      "complement_bit_length": 139,
+      "extra_binary_radix_digits": 2,
+      "nontrivial_energy_separation_certified": "greater than 1/10",
+      "prime_register_checks_across_both_histories": 6400,
+      "retained_frozen_primes": 10,
+      "retained_odd_prime_coordinates": 50,
+      "scale": 32
+    },
+    {
+      "complement_bit_length": 295,
+      "extra_binary_radix_digits": 2,
+      "nontrivial_energy_separation_certified": "greater than 1/10",
+      "prime_register_checks_across_both_histories": 23296,
+      "retained_frozen_primes": 20,
+      "retained_odd_prime_coordinates": 91,
+      "scale": 64
+    },
+    {
+      "complement_bit_length": 443,
+      "extra_binary_radix_digits": 2,
+      "nontrivial_energy_separation_certified": "greater than 1/10",
+      "prime_register_checks_across_both_histories": 48384,
+      "retained_frozen_primes": 29,
+      "retained_odd_prime_coordinates": 126,
+      "scale": 96
+    }
+  ],
+  "threshold_grid_sites_checked": 528
+}
