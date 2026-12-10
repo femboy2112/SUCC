@@ -1,0 +1,51 @@
+{
+  "first_shell": 64,
+  "last_shell": 65535,
+  "distinct_grid_candidates": 12,
+  "ambiguous_interval_endpoints": 0,
+  "exact_selected_pairs": [
+    {
+      "clocks": [
+        451,
+        597
+      ],
+      "shell_starts": [
+        299,
+        312
+      ]
+    },
+    {
+      "clocks": [
+        810,
+        1119
+      ],
+      "shell_starts": [
+        560,
+        810
+      ]
+    },
+    {
+      "clocks": [
+        1669,
+        2739
+      ],
+      "shell_starts": [
+        1370,
+        1669
+      ]
+    },
+    {
+      "clocks": [
+        1675,
+        2527
+      ],
+      "shell_starts": [
+        1264,
+        1675
+      ]
+    }
+  ],
+  "shells_with_hits": 677,
+  "unordered_pair_shell_memberships": 977,
+  "max_unordered_hits_in_one_shell": 2
+}

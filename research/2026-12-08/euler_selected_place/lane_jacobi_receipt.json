@@ -1,0 +1,36 @@
+{
+  "orthogonality_moments": 364,
+  "zero_quotient_moments": 52,
+  "delayed_pole_binary_valuations": 240,
+  "signed_error_brackets": 32,
+  "clock_costs": [
+    {
+      "target": 64,
+      "first_measured_subcell_order": 36,
+      "sufficient_uniform_order": 37,
+      "extra_binary_bits": 139,
+      "target_grid_bits": 177
+    },
+    {
+      "target": 97,
+      "first_measured_subcell_order": 56,
+      "sufficient_uniform_order": 56,
+      "extra_binary_bits": 217,
+      "target_grid_bits": 276
+    },
+    {
+      "target": 160,
+      "first_measured_subcell_order": 92,
+      "sufficient_uniform_order": 93,
+      "extra_binary_bits": 359,
+      "target_grid_bits": 457
+    },
+    {
+      "target": 257,
+      "first_measured_subcell_order": 148,
+      "sufficient_uniform_order": 148,
+      "extra_binary_bits": 585,
+      "target_grid_bits": 734
+    }
+  ]
+}

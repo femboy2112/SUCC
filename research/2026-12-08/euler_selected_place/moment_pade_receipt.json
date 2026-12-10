@@ -1,0 +1,131 @@
+{
+  "exact_atomic_endpoint_controls": 2,
+  "source_approximants": [
+    {
+      "order": 1,
+      "taps": 2,
+      "lo_v2": -1,
+      "hi_v2": -4,
+      "lo_den_bits": 20,
+      "hi_den_bits": 18,
+      "width_floor_binary_bits": 14
+    },
+    {
+      "order": 2,
+      "taps": 4,
+      "lo_v2": 6,
+      "hi_v2": -1,
+      "lo_den_bits": 64,
+      "hi_den_bits": 46,
+      "width_floor_binary_bits": 27
+    },
+    {
+      "order": 3,
+      "taps": 6,
+      "lo_v2": 6,
+      "hi_v2": 2,
+      "lo_den_bits": 115,
+      "hi_den_bits": 103,
+      "width_floor_binary_bits": 39
+    },
+    {
+      "order": 4,
+      "taps": 8,
+      "lo_v2": 15,
+      "hi_v2": 6,
+      "lo_den_bits": 207,
+      "hi_den_bits": 180,
+      "width_floor_binary_bits": 51
+    },
+    {
+      "order": 5,
+      "taps": 10,
+      "lo_v2": 11,
+      "hi_v2": 10,
+      "lo_den_bits": 282,
+      "hi_den_bits": 260,
+      "width_floor_binary_bits": 63
+    },
+    {
+      "order": 6,
+      "taps": 12,
+      "lo_v2": 20,
+      "hi_v2": 13,
+      "lo_den_bits": 377,
+      "hi_den_bits": 340,
+      "width_floor_binary_bits": 75
+    },
+    {
+      "order": 7,
+      "taps": 14,
+      "lo_v2": 20,
+      "hi_v2": 16,
+      "lo_den_bits": 490,
+      "hi_den_bits": 449,
+      "width_floor_binary_bits": 87
+    },
+    {
+      "order": 8,
+      "taps": 16,
+      "lo_v2": 32,
+      "hi_v2": 21,
+      "lo_den_bits": 634,
+      "hi_den_bits": 578,
+      "width_floor_binary_bits": 99
+    },
+    {
+      "order": 9,
+      "taps": 18,
+      "lo_v2": 29,
+      "hi_v2": 26,
+      "lo_den_bits": 768,
+      "hi_den_bits": 725,
+      "width_floor_binary_bits": 111
+    },
+    {
+      "order": 10,
+      "taps": 20,
+      "lo_v2": 36,
+      "hi_v2": 29,
+      "lo_den_bits": 955,
+      "hi_den_bits": 909,
+      "width_floor_binary_bits": 123
+    },
+    {
+      "order": 11,
+      "taps": 22,
+      "lo_v2": 36,
+      "hi_v2": 32,
+      "lo_den_bits": 1181,
+      "hi_den_bits": 1114,
+      "width_floor_binary_bits": 135
+    },
+    {
+      "order": 12,
+      "taps": 24,
+      "lo_v2": 45,
+      "hi_v2": 36,
+      "lo_den_bits": 1401,
+      "hi_den_bits": 1330,
+      "width_floor_binary_bits": 147
+    },
+    {
+      "order": 13,
+      "taps": 26,
+      "lo_v2": 42,
+      "hi_v2": 40,
+      "lo_den_bits": 1606,
+      "hi_den_bits": 1549,
+      "width_floor_binary_bits": 159
+    },
+    {
+      "order": 14,
+      "taps": 28,
+      "lo_v2": 50,
+      "hi_v2": 43,
+      "lo_den_bits": 1822,
+      "hi_den_bits": 1764,
+      "width_floor_binary_bits": 170
+    }
+  ]
+}

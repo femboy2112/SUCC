@@ -1,0 +1,42 @@
+{
+  "rational_negative_control": {
+    "states": 256,
+    "wrong_aperture_energy": "0",
+    "stride_aperture_energy": "155/1048576",
+    "frequency_16_phase_bound": "1/17"
+  },
+  "one_root_class_golden_energy": [
+    {
+      "B": 65,
+      "selected_clocks": 8,
+      "energy_millionths": [
+        64659,
+        64660
+      ]
+    },
+    {
+      "B": 127,
+      "selected_clocks": 16,
+      "energy_millionths": [
+        7447,
+        7448
+      ]
+    },
+    {
+      "B": 193,
+      "selected_clocks": 24,
+      "energy_millionths": [
+        4801,
+        4802
+      ]
+    },
+    {
+      "B": 257,
+      "selected_clocks": 32,
+      "energy_millionths": [
+        4063,
+        4064
+      ]
+    }
+  ]
+}
