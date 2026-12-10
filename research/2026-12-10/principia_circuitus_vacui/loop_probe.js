@@ -47,7 +47,17 @@ function run(){
     pair.push({label,root:report(a.root),reverse_branch_green:report(a.defect),successor_root:report(a.next),hist})
    }
    let e=mul(Q(4,15n*BigInt(B)),mul(add(Q(u,E),tau(N)),Q(W-1n,W)));ok("native_transport_bound",le(e,mul(Q(4,15n*BigInt(B)),add(Q(1),tau(N)))));
-   rows.push({B,N,Q:String(Qp),conductor_bits:D.toString(2).length,paid_completed_detail_error:report(e),pair})
+   // Full terminal rational, without dropping the odd complementary u/E fraction.
+   let DF=q*W,full=Array.from({length:B},(_,j)=>mod(A*(W/(16n**BigInt(j+1))),DF));
+   let fullDetail=detail(full,DF,16n);
+   if(B<=16)ok("full_terminal_pair_oracle",eq(fullDetail.root,direct(full,DF)));
+   ok("full_terminal_detail_nonnegative",fullDetail.defect[0]>=0n);
+   let chartError=mul(Q(4,15n*BigInt(B)),mul(Q(u,E),Q(W-1n,W))),delta=sub(fullDetail.defect,detail(selected,D,16n).defect);
+   ok("full_vs_crt_paid_error",le(Q(abs(delta[0]),delta[1]),chartError));
+   let fullErr=mul(Q(4,15n*BigInt(B)),mul(tau(N),Q(W-1n,W)));
+   let low=sub(fullDetail.defect,fullErr),high=add(fullDetail.defect,fullErr);if(low[0]<0n)low=Q(0);
+   ok("certified_completed_detail_below_lock",le(high,detail(lock,D,16n).defect));
+   rows.push({B,N,Q:String(Qp),conductor_bits:D.toString(2).length,paid_completed_detail_error:report(e),pair,full_terminal:{conductor_bits:DF.toString(2).length,root:report(fullDetail.root),reverse_branch_green:report(fullDetail.defect),paid_completed_error:report(fullErr),completed_interval:[report(low),report(high)]}})
  }
  for(let B of [8,16,32,64,128,256]){
   let D=15n*16n**BigInt(B),xs=Array.from({length:B},(_,j)=>16n**BigInt(B-j-1));let a=detail(xs,D,16n);

@@ -1,3 +1,6 @@
 # Validation
 
 Executed serialized standalone JavaScript function via connector V8: 4778 exact assertions in 23 categories. BigInt/rational only. Independent direct pair and explicit signed measure compare with sorted moment evaluator; source positive rewrite shares original forcing, not independent source witness. Six native shells through 513 and cofinal reverse control; branch histograms and rational prefix-mean continuity checks. Initial ambitious 1025-clock replay timed out before any result; reduced aperture and avoided expensive per-clock rational tail accumulation. No claim of results from failed attempt. No full native suite, Lean, provenance validator, independent referee, fresh statistical holdout, hosted CI completion, physical model or normality proof. AGENTS.md inspected. No manual long CI dispatch.
+
+
+Fetched the first committed script and receipt, reexecuted with exact JSON match, then added full-terminal completion certificates and executed 4798 exact assertions across 27 categories. All original raw shell rows matched after excluding the added full-terminal section. No statistical extrapolation or new CI dispatch. Decimal display of intervals is truncated and NOT directed; exact rational endpoints are the certificate.
