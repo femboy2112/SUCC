@@ -1,0 +1,36 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "gates": [
+    {
+      "command": "python scripts/verify_provenance.py",
+      "exit_code": 0,
+      "status": "SOURCE_PROVENANCE_VERIFIED",
+      "output": "provenance.json"
+    },
+    {
+      "command": "python scripts/observer_foundations_probe.py",
+      "exit_code": 0,
+      "status": "OBSERVATIONAL_SUCC_FORMAL_FOUNDATIONS",
+      "output": "observer_foundations.json"
+    },
+    {
+      "command": "python scripts/ordinal_succ_report_probe.py",
+      "exit_code": 0,
+      "status": "FINITE_ORDINAL_SUCC_SECOND_ORDER_WEIL_PROBE",
+      "output": "ordinal_report.json"
+    },
+    {
+      "command": "PYTHONPATH=. python -m unittest discover -s tests -p 'test_*.py'",
+      "exit_code": 0,
+      "status": "OK",
+      "tests": 15092,
+      "skips": 2,
+      "seconds": 1226.901,
+      "output": "full_unittest.log"
+    }
+  ]
+}

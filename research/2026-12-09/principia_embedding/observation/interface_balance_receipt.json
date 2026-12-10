@@ -1,0 +1,221 @@
+{
+  "all_three_terms_nonzero_examples": [
+    {
+      "acquired_merger_current": [
+        1,
+        1,
+        1
+      ],
+      "history": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "q": 2,
+      "variant": 1
+    },
+    {
+      "acquired_merger_current": [
+        1,
+        1,
+        1
+      ],
+      "history": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "q": 2,
+      "variant": 3
+    },
+    {
+      "acquired_merger_current": [
+        1,
+        1,
+        1
+      ],
+      "history": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "q": 2,
+      "variant": 6
+    },
+    {
+      "acquired_merger_current": [
+        1,
+        1,
+        1
+      ],
+      "history": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "q": 3,
+      "variant": 8
+    },
+    {
+      "acquired_merger_current": [
+        1,
+        1,
+        1
+      ],
+      "history": [
+        1,
+        2,
+        0,
+        4
+      ],
+      "q": 5,
+      "variant": 4
+    }
+  ],
+  "arithmetic": "Exact integers modulo declared primes and Fraction; no float tests",
+  "complete_factorial_receipts": [
+    {
+      "cells_00_10_01_11": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden_initial": 0,
+      "signed_contrast_mod5": 0
+    },
+    {
+      "cells_00_10_01_11": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "hidden_initial": 1,
+      "signed_contrast_mod5": 1
+    },
+    {
+      "cells_00_10_01_11": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "hidden_initial": 2,
+      "signed_contrast_mod5": 2
+    },
+    {
+      "cells_00_10_01_11": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "hidden_initial": 3,
+      "signed_contrast_mod5": 3
+    },
+    {
+      "cells_00_10_01_11": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "hidden_initial": 4,
+      "signed_contrast_mod5": 4
+    }
+  ],
+  "counts": {
+    "adaptive_affine_fibers": 2034,
+    "adaptive_raw_trajectories": 1420,
+    "adaptive_step_balances": 2002,
+    "complete_factorial_tables": 5,
+    "complete_reversible_capacity_maps": 11400,
+    "complete_source_reaction_maps": 20160,
+    "exhaustive_local_balances": 4694,
+    "fixed_observer_source_reaction_swap_controls": 3,
+    "forgotten_transcript_mutations_rejected": 1,
+    "gauge_transport_fibers": 2034,
+    "hidden_initial_mutations_rejected": 4,
+    "minimal_reaction_completions": 4096,
+    "missing_coupling_mutations_rejected": 4,
+    "omitted_reaction_return_mutations_rejected": 7,
+    "one_port_time_vs_record_controls": 6,
+    "original_source_lane_equalities": 4,
+    "reset_and_accounted_swap_controls": 2,
+    "same_forcing_wrong_seed_outputs_rejected": 10201,
+    "source_selected_affine_runs": 10201,
+    "target_memory_counts": 8136,
+    "undersized_reaction_completion_mutations_rejected": 1683
+  },
+  "necessary_source_reaction_receipts": [
+    {
+      "complete_matrix_mod2": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "falsely_omitting_reaction_demands_hidden_rank": 1,
+      "record_reaction_current_ranks": [
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "original_talisman_calibration": {
+    "T_mod_prime": [
+      0,
+      47,
+      61,
+      87,
+      21
+    ],
+    "original_seed": 0,
+    "prime": 101,
+    "rational_T": [
+      "0",
+      "47",
+      "205826/273",
+      "615863723/51051",
+      "1428806141948/7402395"
+    ],
+    "same_forcing_seed_one_mod_prime": [
+      1,
+      63,
+      14,
+      42,
+      8
+    ],
+    "source_and_mutant_observation_rank": 2
+  },
+  "parent_commit": "048920ba0355d5bbef4f283d35471b1eaef06540",
+  "scope": "Finite-model calibration; universal statements use the manuscript proofs. No physical entropy/area or pi-normality conclusion.",
+  "source_sha256": "4109e96ce95dcb326ab7ede92355ad6ff6327cf58f039bb777ac97d2ab498c47",
+  "status": "PASS"
+}

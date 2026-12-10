@@ -1,0 +1,420 @@
+{
+  "status": "PASS",
+  "scope": "Exact symbolic checks supplement manuscript proofs; numerical rows are diagnostics, not certified bounds.",
+  "script_sha256": "ae0496e744f94716226b921d8bd3f7407efd9a96e157a24e0e2ea36dab909e43",
+  "sympy_version": "1.14.0",
+  "mpmath_version": "1.3.0",
+  "exact_check_count": 32,
+  "exact_checks": [
+    {
+      "name": "generic direct Ricci contraction",
+      "result": "exact zero"
+    },
+    {
+      "name": "generic Einstein tensor 00",
+      "result": "exact zero"
+    },
+    {
+      "name": "generic Einstein tensor 01",
+      "result": "exact zero"
+    },
+    {
+      "name": "generic Einstein tensor 11",
+      "result": "exact zero"
+    },
+    {
+      "name": "mixed Christoffel 0",
+      "result": "exact zero"
+    },
+    {
+      "name": "mixed Christoffel 1",
+      "result": "exact zero"
+    },
+    {
+      "name": "unnormalized flat metric control",
+      "result": "exact zero"
+    },
+    {
+      "name": "rapidity density identity",
+      "result": "exact zero"
+    },
+    {
+      "name": "regular primitive density identity",
+      "result": "exact zero"
+    },
+    {
+      "name": "rapidity sign mutation rejected",
+      "result": "exact nonzero",
+      "residual": "-1/(1 - z)**(3/2)"
+    },
+    {
+      "name": "rapidity missing factor mutation rejected",
+      "result": "exact nonzero",
+      "residual": "-1/(4*(1 - z)**(3/2))"
+    },
+    {
+      "name": "primitive gauge differs only by log z",
+      "result": "exact zero"
+    },
+    {
+      "name": "weighted action product-rule identity",
+      "result": "exact zero"
+    },
+    {
+      "name": "Fisher pullback determinant",
+      "result": "exact zero"
+    },
+    {
+      "name": "Fisher null extrusion component",
+      "result": "exact zero"
+    },
+    {
+      "name": "Fisher null extrusion component",
+      "result": "exact zero"
+    },
+    {
+      "name": "Fisher null extrusion component",
+      "result": "exact zero"
+    },
+    {
+      "name": "Fisher rank-two minor",
+      "result": "exact zero"
+    },
+    {
+      "name": "exact missing-pole rational source",
+      "result": "exact zero"
+    },
+    {
+      "name": "density ratio quadratic coefficient",
+      "result": "exact zero"
+    },
+    {
+      "name": "density ratio cubic coefficient",
+      "result": "exact zero"
+    },
+    {
+      "name": "source curvature C gap",
+      "result": "exact zero"
+    },
+    {
+      "name": "grade 0 exact variance-gap coefficient",
+      "result": "exact zero"
+    },
+    {
+      "name": "grade 1 exact variance-gap coefficient",
+      "result": "exact zero"
+    },
+    {
+      "name": "grade 2 exact variance-gap coefficient",
+      "result": "exact zero"
+    },
+    {
+      "name": "rapidity-gap coefficient transport",
+      "result": "exact zero"
+    },
+    {
+      "name": "blind-curve numerator",
+      "result": "exact zero"
+    },
+    {
+      "name": "false zero source gap rejected",
+      "result": "exact nonzero",
+      "residual": "2*sqrt(30)/15"
+    },
+    {
+      "name": "false seam equals blind curve rejected",
+      "result": "exact nonzero",
+      "residual": "18"
+    },
+    {
+      "name": "clock-only Phi=a vacuum mutation",
+      "result": "exact nonzero",
+      "residual": "2/9"
+    },
+    {
+      "name": "Phi=S,V=2 scalar equation mutation",
+      "result": "exact nonzero",
+      "residual": "4"
+    },
+    {
+      "name": "six-cell exact corner cancellation",
+      "result": "exact zero"
+    }
+  ],
+  "exact_source_data": {
+    "variance_gap_exact_samples": [
+      {
+        "j": 0,
+        "a4_variance_gap_limit": "4"
+      },
+      {
+        "j": 1,
+        "a4_variance_gap_limit": "8"
+      },
+      {
+        "j": 2,
+        "a4_variance_gap_limit": "40/3"
+      }
+    ],
+    "log_density_ratio_series": "-31*x**3/270 + x**2/9"
+  },
+  "numerical_diagnostics": {
+    "arithmetic": "mpmath 80 decimal digits; 32 by 32 Gauss-Legendre cells; not interval-certified",
+    "corner_cells": [
+      {
+        "source": 4,
+        "j": 0,
+        "a_interval": [
+          9,
+          17
+        ],
+        "x_interval": [
+          "0.8",
+          "1.2"
+        ],
+        "bulk": "0.00191662304269327961376356",
+        "corner": "0.00191662304269327961376356",
+        "absolute_residual": "9.69297393503833220347833e-51"
+      },
+      {
+        "source": 4,
+        "j": 2,
+        "a_interval": [
+          9,
+          17
+        ],
+        "x_interval": [
+          "0.8",
+          "1.2"
+        ],
+        "bulk": "0.00268307635613107320161111",
+        "corner": "0.00268307635613107320161111",
+        "absolute_residual": "1.86569305110616142890654e-50"
+      },
+      {
+        "source": 3,
+        "j": 1,
+        "a_interval": [
+          9,
+          17
+        ],
+        "x_interval": [
+          "0.8",
+          "1.2"
+        ],
+        "bulk": "0.00225526994980097260616111",
+        "corner": "0.00225526994980097260616111",
+        "absolute_residual": "1.18432208805879073794692e-50"
+      }
+    ],
+    "source_gap_holdouts": [
+      {
+        "j": 0,
+        "position": "below_blind",
+        "y": "2.20710678118654752440084",
+        "predicted_limit": "-0.597518283769560826754238",
+        "observations": [
+          {
+            "a": 256,
+            "a_squared_rapidity_gap": "-0.553049611320953901567513",
+            "residual_to_limit": "0.0444686724486069251867255"
+          },
+          {
+            "a": 1024,
+            "a_squared_rapidity_gap": "-0.586036450382772783835815",
+            "residual_to_limit": "0.0114818333867880429184237"
+          },
+          {
+            "a": 4096,
+            "a_squared_rapidity_gap": "-0.594624395941557899077382",
+            "residual_to_limit": "0.00289388782800292767685635"
+          }
+        ]
+      },
+      {
+        "j": 0,
+        "position": "at_blind",
+        "y": "3.0",
+        "predicted_limit": "0.0",
+        "observations": [
+          {
+            "a": 256,
+            "a_squared_rapidity_gap": "0.0116397836392267492098388",
+            "residual_to_limit": "0.0116397836392267492098388"
+          },
+          {
+            "a": 1024,
+            "a_squared_rapidity_gap": "0.00313418577481253762729017",
+            "residual_to_limit": "0.00313418577481253762729017"
+          },
+          {
+            "a": 4096,
+            "a_squared_rapidity_gap": "0.000797963248026795766534008",
+            "residual_to_limit": "0.000797963248026795766534008"
+          }
+        ]
+      },
+      {
+        "j": 0,
+        "position": "above_blind",
+        "y": "4.0",
+        "predicted_limit": "0.831479419283098085685277",
+        "observations": [
+          {
+            "a": 256,
+            "a_squared_rapidity_gap": "0.789163866901222425653647",
+            "residual_to_limit": "-0.0423155523818756600316308"
+          },
+          {
+            "a": 1024,
+            "a_squared_rapidity_gap": "0.820954428431344608925038",
+            "residual_to_limit": "-0.0105249908517534767602399"
+          },
+          {
+            "a": 4096,
+            "a_squared_rapidity_gap": "0.828851785908518440922376",
+            "residual_to_limit": "-0.00262763337457964476290124"
+          }
+        ]
+      },
+      {
+        "j": 1,
+        "position": "below_blind",
+        "y": "3.67423461417476714729593",
+        "predicted_limit": "-0.782623792124926393743211",
+        "observations": [
+          {
+            "a": 256,
+            "a_squared_rapidity_gap": "-0.6700357388741953185134",
+            "residual_to_limit": "0.11258805325073107522981"
+          },
+          {
+            "a": 1024,
+            "a_squared_rapidity_gap": "-0.752125122714654301197696",
+            "residual_to_limit": "0.0304986694102720925455152"
+          },
+          {
+            "a": 4096,
+            "a_squared_rapidity_gap": "-0.774839660550547149223637",
+            "residual_to_limit": "0.00778413157437924451957403"
+          }
+        ]
+      },
+      {
+        "j": 1,
+        "position": "at_blind",
+        "y": "4.89897948556635619639457",
+        "predicted_limit": "-2.16410340279980858921965e-81",
+        "observations": [
+          {
+            "a": 256,
+            "a_squared_rapidity_gap": "0.0352829404747788414489027",
+            "residual_to_limit": "0.0352829404747788414489027"
+          },
+          {
+            "a": 1024,
+            "a_squared_rapidity_gap": "0.010158207774001278644424",
+            "residual_to_limit": "0.010158207774001278644424"
+          },
+          {
+            "a": 4096,
+            "a_squared_rapidity_gap": "0.00263024735467720845004654",
+            "residual_to_limit": "0.00263024735467720845004654"
+          }
+        ]
+      },
+      {
+        "j": 1,
+        "position": "above_blind",
+        "y": "5.89897948556635619639457",
+        "predicted_limit": "0.659424683242027870911708",
+        "observations": [
+          {
+            "a": 256,
+            "a_squared_rapidity_gap": "0.627930160781173434244631",
+            "residual_to_limit": "-0.0314945224608544366670767"
+          },
+          {
+            "a": 1024,
+            "a_squared_rapidity_gap": "0.652274984572162159772115",
+            "residual_to_limit": "-0.00714969866986571113959272"
+          },
+          {
+            "a": 4096,
+            "a_squared_rapidity_gap": "0.65768740924879328126286",
+            "residual_to_limit": "-0.00173727399323458964884762"
+          }
+        ]
+      },
+      {
+        "j": 3,
+        "position": "below_blind",
+        "y": "6.47870866461907484281424",
+        "predicted_limit": "-1.15275496883472895242028",
+        "observations": [
+          {
+            "a": 256,
+            "a_squared_rapidity_gap": "-0.840104749309711085234452",
+            "residual_to_limit": "0.312650219525017867185832"
+          },
+          {
+            "a": 1024,
+            "a_squared_rapidity_gap": "-1.06102116701915673539887",
+            "residual_to_limit": "0.0917338018155722170214139"
+          },
+          {
+            "a": 4096,
+            "a_squared_rapidity_gap": "-1.1288166028016818412869",
+            "residual_to_limit": "0.0239383660330471111333802"
+          }
+        ]
+      },
+      {
+        "j": 3,
+        "position": "at_blind",
+        "y": "8.48528137423857029281013",
+        "predicted_limit": "4.41065624850791049797373e-81",
+        "observations": [
+          {
+            "a": 256,
+            "a_squared_rapidity_gap": "0.106842298131802559893878",
+            "residual_to_limit": "0.106842298131802559893878"
+          },
+          {
+            "a": 1024,
+            "a_squared_rapidity_gap": "0.0340695219483895448557016",
+            "residual_to_limit": "0.0340695219483895448557016"
+          },
+          {
+            "a": 4096,
+            "a_squared_rapidity_gap": "0.00905889809925790948115571",
+            "residual_to_limit": "0.00905889809925790948115571"
+          }
+        ]
+      },
+      {
+        "j": 3,
+        "position": "above_blind",
+        "y": "9.48528137423857029281013",
+        "predicted_limit": "0.566045981463504678639244",
+        "observations": [
+          {
+            "a": 256,
+            "a_squared_rapidity_gap": "0.577057506406003359293331",
+            "residual_to_limit": "0.0110115249424986806540873"
+          },
+          {
+            "a": 1024,
+            "a_squared_rapidity_gap": "0.574192017394173900600046",
+            "residual_to_limit": "0.00814603593066922196080228"
+          },
+          {
+            "a": 4096,
+            "a_squared_rapidity_gap": "0.568485145534009748519776",
+            "residual_to_limit": "0.00243916407050506988053226"
+          }
+        ]
+      }
+    ]
+  }
+}

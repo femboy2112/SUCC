@@ -1,0 +1,89 @@
+{
+  "check_count": 27,
+  "checks": {
+    "connection_surface_gravity": true,
+    "cross_term_mutation_has_opposite_orientation": true,
+    "cross_term_mutation_rejected_by_oriented_formula": true,
+    "determinant": true,
+    "direct_scalar_curvature": true,
+    "finite_horizon_curvature": true,
+    "flat_control_curvature": true,
+    "flat_control_horizon": true,
+    "flat_control_surface_gravity": true,
+    "horizon_dual_normal": true,
+    "horizon_gap_squared": true,
+    "horizon_geodesic": true,
+    "horizon_nondegenerate": true,
+    "horizon_norm": true,
+    "horizon_normal_null": true,
+    "killing_equation": true,
+    "native_norm_zero_curve_not_null_coefficient": true,
+    "native_null_curve_first_order": true,
+    "seam_equals_horizon_mutation_rejected": true,
+    "shifted_gamma_exact_null_curve": true,
+    "shifted_gamma_first_displacement": true,
+    "shifted_gamma_norm_null_gap": true,
+    "static_curvature_crosscheck": true,
+    "static_diagonalization": true,
+    "static_surface_gravity": true,
+    "two_dimensional_einstein_tensor": true,
+    "unique_first_order_null_coefficient": true
+  },
+  "domain": "r>1; native r=m+2 with m>=0; y>sqrt(r(r-1))",
+  "native_first_order_null_coefficient": "D*(1/2 - r)",
+  "positive_controls": [
+    {
+      "det_at_horizon": "-1/9",
+      "horizon_y": "3/2",
+      "r": 2,
+      "scalar_at_horizon": "96",
+      "surface_gravity": "3"
+    },
+    {
+      "det_at_horizon": "-1/25",
+      "horizon_y": "5/2",
+      "r": 3,
+      "scalar_at_horizon": "480",
+      "surface_gravity": "5"
+    },
+    {
+      "det_at_horizon": "-1/49",
+      "horizon_y": "7/2",
+      "r": 4,
+      "scalar_at_horizon": "1344",
+      "surface_gravity": "7"
+    },
+    {
+      "det_at_horizon": "-1/81",
+      "horizon_y": "9/2",
+      "r": 5,
+      "scalar_at_horizon": "2880",
+      "surface_gravity": "9"
+    },
+    {
+      "det_at_horizon": "-1/121",
+      "horizon_y": "11/2",
+      "r": 6,
+      "scalar_at_horizon": "5280",
+      "surface_gravity": "11"
+    },
+    {
+      "det_at_horizon": "-1/169",
+      "horizon_y": "13/2",
+      "r": 7,
+      "scalar_at_horizon": "8736",
+      "surface_gravity": "13"
+    },
+    {
+      "det_at_horizon": "-1/225",
+      "horizon_y": "15/2",
+      "r": 8,
+      "scalar_at_horizon": "13440",
+      "surface_gravity": "15"
+    }
+  ],
+  "python": "3.12.16",
+  "scope": "No numerical native-horizon solve, global event-horizon classification, physical field equations, thermodynamic entropy, or pi-normality proof. Terminal-ODE existence is an analytic argument in HORIZON.md.",
+  "status": "VERIFIED_FINITE / exact symbolic identities",
+  "sympy": "1.14.0"
+}
