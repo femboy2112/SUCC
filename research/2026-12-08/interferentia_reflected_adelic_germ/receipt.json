@@ -1,0 +1,175 @@
+{
+  "folds": 11168,
+  "compat": 1584,
+  "integral": 11168,
+  "transverse": 1562,
+  "transverseRows": [
+    {
+      "k": 0,
+      "L": 2,
+      "valuation": -1
+    },
+    {
+      "k": 1,
+      "L": 10,
+      "valuation": -2
+    },
+    {
+      "k": 2,
+      "L": 50,
+      "valuation": -3
+    },
+    {
+      "k": 3,
+      "L": 250,
+      "valuation": -4
+    },
+    {
+      "k": 4,
+      "L": 1250,
+      "valuation": -5
+    }
+  ],
+  "unitRecip": 56,
+  "dft": 16,
+  "reflect": 8,
+  "seam": 11,
+  "special": [
+    {
+      "m": 0,
+      "X": "0",
+      "R": "15/8",
+      "zeta": null
+    },
+    {
+      "m": 1,
+      "X": "-1",
+      "R": "-31/16",
+      "zeta": "-1/2"
+    },
+    {
+      "m": 2,
+      "X": "-7",
+      "R": "-41/8",
+      "zeta": "-1/12"
+    },
+    {
+      "m": 3,
+      "X": "-55",
+      "R": "685/32",
+      "zeta": "0/1"
+    },
+    {
+      "m": 4,
+      "X": "-595",
+      "R": "745/8",
+      "zeta": "1/120"
+    },
+    {
+      "m": 5,
+      "X": "-8551",
+      "R": "-11281/16",
+      "zeta": "0/1"
+    },
+    {
+      "m": 6,
+      "X": "-149467",
+      "R": "-35621/8",
+      "zeta": "-1/252"
+    },
+    {
+      "m": 7,
+      "X": "-3030175",
+      "R": "3080765/64",
+      "zeta": "0/1"
+    },
+    {
+      "m": 8,
+      "X": "-69922195",
+      "R": "3220645/8",
+      "zeta": "1/240"
+    },
+    {
+      "m": 9,
+      "X": "-1814472631",
+      "R": "-89950711/16",
+      "zeta": "0/1"
+    },
+    {
+      "m": 10,
+      "X": "-52345255627",
+      "R": "-469433801/8",
+      "zeta": "-1/132"
+    },
+    {
+      "m": 11,
+      "X": "-1661498913295",
+      "R": "32085383455/32",
+      "zeta": "0/1"
+    }
+  ],
+  "endpoint": 49,
+  "fresh": 48734,
+  "rotations": 48734,
+  "pairs": 88660,
+  "bankChecks": 4,
+  "oneChecks": 4,
+  "rows": [
+    {
+      "B": 31,
+      "availablePrimes": 23,
+      "singlePrime": 197,
+      "order": 49,
+      "bank": [
+        131
+      ],
+      "bankModulus": "131",
+      "pairMatches": 31,
+      "unmodulated": 0.436693097,
+      "onePrimeMean": 0.483870967,
+      "bankMean": "15/31"
+    },
+    {
+      "B": 67,
+      "availablePrimes": 43,
+      "singlePrime": 509,
+      "order": 127,
+      "bank": [
+        269
+      ],
+      "bankModulus": "269",
+      "pairMatches": 67,
+      "unmodulated": 0.151507206,
+      "onePrimeMean": 0.223880597,
+      "bankMean": "15/67"
+    },
+    {
+      "B": 127,
+      "availablePrimes": 74,
+      "singlePrime": 941,
+      "order": 235,
+      "bank": [
+        509
+      ],
+      "bankModulus": "509",
+      "pairMatches": 127,
+      "unmodulated": 0.138087546,
+      "onePrimeMean": 0.118110236,
+      "bankMean": "15/127"
+    },
+    {
+      "B": 259,
+      "availablePrimes": 138,
+      "singlePrime": 2069,
+      "order": 517,
+      "bank": [
+        1039
+      ],
+      "bankModulus": "1039",
+      "pairMatches": 259,
+      "unmodulated": 0.068598932,
+      "onePrimeMean": 0.057915057,
+      "bankMean": "15/259"
+    }
+  ]
+}

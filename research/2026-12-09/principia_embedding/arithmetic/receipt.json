@@ -1,0 +1,1180 @@
+{
+  "controls": {
+    "coherent_lock_overlap": "1",
+    "counter_observer_projected_energy": "1",
+    "counter_state_budget": 16,
+    "external_internal_states": 1,
+    "external_refresh_segments": 16,
+    "no_conditional_information_implication": true,
+    "omitted_transient_conflicts": 15,
+    "sharp_unit_phase_example": {
+      "A_points": [
+        [
+          "3/5",
+          "4/5"
+        ],
+        [
+          "3/5",
+          "-4/5"
+        ]
+      ],
+      "F_points": [
+        [
+          "12/13",
+          "-5/13"
+        ],
+        [
+          "12/13",
+          "5/13"
+        ]
+      ],
+      "a": "9/25",
+      "overlap": "56/65",
+      "r": "25/169",
+      "residual_overlap": "4/13",
+      "visible_overlap": "36/65"
+    },
+    "trivial_observer_projected_energy": "0"
+  },
+  "counts": {
+    "exact_projection_current_cases": 3,
+    "observer_classifications": 24,
+    "source_charts": 4
+  },
+  "exact_projection_current_cases": [
+    {
+      "B": 32,
+      "checks": {
+        "cross_terms_exactly_zero": 2,
+        "exact_current_linearity": true,
+        "exact_encoded_WC_identity": true,
+        "exact_projection_domination_identity": true,
+        "exact_residual_variance_identity": true,
+        "exact_signed_pairing_decomposition": true,
+        "finite_H": 2,
+        "optimized_asymptotic_schedule_tested": false
+      },
+      "precision": [
+        1,
+        1
+      ],
+      "states": 3
+    },
+    {
+      "B": 32,
+      "checks": {
+        "cross_terms_exactly_zero": 2,
+        "exact_current_linearity": true,
+        "exact_encoded_WC_identity": true,
+        "exact_projection_domination_identity": true,
+        "exact_residual_variance_identity": true,
+        "exact_signed_pairing_decomposition": true,
+        "finite_H": 2,
+        "optimized_asymptotic_schedule_tested": false
+      },
+      "precision": [
+        2,
+        1
+      ],
+      "states": 4
+    },
+    {
+      "B": 32,
+      "checks": {
+        "cross_terms_exactly_zero": 2,
+        "exact_current_linearity": true,
+        "exact_encoded_WC_identity": true,
+        "exact_projection_domination_identity": true,
+        "exact_residual_variance_identity": true,
+        "exact_signed_pairing_decomposition": true,
+        "finite_H": 2,
+        "optimized_asymptotic_schedule_tested": false
+      },
+      "precision": [
+        2,
+        2
+      ],
+      "states": 3
+    }
+  ],
+  "limitations": [
+    "fixed finite charts, no normality inference",
+    "complex energy displays are floating diagnostics",
+    "asymptotic RV06 constants and onset are not numerically certified",
+    "only the declared terminal-depth observer interface is tested"
+  ],
+  "observer_cases": [
+    {
+      "B": 32,
+      "D": 3,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 2,
+          "period": 1,
+          "rule": 2,
+          "start": 1,
+          "stop": 33,
+          "transient": 2
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.038635355882471335,
+        "complement_residual_float": 0.9613646441175286,
+        "encoded_overlap_abs_float": 0.04023914759491963,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.047604254306568033,
+        "residual_overlap_abs_float": 0.1540530434249327,
+        "selected_overlap_abs_float": 0.1626869538264345
+      },
+      "dominating_cells": 3,
+      "input_period": 1,
+      "observed_cells": 2,
+      "precisions": [
+        1,
+        1
+      ],
+      "segments": 1,
+      "states": 3
+    },
+    {
+      "B": 32,
+      "D": 3,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 2,
+          "period": 1,
+          "rule": 2,
+          "start": 1,
+          "stop": 11,
+          "transient": 2
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 1,
+          "rule": 0,
+          "start": 11,
+          "stop": 22,
+          "transient": 0
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 1,
+          "rule": 1,
+          "start": 22,
+          "stop": 33,
+          "transient": 0
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.1642383568567461,
+        "complement_residual_float": 0.835761643143254,
+        "encoded_overlap_abs_float": 0.045833027342302865,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.11178536079282167,
+        "residual_overlap_abs_float": 0.1177231648540296,
+        "selected_overlap_abs_float": 0.1626869538264345
+      },
+      "dominating_cells": 5,
+      "input_period": 1,
+      "observed_cells": 4,
+      "precisions": [
+        1,
+        1
+      ],
+      "segments": 3,
+      "states": 3
+    },
+    {
+      "B": 32,
+      "D": 12,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 1,
+          "period": 3,
+          "rule": 1,
+          "start": 1,
+          "stop": 33,
+          "transient": 3
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.04268370424143432,
+        "complement_residual_float": 0.9573162957585657,
+        "encoded_overlap_abs_float": 0.00400262692604054,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.014394096811544181,
+        "residual_overlap_abs_float": 0.15872411872440317,
+        "selected_overlap_abs_float": 0.1626869538264345
+      },
+      "dominating_cells": 6,
+      "input_period": 3,
+      "observed_cells": 2,
+      "precisions": [
+        2,
+        1
+      ],
+      "segments": 1,
+      "states": 4
+    },
+    {
+      "B": 32,
+      "D": 12,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 1,
+          "period": 3,
+          "rule": 1,
+          "start": 1,
+          "stop": 11,
+          "transient": 3
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 3,
+          "rule": 2,
+          "start": 11,
+          "stop": 22,
+          "transient": 0
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 3,
+          "rule": 0,
+          "start": 22,
+          "stop": 33,
+          "transient": 0
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.2234385645213743,
+        "complement_residual_float": 0.7765614354786257,
+        "encoded_overlap_abs_float": 0.07175210135667193,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.1257290556970457,
+        "residual_overlap_abs_float": 0.10914116244356714,
+        "selected_overlap_abs_float": 0.1626869538264345
+      },
+      "dominating_cells": 12,
+      "input_period": 3,
+      "observed_cells": 5,
+      "precisions": [
+        2,
+        1
+      ],
+      "segments": 3,
+      "states": 4
+    },
+    {
+      "B": 32,
+      "D": 45,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 15,
+          "rule": 0,
+          "start": 1,
+          "stop": 33,
+          "transient": 0
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.03131194774813109,
+        "complement_residual_float": 0.9686880522518689,
+        "encoded_overlap_abs_float": 0.03523822236383837,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.043164122723843595,
+        "residual_overlap_abs_float": 0.13183883502296978,
+        "selected_overlap_abs_float": 0.1626869538264345
+      },
+      "dominating_cells": 15,
+      "input_period": 15,
+      "observed_cells": 2,
+      "precisions": [
+        2,
+        2
+      ],
+      "segments": 1,
+      "states": 3
+    },
+    {
+      "B": 32,
+      "D": 45,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 15,
+          "rule": 0,
+          "start": 1,
+          "stop": 11,
+          "transient": 0
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 1,
+          "period": 15,
+          "rule": 1,
+          "start": 11,
+          "stop": 22,
+          "transient": 15
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 1,
+          "period": 15,
+          "rule": 2,
+          "start": 22,
+          "stop": 33,
+          "transient": 15
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.20475351458509228,
+        "complement_residual_float": 0.7952464854149077,
+        "encoded_overlap_abs_float": 0.03990497882772772,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.1591641141970087,
+        "residual_overlap_abs_float": 0.17407964147122224,
+        "selected_overlap_abs_float": 0.1626869538264345
+      },
+      "dominating_cells": 32,
+      "input_period": 15,
+      "observed_cells": 6,
+      "precisions": [
+        2,
+        2
+      ],
+      "segments": 3,
+      "states": 3
+    },
+    {
+      "B": 64,
+      "D": 3,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 2,
+          "period": 1,
+          "rule": 2,
+          "start": 1,
+          "stop": 65,
+          "transient": 2
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.029343530469215617,
+        "complement_residual_float": 0.9706564695307844,
+        "encoded_overlap_abs_float": 0.024612656408038655,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.031125196380285228,
+        "residual_overlap_abs_float": 0.08349246487535238,
+        "selected_overlap_abs_float": 0.0647398014754538
+      },
+      "dominating_cells": 3,
+      "input_period": 1,
+      "observed_cells": 2,
+      "precisions": [
+        1,
+        1
+      ],
+      "segments": 1,
+      "states": 3
+    },
+    {
+      "B": 64,
+      "D": 3,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 2,
+          "period": 1,
+          "rule": 2,
+          "start": 1,
+          "stop": 22,
+          "transient": 2
+        },
+        {
+          "cycle_length": 3,
+          "cycle_preperiod": 0,
+          "period": 3,
+          "rule": 0,
+          "start": 22,
+          "stop": 43,
+          "transient": 0
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 1,
+          "period": 1,
+          "rule": 1,
+          "start": 43,
+          "stop": 65,
+          "transient": 1
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.08266690643200465,
+        "complement_residual_float": 0.9173330935679953,
+        "encoded_overlap_abs_float": 0.008202546632594183,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.10867712337721688,
+        "residual_overlap_abs_float": 0.07249230308502633,
+        "selected_overlap_abs_float": 0.0647398014754538
+      },
+      "dominating_cells": 8,
+      "input_period": 1,
+      "observed_cells": 6,
+      "precisions": [
+        1,
+        1
+      ],
+      "segments": 3,
+      "states": 3
+    },
+    {
+      "B": 64,
+      "D": 12,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 1,
+          "period": 3,
+          "rule": 1,
+          "start": 1,
+          "stop": 65,
+          "transient": 3
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.017024755230426326,
+        "complement_residual_float": 0.9829752447695737,
+        "encoded_overlap_abs_float": 0.016320327715365568,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.017174144604841367,
+        "residual_overlap_abs_float": 0.08089281560772288,
+        "selected_overlap_abs_float": 0.0647398014754538
+      },
+      "dominating_cells": 6,
+      "input_period": 3,
+      "observed_cells": 2,
+      "precisions": [
+        2,
+        1
+      ],
+      "segments": 1,
+      "states": 4
+    },
+    {
+      "B": 64,
+      "D": 12,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 1,
+          "period": 3,
+          "rule": 1,
+          "start": 1,
+          "stop": 22,
+          "transient": 3
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 3,
+          "rule": 2,
+          "start": 22,
+          "stop": 43,
+          "transient": 0
+        },
+        {
+          "cycle_length": 2,
+          "cycle_preperiod": 0,
+          "period": 6,
+          "rule": 0,
+          "start": 43,
+          "stop": 65,
+          "transient": 0
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.09112530032873664,
+        "complement_residual_float": 0.9088746996712633,
+        "encoded_overlap_abs_float": 0.05576636085970126,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.08736689685538522,
+        "residual_overlap_abs_float": 0.1021162837033196,
+        "selected_overlap_abs_float": 0.0647398014754538
+      },
+      "dominating_cells": 15,
+      "input_period": 3,
+      "observed_cells": 5,
+      "precisions": [
+        2,
+        1
+      ],
+      "segments": 3,
+      "states": 4
+    },
+    {
+      "B": 64,
+      "D": 45,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 15,
+          "rule": 0,
+          "start": 1,
+          "stop": 65,
+          "transient": 0
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.010257221562802166,
+        "complement_residual_float": 0.9897427784371978,
+        "encoded_overlap_abs_float": 0.010225389248510412,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.03693724092529607,
+        "residual_overlap_abs_float": 0.07496507049713214,
+        "selected_overlap_abs_float": 0.0647398014754538
+      },
+      "dominating_cells": 15,
+      "input_period": 15,
+      "observed_cells": 2,
+      "precisions": [
+        2,
+        2
+      ],
+      "segments": 1,
+      "states": 3
+    },
+    {
+      "B": 64,
+      "D": 45,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 15,
+          "rule": 0,
+          "start": 1,
+          "stop": 22,
+          "transient": 0
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 15,
+          "rule": 1,
+          "start": 22,
+          "stop": 43,
+          "transient": 0
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 1,
+          "period": 15,
+          "rule": 2,
+          "start": 43,
+          "stop": 65,
+          "transient": 15
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.06346349977842682,
+        "complement_residual_float": 0.9365365002215732,
+        "encoded_overlap_abs_float": 0.017128322643921855,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.1257579620126144,
+        "residual_overlap_abs_float": 0.05949515969243612,
+        "selected_overlap_abs_float": 0.0647398014754538
+      },
+      "dominating_cells": 52,
+      "input_period": 15,
+      "observed_cells": 6,
+      "precisions": [
+        2,
+        2
+      ],
+      "segments": 3,
+      "states": 3
+    },
+    {
+      "B": 127,
+      "D": 3,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 2,
+          "period": 1,
+          "rule": 2,
+          "start": 1,
+          "stop": 128,
+          "transient": 2
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.01323400926328834,
+        "complement_residual_float": 0.9867659907367117,
+        "encoded_overlap_abs_float": 0.016017238062850048,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.020938578618775183,
+        "residual_overlap_abs_float": 0.0436428054648143,
+        "selected_overlap_abs_float": 0.05322686950541368
+      },
+      "dominating_cells": 3,
+      "input_period": 1,
+      "observed_cells": 2,
+      "precisions": [
+        1,
+        1
+      ],
+      "segments": 1,
+      "states": 3
+    },
+    {
+      "B": 127,
+      "D": 3,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 2,
+          "period": 1,
+          "rule": 2,
+          "start": 1,
+          "stop": 43,
+          "transient": 2
+        },
+        {
+          "cycle_length": 3,
+          "cycle_preperiod": 0,
+          "period": 3,
+          "rule": 0,
+          "start": 43,
+          "stop": 85,
+          "transient": 0
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 1,
+          "period": 1,
+          "rule": 1,
+          "start": 85,
+          "stop": 128,
+          "transient": 1
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.044433251539073564,
+        "complement_residual_float": 0.9555667484609265,
+        "encoded_overlap_abs_float": 0.012781470746236418,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.04744488092813579,
+        "residual_overlap_abs_float": 0.04048950849853841,
+        "selected_overlap_abs_float": 0.05322686950541368
+      },
+      "dominating_cells": 8,
+      "input_period": 1,
+      "observed_cells": 6,
+      "precisions": [
+        1,
+        1
+      ],
+      "segments": 3,
+      "states": 3
+    },
+    {
+      "B": 127,
+      "D": 12,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 3,
+          "rule": 1,
+          "start": 1,
+          "stop": 128,
+          "transient": 0
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.004476047983341565,
+        "complement_residual_float": 0.9955239520166584,
+        "encoded_overlap_abs_float": 0.0080337399462714,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.024037170540722554,
+        "residual_overlap_abs_float": 0.050541840002903966,
+        "selected_overlap_abs_float": 0.05322686950541368
+      },
+      "dominating_cells": 3,
+      "input_period": 3,
+      "observed_cells": 2,
+      "precisions": [
+        2,
+        1
+      ],
+      "segments": 1,
+      "states": 4
+    },
+    {
+      "B": 127,
+      "D": 12,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 3,
+          "rule": 1,
+          "start": 1,
+          "stop": 43,
+          "transient": 0
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 3,
+          "rule": 2,
+          "start": 43,
+          "stop": 85,
+          "transient": 0
+        },
+        {
+          "cycle_length": 2,
+          "cycle_preperiod": 0,
+          "period": 6,
+          "rule": 0,
+          "start": 85,
+          "stop": 128,
+          "transient": 0
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.03193704471311405,
+        "complement_residual_float": 0.9680629552868859,
+        "encoded_overlap_abs_float": 0.009798255110857032,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.047207502875474164,
+        "residual_overlap_abs_float": 0.04739152457759384,
+        "selected_overlap_abs_float": 0.05322686950541368
+      },
+      "dominating_cells": 12,
+      "input_period": 3,
+      "observed_cells": 5,
+      "precisions": [
+        2,
+        1
+      ],
+      "segments": 3,
+      "states": 4
+    },
+    {
+      "B": 127,
+      "D": 45,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 15,
+          "rule": 0,
+          "start": 1,
+          "stop": 128,
+          "transient": 0
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.027446627216115627,
+        "complement_residual_float": 0.9725533727838844,
+        "encoded_overlap_abs_float": 0.019516406001915575,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.029839301615215513,
+        "residual_overlap_abs_float": 0.03844043855261716,
+        "selected_overlap_abs_float": 0.05322686950541368
+      },
+      "dominating_cells": 15,
+      "input_period": 15,
+      "observed_cells": 2,
+      "precisions": [
+        2,
+        2
+      ],
+      "segments": 1,
+      "states": 3
+    },
+    {
+      "B": 127,
+      "D": 45,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 15,
+          "rule": 0,
+          "start": 1,
+          "stop": 43,
+          "transient": 0
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 1,
+          "period": 15,
+          "rule": 1,
+          "start": 43,
+          "stop": 85,
+          "transient": 15
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 1,
+          "period": 15,
+          "rule": 2,
+          "start": 85,
+          "stop": 128,
+          "transient": 15
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.03680784495293101,
+        "complement_residual_float": 0.963192155047069,
+        "encoded_overlap_abs_float": 0.018928414923187406,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.07161562109466423,
+        "residual_overlap_abs_float": 0.03470069784288454,
+        "selected_overlap_abs_float": 0.05322686950541368
+      },
+      "dominating_cells": 75,
+      "input_period": 15,
+      "observed_cells": 6,
+      "precisions": [
+        2,
+        2
+      ],
+      "segments": 3,
+      "states": 3
+    },
+    {
+      "B": 257,
+      "D": 3,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 2,
+          "period": 1,
+          "rule": 2,
+          "start": 1,
+          "stop": 258,
+          "transient": 2
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.012265822100186747,
+        "complement_residual_float": 0.9877341778998132,
+        "encoded_overlap_abs_float": 0.0025262281701376025,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.006010027808879121,
+        "residual_overlap_abs_float": 0.03328295080314829,
+        "selected_overlap_abs_float": 0.03075990753180753
+      },
+      "dominating_cells": 3,
+      "input_period": 1,
+      "observed_cells": 2,
+      "precisions": [
+        1,
+        1
+      ],
+      "segments": 1,
+      "states": 3
+    },
+    {
+      "B": 257,
+      "D": 3,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 2,
+          "period": 1,
+          "rule": 2,
+          "start": 1,
+          "stop": 86,
+          "transient": 2
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 1,
+          "rule": 0,
+          "start": 86,
+          "stop": 172,
+          "transient": 0
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 1,
+          "rule": 1,
+          "start": 172,
+          "stop": 258,
+          "transient": 0
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.013244575869582786,
+        "complement_residual_float": 0.9867554241304172,
+        "encoded_overlap_abs_float": 0.003029881397244902,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.015951805842540617,
+        "residual_overlap_abs_float": 0.032625552010273395,
+        "selected_overlap_abs_float": 0.03075990753180753
+      },
+      "dominating_cells": 5,
+      "input_period": 1,
+      "observed_cells": 4,
+      "precisions": [
+        1,
+        1
+      ],
+      "segments": 3,
+      "states": 3
+    },
+    {
+      "B": 257,
+      "D": 12,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 2,
+          "cycle_preperiod": 1,
+          "period": 6,
+          "rule": 1,
+          "start": 1,
+          "stop": 258,
+          "transient": 3
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.012326598238997708,
+        "complement_residual_float": 0.9876734017610023,
+        "encoded_overlap_abs_float": 0.00869593825268042,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.007095119997677379,
+        "residual_overlap_abs_float": 0.0328973425117849,
+        "selected_overlap_abs_float": 0.03075990753180753
+      },
+      "dominating_cells": 9,
+      "input_period": 3,
+      "observed_cells": 2,
+      "precisions": [
+        2,
+        1
+      ],
+      "segments": 1,
+      "states": 4
+    },
+    {
+      "B": 257,
+      "D": 12,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 2,
+          "cycle_preperiod": 1,
+          "period": 6,
+          "rule": 1,
+          "start": 1,
+          "stop": 86,
+          "transient": 3
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 3,
+          "rule": 2,
+          "start": 86,
+          "stop": 172,
+          "transient": 0
+        },
+        {
+          "cycle_length": 4,
+          "cycle_preperiod": 0,
+          "period": 12,
+          "rule": 0,
+          "start": 172,
+          "stop": 258,
+          "transient": 0
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.012229984553636225,
+        "complement_residual_float": 0.9877700154463638,
+        "encoded_overlap_abs_float": 0.007863869752215265,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.01869282594212797,
+        "residual_overlap_abs_float": 0.03306147564368347,
+        "selected_overlap_abs_float": 0.03075990753180753
+      },
+      "dominating_cells": 24,
+      "input_period": 3,
+      "observed_cells": 5,
+      "precisions": [
+        2,
+        1
+      ],
+      "segments": 3,
+      "states": 4
+    },
+    {
+      "B": 257,
+      "D": 45,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 15,
+          "rule": 0,
+          "start": 1,
+          "stop": 258,
+          "transient": 0
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.008517399560236814,
+        "complement_residual_float": 0.9914826004397632,
+        "encoded_overlap_abs_float": 0.004514507419137213,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.003880890953573207,
+        "residual_overlap_abs_float": 0.03309281922265024,
+        "selected_overlap_abs_float": 0.03075990753180753
+      },
+      "dominating_cells": 15,
+      "input_period": 15,
+      "observed_cells": 2,
+      "precisions": [
+        2,
+        2
+      ],
+      "segments": 1,
+      "states": 3
+    },
+    {
+      "B": 257,
+      "D": 45,
+      "classification_exact": true,
+      "cycles": [
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 0,
+          "period": 15,
+          "rule": 0,
+          "start": 1,
+          "stop": 86,
+          "transient": 0
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 1,
+          "period": 15,
+          "rule": 1,
+          "start": 86,
+          "stop": 172,
+          "transient": 15
+        },
+        {
+          "cycle_length": 1,
+          "cycle_preperiod": 1,
+          "period": 15,
+          "rule": 2,
+          "start": 172,
+          "stop": 258,
+          "transient": 15
+        }
+      ],
+      "diagnostic": {
+        "complement_projection_float": 0.021036810587774964,
+        "complement_residual_float": 0.978963189412225,
+        "encoded_overlap_abs_float": 0.00863214040951715,
+        "note": "floating diagnostics only; not asymptotic or interval certificates",
+        "primary_projection_float": 0.02738821212691083,
+        "residual_overlap_abs_float": 0.029567162161459982,
+        "selected_overlap_abs_float": 0.03075990753180753
+      },
+      "dominating_cells": 75,
+      "input_period": 15,
+      "observed_cells": 6,
+      "precisions": [
+        2,
+        2
+      ],
+      "segments": 3,
+      "states": 3
+    }
+  ],
+  "source_charts": [
+    {
+      "B": 32,
+      "N": 65,
+      "binary_replay_steps": 65,
+      "exact_phase_transport": 32,
+      "primary_replay_steps": 130,
+      "source_formula_checks": 65,
+      "terminal_sha256": "cc971b8d99433a2587422abb1970a5fd8c73e93dbabd9f255595bcc77c07bbf5"
+    },
+    {
+      "B": 64,
+      "N": 129,
+      "binary_replay_steps": 129,
+      "exact_phase_transport": 64,
+      "primary_replay_steps": 258,
+      "source_formula_checks": 129,
+      "terminal_sha256": "3992ab896469108b0783973010321b25f3edbc29bb36ed5b64862071f996da2c"
+    },
+    {
+      "B": 127,
+      "N": 255,
+      "binary_replay_steps": 255,
+      "exact_phase_transport": 127,
+      "primary_replay_steps": 510,
+      "source_formula_checks": 255,
+      "terminal_sha256": "23a6be95d39c3d473f70a5d029bd47d1971998b91469987c81ec649635ebc4ab"
+    },
+    {
+      "B": 257,
+      "N": 515,
+      "binary_replay_steps": 515,
+      "exact_phase_transport": 257,
+      "primary_replay_steps": 1030,
+      "source_formula_checks": 515,
+      "terminal_sha256": "bbbf792d8cb04c7d3eaf652ad5a7d5012ab9757dfef3ecfcef913caf77fbc99a"
+    }
+  ],
+  "source_sha256": "10c8015a4112f3fd991e6bc90976abe25cf7042e373c0cf85f0b94338f3d621f",
+  "status": "PASS"
+}

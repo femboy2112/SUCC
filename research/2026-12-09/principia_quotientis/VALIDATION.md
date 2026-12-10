@@ -1,0 +1,7 @@
+# Validation and authority
+
+Paper derivations QU-01 and QU-03–05, classical rational-translation/multiplication invariance (Wall) in QU-02 with a self-contained proof in this setting. The prepared finite path action is a declared exact model; not physical gauge dynamics. Actual zero-seed BBP remains unchanged. No pi-normality proof, GR proof, or claim of scholarly priority.
+
+Executed isolated JS probe.js: 5328 exact free-prehistory gauge representatives; 42 exact fiber cardinalities; 44 exact stride identities; 528 exact quotient frequency identities; 264 exact finite root subgroup histograms; 257 original source transitions; 1468 exact rational quotient and carry checks each; 367 exact shell-dependent rational lock checks. Twenty empirical entropy comparisons and twenty toy completed-orbit finite-lift comparisons passed using floating diagnostics, not interval certification. Actual source shell sizes B=16,32,64,127,128. No imported pi digits. First larger probe attempt timed out before producing a receipt; counts are from the reduced completed replay alone.
+
+Reproduce: node probe.js. Raw outputs in receipt.json. No independent oracle run, full root suite, repository-wide provenance replay, Lean, CI or external referee in this round. The finite tests do not establish asymptotic estimates. Main/historical source files unchanged. The earlier fixed-periodic-rational-seed required-failure control is clarified in this additive note, not overwritten.

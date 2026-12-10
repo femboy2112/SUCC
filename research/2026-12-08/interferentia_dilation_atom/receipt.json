@@ -1,0 +1,91 @@
+{
+  "cycloChecks": 48,
+  "ordChecks": 5,
+  "fixed": 6139,
+  "mobius": 35,
+  "zeta": 40,
+  "unit": 18,
+  "period": 18,
+  "annuli": 120,
+  "cutoffs": 5,
+  "sourceTerms": 181,
+  "chebChecks": 208,
+  "valuations": 104,
+  "fresh": 63,
+  "seed": 104,
+  "coeffChecks": 5008,
+  "rows": [
+    {
+      "n": 16,
+      "m": 16,
+      "denBits": 95,
+      "binary": 73,
+      "Hbits": 43,
+      "realUpperBits": 34,
+      "uniformBoundBits": 33
+    },
+    {
+      "n": 16,
+      "m": 19,
+      "denBits": 113,
+      "binary": 65,
+      "Hbits": 43,
+      "realUpperBits": 52,
+      "uniformBoundBits": 51
+    },
+    {
+      "n": 32,
+      "m": 32,
+      "denBits": 190,
+      "binary": 139,
+      "Hbits": 84,
+      "realUpperBits": 65,
+      "uniformBoundBits": 64
+    },
+    {
+      "n": 32,
+      "m": 38,
+      "denBits": 226,
+      "binary": 131,
+      "Hbits": 84,
+      "realUpperBits": 101,
+      "uniformBoundBits": 100
+    },
+    {
+      "n": 64,
+      "m": 64,
+      "denBits": 381,
+      "binary": 269,
+      "Hbits": 177,
+      "realUpperBits": 128,
+      "uniformBoundBits": 127
+    },
+    {
+      "n": 64,
+      "m": 76,
+      "denBits": 452,
+      "binary": 261,
+      "Hbits": 177,
+      "realUpperBits": 200,
+      "uniformBoundBits": 198
+    },
+    {
+      "n": 96,
+      "m": 96,
+      "denBits": 571,
+      "binary": 395,
+      "Hbits": 268,
+      "realUpperBits": 191,
+      "uniformBoundBits": 189
+    },
+    {
+      "n": 96,
+      "m": 115,
+      "denBits": 684,
+      "binary": 385,
+      "Hbits": 268,
+      "realUpperBits": 304,
+      "uniformBoundBits": 302
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "evalChecks": 96,
+  "jetCarry": 1595,
+  "fresh": 418,
+  "lag": 115,
+  "recovered": 798,
+  "primaryChecks": 144,
+  "momentChecks": 798,
+  "maxRank": 96,
+  "continuations": 9,
+  "weighted": 9,
+  "polyChecks": 72,
+  "mutations": 35,
+  "special": [
+    {
+      "m": 0,
+      "unweighted": "15/8",
+      "missingGrade": "15/8",
+      "weightedEndpoint": "0/1"
+    },
+    {
+      "m": 1,
+      "unweighted": "-31/16",
+      "missingGrade": "-151/16",
+      "weightedEndpoint": "-1/1"
+    },
+    {
+      "m": 2,
+      "unweighted": "-41/8",
+      "missingGrade": "403/8",
+      "weightedEndpoint": "-7/1"
+    },
+    {
+      "m": 3,
+      "unweighted": "685/32",
+      "missingGrade": "-8995/32",
+      "weightedEndpoint": "-55/1"
+    },
+    {
+      "m": 4,
+      "unweighted": "745/8",
+      "missingGrade": "12981/8",
+      "weightedEndpoint": "-595/1"
+    },
+    {
+      "m": 5,
+      "unweighted": "-11281/16",
+      "missingGrade": "-461611/48",
+      "weightedEndpoint": "-8551/1"
+    },
+    {
+      "m": 6,
+      "unweighted": "-35621/8",
+      "missingGrade": "3259089/56",
+      "weightedEndpoint": "-149467/1"
+    },
+    {
+      "m": 7,
+      "unweighted": "3080765/64",
+      "missingGrade": "-22921315/64",
+      "weightedEndpoint": "-3030175/1"
+    },
+    {
+      "m": 8,
+      "unweighted": "3220645/8",
+      "missingGrade": "53623315/24",
+      "weightedEndpoint": "-69922195/1"
+    }
+  ]
+}

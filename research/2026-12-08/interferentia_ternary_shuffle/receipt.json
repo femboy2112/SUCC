@@ -1,0 +1,64 @@
+{
+  "grid": {
+    "grid_identities": 45,
+    "uniform_marginals": 201,
+    "finite_resonant_controls": 3
+  },
+  "bernoulli": 776,
+  "source": {
+    "innovation_valuations": 65,
+    "successor": 55,
+    "formal_identities": 955,
+    "rows": [
+      {
+        "B": 7,
+        "mean_innovation_circular_variation_rounded": 0.24281767515664557
+      },
+      {
+        "B": 17,
+        "mean_innovation_circular_variation_rounded": 0.21554785650675465
+      },
+      {
+        "B": 31,
+        "mean_innovation_circular_variation_rounded": 0.20787577493327045
+      }
+    ]
+  },
+  "onset": {
+    "checks": 256,
+    "rows": [
+      {
+        "p": 2,
+        "first_through_32": null
+      },
+      {
+        "p": 3,
+        "first_through_32": 4
+      },
+      {
+        "p": 5,
+        "first_through_32": 2
+      },
+      {
+        "p": 7,
+        "first_through_32": 3
+      },
+      {
+        "p": 11,
+        "first_through_32": 20
+      },
+      {
+        "p": 13,
+        "first_through_32": 3
+      },
+      {
+        "p": 17,
+        "first_through_32": 16
+      },
+      {
+        "p": 19,
+        "first_through_32": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "schema": 1,
+  "counts": {
+    "cofinal": 48,
+    "source": 2049,
+    "activation": 4034,
+    "births": 1212,
+    "ambientBackward": 30,
+    "alias": 48,
+    "aliasVertices": 16112,
+    "unitIntervals": 1620,
+    "unitMoments": 9,
+    "rootFilters": 1734,
+    "reverseMartingale": 120,
+    "cutoffLip": 1623
+  },
+  "rows": [
+    {
+      "B": 32,
+      "oddLogPerClock": 5.734434591,
+      "fullLogPerClock": 8.507023313,
+      "births": 56,
+      "logEPerB": 11.410153858,
+      "logPriorLowerPerB": 8.605173328,
+      "logSamplingErrorExponentPerB": -4.273003449,
+      "seedDiagnostics": [
+        {
+          "index": 0,
+          "tries": 0,
+          "mean": 0.165696233
+        },
+        {
+          "index": 1,
+          "tries": 1,
+          "mean": 0.165696233
+        },
+        {
+          "index": 2,
+          "tries": 0,
+          "mean": 0.165696233
+        },
+        {
+          "index": 3,
+          "tries": 4,
+          "mean": 0.165696233
+        },
+        {
+          "index": 4,
+          "tries": 0,
+          "mean": 0.165696233
+        },
+        {
+          "index": 5,
+          "tries": 5,
+          "mean": 0.165696233
+        },
+        {
+          "index": 6,
+          "tries": 3,
+          "mean": 0.165696233
+        },
+        {
+          "index": 7,
+          "tries": 3,
+          "mean": 0.165696233
+        }
+      ]
+    },
+    {
+      "B": 64,
+      "oddLogPerClock": 5.9708803,
+      "fullLogPerClock": 8.743469023,
+      "births": 102,
+      "logEPerB": 11.817363526,
+      "logPriorLowerPerB": 9.027297421,
+      "logSamplingErrorExponentPerB": -4.835923063,
+      "seedDiagnostics": [
+        {
+          "index": 0,
+          "tries": 0,
+          "mean": 0.092182945
+        },
+        {
+          "index": 1,
+          "tries": 1,
+          "mean": 0.092182945
+        },
+        {
+          "index": 2,
+          "tries": 0,
+          "mean": 0.092182945
+        },
+        {
+          "index": 3,
+          "tries": 1,
+          "mean": 0.092182945
+        },
+        {
+          "index": 4,
+          "tries": 10,
+          "mean": 0.092182945
+        },
+        {
+          "index": 5,
+          "tries": 6,
+          "mean": 0.092182945
+        },
+        {
+          "index": 6,
+          "tries": 0,
+          "mean": 0.092182945
+        },
+        {
+          "index": 7,
+          "tries": 0,
+          "mean": 0.092182945
+        }
+      ]
+    },
+    {
+      "B": 127,
+      "oddLogPerClock": 5.916194696,
+      "fullLogPerClock": 8.688783418,
+      "births": 188,
+      "logEPerB": 11.747190356,
+      "logPriorLowerPerB": 8.964997579,
+      "logSamplingErrorExponentPerB": -4.915271532,
+      "seedDiagnostics": [
+        {
+          "index": 0,
+          "tries": 0,
+          "mean": 0.040463404
+        },
+        {
+          "index": 1,
+          "tries": 0,
+          "mean": 0.040463404
+        },
+        {
+          "index": 2,
+          "tries": 0,
+          "mean": 0.040463404
+        },
+        {
+          "index": 3,
+          "tries": 0,
+          "mean": 0.040463404
+        },
+        {
+          "index": 4,
+          "tries": 0,
+          "mean": 0.040463404
+        },
+        {
+          "index": 5,
+          "tries": 1,
+          "mean": 0.040463404
+        },
+        {
+          "index": 6,
+          "tries": 0,
+          "mean": 0.040463404
+        },
+        {
+          "index": 7,
+          "tries": 0,
+          "mean": 0.040463404
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "oddLogPerClock": 5.981640947,
+      "fullLogPerClock": 8.754229669,
+      "births": 353,
+      "logEPerB": 11.921576581,
+      "logPriorLowerPerB": 9.143816168,
+      "logSamplingErrorExponentPerB": -5.201541579,
+      "seedDiagnostics": [
+        {
+          "index": 0,
+          "tries": 0,
+          "mean": 0.031808014
+        },
+        {
+          "index": 1,
+          "tries": 1,
+          "mean": 0.031808014
+        },
+        {
+          "index": 2,
+          "tries": 1,
+          "mean": 0.031808014
+        },
+        {
+          "index": 3,
+          "tries": 3,
+          "mean": 0.031808014
+        },
+        {
+          "index": 4,
+          "tries": 3,
+          "mean": 0.031808014
+        },
+        {
+          "index": 5,
+          "tries": 1,
+          "mean": 0.031808014
+        },
+        {
+          "index": 6,
+          "tries": 2,
+          "mean": 0.031808014
+        },
+        {
+          "index": 7,
+          "tries": 2,
+          "mean": 0.031808014
+        }
+      ]
+    },
+    {
+      "B": 511,
+      "oddLogPerClock": 6.015093827,
+      "fullLogPerClock": 8.787682549,
+      "births": 659,
+      "logEPerB": 12.014311051,
+      "logPriorLowerPerB": 9.238952339,
+      "logSamplingErrorExponentPerB": -5.389340405,
+      "seedDiagnostics": [
+        {
+          "index": 0,
+          "tries": 0,
+          "mean": 0.032983222
+        },
+        {
+          "index": 1,
+          "tries": 7,
+          "mean": 0.032983222
+        },
+        {
+          "index": 2,
+          "tries": 1,
+          "mean": 0.032983222
+        },
+        {
+          "index": 3,
+          "tries": 1,
+          "mean": 0.032983222
+        },
+        {
+          "index": 4,
+          "tries": 3,
+          "mean": 0.032983222
+        },
+        {
+          "index": 5,
+          "tries": 0,
+          "mean": 0.032983222
+        },
+        {
+          "index": 6,
+          "tries": 1,
+          "mean": 0.032983222
+        },
+        {
+          "index": 7,
+          "tries": 3,
+          "mean": 0.032983222
+        }
+      ]
+    },
+    {
+      "B": 1024,
+      "oddLogPerClock": 5.983559106,
+      "fullLogPerClock": 8.756147829,
+      "births": 1212,
+      "logEPerB": 11.948673615,
+      "logPriorLowerPerB": 9.174633297,
+      "logSamplingErrorExponentPerB": -5.416475928,
+      "seedDiagnostics": [
+        {
+          "index": 0,
+          "tries": 0,
+          "mean": 0.014126847
+        },
+        {
+          "index": 1,
+          "tries": 2,
+          "mean": 0.014126847
+        },
+        {
+          "index": 2,
+          "tries": 0,
+          "mean": 0.014126847
+        },
+        {
+          "index": 3,
+          "tries": 0,
+          "mean": 0.014126847
+        },
+        {
+          "index": 4,
+          "tries": 6,
+          "mean": 0.014126847
+        },
+        {
+          "index": 5,
+          "tries": 9,
+          "mean": 0.014126847
+        },
+        {
+          "index": 6,
+          "tries": 2,
+          "mean": 0.014126847
+        },
+        {
+          "index": 7,
+          "tries": 7,
+          "mean": 0.014126847
+        }
+      ]
+    }
+  ],
+  "notes": "Exact BigInt cofinality fixtures, native source and ambient translation, preserved terminal denominator/retained primary/binary register, root filters and interval counts. Log capacities, finitely spaced seed diagnostics, small reference Ramanujan moments and cutoff tests use floating arithmetic; not interval certificates or asymptotic validation. Near-seed controls are not the literal zero-seed path."
+}

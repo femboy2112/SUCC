@@ -1,0 +1,35 @@
+[
+  {
+    "script": "charge_probe.js",
+    "returncode": 0,
+    "wall_seconds": 1.57374839900001,
+    "json_exact_match": true,
+    "byte_exact_match": true,
+    "source_sha256": "e9feb3a55f5e3e0509b9db227b125dad40f4d7b7247f890bf6640784e4f214a8",
+    "stdout_sha256": "89b95aef4743a9c39c647c89bbabb476b8d9552e8cfa1772909f64e0c9386920"
+  },
+  {
+    "script": "carry_audit.js",
+    "returncode": 0,
+    "wall_seconds": 0.1347735389999798,
+    "json_exact_match": true,
+    "byte_exact_match": true,
+    "source_sha256": "af3dfa25dfe91cba47ff5430a1d7e881afaf97e6a79c0f749fb07089dc1844a8",
+    "stdout_sha256": "1fe2594b25a53a5c93afc9070935fa11ffe4878b4cda8eeb91daf5c327150a01"
+  },
+  {
+    "script": "terminal_bath.js",
+    "returncode": 0,
+    "wall_seconds": 0.15721946799999387,
+    "json_exact_match": false,
+    "byte_exact_match": false,
+    "differing_top_keys": [
+      "rows"
+    ],
+    "source_sha256": "4a04789a899f40cd6c2d14c43e0d3fa2cc2583132dbd259d1cb3466b4d12d06f",
+    "stdout_sha256": "e20116e3b281a5fe8511d2d722b72bc697b7653e6426bb1d85c25dbaf16cf687",
+    "floating_difference_count": 5,
+    "max_floating_absolute_difference": 1.1102230246251565e-16,
+    "exact_counters_and_inputs_match": true
+  }
+]

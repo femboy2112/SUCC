@@ -1,0 +1,36 @@
+# PX-07 — A native Einstein curvature-parallax instrument
+
+The author asks for the coupling of SUCC's GR view and the FUCC view of entangled causal-state geometry to retain what actually is. Expansionis EX-06/07 gives a local classical field probability/phase/stress identity and the cone/volume reconstruction boundary. Here we derive an independent finite response instrument recovering signed internal amplitudes by actual covariant initial data, rather than identifying the complete quantum state with the metric of one spacetime. A single real quadratic response cannot determine complex orientation. The two comparisons use a common calibrated reference and same relational local frame.
+
+## Independently specified covariant model and data
+
+Use the fixed CJ-02 native spherical Einstein exterior of IC-02/03, no changes to the native matter functions. Notation R areal radius, Y=R^2/beta, f0=beta y(y-h)/(2(y^2-c)), C0=K(Y)(dY/dR)^2, positive native K,V,Z_mag, kappa>0, same Lambda as parent. Restrict to a compact regular untrapped annulus with f0>0. Add the same classical complex scalar multiplet Z and real chi of Incarnationis, with independently specified positive potential W=Z^* Omega^2 Z+eta chi Z^* O Z+eta^2 chi^2 |Z|^2/(2m^2) (Omega>=m I>0 and Hermitian O norm<=1). Use a fixed internal marked basis including the actual finite Gamma suffix/law code, if wanted. The component fields are classical amplitudes, not quantum field operators. Use units c=hbar=1 as in parent. Variation gives T_Z=2 Re(dZ^* tensor dZ)-g[grad Z^*.grad Z+W]. All matter equations and exact reciprocal stress balance of IC-01 hold. No stress defined from curvature.
+
+Let u be a finite complex internal vector supplied by an authenticated preparation, e.g. an actual source-marked phase word or the coefficients of a suffix port; v a separately calibrated complex reference. For a finite collection of controlled comparisons lambda in {+1,-1,+i,-i} put w=u+lambda v. On the initial Cauchy slice set
+    Z=0, n.Z=epsilon b(R) w,
+    chi=n.chi=0, Y=R^2/beta, n.Y=0,
+where n is future unit normal, epsilon>0 fixed, b is a real smooth compact radial profile. All spatial Z derivatives vanish on the slice. This is a different preparation from the positive-frequency data of EX-08, not assumed to be a free history-clock solution. The momentum constraint allows zero extrinsic curvature because every added normal momentum times spatial gradient vanishes. The new energy density is
+    E=f C0/2+V+e_mag+epsilon^2 b^2 ||w||^2.
+Thus the exact nonlinear initial constraint with f=f0-2 delta m/R reduces to
+    delta m'+(kappa R C0/2) delta m
+           =(kappa R^2/2) epsilon^2 b^2 ||w||^2.
+With zero inner mass change the integrating-factor solution is nonnegative. A finite set of preparations has a uniform small epsilon ensuring f>0 on the entire compact annulus (bound delta m by the integrated RHS, as IC-02). These are actual constraint-compatible initial data. IC-03's finite semilinear spherical Cauchy theorem provides local coupled evolution and constraint propagation, for each preparation. This packet does not numerically evolve a new Einstein solution or show uniform-in-dimension existence.
+
+## Exact signed null response on the common initial aperture
+
+At a chosen areal radius R_* with b(R_*)!=0 define k=n+e_R, where e_R is the actual outward unit radial tangent of each solution's initial slice. This calibrates the null tangent independently, not a coordinate component assumed unchanged when the metric changes. Choose a common radial orientation, initial areal label and the same physical units. For each comparison measure
+    D(w)=Ric(k,k)-kappa K(Y)(kY)^2.
+The native scalar term is measured/subtracted with the actual metric; the radial magnetic contribution, cosmological constant and potentials vanish on this null contraction, and chi derivative is zero. The independently specified multiplet stress gives EXACTLY
+    D(w)=2 kappa epsilon^2 b(R_*)^2 ||w||^2.
+This holds in the actual respective initial Einstein solutions, even though their metric initial data differ with w; no linear superposition of nonlinear solutions is used. Other material terms must be measured or independently known. The physical coupling, epsilon, profile and null scale are supplied calibrations. A reference-only run can check the common positive normalization.
+
+With the conjugate-FIRST Hilbert inner product, define d=2 kappa epsilon^2 b(R_*)^2>0. Four preparations give
+    [D(u+v)-D(u-v)]/(4d)=Re <v,u>,
+    [D(u+i v)-D(u-i v)]/(4d)=Im <v,u>.
+For the second identity, Re<i v,u>=Re(-i<v,u>)=Im<v,u>. The sign is load-bearing. Thus
+    <v,u> = [D(u+v)-D(u-v)+i(D(u+i v)-D(u-i v))]/(4d).
+This recovers the actual complex internal response relative to the common reference, not simply its squared norm. Choosing the r marked basis vectors as references recovers u on the finite r-dimensional space. If every individual scalar D estimate has absolute error <=delta, known d exactly, each real/imaginary component error <=delta/(2d), hence Euclidean vector error <=sqrt(2r) delta/(2d). In particular physical weak amplitude and increasing aperture have a measurable resolution cost. Unknown d or background-subtraction error must be independently bounded; this formula assumes they are included in delta or known. No uniform large-aperture sensitivity asserted.
+
+This is an observational GR INFORMATION-PARALLAX theorem in the declared classical-amplitude model. One unperturbed Ricci observation gives only a squared norm and is blind to conjugating the internal vector; the four signed probe differences recover the missing relative phase. It complements the SUCC/FUCC finite coherent frame in PARALLAX.md. The actual source/clock law fixes the marked amplitudes and the reference controls are independently supplied. For arbitrary unknown quantum states, preparing coherent u+lambda v is not free or generally possible from independent copies; require a known coherent source preparation, a controlled branch in a shared instrument, or direct classical data. This is not generic quantum state tomography by gravity. There is no claim of measuring the full metric of reality, a common physical Einstein state with a continuum HHI state, or gravitational signaling to the opposite wedge. Preparing and comparing different initial experiments requires lawful causal access and energy.
+
+Hostile controls: complex conjugation keeps norm/one curvature response; reversing the imaginary-reference convention reverses the recovered sign; an isometric addition of unused labels leaves stress invariant; vanishing b kills all signal; uncalibrated native subtraction and affine scaling can imitate response; no joint coherent preparation gives an access gap. The exact rational probe checks the constraint subtraction and four-port identity with these controls, not a lab experiment or a PDE numerical validation. Next lamp: realize coherent source-conditioned phase ports as actual local dynamically evolved field preparations with a common calibrated receiver and a robust error bound under nonlinear evolution. Then use measured common source correlations rather than prescribed phase labels to test the selected arithmetic law. The existence of the readout is not a proof of decay.

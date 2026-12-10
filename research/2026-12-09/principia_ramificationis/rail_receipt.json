@@ -1,0 +1,81 @@
+{
+  "paths": 8052,
+  "words": 3888,
+  "unique": 3888,
+  "entropy": 10,
+  "phase": 60,
+  "controls": 20,
+  "rows": [
+    {
+      "q": 4,
+      "L": 1,
+      "rawEntropyRate": 1.7328679513998633,
+      "canonicalRate": 0.6931471805599453,
+      "target": 1.3862943611198906
+    },
+    {
+      "q": 4,
+      "L": 2,
+      "rawEntropyRate": 1.5595811562598765,
+      "canonicalRate": 0.6931471805599453,
+      "target": 1.3862943611198906
+    },
+    {
+      "q": 4,
+      "L": 3,
+      "rawEntropyRate": 1.5018188912132155,
+      "canonicalRate": 0.6931471805599453,
+      "target": 1.3862943611198906
+    },
+    {
+      "q": 8,
+      "L": 1,
+      "rawEntropyRate": 2.252728336819822,
+      "canonicalRate": 1.3862943611198906,
+      "target": 2.0794415416798357
+    },
+    {
+      "q": 8,
+      "L": 2,
+      "rawEntropyRate": 2.1660849392498314,
+      "canonicalRate": 1.3862943611198906,
+      "target": 2.0794415416798357
+    },
+    {
+      "q": 8,
+      "L": 3,
+      "rawEntropyRate": 2.1372038067265047,
+      "canonicalRate": 1.3862943611198906,
+      "target": 2.0794415416798357
+    },
+    {
+      "q": 16,
+      "L": 1,
+      "rawEntropyRate": 2.859232119809774,
+      "canonicalRate": 2.0794415416798357,
+      "target": 2.772588722239781
+    },
+    {
+      "q": 16,
+      "L": 2,
+      "rawEntropyRate": 2.815910421024785,
+      "canonicalRate": 2.0794415416798357,
+      "target": 2.772588722239781
+    },
+    {
+      "q": 16,
+      "L": 3,
+      "rawEntropyRate": 2.8014698547629453,
+      "canonicalRate": 2.0794415416798357,
+      "target": 2.772588722239781
+    },
+    {
+      "q": 256,
+      "L": 1,
+      "rawEntropyRate": 5.550592656827698,
+      "canonicalRate": 4.852030263919617,
+      "target": 5.545177444479562
+    }
+  ],
+  "scope": "Exact carry brute force and synthetic integer counts. Entropy and phase-code inequalities evaluated numerically only; theorem proof is analytic."
+}

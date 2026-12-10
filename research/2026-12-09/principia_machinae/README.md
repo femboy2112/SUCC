@@ -1,0 +1,7 @@
+# PRINCIPIA MACHINAE
+
+[Collatz aperture and stopping theorem](COLLATZ_APERTURE.md) · [Recursive plate ledger and growing primary excision](RECURSIVE_PLATES.md) · [Exact reproducibility and claim ledger](VALIDATION.md) · [Executed scripts and exact raw receipts](exact_replay.zip)
+
+Additive continuation of #776, pinned parent 56bd916ebc413a18219ec13f8fa0a537597983e0; #775 is a read-only sibling. The arithmetic connection to Collatz is the exact affine parity-cylinder map and the ratio of its local absolute values. A history-adaptive selected ternary clock has a sharp binomial/normal-CDF energy transition, and a recursive stopping plate pays almost the entire logarithmic clock-information budget. The new heterogeneous/adaptive cubical return ledger allows exact excision of a growing bank of actual odd-primary ports, with explicit horizon and moment-root costs, while preserving full phase reconstruction via boundary records. The full selected odd conductor cannot be exhausted by in-shell positive-lag differences. The signed real complementary estimate remains OPEN.
+
+The attached archive contains the exact executed Python scripts and their raw JSON outputs. Extract to a scratch directory and run both with Python 3. No original source, existing tests, canonical ledger or main changes.

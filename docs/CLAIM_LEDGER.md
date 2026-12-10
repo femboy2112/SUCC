@@ -1,5 +1,40 @@
 # Research claim ledger
 
+## Main XXVIII integration, 2026-12-10
+
+The [Principia Magna integration](integration/main_xxviii/README.md) adds the open
+research frontier (23 maximal tips subsuming 180 draft packets) additively onto
+Main XXVII. No proved result changes the frontier: base-16 normality of pi, RH, a
+general physical ER=EPR identification and quantum gravity remain **OPEN**; TARGET
+PS is still the canonical normality obligation. Four independent audits plus a
+git/provenance audit found no conjecture promoted to theorem and no protected
+baseline touched. Authoritative status clarifications (Demonis DM-08 is
+conditional; GR IC-07 is a criterion with an unresolved gravitational contrast;
+#831 IX-08 is a kinematic toy, not metric quantization; the general diagrammatic
+compiler DG-08 is open; the #830 Hardy obstruction holds only within its
+hypotheses; Gedanken creates no repository) are recorded in the integration
+synthesis. Existing authorities are unchanged. [Donor dispositions](integration/main_xxviii/PR_DISPOSITIONS.tsv)
+
+## Principia Luminis research continuation, 2026-12-10
+
+The [scoped ledger and proofs](../research/2026-12-10/principia_luminis/README.md) establish a centered BBP winding entropy identity, a causal prediction criterion and calibrated optical comparisons. [L15–L16](../research/2026-12-10/principia_luminis/NATIVE.md) bound detector charge when the reacting scalar repeatedly reaches a fixed fraction of its native reference. These are local paper results under stated assumptions with [finite checks](../research/2026-12-10/principia_luminis/VALIDATION.md). Sustained sensitivity and relative recovery in the actual coupled model, selected decay, base-16 normality of pi and a physical ER=EPR identification remain **OPEN**. No existing authority changes.
+## Principia Noetheriana — selected carry interactions (2026-12-09 research draft)
+
+[Dossier](../research/2026-12-09/principia_noetheriana/README.md) ·
+[Scoped claims](../research/2026-12-09/principia_noetheriana/CLAIMS.md) ·
+[Proofs](../research/2026-12-09/principia_noetheriana/THEOREMS.md).
+An additive child of POTESTATIS #804 supplies a uniform digit-interaction
+tail, source-weighted charged projections, boundary-complete Noether-II and
+carry identities, exact post-birth source resummation, and a finite two-sided
+bound on the original thermal negativity. Complete odd-prime fractional
+histories leave an arbitrary finite binary word under shell-dependent dyadic
+seed controls; these controls eventually rejoin the original orbit.
+A native charge/prefix congruence and a unit-sensitive prime witness supply
+an explicit boundary discriminator and a scoped CRT word-recovery threshold.
+The selected signed estimate, actual small-gate representation, raw negativity
+decay, pi normality and RH remain OPEN. No physical QED/QCD identification or
+formal-kernel promotion is made. Existing claims retain their authority.
+
 ## Main XXVII, 2026-12-08
 
 Claim IDs below include their origin so that recurring labels in separate manuscripts remain distinguishable. Authority applies to the displayed claim and hypotheses. The original proof texts, probes and receipts are indexed in the [Principia registry](principia/REGISTRY.md). The [proof spine](principia/PROOF_SPINE.md) gives the dependencies and the all-shell quantifiers.
@@ -1325,3 +1360,17 @@ See [research note](../research/2026-11-26/grokking_abiogenesis/RESEARCH_NOTE.md
 ## Principia Reflexiva — recursive dual completion and first-cause nucleation (2026-11-26)
 
 See the [dossier](../research/2026-11-26/principia_reflexiva/README.md), [local claim ledger](../research/2026-11-26/principia_reflexiva/CLAIMS.md) and [validation](../research/2026-11-26/principia_reflexiva/VALIDATION.md). PRF-01–16 give scoped classical/PROVED LOCAL finite certificate hazard bounds, fair countable search, marked Pontryagin/Bohr double completion, Gamma/Mellin transport, norm-controlled FUCC root projection, finite exact matrix units, optional graded braiding, and an always-forward finite-bit analytic clock with a.s. open-cylinder hitting and Haar empirical convergence. PRF-17 universal recursion/neural mechanism remains HYPOTHESIS; PRF-18 unconditional movement/positive-probability implication REFUTED by summable hazards, transient tree and exact-target counterexamples; PRF-19 original BBP signed chronological gate and native RH closure remain OPEN. Standalone JS exact checks and independently executed Python Fraction oracle are retained; full repo gates and Lean not run. No prior status, frozen source or main alteration.
+
+
+## Principia Transversalis — authenticated complementary cross-spectrum (2026-12-09)
+
+The [research packet](../research/2026-12-09/principia_transversalis/README.md)
+and its [scoped ledger](../research/2026-12-09/principia_transversalis/CLAIMS.md)
+add exact source-current gluing and finite forgetting, positive local-current
+phase decoding, rational-seed tail authentication, a relative-registration
+scarcity theorem, and optimal-order finite near-DC localization. Exact and
+interval probes retain raw receipts, wrong-sign and changed-source controls,
+and held-out predictor failures. The selected current-block cancellation
+estimate, pi normality and physical field identification remain OPEN / not
+claimed. See the packet's validation record for completed gates and CI scope;
+no imported archive or earlier theorem status is rewritten.

@@ -1,0 +1,66 @@
+{
+  "forces": 520,
+  "ports": 90435,
+  "pairs": 88660,
+  "far": 84780,
+  "maskChecks": 486,
+  "energy": 4,
+  "roots": 343,
+  "moments": 3,
+  "triangular": 8633,
+  "binInject": 8633,
+  "bank": [
+    89,
+    97
+  ],
+  "rows": [
+    {
+      "B": 31,
+      "primes": 40,
+      "blocks": 29,
+      "M": 2,
+      "primeProductBits": 340,
+      "unmodulated": 0.436693097,
+      "unmodulatedFar": -0.12930724,
+      "frequencyMean": 0.483870967,
+      "constantAmplitudeMean": 0.03225806451612903,
+      "farMean": "0"
+    },
+    {
+      "B": 67,
+      "primes": 80,
+      "blocks": 56,
+      "M": 3,
+      "primeProductBits": 770,
+      "unmodulated": 0.151507206,
+      "unmodulatedFar": -0.071952276,
+      "frequencyMean": 0.223880597,
+      "constantAmplitudeMean": 0.014925373134328358,
+      "farMean": "0"
+    },
+    {
+      "B": 127,
+      "primes": 136,
+      "blocks": 98,
+      "M": 5,
+      "primeProductBits": 1432,
+      "unmodulated": 0.138087546,
+      "unmodulatedFar": 0.028488125,
+      "frequencyMean": 0.118110236,
+      "constantAmplitudeMean": 0.007874015748031496,
+      "farMean": "0"
+    },
+    {
+      "B": 259,
+      "primes": 257,
+      "blocks": 188,
+      "M": 4,
+      "primeProductBits": 2973,
+      "unmodulated": 0.068598932,
+      "unmodulatedFar": 0.007256006,
+      "frequencyMean": 0.057885243,
+      "constantAmplitudeMean": 0.0038908185626332346,
+      "farMean": "0"
+    }
+  ]
+}

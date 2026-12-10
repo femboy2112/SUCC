@@ -1,0 +1,87 @@
+{
+  "seedChecks": 882,
+  "reflections": 96,
+  "carryChecks": 98,
+  "tubeChecks": 2676,
+  "clusterChecks": 211,
+  "sourceClusters": 2,
+  "locks": [
+    {
+      "B": 31,
+      "order": 8,
+      "seedV2": 23,
+      "denBits": 313,
+      "phaseUpperBound": "1/65536"
+    },
+    {
+      "B": 67,
+      "order": 8,
+      "seedV2": 23,
+      "denBits": 601,
+      "phaseUpperBound": "1/65536"
+    }
+  ],
+  "rows": [
+    {
+      "kind": "synthetic completed",
+      "N": 80,
+      "hits": 27,
+      "edges": 2134,
+      "gap": 3,
+      "alias": "1/7",
+      "applicable": true
+    },
+    {
+      "kind": "synthetic completed",
+      "N": 64,
+      "hits": 64,
+      "edges": 4096,
+      "gap": 1,
+      "alias": "1/15",
+      "applicable": true
+    },
+    {
+      "kind": "synthetic completed",
+      "N": 40,
+      "hits": 40,
+      "edges": 1600,
+      "gap": 1,
+      "alias": "0/1",
+      "applicable": true
+    },
+    {
+      "kind": "synthetic completed",
+      "N": 80,
+      "hits": 50,
+      "edges": 2800,
+      "gap": 1,
+      "alias": "0/1",
+      "applicable": true
+    },
+    {
+      "kind": "synthetic completed",
+      "N": 120,
+      "hits": 9,
+      "edges": 582,
+      "gap": 4,
+      "alias": "1253/65535",
+      "applicable": true
+    },
+    {
+      "kind": "certified endpoint lower enclosure",
+      "N": 31,
+      "hits": 1,
+      "edges": 31,
+      "applicable": false
+    },
+    {
+      "kind": "certified endpoint lower enclosure",
+      "N": 67,
+      "hits": 2,
+      "edges": 71,
+      "gap": 39,
+      "alias": "30115496937943639637586921827281281448581880667/91343852333181432387730302044767688728495783935",
+      "applicable": true
+    }
+  ]
+}

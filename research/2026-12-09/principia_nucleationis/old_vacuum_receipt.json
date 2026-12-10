@@ -1,0 +1,314 @@
+{
+  "counts": {
+    "oldUnitFamilies": 118,
+    "oldUnitIntervals": 1416,
+    "oldSourceAliases": 48,
+    "oldCarrierVertices": 16208,
+    "priorReadout": 48,
+    "partialDepthCases": 23,
+    "nonvacuous": 6
+  },
+  "rows": [
+    {
+      "B": 32,
+      "logOldPerB": 5.239655059,
+      "logTerminalPerB": 11.410153858,
+      "partialPrimeDepths": 2,
+      "logPrefixFiberLowerPerB": 2.442341687,
+      "logLipschitzSamplingErrorPerB": 1.110037614,
+      "trials": [
+        {
+          "j": 0,
+          "tries": 0,
+          "mean": 0.165696233
+        },
+        {
+          "j": 1,
+          "tries": 1,
+          "mean": 0.067599373
+        },
+        {
+          "j": 2,
+          "tries": 3,
+          "mean": 0.138554228
+        },
+        {
+          "j": 3,
+          "tries": 0,
+          "mean": 0.30596316
+        },
+        {
+          "j": 4,
+          "tries": 0,
+          "mean": 0.33644944
+        },
+        {
+          "j": 5,
+          "tries": 0,
+          "mean": 0.368270881
+        },
+        {
+          "j": 6,
+          "tries": 2,
+          "mean": 0.259149628
+        },
+        {
+          "j": 7,
+          "tries": 0,
+          "mean": 0.079538501
+        }
+      ]
+    },
+    {
+      "B": 64,
+      "logOldPerB": 5.648656336,
+      "logTerminalPerB": 11.817363526,
+      "partialPrimeDepths": 4,
+      "logPrefixFiberLowerPerB": 2.864463625,
+      "logLipschitzSamplingErrorPerB": 0.633763552,
+      "trials": [
+        {
+          "j": 0,
+          "tries": 0,
+          "mean": 0.092182945
+        },
+        {
+          "j": 1,
+          "tries": 0,
+          "mean": 0.171943717
+        },
+        {
+          "j": 2,
+          "tries": 1,
+          "mean": 0.098904466
+        },
+        {
+          "j": 3,
+          "tries": 0,
+          "mean": 0.095481099
+        },
+        {
+          "j": 4,
+          "tries": 3,
+          "mean": 0.042629306
+        },
+        {
+          "j": 5,
+          "tries": 1,
+          "mean": 0.102614351
+        },
+        {
+          "j": 6,
+          "tries": 3,
+          "mean": 0.090329443
+        },
+        {
+          "j": 7,
+          "tries": 0,
+          "mean": 0.177528216
+        }
+      ]
+    },
+    {
+      "B": 127,
+      "logOldPerB": 5.87857125,
+      "logTerminalPerB": 11.747190356,
+      "partialPrimeDepths": 3,
+      "logPrefixFiberLowerPerB": 3.097731794,
+      "logLipschitzSamplingErrorPerB": 0.368004109,
+      "trials": [
+        {
+          "j": 0,
+          "tries": 0,
+          "mean": 0.040463404
+        },
+        {
+          "j": 1,
+          "tries": 0,
+          "mean": 0.162172804
+        },
+        {
+          "j": 2,
+          "tries": 8,
+          "mean": 0.105729917
+        },
+        {
+          "j": 3,
+          "tries": 1,
+          "mean": 0.129938956
+        },
+        {
+          "j": 4,
+          "tries": 2,
+          "mean": 0.083476607
+        },
+        {
+          "j": 5,
+          "tries": 3,
+          "mean": 0.029188754
+        },
+        {
+          "j": 6,
+          "tries": 1,
+          "mean": 0.07767578
+        },
+        {
+          "j": 7,
+          "tries": 1,
+          "mean": 0.134163095
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "logOldPerB": 5.83430033,
+      "logTerminalPerB": 11.921576581,
+      "partialPrimeDepths": 7,
+      "logPrefixFiberLowerPerB": 3.058474691,
+      "logLipschitzSamplingErrorPerB": 0.328740633,
+      "trials": [
+        {
+          "j": 0,
+          "tries": 0,
+          "mean": 0.031808014
+        },
+        {
+          "j": 1,
+          "tries": 3,
+          "mean": 0.055331201
+        },
+        {
+          "j": 2,
+          "tries": 0,
+          "mean": 0.042985625
+        },
+        {
+          "j": 3,
+          "tries": 1,
+          "mean": 0.041141822
+        },
+        {
+          "j": 4,
+          "tries": 0,
+          "mean": 0.016241643
+        },
+        {
+          "j": 5,
+          "tries": 0,
+          "mean": 0.023101349
+        },
+        {
+          "j": 6,
+          "tries": 1,
+          "mean": 0.02367298
+        },
+        {
+          "j": 7,
+          "tries": 0,
+          "mean": 0.053628849
+        }
+      ]
+    },
+    {
+      "B": 511,
+      "logOldPerB": 5.965428492,
+      "logTerminalPerB": 12.014311051,
+      "partialPrimeDepths": 7,
+      "logPrefixFiberLowerPerB": 3.190505529,
+      "logLipschitzSamplingErrorPerB": 0.158575467,
+      "trials": [
+        {
+          "j": 0,
+          "tries": 0,
+          "mean": 0.032983222
+        },
+        {
+          "j": 1,
+          "tries": 0,
+          "mean": 0.051028409
+        },
+        {
+          "j": 2,
+          "tries": 1,
+          "mean": 0.012747248
+        },
+        {
+          "j": 3,
+          "tries": 6,
+          "mean": 0.051670183
+        },
+        {
+          "j": 4,
+          "tries": 3,
+          "mean": 0.037748301
+        },
+        {
+          "j": 5,
+          "tries": 0,
+          "mean": 0.028001011
+        },
+        {
+          "j": 6,
+          "tries": 0,
+          "mean": 0.050217081
+        },
+        {
+          "j": 7,
+          "tries": 5,
+          "mean": 0.022696818
+        }
+      ]
+    },
+    {
+      "B": 1024,
+      "logOldPerB": 5.986503512,
+      "logTerminalPerB": 11.948673615,
+      "partialPrimeDepths": 9,
+      "logPrefixFiberLowerPerB": 3.212747281,
+      "logLipschitzSamplingErrorPerB": 0.090532251,
+      "trials": [
+        {
+          "j": 0,
+          "tries": 0,
+          "mean": 0.014126847
+        },
+        {
+          "j": 1,
+          "tries": 0,
+          "mean": 0.027745497
+        },
+        {
+          "j": 2,
+          "tries": 0,
+          "mean": 0.037953202
+        },
+        {
+          "j": 3,
+          "tries": 2,
+          "mean": 0.042735813
+        },
+        {
+          "j": 4,
+          "tries": 3,
+          "mean": 0.038341063
+        },
+        {
+          "j": 5,
+          "tries": 4,
+          "mean": 0.02877356
+        },
+        {
+          "j": 6,
+          "tries": 3,
+          "mean": 0.020028136
+        },
+        {
+          "j": 7,
+          "tries": 2,
+          "mean": 0.015684231
+        }
+      ]
+    }
+  ],
+  "notes": "Exact integer partial-depth unit counts and source-preserving aliases on all native active grids from clock B onward. The comparison states do not retain the literal zero seed or its pre-B activation history. Seed diagnostics are deterministic, not independent random samples. Log capacity and mean diagnostics use floating arithmetic."
+}

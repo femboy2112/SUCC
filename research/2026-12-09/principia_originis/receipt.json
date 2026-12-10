@@ -1,0 +1,483 @@
+{
+  "schema": 1,
+  "counts": {
+    "sourceSteps": 2049,
+    "primeBirths": 1355,
+    "retardedPulses": 3867,
+    "terminalCharges": 1355,
+    "orderChecks": 1355,
+    "forbiddenChecks": 66,
+    "prebirthChecks": 66,
+    "binaryChecks": 132,
+    "rootHistograms": 42,
+    "lagCounts": 14,
+    "firstMomentDiagnostics": 10,
+    "secondMomentDiagnostics": 10,
+    "mixtureDiagnostics": 21,
+    "partitionCoefficients": 14,
+    "capacityChecks": 2049
+  },
+  "records": [
+    {
+      "B": 16,
+      "bank": 17,
+      "logProductPerB": 4.2102137597,
+      "S_scaled": 10.732950874,
+      "minOrder": 5,
+      "selectedMean": 0.172279467,
+      "uniformPowerBound": 0.3801470588,
+      "single": [
+        {
+          "p": 19,
+          "o": 9,
+          "mean": 0.0102642868,
+          "power": 0.0719458148,
+          "bound": 0.2348345588
+        },
+        {
+          "p": 113,
+          "o": 7,
+          "mean": 0.0040064,
+          "power": 0.0649641146,
+          "bound": 0.166455518
+        }
+      ],
+      "critical": [
+        {
+          "shift": -2,
+          "p0": 0.0026558372,
+          "limit": 0.000617979,
+          "mean": 0.0003948559,
+          "selectedPart": 0.0004575462
+        },
+        {
+          "shift": 0,
+          "p0": 0.381098516,
+          "limit": 0.3678794412,
+          "mean": 0.0643666463,
+          "selectedPart": 0.0656554492
+        },
+        {
+          "shift": 2,
+          "p0": 0.8740155154,
+          "limit": 0.8734230185,
+          "mean": 0.150171793,
+          "selectedPart": 0.1505749272
+        }
+      ],
+      "birthProfile": [
+        {
+          "u": 0.125,
+          "weightedFraction": 0
+        },
+        {
+          "u": 0.25,
+          "weightedFraction": 0.0272452069
+        },
+        {
+          "u": 0.5,
+          "weightedFraction": 0.2805247225
+        },
+        {
+          "u": 0.75,
+          "weightedFraction": 0.526740666
+        },
+        {
+          "u": 1,
+          "weightedFraction": 1
+        }
+      ]
+    },
+    {
+      "B": 32,
+      "bank": 30,
+      "logProductPerB": 4.3167819613,
+      "S_scaled": 11.4734811626,
+      "minOrder": 5,
+      "selectedMean": 0.1656962331,
+      "uniformPowerBound": 0.2883928571,
+      "single": [
+        {
+          "p": 37,
+          "o": 9,
+          "mean": 0.0050944872,
+          "power": 0.0307648158,
+          "bound": 0.1704241071
+        },
+        {
+          "p": 241,
+          "o": 6,
+          "mean": 0.0003512478,
+          "power": 0.0431972554,
+          "bound": 0.1763369508
+        }
+      ],
+      "critical": [
+        {
+          "shift": -2,
+          "p0": 0.0015867631,
+          "limit": 0.000617979,
+          "mean": 0.0002450914,
+          "selectedPart": 0.0002629207
+        },
+        {
+          "shift": 0,
+          "p0": 0.3755628603,
+          "limit": 0.3678794412,
+          "mean": 0.0616414186,
+          "selectedPart": 0.0622293513
+        },
+        {
+          "shift": 2,
+          "p0": 0.8737632598,
+          "limit": 0.8734230185,
+          "mean": 0.14459343,
+          "selectedPart": 0.1447792808
+        }
+      ],
+      "birthProfile": [
+        {
+          "u": 0.125,
+          "weightedFraction": 0
+        },
+        {
+          "u": 0.25,
+          "weightedFraction": 0.0542772861
+        },
+        {
+          "u": 0.5,
+          "weightedFraction": 0.2646017699
+        },
+        {
+          "u": 0.75,
+          "weightedFraction": 0.5828908555
+        },
+        {
+          "u": 1,
+          "weightedFraction": 1
+        }
+      ]
+    },
+    {
+      "B": 64,
+      "bank": 57,
+      "logProductPerB": 4.7300123605,
+      "S_scaled": 13.4138194371,
+      "minOrder": 4,
+      "selectedMean": 0.0921829449,
+      "uniformPowerBound": 0.2963942308,
+      "single": [
+        {
+          "p": 67,
+          "o": 33,
+          "mean": 0.0017531328,
+          "power": 0.0146993457,
+          "bound": 0.0615309495
+        },
+        {
+          "p": 509,
+          "o": 127,
+          "mean": 0.0001419478,
+          "power": 0.0156600401,
+          "bound": 0.0195697732
+        }
+      ],
+      "critical": [
+        {
+          "shift": -2,
+          "p0": 0.0010606459,
+          "limit": 0.000617979,
+          "mean": 0.000094892,
+          "selectedPart": 0.0000977735
+        },
+        {
+          "shift": 0,
+          "p0": 0.3719250437,
+          "limit": 0.3678794412,
+          "mean": 0.0341466055,
+          "selectedPart": 0.0342851458
+        },
+        {
+          "shift": 2,
+          "p0": 0.8736006013,
+          "limit": 0.8734230185,
+          "mean": 0.0804869582,
+          "selectedPart": 0.0805310761
+        }
+      ],
+      "birthProfile": [
+        {
+          "u": 0.125,
+          "weightedFraction": 0
+        },
+        {
+          "u": 0.25,
+          "weightedFraction": 0.0431458633
+        },
+        {
+          "u": 0.5,
+          "weightedFraction": 0.2318522443
+        },
+        {
+          "u": 0.75,
+          "weightedFraction": 0.5727802589
+        },
+        {
+          "u": 1,
+          "weightedFraction": 1
+        }
+      ]
+    },
+    {
+      "B": 127,
+      "bank": 102,
+      "logProductPerB": 4.8375014253,
+      "S_scaled": 14.5797146708,
+      "minOrder": 6,
+      "selectedMean": 0.0404634038,
+      "uniformPowerBound": 0.1900445584,
+      "single": [
+        {
+          "p": 131,
+          "o": 65,
+          "mean": 0.0006282764,
+          "power": 0.0075751525,
+          "bound": 0.0310659071
+        },
+        {
+          "p": 1013,
+          "o": 23,
+          "mean": 0.0000854694,
+          "power": 0.0100205535,
+          "bound": 0.045812327
+        }
+      ],
+      "critical": [
+        {
+          "shift": -2,
+          "p0": 0.0008493246,
+          "limit": 0.000617979,
+          "mean": 0.0000338041,
+          "selectedPart": 0.0000343666
+        },
+        {
+          "shift": 0,
+          "p0": 0.3701585987,
+          "limit": 0.3678794412,
+          "mean": 0.0149444677,
+          "selectedPart": 0.0149778768
+        },
+        {
+          "shift": 2,
+          "p0": 0.8735226561,
+          "limit": 0.8734230185,
+          "mean": 0.0353350198,
+          "selectedPart": 0.0353456999
+        }
+      ],
+      "birthProfile": [
+        {
+          "u": 0.125,
+          "weightedFraction": 0
+        },
+        {
+          "u": 0.25,
+          "weightedFraction": 0.0385217535
+        },
+        {
+          "u": 0.5,
+          "weightedFraction": 0.231872116
+        },
+        {
+          "u": 0.75,
+          "weightedFraction": 0.5421679301
+        },
+        {
+          "u": 1,
+          "weightedFraction": 1
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "bank": 183,
+      "logProductPerB": 4.798385347,
+      "S_scaled": 14.691048037,
+      "minOrder": 11,
+      "selectedMean": 0.0318080138,
+      "uniformPowerBound": 0.1024781762,
+      "single": [
+        {
+          "p": 263,
+          "o": 131,
+          "mean": 0.0003548778,
+          "power": 0.0039997259,
+          "bound": 0.0153837825
+        },
+        {
+          "p": 2029,
+          "o": 507,
+          "mean": 0.0000039494,
+          "power": 0.0039088286,
+          "bound": 0.0048929298
+        }
+      ],
+      "critical": [
+        {
+          "shift": -2,
+          "p0": 0.0007416937,
+          "limit": 0.000617979,
+          "mean": 0.0000233734,
+          "selectedPart": 0.0000235918
+        },
+        {
+          "shift": 0,
+          "p0": 0.3691532115,
+          "limit": 0.3678794412,
+          "mean": 0.011727262,
+          "selectedPart": 0.0117420304
+        },
+        {
+          "shift": 2,
+          "p0": 0.873478574,
+          "limit": 0.8734230185,
+          "mean": 0.0277788868,
+          "selectedPart": 0.0277836185
+        }
+      ],
+      "birthProfile": [
+        {
+          "u": 0.125,
+          "weightedFraction": 0
+        },
+        {
+          "u": 0.25,
+          "weightedFraction": 0.0428965541
+        },
+        {
+          "u": 0.5,
+          "weightedFraction": 0.2606046295
+        },
+        {
+          "u": 0.75,
+          "weightedFraction": 0.5690935166
+        },
+        {
+          "u": 1,
+          "weightedFraction": 1
+        }
+      ]
+    },
+    {
+      "B": 511,
+      "bank": 338,
+      "logProductPerB": 4.9044134717,
+      "S_scaled": 15.4738850197,
+      "minOrder": 11,
+      "selectedMean": 0.0329832218,
+      "uniformPowerBound": 0.0967196026,
+      "single": [],
+      "critical": [
+        {
+          "shift": -2,
+          "p0": 0.0006831934,
+          "limit": 0.000617979,
+          "mean": 0.0000224532,
+          "selectedPart": 0.0000225339
+        },
+        {
+          "shift": 0,
+          "p0": 0.3685685867,
+          "limit": 0.3678794412,
+          "mean": 0.0121506802,
+          "selectedPart": 0.0121565795
+        },
+        {
+          "shift": 2,
+          "p0": 0.8734530342,
+          "limit": 0.8734230185,
+          "mean": 0.0288074028,
+          "selectedPart": 0.0288092952
+        }
+      ],
+      "birthProfile": [
+        {
+          "u": 0.125,
+          "weightedFraction": 0
+        },
+        {
+          "u": 0.25,
+          "weightedFraction": 0.043375387
+        },
+        {
+          "u": 0.5,
+          "weightedFraction": 0.243093863
+        },
+        {
+          "u": 0.75,
+          "weightedFraction": 0.5804442647
+        },
+        {
+          "u": 1,
+          "weightedFraction": 1
+        }
+      ]
+    },
+    {
+      "B": 1024,
+      "bank": 625,
+      "logProductPerB": 4.9524765799,
+      "S_scaled": 15.9919377833,
+      "minOrder": 11,
+      "selectedMean": 0.0141268474,
+      "uniformPowerBound": 0.093829288,
+      "single": [],
+      "critical": [
+        {
+          "shift": -2,
+          "p0": 0.0006528689,
+          "limit": 0.000617979,
+          "mean": 0.0000092033,
+          "selectedPart": 0.000009223
+        },
+        {
+          "shift": 0,
+          "p0": 0.3682534237,
+          "limit": 0.3678794412,
+          "mean": 0.0052007573,
+          "selectedPart": 0.0052022599
+        },
+        {
+          "shift": 2,
+          "p0": 0.8734392954,
+          "limit": 0.8734230185,
+          "mean": 0.0123384612,
+          "selectedPart": 0.0123389436
+        }
+      ],
+      "birthProfile": [
+        {
+          "u": 0.125,
+          "weightedFraction": 0
+        },
+        {
+          "u": 0.25,
+          "weightedFraction": 0.0413397536
+        },
+        {
+          "u": 0.5,
+          "weightedFraction": 0.2457410877
+        },
+        {
+          "u": 0.75,
+          "weightedFraction": 0.5573599932
+        },
+        {
+          "u": 1,
+          "weightedFraction": 1
+        }
+      ]
+    }
+  ],
+  "notes": "Exact BigInt source, first-activation, unit, retarded-charge and modular-order assertions. Root count array uses uint8 (only resonant count is checked modulo 256). Trigonometric and log/critical outputs are floating diagnostics, not interval certificates. No selected normality inference."
+}

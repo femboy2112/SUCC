@@ -1,0 +1,297 @@
+{
+  "checks": {
+    "Machin and split-lane digest vs rational recurrence": 1,
+    "Machin nearest integer agrees at both endpoints": 12289,
+    "all true integers are on the safe side of the seam": 1,
+    "blind prequential vs factorial": 24,
+    "clock prequential vs factorial": 24,
+    "exact bit interval": 48,
+    "nonempty held out suffix": 1
+  },
+  "digest": "6dbceed35d994ebaed7747114c554c4c4d76aa6dcbf8a9f85c3c89b6c8536be6",
+  "last": 12289,
+  "scope": "Log2 of likelihood ratios in half-open integer bounds, no energy inference",
+  "scores": {
+    "16": {
+      "lock": [
+        {
+          "active_bits": [
+            605,
+            606
+          ],
+          "all_bits": [
+            605,
+            606
+          ],
+          "n": 256
+        },
+        {
+          "active_bits": [
+            1459,
+            1460
+          ],
+          "all_bits": [
+            1459,
+            1460
+          ],
+          "n": 513
+        },
+        {
+          "active_bits": [
+            3295,
+            3296
+          ],
+          "all_bits": [
+            3295,
+            3296
+          ],
+          "n": 1021
+        },
+        {
+          "active_bits": [
+            15147,
+            15148
+          ],
+          "all_bits": [
+            15147,
+            15148
+          ],
+          "n": 4093
+        },
+        {
+          "active_bits": [
+            31312,
+            31313
+          ],
+          "all_bits": [
+            31312,
+            31313
+          ],
+          "n": 8191
+        },
+        {
+          "active_bits": [
+            47569,
+            47570
+          ],
+          "all_bits": [
+            47569,
+            47570
+          ],
+          "n": 12289
+        }
+      ],
+      "selected": [
+        {
+          "active_bits": [
+            -12,
+            -11
+          ],
+          "all_bits": [
+            -12,
+            -11
+          ],
+          "n": 256
+        },
+        {
+          "active_bits": [
+            -44,
+            -43
+          ],
+          "all_bits": [
+            -44,
+            -43
+          ],
+          "n": 513
+        },
+        {
+          "active_bits": [
+            -118,
+            -117
+          ],
+          "all_bits": [
+            -118,
+            -117
+          ],
+          "n": 1021
+        },
+        {
+          "active_bits": [
+            -276,
+            -275
+          ],
+          "all_bits": [
+            -276,
+            -275
+          ],
+          "n": 4093
+        },
+        {
+          "active_bits": [
+            -400,
+            -399
+          ],
+          "all_bits": [
+            -400,
+            -399
+          ],
+          "n": 8191
+        },
+        {
+          "active_bits": [
+            -467,
+            -466
+          ],
+          "all_bits": [
+            -467,
+            -466
+          ],
+          "n": 12289
+        }
+      ]
+    },
+    "256": {
+      "lock": [
+        {
+          "active_bits": [
+            0,
+            1
+          ],
+          "all_bits": [
+            142,
+            143
+          ],
+          "n": 256
+        },
+        {
+          "active_bits": [
+            336,
+            337
+          ],
+          "all_bits": [
+            477,
+            478
+          ],
+          "n": 513
+        },
+        {
+          "active_bits": [
+            1336,
+            1337
+          ],
+          "all_bits": [
+            1478,
+            1479
+          ],
+          "n": 1021
+        },
+        {
+          "active_bits": [
+            11554,
+            11555
+          ],
+          "all_bits": [
+            11695,
+            11696
+          ],
+          "n": 4093
+        },
+        {
+          "active_bits": [
+            29960,
+            29961
+          ],
+          "all_bits": [
+            30101,
+            30102
+          ],
+          "n": 8191
+        },
+        {
+          "active_bits": [
+            51029,
+            51030
+          ],
+          "all_bits": [
+            51170,
+            51171
+          ],
+          "n": 12289
+        }
+      ],
+      "selected": [
+        {
+          "active_bits": [
+            0,
+            1
+          ],
+          "all_bits": [
+            37,
+            38
+          ],
+          "n": 256
+        },
+        {
+          "active_bits": [
+            43,
+            44
+          ],
+          "all_bits": [
+            80,
+            81
+          ],
+          "n": 513
+        },
+        {
+          "active_bits": [
+            99,
+            100
+          ],
+          "all_bits": [
+            136,
+            137
+          ],
+          "n": 1021
+        },
+        {
+          "active_bits": [
+            236,
+            237
+          ],
+          "all_bits": [
+            273,
+            274
+          ],
+          "n": 4093
+        },
+        {
+          "active_bits": [
+            220,
+            221
+          ],
+          "all_bits": [
+            256,
+            257
+          ],
+          "n": 8191
+        },
+        {
+          "active_bits": [
+            74,
+            75
+          ],
+          "all_bits": [
+            111,
+            112
+          ],
+          "n": 12289
+        }
+      ]
+    }
+  },
+  "terms_5_239": [
+    10595,
+    3114
+  ],
+  "width_bits_at_16_to_last_plus_16": 22
+}

@@ -1,0 +1,260 @@
+{
+  "scope": "literal modular four-pole zero seed plus separate finite changed-seed lock, exact source steps and finite trigonometric diagnostics; not asymptotic proof",
+  "M": 2048,
+  "steps": 2048,
+  "unrolled": 48,
+  "denominatorBits": 17692,
+  "lockModulusBits": 25884,
+  "rows": [
+    {
+      "B": 64,
+      "h": 1,
+      "C": -0.08611000775919274,
+      "lockedC": 0.9999999999999473,
+      "conditionalGammaC": -0.36338107223714994,
+      "unfoldedShellProbability": 0.03125,
+      "log10PassiveFilterSuccess": -429.47320945611665,
+      "conductance": 0.007414933436288233
+    },
+    {
+      "B": 64,
+      "h": 2,
+      "C": -0.007977242045505876,
+      "lockedC": 0.99999999999979,
+      "conditionalGammaC": -0.7351201891474629,
+      "unfoldedShellProbability": 0.03125,
+      "log10PassiveFilterSuccess": -429.47320945611665,
+      "conductance": 0.00006363639065258678
+    },
+    {
+      "B": 64,
+      "h": 3,
+      "C": 0.04597861507684213,
+      "lockedC": 0.9999999999995274,
+      "conditionalGammaC": 0.8985577392889827,
+      "unfoldedShellProbability": 0.03125,
+      "log10PassiveFilterSuccess": -429.47320945611665,
+      "conductance": 0.0021140330443844145
+    },
+    {
+      "B": 64,
+      "h": 5,
+      "C": 0.017913147527269066,
+      "lockedC": 0.9999999999986875,
+      "conditionalGammaC": -0.957956244113331,
+      "unfoldedShellProbability": 0.03125,
+      "log10PassiveFilterSuccess": -429.47320945611665,
+      "conductance": 0.00032088085433370583
+    },
+    {
+      "B": 64,
+      "h": 17,
+      "C": 0.016912371745435615,
+      "lockedC": 0.9999999999848268,
+      "conditionalGammaC": -0.04431196547713033,
+      "unfoldedShellProbability": 0.03125,
+      "log10PassiveFilterSuccess": -429.47320945611665,
+      "conductance": 0.0002860283180558089
+    },
+    {
+      "B": 256,
+      "h": 1,
+      "C": -0.021664357312327187,
+      "lockedC": 1,
+      "conditionalGammaC": 0.9695520107682889,
+      "unfoldedShellProbability": 0.125,
+      "log10PassiveFilterSuccess": -2330.7813110492416,
+      "conductance": 0.00046934437775618447
+    },
+    {
+      "B": 256,
+      "h": 2,
+      "C": -0.04438972668489946,
+      "lockedC": 1,
+      "conditionalGammaC": 0.8801445274695185,
+      "unfoldedShellProbability": 0.125,
+      "log10PassiveFilterSuccess": -2330.7813110492416,
+      "conductance": 0.0019704478351600754
+    },
+    {
+      "B": 256,
+      "h": 3,
+      "C": 0.07225145692803463,
+      "lockedC": 1,
+      "conditionalGammaC": 0.737186519034873,
+      "unfoldedShellProbability": 0.125,
+      "log10PassiveFilterSuccess": -2330.7813110492416,
+      "conductance": 0.005220273028223643
+    },
+    {
+      "B": 256,
+      "h": 5,
+      "C": 0.06473825323023405,
+      "lockedC": 0.9999999999999999,
+      "conditionalGammaC": 0.3281084962372849,
+      "unfoldedShellProbability": 0.125,
+      "log10PassiveFilterSuccess": -2330.7813110492416,
+      "conductance": 0.0041910414313019095
+    },
+    {
+      "B": 256,
+      "h": 17,
+      "C": -0.025484196555160005,
+      "lockedC": 0.9999999999999973,
+      "conditionalGammaC": -0.4866799626724245,
+      "unfoldedShellProbability": 0.125,
+      "log10PassiveFilterSuccess": -2330.7813110492416,
+      "conductance": 0.000649444274062029
+    },
+    {
+      "B": 512,
+      "h": 1,
+      "C": -0.0048443620923657215,
+      "lockedC": 1,
+      "conditionalGammaC": -0.9839236181121157,
+      "unfoldedShellProbability": 0.25,
+      "log10PassiveFilterSuccess": -5276.8655620534555,
+      "conductance": 0.00002346784408194999
+    },
+    {
+      "B": 512,
+      "h": 2,
+      "C": 0.01405030913018795,
+      "lockedC": 1,
+      "conditionalGammaC": 0.936211375541282,
+      "unfoldedShellProbability": 0.25,
+      "log10PassiveFilterSuccess": -5276.8655620534555,
+      "conductance": 0.00019741118665384284
+    },
+    {
+      "B": 512,
+      "h": 3,
+      "C": 0.04373506536684695,
+      "lockedC": 1,
+      "conditionalGammaC": -0.8583973613818473,
+      "unfoldedShellProbability": 0.25,
+      "log10PassiveFilterSuccess": -5276.8655620534555,
+      "conductance": 0.0019127559426423758
+    },
+    {
+      "B": 512,
+      "h": 5,
+      "C": -0.005392498746192396,
+      "lockedC": 1,
+      "conditionalGammaC": -0.6233592280422054,
+      "unfoldedShellProbability": 0.25,
+      "log10PassiveFilterSuccess": -5276.8655620534555,
+      "conductance": 0.000029079042727686563
+    },
+    {
+      "B": 512,
+      "h": 17,
+      "C": -0.03918972707845893,
+      "lockedC": 1,
+      "conditionalGammaC": 0.9960212181977587,
+      "unfoldedShellProbability": 0.25,
+      "log10PassiveFilterSuccess": -5276.8655620534555,
+      "conductance": 0.001535834708484097
+    },
+    {
+      "B": 768,
+      "h": 1,
+      "C": -0.004117490404818024,
+      "lockedC": 1.0000000000000113,
+      "conditionalGammaC": 0.014940371148154831,
+      "unfoldedShellProbability": 0.375,
+      "log10PassiveFilterSuccess": -8455.647492440768,
+      "conductance": 0.000016953727233768497
+    },
+    {
+      "B": 768,
+      "h": 2,
+      "C": 0.010786734928764934,
+      "lockedC": 1.0000000000000113,
+      "conditionalGammaC": -0.9995504836302239,
+      "unfoldedShellProbability": 0.375,
+      "log10PassiveFilterSuccess": -8455.647492440768,
+      "conductance": 0.00011635365042343744
+    },
+    {
+      "B": 768,
+      "h": 3,
+      "C": 0.02716406109556461,
+      "lockedC": 1.0000000000000113,
+      "conditionalGammaC": -0.044801590899682164,
+      "unfoldedShellProbability": 0.375,
+      "log10PassiveFilterSuccess": -8455.647492440768,
+      "conductance": 0.0007378862152035669
+    },
+    {
+      "B": 768,
+      "h": 5,
+      "C": -0.044215675715248676,
+      "lockedC": 1.0000000000000113,
+      "conditionalGammaC": 0.07462761661310421,
+      "unfoldedShellProbability": 0.375,
+      "log10PassiveFilterSuccess": -8455.647492440768,
+      "conductance": 0.0019550259789560317
+    },
+    {
+      "B": 768,
+      "h": 17,
+      "C": -0.03791984509479497,
+      "lockedC": 1.0000000000000113,
+      "conditionalGammaC": 0.2512455197900881,
+      "unfoldedShellProbability": 0.375,
+      "log10PassiveFilterSuccess": -8455.647492440768,
+      "conductance": 0.0014379146520132463
+    },
+    {
+      "B": 1024,
+      "h": 1,
+      "C": -0.0029172593423946814,
+      "lockedC": 1,
+      "conditionalGammaC": -0.9530496889016854,
+      "unfoldedShellProbability": 0.5,
+      "log10PassiveFilterSuccess": -11785.543601210626,
+      "conductance": 0.000008510402070789048
+    },
+    {
+      "B": 1024,
+      "h": 2,
+      "C": -0.010094938367776068,
+      "lockedC": 1,
+      "conditionalGammaC": 0.8166099815930411,
+      "unfoldedShellProbability": 0.5,
+      "log10PassiveFilterSuccess": -11785.543601210626,
+      "conductance": 0.00010190778064919734
+    },
+    {
+      "B": 1024,
+      "h": 3,
+      "C": -0.020123806256882135,
+      "lockedC": 1,
+      "conditionalGammaC": -0.6034939057712297,
+      "unfoldedShellProbability": 0.5,
+      "log10PassiveFilterSuccess": -11785.543601210626,
+      "conductance": 0.00040496757826452855
+    },
+    {
+      "B": 1024,
+      "h": 5,
+      "C": -0.022834891390721087,
+      "lockedC": 1,
+      "conditionalGammaC": -0.03258865398412033,
+      "unfoldedShellProbability": 0.5,
+      "log10PassiveFilterSuccess": -11785.543601210626,
+      "conductance": 0.000521432264826028
+    },
+    {
+      "B": 1024,
+      "h": 17,
+      "C": 0.025477725273605197,
+      "lockedC": 0.9999999999999999,
+      "conditionalGammaC": -0.49470425014647196,
+      "unfoldedShellProbability": 0.5,
+      "log10PassiveFilterSuccess": -11785.543601210626,
+      "conductance": 0.000649114485117301
+    }
+  ]
+}

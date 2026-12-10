@@ -1,0 +1,22 @@
+{
+  "exact_counts": {
+    "off_shell_identities": 90,
+    "action_gauge": 12,
+    "finite_path_contractions": 45,
+    "finite_fourier_contractions": 45,
+    "source_contracts": 42,
+    "source_gauge": 42,
+    "carry_vertices": 588,
+    "carry_boundary": 40,
+    "carry_ward": 40,
+    "charged_control": 16,
+    "maximal_entanglement_character_checks": 493
+  },
+  "decisive_mutation_failures": {
+    "wrong_source_sign": 12,
+    "wrong_carry_weight": 294,
+    "deleted_boundary": 3
+  },
+  "source": "literal g(n), n<=64; no normality or actual-force claim",
+  "scope": "All checks integer/rational. Fourier identities exact exponent or character checks, no root-of-unity floating approximations."
+}

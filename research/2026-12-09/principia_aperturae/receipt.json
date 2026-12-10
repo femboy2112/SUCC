@@ -1,0 +1,615 @@
+{
+  "counts": {
+    "smallSieveBounds": 7200,
+    "smallPartialDepth": 23,
+    "screenAliases": 75,
+    "activationChecks": 29880,
+    "exactTargetBlocks": 75
+  },
+  "rows": [
+    {
+      "B": 32,
+      "oldPrimes": 36,
+      "chosenOrder": 2,
+      "oldFineRelativeError": 85469803800000000,
+      "improvedFineRelativeError": 829580810,
+      "allBlocksCertified": false,
+      "tailBoundEtaQuarter": 1,
+      "exactTailNontrivial": false,
+      "oldCapacityPerB": 5.23965506,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": false
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": false
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": false
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": false
+        },
+        {
+          "prefix": "zero",
+          "target": 4,
+          "found": false
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": false
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": false
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": false
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": false
+        },
+        {
+          "prefix": "middle",
+          "target": 4,
+          "found": false
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": false
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": false
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": false
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": false
+        },
+        {
+          "prefix": "last",
+          "target": 4,
+          "found": false
+        }
+      ]
+    },
+    {
+      "B": 64,
+      "oldPrimes": 67,
+      "chosenOrder": 2,
+      "oldFineRelativeError": 13198082200000000000,
+      "improvedFineRelativeError": 204.351572,
+      "allBlocksCertified": false,
+      "tailBoundEtaQuarter": 1,
+      "exactTailNontrivial": false,
+      "oldCapacityPerB": 5.64865634,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "zero",
+          "target": 4,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 4,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 4,
+          "found": true,
+          "tries": 0
+        }
+      ]
+    },
+    {
+      "B": 127,
+      "oldPrimes": 127,
+      "chosenOrder": 8,
+      "oldFineRelativeError": 6.34692742e+21,
+      "improvedFineRelativeError": 0.0000787758963,
+      "allBlocksCertified": true,
+      "tailBoundEtaQuarter": 1,
+      "exactTailNontrivial": false,
+      "oldCapacityPerB": 5.87857125,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 6
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 4,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 4
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 6
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 3
+        },
+        {
+          "prefix": "middle",
+          "target": 4,
+          "found": true,
+          "tries": 6
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 5
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 4,
+          "found": true,
+          "tries": 0
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "oldPrimes": 227,
+      "chosenOrder": 12,
+      "oldFineRelativeError": 1.13326671e+38,
+      "improvedFineRelativeError": 1.31264851e-10,
+      "allBlocksCertified": true,
+      "tailBoundEtaQuarter": 0.5,
+      "exactTailNontrivial": true,
+      "oldCapacityPerB": 5.83430033,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 4,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 5
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 4,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 4,
+          "found": true,
+          "tries": 0
+        }
+      ]
+    },
+    {
+      "B": 511,
+      "oldPrimes": 425,
+      "chosenOrder": 34,
+      "oldFineRelativeError": 4.97654692e+36,
+      "improvedFineRelativeError": 2.43364613e-41,
+      "allBlocksCertified": true,
+      "tailBoundEtaQuarter": 0.03125,
+      "exactTailNontrivial": true,
+      "oldCapacityPerB": 5.96542849,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 4,
+          "found": true,
+          "tries": 7
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "middle",
+          "target": 4,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 4,
+          "found": true,
+          "tries": 0
+        }
+      ]
+    },
+    {
+      "B": 1024,
+      "oldPrimes": 784,
+      "chosenOrder": 48,
+      "oldFineRelativeError": 5.84024386e+41,
+      "improvedFineRelativeError": 1.76314285e-65,
+      "allBlocksCertified": true,
+      "tailBoundEtaQuarter": 0.000122070312,
+      "exactTailNontrivial": true,
+      "oldCapacityPerB": 5.98650351,
+      "trials": [
+        {
+          "prefix": "zero",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "zero",
+          "target": 1,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "zero",
+          "target": 2,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "zero",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "zero",
+          "target": 4,
+          "found": true,
+          "tries": 2
+        },
+        {
+          "prefix": "middle",
+          "target": 0,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 1,
+          "found": true,
+          "tries": 3
+        },
+        {
+          "prefix": "middle",
+          "target": 2,
+          "found": true,
+          "tries": 3
+        },
+        {
+          "prefix": "middle",
+          "target": 3,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "middle",
+          "target": 4,
+          "found": true,
+          "tries": 0
+        },
+        {
+          "prefix": "last",
+          "target": 0,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 1,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 2,
+          "found": true,
+          "tries": 4
+        },
+        {
+          "prefix": "last",
+          "target": 3,
+          "found": true,
+          "tries": 1
+        },
+        {
+          "prefix": "last",
+          "target": 4,
+          "found": true,
+          "tries": 0
+        }
+      ]
+    }
+  ],
+  "notes": "All count bounds, alias checks and nontriviality decisions use exact BigInt. Displayed logarithms and ratios are floating diagnostics. Targets: zero, all-F, repeating-5, actual raw terminal block, deterministic polynomial word. No stochastic sampling or selected normality claim."
+}

@@ -1,0 +1,114 @@
+{
+  "checks": 147,
+  "rows": [
+    {
+      "B": 8,
+      "k": 1,
+      "L": 4,
+      "maximum_NW_error_ratio": 0.20553359190822917,
+      "Neg_partial_40": 0.2907965136325067,
+      "certificate_lower": 0.0,
+      "certificate_upper": 1.6789082897102237
+    },
+    {
+      "B": 8,
+      "k": 1,
+      "L": 8,
+      "maximum_NW_error_ratio": 0.20597527481925937,
+      "Neg_partial_40": 0.2907965136325067,
+      "certificate_lower": 0.0,
+      "certificate_upper": 1.6763448975745368
+    },
+    {
+      "B": 8,
+      "k": 2,
+      "L": 4,
+      "maximum_NW_error_ratio": 0.01795380865617641,
+      "Neg_partial_40": 0.2164240202602246,
+      "certificate_lower": 0.0,
+      "certificate_upper": 21.40634141797746
+    },
+    {
+      "B": 8,
+      "k": 2,
+      "L": 8,
+      "maximum_NW_error_ratio": 0.018138260677389925,
+      "Neg_partial_40": 0.2164240202602246,
+      "certificate_lower": 0.0,
+      "certificate_upper": 21.36840501347542
+    },
+    {
+      "B": 16,
+      "k": 1,
+      "L": 4,
+      "maximum_NW_error_ratio": 0.26473948795870605,
+      "Neg_partial_40": 0.2560814700758046,
+      "certificate_lower": 0.0,
+      "certificate_upper": 0.9583066732193507
+    },
+    {
+      "B": 16,
+      "k": 1,
+      "L": 8,
+      "maximum_NW_error_ratio": 0.26564811725526116,
+      "Neg_partial_40": 0.2560814700758046,
+      "certificate_lower": 0.0,
+      "certificate_upper": 0.9555973854428518
+    },
+    {
+      "B": 16,
+      "k": 2,
+      "L": 4,
+      "maximum_NW_error_ratio": 0.03267071697810299,
+      "Neg_partial_40": 0.2235690326054393,
+      "certificate_lower": 0.0,
+      "certificate_upper": 10.810671059263491
+    },
+    {
+      "B": 16,
+      "k": 2,
+      "L": 8,
+      "maximum_NW_error_ratio": 0.032495319678862156,
+      "Neg_partial_40": 0.2235690326054393,
+      "certificate_lower": 0.0,
+      "certificate_upper": 10.770677703711389
+    },
+    {
+      "B": 32,
+      "k": 1,
+      "L": 4,
+      "maximum_NW_error_ratio": 0.1779634891326738,
+      "Neg_partial_40": 0.12789281791345966,
+      "certificate_lower": 0.0,
+      "certificate_upper": 0.4791006720002598
+    },
+    {
+      "B": 32,
+      "k": 1,
+      "L": 8,
+      "maximum_NW_error_ratio": 0.1796374333304499,
+      "Neg_partial_40": 0.12789281791345966,
+      "certificate_lower": 0.0,
+      "certificate_upper": 0.47647848882734467
+    },
+    {
+      "B": 32,
+      "k": 2,
+      "L": 4,
+      "maximum_NW_error_ratio": 0.01480675116217719,
+      "Neg_partial_40": 0.1877709503174471,
+      "certificate_lower": 0.0,
+      "certificate_upper": 5.4498817619931215
+    },
+    {
+      "B": 32,
+      "k": 2,
+      "L": 8,
+      "maximum_NW_error_ratio": 0.014952882388703544,
+      "Neg_partial_40": 0.1877709503174471,
+      "certificate_lower": 0.0,
+      "certificate_upper": 5.412186690243523
+    }
+  ],
+  "scope": "Exact Fraction source and 180-decimal mpmath phase calculations; not rigorous intervals. Finite thermal certificate verifies index, sign and harmonic scaling. Conservative bounds can be vacuous."
+}

@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "method": "exact BigInt rational jets, explicit metric inverse and all Ricci components; discrete selected-source retarded matrix, local scalar Ward identity, NEC counterexample and flux algebra",
+  "counts": {
+    "sourceSteps": 24,
+    "sourceSeedControls": 24,
+    "kineticChecks": 8,
+    "metricInverse": 384,
+    "ricciComponents": 408,
+    "einsteinComponents": 384,
+    "scalarEqs": 72,
+    "stressDivergence": 96,
+    "volumeTraceFlux": 24,
+    "tidalComponents": 32,
+    "wrongMetricControls": 8,
+    "retardedAdjoint": 1,
+    "retardedVariation": 73,
+    "cyclePolarization": 1,
+    "causalHessianControls": 1,
+    "wardChecks": 40,
+    "projectionNEC": 1,
+    "fluxShift": 36
+  },
+  "scope": "finite rational jet and matrix tests of declared models; not a continuum proof, actual physical calibration, BBP normality, or full repository validation"
+}

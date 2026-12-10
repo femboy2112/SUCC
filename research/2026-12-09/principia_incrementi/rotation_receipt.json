@@ -1,0 +1,71 @@
+{
+  "checks": {
+    "CRT sum": 224,
+    "crossing covered": 1136,
+    "direct versus 26M bins": 2912,
+    "eleven-mask mutation": 6,
+    "exact zero lock": 13,
+    "inserted crossings": 1,
+    "interior mutation": 1,
+    "literal mixed rows": 1,
+    "old prime": 1,
+    "order threshold": 1,
+    "permutation": 1,
+    "signed floor at strict hit": 4830
+  },
+  "coverage": [
+    {
+      "buffer": [
+        "1/12",
+        "17/12"
+      ],
+      "masks": 13,
+      "minimum_strict_hits": 1,
+      "strata": 670
+    },
+    {
+      "buffer": [
+        "7/80",
+        "113/80"
+      ],
+      "masks": 12,
+      "minimum_strict_hits": 1,
+      "strata": 466
+    }
+  ],
+  "literal": {
+    "B": 32,
+    "D": 3979125,
+    "M": 16,
+    "N": 257,
+    "clocks": 224,
+    "mixed_rows_by_mask": [
+      29,
+      34,
+      39,
+      27,
+      32,
+      28,
+      41,
+      27,
+      32,
+      27,
+      37,
+      33,
+      33
+    ],
+    "order": 65,
+    "prime": 131
+  },
+  "lock": {
+    "M": 16,
+    "clocks": 416,
+    "negative_masks": 2,
+    "positive_masks": 1
+  },
+  "mutation": {
+    "failed_masks": 11,
+    "magnitude": "89/1000",
+    "positive_phase": "499/1000"
+  }
+}

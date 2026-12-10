@@ -1,0 +1,51 @@
+{
+  "scope": "Exact rational arithmetic; sample complex means and oscillator checks floating only.",
+  "counts": {
+    "source_steps": 333,
+    "births": 12,
+    "terminal_units": 12,
+    "crt": 90,
+    "phase_error": 90,
+    "polynomial": 45,
+    "gauge_squares": 45,
+    "root_censuses": 18,
+    "root_values": 4028,
+    "linearizations": 672,
+    "katai_exact": 144,
+    "oscillator_numeric": 100
+  },
+  "maxRootRatio": 0.5,
+  "oscillatorMax": 2.220446049250313e-16,
+  "samples": [
+    {
+      "p": 2,
+      "q": 3,
+      "ell": 7,
+      "N": 8,
+      "T": 86,
+      "k": 3,
+      "raw_abs": 0.460800909241197,
+      "primary_abs": 0.20767337934807398
+    },
+    {
+      "p": 3,
+      "q": 5,
+      "ell": 7,
+      "N": 8,
+      "T": 86,
+      "k": 3,
+      "raw_abs": 0.44001114236156097,
+      "primary_abs": 0.08580848645591507
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "ell": 11,
+      "N": 8,
+      "T": 333,
+      "k": 3,
+      "raw_abs": 0.460800909241197,
+      "primary_abs": 0.6043126815345388
+    }
+  ]
+}

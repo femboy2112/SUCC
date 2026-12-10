@@ -1,0 +1,172 @@
+{
+  "status": "PASS",
+  "counts": {
+    "sourceSteps": 600,
+    "firstSecondCongruences": 50,
+    "birthResidues": 50,
+    "protectedClockSteps": 2624,
+    "terminalDepthChecks": 90,
+    "transportUpdates": 16390,
+    "noInjectionChecks": 14416,
+    "periodicReadoutChecks": 909,
+    "terminalCRTChecks": 9,
+    "binaryGluingChecks": 1639,
+    "commonWindowArithmetic": 8,
+    "regularDigitChecks": 1396,
+    "windingCRTRecoveries": 8,
+    "codeDistanceControls": 9,
+    "shortBudgetPrincipalChecks": 360,
+    "shortBudgetRegularChecks": 108,
+    "shortBudgetTerminalBounds": 9,
+    "shortBudgetCollisions": 9,
+    "orderLiftingChecks": 50
+  },
+  "commonWindows": {
+    "p37p73": {
+      "depths": [
+        6,
+        5
+      ],
+      "lo": "855242137",
+      "hi": "863779830",
+      "scope": "integer clock-window arithmetic only, not a source replay at these enormous clocks"
+    },
+    "p37p41": {
+      "depths": [
+        2,
+        2
+      ],
+      "lo": "561",
+      "hi": "570"
+    }
+  },
+  "reports": [
+    {
+      "N": 31,
+      "shell": 15,
+      "bankPrimes": 19,
+      "bankProductBits": 117,
+      "windingBits": 126,
+      "certifiedCapBits": 126,
+      "uniqueRecovery": false,
+      "detectedLockPorts": 19,
+      "certifiedMinimumDistance": 0,
+      "shortModulus": "132349",
+      "partitionCells": 2,
+      "repeatedPeriodChecks": 0
+    },
+    {
+      "N": 65,
+      "shell": 32,
+      "bankPrimes": 37,
+      "bankProductBits": 267,
+      "windingBits": 262,
+      "certifiedCapBits": 262,
+      "uniqueRecovery": true,
+      "detectedLockPorts": 37,
+      "certifiedMinimumDistance": 1,
+      "shortModulus": "132349",
+      "partitionCells": 4,
+      "repeatedPeriodChecks": 0
+    },
+    {
+      "N": 129,
+      "shell": 64,
+      "bankPrimes": 66,
+      "bankProductBits": 542,
+      "windingBits": 518,
+      "certifiedCapBits": 518,
+      "uniqueRecovery": true,
+      "detectedLockPorts": 64,
+      "certifiedMinimumDistance": 3,
+      "shortModulus": "132349",
+      "partitionCells": 4,
+      "repeatedPeriodChecks": 8
+    },
+    {
+      "N": 257,
+      "shell": 128,
+      "bankPrimes": 117,
+      "bankProductBits": 1077,
+      "windingBits": 1030,
+      "certifiedCapBits": 1030,
+      "uniqueRecovery": true,
+      "detectedLockPorts": 117,
+      "certifiedMinimumDistance": 5,
+      "shortModulus": "132349",
+      "partitionCells": 6,
+      "repeatedPeriodChecks": 20
+    },
+    {
+      "N": 513,
+      "shell": 256,
+      "bankPrimes": 212,
+      "bankProductBits": 2162,
+      "windingBits": 2054,
+      "certifiedCapBits": 2054,
+      "uniqueRecovery": true,
+      "detectedLockPorts": 212,
+      "certifiedMinimumDistance": 10,
+      "shortModulus": "132349",
+      "partitionCells": 4,
+      "repeatedPeriodChecks": 153
+    },
+    {
+      "N": 561,
+      "shell": 280,
+      "bankPrimes": 232,
+      "bankProductBits": 2394,
+      "windingBits": 2246,
+      "certifiedCapBits": 2246,
+      "uniqueRecovery": true,
+      "detectedLockPorts": 232,
+      "certifiedMinimumDistance": 14,
+      "shortModulus": "132349",
+      "partitionCells": 4,
+      "repeatedPeriodChecks": 170
+    },
+    {
+      "N": 563,
+      "shell": 281,
+      "bankPrimes": 232,
+      "bankProductBits": 2396,
+      "windingBits": 2254,
+      "certifiedCapBits": 2254,
+      "uniqueRecovery": true,
+      "detectedLockPorts": 232,
+      "certifiedMinimumDistance": 13,
+      "shortModulus": "132349",
+      "partitionCells": 4,
+      "repeatedPeriodChecks": 172
+    },
+    {
+      "N": 569,
+      "shell": 284,
+      "bankPrimes": 234,
+      "bankProductBits": 2420,
+      "windingBits": 2278,
+      "certifiedCapBits": 2278,
+      "uniqueRecovery": true,
+      "detectedLockPorts": 234,
+      "certifiedMinimumDistance": 13,
+      "shortModulus": "132349",
+      "partitionCells": 4,
+      "repeatedPeriodChecks": 178
+    },
+    {
+      "N": 599,
+      "shell": 299,
+      "bankPrimes": 247,
+      "bankProductBits": 2575,
+      "windingBits": 2398,
+      "certifiedCapBits": 2398,
+      "uniqueRecovery": true,
+      "detectedLockPorts": 247,
+      "certifiedMinimumDistance": 16,
+      "shortModulus": "132349",
+      "partitionCells": 4,
+      "repeatedPeriodChecks": 208
+    }
+  ],
+  "scope": "exact integer/rational source and controls only; no numerical Baker constants, asymptotic cancellation, or full repository gate claims"
+}

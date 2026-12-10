@@ -1,0 +1,369 @@
+{
+  "counts": {
+    "finiteFiberCases": 5797,
+    "exactZeroPlateaux": 2720,
+    "nontrivialToySectors": 2817,
+    "exactWitnessTraces": 392,
+    "actualActivationPoints": 40,
+    "exactThresholdChecks": 5444
+  },
+  "rows": [
+    {
+      "B": 64,
+      "onset": 34,
+      "onsetFraction": 0.53125,
+      "oldSeedPopulationLowerBitsPerB": 4.132547467070353,
+      "oldSeedPopulationUpperBitsPerB": 4.132547467070353,
+      "samples": [
+        {
+          "j": 0,
+          "ratio": 0,
+          "logGPerB": 0,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 16,
+          "ratio": 0.25,
+          "logGPerB": 1.7546389760978043,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 25,
+          "ratio": 0.390625,
+          "logGPerB": 3.010199921900715,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 28,
+          "ratio": 0.4375,
+          "logGPerB": 3.2200119143004704,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 29,
+          "ratio": 0.453125,
+          "logGPerB": 3.3424994734894855,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 30,
+          "ratio": 0.46875,
+          "logGPerB": 3.4653773819997085,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 32,
+          "ratio": 0.5,
+          "logGPerB": 3.6982144761091167,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 38,
+          "ratio": 0.59375,
+          "logGPerB": 4.729437037160355,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 0.7126960199226113,
+          "entropyUpperBitsPerB": 0.7294370371603549
+        },
+        {
+          "j": 48,
+          "ratio": 0.75,
+          "logGPerB": 6.049596515964084,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 2.0328554987263407,
+          "entropyUpperBitsPerB": 2.049596515964084
+        },
+        {
+          "j": 64,
+          "ratio": 1,
+          "logGPerB": 8.149288484308096,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 4.132547467070353,
+          "entropyUpperBitsPerB": 4.149288484308096
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "onset": 123,
+      "onsetFraction": 0.48046875,
+      "oldSeedPopulationLowerBitsPerB": 4.412446269395374,
+      "oldSeedPopulationUpperBitsPerB": 4.412446269395374,
+      "samples": [
+        {
+          "j": 0,
+          "ratio": 0,
+          "logGPerB": 0,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 64,
+          "ratio": 0.25,
+          "logGPerB": 2.031030224214578,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 102,
+          "ratio": 0.3984375,
+          "logGPerB": 3.2596386212644783,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 115,
+          "ratio": 0.44921875,
+          "logGPerB": 3.643642616483525,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 117,
+          "ratio": 0.45703125,
+          "logGPerB": 3.7513835614419335,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 120,
+          "ratio": 0.46875,
+          "logGPerB": 3.9019701645670657,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 128,
+          "ratio": 0.5,
+          "logGPerB": 4.255921041899404,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 0.2512511586727584,
+          "entropyUpperBitsPerB": 0.25592104189940373
+        },
+        {
+          "j": 153,
+          "ratio": 0.59765625,
+          "logGPerB": 5.100240654651325,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 1.0955707714246792,
+          "entropyUpperBitsPerB": 1.100240654651325
+        },
+        {
+          "j": 192,
+          "ratio": 0.75,
+          "logGPerB": 6.29405976404915,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 2.2893898808225046,
+          "entropyUpperBitsPerB": 2.2940597640491505
+        },
+        {
+          "j": 256,
+          "ratio": 1,
+          "logGPerB": 8.41711615262202,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 4.412446269395374,
+          "entropyUpperBitsPerB": 4.417116152622019
+        }
+      ]
+    },
+    {
+      "B": 1024,
+      "onset": 477,
+      "onsetFraction": 0.4658203125,
+      "oldSeedPopulationLowerBitsPerB": 4.635014569823061,
+      "oldSeedPopulationUpperBitsPerB": 4.635014569823061,
+      "samples": [
+        {
+          "j": 0,
+          "ratio": 0,
+          "logGPerB": 0,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 256,
+          "ratio": 0.25,
+          "logGPerB": 2.1034959591935505,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 409,
+          "ratio": 0.3994140625,
+          "logGPerB": 3.4615992372578517,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 460,
+          "ratio": 0.44921875,
+          "logGPerB": 3.8589389680204707,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 471,
+          "ratio": 0.4599609375,
+          "logGPerB": 3.9650905584313754,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 481,
+          "ratio": 0.4697265625,
+          "logGPerB": 4.033802292780055,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 0.03211793409340391,
+          "entropyUpperBitsPerB": 0.03380229278007712
+        },
+        {
+          "j": 512,
+          "ratio": 0.5,
+          "logGPerB": 4.293592371265978,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 0.2919080125793272,
+          "entropyUpperBitsPerB": 0.29359237126597837
+        },
+        {
+          "j": 614,
+          "ratio": 0.599609375,
+          "logGPerB": 5.12824839494783,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 1.1265640362611782,
+          "entropyUpperBitsPerB": 1.1282483949478297
+        },
+        {
+          "j": 768,
+          "ratio": 0.75,
+          "logGPerB": 6.405961049472896,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 2.4042766907862445,
+          "entropyUpperBitsPerB": 2.405961049472896
+        },
+        {
+          "j": 1024,
+          "ratio": 1,
+          "logGPerB": 8.636698928509713,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 4.635014569823061,
+          "entropyUpperBitsPerB": 4.636698928509712
+        }
+      ]
+    },
+    {
+      "B": 4096,
+      "onset": 1900,
+      "onsetFraction": 0.4638671875,
+      "oldSeedPopulationLowerBitsPerB": 4.6505475444789655,
+      "oldSeedPopulationUpperBitsPerB": 4.6505475444789655,
+      "samples": [
+        {
+          "j": 0,
+          "ratio": 0,
+          "logGPerB": 0,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 1024,
+          "ratio": 0.25,
+          "logGPerB": 2.1623916854162792,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 1638,
+          "ratio": 0.39990234375,
+          "logGPerB": 3.4588810921928657,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 1843,
+          "ratio": 0.449951171875,
+          "logGPerB": 3.892902539454166,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 1884,
+          "ratio": 0.4599609375,
+          "logGPerB": 3.9588986842021643,
+          "zeroCertified": true,
+          "entropyLowerBitsPerB": 0,
+          "entropyUpperBitsPerB": 0
+        },
+        {
+          "j": 1925,
+          "ratio": 0.469970703125,
+          "logGPerB": 4.064768174627156,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 0.06431256770938276,
+          "entropyUpperBitsPerB": 0.06476817462715599
+        },
+        {
+          "j": 2048,
+          "ratio": 0.5,
+          "logGPerB": 4.312789995720756,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 0.3123343888029826,
+          "entropyUpperBitsPerB": 0.3127899957207562
+        },
+        {
+          "j": 2457,
+          "ratio": 0.599853515625,
+          "logGPerB": 5.172520501565921,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 1.1720648946481473,
+          "entropyUpperBitsPerB": 1.1725205015659206
+        },
+        {
+          "j": 3072,
+          "ratio": 0.75,
+          "logGPerB": 6.50510779942548,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 2.5046521925077063,
+          "entropyUpperBitsPerB": 2.50510779942548
+        },
+        {
+          "j": 4096,
+          "ratio": 1,
+          "logGPerB": 8.65100315139674,
+          "zeroCertified": false,
+          "entropyLowerBitsPerB": 4.6505475444789655,
+          "entropyUpperBitsPerB": 4.651003151396739
+        }
+      ]
+    }
+  ],
+  "notes": "Exact integer support and matrix-numerator witness tests; actual lower/upper population and cap are exact integer certificates, displayed entropy values are floating log conversions. First G>S is support eligibility only, not proof of a populated two-history coset at that very finite clock. Coherent ensemble is hypothetical, not the selected zero seed."
+}

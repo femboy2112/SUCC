@@ -1,0 +1,91 @@
+{
+  "counts": {
+    "wardVertices": 1503,
+    "gaugeActions": 2505,
+    "graphCharacters": 501,
+    "mutatedLoopCharacters": 501,
+    "affineIntertwiners": 1503,
+    "affineCommutators": 1503,
+    "births": 1337,
+    "retardedCharges": 1337,
+    "localCharacterChecks": 4011,
+    "frequencyChecks": 2014,
+    "exactMomentHistograms": 128,
+    "nonpairingControls": 2
+  },
+  "rows": [
+    {
+      "B": 32,
+      "m": 30,
+      "logBankPerB": 4.316781961329218,
+      "allDefectWordRelativeBound": 2.884983426201275e-7,
+      "wordBoundNontrivial": true,
+      "exactDistinctOriginModes": 32,
+      "fullOrderBoundaryLeakageBound": 0.4181487621160585,
+      "normalizedCovarianceOffDiagonalBound": 0.0007989552376725772,
+      "actualRawWAbs": 0.1656962331452725,
+      "hostileNearLockRawWAbs": 0.9999999619841167
+    },
+    {
+      "B": 64,
+      "m": 57,
+      "logBankPerB": 4.730012360511292,
+      "allDefectWordRelativeBound": 2.3910710126754283e-27,
+      "wordBoundNontrivial": true,
+      "exactDistinctOriginModes": 64,
+      "fullOrderBoundaryLeakageBound": 0.3912593072155497,
+      "normalizedCovarianceOffDiagonalBound": 3.259787324795918e-20,
+      "actualRawWAbs": 0.09218294486998256,
+      "hostileNearLockRawWAbs": 0.9999999974706254
+    },
+    {
+      "B": 127,
+      "m": 103,
+      "logBankPerB": 4.881194937787937,
+      "allDefectWordRelativeBound": 2.5081637186954454e-67,
+      "wordBoundNontrivial": true,
+      "exactDistinctOriginModes": 127,
+      "fullOrderBoundaryLeakageBound": 0.34178047327731825,
+      "normalizedCovarianceOffDiagonalBound": 4.0817393409567226e-54,
+      "actualRawWAbs": 0.04046340376301083,
+      "hostileNearLockRawWAbs": 0.9999999998317287
+    },
+    {
+      "B": 256,
+      "m": 184,
+      "logBankPerB": 4.82006142544701,
+      "allDefectWordRelativeBound": 4.831013127228539e-140,
+      "wordBoundNontrivial": true,
+      "exactDistinctOriginModes": 256,
+      "fullOrderBoundaryLeakageBound": 0.30202237659070125,
+      "normalizedCovarianceOffDiagonalBound": 2.2202280915734188e-116,
+      "actualRawWAbs": 0.03180801378865839,
+      "hostileNearLockRawWAbs": 0.9999999999896445
+    },
+    {
+      "B": 511,
+      "m": 338,
+      "logBankPerB": 4.9044134716831405,
+      "allDefectWordRelativeBound": 4.68627507337e-312,
+      "wordBoundNontrivial": true,
+      "exactDistinctOriginModes": 511,
+      "fullOrderBoundaryLeakageBound": 0.2688428603668946,
+      "normalizedCovarianceOffDiagonalBound": 7.879133818586062e-269,
+      "actualRawWAbs": 0.03298322184484431,
+      "hostileNearLockRawWAbs": 0.9999999999993425
+    },
+    {
+      "B": 1024,
+      "m": 625,
+      "logBankPerB": 4.952476579907952,
+      "allDefectWordRelativeBound": 0,
+      "wordBoundNontrivial": true,
+      "exactDistinctOriginModes": 1024,
+      "fullOrderBoundaryLeakageBound": 0.24550960551694512,
+      "normalizedCovarianceOffDiagonalBound": 0,
+      "actualRawWAbs": 0.014126847387226584,
+      "hostileNearLockRawWAbs": 0.9999999999999525
+    }
+  ],
+  "notes": "Exact BigInt checks; relative/log bounds and actual/near-lock phases displayed in floating point. Full bank all-defect reference is not the selected origin. No Monte Carlo or asymptotic inference from finite data."
+}

@@ -1,0 +1,11 @@
+# PRINCIPIA DISCLOSIONIS — target-relative echo knowledge and the finite discrimination horizon
+
+Additive child of [#801 PRINCIPIA REVERBERATIONIS](https://github.com/femboy2112/SUCC/pull/801), pinned 39b28f9c6f37f5cb576edcca107463d4e83751b7. The author's qualification is that cancellation must be distinguished from inaccessible information only up to the source/target/toolkit-relative FuckedField obstruction: apparent truth can survive until a lawful separating observation arrives. The observer integrates echoes by learning authenticated causal maps, not by counting new independent sources.
+
+- [FIELDS.md](FIELDS.md): DS-01/02, version-space target verdicts, finite versus saturated indistinguishability, compactness and a normality-specific discontinuity obstruction.
+- [GRAPH.md](GRAPH.md): DS-03/04/05, exact phase-transport gluing, sharp target ambiguity polygon, native sparse-collision bounds, noisy graph synchronization and the crucial phase-reference distinction.
+- [BOUNDARY.md](BOUNDARY.md): DS-06/07, explicit negative-binomial tail for reconstruction from signed Laguerre planes, sharper Weyl bound from return energy, finite-mode nonidentifiability witness and partial-sector decoder.
+- [SINGLE_PLANE.md](SINGLE_PLANE.md): DS-08/09, one fixed positive echo plane across harmonics suffices for the asymptotic gate; quantitative weighted lag reduction with all drift and completion costs; reduction to the literal signed complementary current.
+- [VALIDATION.md](VALIDATION.md): exact JS, separately executed Fraction oracle, rigorous phase intervals for opposite finite verdicts, raw receipts, provenance, controls and limits.
+
+**Critical boundary:** all phase-graph ambiguity results concern an explicitly restricted phase-only quotient, not every possible measurement on the full authenticated qubit/history state. Direct Pauli phase-reference readouts may already observe the Weyl mean without cross-clock entanglement access. Source-only echoes are seed-blind. A singleton mathematically specified actual source is not the same as an unidentified empirical source; an unresolved theorem about that source need not be an observational FuckedField. Finite tests, including actual BBP and same-screen changed-seed controls, are not a proof of normality. The selected signed upper estimate remains OPEN.

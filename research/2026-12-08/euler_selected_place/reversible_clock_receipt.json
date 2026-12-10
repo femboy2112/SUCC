@@ -1,0 +1,31 @@
+{
+  "first_label_counts_among_all_five_bit_prefixes": [
+    4,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1
+  ],
+  "exact_round_trips_for_three_labels": 4096,
+  "all_offset_bit_words_verified_through_length": 4,
+  "two_largest_distinct_mean_lengths": [
+    "4",
+    "63/16"
+  ],
+  "entropy_deficit_bits_per_hex_tick": "1/16",
+  "collision": "35/512",
+  "adjacent_overlap": "63/1024",
+  "mean_phase_distance": "897/2719",
+  "signed_tent_excess": "10035/174016"
+}

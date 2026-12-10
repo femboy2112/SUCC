@@ -1,0 +1,38 @@
+{
+  "source_quartic_pair_spline_checks": [
+    {
+      "B": 3,
+      "floor_trillion_quartic_energy": 472367786
+    },
+    {
+      "B": 5,
+      "floor_trillion_quartic_energy": 766312043
+    },
+    {
+      "B": 7,
+      "floor_trillion_quartic_energy": 1501432709
+    },
+    {
+      "B": 11,
+      "floor_trillion_quartic_energy": 837461689
+    }
+  ],
+  "grid_trace_checks": 5,
+  "critical_depth_ordinary_fraction_critical_fraction": [
+    [
+      2,
+      "-1/272",
+      "1/17"
+    ],
+    [
+      3,
+      "-1/4352",
+      "1/17"
+    ],
+    [
+      4,
+      "-1/69632",
+      "1/17"
+    ]
+  ]
+}

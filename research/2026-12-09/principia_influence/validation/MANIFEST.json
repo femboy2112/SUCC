@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-09",
+  "lake_available": false,
+  "lean_available": false,
+  "main_pin": "a050f794e65363fd52d619068240e853390bd98a",
+  "new_probes": [
+    {
+      "principal_replay_byte_identical": true,
+      "principal_replay_exit": 0,
+      "receipt": "geometry/horizon_receipt.json",
+      "receipt_sha256": "3fc1f64bbd437cdb9f7ec0289006ed3b397eff343d97c85b2f61557ecfb14f3e",
+      "script": "geometry/horizon_probe.py",
+      "script_sha256": "ea3369bbad94338f5c3d1858d6e6f17cd1e1697d838ae3e382a00aac643edf14"
+    },
+    {
+      "principal_replay_byte_identical": true,
+      "principal_replay_exit": 0,
+      "receipt": "dilaton/receipt.json",
+      "receipt_sha256": "b06aa04cb39c0f00882e33a22ba6c497278b1fed997ed581ff975a66bb336099",
+      "script": "dilaton/probe.py",
+      "script_sha256": "12180ae2fb62d58e7aa748aa1fe70926da916cfaeb405f5964dd4e2b89e7bcf6"
+    },
+    {
+      "principal_replay_byte_identical": true,
+      "principal_replay_exit": 0,
+      "receipt": "paths/receipt.json",
+      "receipt_sha256": "cffb2173ced1581a4afaf0548f2e4d80f7dc1e8977266967683a10879ad98ee5",
+      "script": "paths/probe.py",
+      "script_sha256": "43d94640fc1143fb0136a6618eaf9cac70c8c1279b12890499b6c0623de61aa3"
+    },
+    {
+      "principal_replay_byte_identical": true,
+      "principal_replay_exit": 0,
+      "receipt": "arithmetic/receipt.json",
+      "receipt_sha256": "097d5d886fc5afe97af15a8bc7fb5ab9e8c655bb69df53368acf8578f2fa661e",
+      "script": "arithmetic/probe.py",
+      "script_sha256": "8cf99558cab2376692d4323093f3c115d82474be990faa2801924178c919b435"
+    }
+  ],
+  "node": "v24.22.3",
+  "parent_commit": "fdc7f652c4d60dbba12591d37e44595e3620fa6d",
+  "parent_replays": [
+    {
+      "command": "node research/2026-12-09/principia_causalis/growing_bank_probe.js",
+      "exit_code": 0,
+      "non_list_receipt_fields": {
+        "counts": {
+          "budgetCases": 14,
+          "budgetPass": 14,
+          "cubeChecks": 4050,
+          "driverChecks": 134946,
+          "driverLossChecks": 648,
+          "finiteSurvives": 71,
+          "frameChecks": 141,
+          "groupChecks": 69,
+          "lagChecks": 269892,
+          "outside": 243,
+          "polyChecks": 1944,
+          "primaryChecks": 25,
+          "scheduleChecks": 2268,
+          "transportChecks": 5946
+        },
+        "notes": "Exact integer driver, conductor, schedule, cube, polynomial and CRT assertions. Large budget fixtures are synthetic, not actual selected source. Small-shell schedules can fail the asymptotic horizon or driver-depth budget; counts preserved, not deleted. Conditional powers, Fourier measurements and selected means are floating diagnostics only. The twisted bank uses mixed nuisance harmonics; sameHarmonicPair uses the original h=1 at every extracted port.",
+        "schema": 1
+      },
+      "stdout_sha256": "e92619a2409877e6cb25e304a9c86d1da240c305073ca0a16b15d8092b3a48a7"
+    },
+    {
+      "command": "python research/2026-12-09/principia_causalis/causal_oracle.py",
+      "exit_code": 0,
+      "non_list_receipt_fields": {
+        "births": {
+          "backward_paths": 141,
+          "lift_checks": 2453,
+          "path_pair_checks": 564,
+          "primitive_births": 142,
+          "transitions": 192
+        },
+        "horizons": {
+          "binary_fiber_cases": 270,
+          "odd_hidden_cases": 366
+        },
+        "independent": {
+          "independent_driver_phase_checks": 808
+        },
+        "matrices": {
+          "cases": 6,
+          "max_float_error": 9.73287163403641e-15
+        },
+        "symbolic": {
+          "symbolic_curvature_checks": 4
+        }
+      },
+      "stdout_sha256": "e42bd238a7dbed29be348ee69ed77df16c9f896e20c45cf0bc65685d692b7d52"
+    },
+    {
+      "command": "python research/2026-12-09/principia_causalis/interaction_probe.py",
+      "exit_code": 0,
+      "non_list_receipt_fields": {
+        "exact_aliases": 15,
+        "exact_transport_checks": 5940,
+        "schema": 1
+      },
+      "stdout_sha256": "b68cfc6c1a290452a1c636fdcccb3954584aecf08f385c6826473dcdb3af1f04"
+    }
+  ],
+  "python": "3.12.16",
+  "root_unittest": {
+    "cause": "child import path lacked repository root",
+    "corrected_module_errors": 0,
+    "corrected_module_failures": 0,
+    "corrected_module_tests_run": 11,
+    "errors": 1,
+    "exit_code": 1,
+    "failures": 0,
+    "full_corrected_rerun": false,
+    "raw_log": "baseline_unittest.log",
+    "seconds": 1214.093,
+    "skipped": 2,
+    "tests_run": 15092
+  },
+  "schema": 1,
+  "side_donor_commit": "d55ed578dfea5820499436348259ca5a3a7af750",
+  "truth_boundary": "Paper/local results plus exact finite/symbolic checks; selected signed current and pi normality remain OPEN."
+}

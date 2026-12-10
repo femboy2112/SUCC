@@ -1,0 +1,184 @@
+{
+  "formal_drift_identities": 1044,
+  "finite_windows": [
+    {
+      "B": 17,
+      "start": 0,
+      "length": 4,
+      "mean_star_micro_lower_ordinary_shuffled_locked_shuffle": [
+        346908,
+        406965,
+        383758
+      ],
+      "common_interval_width_micro": 2
+    },
+    {
+      "B": 17,
+      "start": 0,
+      "length": 8,
+      "mean_star_micro_lower_ordinary_shuffled_locked_shuffle": [
+        272362,
+        254593,
+        276154
+      ],
+      "common_interval_width_micro": 2
+    },
+    {
+      "B": 17,
+      "start": 2,
+      "length": 8,
+      "mean_star_micro_lower_ordinary_shuffled_locked_shuffle": [
+        281505,
+        285266,
+        278245
+      ],
+      "common_interval_width_micro": 2
+    },
+    {
+      "B": 37,
+      "start": 0,
+      "length": 4,
+      "mean_star_micro_lower_ordinary_shuffled_locked_shuffle": [
+        426956,
+        401610,
+        394202
+      ],
+      "common_interval_width_micro": 2
+    },
+    {
+      "B": 37,
+      "start": 0,
+      "length": 8,
+      "mean_star_micro_lower_ordinary_shuffled_locked_shuffle": [
+        323426,
+        306246,
+        309208
+      ],
+      "common_interval_width_micro": 2
+    },
+    {
+      "B": 37,
+      "start": 2,
+      "length": 8,
+      "mean_star_micro_lower_ordinary_shuffled_locked_shuffle": [
+        300554,
+        314849,
+        303611
+      ],
+      "common_interval_width_micro": 2
+    },
+    {
+      "B": 73,
+      "start": 0,
+      "length": 4,
+      "mean_star_micro_lower_ordinary_shuffled_locked_shuffle": [
+        407911,
+        391805,
+        416167
+      ],
+      "common_interval_width_micro": 2
+    },
+    {
+      "B": 73,
+      "start": 0,
+      "length": 8,
+      "mean_star_micro_lower_ordinary_shuffled_locked_shuffle": [
+        292062,
+        295533,
+        286853
+      ],
+      "common_interval_width_micro": 2
+    },
+    {
+      "B": 73,
+      "start": 2,
+      "length": 8,
+      "mean_star_micro_lower_ordinary_shuffled_locked_shuffle": [
+        299756,
+        303476,
+        276837
+      ],
+      "common_interval_width_micro": 2
+    },
+    {
+      "B": 131,
+      "start": 0,
+      "length": 4,
+      "mean_star_micro_lower_ordinary_shuffled_locked_shuffle": [
+        391457,
+        406322,
+        426598
+      ],
+      "common_interval_width_micro": 2
+    },
+    {
+      "B": 131,
+      "start": 0,
+      "length": 8,
+      "mean_star_micro_lower_ordinary_shuffled_locked_shuffle": [
+        288449,
+        301396,
+        293957
+      ],
+      "common_interval_width_micro": 2
+    },
+    {
+      "B": 131,
+      "start": 2,
+      "length": 8,
+      "mean_star_micro_lower_ordinary_shuffled_locked_shuffle": [
+        285699,
+        296166,
+        279738
+      ],
+      "common_interval_width_micro": 2
+    }
+  ],
+  "controls": {
+    "columns_grid_size_grid_energy_finite_TV": [
+      [
+        3,
+        "1/54",
+        "54/95"
+      ],
+      [
+        5,
+        "1/150",
+        "54/95"
+      ],
+      [
+        7,
+        "1/294",
+        "54/95"
+      ],
+      [
+        17,
+        "1/1734",
+        "54/95"
+      ],
+      [
+        31,
+        "1/5766",
+        "54/95"
+      ]
+    ],
+    "one_shuffled_rung": [
+      [
+        0,
+        "1/4"
+      ],
+      [
+        1,
+        "1/4"
+      ],
+      [
+        3,
+        "1/4"
+      ],
+      [
+        8,
+        "1/4"
+      ]
+    ]
+  }
+}

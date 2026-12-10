@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "method": "exact Fraction, sieve and simultaneous CRT sum",
+  "source_steps": 600,
+  "checks": {
+    "direct_terminal_ports": 1396,
+    "independent_crt": 9,
+    "all_odd_principal_parts": 2830,
+    "fresh_pair_steps": 1696,
+    "short_aperture_regular": 81
+  },
+  "rows": [
+    {
+      "N": 31,
+      "ports": 19,
+      "product_bits": 117,
+      "winding_bits": 126,
+      "detections": 19
+    },
+    {
+      "N": 65,
+      "ports": 37,
+      "product_bits": 267,
+      "winding_bits": 262,
+      "detections": 37
+    },
+    {
+      "N": 129,
+      "ports": 66,
+      "product_bits": 542,
+      "winding_bits": 518,
+      "detections": 64
+    },
+    {
+      "N": 257,
+      "ports": 117,
+      "product_bits": 1077,
+      "winding_bits": 1030,
+      "detections": 117
+    },
+    {
+      "N": 513,
+      "ports": 212,
+      "product_bits": 2162,
+      "winding_bits": 2054,
+      "detections": 212
+    },
+    {
+      "N": 561,
+      "ports": 232,
+      "product_bits": 2394,
+      "winding_bits": 2246,
+      "detections": 232
+    },
+    {
+      "N": 563,
+      "ports": 232,
+      "product_bits": 2396,
+      "winding_bits": 2254,
+      "detections": 232
+    },
+    {
+      "N": 569,
+      "ports": 234,
+      "product_bits": 2420,
+      "winding_bits": 2278,
+      "detections": 234
+    },
+    {
+      "N": 599,
+      "ports": 247,
+      "product_bits": 2575,
+      "winding_bits": 2398,
+      "detections": 247
+    }
+  ]
+}

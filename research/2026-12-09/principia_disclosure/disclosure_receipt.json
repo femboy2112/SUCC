@@ -1,0 +1,1434 @@
+{
+  "counts": {
+    "exactNodeTails": 702,
+    "exactBoundaryReconstructions": 25632,
+    "exactCauchyBounds": 25632,
+    "exactSectorCertificates": 51264,
+    "finiteAmplitudeNulls": 66,
+    "exactGraphPairs": 30272,
+    "exactGraphBounds": 2688,
+    "exactMerges": 1344,
+    "sourceTransitions": 2049,
+    "aliasScreenChecks": 3,
+    "aliasActivationChecks": 1344,
+    "actualCosetChecks": 4032,
+    "actualModalChecks": 288,
+    "actualFiniteWeylBounds": 96
+  },
+  "rows": [
+    {
+      "B": 64,
+      "aliasOnset": 64,
+      "tries": 0,
+      "diagnostics": [
+        {
+          "label": "selected",
+          "h": 1,
+          "a": 3,
+          "absW": 0.09218294487,
+          "mode0": 0.04745388748,
+          "retainedReferenceEnergy": 0.005277691604,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.04745388748,
+              "tail": 0.875,
+              "actualError": 0.08694302497
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.07872906009,
+              "tail": 0.34375,
+              "actualError": 0.03121661958
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.09005047563,
+              "tail": 0.0546875,
+              "actualError": 0.00344926172
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.09196492986,
+              "tail": 0.006469726563,
+              "actualError": 0.0002974057803
+            }
+          ],
+          "apertures": [
+            {
+              "j": 64,
+              "sectors": 64,
+              "C": 0.015625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 96,
+              "sectors": 33,
+              "C": 0.2578125,
+              "lower": 0,
+              "upper": 0.605245548
+            },
+            {
+              "j": 128,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.09218294487,
+              "upper": 0.09218294487
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "selected",
+          "h": 1,
+          "a": 4,
+          "absW": 0.09218294487,
+          "mode0": 0.04290221554,
+          "retainedReferenceEnergy": 0.01272324286,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.04290221554,
+              "tail": 0.9375,
+              "actualError": 0.09401610716
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.07596267095,
+              "tail": 0.5,
+              "actualError": 0.04774038002
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.08773967581,
+              "tail": 0.11328125,
+              "actualError": 0.007598519193
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.09157342594,
+              "tail": 0.017578125,
+              "actualError": 0.0008546987515
+            }
+          ],
+          "apertures": [
+            {
+              "j": 64,
+              "sectors": 64,
+              "C": 0.015625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 96,
+              "sectors": 33,
+              "C": 0.2578125,
+              "lower": 0,
+              "upper": 0.605245548
+            },
+            {
+              "j": 128,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.09218294487,
+              "upper": 0.09218294487
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "selected",
+          "h": 7,
+          "a": 3,
+          "absW": 0.1526008122,
+          "mode0": 0.03696570689,
+          "retainedReferenceEnergy": 0.004108191101,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.03696570689,
+              "tail": 0.875,
+              "actualError": 0.1168463846
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.1214492758,
+              "tail": 0.34375,
+              "actualError": 0.03175399174
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.1489874025,
+              "tail": 0.0546875,
+              "actualError": 0.003771581794
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.1522546295,
+              "tail": 0.006469726563,
+              "actualError": 0.0003647922628
+            }
+          ],
+          "apertures": [
+            {
+              "j": 64,
+              "sectors": 64,
+              "C": 0.015625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 96,
+              "sectors": 33,
+              "C": 0.2578125,
+              "lower": 0,
+              "upper": 0.5526127288
+            },
+            {
+              "j": 128,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.1526008122,
+              "upper": 0.1526008122
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "selected",
+          "h": 7,
+          "a": 4,
+          "absW": 0.1526008122,
+          "mode0": 0.02636295422,
+          "retainedReferenceEnergy": 0.006476979368,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.02636295422,
+              "tail": 0.9375,
+              "actualError": 0.1294805767
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.1048539782,
+              "tail": 0.5,
+              "actualError": 0.04856073719
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.1447907182,
+              "tail": 0.11328125,
+              "actualError": 0.008139221971
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.1516265316,
+              "tail": 0.017578125,
+              "actualError": 0.001026541857
+            }
+          ],
+          "apertures": [
+            {
+              "j": 64,
+              "sectors": 64,
+              "C": 0.015625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 96,
+              "sectors": 33,
+              "C": 0.2578125,
+              "lower": 0,
+              "upper": 0.5526127288
+            },
+            {
+              "j": 128,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.1526008122,
+              "upper": 0.1526008122
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "same-screen zero-word alias",
+          "h": 1,
+          "a": 3,
+          "absW": 0.9999177317,
+          "mode0": 0.3818824878,
+          "retainedReferenceEnergy": 0.3430200045,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.3818824878,
+              "tail": 0.875,
+              "actualError": 0.6180356781
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.8776211667,
+              "tail": 0.34375,
+              "actualError": 0.1222972165
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.9886268679,
+              "tail": 0.0546875,
+              "actualError": 0.01129108575
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.998991519,
+              "tail": 0.006469726563,
+              "actualError": 0.0009262533879
+            }
+          ],
+          "apertures": [
+            {
+              "j": 64,
+              "sectors": 64,
+              "C": 0.015625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 96,
+              "sectors": 33,
+              "C": 0.2578125,
+              "lower": 0,
+              "upper": 0.9999999993
+            },
+            {
+              "j": 128,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.9999177317,
+              "upper": 0.9999177317
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "same-screen zero-word alias",
+          "h": 1,
+          "a": 4,
+          "absW": 0.9999177317,
+          "mode0": 0.2990643247,
+          "retainedReferenceEnergy": 0.6362243244,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.2990643247,
+              "tail": 0.9375,
+              "actualError": 0.700853828
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.8059363233,
+              "tail": 0.5,
+              "actualError": 0.1939822752
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.9747633108,
+              "tail": 0.11328125,
+              "actualError": 0.0251548438
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.9972470698,
+              "tail": 0.017578125,
+              "actualError": 0.00267076555
+            }
+          ],
+          "apertures": [
+            {
+              "j": 64,
+              "sectors": 64,
+              "C": 0.015625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 96,
+              "sectors": 33,
+              "C": 0.2578125,
+              "lower": 0,
+              "upper": 0.9999999993
+            },
+            {
+              "j": 128,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.9999177317,
+              "upper": 0.9999177317
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "same-screen zero-word alias",
+          "h": 7,
+          "a": 3,
+          "absW": 0.996129968,
+          "mode0": 0.381392109,
+          "retainedReferenceEnergy": 0.3419284367,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.381392109,
+              "tail": 0.875,
+              "actualError": 0.6147562318
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.8750973209,
+              "tail": 0.34375,
+              "actualError": 0.1210603049
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.9850335257,
+              "tail": 0.0546875,
+              "actualError": 0.01110591904
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.9952260298,
+              "tail": 0.006469726563,
+              "actualError": 0.0009056828566
+            }
+          ],
+          "apertures": [
+            {
+              "j": 64,
+              "sectors": 64,
+              "C": 0.015625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 96,
+              "sectors": 33,
+              "C": 0.2578125,
+              "lower": 0,
+              "upper": 0.9999999637
+            },
+            {
+              "j": 128,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.996129968,
+              "upper": 0.996129968
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "same-screen zero-word alias",
+          "h": 7,
+          "a": 4,
+          "absW": 0.996129968,
+          "mode0": 0.2988166524,
+          "retainedReferenceEnergy": 0.6348240432,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.2988166524,
+              "tail": 0.9375,
+              "actualError": 0.6973311271
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.8039978512,
+              "tail": 0.5,
+              "actualError": 0.1921688813
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.9713809416,
+              "tail": 0.11328125,
+              "actualError": 0.02476706531
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.9935202333,
+              "tail": 0.017578125,
+              "actualError": 0.002614179824
+            }
+          ],
+          "apertures": [
+            {
+              "j": 64,
+              "sectors": 64,
+              "C": 0.015625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 96,
+              "sectors": 33,
+              "C": 0.2578125,
+              "lower": 0,
+              "upper": 0.9999999637
+            },
+            {
+              "j": 128,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.996129968,
+              "upper": 0.996129968
+            }
+          ],
+          "onePlaneBound": 1
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "aliasOnset": 255,
+      "tries": 0,
+      "diagnostics": [
+        {
+          "label": "selected",
+          "h": 1,
+          "a": 3,
+          "absW": 0.03180801379,
+          "mode0": 0.01924150596,
+          "retainedReferenceEnergy": 0.0008143813661,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.01924150596,
+              "tail": 0.875,
+              "actualError": 0.01286734821
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.03305045987,
+              "tail": 0.34375,
+              "actualError": 0.002985854112
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.03198021656,
+              "tail": 0.0546875,
+              "actualError": 0.0006157124643
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.0318098798,
+              "tail": 0.006469726563,
+              "actualError": 0.00006996351235
+            }
+          ],
+          "apertures": [
+            {
+              "j": 256,
+              "sectors": 256,
+              "C": 0.00390625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 384,
+              "sectors": 129,
+              "C": 0.251953125,
+              "lower": 0,
+              "upper": 0.5550170876
+            },
+            {
+              "j": 512,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.03180801379,
+              "upper": 0.03180801379
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "selected",
+          "h": 1,
+          "a": 4,
+          "absW": 0.03180801379,
+          "mode0": 0.01633704935,
+          "retainedReferenceEnergy": 0.001803328908,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.01633704935,
+              "tail": 0.9375,
+              "actualError": 0.01619157721
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.03336468362,
+              "tail": 0.5,
+              "actualError": 0.003876806976
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.03224150099,
+              "tail": 0.11328125,
+              "actualError": 0.001285661633
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.03182139871,
+              "tail": 0.017578125,
+              "actualError": 0.0001922120313
+            }
+          ],
+          "apertures": [
+            {
+              "j": 256,
+              "sectors": 256,
+              "C": 0.00390625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 384,
+              "sectors": 129,
+              "C": 0.251953125,
+              "lower": 0,
+              "upper": 0.5550170876
+            },
+            {
+              "j": 512,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.03180801379,
+              "upper": 0.03180801379
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "selected",
+          "h": 7,
+          "a": 3,
+          "absW": 0.04580893787,
+          "mode0": 0.0172178474,
+          "retainedReferenceEnergy": 0.0007979544198,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.0172178474,
+              "tail": 0.875,
+              "actualError": 0.04897827443
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.03450182624,
+              "tail": 0.34375,
+              "actualError": 0.01553159862
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.04441733752,
+              "tail": 0.0546875,
+              "actualError": 0.001859668484
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.04567977996,
+              "tail": 0.006469726563,
+              "actualError": 0.0001726286451
+            }
+          ],
+          "apertures": [
+            {
+              "j": 256,
+              "sectors": 256,
+              "C": 0.00390625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 384,
+              "sectors": 129,
+              "C": 0.251953125,
+              "lower": 0,
+              "upper": 0.5266901462
+            },
+            {
+              "j": 512,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.04580893787,
+              "upper": 0.04580893787
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "selected",
+          "h": 7,
+          "a": 4,
+          "absW": 0.04580893787,
+          "mode0": 0.01774965125,
+          "retainedReferenceEnergy": 0.002219883392,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.01774965125,
+              "tail": 0.9375,
+              "actualError": 0.05338640551
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.02980068504,
+              "tail": 0.5,
+              "actualError": 0.02359228536
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.04281940277,
+              "tail": 0.11328125,
+              "actualError": 0.004036805838
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.04544346108,
+              "tail": 0.017578125,
+              "actualError": 0.0004900879474
+            }
+          ],
+          "apertures": [
+            {
+              "j": 256,
+              "sectors": 256,
+              "C": 0.00390625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 384,
+              "sectors": 129,
+              "C": 0.251953125,
+              "lower": 0,
+              "upper": 0.5266901462
+            },
+            {
+              "j": 512,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.04580893787,
+              "upper": 0.04580893787
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "same-screen zero-word alias",
+          "h": 1,
+          "a": 3,
+          "absW": 0.9999811975,
+          "mode0": 0.3767101893,
+          "retainedReferenceEnergy": 0.3357252413,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.3767101893,
+              "tail": 0.875,
+              "actualError": 0.623271031
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.8756584032,
+              "tail": 0.34375,
+              "actualError": 0.1243228309
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.9883700475,
+              "tail": 0.0546875,
+              "actualError": 0.01161116316
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.9990173476,
+              "tail": 0.006469726563,
+              "actualError": 0.0009638524371
+            }
+          ],
+          "apertures": [
+            {
+              "j": 256,
+              "sectors": 256,
+              "C": 0.00390625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 384,
+              "sectors": 129,
+              "C": 0.251953125,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 512,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.9999811975,
+              "upper": 0.9999811975
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "same-screen zero-word alias",
+          "h": 1,
+          "a": 4,
+          "absW": 0.9999811975,
+          "mode0": 0.29350146,
+          "retainedReferenceEnergy": 0.6172870735,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.29350146,
+              "tail": 0.9375,
+              "actualError": 0.7064797594
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.8030497429,
+              "tail": 0.5,
+              "actualError": 0.1969315028
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.9741624732,
+              "tail": 0.11328125,
+              "actualError": 0.02581874909
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.9972081299,
+              "tail": 0.017578125,
+              "actualError": 0.002773073972
+            }
+          ],
+          "apertures": [
+            {
+              "j": 256,
+              "sectors": 256,
+              "C": 0.00390625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 384,
+              "sectors": 129,
+              "C": 0.251953125,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 512,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.9999811975,
+              "upper": 0.9999811975
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "same-screen zero-word alias",
+          "h": 7,
+          "a": 3,
+          "absW": 0.9991131282,
+          "mode0": 0.3766007443,
+          "retainedReferenceEnergy": 0.335481908,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.3766007443,
+              "tail": 0.875,
+              "actualError": 0.6225133538
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.8750865651,
+              "tail": 0.34375,
+              "actualError": 0.124028119
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.9875487133,
+              "tail": 0.0546875,
+              "actualError": 0.01156497304
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.9981547632,
+              "tail": 0.006469726563,
+              "actualError": 0.0009584717969
+            }
+          ],
+          "apertures": [
+            {
+              "j": 256,
+              "sectors": 256,
+              "C": 0.00390625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 384,
+              "sectors": 129,
+              "C": 0.251953125,
+              "lower": 0,
+              "upper": 0.9999999999
+            },
+            {
+              "j": 512,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.9991131282,
+              "upper": 0.9991131282
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "same-screen zero-word alias",
+          "h": 7,
+          "a": 4,
+          "absW": 0.9991131282,
+          "mode0": 0.293446603,
+          "retainedReferenceEnergy": 0.6169778887,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.293446603,
+              "tail": 0.9375,
+              "actualError": 0.7056674539
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.8026131859,
+              "tail": 0.5,
+              "actualError": 0.1965019928
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.9733913721,
+              "tail": 0.11328125,
+              "actualError": 0.02572280958
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.9963549882,
+              "tail": 0.017578125,
+              "actualError": 0.002758409959
+            }
+          ],
+          "apertures": [
+            {
+              "j": 256,
+              "sectors": 256,
+              "C": 0.00390625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 384,
+              "sectors": 129,
+              "C": 0.251953125,
+              "lower": 0,
+              "upper": 0.9999999999
+            },
+            {
+              "j": 512,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.9991131282,
+              "upper": 0.9991131282
+            }
+          ],
+          "onePlaneBound": 1
+        }
+      ]
+    },
+    {
+      "B": 1024,
+      "aliasOnset": 1023,
+      "tries": 1,
+      "diagnostics": [
+        {
+          "label": "selected",
+          "h": 1,
+          "a": 3,
+          "absW": 0.01412684739,
+          "mode0": 0.01171931003,
+          "retainedReferenceEnergy": 0.0002951922829,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.01171931003,
+              "tail": 0.875,
+              "actualError": 0.006776956764
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.0156435742,
+              "tail": 0.34375,
+              "actualError": 0.001782761283
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.01433743362,
+              "tail": 0.0546875,
+              "actualError": 0.000254633278
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.01414395012,
+              "tail": 0.006469726563,
+              "actualError": 0.00002223277295
+            }
+          ],
+          "apertures": [
+            {
+              "j": 1024,
+              "sectors": 1024,
+              "C": 0.0009765625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 1536,
+              "sectors": 513,
+              "C": 0.2504882813,
+              "lower": 0,
+              "upper": 0.5173566103
+            },
+            {
+              "j": 2048,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.01412684739,
+              "upper": 0.01412684739
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "selected",
+          "h": 1,
+          "a": 4,
+          "absW": 0.01412684739,
+          "mode0": 0.01077883331,
+          "retainedReferenceEnergy": 0.0007604587767,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.01077883331,
+              "tail": 0.9375,
+              "actualError": 0.008385155317
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.01631745554,
+              "tail": 0.5,
+              "actualError": 0.002590328658
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.01459035513,
+              "tail": 0.11328125,
+              "actualError": 0.0005518622657
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.01417764076,
+              "tail": 0.017578125,
+              "actualError": 0.00006522180887
+            }
+          ],
+          "apertures": [
+            {
+              "j": 1024,
+              "sectors": 1024,
+              "C": 0.0009765625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 1536,
+              "sectors": 513,
+              "C": 0.2504882813,
+              "lower": 0,
+              "upper": 0.5173566103
+            },
+            {
+              "j": 2048,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.01412684739,
+              "upper": 0.01412684739
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "selected",
+          "h": 7,
+          "a": 3,
+          "absW": 0.008169018132,
+          "mode0": 0.009288509912,
+          "retainedReferenceEnergy": 0.0001774469852,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.009288509912,
+              "tail": 0.875,
+              "actualError": 0.002678620354
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.01032906456,
+              "tail": 0.34375,
+              "actualError": 0.002682227606
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.008541464017,
+              "tail": 0.0546875,
+              "actualError": 0.0004423961618
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.00821911259,
+              "tail": 0.006469726563,
+              "actualError": 0.0000554251089
+            }
+          ],
+          "apertures": [
+            {
+              "j": 1024,
+              "sectors": 1024,
+              "C": 0.0009765625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 1536,
+              "sectors": 513,
+              "C": 0.2504882813,
+              "lower": 0,
+              "upper": 0.5114798262
+            },
+            {
+              "j": 2048,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.008169018132,
+              "upper": 0.008169018132
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "selected",
+          "h": 7,
+          "a": 4,
+          "absW": 0.008169018132,
+          "mode0": 0.008443186839,
+          "retainedReferenceEnergy": 0.0004496157687,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.008443186839,
+              "tail": 0.9375,
+              "actualError": 0.002375208384
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.01135098018,
+              "tail": 0.5,
+              "actualError": 0.003889230839
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.008923212502,
+              "tail": 0.11328125,
+              "actualError": 0.0009062849402
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.008302955967,
+              "tail": 0.017578125,
+              "actualError": 0.0001494612186
+            }
+          ],
+          "apertures": [
+            {
+              "j": 1024,
+              "sectors": 1024,
+              "C": 0.0009765625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 1536,
+              "sectors": 513,
+              "C": 0.2504882813,
+              "lower": 0,
+              "upper": 0.5114798262
+            },
+            {
+              "j": 2048,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.008169018132,
+              "upper": 0.008169018132
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "same-screen zero-word alias",
+          "h": 1,
+          "a": 3,
+          "absW": 0.9999952843,
+          "mode0": 0.3754268788,
+          "retainedReferenceEnergy": 0.3339294283,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.3754268788,
+              "tail": 0.875,
+              "actualError": 0.6245684069
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.8751647117,
+              "tail": 0.34375,
+              "actualError": 0.1248305749
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.9883034801,
+              "tail": 0.0546875,
+              "actualError": 0.01169180505
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.9990219085,
+              "tail": 0.006469726563,
+              "actualError": 0.0009733759352
+            }
+          ],
+          "apertures": [
+            {
+              "j": 1024,
+              "sectors": 1024,
+              "C": 0.0009765625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 1536,
+              "sectors": 513,
+              "C": 0.2504882813,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 2048,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.9999952843,
+              "upper": 0.9999952843
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "same-screen zero-word alias",
+          "h": 1,
+          "a": 4,
+          "absW": 0.9999952843,
+          "mode0": 0.2921244427,
+          "retainedReferenceEnergy": 0.6126487189,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.2921244427,
+              "tail": 0.9375,
+              "actualError": 0.7078708429
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.8023250691,
+              "tail": 0.5,
+              "actualError": 0.1976702182
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.9740094374,
+              "tail": 0.11328125,
+              "actualError": 0.02598584843
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.997196326,
+              "tail": 0.017578125,
+              "actualError": 0.00279895871
+            }
+          ],
+          "apertures": [
+            {
+              "j": 1024,
+              "sectors": 1024,
+              "C": 0.0009765625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 1536,
+              "sectors": 513,
+              "C": 0.2504882813,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 2048,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.9999952843,
+              "upper": 0.9999952843
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "same-screen zero-word alias",
+          "h": 7,
+          "a": 3,
+          "absW": 0.9997776453,
+          "mode0": 0.3753996158,
+          "retainedReferenceEnergy": 0.333868836,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.3753996158,
+              "tail": 0.875,
+              "actualError": 0.6243780887
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.8750217506,
+              "tail": 0.34375,
+              "actualError": 0.1247559913
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.9880976969,
+              "tail": 0.0546875,
+              "actualError": 0.01167998351
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.9988056693,
+              "tail": 0.006469726563,
+              "actualError": 0.0009719827685
+            }
+          ],
+          "apertures": [
+            {
+              "j": 1024,
+              "sectors": 1024,
+              "C": 0.0009765625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 1536,
+              "sectors": 513,
+              "C": 0.2504882813,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 2048,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.9997776453,
+              "upper": 0.9997776453
+            }
+          ],
+          "onePlaneBound": 1
+        },
+        {
+          "label": "same-screen zero-word alias",
+          "h": 7,
+          "a": 4,
+          "absW": 0.9997776453,
+          "mode0": 0.2921108029,
+          "retainedReferenceEnergy": 0.612571909,
+          "reconstruction": [
+            {
+              "r": 1,
+              "absEstimate": 0.2921108029,
+              "tail": 0.9375,
+              "actualError": 0.7076668989
+            },
+            {
+              "r": 4,
+              "absEstimate": 0.8022160922,
+              "tail": 0.5,
+              "actualError": 0.1975616803
+            },
+            {
+              "r": 8,
+              "absEstimate": 0.973816367,
+              "tail": 0.11328125,
+              "actualError": 0.02596134439
+            },
+            {
+              "r": 12,
+              "absEstimate": 0.9969824918,
+              "tail": 0.017578125,
+              "actualError": 0.002795170609
+            }
+          ],
+          "apertures": [
+            {
+              "j": 1024,
+              "sectors": 1024,
+              "C": 0.0009765625,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 1536,
+              "sectors": 513,
+              "C": 0.2504882813,
+              "lower": 0,
+              "upper": 1
+            },
+            {
+              "j": 2048,
+              "sectors": 1,
+              "C": 1,
+              "lower": 0.9997776453,
+              "upper": 0.9997776453
+            }
+          ],
+          "onePlaneBound": 1
+        }
+      ]
+    }
+  ],
+  "notes": "Exact BigInt Fraction tests of mode tail, null witnesses, graph inequalities and holonomy, actual source/alias/partition arithmetic. Phase sums and displayed moduli/bounds are floating diagnostics, not interval certificates. No actual quantum experiment, no selected normality proof."
+}

@@ -1,0 +1,107 @@
+{
+  "source_shells": [
+    {
+      "B": 12,
+      "m": 1,
+      "pairs": 66,
+      "minimum_distinct_primes": 18,
+      "prime_power_or_trivial": 0
+    },
+    {
+      "B": 12,
+      "m": 16,
+      "pairs": 66,
+      "minimum_distinct_primes": 18,
+      "prime_power_or_trivial": 0
+    },
+    {
+      "B": 12,
+      "m": 116143,
+      "pairs": 66,
+      "minimum_distinct_primes": 15,
+      "prime_power_or_trivial": 0
+    },
+    {
+      "B": 24,
+      "m": 1,
+      "pairs": 276,
+      "minimum_distinct_primes": 34,
+      "prime_power_or_trivial": 0
+    },
+    {
+      "B": 24,
+      "m": 16,
+      "pairs": 276,
+      "minimum_distinct_primes": 34,
+      "prime_power_or_trivial": 0
+    },
+    {
+      "B": 24,
+      "m": 116143,
+      "pairs": 276,
+      "minimum_distinct_primes": 31,
+      "prime_power_or_trivial": 0
+    },
+    {
+      "B": 48,
+      "m": 1,
+      "pairs": 1128,
+      "minimum_distinct_primes": 59,
+      "prime_power_or_trivial": 0
+    },
+    {
+      "B": 48,
+      "m": 16,
+      "pairs": 1128,
+      "minimum_distinct_primes": 59,
+      "prime_power_or_trivial": 0
+    },
+    {
+      "B": 48,
+      "m": 116143,
+      "pairs": 1128,
+      "minimum_distinct_primes": 56,
+      "prime_power_or_trivial": 0
+    }
+  ],
+  "selected_tracking_pairs": [
+    {
+      "clocks": [
+        451,
+        597
+      ],
+      "raw_order_bits": 5106,
+      "distinct_primes": 491,
+      "largest_prime": 4733
+    },
+    {
+      "clocks": [
+        810,
+        1119
+      ],
+      "raw_order_bits": 9682,
+      "distinct_primes": 859,
+      "largest_prime": 8941
+    },
+    {
+      "clocks": [
+        1669,
+        2739
+      ],
+      "raw_order_bits": 23674,
+      "distinct_primes": 1889,
+      "largest_prime": 21893
+    },
+    {
+      "clocks": [
+        1675,
+        2527
+      ],
+      "raw_order_bits": 21890,
+      "distinct_primes": 1762,
+      "largest_prime": 20201
+    }
+  ],
+  "cyclotomic_norm_checks": 79,
+  "conditioned_CRT_fibers": 41
+}

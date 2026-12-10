@@ -1,0 +1,132 @@
+{
+  "exact_fixture_checks": 36,
+  "anti_diagonal_checks": 23,
+  "selected": [
+    {
+      "B": 16,
+      "N": 256,
+      "locked": false,
+      "E_grid": 0.00755341564855997,
+      "E_interval_1e-12": [
+        7553348867,
+        7553482430
+      ],
+      "P_grid": 0.007508757459094584,
+      "P_interval_1e-12": [
+        7508686504,
+        7508828414
+      ],
+      "transport_radius": 6.678096943733298e-08,
+      "terminal": {
+        "E_word_grid": 0.005551372713939848,
+        "mean_transport_grid": 0.01592645922302761,
+        "E_no_floor_grid": 0.00555137284536892,
+        "no_floor_transport_grid": 0.015926462202155385,
+        "primary_registers": 237,
+        "omitted_lift": 109
+      }
+    },
+    {
+      "B": 32,
+      "N": 512,
+      "locked": false,
+      "E_grid": 0.0025787790384360835,
+      "E_interval_1e-12": [
+        2578691860,
+        2578866217
+      ],
+      "P_grid": 0.002563923509536444,
+      "P_interval_1e-12": [
+        2563830882,
+        2564016137
+      ],
+      "transport_radius": 8.717810821484372e-08,
+      "terminal": {
+        "E_word_grid": 0.0019367492513059346,
+        "mean_transport_grid": 0.008514074358206605,
+        "E_no_floor_grid": 0.0019367492076406046,
+        "no_floor_transport_grid": 0.008514074906141684,
+        "primary_registers": 435,
+        "omitted_lift": 223
+      }
+    },
+    {
+      "B": 64,
+      "N": 1024,
+      "locked": false,
+      "E_grid": 0.0007484109532577562,
+      "E_interval_1e-12": [
+        748311768,
+        748510139
+      ],
+      "P_grid": 0.0007440947611406134,
+      "P_interval_1e-12": [
+        743989377,
+        744200146
+      ],
+      "transport_radius": 9.918482736755366e-08,
+      "terminal": {
+        "E_word_grid": 0.0005807833988436734,
+        "mean_transport_grid": 0.004428938049113681
+      }
+    },
+    {
+      "B": 128,
+      "N": 2048,
+      "locked": false,
+      "E_grid": 0.00018358522965049615,
+      "E_interval_1e-12": [
+        183479539,
+        183690920
+      ],
+      "P_grid": 0.00018256158278945553,
+      "P_interval_1e-12": [
+        182449287,
+        182673879
+      ],
+      "transport_radius": 1.0568968588910015e-07,
+      "terminal": {
+        "E_word_grid": 0.00016176554161812228,
+        "mean_transport_grid": 0.0022664924937609763
+      }
+    },
+    {
+      "B": 256,
+      "N": 4096,
+      "locked": false,
+      "E_grid": 8.650378492403889e-05,
+      "E_interval_1e-12": [
+        86394706,
+        86612864
+      ],
+      "P_grid": 8.614281623719673e-05,
+      "P_interval_1e-12": [
+        86026920,
+        86258713
+      ],
+      "transport_radius": 1.0907848831319816e-07,
+      "terminal": {
+        "E_word_grid": 8.799928003975889e-05,
+        "mean_transport_grid": 0.0011485981143839685
+      }
+    }
+  ],
+  "changed_seed_lock": {
+    "B": 64,
+    "N": 1024,
+    "locked": true,
+    "E_grid": 0.15901863646603367,
+    "E_interval_1e-12": [
+      159018537281,
+      159018735651
+    ],
+    "P_grid": 0.15849770336975227,
+    "P_interval_1e-12": [
+      158497597985,
+      158497808754
+    ],
+    "transport_radius": 9.918482736755366e-08,
+    "terminal": null
+  },
+  "notes": "All checked inequalities use exact fractions. Grid energy intervals are outward rounded in units of 1e-12. Finite shells only; no asymptotic inference."
+}

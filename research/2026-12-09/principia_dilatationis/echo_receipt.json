@@ -1,0 +1,201 @@
+{
+  "timing": 36,
+  "fold": 608,
+  "depth": 484,
+  "witness": 228,
+  "grid": 110,
+  "sign": 50,
+  "branch": 8,
+  "rows": [
+    {
+      "p": 101,
+      "K": 1,
+      "results": [
+        {
+          "ell": 0,
+          "charge": "47",
+          "denomDepth": 0
+        },
+        {
+          "ell": 0,
+          "charge": "47",
+          "denomDepth": 0
+        },
+        {
+          "ell": 1,
+          "charge": "85",
+          "denomDepth": 4
+        }
+      ]
+    },
+    {
+      "p": 101,
+      "K": 8,
+      "results": [
+        {
+          "ell": 0,
+          "charge": "84",
+          "denomDepth": 0
+        },
+        {
+          "ell": 4,
+          "charge": "79",
+          "denomDepth": 13
+        },
+        {
+          "ell": 8,
+          "charge": "25",
+          "denomDepth": 29
+        }
+      ]
+    },
+    {
+      "p": 263,
+      "K": 1,
+      "results": [
+        {
+          "ell": 0,
+          "charge": "179",
+          "denomDepth": 0
+        },
+        {
+          "ell": 0,
+          "charge": "179",
+          "denomDepth": 0
+        },
+        {
+          "ell": 1,
+          "charge": "192",
+          "denomDepth": 4
+        }
+      ]
+    },
+    {
+      "p": 263,
+      "K": 8,
+      "results": [
+        {
+          "ell": 0,
+          "charge": "89",
+          "denomDepth": 0
+        },
+        {
+          "ell": 4,
+          "charge": "136",
+          "denomDepth": 13
+        },
+        {
+          "ell": 8,
+          "charge": "196",
+          "denomDepth": 29
+        }
+      ]
+    },
+    {
+      "p": 263,
+      "K": 16,
+      "results": [
+        {
+          "ell": 0,
+          "charge": "48",
+          "denomDepth": 0
+        },
+        {
+          "ell": 8,
+          "charge": "218",
+          "denomDepth": 28
+        },
+        {
+          "ell": 16,
+          "charge": "223",
+          "denomDepth": 60
+        }
+      ]
+    },
+    {
+      "p": 547,
+      "K": 1,
+      "results": [
+        {
+          "ell": 0,
+          "charge": "188",
+          "denomDepth": 0
+        },
+        {
+          "ell": 0,
+          "charge": "188",
+          "denomDepth": 0
+        },
+        {
+          "ell": 1,
+          "charge": "422",
+          "denomDepth": 4
+        }
+      ]
+    },
+    {
+      "p": 547,
+      "K": 8,
+      "results": [
+        {
+          "ell": 0,
+          "charge": "107",
+          "denomDepth": 0
+        },
+        {
+          "ell": 4,
+          "charge": "425",
+          "denomDepth": 13
+        },
+        {
+          "ell": 8,
+          "charge": "180",
+          "denomDepth": 29
+        }
+      ]
+    },
+    {
+      "p": 547,
+      "K": 16,
+      "results": [
+        {
+          "ell": 0,
+          "charge": "375",
+          "denomDepth": 0
+        },
+        {
+          "ell": 8,
+          "charge": "319",
+          "denomDepth": 28
+        },
+        {
+          "ell": 16,
+          "charge": "143",
+          "denomDepth": 60
+        }
+      ]
+    },
+    {
+      "p": 547,
+      "K": 64,
+      "results": [
+        {
+          "ell": 0,
+          "charge": "164",
+          "denomDepth": 0
+        },
+        {
+          "ell": 32,
+          "charge": "59",
+          "denomDepth": 122
+        },
+        {
+          "ell": 64,
+          "charge": "198",
+          "denomDepth": 250
+        }
+      ]
+    }
+  ],
+  "scope": "Exact rational/modular arithmetic. The prime scans inspect actual lane rows, with separate lag pulse enumeration; finite residue grid tests do not establish GRH or chronological full-phase cancellation."
+}

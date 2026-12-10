@@ -1,0 +1,53 @@
+{
+  "cases": [
+    {
+      "p": 3,
+      "exponent": 2,
+      "checks": 12,
+      "nonzero": 12
+    },
+    {
+      "p": 3,
+      "exponent": 3,
+      "checks": 54,
+      "nonzero": 42
+    },
+    {
+      "p": 3,
+      "exponent": 4,
+      "checks": 216,
+      "nonzero": 132
+    },
+    {
+      "p": 3,
+      "exponent": 5,
+      "checks": 810,
+      "nonzero": 402
+    },
+    {
+      "p": 5,
+      "exponent": 2,
+      "checks": 20,
+      "nonzero": 20
+    },
+    {
+      "p": 5,
+      "exponent": 3,
+      "checks": 150,
+      "nonzero": 110
+    },
+    {
+      "p": 5,
+      "exponent": 4,
+      "checks": 648,
+      "nonzero": 366
+    },
+    {
+      "p": 5,
+      "exponent": 5,
+      "checks": 810,
+      "nonzero": 368
+    }
+  ],
+  "scope": "Exact local subgroup autocorrelation via integer cyclotomic coefficient reduction."
+}

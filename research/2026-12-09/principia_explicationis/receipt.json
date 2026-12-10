@@ -1,0 +1,47 @@
+{
+  "values": 15872,
+  "fibers": 39,
+  "branchBits": 6272,
+  "pastPairs": 319,
+  "forecast": 640,
+  "recurrence": 1288,
+  "graph": 20,
+  "rows": [
+    {
+      "m": 11,
+      "domain": 256,
+      "neutral_cells": 3,
+      "past_cells": 16,
+      "max_resolved_fiber": 128
+    },
+    {
+      "m": 12,
+      "domain": 512,
+      "neutral_cells": 4,
+      "past_cells": 32,
+      "max_resolved_fiber": 128
+    },
+    {
+      "m": 13,
+      "domain": 1024,
+      "neutral_cells": 7,
+      "past_cells": 64,
+      "max_resolved_fiber": 256
+    },
+    {
+      "m": 14,
+      "domain": 2048,
+      "neutral_cells": 12,
+      "past_cells": 128,
+      "max_resolved_fiber": 256
+    },
+    {
+      "m": 15,
+      "domain": 4096,
+      "neutral_cells": 23,
+      "past_cells": 256,
+      "max_resolved_fiber": 512
+    }
+  ],
+  "scope": "Exact integer residue checks. Neutral factorization and asymptotics inherited/proved on paper; no zeta derivative numerical evaluation."
+}

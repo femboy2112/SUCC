@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "finite exact integer tests of the declared model, not universal proofs or BBP orbit validation",
+  "uniformBlocks": 96,
+  "orbitChecks": 16812,
+  "transportChecks": 16812,
+  "projectionCompositionMatrixChecks": 36,
+  "exactLayerEntryChecks": 64800,
+  "conductorApertureChecks": 18,
+  "nonnegativeSymmetricEntryChecks": 10800,
+  "wrongOperatorControls": 3,
+  "finiteCRTMapGluingChecks": 216,
+  "parityOnlyAlias": true,
+  "finiteStoppingAlias": {
+    "prefix": 11,
+    "modulus": 60,
+    "hidden": 11
+  },
+  "parityNonconvergence": true,
+  "cutoff": 24,
+  "finiteModulus": 60,
+  "weightExponents": [
+    2,
+    3,
+    5
+  ]
+}
