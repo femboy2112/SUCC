@@ -1,0 +1,43 @@
+{
+  "counts": {
+    "ratioTests": 400,
+    "commutatorEntries": 516,
+    "orderedTermSigns": 3308,
+    "pathDefectPositive": 20,
+    "pathDefectLower": 20,
+    "echoTransport": 516
+  },
+  "rows": [
+    {
+      "B": 16,
+      "scaledFixedDwellHS": 0.031102660956487792,
+      "macroscopicDwellHS": 0.00786624809274365,
+      "cornerScaledKernel": 0.06473805463399038
+    },
+    {
+      "B": 32,
+      "scaledFixedDwellHS": 0.029443948487723345,
+      "macroscopicDwellHS": 0.007112969749889558,
+      "cornerScaledKernel": 0.06406876035706516
+    },
+    {
+      "B": 64,
+      "scaledFixedDwellHS": 0.02859586047597315,
+      "macroscopicDwellHS": 0.006755026367430845,
+      "cornerScaledKernel": 0.06369490898630267
+    },
+    {
+      "B": 128,
+      "scaledFixedDwellHS": 0.028168166309803528,
+      "macroscopicDwellHS": 0.006580767187787618,
+      "cornerScaledKernel": 0.06349852935196856
+    },
+    {
+      "B": 256,
+      "scaledFixedDwellHS": 0.02795353772680224,
+      "macroscopicDwellHS": 0.006494817972563244,
+      "cornerScaledKernel": 0.06339801981019431
+    }
+  ],
+  "notes": "Exact rational matrix arithmetic and positive LDL pivots; Hilbert-Schmidt norm diagnostics floating. Fixed dwell 1 and macroscopic dwell B are distinct scalings."
+}

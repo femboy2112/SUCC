@@ -1,0 +1,126 @@
+{
+  "counts": {
+    "fraction_force_checks": 256,
+    "exact_lag_roots": 10,
+    "exact_coset_checks": 43896,
+    "exact_collision_falsifiers": 501,
+    "exact_gate_phase_checks": 576,
+    "exact_variance_checks": 7736,
+    "spectral_cases": 9,
+    "density_checks": 12
+  },
+  "apertures": [
+    {
+      "B": 8,
+      "k": 1,
+      "max_late_collisions": 0
+    },
+    {
+      "B": 16,
+      "k": 1,
+      "max_late_collisions": 0
+    },
+    {
+      "B": 32,
+      "k": 2,
+      "max_late_collisions": 0
+    },
+    {
+      "B": 64,
+      "k": 2,
+      "max_late_collisions": 1
+    },
+    {
+      "B": 128,
+      "k": 2,
+      "max_late_collisions": 1
+    }
+  ],
+  "spectral": [
+    {
+      "L": 2,
+      "path_gap": 2.0,
+      "wrong_seed_gap": 0.38196601125010515,
+      "bound": 0.25
+    },
+    {
+      "L": 3,
+      "path_gap": 0.9999999999999998,
+      "wrong_seed_gap": 0.19806226419516165,
+      "bound": 0.1111111111111111
+    },
+    {
+      "L": 4,
+      "path_gap": 0.585786437626905,
+      "wrong_seed_gap": 0.12061475842818316,
+      "bound": 0.0625
+    },
+    {
+      "L": 8,
+      "path_gap": 0.15224093497742652,
+      "wrong_seed_gap": 0.034053800632196256,
+      "bound": 0.015625
+    },
+    {
+      "L": 16,
+      "path_gap": 0.03842943919353943,
+      "wrong_seed_gap": 0.009056154853830874,
+      "bound": 0.00390625
+    },
+    {
+      "L": 32,
+      "path_gap": 0.009630546655606427,
+      "wrong_seed_gap": 0.0023355463353468445,
+      "bound": 0.0009765625
+    },
+    {
+      "L": 64,
+      "path_gap": 0.002409087589655509,
+      "wrong_seed_gap": 0.0005930603097213034,
+      "bound": 0.000244140625
+    },
+    {
+      "L": 128,
+      "path_gap": 0.0006023626075919654,
+      "wrong_seed_gap": 0.00014942666053539572,
+      "bound": 6.103515625e-05
+    },
+    {
+      "L": 256,
+      "path_gap": 0.00015059632171173095,
+      "wrong_seed_gap": 3.750279689550857e-05,
+      "bound": 1.52587890625e-05
+    }
+  ],
+  "controls": [
+    {
+      "d": 2,
+      "target": 0.0,
+      "purity_witness": 0.0,
+      "dephased_witness": -0.49999999999999956,
+      "separable_witness": 0.0
+    },
+    {
+      "d": 2,
+      "target": 1.0,
+      "purity_witness": 0.9999999999999991,
+      "dephased_witness": -0.49999999999999956,
+      "separable_witness": 0.0
+    },
+    {
+      "d": 3,
+      "target": 0.8888888888888888,
+      "purity_witness": 0.8888888888888884,
+      "dephased_witness": -0.6666666666666666,
+      "separable_witness": 2.220446049250313e-16
+    },
+    {
+      "d": 4,
+      "target": 1.0,
+      "purity_witness": 0.9999999999999998,
+      "dephased_witness": -0.7499999999999997,
+      "separable_witness": 0.0
+    }
+  ],
+  "notes": "Fraction/modular/variance assertions exact; numpy eigenspectra and density controls floating calibrations, not interval proofs."
+}
