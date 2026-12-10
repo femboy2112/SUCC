@@ -19,7 +19,7 @@ function run(){
  const c={s:[["a",1],["b",2]],a:[["g",10]],b:[["g",0]],g:[]};
  const dist=s=>s==="g"?0:Math.min(...c[s].map(([v,w])=>w+dist(v)));
  ok("bellman_beats_local_cost",dist("s")===2&&c.s[0][1]<c.s[1][1]&&1+dist("a")>2+dist("b"));
- for(let a=-3;a<=3;a++)for(let b=-3;b<=3;b++){let va=10+a,vb=b;let w=1+va<=2+vb?11:2;ok("approx_bellman_regret",w-2<=2*Math.max(Math.abs(a),Math.abs(b)))}
+ let bad=0;for(let a=-12;a<=12;a++)for(let b=-12;b<=12;b++){let va=10+a,vb=b;let w=1+va<=2+vb?11:2;if(w===11)bad++;ok("approx_bellman_regret",w-2<=2*Math.max(Math.abs(a),Math.abs(b)))}ok("approx_bellman_nontrivial",bad>0);controls.approx_wrong_choices=bad;
  ok("coherent_cancellation", (1n-1n)**2n===0n && 1n**2n+(-1n)**2n===2n);
  ok("duplicate_macro_false_pass",sum(enumPaths("s").concat(enumPaths("a").map(x=>2n*x)))!==Z);
  controls.path={total_mass:String(Z),max_path:String(val("s","max")),local_mass_A:"6",local_mass_B:"5",min_cost:dist("s"),coherent_sum:"0",dephased_energy:"2"};
@@ -39,7 +39,7 @@ function run(){
  }
  const ip=(a,b)=>{let r=0n,i=0n;for(let k=0;k<a.length;k++){r+=a[k][0]*b[k][0]+a[k][1]*b[k][1];i+=a[k][0]*b[k][1]-a[k][1]*b[k][0]}return [r,i]};
  const norm2=a=>a[0]*a[0]+a[1]*a[1],conj=a=>[a[0],-a[1]];
- const num=(a,b)=>Number(a)/Number(b),report=(a,b)=>({numerator:String(a),denominator:String(b),display:num(a,b)});
+ const num=(a,b)=>Number(a*1000000000000n/b)/1e12,report=(a,b)=>({numerator:String(a),denominator:String(b),display:num(a,b)});
  function forcing(n){let a=BigInt(8*n);return qs([Q(60,a-7n),Q(-30,a-4n),Q(-15,a-3n),Q(-15,a-2n)])}
  const maxN=513,src=Array.from({length:maxN},(_,i)=>forcing(i+1)),R=[Q(0)];
  for(let x of src)R.push(add(mul(Q(16),R.at(-1)),x));
@@ -84,7 +84,13 @@ function run(){
      let residual=tot*n-proj;ok("projection_pythagoras_nonnegative",residual>=0n);
      cuts.push({rank_bound:m,mean_squared_residual:report(residual,BigInt(H)*den*n)});
     }
-    return {offdiag_mean_square:report(total,BigInt(H*H)*den*den),max_offdiag_square:report(max,den*den),partition_cuts:cuts};
+    // Rigorous lower bound on the true best rank-r tail from the approximate Gram.
+    function ceilSqrt(n){if(n<0n)throw Error("negative root");if(n===0n)return 0n;let hi=1n;while(hi*hi<n)hi*=2n;let lo=0n;while(hi-lo>1n){let m=(hi+lo)/2n;if(m*m>=n)hi=m;else lo=m}return hi}
+    let gramDen=BigInt(H*H)*den*den;
+    let delta=ceilSqrt((total*S*S+gramDen-1n)/gramDen)+201n;
+    ok("gram_frobenius_bound",(delta-201n)**2n*gramDen>=total*S*S);
+    let lower=[];for(let r=1;r<=H;r++){let root=ceilSqrt(BigInt(r)*S*S),n=(BigInt(H-r)*S*S-BigInt(H)*root*delta),d=BigInt(H)*S*S;lower.push({rank:r,true_best_squared_tail_lower:report(n>0n?n:0n,d)})}
+    return {offdiag_mean_square:report(total,gramDen),max_offdiag_square:report(max,den*den),gram_offdiag_norm_upper:report(delta,S),certified_best_tail_lower:lower,partition_cuts:cuts};
    }
    let ps=spec(primary),fs=spec(selected),ls=spec(locked);
    cols.push({h,primary:ps,selected:fs,lock:ls,echo});

@@ -4,7 +4,7 @@ Source is the literal scaled four-pole recurrence R_n=16R_(n-1)+60/(8n-7)-30/(8n
 
 For h=1,3 and 1<=d<=floor(sqrt B) evaluate oriented complex echo via certified bounded phasors (below), empirical primary and complement Gram offdiagonal powers, and shared projections onto functions of t mod m for m=1,2,4,8. These projections are legitimate finite common rank <=m instruments, *not* optimal singular-value tails. They give upper bounds on best-r residual, not lower bounds; the Gram deviation formula in SS-04 gives a possible lower bound for any rank-r predictor. Report both selected and lock. No optimized adaptive basis trained or tested on a held-out bank; all current rows are exploratory exact-source computations.
 
-Also compute exact Bernoulli kernel B2(x)={x}²-{x}+1/6. On integer residue a mod D its numerator over 6D² is 6a²-6aD+D². For each lag compute raw mean and common-record predictable term E_{t,t'|same cell} B2(ell(P(t)+F(t'))); residual raw minus predictable is exactly the signed Green splitting of CM-06 for one record and harmonic scaling. The comparison lock uses the same primary and same cell map. This is a finite diagnostic; averaging h=1 or 3 separately is not the all-mode weighted gate or a proof of cancellation. Every rational reported includes numerator and denominator; decimal display is rounded and may overflow for enormous denominators in a naive Number conversion, so use exact ratios as authority.
+Also compute exact Bernoulli kernel B2(x)={x}²-{x}+1/6. On integer residue a mod D its numerator over 6D² is 6a²-6aD+D². For each lag compute raw mean and common-record predictable term E_{t,t'|same cell} B2(ell(P(t)+F(t'))); residual raw minus predictable is exactly the signed Green splitting of CM-06 for one record and harmonic scaling. The comparison lock uses the same primary and same cell map. This is a finite diagnostic; averaging h=1 or 3 separately is not the all-mode weighted gate or a proof of cancellation. Every rational reported includes numerator and denominator; decimal display is truncated to twelve decimal places using BigInt before conversion, so no overflow on the enormous conductor; use exact ratios as authority.
 
 ## Phasor accuracy (deterministic rational error bound)
 
@@ -13,3 +13,14 @@ Scale S=10^9. Use pi0=3141592654/S. Machin identity pi=16 atan(1/5)-4 atan(1/239
 ## Scope and results
 
 The raw receipt gives every shell, lag, harmonic, and projection cell. The key finite summary is printed from receipt ratios; neither a small projection residual nor a decreasing sequence proves uniform rates. The deleted winding lock is a strong comparison; a favorable finite selected echo need not imply asymptotic normality. Next measure singular-value tails of authentic common columns under a genuinely growing shared causal basis with charged training and honest holdouts.
+
+
+## SS-06B. Certified negative evidence against every small common linear aperture
+
+For uniform lag weights the true normalized Gram has diagonal 1/H and offdiagonal Frobenius norm delta. The fixed-point approximate Gram supplies exact squared norm g2 for its offdiagonal entries. The error in each unweighted inner product is <=2e-7+1e-14<201/10^9, hence the weighted offdiagonal Frobenius error is at most 201/10^9. Take a rational upward-rounded sqrt(g2) plus this allowance, named delta_up. For every shared rank r, Ky Fan gives the rigorous bound on optimal squared residual
+
+    min_{rank P<=r} ||(I-P)F||_HS² >= max(0,1-r/H-sqrt(r) delta_up).
+
+Round sqrt(r) upward too; the receipt gives exact rational lower bounds. Unlike the partition projections these are *lower* bounds for any common rank-r linear aperture, including data-dependent bases. They do not bound description length, nonlinear compression or a per-lag adaptive basis. The results are a finite hostile probe against the easy low-rank route: selected winding can remain hard to approximate even when its signed echo is much smaller than the lock. At B=256 and h=1, H=16, every common rank-four predictor leaves squared residual at least 0.611546238; the rank-eight residue-class predictor leaves about 0.970409284977. No extrapolation. The stronger direction is cancellation of the high-rank interaction, not artificially compressing each tape to zero.
+
+The initial receipt's decimal displays for long rational Green denominators overflowed to null; all exact numerators/denominators were preserved. The final replay fixes display by integer scaled division and rechecks every original raw shell field (4123 matching scalar fields, excluding display). The regret calibration was also expanded to include actual suboptimal approximate choices. Raw signed Green comparisons are unchanged.
