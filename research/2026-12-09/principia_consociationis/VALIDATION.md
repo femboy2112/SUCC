@@ -1,0 +1,22 @@
+# Validation and scoped claim ledger
+
+## Actually executed
+
+1. probe.js: exact BigInt rational arithmetic through 600 literal source clocks, independent grouped forcing check and source envelope; 50 first/second lane congruence and signed birth residues, 2,624 protected steps, 90 terminal-depth checks, 16,390 co-moving transport updates, 14,416 no-injection checks, 909 joint periodic readout checks, nine terminal CRT and 1,639 literal binary gluing checks, eight simultaneous-window endpoint checks, 50 fixed-prime order lifting checks. Also 1,396 actual extra regular-digit ports, eight unique winding CRT recoveries, nine Hamming lower-bound controls, 360 short-aperture principal comparisons, 108 extra-digit comparisons and nine each terminal-lock and short-modulus collision controls. The N=31 full bank is too small for guaranteed recovery and is retained. The 37/73 huge window is computed by integer endpoint arithmetic only. Receipt.json preserves all counts and per-shell rows. No numerical Fourier estimate claimed.
+2. oracle.py: separately executed local Python Fraction/sieve implementation, simultaneous CRT sum instead of the incremental JS CRT. Actual direct source through 600, 1,396 regular ports, nine independent CRT residues, 2,830 comparisons of ALL prime factors of the actual terminal denominator against its fractional part, 1,696 protected steps on the finite 37/41 common windows, 81 extra-digit checks for the short aperture. The rows match the JS per-shell counts, product/winding bits and detections. Raw successful stdout in oracle_receipt.json. Local git blob identifiers recorded at replay: oracle.py b580c4f08a99944bfe82f05a792e2c782f3eb686; oracle_receipt.json ee109175c8337533809b9b81f71cd8bd09769179. These share source and researcher provenance; separate implementation is not independent referee evidence.
+3. Universal quantitative estimates are analytic proofs in TRANSPORT.md and WINDING.md, with explicit Matveev and PNT classical inputs; CS-05's all-shell polynomial-echo application also retains the inherited CM-TILT hypotheses and reference. No numerical values of Matveev exponents, interval trigonometric estimate, source replay at the huge 37/73 window, full root unittest suite, provenance, observer/ordinal gates, Lean, or hosted CI verdict claimed. No source/main edits, merge, tag, release or historical theorem promotion.
+
+## Ledger-ready verdicts
+
+| ID | Scoped status | Next lamp |
+|---|---|---|
+| CS-01 | PROVED LOCAL first/second forcing injection and unit leading residue on the protected window | Preserve additional digits and continuing updates, not merely birth labels |
+| CS-02 | PROVED LOCAL effective two-prime common logarithmic clock via classical Matveev; positive log density and bounded log gaps, not all dyadic shells | Extend synchronization if needed with justified additional frequencies; no unsupported reciprocal-log independence |
+| CS-03 | PROVED LOCAL Gauss completion, fixed-prime single and paired arbitrary-tilt estimates on stated conductors | Use signed phase correlations with actual higher winding |
+| CS-04 | PROVED LOCAL forward record partition on all shells, two-prime joint equidistribution on fresh windows | Establish coupling to genuine complement; do not average away the seed |
+| CS-05 | PROVED LOCAL power-saving conditional projection of actual terminal complement; all-shell echo use is conditional on inherited CM-TILT hypotheses already stated there | Bound the complementary component orthogonal to all these readouts |
+| CS-06 | REFUTED implication from full odd principal-part observations alone to finite-shell selected cancellation, by explicitly changed shellwise dyadic seed | Include source/zero boundary and regular part |
+| CS-07 | PROVED LOCAL unique CRT winding reconstruction and robust distance lower bound under the independent port/fractional data contract | Derive actual signed regular-part dynamics and transport, not just code capacity |
+| CS-08 | REFUTED generic exclusion of coherent shellwise lock from all odd principal parts plus sublinear log-modulus regular aperture | Stronger authenticated boundary-dependent analytic estimates, not arbitrary seed averaging |
+
+Remaining actual overlap, current, and pi normality: OPEN. No RH, GR, physical quantum decoherence or computational-energy inference from these arithmetic results. The author-facing quantum-style notation denotes finite normalized history vectors; the mathematics is ordinary character sums, conditional projection and CRT.
