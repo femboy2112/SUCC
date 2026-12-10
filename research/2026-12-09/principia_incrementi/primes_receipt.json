@@ -1,0 +1,94 @@
+{
+  "checks": {
+    "atom blind at zero": 1,
+    "atom split at half": 1,
+    "binary fold": 2,
+    "binary remainder": 1,
+    "binary window identity": 6,
+    "conditional window": 576,
+    "integer interpolation": 5,
+    "inverse branch": 4,
+    "missing row": 12,
+    "nested hats": 1,
+    "nontrivial shift and mutation": 1,
+    "odd contraction": 2,
+    "odd row interpolation": 272,
+    "old prime carry": 128,
+    "omitted carry": 1,
+    "reversed Fourier sign": 1,
+    "row Fourier polynomial": 1,
+    "stationary fold": 1,
+    "triangular mean": 3,
+    "two step remainder": 1,
+    "uniform null": 1,
+    "variation folding": 1,
+    "wrong offset sign": 1
+  },
+  "controls": {
+    "atom_half_bin": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "atom_zero_bin": [
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ]
+  },
+  "invariant": {
+    "denominator": 1048575,
+    "frequencies": {
+      "-1": [
+        -256,
+        2032,
+        -1921
+      ],
+      "1": [
+        256,
+        -2032,
+        1921
+      ]
+    },
+    "points": [
+      12345,
+      197520,
+      14595,
+      233520,
+      590595
+    ]
+  },
+  "literal": {
+    "B": 128,
+    "Q": 30375,
+    "p": 131,
+    "shifted_cells": 71,
+    "wrong_sign_failures": 127
+  }
+}
