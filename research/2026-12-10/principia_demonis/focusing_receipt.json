@@ -1,0 +1,63 @@
+{
+  "scope": "exact native null contraction and piecewise focusing controls, exact modular sign flips and reversible record permutations; floating mgf and entropy comparisons on finite reference ensembles",
+  "native": 264,
+  "ray": 210,
+  "energy": 1495,
+  "fixtures": [
+    {
+      "type": "summable-lock",
+      "hit": null,
+      "finalRadius": 34.75,
+      "finalSlope": 0.5,
+      "paidBudget": 0.5
+    },
+    {
+      "type": "uniform-lock",
+      "hit": 18,
+      "finalRadius": 0.9375,
+      "finalSlope": -1.125,
+      "paidBudget": 2.25
+    },
+    {
+      "type": "decaying-coherence",
+      "hit": null,
+      "finalRadius": 53.45570294535407,
+      "finalSlope": 0.796321187323889,
+      "paidBudget": 0.20367881267611093
+    },
+    {
+      "type": "sparse-bias",
+      "hit": null,
+      "finalRadius": 40.311153408081736,
+      "finalSlope": 0.5917892454890534,
+      "paidBudget": 0.40821075451094657
+    }
+  ],
+  "mgf": 450,
+  "condition": 60,
+  "exactSign": 84,
+  "selected": [
+    {
+      "threshold": 0.5,
+      "count": 12550,
+      "units": 32768,
+      "D": 0.9597317638392497,
+      "mean": [
+        0.0004204244384214375,
+        -0.0007281964880890791
+      ],
+      "bound": 0.6927235248781616
+    },
+    {
+      "threshold": 0.8,
+      "count": 2460,
+      "units": 32768,
+      "D": 2.5892910794727713,
+      "mean": [
+        -0.001085251492925554,
+        0.0018797107247370828
+      ],
+      "bound": 1.1378249161168803
+    }
+  ]
+}
