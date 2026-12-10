@@ -1,5 +1,9 @@
 # Research claim ledger
 
+## Principia Luminis research continuation, 2026-12-10
+
+The [scoped ledger and proofs](../research/2026-12-10/principia_luminis/README.md) establish a centered BBP winding entropy identity, a causal prediction criterion and calibrated optical comparisons. [L15–L16](../research/2026-12-10/principia_luminis/NATIVE.md) bound detector charge when the reacting scalar repeatedly reaches a fixed fraction of its native reference. These are local paper results under stated assumptions with [finite checks](../research/2026-12-10/principia_luminis/VALIDATION.md). Sustained sensitivity and relative recovery in the actual coupled model, selected decay, base-16 normality of pi and a physical ER=EPR identification remain **OPEN**. No existing authority changes.
+
 ## Main XXVII, 2026-12-08
 
 Claim IDs below include their origin so that recurring labels in separate manuscripts remain distinguishable. Authority applies to the displayed claim and hypotheses. The original proof texts, probes and receipts are indexed in the [Principia registry](principia/REGISTRY.md). The [proof spine](principia/PROOF_SPINE.md) gives the dependencies and the all-shell quantifiers.
