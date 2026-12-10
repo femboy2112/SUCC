@@ -1,4 +1,6 @@
-# π base-16 normality — Main XXVII frontier
+# π base-16 normality — Main XXVIII frontier
+
+_Current integration: Main XXVIII (repository main `40a20286`). The criterion and its status are unchanged; the human-readable exposition is in the [π-normality wiki page](https://github.com/femboy2112/SUCC/wiki/The-Pi-Normality-Program) and the [frontier ladder](https://github.com/femboy2112/SUCC/wiki/The-Frontier-Ladder-R0-R1-and-TARGET-PS). Dated sections below are the historical record._
 
 **2026-12-08. TARGET PS, π base-16 normality, R1 and R0 remain OPEN.** The preferred criterion is one signed pair count at one fixed width. Its proof uses the actual BBP chronology and the literal zero seed. The completed Weil positivity and RH obligations belong to a separate program. [Proof spine](principia/PROOF_SPINE.md) · [Source passport](principia/SOURCE_PASSPORT.md) · [Principia library](principia/README.md) · [RH handoff](RH_HANDOFF.md)
 
