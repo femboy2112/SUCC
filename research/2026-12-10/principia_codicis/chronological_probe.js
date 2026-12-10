@@ -51,7 +51,7 @@ function run(){
    }
    // Raw phase error propagation is k delta; reducing k mod conductor is valid only on discrete lattice.
    for(let M of [3n,5n,15n,17n]){let x=Q(1,M),xPert=add(x,Q(1,2n*M));ok("lattice_charge_constant",eq(turn(mul(Q(M),x)),Q(0)));ok("off_lattice_charge_alias",eq(turn(mul(Q(M),xPert)),Q(1,2)));}
-   rows.push({prefix:n,forecasts:local,maximum_interval_width:str(maxWidth),width_upper_decimal:Number(maxWidth[0]*10n**24n/maxWidth[1])/1e24});
+   rows.push({prefix:n,forecasts:local,maximum_interval_width:str(maxWidth),width_upper_decimal:Number((maxWidth[0]*10n**24n+maxWidth[1]-1n)/maxWidth[1])/1e24});
   }
   return {scope:"Chronological prefix-only finite forecasts using authenticated future forcing evaluations; held-out clocks are independent implementation comparisons, not stochastic validation or an infinite proof. Exact rational intervals for completed character turns, not exact completed pi digits.",counts,rows};
 }

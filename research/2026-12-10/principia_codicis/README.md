@@ -13,5 +13,6 @@ Author: the talisman knows diagram types and evaluation rules and encodes/decode
 | CD-05 | Optimal deterministic query scheduling on divisor lattice, explicit adaptive nonadvantage scope | Finite Bellman proof + exact tests |
 | CD-06 | Actual primary/complement packet codec; exact echo-only torsion blind spot, repaired phase port, delayed memory | Source-specific finite proof and replay |
 | CD-07 | Typed SuccGraph integration contract and next signed-residual probes | Proposed architecture; asymptotics OPEN |
+| CD-08 | Chronological prefix-only finite character forecasts, certified tail intervals, continuous precision firewall | Exact paper proof and replay |
 
-Read [CODEC.md](CODEC.md), [NATIVE.md](NATIVE.md), [TALISMAN.md](TALISMAN.md), [VALIDATION.md](VALIDATION.md). Run node codec_probe.js; compare codec_receipt.json. No physical QED, quantum speedup, GR, autonomous resonator or pi normality/RH proof.
+Read [CODEC.md](CODEC.md), [NATIVE.md](NATIVE.md), [CHRONOLOGICAL.md](CHRONOLOGICAL.md), [TALISMAN.md](TALISMAN.md), [VALIDATION.md](VALIDATION.md). Run node codec_probe.js and node chronological_probe.js; compare the respective receipts. The final two replays total 141,859 successful exact assertions; these include many individual equality/guard checks, not independent proofs. No physical QED, quantum speedup, GR, autonomous resonator or pi normality/RH proof.
