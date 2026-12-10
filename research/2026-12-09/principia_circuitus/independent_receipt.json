@@ -1,0 +1,166 @@
+{
+  "scope": "Independent common denominator and local modular source replay; exact shifted CRT and finite-field DFT; cross magnitudes and phase comparisons floating diagnostics.",
+  "counts": {
+    "literal_steps": 2512,
+    "terminal_port_matches": 9,
+    "exact_primary_pairs": 168,
+    "relative_chart_checks": 168,
+    "shifted_crt_checks": 504,
+    "finite_field_coefficients": 2129,
+    "finite_field_samples": 2129,
+    "reference_quadratures": 441,
+    "adaptive_grid_addresses": 2129
+  },
+  "out": [
+    {
+      "N": 8,
+      "births": [
+        {
+          "ell": 7,
+          "T": 86,
+          "D": 343
+        },
+        {
+          "ell": 11,
+          "T": 333,
+          "D": 1331
+        },
+        {
+          "ell": 13,
+          "T": 275,
+          "D": 2197
+        }
+      ],
+      "raw_abs": 0.460800909241197,
+      "cross": [
+        {
+          "ell": [
+            7,
+            11
+          ],
+          "primary_abs": 0.4686118701066652,
+          "complement_abs": 0.4686118701066653,
+          "max_circular_chart_phase_error": 2.220446049250313e-16
+        },
+        {
+          "ell": [
+            7,
+            13
+          ],
+          "primary_abs": 0.5178072943027008,
+          "complement_abs": 0.517807294302701,
+          "max_circular_chart_phase_error": 2.220446049250313e-16
+        },
+        {
+          "ell": [
+            11,
+            13
+          ],
+          "primary_abs": 0.204905139763004,
+          "complement_abs": 0.204905139763004,
+          "max_circular_chart_phase_error": 1.1102230246251565e-16
+        }
+      ]
+    },
+    {
+      "N": 16,
+      "births": [
+        {
+          "ell": 7,
+          "T": 301,
+          "D": 2401
+        },
+        {
+          "ell": 11,
+          "T": 333,
+          "D": 1331
+        },
+        {
+          "ell": 13,
+          "T": 275,
+          "D": 2197
+        }
+      ],
+      "raw_abs": 0.3927424353393506,
+      "cross": [
+        {
+          "ell": [
+            7,
+            11
+          ],
+          "primary_abs": 0.12245771827797189,
+          "complement_abs": 0.12245771827797203,
+          "max_circular_chart_phase_error": 2.220446049250313e-16
+        },
+        {
+          "ell": [
+            7,
+            13
+          ],
+          "primary_abs": 0.24025716330143962,
+          "complement_abs": 0.24025716330143965,
+          "max_circular_chart_phase_error": 2.220446049250313e-16
+        },
+        {
+          "ell": [
+            11,
+            13
+          ],
+          "primary_abs": 0.18690284234835394,
+          "complement_abs": 0.18690284234835408,
+          "max_circular_chart_phase_error": 2.220446049250313e-16
+        }
+      ]
+    },
+    {
+      "N": 32,
+      "births": [
+        {
+          "ell": 7,
+          "T": 301,
+          "D": 2401
+        },
+        {
+          "ell": 11,
+          "T": 333,
+          "D": 1331
+        },
+        {
+          "ell": 13,
+          "T": 275,
+          "D": 2197
+        }
+      ],
+      "raw_abs": 0.12658621111592736,
+      "cross": [
+        {
+          "ell": [
+            7,
+            11
+          ],
+          "primary_abs": 0.12577201909577884,
+          "complement_abs": 0.12577201909577881,
+          "max_circular_chart_phase_error": 2.220446049250313e-16
+        },
+        {
+          "ell": [
+            7,
+            13
+          ],
+          "primary_abs": 0.12106439724896254,
+          "complement_abs": 0.12106439724896254,
+          "max_circular_chart_phase_error": 2.220446049250313e-16
+        },
+        {
+          "ell": [
+            11,
+            13
+          ],
+          "primary_abs": 0.11067192862063525,
+          "complement_abs": 0.11067192862063523,
+          "max_circular_chart_phase_error": 2.220446049250313e-16
+        }
+      ]
+    }
+  ]
+}

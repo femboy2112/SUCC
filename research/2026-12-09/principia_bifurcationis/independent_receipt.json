@@ -1,0 +1,85 @@
+{
+  "scope": "Independent fixed-common-denominator replay; exact integer assertions, floating complex phase means only.",
+  "counts": {
+    "source_steps": 1107,
+    "births": 5,
+    "terminal_units": 5,
+    "matched_principal_ports": 176,
+    "lock_distance": 176,
+    "primary_pairs": 88,
+    "actual_forward_updates": 2214,
+    "piece_periodic_keys": 0
+  },
+  "cases": [
+    {
+      "p": 2,
+      "q": 3,
+      "ell": 7,
+      "N": 8,
+      "T": 86,
+      "k": 3,
+      "raw_abs": 0.460800909241197,
+      "primary_abs": 0.2076733793480742,
+      "lock_abs": 0.9999963930743574,
+      "maxLock": 0.0027229946772291402,
+      "period": 15,
+      "pieces": 3
+    },
+    {
+      "p": 3,
+      "q": 5,
+      "ell": 7,
+      "N": 8,
+      "T": 86,
+      "k": 3,
+      "raw_abs": 0.44001114236156086,
+      "primary_abs": 0.08580848645591518,
+      "lock_abs": 0.9999987255773192,
+      "maxLock": 0.0013473902621992107,
+      "period": 15,
+      "pieces": 3
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "ell": 11,
+      "N": 8,
+      "T": 333,
+      "k": 3,
+      "raw_abs": 0.460800909241197,
+      "primary_abs": 0.6043126815345387,
+      "lock_abs": 0.9999963930743574,
+      "maxLock": 0.0027229946772291402,
+      "period": 15,
+      "pieces": 1
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "ell": 7,
+      "N": 32,
+      "T": 301,
+      "k": 4,
+      "raw_abs": 0.12658621111592738,
+      "primary_abs": 0.06801538798889961,
+      "lock_abs": 0.9999988003997592,
+      "maxLock": 0.0027229946772291402,
+      "period": 15,
+      "pieces": 6
+    },
+    {
+      "p": 3,
+      "q": 5,
+      "ell": 7,
+      "N": 32,
+      "T": 301,
+      "k": 4,
+      "raw_abs": 0.16549007106847582,
+      "primary_abs": 0.06616449588171942,
+      "lock_abs": 0.9999995832586117,
+      "maxLock": 0.0013473902621992107,
+      "period": 15,
+      "pieces": 10
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scope": "Exact rational transition matrix weights, exact coarse composition mismatch and refinement; displayed max L1 diagnostics converted to number.",
+  "counts": {
+    "row_sums": 4416,
+    "column_sums": 4416,
+    "one_step_entries": 384960,
+    "composite_rows": 1360,
+    "composition_defect_rows": 1024,
+    "refinement_cells": 336
+  },
+  "controls": [
+    {
+      "L": 4,
+      "rows": 16,
+      "nonzero_compression_defect_rows": 0,
+      "max_l1_diagnostic": 0
+    },
+    {
+      "L": 8,
+      "rows": 64,
+      "nonzero_compression_defect_rows": 0,
+      "max_l1_diagnostic": 0
+    },
+    {
+      "L": 16,
+      "rows": 256,
+      "nonzero_compression_defect_rows": 0,
+      "max_l1_diagnostic": 0
+    },
+    {
+      "L": 32,
+      "rows": 1024,
+      "nonzero_compression_defect_rows": 1024,
+      "max_l1_diagnostic": 0.04642348392348392
+    }
+  ]
+}

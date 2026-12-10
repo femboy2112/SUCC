@@ -1,0 +1,39 @@
+{
+  "scope": "Exact integer/formal phase coefficient tests; only sample magnitudes are floating.",
+  "counts": {
+    "source_steps": 180,
+    "occupation_roundtrips": 780,
+    "spectral_pairs": 180,
+    "coefficient_multisets": 12,
+    "joint_keys": 36636,
+    "adjacent_keys": 266,
+    "hilbert_visits": 5460,
+    "hilbert_edges": 5454,
+    "hilbert_blocks": 5456,
+    "leaf_centers": 5460,
+    "leaf_refinements": 5456,
+    "grid_root_filters": 1244,
+    "mixed_stationary_root_values": 10070,
+    "mixed_stationary_censuses": 45
+  },
+  "vals": [
+    {
+      "p": 2,
+      "q": 3,
+      "N": 32,
+      "abs": 0.12658621111592733
+    },
+    {
+      "p": 2,
+      "q": 5,
+      "N": 32,
+      "abs": 0.39052527579338636
+    },
+    {
+      "p": 3,
+      "q": 5,
+      "N": 32,
+      "abs": 0.16549007106847594
+    }
+  ]
+}
