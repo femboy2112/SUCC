@@ -855,3 +855,15 @@ uniqueness `theta=1 ⇒ r=2`, superseding "agree only at `(2,1)`"; (P2/TG-12) cl
 seed-alias classes and corrected the control slate (demand failure only on separable seeds); (P3/TG-13)
 proved the literal-carry obstruction (distinguishes aliases, no `|T_N|` saving). The refined target
 is unchanged and still OPEN. Handoff: `research/2026-10-29/triangle_genesis_repair/MAIN_XVI_HANDOFF.md`.
+
+**Operation Principia Magna — Main XXVIII (2026-12-10)** — `docs/integration/main_xxviii/`:
+additive integration of the open Principia frontier (23 maximal open-PR tips subsuming
+180 draft donor packets) onto Main XXVII. Clusters: arithmetic/π continuation (Communionis,
+Interferentiae, Transversalis, Demonis), Observational GR / Einstein–Hilbert (Integralis,
+Conjunctionis, the native Einstein–Rosen seam), SUCC/FUCC Gamma and ER=EPR (Pontis,
+Conversionis), diagrammatic/Gedanken (Diagrammatica, Compressionis, Cogitationis, Codicis),
+and the Luminis critical-null-loop continuation (#854). Four adversarial audits + a
+git/provenance audit: **zero** conjecture-as-theorem, **zero** protected-baseline touches,
+six duplicate-named packet families disambiguated. No proved result changes the frontier —
+TARGET PS, R0, R1, π base-16 normality, RH, general ER=EPR and quantum gravity remain **OPEN**.
+Synthesis & donor dispositions: `docs/integration/main_xxviii/README.md`.

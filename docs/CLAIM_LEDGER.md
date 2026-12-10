@@ -1,5 +1,20 @@
 # Research claim ledger
 
+## Main XXVIII integration, 2026-12-10
+
+The [Principia Magna integration](integration/main_xxviii/README.md) adds the open
+research frontier (23 maximal tips subsuming 180 draft packets) additively onto
+Main XXVII. No proved result changes the frontier: base-16 normality of pi, RH, a
+general physical ER=EPR identification and quantum gravity remain **OPEN**; TARGET
+PS is still the canonical normality obligation. Four independent audits plus a
+git/provenance audit found no conjecture promoted to theorem and no protected
+baseline touched. Authoritative status clarifications (Demonis DM-08 is
+conditional; GR IC-07 is a criterion with an unresolved gravitational contrast;
+#831 IX-08 is a kinematic toy, not metric quantization; the general diagrammatic
+compiler DG-08 is open; the #830 Hardy obstruction holds only within its
+hypotheses; Gedanken creates no repository) are recorded in the integration
+synthesis. Existing authorities are unchanged. [Donor dispositions](integration/main_xxviii/PR_DISPOSITIONS.tsv)
+
 ## Principia Luminis research continuation, 2026-12-10
 
 The [scoped ledger and proofs](../research/2026-12-10/principia_luminis/README.md) establish a centered BBP winding entropy identity, a causal prediction criterion and calibrated optical comparisons. [L15–L16](../research/2026-12-10/principia_luminis/NATIVE.md) bound detector charge when the reacting scalar repeatedly reaches a fixed fraction of its native reference. These are local paper results under stated assumptions with [finite checks](../research/2026-12-10/principia_luminis/VALIDATION.md). Sustained sensitivity and relative recovery in the actual coupled model, selected decay, base-16 normality of pi and a physical ER=EPR identification remain **OPEN**. No existing authority changes.
