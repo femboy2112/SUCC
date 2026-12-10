@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "counts": {
+    "birthClocks": 80,
+    "actualSourceBirths": 80,
+    "bruteFirstBirths": 23,
+    "laneMutationControls": 20,
+    "rawChartTransitions": 320,
+    "rawChartInversions": 320,
+    "affineFourCycles": 320,
+    "orderedAffineProducts": 80,
+    "finiteNonresonances": 1360,
+    "finiteResonantControls": 2
+  },
+  "examples": [
+    {
+      "p": "37",
+      "depth": 1,
+      "clock": "5"
+    },
+    {
+      "p": "37",
+      "depth": 2,
+      "clock": "172"
+    },
+    {
+      "p": "37",
+      "depth": 3,
+      "clock": "6332"
+    },
+    {
+      "p": "37",
+      "depth": 4,
+      "clock": "234271"
+    },
+    {
+      "p": "73",
+      "depth": 1,
+      "clock": "10"
+    },
+    {
+      "p": "73",
+      "depth": 2,
+      "clock": "667"
+    },
+    {
+      "p": "73",
+      "depth": 3,
+      "clock": "48628"
+    },
+    {
+      "p": "73",
+      "depth": 4,
+      "clock": "3549781"
+    }
+  ],
+  "scope": "Exact integer/rational birth and affine/Baker chart tests; no numerical log-form lower-bound certificate, no quantum-baker semiclassical limit, no selected Weyl decay or root gates."
+}
