@@ -13,5 +13,6 @@ Question: can the talisman contract a coherent sum of source-marked paths before
 | IC-05 source-built BBP prime polygons and exact register reduction | DISCLOSED, source-specific finite construction |
 | IC-06 native clock-depth trace decomposition and echo-bank no-extra-compression | DISCLOSED, finite structural theorem and replay |
 | IC-07 selected winding asymptotic signed estimate | OPEN; trace is not selected amplitude |
+| IC-08 exact contingent policy and unbounded adaptive advantage for coherent targets | DISCLOSED, theorem and minimax replay |
 
-Read [THEOREMS.md](THEOREMS.md), [NATIVE.md](NATIVE.md), [NEXT.md](NEXT.md), [VALIDATION.md](VALIDATION.md). Run `node coherent_probe.js` and compare `coherent_receipt.json`. The JS kernel exports a reader for rational-weight rational-turn terms and a finite-character affine compiler. No generic field/Wick or arbitrary tensor runtime; no proof of pi normality or RH. No changes to source, workflows, or existing files.
+Read [THEOREMS.md](THEOREMS.md), [NATIVE.md](NATIVE.md), [POLICY.md](POLICY.md), [NEXT.md](NEXT.md), [VALIDATION.md](VALIDATION.md). Run `node coherent_probe.js` and `node policy_probe.js` and compare their receipts. The JS kernel exports a reader for rational-weight rational-turn terms and a finite-character affine compiler. No generic field/Wick or arbitrary tensor runtime; no proof of pi normality or RH. No changes to source, workflows, or existing files.

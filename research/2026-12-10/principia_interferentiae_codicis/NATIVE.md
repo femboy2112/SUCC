@@ -27,3 +27,17 @@ At terminal packet depth B, take M=Q16^B, charges k=h(16^d-1) for h=1,3,5,16 and
 ## Replay scope
 
 Shells B=8,16,32,64,128,256, terminal clocks up to 513; primary and complement derived from the original recurrence, no completed pi values. For selected and deleted winding, h=1,3,5,16 and d=1,2,4,8, compute every reduced denominator and compare exact trace energy against the high/low decomposition. All checks are rational; the full pair trace calculation does not use the high/low formula. Echo-bank tests enumerate all distinct charges (up to 1020 at B=256), certify no extra compression. These are retrospective terminal packets; chronological known-source compiler from CD-08 is separate. No asymptotic source distribution claim. See raw receipt for both winding valuations and energies; do not read trace as the signed Green residual.
+
+## IC-06C. A quantitative false friend: trace-small but selected lock-coherent (DISCLOSED)
+
+The deleted winding is Z_lock(t)=c/(Q16^t) mod 1, 0<=c<Q. With A_lock(B;ell)=B^-1 sum_(t=1)^B e(ell Z_lock(t)), triangle inequality gives
+
+    |A_lock(B;ell)-1| <= (1/B) sum_t min(2,2pi |ell|16^-t).
+
+For ell=h(16^d-1), let J=d+ceil(log_16(max(1,|h|))). The first min(J,B) terms cost at most 2J/B; t>J contributes <=2pi/(15B). Thus A_lock -> 1 uniformly whenever d+log(1+|h|)=o(B), including fixed d,h. For d=h=1 the direct bound is 2pi/B < 7/B, so |A_lock|>=1-7/B. No empirical phase approximation is needed.
+
+At the same time Q<= (8N)^2 since each maximal 3- or 5-power in the reduced denominator of R_N divides the lcm of literal forcing denominators, each at most 8N. The inherited CM-05/TC-01 depth bounds give Q>1 for sufficiently large B; A/q reduced then implies c is a nonzero unit modulo Q. In any such shell 0<c<Q, v_2(c)<=log_2 Q=O(log B). For polynomial |h|, v_2(ell)=v_2(h)=O(log B), since 16^d-1 is odd. By IC-06A there are r=O(log B) low depths and B-r high depths. For B large, w_lock cannot be zero since c<16^B. The trace energy of the normalized sum satisfies
+
+    (B-r)/B^2 <= T(A_lock) <= (B-r+r^2)/B^2 = 1/B + O(log^2 B/B^2),
+
+because each low term has trace norm one and triangle inequality bounds their squared norm by r^2/B^2. Thus T(A_lock)~1/B while the **selected** echo approaches 1. This is an asymptotic no-go for using the normalized trace as the selected cancellation certificate, not merely an empirical warning. It uses the native primary packet and its authenticated deleted-winding comparator; not a claim about the unmodified selected source. For h=d=1, all six replay shells gave exact T(A_lock)=T(A_selected)=1/B, and the bound |A_lock|>=1-7/B (e.g. at B=256, >=249/256) already holds. The equal trace values cannot discriminate the known coherent control from the selected winding. The missing mathematical lamp is an estimate in the actual embedding that uses signed primary/complement coupling. No inference of normality from trace decay.

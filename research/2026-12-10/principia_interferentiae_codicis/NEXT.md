@@ -8,3 +8,6 @@ The exact sparse reader is a real step toward the future Gedanken/SuccGraph kern
 4. **Continuation controller:** use IC-03 to decide exact aggregate targets before planning new observations; outcome-dependent cosets can make a query redundant or essential. Static fixed-character Bellman nonadaptivity from CD-05 does not extend automatically. Define admissible costs and prove optimal contingent policy in the finite state family; then test on source-marked banks. No new physical resonance law is claimed.
 
 Verdict: exact cancellation and decoding solved for this scoped sector; natural clock-sum exact cancellation structurally obstructed; selected BBP signed asymptotic cancellation remains OPEN.
+
+
+IC-08 closes the finite deterministic contingent policy problem for a static exact character menu, including an unbounded adaptive gap for constructed targets. The next actual target is a source-faithful signed joint bank whose conditional aliasing is not manually constructed. The IC-06C deleted-winding asymptotic countermodel formally rejects trace-small => selected-small.
