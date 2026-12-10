@@ -1,0 +1,38 @@
+# AC-06–07 — The intrinsic infinite graph, dynamics and a sharp continuum obstruction
+
+Keep the all-divisor instrument, with w_m=(m!)^-2, k_1=0, k_m=tau(m)<=m for m>=2. Set w and k independent of aperture (no silent renormalization of old conductances). Then Z=sum w_m and W=sum k_m w_m are finite; e.g. w_(m+1)/w_m=(m+1)^-2 and k_m<=m. The pure coherent wavefront Psi_N in WAVEFRONT.md converges in norm in the common countable Hilbert space to Psi_inf: the unnormalized event blocks are mutually orthogonal and their squared weights sum T=Z+W. Every finite projection onto the appropriate complete event block family normalizes to its previous prefix. This is a colimit of mathematical states, not a claim of finite-time physical creation.
+
+## Intrinsic differential operator
+
+On H=ell^2(N,w) define the unordered-edge form
+    E(f)=sum_(m>=2) w_m sum_(a in A_m) |f(m)-f(j_(m,a))|^2
+on its maximal finite-energy domain. Complexify the real fidelity form. It is dense and closed: finite-support functions have finite energy since W finite; convergence in H implies coordinate convergence, and the difference map to the weighted edge l2 space is closed by coordinate convergence in both spaces. Thus its graph norm is complete. For bounded real f, contraction of values does not increase E, so this is a Dirichlet form; no physical time units inferred.
+
+Let g_ij be the aggregate conductance of unordered edge i,j. On finite-support functions the associated nonnegative operator A has
+    (Af)(i)=sum_j (g_ij/w_i)(f(i)-f(j)).
+Each row rate sum is finite. Indeed downward degree finite and upward rate bounded by twice sum_(m>i) w_m/w_i, since the only duplicated S/divisor endpoint is at m=2. This is <=2/((i+1)^2-1)<=2/3. For finite-support f the displayed Af is square summable: outside support, finite many incident retained labels and each backward-to-old rate at most two; the tail mass is finite. Summation by parts gives the stated form pairing, first for finite support and then for general form-domain tests by graph-norm density. The continuous-time Markov generator -A is the reversible source-graph dynamics of this specified probe. The jump process cannot explode: upward events have uniform finite rate (dominate by constant-rate Poisson attempts); between finitely many upward jumps the positive integer strictly decreases on downward jumps, allowing only finitely many. Detailed balance w_i q_ij=g_ij=w_j q_ji gives invariant law w_i/Z. This mathematical rate choice is the form's native mass-normalized generator, NOT a physical realization of the abstract causal clock, and its reversible moves are not backward signals. Global conserved probability follows from the nonexplosive reversible process; no physical energy inferred.
+
+Every event m>=2 has the derived divisor channel V_m^* to address 1. Hence
+    E(f)>=sum_(m>=2) w_m |f(m)-f(1)|^2
+        >=sum_m w_m |f(m)-bar f|^2,
+where bar f=Z^-1 sum w_m f(m) is the best constant in H. This gives a spectral gap at least 1 for A on the mean-zero subspace in these graph units. The only zero modes are constants since S connects every integer, and constants belong to H because Z finite. The all-divisor bank is load-bearing for this particular simple bound; a primitive-only bank requires a different analysis. No exact gap value claimed.
+
+## Convergence proof
+
+Identify finite vertex functions with zero extensions in H. On this subspace take E_N of GEOMETRY.md with edges only through N, plus infinity elsewhere. Then E_N Mosco-converges to E, as follows.
+
+Weak liminf: weak convergence in H entails convergence of every fixed coordinate (evaluation is bounded at each fixed i). For any finite bank of edges the corresponding energies converge, so nonnegativity and supremum over finite banks give E(f)<=liminf E_N(f_N). If the limit has infinite energy the same argument applies to arbitrarily large finite-bank values.
+
+Recovery: finite-support functions form an E-graph-norm core. First truncate real and imaginary parts of f at magnitudes L separately. The discarded remainder is a 1-Lipschitz function of each component, converges pointwise to zero, and its edge differences are dominated by those of the original component. Dominated convergence in H and the edge norm gives the approximation. For a bounded f, zero outside a growing prefix: the error is supported in the tail, so its H norm tends to zero and all its nonzero edge differences have at least one endpoint past the prefix. Their squared energy <=4||f||_infty^2 sum_(m>prefix)k_m w_m ->0. This proves the core. For a finite-support f, as N increases beyond its support, E_N(f)->E(f) by monotone edge sums, with the same H norm. Diagonal selection gives recovery for all finite-energy functions.
+
+For alpha>0 the compressed finite resolvent on H minimizes E_N(v)+alpha||v||^2-2 Re<F,v>. Uniform boundedness, weak liminf and recovery imply convergence of every weak cluster point to the unique minimizer for E. Use the exact minimized Euler identity E_N(v_N)+alpha||v_N||^2=Re<F,v_N> to get limsup ||v_N||^2<=||v||^2; weak plus norm convergence yields strong convergence. Thus the finite source operators A_N=M_N^-1 L_N (here M_N is the diagonal mass diag w, not the preparation scaling of WAVEFRONT.md) converge in the strong compressed-resolvent sense to A. The graph is the actual activated source fan with its specified probe; no continuum metric input used. It is not convergence to the native smooth Laplace–Beltrami operator of CV-06.
+
+## Why an unfolding is indispensable
+
+For a cut {1,...,N}, its total crossing conductance c_N satisfies
+    0<c_N<=sum_(m>N)k_m w_m ->0.
+The positive lower inequality follows from the successor across the cut. For any m>N, the variational resistance from 1 to m is >=1/c_N: use the indicator of the tail as test in the ratio |f(m)-f(1)|^2/E(f). This indicator belongs to H and has finite energy. Thus escaping address labels have unbounded effective resistance from the origin. The native two-ended radial bridge of CV-04 has finite total resistance and infinite spatial volume. The present graph is finite-measure (normalizable constant zero mode, spectral gap at least one), whereas the complete connected native spatial Friedrichs Laplacian has no constant L2 mode and no zero eigenfunction: zero form implies vanishing weak gradient, hence constant, and the native complete spatial volume is infinite by the inherited radius growth. They cannot be unitarily identified as these operators, since their zero eigenspaces differ. Even global constant rescaling of the conductances cannot fix that. Nor does this refute a different cofinal renormalized/unfolded continuum limit with changed measure or restriction.
+
+This is a discriminating obstruction to the strongest naive ER=EPR identity: the source-determined normalized graph and the independently calibrated native metric are not identical objects. The all-divisor choice includes long arithmetic jumps; no uniform bound on their physical causal lengths has been derived. One must derive a map transporting the mass, clock and local differential response, not fit every generator independently and claim a state-only geometric result. A source-specific unfolding could retain all marks in a larger local carrier; its existence with the right quantum and gravitational laws remains OPEN. The earlier CV-06 theorem is a constructive calibrated spatial approximation with supplied metric, not the missing intrinsic unfolding.
+
+Finite-state quantum preparations, relative phase Hessian, Markov time and physical Lorentzian time are four separate roles. The above asymptotic theorem concerns countable Dirichlet forms only, not quantized Einstein geometry.
