@@ -1,0 +1,88 @@
+{
+  "exact_rational_prefix": 128,
+  "independent_birth_levels": 9,
+  "last_clock": 131071,
+  "shells": [
+    {
+      "B": 257,
+      "depth_histogram_starting_at_zero": [
+        0,
+        0,
+        0,
+        0,
+        58,
+        199
+      ],
+      "sum_depth": 1227,
+      "tripling_depth_drop_count": 257
+    },
+    {
+      "B": 1024,
+      "depth_histogram_starting_at_zero": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1024
+      ],
+      "sum_depth": 7168,
+      "tripling_depth_drop_count": 1024
+    },
+    {
+      "B": 4096,
+      "depth_histogram_starting_at_zero": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        820,
+        5,
+        2461,
+        810
+      ],
+      "sum_depth": 31933,
+      "tripling_depth_drop_count": 4096
+    },
+    {
+      "B": 16384,
+      "depth_histogram_starting_at_zero": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16384
+      ],
+      "sum_depth": 147456,
+      "tripling_depth_drop_count": 16384
+    },
+    {
+      "B": 65536,
+      "depth_histogram_starting_at_zero": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        895,
+        64641
+      ],
+      "sum_depth": 720001,
+      "tripling_depth_drop_count": 65536
+    }
+  ]
+}

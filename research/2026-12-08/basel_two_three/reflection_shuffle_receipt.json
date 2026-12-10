@@ -1,0 +1,79 @@
+{
+  "signed_reflected_grids": {
+    "single": {
+      "energy_over_pi_squared": "1/6",
+      "pole_residue": "1"
+    },
+    "uniform": {
+      "energy_over_pi_squared": "1/96",
+      "pole_residue": "1/4"
+    },
+    "signed": {
+      "energy_over_pi_squared": "19/8",
+      "pole_residue": "14"
+    },
+    "one_pair": {
+      "energy_over_pi_squared": "1/2",
+      "pole_residue": "2"
+    }
+  },
+  "source": {
+    "fields": [
+      "order",
+      "dilation",
+      "floor_million_real_difference",
+      "binary_depth"
+    ],
+    "rows": [
+      [
+        1,
+        16,
+        69127122,
+        16
+      ],
+      [
+        1,
+        81,
+        239563876,
+        13
+      ],
+      [
+        2,
+        16,
+        40457255,
+        28
+      ],
+      [
+        2,
+        81,
+        142059508,
+        25
+      ],
+      [
+        4,
+        16,
+        24073610,
+        52
+      ],
+      [
+        4,
+        81,
+        86152026,
+        49
+      ],
+      [
+        8,
+        16,
+        20194527,
+        100
+      ],
+      [
+        8,
+        81,
+        72549845,
+        97
+      ]
+    ],
+    "changed_source_exact_innovation_controls": 12
+  }
+}
