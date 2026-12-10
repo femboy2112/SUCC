@@ -1,0 +1,130 @@
+{
+  "scope": "Exact BigInt/rational finite-character codec, exhaustive small cyclic comparison families and source-specific native replay. No numerical phase approximation, no full native suite or asymptotic proof.",
+  "counts": {
+    "coset_matches_bruteforce": 4920,
+    "actual_state_retained": 4920,
+    "phase_ambiguity_cardinality": 39360,
+    "unique_decode": 32065,
+    "reject_unresolved": 7295,
+    "affine_image_coset": 5892,
+    "reject_bad_conductor_arrow": 1,
+    "reject_inconsistent_observation": 1,
+    "minimum_query_cost": 35,
+    "planned_target_decodes": 1265,
+    "unreachable_plan": 1,
+    "odd_native_conductor": 513,
+    "source_first": 1,
+    "source_second": 1,
+    "native_birth_state_update": 513,
+    "birth_known_offset_no_new_ambiguity": 513,
+    "native_forward_backward": 50,
+    "native_direct_rational_character": 50,
+    "minimal_charge_codec": 50,
+    "codec_alias_allows_requested": 50,
+    "reject_wrong_clock": 50,
+    "reject_wrong_passport": 50,
+    "reject_wrong_reference": 50,
+    "all_input_symbolic_pullback": 200,
+    "full_phase_can_separate_alias": 36,
+    "reject_reader_cast": 1,
+    "reject_unmarked_phase": 1,
+    "clocked_charge_order_matters": 1,
+    "terminal_crt_passport": 6,
+    "native_joint_packet": 504,
+    "native_lock_packet": 504,
+    "echo_minimal_register": 504,
+    "echo_blind_torsion": 504,
+    "echo_alias_ordinary_phase_differs": 504,
+    "echo_cannot_decode_ordinary": 504,
+    "ordinary_phase_repairs": 504,
+    "binary_rail_survives_echo": 504,
+    "binary_readout_via_echo": 504,
+    "all_lag_echo_decodes": 15456,
+    "all_lag_echo_alias": 15456,
+    "native_restriction_step": 498,
+    "echo_codec_natural_update": 498,
+    "delayed_only_memory": 510,
+    "finite_field_root_order": 4,
+    "translated_polynomial_quotient": 1300
+  },
+  "shells": [
+    {
+      "B": 8,
+      "N": 17,
+      "primary_conductor": "675",
+      "echo_kernel": "15",
+      "packet_conductor_bits": 42,
+      "echo_register_bits": 38,
+      "echo_tests": 144,
+      "ordinary_phase_aliases": 8,
+      "selected_vs_lock_distinct_echoes": 143
+    },
+    {
+      "B": 16,
+      "N": 33,
+      "primary_conductor": "675",
+      "echo_kernel": "15",
+      "packet_conductor_bits": 74,
+      "echo_register_bits": 70,
+      "echo_tests": 400,
+      "ordinary_phase_aliases": 16,
+      "selected_vs_lock_distinct_echoes": 399
+    },
+    {
+      "B": 32,
+      "N": 65,
+      "primary_conductor": "2025",
+      "echo_kernel": "15",
+      "packet_conductor_bits": 139,
+      "echo_register_bits": 136,
+      "echo_tests": 912,
+      "ordinary_phase_aliases": 32,
+      "selected_vs_lock_distinct_echoes": 911
+    },
+    {
+      "B": 64,
+      "N": 129,
+      "primary_conductor": "30375",
+      "echo_kernel": "15",
+      "packet_conductor_bits": 271,
+      "echo_register_bits": 267,
+      "echo_tests": 1936,
+      "ordinary_phase_aliases": 64,
+      "selected_vs_lock_distinct_echoes": 1935
+    },
+    {
+      "B": 128,
+      "N": 257,
+      "primary_conductor": "30375",
+      "echo_kernel": "15",
+      "packet_conductor_bits": 527,
+      "echo_register_bits": 523,
+      "echo_tests": 3984,
+      "ordinary_phase_aliases": 128,
+      "selected_vs_lock_distinct_echoes": 3983
+    },
+    {
+      "B": 256,
+      "N": 513,
+      "primary_conductor": "50625",
+      "echo_kernel": "15",
+      "packet_conductor_bits": 1040,
+      "echo_register_bits": 1036,
+      "echo_tests": 8080,
+      "ordinary_phase_aliases": 256,
+      "selected_vs_lock_distinct_echoes": 8079
+    }
+  ],
+  "controls": {
+    "cosine_alias": {
+      "modulus": 8,
+      "states": [
+        1,
+        7
+      ],
+      "support_gcd": 1,
+      "reason": "equal cosine, distinct fundamental character; translate by one separates"
+    },
+    "phase_seed_alias": "Integer-shifted unwrapped seed has same fixed residue diagram; source passport is separate."
+  }
+}

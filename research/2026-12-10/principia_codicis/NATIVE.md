@@ -1,0 +1,28 @@
+# CD-06 — Native complementary winding codec and a sharp observation blind spot
+
+Use Communionis CM-05 exactly: b=16, scaled R_n=15U_n, N=2B+1, R_N=A/q, Q the full 3/5-primary factor of q, E=q/Q, c=[A E^-1]_Q, u=[A Q^-1]_E, z=(A-cE-uQ)/q, w=[z+c Q^-1]_{16^B}. Oddness of q gives inverses; Q=1 handled trivially. At reversed terminal depth t=1..B (forward source clock n=N-t), let b_t=16^t, M_t=Q b_t, p_t=[c b_t^-1]_Q, f_t=[w]_{b_t}. Then the current *joint* rational phase port is
+
+    Z(t)=(p_t/Q+f_t/b_t) mod1 = x_t/M_t,
+    x_t=[b_t p_t+Q f_t]_{M_t}=[zQ+c]_{M_t}.
+
+The last equality follows by reducing modulo Q and b_t separately. Q and b_t are coprime so x_t is a complete CRT coordinate of both rails, with p_t=[x_t b_t^-1]_Q and f_t=[x_t Q^-1]_{b_t}. The signed phase e(Z) at full exact precision identifies x_t (but not an unwrapped history). This chart is terminal-packet dependent: obtaining it at an earlier n from R_N is NOT an online causal observation without paying the terminal computation/communication; the replay preloads the packet from the actual source and tests the algebra only.
+
+For t>=2, forward n increases, t decreases, M_(t-1)=M_t/16 and x_(t-1)=[x_t]_{M_(t-1)}. Equivalently both rail phases multiply by 16 modulo one. The apparent simple restriction map uses *the full current terminal packet and marked t*; it neither recovers discarded winding bits nor claims all native dynamics reduce to this scalar without the terminal labels. Actual completed y_(N-t)=Z(t)+(u/E+T_N)16^-t mod1 with the inherited tau_N tail. For d<t the echo (and source-selected Green) must pay the two-endpoint transport errors of CM-05; for t<=d use the stated boundary charge, not extrapolation as a live packet. Code tests algebraic ell times Z for d<=t, without a completed-phase claim at the seam.
+
+## The exact echo-blind torsion theorem (DISCLOSED, source chart finite)
+
+Allowed bank: all h integer, d>=1, characters e(h(16^d-1) Z(t)) at fixed packet depth, as algebraic current ports. Because 16^d-1 divisible by 15 and d=1,h=1 yields 15, their generated charge ideal is gcd(M_t,15)=g=gcd(Q,15). Therefore:
+
+    minimal echo-only register x_t mod (M_t/g);
+    residual ambiguity g;
+    no combination of these exact echoes can decode ordinary e(Z(t)) if g>1.
+
+All future admissible lag echoes are determined by that same register; no number of additional lags repairs it. If only a restricted bank not containing d=1,h=1 is admitted, g may be larger. For usual sufficiently large native Q including 3 and 5, g=15. Two candidate packets x and x+M_t/g agree on every echo; their ordinary phases differ by e(1/g). The entire ambiguity lies in the 3/5 rail: M_t/g divisible by b_t, so f_t unchanged. Exact binary/complement phase readout is determined by the echo register (frequency Q times inverse integer as needed); the primary retains an unresolved torsion component. Adding one exact ordinary fundamental phase port repairs the ambiguity; more generally a charge relatively prime to the residual g suffices. A prime-specific port can repair only the corresponding factor; cost DP selects an admissible bank. On the actual authenticated c and source passport, primary already known may exclude these alternative states. The lower bound is for all packet candidates before that information is supplied, not a claim that fifteen actual original-zero BBP histories coexist.
+
+Delayed-only bank: if all ordinary characters become available only after d0 forward radix ticks, 0<=d0<=t, pulling them to depth t gives gcd(M_t,16^d0)=16^d0. Minimal exact residue quotient has size Q16^(t-d0); it discards precisely d0 radix-16 digits of the complementary current register (16^d0 candidates per code), with Q unchanged. If both delay and echo constraints imposed and earliest d0 ordinary echo d=1 is included after delay, gcd is 16^d0 gcd(Q,15), with same factor separation. This is operational causal compression relative to future observation horizon. Exact bit length ceil(log2 quotient size) grows linearly in depth for the full packet comparison family; this is *not* description length of the selected computed word or a proof of high Kolmogorov complexity. Its arithmetic formula may be succinct. It also does not contradict SS's high-rank shared prediction result: one exact symbolic register can represent many bits, and spectral rank across clocks is a different cost.
+
+The code verifies actual R_N at B=8..256 using literal BBP rational recurrence, native x_t and restriction law, ordinary-phase mutation of the echo quotient, all h=1,3,5,16 and d<=min(8,t), and matched deleted-integer-winding comparison x_lock=[c]_{M_t}. The latter differs only in w; exact echo tests distinguish many selected and lock packets despite same primary. No claim that this finite comparison implies infinite cancellation; existing SS-05 conditional low-rank gate is untouched. The decoder can preserve signed echo exactly if it has the required source packet, but preserving a statistic is not bounding it.
+
+### New obstruction to a naive talisman
+
+Observing an exact phase response is not a free operation: if only echo readouts are available, no causal compiler can reconstruct the invisible torsion from them, even with arbitrary compute and infinitely many lags. A lawful talisman should return the exact ambiguity class and select a missing separating port, not invent the hidden phase. If only delayed readouts are retained, it should not attempt to reconstruct digits already erased by the observation horizon. If the task only needs echoes, the quotient is already sufficient; expanding to full phase is optional and charged. This is the observer-relative nature of diagram compression.
