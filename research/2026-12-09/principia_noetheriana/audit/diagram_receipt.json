@@ -1,0 +1,19 @@
+{
+  "checks": 168,
+  "max_diagram_identity_error": 1.336885555457667e-15,
+  "gauge_false_pass_controls": [
+    {
+      "B": 64,
+      "raw_locked_return": 0.9998883706005676,
+      "charged_truncated_return": 0.9998866841051978,
+      "gauge_averaged_return": 6.5411624864364374e-18
+    },
+    {
+      "B": 128,
+      "raw_locked_return": 0.9997267905265071,
+      "charged_truncated_return": 0.9997250097651199,
+      "gauge_averaged_return": 6.601997227136694e-18
+    }
+  ],
+  "scope": "Source arithmetic exact Fractions; all complex Fourier/Ward diagnostics floating, not interval-certified."
+}

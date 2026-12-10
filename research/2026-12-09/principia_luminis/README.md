@@ -1,0 +1,3 @@
+# PRINCIPIA LUMINIS
+
+Additive child of [QUADRATURAE #794](https://github.com/femboy2112/SUCC/pull/794). Read-only HORIZONTIS #783, TRINITATIS #789 and NUCLEATIONIS #790. See [THEOREMS.md](THEOREMS.md) for six scoped proofs: radix-local light cone, adelic resolution conservation and actual endpoint exponent; fixed-point aperture obstruction and Oily radii; conditional KMS virtual-field completion; Borwein redshift; literal gapped Bose-shaped BBP tail; reference Haar-depth Gibbs law. [VALIDATION.md](VALIDATION.md) documents executed exact probes and floating diagnostics. Replay `node luminis_probe.js`. No main/source edits, physical identification, backreaction, root CI claim or selected normality proof.

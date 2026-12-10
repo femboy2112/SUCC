@@ -3,6 +3,22 @@
 ## Principia Luminis research continuation, 2026-12-10
 
 The [scoped ledger and proofs](../research/2026-12-10/principia_luminis/README.md) establish a centered BBP winding entropy identity, a causal prediction criterion and calibrated optical comparisons. [L15–L16](../research/2026-12-10/principia_luminis/NATIVE.md) bound detector charge when the reacting scalar repeatedly reaches a fixed fraction of its native reference. These are local paper results under stated assumptions with [finite checks](../research/2026-12-10/principia_luminis/VALIDATION.md). Sustained sensitivity and relative recovery in the actual coupled model, selected decay, base-16 normality of pi and a physical ER=EPR identification remain **OPEN**. No existing authority changes.
+## Principia Noetheriana — selected carry interactions (2026-12-09 research draft)
+
+[Dossier](../research/2026-12-09/principia_noetheriana/README.md) ·
+[Scoped claims](../research/2026-12-09/principia_noetheriana/CLAIMS.md) ·
+[Proofs](../research/2026-12-09/principia_noetheriana/THEOREMS.md).
+An additive child of POTESTATIS #804 supplies a uniform digit-interaction
+tail, source-weighted charged projections, boundary-complete Noether-II and
+carry identities, exact post-birth source resummation, and a finite two-sided
+bound on the original thermal negativity. Complete odd-prime fractional
+histories leave an arbitrary finite binary word under shell-dependent dyadic
+seed controls; these controls eventually rejoin the original orbit.
+A native charge/prefix congruence and a unit-sensitive prime witness supply
+an explicit boundary discriminator and a scoped CRT word-recovery threshold.
+The selected signed estimate, actual small-gate representation, raw negativity
+decay, pi normality and RH remain OPEN. No physical QED/QCD identification or
+formal-kernel promotion is made. Existing claims retain their authority.
 
 ## Main XXVII, 2026-12-08
 
