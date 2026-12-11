@@ -3,7 +3,7 @@
 Reproduce from this folder: `python probe.py | cmp - probe_receipt.json`. Python 3.13, SymPy 1.14.0,
 standard library otherwise. The script raises on any failed check and prints a deterministic receipt.
 
-What the 51 checks are. Exact symbolic identities, no floating point:
+What the 59 checks are. Exact symbolic identities, no floating point:
 
 * arbitrary lapse F(x): curvature, anomaly trace and both conservation components via explicit
   Christoffel symbols; N_κ' = F F'''. Schwarzschild control: the same formulas reproduce the textbook
@@ -15,6 +15,8 @@ What the 51 checks are. Exact symbolic identities, no floating point:
 * dilaton system: the uu and uv equations from the covariant tensor equation for arbitrary f, Φ, V; the
   first-order Bianchi compatibility for arbitrary F and κ_s; the native source, the closed first integral
   of p'' by differentiation, its horizon and asymptotic values, the static-vacuum double pole.
+* mass family: antiderivative x(y), κ_H² − 1 = c/D_H, first law, sign of dT/dy_H, double zero and
+  asymptotic value of the regular flux for symbolic y_H.
 * exact rational evaluation at r = 2, 3, 5 with a nonnegativity assertion at each radius.
 
 Not verified. The root suite, provenance script and foundations probes were started for this branch;

@@ -39,6 +39,14 @@
     "QS05 p' at infinity",
     "QS05 logarithmic tail coefficient 2c",
     "QS05 static vacuum: F^2 * source -> -8h^2 at the horizon (double pole)",
+    "QS09 x(y) antiderivative",
+    "QS09 kappa_H^2 - kappa_inf^2 = c/D_H",
+    "QS09 native point D_H = 1/4 gives 4c",
+    "QS09 first law dM = T dS",
+    "QS09 dT/dy_H = -c/(2 pi D_H^(3/2))",
+    "QS09 regular flux of the family vanishes at its horizon",
+    "QS09 ... to second order",
+    "QS09 asymptotic flux of the family = hbar c/(48 pi D_H)",
     "QS06 regular flux nonnegative r=2 y=3/2",
     "QS06 regular flux nonnegative r=2 y=5/2",
     "QS06 regular flux nonnegative r=2 y=9/2",
@@ -52,7 +60,7 @@
     "QS06 regular flux nonnegative r=5 y=27/2",
     "QS06 regular flux nonnegative r=5 y=100"
   ],
-  "checks_passed": 51,
+  "checks_passed": 59,
   "packet": "principia_caloris",
   "scope": {
     "field": "one real massless conformally coupled scalar on the 2D native base",

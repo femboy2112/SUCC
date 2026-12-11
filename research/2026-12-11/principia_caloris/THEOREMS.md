@@ -138,6 +138,23 @@ probe_receipt.json lists 48πT_uu/ħ for the regular state and the static vacuum
 radii each, as exact rationals, together with g(h) and the β-free bound of QS-04. Example, r = 2:
 regular 0, 2016/289, 41184/5329, 199905159/24990001 → 8 = 4c; static vacuum −9, −585/289, … → −1.
 
+## QS-09. The mass family: heat never drops to the asymptotic temperature (PROVED LOCAL; entropy in the declared realization is MODEL)
+
+For fixed V = F' the classical vacuum solutions of the HO-04 theory are f = F − m, Φ = x. The horizon sits
+at y_H = h + m/2, for y_H > √c (at y = √c the curvature R = 2cy/D² diverges). With D_H = y_H² − c:
+
+    κ_H = y_H/√D_H,     κ_H² − κ_∞² = c/D_H > 0,
+    T_H = κ_H/2π,       dT_H/dy_H = −c/(2π D_H^{3/2}) < 0,
+    x(y) = √D − √c·arcsec(y/√c) + const,
+    dM = T_H dS  with  M = m/2G,  S = 2πΦ_H/G = 2πx(y_H)/G.
+
+So every member has T_H strictly above the asymptotic Rindler temperature 1/2π, with negative specific
+heat, and T_H ↓ 1/2π only as M → ∞. The horizon-regular state of each member (κ_s = κ_H; its flux has a
+double zero at y_H) carries asymptotic null flux ħc/(48πD_H). The native point m = 0 is D_H = 1/4, giving
+QS-03's ħc/12π. The two-temperature obstruction of QS-03 is therefore a property of the whole family, and
+its size is the rank invariant c divided by D_H. The entropy normalization (dilaton zero and scale) is
+arbitrary in HO-04; only the first law and the signs are asserted.
+
 ## QS-07. The static vacuum is the physical false friend (CRUCIBLE; verdict REFUTED-as-stated, repaired form is an EQUIVALENCE)
 
 Author's hypothesis (2026-12-10): the observer can run the false-friend talisman loop for ever, always

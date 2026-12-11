@@ -210,6 +210,27 @@ SB = (Fn * F2 - F1 ** 2 / 2) / Fn ** 2
 truth("QS05 static vacuum: F^2 * source -> -8h^2 at the horizon (double pole)",
       sp.simplify(sp.limit(SB * Fn ** 2, y, h) + 8 * h ** 2) == 0)
 
+# ---------------------------------------------------------------- QS-09
+# Mass family of the HO-04 realization: f = F - m, Phi = x, horizon at y_H = h + m/2.
+yH = sp.symbols('y_H', positive=True)
+DH = yH ** 2 - c
+xclosed = sp.sqrt(D) - sp.sqrt(c) * sp.asec(y / sp.sqrt(c))          # antiderivative of sqrt(D)/y
+check("QS09 x(y) antiderivative", sp.diff(xclosed, y) - sD / y)
+kapH = (F1 / 2).subs(y, yH)                                           # surface gravity of f = F - m
+check("QS09 kappa_H^2 - kappa_inf^2 = c/D_H", kapH ** 2 - 1 - c / DH)
+check("QS09 native point D_H = 1/4 gives 4c", (c / DH).subs(yH, h) - 4 * c)
+Temp = kapH / (2 * sp.pi)
+Sent = 2 * sp.pi * xclosed.subs(y, yH) / Gn                           # 2 pi Phi_H / G up to a constant
+Mass = 2 * (yH - h) / (2 * Gn)                                        # M = m/(2G), m = 2(y_H - h)
+check("QS09 first law dM = T dS", sp.diff(Mass, yH) - Temp * sp.diff(Sent, yH))
+check("QS09 dT/dy_H = -c/(2 pi D_H^(3/2))", sp.diff(Temp, yH) + c / (2 * sp.pi * DH ** sp.Rational(3, 2)))
+fm = Fn - 2 * (yH - h)
+Tm = hb / (96 * sp.pi) * (fm * F2 - F1 ** 2 / 2) + hb * kapH ** 2 / (48 * sp.pi)
+check("QS09 regular flux of the family vanishes at its horizon", Tm.subs(y, yH))
+check("QS09 ... to second order", dx(Tm).subs(y, yH))
+truth("QS09 asymptotic flux of the family = hbar c/(48 pi D_H)",
+      sp.simplify(sp.limit(Tm, y, sp.oo) - hb * c / (48 * sp.pi * DH)) == 0)
+
 # ---------------------------------------------------------------- QS-06 exact rational spot values
 spot = {}
 for rr in (2, 3, 5):

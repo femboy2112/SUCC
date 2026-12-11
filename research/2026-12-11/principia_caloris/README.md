@@ -26,6 +26,7 @@ actual quantum stress tensor.
 | QS-06 | Exact rational spot values, r = 2, 3, 5 | OBSERVED (exact) |
 | QS-07 | The static vacuum satisfies every stated premise of the loop argument and has zero temperature; heat needs regularity across the rail; arithmetic counterpart is Rajchman rigidity, equivalent to normality | REFUTED as stated; repaired form is an EQUIVALENCE, not a proof |
 | QS-08 | What EHHS still needs, ranked by tractability | LEDGER / OPEN items |
+| QS-09 | Mass family f = F − m: κ_H² − κ_∞² = c/D_H > 0, first law, negative specific heat, asymptotic flux ħc/(48πD_H) | PROVED LOCAL; entropy normalization MODEL |
 
 Read [THEOREMS.md](THEOREMS.md), then [VALIDATION.md](VALIDATION.md). Run `python probe.py | cmp - probe_receipt.json`.
 
