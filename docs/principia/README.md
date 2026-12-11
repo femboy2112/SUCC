@@ -8,6 +8,9 @@ The founding question is what a finite observer can learn about a source by acti
 | Translate a symbol, time index, cut, height or reference distribution | [Source passport and glossary](SOURCE_PASSPORT.md) |
 | Locate a named theorem, its source version, executable or validation record | [Registry](REGISTRY.md) · [Packet directory](PACKETS.md) |
 | Trace a historical or formal claim in the wider project | [Existing claim catalog](../math_memory/CLAIM_CATALOG.json) · [Canonical namespace registry](../CLAIM_NAMESPACE_REGISTRY.json) · [Original imports](../../provenance/IMPORT_MANIFEST.json) |
+| Read the whole lineage as a human-readable bookset | [PRINCIPIA bookset wiki](https://github.com/femboy2112/SUCC/wiki/The-Complete-PRINCIPIA-Bookset) · [origin crosswalk](https://github.com/femboy2112/SUCC/wiki/Bookset-Origin-Crosswalk) |
+
+_Main XXVIII (2026-12-10): the registry now holds 210 origins. The later works through the December Gamma-coupled sequence (Operatoris, Virtualis, Sufficientia, Quanta, Selector, the sibling-variant families, Coniunctionis→Luminis) are canonicalised as a human-readable bookset in the wiki — Volume III and the physics-metaphor supplement — with every origin placed through the [origin crosswalk](https://github.com/femboy2112/SUCC/wiki/Bookset-Origin-Crosswalk). The sections below remain the founding record._
 
 ## The founding manuscript
 
