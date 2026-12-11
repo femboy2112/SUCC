@@ -1,0 +1,146 @@
+{
+  "exact_label_checks": 2380,
+  "numerical_banks": [
+    {
+      "point_lock": {
+        "B": 16,
+        "modes": 8,
+        "rate": 0.18997721932938336,
+        "retained_index_mutation": "15/128",
+        "score": 1.875,
+        "unit_rate_mutation": 0.000464763426862532
+      },
+      "raw": {
+        "B": 16,
+        "modes": 8,
+        "rate": 0.007699891339001408,
+        "retained_index_mutation": "15/128",
+        "score": 0.07599488144731814,
+        "unit_rate_mutation": 1.8651836660701737e-05
+      },
+      "snapped": {
+        "B": 16,
+        "modes": 8,
+        "rate": 0.007699891339042214,
+        "retained_index_mutation": "15/128",
+        "score": 0.07599488144772085,
+        "unit_rate_mutation": 1.8651836660501434e-05
+      }
+    },
+    {
+      "point_lock": {
+        "B": 64,
+        "modes": 48,
+        "rate": 0.79790432118341,
+        "retained_index_mutation": "63/512",
+        "score": 7.875,
+        "unit_rate_mutation": 0.0004715534589005105
+      },
+      "raw": {
+        "B": 64,
+        "modes": 48,
+        "rate": 0.009263267080193883,
+        "retained_index_mutation": "63/512",
+        "score": 0.09142478154314772,
+        "unit_rate_mutation": 3.6927589481198943e-06
+      },
+      "snapped": {
+        "B": 64,
+        "modes": 48,
+        "rate": 0.009263267080193883,
+        "retained_index_mutation": "63/512",
+        "score": 0.09142478154314772,
+        "unit_rate_mutation": 3.6927589481198943e-06
+      }
+    },
+    {
+      "point_lock": {
+        "B": 256,
+        "modes": 208,
+        "rate": 2.6240603419871076,
+        "retained_index_mutation": "3315/32768",
+        "score": 25.8984375,
+        "unit_rate_mutation": 0.0004717958879082797
+      },
+      "raw": {
+        "B": 256,
+        "modes": 208,
+        "rate": 0.010167692463521836,
+        "retained_index_mutation": "3315/32768",
+        "score": 0.1003511022868981,
+        "unit_rate_mutation": 4.994140101616534e-07
+      },
+      "snapped": {
+        "B": 256,
+        "modes": 208,
+        "rate": 0.010167692463521836,
+        "retained_index_mutation": "3315/32768",
+        "score": 0.1003511022868981,
+        "unit_rate_mutation": 4.994140101616534e-07
+      }
+    }
+  ],
+  "numerical_commutator": {
+    "M": 0.01602538644708748,
+    "W": 0.6805177870575159,
+    "phase_divided_by_step_squared": {
+      "even": {
+        "centered": [
+          -0.03205077266430883,
+          0.03205077184059314
+        ],
+        "expected": [
+          -0.03205077289417496,
+          0.03205077289417496
+        ],
+        "raw": [
+          [
+            -0.03204325689329712,
+            0.032043256459365704
+          ],
+          [
+            -0.032058288435320534,
+            0.03205828722182058
+          ]
+        ]
+      },
+      "odd": {
+        "centered": [
+          1.298537072440233e-10,
+          4.3117533445182925e-11
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "raw": [
+          [
+            2.5993400204824016e-10,
+            -2.2658756019358064e-13
+          ],
+          [
+            -2.2658756019356863e-13,
+            8.646165445055943e-11
+          ]
+        ]
+      }
+    }
+  },
+  "numerical_optics": [
+    {
+      "crossed": false,
+      "max_residual": 1.3429541922960198e-09,
+      "potential": "3/16"
+    },
+    {
+      "crossed": false,
+      "max_residual": 5.954916559858248e-10,
+      "potential": "1/4"
+    },
+    {
+      "crossed": true,
+      "max_residual": 2.0175505710540165e-10,
+      "potential": "5/4"
+    }
+  ]
+}

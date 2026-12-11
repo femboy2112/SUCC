@@ -1,0 +1,103 @@
+{
+  "averages": [
+    {
+      "B": 97,
+      "blocks": 17,
+      "common_primes_with_multiplicity": 717,
+      "repeated_powers": 195,
+      "w": 6
+    },
+    {
+      "B": 509,
+      "blocks": 47,
+      "common_primes_with_multiplicity": 8811,
+      "repeated_powers": 1063,
+      "w": 11
+    },
+    {
+      "B": 2027,
+      "blocks": 70,
+      "common_primes_with_multiplicity": 45603,
+      "repeated_powers": 4237,
+      "w": 29
+    }
+  ],
+  "controls": [
+    {
+      "B": 31,
+      "distinct_locked": 31,
+      "locked_squared_modulus_lower_bound_through_B_squared": "31/32",
+      "zero_forcing_pairs": 961
+    },
+    {
+      "B": 64,
+      "distinct_locked": 64,
+      "locked_squared_modulus_lower_bound_through_B_squared": "31/32",
+      "zero_forcing_pairs": 4096
+    },
+    {
+      "B": 127,
+      "distinct_locked": 127,
+      "locked_squared_modulus_lower_bound_through_B_squared": "31/32",
+      "zero_forcing_pairs": 16129
+    }
+  ],
+  "determinants": {
+    "integral": 316,
+    "product_forces_nonintegrality": 767,
+    "rank_1": 5096,
+    "rank_2": 664,
+    "sign_mutations_rejected": 5760,
+    "unique_poles_force_nonintegrality": 3246
+  },
+  "greedy_graphs": 9,
+  "period": {
+    "columns": [
+      "q",
+      "residues_seen",
+      "zero_residue_multiplicity"
+    ],
+    "rows": [
+      [
+        3,
+        3,
+        15
+      ],
+      [
+        5,
+        5,
+        15
+      ],
+      [
+        15,
+        15,
+        15
+      ],
+      [
+        17,
+        17,
+        15
+      ],
+      [
+        31,
+        31,
+        15
+      ],
+      [
+        315,
+        315,
+        15
+      ],
+      [
+        1001,
+        1001,
+        15
+      ],
+      [
+        16,
+        15,
+        0
+      ]
+    ]
+  }
+}

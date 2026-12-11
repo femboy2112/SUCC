@@ -1,5 +1,26 @@
 # Research claim ledger
 
+## Principia Focalia research draft, 2026-12-11
+
+[Scoped ledger and dependencies](../research/2026-12-11/principia_focalia/README.md).
+**PROVED LOCAL** in the stated models. A fixed bias forces many separate primitive bands.
+A clocked plane wave can continue even with a locked orbit. Avoiding a focal zero
+for the specified Jacobi map at some fixed gain is equivalent to bounded sparse
+scores and sufficient for normality. The conjecture that the raw shift mean
+bounds the selected score on every shell is **REFUTED** at [B = 1024](../research/2026-12-11/principia_focalia/BOUNDS.md).
+The [winding criterion](../research/2026-12-11/principia_focalia/WINDING.md)
+and [weighted crossings](../research/2026-12-11/principia_focalia/TAILS.md)
+give exact equivalences in different prescribed apparatus models.
+[Two-block arithmetic](../research/2026-12-11/principia_focalia/SELECTION.md)
+sharpens the uniform first-moment error and [one-way phase recovery](../research/2026-12-11/principia_focalia/RECIPROCAL.md)
+gives optimal message dimensions under specified access.
+[The signed census](../research/2026-12-11/principia_focalia/CENSUS.md)
+is **CERTIFIED FINITE** through clock 2,097,151 on the stated shells.
+The all-shell estimate at the authenticated zero, TARGET PS, normality of π,
+autonomous source dynamics, physical ER=EPR and quantum gravity remain **OPEN**.
+[Validation](../research/2026-12-11/principia_focalia/VALIDATION.md).
+No prior status changes.
+
 ## Main XXVIII integration, 2026-12-10
 
 The [Principia Magna integration](integration/main_xxviii/README.md) adds the open

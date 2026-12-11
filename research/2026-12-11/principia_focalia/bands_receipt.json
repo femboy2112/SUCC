@@ -1,0 +1,75 @@
+{
+  "exact": {
+    "independent_copy_mutations_rejected": 30,
+    "marked_group_identities": 112,
+    "one_sided_mutations_rejected": 30,
+    "paired_parseval": 42,
+    "walsh_truth_tables": 12
+  },
+  "exact_lock": {
+    "B": "1329227995784915872903807060280344576",
+    "L": 60,
+    "a": "2/3",
+    "certified": "1/10 < R < 1/9 < RHS",
+    "chart": "same-forcing locked cofactor",
+    "first_certified_saturated_span": 30,
+    "rhs_lower": "31/120"
+  },
+  "numeric_diagnostics": [
+    {
+      "B": 16,
+      "E": [
+        0.025740284
+      ],
+      "L": 2,
+      "R": -2.835192886,
+      "chart": "raw",
+      "h": 8,
+      "rhs": 0.056723324,
+      "seed": "zero"
+    },
+    {
+      "B": 67,
+      "E": [
+        0.02457934,
+        0.062533242
+      ],
+      "L": 3,
+      "R": -3.447114866,
+      "chart": "cofactor",
+      "h": 1,
+      "rhs": 0.088564727,
+      "seed": "zero"
+    },
+    {
+      "B": 37,
+      "E": [
+        0.030703611,
+        0.232014875,
+        0.52669261,
+        1.824135056,
+        4.224560058
+      ],
+      "L": 6,
+      "R": -80.824620634,
+      "chart": "raw",
+      "h": 15,
+      "rhs": 0.35730386,
+      "seed": "zero"
+    },
+    {
+      "B": 37,
+      "E": [
+        1.999999889,
+        5.999914969
+      ],
+      "L": 3,
+      "R": -3.123600308,
+      "chart": "cofactor",
+      "h": 1,
+      "rhs": 0.666666654,
+      "seed": "locked with truncated tail"
+    }
+  ],
+  "scope": "Small numerical R bounds are vacuous. Only the large locked cofactor uses the exact nonvacuous enclosure."
+}
