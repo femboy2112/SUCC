@@ -1,0 +1,166 @@
+{
+  "exactAssertions": 11096,
+  "floatingAssertions": 144,
+  "finitePrecisionCases": 588,
+  "scheduleCases": 305,
+  "clockCases": 96,
+  "native": [
+    {
+      "B": 8,
+      "M": 16,
+      "source": {
+        "raw": 0.126636192507,
+        "quant": 0.125,
+        "safe": 0
+      },
+      "lock": {
+        "raw": 0.9375,
+        "quant": 0.9375,
+        "safe": 0.8125
+      }
+    },
+    {
+      "B": 16,
+      "M": 25,
+      "source": {
+        "raw": 0.08146580425,
+        "quant": 0.08125,
+        "safe": 0.00125
+      },
+      "lock": {
+        "raw": 0.9375,
+        "quant": 0.9375,
+        "safe": 0.8575
+      }
+    },
+    {
+      "B": 32,
+      "M": 36,
+      "source": {
+        "raw": 0.025672638758,
+        "quant": 0.025444878472,
+        "safe": 0
+      },
+      "lock": {
+        "raw": 0.9375,
+        "quant": 0.9375,
+        "safe": 0.881944444444
+      }
+    },
+    {
+      "B": 64,
+      "M": 49,
+      "source": {
+        "raw": 0.009878431666,
+        "quant": 0.00982541454,
+        "safe": 0
+      },
+      "lock": {
+        "raw": 0.9375,
+        "quant": 0.9375,
+        "safe": 0.896683673469
+      }
+    },
+    {
+      "B": 128,
+      "M": 64,
+      "source": {
+        "raw": 0.008154884515,
+        "quant": 0.008157730102,
+        "safe": 0
+      },
+      "lock": {
+        "raw": 0.9375,
+        "quant": 0.9375,
+        "safe": 0.90625
+      }
+    },
+    {
+      "B": 256,
+      "M": 81,
+      "source": {
+        "raw": 0.004319741346,
+        "quant": 0.004338017216,
+        "safe": 0
+      },
+      "lock": {
+        "raw": 0.9375,
+        "quant": 0.9375,
+        "safe": 0.912808641975
+      }
+    }
+  ],
+  "geometry": [
+    {
+      "kind": "summable",
+      "j": 0,
+      "RbyU": 0.9950452435590063,
+      "slope": 0.9822324871695405,
+      "paid": 0.01779853665623439
+    },
+    {
+      "kind": "summable",
+      "j": 7,
+      "RbyU": 0.9679085553271904,
+      "slope": 0.9672385946212961,
+      "paid": 0.033022477609624665
+    },
+    {
+      "kind": "summable",
+      "j": 15,
+      "RbyU": 0.9671349968634461,
+      "slope": 0.9671299218199004,
+      "paid": 0.03313479684660042
+    },
+    {
+      "kind": "summable",
+      "j": 31,
+      "RbyU": 0.9671294961733826,
+      "slope": 0.9671294960209552,
+      "paid": 0.03313523711621502
+    },
+    {
+      "kind": "summable",
+      "j": 47,
+      "RbyU": 0.9671294960144612,
+      "slope": 0.9671294960144576,
+      "paid": 0.033135237122932995
+    },
+    {
+      "kind": "lock",
+      "j": 0,
+      "RbyU": 0.9860691443196204,
+      "slope": 0.9501142298550785,
+      "paid": 0.05013163227313163
+    },
+    {
+      "kind": "lock",
+      "j": 7,
+      "RbyU": 0.7068129371063826,
+      "slope": 0.6518128532657956,
+      "paid": 0.401053058185053
+    },
+    {
+      "kind": "lock",
+      "j": 15,
+      "RbyU": 0.4577591072906846,
+      "slope": 0.42183498646002626,
+      "paid": 0.8021061163701062
+    },
+    {
+      "kind": "lock",
+      "j": 31,
+      "RbyU": 0.19169965923596596,
+      "slope": 0.17665421334427472,
+      "paid": 1.6042122327402115
+    },
+    {
+      "kind": "lock",
+      "j": 47,
+      "RbyU": 0.08027909547186454,
+      "slope": 0.0739784332780244,
+      "paid": 2.4063183491103164
+    }
+  ],
+  "notes": "Exact BigInt rational tests except labeled floating evaluations of analytical piecewise inverse-square ODE propagators. Finite selected shells do not establish decay. No full Einstein PDE simulation."
+}
