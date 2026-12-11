@@ -13,7 +13,7 @@ Pinned dependencies (read only):
 
 This is not a proof of pi normality, a quantum-gravity quantization, a derivation of a native physical wormhole, or a claim that entanglement by itself transmits signals.
 
-## Complete research sequence (AN-01–49)
+## Complete research sequence (AN-01–57)
 
 The draft branch now carries the following linked continuations in chronological order. Each has a paper-proof scope, adverse controls, and its own finite validation receipt. Historical manuscripts remain intact; this is a navigation supplement, not a claim promotion.
 
@@ -27,5 +27,6 @@ The draft branch now carries the following linked continuations in chronological
 | AN-30–35 | [Pointed braid and fixed-field talisman](POINTED_BRAID.md) | [Validation](FIXED_FIELD_VALIDATION.md), [receipt](fixed_field_receipt.json) | eb4be08 |
 | AN-36–41 | [Hidden sectors, inverse-history places and relative lag criterion](HIDDEN_SECTORS.md) | [Validation](HIDDEN_SECTORS_VALIDATION.md), [receipt](hidden_sectors_receipt.json) | 694894d |
 | AN-42–49 | [Causally symmetric observer pair and negative-order reconstruction](CHIRAL_PAIR.md) | [Validation](CHIRAL_PAIR_VALIDATION.md), [receipt](chiral_pair_receipt.json) | 9267b98 |
+| AN-50–57 | [Transported chiral metrics, finite inverse spectrum and conditional preparation](TRANSPORTED_CHIRALITY.md) | [Validation](TRANSPORTED_CHIRALITY_VALIDATION.md), [receipt](transported_chirality_receipt.json) | 0c8ec77 |
 
-**Newest frontier:** derive native access to the actual negative-order Hurwitz profile and its coherent phase transport; distinguish the norm-one 17-sector from the fixed 15-sector; prove the selected reflection-even Green defect estimate or the canonical TARGET PS. Source identity, observation completeness, positive stress, and statistical normality remain separate obligations. No finite probe or equivalent criterion closes the selected asymptotic problem. Full repository validation and Lean remain unverified for this branch. The linked [draft PR #861](https://github.com/femboy2112/SUCC/pull/861) is not a merge into main.
+**Newest frontier:** derive native access to the actual negative-order Hurwitz profile and coherent dual-grid phase transport. The norm-one arithmetic rotation requires a transported metric, and a single half-Frobenius cannot recover all actual CRT factors. Use separate authenticated prime-sector observations or a calibrated coarse-grained receiver; the exact-conductor inverse-spectrum entangled comparison has exponentially suppressed conditional preparation and divergent resource energy. Prove the selected reflection-even Green defect estimate or canonical TARGET PS. Source identity, observation completeness, positive stress, and statistical normality remain separate obligations. No finite probe or equivalent criterion closes the selected asymptotic problem. Full repository validation and Lean remain unverified for this branch. The linked [draft PR #861](https://github.com/femboy2112/SUCC/pull/861) is not a merge into main.
