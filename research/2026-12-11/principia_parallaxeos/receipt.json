@@ -1,0 +1,927 @@
+{
+  "assertions": 72729,
+  "sourceThrough": 255,
+  "rows": [
+    {
+      "B": 8,
+      "i": 1,
+      "primes": 1,
+      "maxWrong": 1,
+      "wrongLag": 5,
+      "wrongFraction": 1,
+      "extended": 64,
+      "extendedMax": 1,
+      "extendedLag": 5,
+      "extendedWrongFraction": 1,
+      "sparse": [
+        41
+      ],
+      "sparseRemaining": 1,
+      "rawValidated": true
+    },
+    {
+      "B": 8,
+      "i": 5,
+      "primes": 3,
+      "maxWrong": 0,
+      "wrongLag": 1,
+      "wrongFraction": 0,
+      "extended": 64,
+      "extendedMax": 2,
+      "extendedLag": 45,
+      "extendedWrongFraction": 0.6666666666666666,
+      "sparse": [
+        37
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": true
+    },
+    {
+      "B": 16,
+      "i": 1,
+      "primes": 4,
+      "maxWrong": 1,
+      "wrongLag": 7,
+      "wrongFraction": 0.25,
+      "extended": 256,
+      "extendedMax": 3,
+      "extendedLag": 252,
+      "extendedWrongFraction": 0.75,
+      "sparse": [
+        73,
+        89
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": true
+    },
+    {
+      "B": 16,
+      "i": 5,
+      "primes": 2,
+      "maxWrong": 1,
+      "wrongLag": 9,
+      "wrongFraction": 0.5,
+      "extended": 256,
+      "extendedMax": 2,
+      "extendedLag": 225,
+      "extendedWrongFraction": 1,
+      "sparse": [
+        101
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": true
+    },
+    {
+      "B": 32,
+      "i": 1,
+      "primes": 4,
+      "maxWrong": 2,
+      "wrongLag": 24,
+      "wrongFraction": 0.5,
+      "extended": 1024,
+      "extendedMax": 3,
+      "extendedLag": 408,
+      "extendedWrongFraction": 0.75,
+      "sparse": [
+        137,
+        193
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": true
+    },
+    {
+      "B": 32,
+      "i": 5,
+      "primes": 6,
+      "maxWrong": 1,
+      "wrongLag": 13,
+      "wrongFraction": 0.16666666666666666,
+      "extended": 1024,
+      "extendedMax": 2,
+      "extendedLag": 247,
+      "extendedWrongFraction": 0.3333333333333333,
+      "sparse": [
+        149
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": true
+    },
+    {
+      "B": 64,
+      "i": 1,
+      "primes": 10,
+      "maxWrong": 2,
+      "wrongLag": 36,
+      "wrongFraction": 0.2,
+      "extended": 4096,
+      "extendedMax": 5,
+      "extendedLag": 2520,
+      "extendedWrongFraction": 0.5,
+      "sparse": [
+        281,
+        257
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": true
+    },
+    {
+      "B": 64,
+      "i": 5,
+      "primes": 11,
+      "maxWrong": 1,
+      "wrongLag": 11,
+      "wrongFraction": 0.09090909090909091,
+      "extended": 4096,
+      "extendedMax": 3,
+      "extendedLag": 1265,
+      "extendedWrongFraction": 0.2727272727272727,
+      "sparse": [
+        269
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": true
+    },
+    {
+      "B": 128,
+      "i": 1,
+      "primes": 18,
+      "maxWrong": 3,
+      "wrongLag": 96,
+      "wrongFraction": 0.16666666666666666,
+      "extended": 16384,
+      "extendedMax": 5,
+      "extendedLag": 2016,
+      "extendedWrongFraction": 0.2777777777777778,
+      "sparse": [
+        521,
+        569
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": true
+    },
+    {
+      "B": 128,
+      "i": 5,
+      "primes": 20,
+      "maxWrong": 1,
+      "wrongLag": 23,
+      "wrongFraction": 0.05,
+      "extended": 16384,
+      "extendedMax": 4,
+      "extendedLag": 16065,
+      "extendedWrongFraction": 0.2,
+      "sparse": [
+        541
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": true
+    },
+    {
+      "B": 256,
+      "i": 1,
+      "primes": 31,
+      "maxWrong": 3,
+      "wrongLag": 75,
+      "wrongFraction": 0.0967741935483871,
+      "extended": 65536,
+      "extendedMax": 7,
+      "extendedLag": 23400,
+      "extendedWrongFraction": 0.22580645161290322,
+      "sparse": [
+        1033,
+        1049
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": false
+    },
+    {
+      "B": 256,
+      "i": 5,
+      "primes": 35,
+      "maxWrong": 2,
+      "wrongLag": 91,
+      "wrongFraction": 0.05714285714285714,
+      "extended": 65536,
+      "extendedMax": 5,
+      "extendedLag": 31395,
+      "extendedWrongFraction": 0.14285714285714285,
+      "sparse": [
+        1061
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": false
+    },
+    {
+      "B": 512,
+      "i": 1,
+      "primes": 64,
+      "maxWrong": 3,
+      "wrongLag": 429,
+      "wrongFraction": 0.046875,
+      "extended": 262144,
+      "extendedMax": 10,
+      "extendedLag": 249480,
+      "extendedWrongFraction": 0.15625,
+      "sparse": [
+        2081,
+        2089
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": false
+    },
+    {
+      "B": 512,
+      "i": 5,
+      "primes": 63,
+      "maxWrong": 2,
+      "wrongLag": 357,
+      "wrongFraction": 0.031746031746031744,
+      "extended": 262144,
+      "extendedMax": 5,
+      "extendedLag": 79365,
+      "extendedWrongFraction": 0.07936507936507936,
+      "sparse": [
+        2053
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": false
+    },
+    {
+      "B": 1024,
+      "i": 1,
+      "primes": 115,
+      "maxWrong": 4,
+      "wrongLag": 936,
+      "wrongFraction": 0.034782608695652174,
+      "extended": 4096,
+      "extendedMax": 5,
+      "extendedLag": 2940,
+      "extendedWrongFraction": 0.043478260869565216,
+      "sparse": [
+        4201,
+        4129
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": false
+    },
+    {
+      "B": 1024,
+      "i": 5,
+      "primes": 118,
+      "maxWrong": 3,
+      "wrongLag": 425,
+      "wrongFraction": 0.025423728813559324,
+      "extended": 4096,
+      "extendedMax": 3,
+      "extendedLag": 425,
+      "extendedWrongFraction": 0.025423728813559324,
+      "sparse": [
+        4133
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": false
+    },
+    {
+      "B": 2048,
+      "i": 1,
+      "primes": 216,
+      "maxWrong": 4,
+      "wrongLag": 1722,
+      "wrongFraction": 0.018518518518518517,
+      "extended": 8192,
+      "extendedMax": 5,
+      "extendedLag": 7140,
+      "extendedWrongFraction": 0.023148148148148147,
+      "sparse": [
+        8233,
+        8209
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": false
+    },
+    {
+      "B": 2048,
+      "i": 5,
+      "primes": 216,
+      "maxWrong": 2,
+      "wrongLag": 357,
+      "wrongFraction": 0.009259259259259259,
+      "extended": 8192,
+      "extendedMax": 3,
+      "extendedLag": 2475,
+      "extendedWrongFraction": 0.013888888888888888,
+      "sparse": [
+        8221
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": false
+    },
+    {
+      "B": 4096,
+      "i": 1,
+      "primes": 398,
+      "maxWrong": 4,
+      "wrongLag": 1716,
+      "wrongFraction": 0.010050251256281407,
+      "extended": 16384,
+      "extendedMax": 6,
+      "extendedLag": 7830,
+      "extendedWrongFraction": 0.01507537688442211,
+      "sparse": [
+        16481,
+        16417
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": false
+    },
+    {
+      "B": 4096,
+      "i": 5,
+      "primes": 407,
+      "maxWrong": 4,
+      "wrongLag": 3289,
+      "wrongFraction": 0.009828009828009828,
+      "extended": 16384,
+      "extendedMax": 4,
+      "extendedLag": 3289,
+      "extendedWrongFraction": 0.009828009828009828,
+      "sparse": [
+        16421
+      ],
+      "sparseRemaining": 0,
+      "rawValidated": false
+    }
+  ],
+  "featureBounds": [
+    {
+      "B": 8,
+      "two": 0,
+      "three": 0,
+      "four": 0
+    },
+    {
+      "B": 16,
+      "two": 0.25,
+      "three": 0.0625,
+      "four": 0.03125
+    },
+    {
+      "B": 32,
+      "two": 0,
+      "three": 0,
+      "four": 0
+    },
+    {
+      "B": 64,
+      "two": 0.05454545454545454,
+      "three": 0.00909090909090909,
+      "four": 0.0008264462809917355
+    },
+    {
+      "B": 128,
+      "two": 0.011111111111111112,
+      "three": 0.0006172839506172839,
+      "four": 0.0000308641975308642
+    },
+    {
+      "B": 256,
+      "two": 0.03317972350230415,
+      "three": 0.0014270848818195333,
+      "four": 0.00004077385376627238
+    },
+    {
+      "B": 512,
+      "two": 0.01636904761904762,
+      "three": 0.0002867683531746032,
+      "four": 0.000004797926114890401
+    },
+    {
+      "B": 1024,
+      "two": 0.010759027266028003,
+      "three": 0.00011662554868475857,
+      "four": 0.0000010317961561791829
+    },
+    {
+      "B": 2048,
+      "two": 0.007244513031550068,
+      "three": 0.00005695746329319718,
+      "four": 3.463828181303287e-7
+    },
+    {
+      "B": 4096,
+      "two": 0.006519081895966318,
+      "three": 0.000028540216919298256,
+      "four": 9.283726153110052e-8
+    }
+  ],
+  "marked": [
+    {
+      "B": 8,
+      "name": "BBP",
+      "h": 1,
+      "W": [
+        -0.29644657485111375,
+        -0.04531444141604629
+      ],
+      "unnormalizedOverlap": [
+        -0.29644657485111375,
+        -0.04531444141604629
+      ],
+      "normalizedOverlapMagnitude": 0.29988993037747247,
+      "delta": 0,
+      "err": 0
+    },
+    {
+      "B": 8,
+      "name": "BBP",
+      "h": 3,
+      "W": [
+        -0.2019262293856698,
+        -0.2041975730959902
+      ],
+      "unnormalizedOverlap": [
+        -0.2019262293856698,
+        -0.2041975730959902
+      ],
+      "normalizedOverlapMagnitude": 0.2871773858997369,
+      "delta": 0,
+      "err": 0
+    },
+    {
+      "B": 8,
+      "name": "BBP",
+      "h": 15,
+      "W": [
+        -0.11677481314212998,
+        0.061939995071241385
+      ],
+      "unnormalizedOverlap": [
+        -0.11677481314212998,
+        0.061939995071241385
+      ],
+      "normalizedOverlapMagnitude": 0.13218517304828395,
+      "delta": 0,
+      "err": 0
+    },
+    {
+      "B": 8,
+      "name": "shadow",
+      "h": 1,
+      "W": [
+        0.9999997232228379,
+        -0.0006899536103118891
+      ],
+      "unnormalizedOverlap": [
+        0.9999997232228379,
+        -0.0006899536103118891
+      ],
+      "normalizedOverlapMagnitude": 0.9999999612408678,
+      "delta": 0,
+      "err": 0
+    },
+    {
+      "B": 8,
+      "name": "shadow",
+      "h": 3,
+      "W": [
+        0.9999975090070542,
+        -0.0020698588125314292
+      ],
+      "unnormalizedOverlap": [
+        0.9999975090070542,
+        -0.0020698588125314292
+      ],
+      "normalizedOverlapMagnitude": 0.9999996511678478,
+      "delta": 0,
+      "err": 0
+    },
+    {
+      "B": 8,
+      "name": "shadow",
+      "h": 15,
+      "W": [
+        0.9999377261977607,
+        -0.010349021582495104
+      ],
+      "unnormalizedOverlap": [
+        0.9999377261977607,
+        -0.010349021582495104
+      ],
+      "normalizedOverlapMagnitude": 0.9999912792226053,
+      "delta": 0,
+      "err": 0
+    },
+    {
+      "B": 16,
+      "name": "BBP",
+      "h": 1,
+      "W": [
+        0.09907284801753853,
+        0.33806273441235546
+      ],
+      "unnormalizedOverlap": [
+        0.09994596356212451,
+        0.3482354556491414
+      ],
+      "normalizedOverlapMagnitude": 0.35645448495316717,
+      "delta": 0.0625,
+      "err": 0.01021012184626378
+    },
+    {
+      "B": 16,
+      "name": "BBP",
+      "h": 3,
+      "W": [
+        -0.21439971676647998,
+        -0.12970968996823343
+      ],
+      "unnormalizedOverlap": [
+        -0.21784560139661371,
+        -0.13188560749436887
+      ],
+      "normalizedOverlapMagnitude": 0.25166452563133046,
+      "delta": 0.0625,
+      "err": 0.004075381940963972
+    },
+    {
+      "B": 16,
+      "name": "BBP",
+      "h": 15,
+      "W": [
+        0.19264079215377028,
+        0.040005442294961086
+      ],
+      "unnormalizedOverlap": [
+        0.19804341106899148,
+        0.04161325783958438
+      ],
+      "normalizedOverlapMagnitude": 0.19918596458499335,
+      "delta": 0.0625,
+      "err": 0.00563678649308613
+    },
+    {
+      "B": 16,
+      "name": "shadow",
+      "h": 1,
+      "W": [
+        0.9999999794203617,
+        -0.00018798717811002917
+      ],
+      "unnormalizedOverlap": [
+        1.0273437288316514,
+        -0.00019321010225046838
+      ],
+      "normalizedOverlapMagnitude": 0.9999999972197653,
+      "delta": 0.0625,
+      "err": 0.02734374991010454
+    },
+    {
+      "B": 16,
+      "name": "shadow",
+      "h": 3,
+      "W": [
+        0.9999998147832637,
+        -0.0005639614932697165
+      ],
+      "unnormalizedOverlap": [
+        1.0273435594848708,
+        -0.0005796302644806362
+      ],
+      "normalizedOverlapMagnitude": 0.9999999749778873,
+      "delta": 0.0625,
+      "err": 0.027343749190940424
+    },
+    {
+      "B": 16,
+      "name": "shadow",
+      "h": 15,
+      "W": [
+        0.9999953695873076,
+        -0.002819801924009083
+      ],
+      "unnormalizedOverlap": [
+        1.027338987127661,
+        -0.0028981456166837366
+      ],
+      "normalizedOverlapMagnitude": 0.9999993744473268,
+      "delta": 0.0625,
+      "err": 0.02734372977352038
+    },
+    {
+      "B": 32,
+      "name": "BBP",
+      "h": 1,
+      "W": [
+        0.06203213373892273,
+        0.006649286699698846
+      ],
+      "unnormalizedOverlap": [
+        0.06203213373892273,
+        0.006649286699698846
+      ],
+      "normalizedOverlapMagnitude": 0.062387487766525654,
+      "delta": 0,
+      "err": 0
+    },
+    {
+      "B": 32,
+      "name": "BBP",
+      "h": 3,
+      "W": [
+        -0.05737192000835725,
+        -0.2382090829390241
+      ],
+      "unnormalizedOverlap": [
+        -0.05737192000835725,
+        -0.2382090829390241
+      ],
+      "normalizedOverlapMagnitude": 0.24502062035693284,
+      "delta": 0,
+      "err": 0
+    },
+    {
+      "B": 32,
+      "name": "BBP",
+      "h": 15,
+      "W": [
+        -0.05319542331433524,
+        -0.10481657287037945
+      ],
+      "unnormalizedOverlap": [
+        -0.05319542331433524,
+        -0.10481657287037945
+      ],
+      "normalizedOverlapMagnitude": 0.11754261784511558,
+      "delta": 0,
+      "err": 0
+    },
+    {
+      "B": 32,
+      "name": "shadow",
+      "h": 1,
+      "W": [
+        0.9999999986732856,
+        -0.00004774131328246087
+      ],
+      "unnormalizedOverlap": [
+        0.9999999986732856,
+        -0.00004774131328246087
+      ],
+      "normalizedOverlapMagnitude": 0.999999999812902,
+      "delta": 0,
+      "err": 0
+    },
+    {
+      "B": 32,
+      "name": "shadow",
+      "h": 3,
+      "W": [
+        0.9999999880595714,
+        -0.00014322393916908576
+      ],
+      "unnormalizedOverlap": [
+        0.9999999880595714,
+        -0.00014322393916908576
+      ],
+      "normalizedOverlapMagnitude": 0.9999999983161197,
+      "delta": 0,
+      "err": 0
+    },
+    {
+      "B": 32,
+      "name": "shadow",
+      "h": 15,
+      "W": [
+        0.9999997014893015,
+        -0.0007161196052490979
+      ],
+      "unnormalizedOverlap": [
+        0.9999997014893015,
+        -0.0007161196052490979
+      ],
+      "normalizedOverlapMagnitude": 0.9999999579029897,
+      "delta": 0,
+      "err": 0
+    },
+    {
+      "B": 64,
+      "name": "BBP",
+      "h": 1,
+      "W": [
+        -0.055462279388817384,
+        0.029722839855794603
+      ],
+      "unnormalizedOverlap": [
+        -0.05556126449040792,
+        0.030019595238802356
+      ],
+      "normalizedOverlapMagnitude": 0.06303933167104338,
+      "delta": 0.00909090909090909,
+      "err": 0.0003128287193992382
+    },
+    {
+      "B": 64,
+      "name": "BBP",
+      "h": 3,
+      "W": [
+        -0.04068869595272867,
+        0.06972104984633412
+      ],
+      "unnormalizedOverlap": [
+        -0.040797701422128116,
+        0.06987791142409704
+      ],
+      "normalizedOverlapMagnitude": 0.080764173790908,
+      "delta": 0.00909090909090909,
+      "err": 0.00019101766132288513
+    },
+    {
+      "B": 64,
+      "name": "BBP",
+      "h": 15,
+      "W": [
+        -0.0860979274467179,
+        0.039109779120341574
+      ],
+      "unnormalizedOverlap": [
+        -0.086486389183674,
+        0.03914638650481985
+      ],
+      "normalizedOverlapMagnitude": 0.0947774509300523,
+      "delta": 0.00909090909090909,
+      "err": 0.00039018280546083853
+    },
+    {
+      "B": 64,
+      "name": "shadow",
+      "h": 1,
+      "W": [
+        0.9999999999163185,
+        -0.000011982113725532507
+      ],
+      "unnormalizedOverlap": [
+        1.0034659090069122,
+        -0.000012024875581511236
+      ],
+      "normalizedOverlapMagnitude": 0.999999999988178,
+      "delta": 0.00909090909090909,
+      "err": 0.003465909090857538
+    },
+    {
+      "B": 64,
+      "name": "shadow",
+      "h": 3,
+      "W": [
+        0.9999999992468688,
+        -0.00003594634115915398
+      ],
+      "unnormalizedOverlap": [
+        1.0034659083349378,
+        -0.00003607462672702303
+      ],
+      "normalizedOverlapMagnitude": 0.999999999893594,
+      "delta": 0.00909090909090909,
+      "err": 0.0034659090904431366
+    },
+    {
+      "B": 64,
+      "name": "shadow",
+      "h": 15,
+      "W": [
+        0.9999999811717177,
+        -0.00017973170434643903
+      ],
+      "unnormalizedOverlap": [
+        1.00346589019164,
+        -0.00018037313218000447
+      ],
+      "normalizedOverlapMagnitude": 0.9999999973398329,
+      "delta": 0.00909090909090909,
+      "err": 0.0034659090792760637
+    },
+    {
+      "B": 128,
+      "name": "BBP",
+      "h": 1,
+      "W": [
+        -0.022006166463899593,
+        -0.06162863067253938
+      ],
+      "unnormalizedOverlap": [
+        -0.022010131257203927,
+        -0.061627369974495895
+      ],
+      "normalizedOverlapMagnitude": 0.0654366476854936,
+      "delta": 0.0006172839506172839,
+      "err": 0.000004160402084287579
+    },
+    {
+      "B": 128,
+      "name": "BBP",
+      "h": 3,
+      "W": [
+        -0.034568850956305276,
+        0.07242588641564623
+      ],
+      "unnormalizedOverlap": [
+        -0.03457740587738884,
+        0.07244033971407376
+      ],
+      "normalizedOverlapMagnitude": 0.08026517405615571,
+      "delta": 0.0006172839506172839,
+      "err": 0.00001679537168928588
+    },
+    {
+      "B": 128,
+      "name": "BBP",
+      "h": 15,
+      "W": [
+        -0.008515671618822442,
+        0.04575970517198445
+      ],
+      "unnormalizedOverlap": [
+        -0.00851429524121038,
+        0.04576625464893666
+      ],
+      "normalizedOverlapMagnitude": 0.046548739667023324,
+      "delta": 0.0006172839506172839,
+      "err": 0.000006692537910127631
+    },
+    {
+      "B": 128,
+      "name": "shadow",
+      "h": 1,
+      "W": [
+        0.9999999999947554,
+        -0.0000029984043281603857
+      ],
+      "unnormalizedOverlap": [
+        1.0001181520009255,
+        -0.0000029987830231411944
+      ],
+      "normalizedOverlapMagnitude": 0.9999999999992512,
+      "delta": 0.0006172839506172839,
+      "err": 0.00011815200617065382
+    },
+    {
+      "B": 128,
+      "name": "shadow",
+      "h": 3,
+      "W": [
+        0.9999999999527988,
+        -0.000008995212977426491
+      ],
+      "unnormalizedOverlap": [
+        1.0001181519589653,
+        -0.000008996349062368086
+      ],
+      "normalizedOverlapMagnitude": 0.9999999999932593,
+      "delta": 0.0006172839506172839,
+      "err": 0.0001181520061719562
+    },
+    {
+      "B": 128,
+      "name": "shadow",
+      "h": 15,
+      "W": [
+        0.9999999988199747,
+        -0.00004497606485297107
+      ],
+      "unnormalizedOverlap": [
+        1.0001181508259787,
+        -0.00004498174527767407
+      ],
+      "normalizedOverlapMagnitude": 0.9999999998314443,
+      "delta": 0.0006172839506172839,
+      "err": 0.0001181520061405072
+    }
+  ],
+  "sheets": [
+    {
+      "B": 16,
+      "injectiveExtendedWindow": true,
+      "states": 49,
+      "checked": 2401
+    },
+    {
+      "B": 32,
+      "injectiveExtendedWindow": true,
+      "states": 49,
+      "checked": 2401
+    },
+    {
+      "B": 64,
+      "injectiveExtendedWindow": true,
+      "states": 49,
+      "checked": 2401
+    },
+    {
+      "B": 128,
+      "injectiveExtendedWindow": true,
+      "states": 49,
+      "checked": 2401
+    }
+  ],
+  "nonzeroShadowLoops": 222,
+  "note": "Exact integer/rational and basis-pair tests, separately floating marked overlaps. Virtual polynomial displacement is homogeneous bank extension, not the actual future BBP state beyond shell. No selected asymptotic inference from tests."
+}
