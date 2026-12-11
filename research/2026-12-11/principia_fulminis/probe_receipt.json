@@ -1,0 +1,218 @@
+{
+  "base": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+  "exactAssertions": 23418,
+  "numericalAssertions": 20,
+  "maxNumericalComparisonError": 2.5945023907070208e-11,
+  "graph": [
+    {
+      "lateral": 0,
+      "receiver": 1,
+      "eta": 1,
+      "reflection": 0,
+      "leak": 0
+    },
+    {
+      "lateral": 0.25,
+      "receiver": 1.25,
+      "eta": 0.8,
+      "reflection": 0.03999999999999998,
+      "leak": 0.16
+    },
+    {
+      "lateral": 1,
+      "receiver": 2,
+      "eta": 0.5,
+      "reflection": 0.25,
+      "leak": 0.25
+    },
+    {
+      "lateral": 2,
+      "receiver": 3,
+      "eta": 0.3333333333333333,
+      "reflection": 0.44444444444444453,
+      "leak": 0.2222222222222222
+    },
+    {
+      "lateral": 4,
+      "receiver": 5,
+      "eta": 0.2,
+      "reflection": 0.6400000000000001,
+      "leak": 0.16
+    }
+  ],
+  "thermal": {
+    "mean": 1.4999999999995948,
+    "pairedCovariance": 3.749999999974054
+  },
+  "radiation": {
+    "energy1": "1/4",
+    "energy2": "1/4",
+    "number1": "1/3",
+    "number2": "1/6",
+    "angularMean": "epsilon/9"
+  },
+  "refinement": [
+    {
+      "n": 16,
+      "epsA": 0.2,
+      "epsB": 0.2,
+      "beta": 1,
+      "chi": 0.04067807671782128,
+      "q": 0.39598035644440943,
+      "logOmega": -0.02016987088624307,
+      "r": 0.9799316081087118,
+      "constraintMax": 1.2996388475822185e-7,
+      "iterMax": 7
+    },
+    {
+      "n": 32,
+      "epsA": 0.2,
+      "epsB": 0.2,
+      "beta": 1,
+      "chi": 0.040678878716234046,
+      "q": 0.3959803399963415,
+      "logOmega": -0.020170067062954974,
+      "r": 0.9799316081087118,
+      "constraintMax": 3.253698900237967e-8,
+      "iterMax": 6
+    },
+    {
+      "n": 64,
+      "epsA": 0.2,
+      "epsB": 0.2,
+      "beta": 1,
+      "chi": 0.04067907922317209,
+      "q": 0.3959803358843485,
+      "logOmega": -0.020170116107757888,
+      "r": 0.9799316081087118,
+      "constraintMax": 8.137602855451398e-9,
+      "iterMax": 5
+    },
+    {
+      "n": 128,
+      "epsA": 0.2,
+      "epsB": 0.2,
+      "beta": 1,
+      "chi": 0.04067912935012437,
+      "q": 0.3959803348564092,
+      "logOmega": -0.02017012836899783,
+      "r": 0.9799316081087118,
+      "constraintMax": 2.040086530263885e-9,
+      "iterMax": 4
+    }
+  ],
+  "small": [
+    {
+      "n": 64,
+      "epsA": 0.2,
+      "epsB": 0.2,
+      "beta": 1,
+      "chi": 0.04067907922317209,
+      "q": 0.3959803358843485,
+      "logOmega": -0.020170116107757888,
+      "r": 0.9799316081087118,
+      "constraintMax": 8.137602855451398e-9,
+      "iterMax": 5,
+      "activationRatio": 1.016976980579302
+    },
+    {
+      "n": 64,
+      "epsA": 0.1,
+      "epsB": 0.1,
+      "beta": 1,
+      "chi": 0.010041854003599264,
+      "q": 0.19949937765543233,
+      "logOmega": -0.00501046876278561,
+      "r": 0.994995806804995,
+      "constraintMax": 5.100216325659712e-10,
+      "iterMax": 4,
+      "activationRatio": 1.0041854003599262
+    },
+    {
+      "n": 64,
+      "epsA": 0.05,
+      "epsB": 0.05,
+      "beta": 1,
+      "chi": 0.0025026068895197024,
+      "q": 0.0999374804906732,
+      "logOmega": -0.001250651804030534,
+      "r": 0.9987497391704645,
+      "constraintMax": 3.3698934918599543e-11,
+      "iterMax": 4,
+      "activationRatio": 1.0010427558078807
+    },
+    {
+      "n": 64,
+      "epsA": 0.025,
+      "epsB": 0.025,
+      "beta": 1,
+      "chi": 0.0006251627909876973,
+      "q": 0.0499921868898565,
+      "logOmega": -0.00031254069902051463,
+      "r": 0.9996874837175138,
+      "constraintMax": 4.214968218202442e-12,
+      "iterMax": 4,
+      "activationRatio": 1.0002604655803156
+    }
+  ],
+  "controls": {
+    "left": {
+      "n": 64,
+      "epsA": 0.2,
+      "epsB": 0,
+      "beta": 1,
+      "chi": 5.3142064080679556e-17,
+      "q": 0.20000000000000046,
+      "logOmega": -2.6460631645866247e-17,
+      "r": 0.9900166555595229,
+      "constraintMax": 8.138568458049278e-9,
+      "iterMax": 1
+    },
+    "right": {
+      "n": 64,
+      "epsA": 0,
+      "epsB": 0.2,
+      "beta": 1,
+      "chi": 5.3142064080679556e-17,
+      "q": 0.20000000000000046,
+      "logOmega": -2.6460631645866247e-17,
+      "r": 0.9900166555595229,
+      "constraintMax": 8.138568458049278e-9,
+      "iterMax": 1
+    },
+    "uncoupled": {
+      "n": 64,
+      "epsA": 0.2,
+      "epsB": 0.2,
+      "beta": 0,
+      "chi": 0,
+      "q": 0.4040887637653888,
+      "logOmega": -0.020238362761469182,
+      "r": 0.9799316081087118,
+      "constraintMax": 1.0119839018857268e-8,
+      "iterMax": 4
+    },
+    "reverse": {
+      "n": 64,
+      "epsA": 0.2,
+      "epsB": -0.2,
+      "beta": 1,
+      "chi": -0.03988144241066545,
+      "q": -1.1481773649027483e-16,
+      "logOmega": 0.019575208235586908,
+      "r": 0.9799316081087118,
+      "constraintMax": 9.00851844856665e-9,
+      "iterMax": 4
+    }
+  },
+  "scope": "Exact BigInt graph identities and polynomial/moment checks; finite quadrature, truncated squeezed model and characteristic midpoint numerical consistency. Not rigorous PDE error bounds or source cancellation.",
+  "symbolic": {
+    "checks": 9,
+    "version": "SymPy 1.14.0",
+    "stdout": [
+      "4 symbolic Ricci component identities passed",
+      "constraint propagation identity passed",
+      "4 Legendre angular integrals passed; SymPy 1.14.0"
+    ]
+  }
+}
