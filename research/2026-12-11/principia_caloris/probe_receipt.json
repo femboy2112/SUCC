@@ -1,0 +1,130 @@
+{
+  "checks": [
+    "QS01 scalar curvature R = -F''",
+    "QS01 trace = hbar R/(24 pi)",
+    "QS01 conservation component 0",
+    "QS01 conservation component 1",
+    "QS01 N' = F F'''",
+    "QS01 control: Schwarzschild static vacuum T_uu",
+    "QS01 control: Schwarzschild T_uv",
+    "QS01 control: Schwarzschild regular state",
+    "QS02 h^2 - c = 1/4",
+    "QS02 F' = 2y/sqrt(D)",
+    "QS02 F'' = -2cy/D^2",
+    "QS02 surface gravity F'(horizon)/2 = 2h",
+    "QS02 kappa_infinity = lim F'/2 = 1",
+    "QS02 closed form of horizon-regular T_uu",
+    "QS02 T_uv closed form",
+    "QS02 quartic factorization",
+    "QS02 strict upper bound identity",
+    "QS02 bound polynomial at the horizon",
+    "QS02 regular horizon value of T_uu/F^2",
+    "QS02 thermal offset",
+    "QS02 Boulware horizon value",
+    "QS03 Boulware limit at infinity = -hbar/(48 pi)",
+    "QS03 horizon-regular limit at infinity = hbar c/(12 pi)",
+    "QS03 kappa_H^2 - kappa_inf^2 = 4c",
+    "QS03 static energy density closed form",
+    "QS03 static energy density at horizon",
+    "QS04 Ric(l,l) = F (y^2+c)/(2 D^2)",
+    "QS04 ratio closed form",
+    "QS04 monotonicity numerator",
+    "QS04 horizon value of g",
+    "QS05 uu equation: f^2 Phi''/4 + G T_uu",
+    "QS05 uv equation: (f/4)[(f Phi')' - V] + G T_uv",
+    "QS05 first-order compatibility (Bianchi) for every kappa_s",
+    "QS05 native source S",
+    "QS05 closed first integral p' (up to a constant)",
+    "QS05 p' at the horizon",
+    "QS05 p' at infinity",
+    "QS05 logarithmic tail coefficient 2c",
+    "QS05 static vacuum: F^2 * source -> -8h^2 at the horizon (double pole)",
+    "QS06 regular flux nonnegative r=2 y=3/2",
+    "QS06 regular flux nonnegative r=2 y=5/2",
+    "QS06 regular flux nonnegative r=2 y=9/2",
+    "QS06 regular flux nonnegative r=2 y=100",
+    "QS06 regular flux nonnegative r=3 y=5/2",
+    "QS06 regular flux nonnegative r=3 y=7/2",
+    "QS06 regular flux nonnegative r=3 y=15/2",
+    "QS06 regular flux nonnegative r=3 y=100",
+    "QS06 regular flux nonnegative r=5 y=9/2",
+    "QS06 regular flux nonnegative r=5 y=11/2",
+    "QS06 regular flux nonnegative r=5 y=27/2",
+    "QS06 regular flux nonnegative r=5 y=100"
+  ],
+  "checks_passed": 51,
+  "packet": "principia_caloris",
+  "scope": {
+    "field": "one real massless conformally coupled scalar on the 2D native base",
+    "four_dimensional_statement": "s-wave anomaly approximation only",
+    "general_ER_EPR_claimed": false,
+    "pi_normality_claimed": false,
+    "quantum_gravity_claimed": false
+  },
+  "spot_values": {
+    "r=2": {
+      "100": {
+        "48pi_Tuu_regular_over_hbar": "199905159/24990001",
+        "48pi_Tuu_static_vacuum_over_hbar": "-25004850/24990001"
+      },
+      "3/2": {
+        "48pi_Tuu_regular_over_hbar": "0",
+        "48pi_Tuu_static_vacuum_over_hbar": "-9"
+      },
+      "5/2": {
+        "48pi_Tuu_regular_over_hbar": "2016/289",
+        "48pi_Tuu_static_vacuum_over_hbar": "-585/289"
+      },
+      "9/2": {
+        "48pi_Tuu_regular_over_hbar": "41184/5329",
+        "48pi_Tuu_static_vacuum_over_hbar": "-6777/5329"
+      },
+      "asymptotic_48pi_Tuu_regular_over_hbar": "8",
+      "eps_horizon_lower_bound_over_hbar_kappa": "10360/51",
+      "g_horizon": "70/51"
+    },
+    "r=3": {
+      "100": {
+        "48pi_Tuu_regular_over_hbar": "599235975/24970009",
+        "48pi_Tuu_static_vacuum_over_hbar": "-25014250/24970009"
+      },
+      "15/2": {
+        "48pi_Tuu_regular_over_hbar": "106400/4489",
+        "48pi_Tuu_static_vacuum_over_hbar": "-5825/4489"
+      },
+      "5/2": {
+        "48pi_Tuu_regular_over_hbar": "0",
+        "48pi_Tuu_static_vacuum_over_hbar": "-25"
+      },
+      "7/2": {
+        "48pi_Tuu_regular_over_hbar": "13728/625",
+        "48pi_Tuu_static_vacuum_over_hbar": "-1897/625"
+      },
+      "asymptotic_48pi_Tuu_regular_over_hbar": "24",
+      "eps_horizon_lower_bound_over_hbar_kappa": "102168/35",
+      "g_horizon": "198/245"
+    },
+    "r=5": {
+      "100": {
+        "48pi_Tuu_regular_over_hbar": "19918626/249001",
+        "48pi_Tuu_static_vacuum_over_hbar": "-250455/249001"
+      },
+      "11/2": {
+        "48pi_Tuu_regular_over_hbar": "127680/1681",
+        "48pi_Tuu_static_vacuum_over_hbar": "-8481/1681"
+      },
+      "27/2": {
+        "48pi_Tuu_regular_over_hbar": "33566400/421201",
+        "48pi_Tuu_static_vacuum_over_hbar": "-550881/421201"
+      },
+      "9/2": {
+        "48pi_Tuu_regular_over_hbar": "0",
+        "48pi_Tuu_static_vacuum_over_hbar": "-81"
+      },
+      "asymptotic_48pi_Tuu_regular_over_hbar": "80",
+      "eps_horizon_lower_bound_over_hbar_kappa": "11963920/207",
+      "g_horizon": "646/1449"
+    }
+  },
+  "sympy": "1.14.0"
+}
