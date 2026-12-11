@@ -1,0 +1,104 @@
+{
+  "base": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+  "selected": [
+    {
+      "B": 2,
+      "H_bits": 4,
+      "p": "7/16",
+      "decimal_truncated": 0.4375,
+      "midpoint_checked": true
+    },
+    {
+      "B": 4,
+      "H_bits": 16,
+      "p": "3/16",
+      "decimal_truncated": 0.1875,
+      "midpoint_checked": true
+    },
+    {
+      "B": 8,
+      "H_bits": 38,
+      "p": "6780383041/53542288800",
+      "decimal_truncated": 0.126636032806,
+      "midpoint_checked": true
+    },
+    {
+      "B": 16,
+      "H_bits": 84,
+      "p": "96314322552282029821038737/1182266884102822267511361600",
+      "decimal_truncated": 0.08146580425,
+      "midpoint_checked": true
+    },
+    {
+      "B": 32,
+      "H_bits": 170,
+      "p": "10797674210831528530393880132274817356432648906058751/420590743023540522185944856832763355670515675214144000",
+      "decimal_truncated": 0.025672638758,
+      "midpoint_checked": true
+    },
+    {
+      "B": 64,
+      "H_bits": 355,
+      "p": "164717818016647715476643450846639186512102030168809902242146554305399300753477697236924319001483531129293491/16674490806895842671659008751776385350270324508909651849955453691538889375930032935391666564679008085339616000",
+      "decimal_truncated": 0.009878431666,
+      "midpoint_checked": false
+    },
+    {
+      "B": 128,
+      "H_bits": 734,
+      "p": "4893275376028120360734122052286446088190924485976970042120285227352378244796728438090800057543150695897611701424322846675588258626050986846900863212265623077288283832001663197991485188962543965115231215410621430445534075759/600042265070545294556389958447578964559593796750810724027508610463602841600835594534705707629034136769833288695755909735112084700372705348039856999865434511130183297338391288470897128435172160684993844483075723103951690752000",
+      "decimal_truncated": 0.008154884515,
+      "midpoint_checked": false
+    }
+  ],
+  "controls": [
+    {
+      "name": "constant lock",
+      "p": "15/16",
+      "decimal_truncated": 0.9375
+    },
+    {
+      "name": "uniform roots",
+      "p": "0/1",
+      "decimal_truncated": 0
+    },
+    {
+      "name": "duplicate roots",
+      "p": "0/1",
+      "decimal_truncated": 0
+    },
+    {
+      "name": "half-bin seam",
+      "p": "11/16",
+      "decimal_truncated": 0.6875
+    },
+    {
+      "name": "uniform roots with alternating digit phase",
+      "p": "1/16"
+    },
+    {
+      "name": "fourth pole sign mutation B=8",
+      "p": "1970550419/22946695200",
+      "decimal_truncated": 0.085875129373
+    },
+    {
+      "name": "fourth pole sign mutation B=16",
+      "p": "47612575545816978846985181/1182266884102822267511361600",
+      "decimal_truncated": 0.040272273702
+    },
+    {
+      "name": "fourth pole sign mutation B=32",
+      "p": "63835307375879065838766557968084742596809615534457/1956236014062979172957883055036108631025654303321600",
+      "decimal_truncated": 0.032631700325
+    },
+    {
+      "name": "stationary random-phase parity blocks",
+      "pair_marginals": "uniform",
+      "triple_sum_zero": "3/8",
+      "uniform_triple_sum_zero": "1/16",
+      "nontrivial_triple_character": "1/3"
+    }
+  ],
+  "checks": "Exact BigInt pair/sweep/midpoint; parity triples; integer scaled projector and controlled exchange gate. All assertions passed.",
+  "scope": "Finite arithmetic and gate identities only. No root suite, Lean, hosted CI or QFT simulation."
+}
