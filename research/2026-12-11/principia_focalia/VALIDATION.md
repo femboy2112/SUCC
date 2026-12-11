@@ -29,11 +29,41 @@ python certify_banks.py
 
 The seven final replays agreed byte for byte on this host on repeat execution. The extreme locked depth-60 inequality uses analytic lower bounds, not enumeration of a shell of length $16^{30}$. The focal controls compare constant log-time potentials, not an integration of the full infinite apparatus. In the commutator test the first one-sided phase estimate at step $10^{-4}$ missed the tolerance by retaining a first-order error after division by the squared step. Reversing the step changed the sign of the residual. The final probe keeps both readings and tests the central estimate at the original tolerance. An early Walsh probe used an integer zero in a rational expression, which could promote a division to floating point. It now uses an explicit fraction zero and asserts rational type.
 
+## Continuation on draft 874
+
+The second pass starts at [ad05ba51](https://github.com/femboy2112/SUCC/commit/ad05ba512d5c0b1865caab9252e7a3ec18edfada). Its tree matches the first tested local tree exactly. The convention in the continuation is that **CERTIFIED FINITE** means an integer enclosure with an explicit error proof and retained code. All asymptotic assertions are paper deductions with the displayed hypotheses. The observed checks do not establish those assertions.
+
+Run these commands in this directory with assertions enabled. The C++ programs use a C++17 compiler on a 64-bit platform with 128-bit integer support and the GMP C++ development libraries. Default census depth is 20. The endpoint audit uses the default depth.
+
+```sh
+set -eu
+export OPENBLAS_NUM_THREADS=1
+out=$(mktemp -d)
+g++ -std=c++17 -O3 focal_census.cpp -lgmpxx -lgmp -o "$out/census"
+"$out/census" > "$out/census.csv"
+cmp focal_census.csv "$out/census.csv"
+g++ -std=c++17 -O2 endpoint_audit.cpp -lgmpxx -lgmp -o "$out/audit"
+"$out/audit" > "$out/audit.csv"
+cmp endpoint_audit.csv "$out/audit.csv"
+for probe in selection reciprocal winding
+do
+    python "${probe}_probe.py" > "$out/${probe}.json"
+    diff -u "${probe}_receipt.json" "$out/${probe}.json"
+done
+```
+
+- [Two-block proof](SELECTION.md) and [receipt](selection_receipt.json). The probe checks 5,760 rank fixtures, all reversed-sign mutations, 3,246 prime obstructions, greedy matching controls and odd versus even masks.
+- [Message problem](RECIPROCAL.md) and [receipt](reciprocal_receipt.json). Floating controls include 44 attaining spectra and cutoffs, 880 other measurements, 37 quantum encodings, reversed signs and a coherent clock echo.
+- [Winding](WINDING.md), [nested caps](TAILS.md) and [receipt](winding_receipt.json). Integer intervals are separated from floating comparisons. The latter use the raw 64-clock mesh, a point and the 64-grid, three excursion sizes and three incoming projections, with a second covariance. They test just the measured segment. The cap check uses a constant-speed subinterval and the $h=1$ component of a point. The universal topological obstruction has an analytic proof only.
+- [Full and masked counts](CENSUS.md). Both C++ outputs matched on replay. The full census also matched with GCC undefined-behavior checks. The Machin audit uses independent series arithmetic at the endpoint, and direct rational quadratic replays verify small aggregates. The two computations share the BBP identity and the specified chart. All ten Python outputs in this dossier agreed with the retained receipts on this host. Floating outputs can differ across numerical stacks.
+
+The complete local unittest discovery was replayed in module groups during this continuation on the unchanged runtime and test tree. The 1,084 unique groups covered 15,092 tests with 15,090 passes and two Lean skips. All three required standalone root checks matched the prior results. No external peer review is implied.
+
 ## Repository checks
 
 The required `python scripts/verify_provenance.py` reproduced all 72 manifest entries, including 17 unchanged archives and 55 mechanical migrations. `python scripts/observer_foundations_probe.py` and `python scripts/ordinal_succ_report_probe.py` passed. All three outputs matched their baseline replays. No historical source was edited.
 
-The initial `python -m unittest discover -s tests -p 'test_*.py'` exposed a subprocess import error in the meta-choice descent receipt because the package was not installed. After `python -m pip install --no-build-isolation --no-deps --no-index -e .` the affected 11-test module passed. The full corrected rerun used the same Python unittest discovery, grouped by module over seven local workers with one BLAS thread each. All 1084 groups reported success, 15092 tests total, 15090 passed and two pinned Lean 4.14.0 checks skipped (R26, R27). The temporary stale catalog line is the intended negative fixture in `test_math_memory`. This is local regression evidence. The new research probes are standalone and are listed separately. No Lean kernel result or hosted CI success claimed.
+The initial `python -m unittest discover -s tests -p 'test_*.py'` exposed a subprocess import error in the meta-choice descent receipt because the package was not installed. After `python -m pip install --no-build-isolation --no-deps --no-index -e .` the affected 11-test module passed. The full corrected rerun used the same Python unittest discovery, grouped by module over seven local workers with one BLAS thread each. All 1084 groups reported success, 15092 tests total, 15090 passed and two pinned Lean 4.14.0 checks skipped (R26, R27). The temporary stale catalog line is the intended negative fixture in `test_math_memory`. This is local regression evidence. The new research probes are standalone and are listed separately. This local evidence is separate from hosted checks and any Lean kernel result.
 
 ## Sibling survey
 
@@ -57,5 +87,8 @@ Read-only draft heads surveyed against the main proof spine, the older signed-di
 | [#870](https://github.com/femboy2112/SUCC/pull/870) | [717610682d](https://github.com/femboy2112/SUCC/commit/717610682d2aab1f63a4b139eddc6d8ef7b02186) | Incertitudinis · affine quantum geometry and primitive divergence |
 | [#871](https://github.com/femboy2112/SUCC/pull/871) | [d03cda2765](https://github.com/femboy2112/SUCC/commit/d03cda27656a4f357dfdbef1a32990fbf799df72) | Interioris · continuum contact and spectral regulator |
 | [#872](https://github.com/femboy2112/SUCC/pull/872) | [ece554edb9](https://github.com/femboy2112/SUCC/commit/ece554edb9102be76a539e2c1cdfd44ca6de1734) | Curvaturae · reference-normalized curvature integral |
+| [#873](https://github.com/femboy2112/SUCC/pull/873) | [4095db3428](https://github.com/femboy2112/SUCC/commit/4095db342825d0e9cea4557631bb55b6b07fc6a4) | Reconstructionis · controller and cofinal impulse comparison, read-only summary in the second pass |
 
 Executed the pinned standalone JS probes for #861 (causal uncertainty only), #868, #869, #870 and #871 using Node 24.24.0. The Python symbolic probe for #869, the affine probe for #870 and the standalone #872 probe also passed. These are replays of the siblings' own tests, not independent replications of their conclusions. The new bounds follow from the paper proofs and stated exact calculations. Computational agreement alone does not settle the open estimates.
+
+The cofinal impulse test of #873 prices a prescribed verification excursion. Our IW-4 finite affine exposure holds even for a lock, while the normalized count discriminates it. Those profiles and budgets differ. No estimate is transferred between their actions.

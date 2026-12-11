@@ -4,6 +4,8 @@
 
 This uses the [Luminis plane wave and logarithmic expansion](../../2026-12-10/principia_luminis/OPTICS.md), [Angustiae clock and characteristic-data boundary](https://github.com/femboy2112/SUCC/blob/8e1ca57e439e364bb8ead56323f430699832367a/research/2026-12-11/principia_angustiae/STREAMING_AND_CLOCK.md), [IG-1](GEOMETRY.md) and [IB-2](BANDS.md). The advance is the signed, sparse, increasing frequency bank. It makes a persistent bias too expensive in a **single** doubling interval at fixed gain, without requiring nonzero limiting optical slope or an explicitly programmed value of the bias.
 
+See [IW-1–4](WINDING.md) and [ITC-1–3](TAILS.md) for two exact criteria that continue through focal points. The fixed-gain program below retains its original, stronger hypothesis.
+
 ## IR-1 · Prescribed coherent cycle without computing the score
 
 For $j\ge4$ take $B=2^j$, $L=\lfloor 2\log_{16}B\rfloor$, $1\le h\le j$, $16\nmid h$, $1\le d<L$ and $k\in\mathcal K_d(h)$ of IB-1. Use the original $B$ raw records or the $B$ cofactors, consistently. Put

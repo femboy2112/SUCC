@@ -80,6 +80,8 @@ The same min-entropy bound holds for any partition into arcs of length at most $
 
 ## IA-3. Uniform first-moment numerator (PROVED LOCAL)
 
+[IS-1 through IS-4](SELECTION.md) improve this first estimate by a logarithmic factor using pairs of clock blocks. They retain the cosine reduction below.
+
 Now require either the **literal zero seed** with $y=x$, or $y=v$ for **any** common real seed under the same forcing. In both cases $y_n$ is on a common odd grid of denominator $q\le e^{C_1B}$. For $v$ take $H_{2B-1}$ and for $x$ take the odd part of $L(16B)$, since $r(k)=4/(8k-7)-1/[2(2k-1)]-1/(8k-3)-1/[2(4k-1)]$ has odd reduced denominator. The lcm bound in IA-1 pays for both. Multiplication by $16$ permutes this grid. Set $\widehat\mu_B(k)=B^{-1}\sum_{n\in I_B}e^{2\pi i k y_n}$. For every integer $L\ge1$,
 
 $$
