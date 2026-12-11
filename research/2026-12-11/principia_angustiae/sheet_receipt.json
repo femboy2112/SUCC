@@ -1,0 +1,144 @@
+{
+  "exactAssertions": 33670,
+  "coverCases": 16,
+  "frontCases": 54,
+  "opticsCases": 369,
+  "scheduleCases": 61,
+  "fronts": [
+    {
+      "kind": "native",
+      "B": 16,
+      "K": 16,
+      "E": 0,
+      "L": 16,
+      "energy": 0.010416666666,
+      "anchor": 0,
+      "residual": 0.010416666666
+    },
+    {
+      "kind": "lock",
+      "B": 16,
+      "K": 16,
+      "E": 0,
+      "L": 16,
+      "energy": 0.010416666666,
+      "anchor": 0,
+      "residual": 0.010416666666
+    },
+    {
+      "kind": "native",
+      "B": 16,
+      "K": 17,
+      "E": 1,
+      "L": 15,
+      "energy": 0.010391322328,
+      "anchor": 0.000651041666,
+      "residual": 0.00997424876
+    },
+    {
+      "kind": "lock",
+      "B": 16,
+      "K": 17,
+      "E": 1,
+      "L": 15,
+      "energy": 0.010340992078,
+      "anchor": 0.000651041666,
+      "residual": 0.00992391851
+    },
+    {
+      "kind": "native",
+      "B": 16,
+      "K": 24,
+      "E": 8,
+      "L": 8,
+      "energy": 0.012051333019,
+      "anchor": 0.00717145667,
+      "residual": 0.005486414204
+    },
+    {
+      "kind": "lock",
+      "B": 16,
+      "K": 24,
+      "E": 8,
+      "L": 8,
+      "energy": 0.045075512995,
+      "anchor": 0.041666666666,
+      "residual": 0.005410480315
+    },
+    {
+      "kind": "native",
+      "B": 16,
+      "K": 32,
+      "E": 16,
+      "L": 0,
+      "energy": 0.017198374812,
+      "anchor": 0.018168740807,
+      "residual": 0.000248842592
+    },
+    {
+      "kind": "lock",
+      "B": 16,
+      "K": 32,
+      "E": 16,
+      "L": 0,
+      "energy": 0.162946963507,
+      "anchor": 0.166666666666,
+      "residual": 0.000283564814
+    },
+    {
+      "kind": "native",
+      "B": 16,
+      "K": 34,
+      "E": 16,
+      "L": 0,
+      "energy": 0.018164359567,
+      "anchor": 0.018168740807,
+      "residual": 0.000001017075
+    },
+    {
+      "kind": "lock",
+      "B": 16,
+      "K": 34,
+      "E": 16,
+      "L": 0,
+      "energy": 0.166651545827,
+      "anchor": 0.166666666666,
+      "residual": 0.000001152709
+    }
+  ],
+  "timing": [
+    {
+      "j": 8,
+      "B": "256",
+      "m": "16",
+      "blocks": "16",
+      "lockCharge": 0.9375,
+      "iidCharge": 0.05859375
+    },
+    {
+      "j": 16,
+      "B": "65536",
+      "m": "256",
+      "blocks": "256",
+      "lockCharge": 0.9375,
+      "iidCharge": 0.003662109375
+    },
+    {
+      "j": 32,
+      "B": "4294967296",
+      "m": "65536",
+      "blocks": "65536",
+      "lockCharge": 0.9375,
+      "iidCharge": 0.000014305114
+    },
+    {
+      "j": 60,
+      "B": "1152921504606846976",
+      "m": "1073741824",
+      "blocks": "1073741824",
+      "lockCharge": 0.9375,
+      "iidCharge": 8.73e-10
+    }
+  ],
+  "notes": "Exact BigInt rationals/integer combinatorics; decimals truncated. No Einstein PDE simulation or asymptotic selected estimate."
+}

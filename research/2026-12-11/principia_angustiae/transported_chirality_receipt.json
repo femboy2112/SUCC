@@ -1,0 +1,257 @@
+{
+  "exactAssertions": 1590,
+  "numericalChecks": 69940,
+  "gridCases": 534,
+  "chargeCases": 80,
+  "aliasCases": 26,
+  "rotationCases": 69904,
+  "crtCases": 30,
+  "poleCases": 69,
+  "steeringCases": 6,
+  "steeringToyCases": 171,
+  "grids": [
+    {
+      "q": 3,
+      "trace": 0.14814814814814814,
+      "nearNyquistOppositeMassLower": 0.23278951035110568,
+      "aliasTailBound": 0.000005498368397359261
+    },
+    {
+      "q": 5,
+      "trace": 0.15999999999999998,
+      "nearNyquistOppositeMassLower": 0.3331988576519559,
+      "aliasTailBound": 0.0000019794126230493335
+    },
+    {
+      "q": 7,
+      "trace": 0.16326530612244894,
+      "nearNyquistOppositeMassLower": 0.3795357683583228,
+      "aliasTailBound": 0.0000010099043995149662
+    },
+    {
+      "q": 9,
+      "trace": 0.16460905349794236,
+      "nearNyquistOppositeMassLower": 0.40587278977225794,
+      "aliasTailBound": 6.109298219288068e-7
+    },
+    {
+      "q": 15,
+      "trace": 0.16592592592592595,
+      "nearNyquistOppositeMassLower": 0.44325453597262493,
+      "aliasTailBound": 2.1993473589437045e-7
+    },
+    {
+      "q": 17,
+      "trace": 0.1660899653979238,
+      "nearNyquistOppositeMassLower": 0.449897154925394,
+      "aliasTailBound": 1.7122946566170709e-7
+    },
+    {
+      "q": 31,
+      "trace": 0.16649323621227832,
+      "nearNyquistOppositeMassLower": 0.4724647655043744,
+      "aliasTailBound": 5.149356459545613e-8
+    },
+    {
+      "q": 63,
+      "trace": 0.1666246745611818,
+      "nearNyquistOppositeMassLower": 0.4864198101311881,
+      "aliasTailBound": 1.2467955549567483e-8
+    },
+    {
+      "q": 127,
+      "trace": 0.1666563333126674,
+      "nearNyquistOppositeMassLower": 0.4932377207270317,
+      "aliasTailBound": 3.0680957019178717e-9
+    },
+    {
+      "q": 257,
+      "trace": 0.16666414328755724,
+      "nearNyquistOppositeMassLower": 0.4966332150272446,
+      "aliasTailBound": 7.492212686979871e-10
+    }
+  ],
+  "rotations": [
+    {
+      "k": 1,
+      "q": 17,
+      "upperBound": 16,
+      "observedMax": 13.44234575686184,
+      "observedMin": 0.07439177790003915,
+      "singleModeStretch": 13.442345756861847
+    },
+    {
+      "k": 2,
+      "q": 257,
+      "upperBound": 256,
+      "observedMax": 252.7648781921938,
+      "observedMin": 0.00395624584852185,
+      "singleModeStretch": 252.76487819219437
+    },
+    {
+      "k": 3,
+      "q": 4097,
+      "upperBound": 4096,
+      "observedMax": 4092.7135955565373,
+      "observedMin": 0.0002443366672629411,
+      "singleModeStretch": 4092.7135955564845
+    },
+    {
+      "k": 4,
+      "q": 65537,
+      "upperBound": 65536,
+      "observedMax": 65532.71034851587,
+      "observedMin": 0.00001525955503262178,
+      "singleModeStretch": 65532.71034851318
+    }
+  ],
+  "orderRows": [
+    {
+      "p": "3",
+      "order": "1",
+      "v2": 0,
+      "orderSquaredPrime": "3"
+    },
+    {
+      "p": "5",
+      "order": "1",
+      "v2": 0,
+      "orderSquaredPrime": "5"
+    },
+    {
+      "p": "7",
+      "order": "3",
+      "v2": 0,
+      "orderSquaredPrime": "21"
+    },
+    {
+      "p": "11",
+      "order": "5",
+      "v2": 0,
+      "orderSquaredPrime": "55"
+    },
+    {
+      "p": "13",
+      "order": "3",
+      "v2": 0,
+      "orderSquaredPrime": "39"
+    },
+    {
+      "p": "17",
+      "order": "2",
+      "v2": 1,
+      "orderSquaredPrime": "34"
+    },
+    {
+      "p": "19",
+      "order": "9",
+      "v2": 0,
+      "orderSquaredPrime": "171"
+    },
+    {
+      "p": "23",
+      "order": "11",
+      "v2": 0,
+      "orderSquaredPrime": "253"
+    },
+    {
+      "p": "41",
+      "order": "5",
+      "v2": 0,
+      "orderSquaredPrime": "205"
+    },
+    {
+      "p": "73",
+      "order": "9",
+      "v2": 0,
+      "orderSquaredPrime": "657"
+    },
+    {
+      "p": "97",
+      "order": "12",
+      "v2": 2,
+      "orderSquaredPrime": "1164"
+    },
+    {
+      "p": "257",
+      "order": "4",
+      "v2": 2,
+      "orderSquaredPrime": "1028"
+    }
+  ],
+  "shells": [
+    {
+      "B": 2,
+      "conductorBits": 20,
+      "distinct": 2,
+      "greenDefect": 0.158607175284,
+      "probabilityApprox": "4.970953e-6",
+      "upperBoundApprox": "5.223548e-6",
+      "upperBoundPowerOfTwo": -16,
+      "freshPrimeWitnesses": 0,
+      "has17": true,
+      "has257": false
+    },
+    {
+      "B": 4,
+      "conductorBits": 57,
+      "distinct": 4,
+      "greenDefect": 0.029007163438,
+      "probabilityApprox": "1.699499e-17",
+      "upperBoundApprox": "9.764821e-17",
+      "upperBoundPowerOfTwo": -52,
+      "freshPrimeWitnesses": 1,
+      "has17": true,
+      "has257": false
+    },
+    {
+      "B": 8,
+      "conductorBits": 126,
+      "distinct": 8,
+      "greenDefect": 0.016763476355,
+      "probabilityApprox": "3.703971e-38",
+      "upperBoundApprox": "3.682581e-37",
+      "upperBoundPowerOfTwo": -120,
+      "freshPrimeWitnesses": 5,
+      "has17": true,
+      "has257": false
+    },
+    {
+      "B": 16,
+      "conductorBits": 249,
+      "distinct": 16,
+      "greenDefect": 0.018168740807,
+      "probabilityApprox": "6.657786e-75",
+      "upperBoundApprox": "6.107363e-74",
+      "upperBoundPowerOfTwo": -242,
+      "freshPrimeWitnesses": 9,
+      "has17": true,
+      "has257": false
+    },
+    {
+      "B": 32,
+      "conductorBits": 533,
+      "distinct": 32,
+      "greenDefect": 0.002948531777,
+      "probabilityApprox": "5.086266e-161",
+      "upperBoundApprox": "2.875028e-159",
+      "upperBoundPowerOfTwo": -525,
+      "freshPrimeWitnesses": 19,
+      "has17": true,
+      "has257": true
+    },
+    {
+      "B": 64,
+      "conductorBits": 1106,
+      "distinct": 64,
+      "greenDefect": 0.001201679193,
+      "probabilityApprox": "1.929998e-333",
+      "upperBoundApprox": "2.676808e-331",
+      "upperBoundPowerOfTwo": -1097,
+      "freshPrimeWitnesses": 35,
+      "has17": true,
+      "has257": true
+    }
+  ],
+  "notes": "Exact BigInt rational/CRT/source checks; separate floating trigonometric and truncated alias sums with analytic tail bounds. Scientific displays approximate, not interval certificates. Finite steering algebra not physical simulation."
+}
