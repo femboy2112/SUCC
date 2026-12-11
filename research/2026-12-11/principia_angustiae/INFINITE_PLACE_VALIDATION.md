@@ -1,0 +1,5 @@
+# AN-08–12 validation addendum
+
+Pinned parent ccb267d2d896f8ee2a41eebbe062ed3f3febfe9a (PR #861), Main XXVIII 129234ac. New files only; no prior packet or canonical ledger rewritten. The local claims are labeled in INFINITE_PLACE.md. The exact probe function was executed in the V8 tool environment; the identical source is saved in infinite_place_probe.js. Run node infinite_place_probe.js to reproduce JSON (Node CLI itself was not executed here).
+
+12680 exact assertions; 230 shell/schedule cases, 9716 cylinder checks, rational source recurrence through clock 255, independent origin-bin quadrature on the grid controls, exact convexity and focusing charge with adaptive balanced partitions, uniform/biased branch calibration, fair block betting controls, and analytic IID expectations through B=2^32. Displayed decimals truncated. These are finite model checks, not a physical field evolution, not proof of a universal selected estimate. No local checkout; root suite, Lean and hosted CI not verified or manually dispatched. See AN-12 for pass/fail/ambiguous outcomes.
