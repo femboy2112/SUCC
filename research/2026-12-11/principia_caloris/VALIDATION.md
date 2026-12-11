@@ -19,8 +19,12 @@ What the 59 checks are. Exact symbolic identities, no floating point:
   asymptotic value of the regular flux for symbolic y_H.
 * exact rational evaluation at r = 2, 3, 5 with a nonnegativity assertion at each radius.
 
-Not verified. The root suite, provenance script and foundations probes were started for this branch;
-their outcome is recorded in the pull request, not asserted here. No Lean formalization. No independent
+Repository gates on this branch: `scripts/verify_provenance.py`, `observer_foundations_probe.py` and
+`ordinal_succ_report_probe.py` exited 0. The root unittest suite (about 14.8k test functions) was started and
+stopped after roughly 1732 tests with no failure or error; it was NOT run to completion. This packet adds no
+tests and edits no existing file.
+
+Not verified. Full root suite, hosted CI. No Lean formalization. No independent
 referee. No numerical solution of the nonlinear system. The positivity statements for symbolic r rest on
 the displayed polynomial identities plus the one-line sign arguments in THEOREMS.md, which the script does
 not itself prove beyond the identities. The 1994–1995 literature cited in QS-08 was not re-read for this
