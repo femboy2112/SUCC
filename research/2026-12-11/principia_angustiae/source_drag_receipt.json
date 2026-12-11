@@ -1,0 +1,140 @@
+{
+  "exactAssertions": 4781,
+  "floatingChecks": 402,
+  "transports": 3150,
+  "phaseCases": 80,
+  "controlCases": 108,
+  "forceCases": 45,
+  "alias": [
+    {
+      "n": 0,
+      "fixedBank": 0.007827788649,
+      "comovingBank": 0.007827788649
+    },
+    {
+      "n": 1,
+      "fixedBank": 0.003913894324,
+      "comovingBank": 0.007827788649
+    },
+    {
+      "n": 2,
+      "fixedBank": 0.001956947162,
+      "comovingBank": 0.007827788649
+    },
+    {
+      "n": 4,
+      "fixedBank": 0.00048923679,
+      "comovingBank": 0.007827788649
+    },
+    {
+      "n": 8,
+      "fixedBank": 0.000030577299,
+      "comovingBank": 0.007827788649
+    },
+    {
+      "n": 12,
+      "fixedBank": 0.000001911081,
+      "comovingBank": 0.007827788649
+    },
+    {
+      "n": 20,
+      "fixedBank": 7.465e-9,
+      "comovingBank": 0.007827788649
+    }
+  ],
+  "sparse": [
+    {
+      "positions": [
+        2,
+        4,
+        8
+      ],
+      "cost": 0.011795402974
+    },
+    {
+      "positions": [
+        2,
+        9,
+        27
+      ],
+      "cost": 0.011764646073
+    },
+    {
+      "positions": [
+        4,
+        16,
+        48
+      ],
+      "cost": 0.011764705881
+    },
+    {
+      "positions": [
+        10,
+        25,
+        50
+      ],
+      "cost": 0.011764705882
+    }
+  ],
+  "control": [
+    {
+      "N": 1,
+      "finiteCost": 0.186997808619,
+      "infiniteCost": 0.186267348429,
+      "residual": 0.001689189189
+    },
+    {
+      "N": 2,
+      "finiteCost": 0.186270190687,
+      "infiniteCost": 0.186267348429,
+      "residual": 0.000105574324
+    },
+    {
+      "N": 4,
+      "finiteCost": 0.186267348472,
+      "infiniteCost": 0.186267348429,
+      "residual": 4.12399e-7
+    },
+    {
+      "N": 8,
+      "finiteCost": 0.186267348429,
+      "infiniteCost": 0.186267348429,
+      "residual": 6e-12
+    }
+  ],
+  "dynamics": [
+    {
+      "D": 0,
+      "time": 200,
+      "P": 0.5,
+      "X": 89.44271909997555,
+      "radiated": 0,
+      "maxEnergyResidual": 0
+    },
+    {
+      "D": 0.25,
+      "time": 200,
+      "P": 2.2306403887842074e-21,
+      "X": 1.9522906266422946,
+      "radiated": 0.11803398886084983,
+      "maxEnergyResidual": 1.1095568908103814e-10
+    },
+    {
+      "D": 0.0625,
+      "time": 200,
+      "P": 0.0000018585548058834053,
+      "X": 7.576442152059781,
+      "radiated": 0.11803398877292662,
+      "maxEnergyResidual": 2.4988233704448248e-11
+    },
+    {
+      "D": 0.00390625,
+      "time": 200,
+      "P": 0.2215050655254361,
+      "X": 64.13328501022471,
+      "radiated": 0.09359867086774785,
+      "maxEnergyResidual": 1.5416556919944924e-12
+    }
+  ],
+  "notes": "Quadratic chord-distance surrogate 4d^2 used for exact bank checks, comparable to sin^2(pi d); RK4 finite checks are not a proof or Einstein simulation."
+}
