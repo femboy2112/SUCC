@@ -1,0 +1,169 @@
+{
+  "base": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+  "exactChecks": 106,
+  "numericalChecks": 29,
+  "spec": [
+    {
+      "B": 4,
+      "lock": false,
+      "C": 0.28868480113311884,
+      "p": 0.1875,
+      "labels": [
+        15,
+        6,
+        10,
+        8
+      ]
+    },
+    {
+      "B": 4,
+      "lock": true,
+      "C": 0.9798149572044468,
+      "p": 0.9375,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B": 8,
+      "lock": false,
+      "C": 0.20541110512078767,
+      "p": 0.15625,
+      "labels": [
+        8,
+        8,
+        5,
+        10,
+        3,
+        0,
+        8,
+        13
+      ]
+    },
+    {
+      "B": 8,
+      "lock": true,
+      "C": 0.9595509574744268,
+      "p": 0.9375,
+      "labels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B": 16,
+      "lock": false,
+      "C": 0.09705477549789403,
+      "p": 0.0703125,
+      "labels": [
+        3,
+        1,
+        3,
+        1,
+        9,
+        8,
+        10,
+        2,
+        14,
+        0,
+        3,
+        7,
+        0,
+        7,
+        3,
+        4
+      ]
+    },
+    {
+      "B": 16,
+      "lock": true,
+      "C": 0.9497229735183451,
+      "p": 0.9375,
+      "labels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "dt": 0.005,
+      "steps": 1000,
+      "P0": 1,
+      "initialEnergy": 0.41421356237309515,
+      "finalP": 0.2902975879567454,
+      "maxEnergyDrift": 4.728439861878542e-13,
+      "maxChargeDrift": 1.9106938253798944e-13,
+      "initialForceDerivativeEstimate": -0.20412925999316725,
+      "theory": -0.20413098050671824
+    },
+    {
+      "dt": 0.0025,
+      "steps": 2000,
+      "P0": 1,
+      "initialEnergy": 0.41421356237309515,
+      "finalP": 0.2902975879578966,
+      "maxEnergyDrift": 3.1585845050585704e-14,
+      "maxChargeDrift": 1.1102230246251565e-14,
+      "initialForceDerivativeEstimate": -0.2041305503773678,
+      "theory": -0.20413098050671824
+    },
+    {
+      "dt": 0.005,
+      "steps": 1000,
+      "P0": -1,
+      "initialEnergy": 0.41421356237309515,
+      "finalP": -0.2902975879567454,
+      "maxEnergyDrift": 4.728439861878542e-13,
+      "maxChargeDrift": 1.9106938253798944e-13,
+      "initialForceDerivativeEstimate": 0.20412925999316725,
+      "theory": 0.20413098050671824
+    },
+    {
+      "dt": 0.005,
+      "steps": 1000,
+      "P0": 0,
+      "initialEnergy": 0,
+      "finalP": 0,
+      "maxEnergyDrift": 0,
+      "maxChargeDrift": 0,
+      "initialForceDerivativeEstimate": 0,
+      "theory": 0
+    }
+  ],
+  "comoving": {
+    "vel": 0.2,
+    "P": 0.20412414523193154,
+    "energy": 0.045981257282851636,
+    "maxForce": 3.0900629277574865e-14,
+    "maxError": 1.7635112120606422e-13
+  },
+  "symbolic": {
+    "version": "1.14.0",
+    "assertions": 4,
+    "stdout": "1.14.0 Kprime+K^2/2: a*u*(4*T**3 + 6*T**2*u + a*u**3 - 2*u**3)/(2*(T + u)**6) ; integrated K^2: a**2/(5*T) ; redshift integral: a*(-T**2/(2*(T + u)**2) + 2*T/(T + u) + log(1 + u/T) - 3/2)"
+  }
+}
