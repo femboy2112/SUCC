@@ -1,0 +1,23 @@
+"use strict";
+function probe(){
+let exact=0,numeric=0;const check=(x,m)=>{if(!x)throw Error(m);exact++},near=(a,b,t,m)=>{if(!Number.isFinite(a)||Math.abs(a-b)>t)throw Error(m+" "+a+" "+b);numeric++};
+const abs=x=>x<0n?-x:x,mod=(a,b)=>(a%b+b)%b;function gcd(a,b){while(b)[a,b]=[b,a%b];return abs(a)}
+const f=(n,d=1n)=>{if(d<0n){n=-n;d=-d}let g=gcd(n,d);return[n/g,d/g]},add=(a,b)=>f(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),mul=(a,b)=>f(a[0]*b[0],a[1]*b[1]),lcm=(a,b)=>a/gcd(a,b)*b;
+function source(N){let U=f(0n),H=1n,out=[f(0n)];for(let i=1;i<=N;i++){let n=BigInt(i);U=mul(U,f(16n));for(let [a,d] of [[4n,8n*n-7n],[-2n,8n*n-4n],[-1n,8n*n-3n],[-1n,8n*n-2n]])U=add(U,f(a,d));H=lcm(lcm(H,3n),2n*n-1n);out.push(f(H*mod(U[0],U[1])/U[1],H))}return out}
+function graph(N){let L=Array.from({length:N},()=>Array(N).fill(0));function edge(n,m){n--;m--;L[n][n]++;L[m][m]++;L[n][m]--;L[m][n]--}for(let n=1;n<N;n++)edge(n,n+1);for(let n=1;n<=N;n++)for(let d=2;n*d<=N;d++)edge(n,n*d);for(let row of L)check(row.reduce((a,b)=>a+b,0)===0,"row sum");return L}
+const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),sum=a=>a.reduce((s,x)=>s+x,0),scale=(a,c)=>a.map(x=>x*c),plus=(a,b,c=1)=>a.map((x,i)=>x+c*b[i]);
+function inverseSolve(A,b){let N=b.length,M=A.map((r,i)=>[...r,b[i]]);for(let i=0;i<N;i++){let p=i;for(let k=i+1;k<N;k++)if(Math.abs(M[k][i])>Math.abs(M[p][i]))p=k;[M[i],M[p]]=[M[p],M[i]];let d=M[i][i];M[i]=M[i].map(x=>x/d);for(let j=0;j<N;j++)if(j!==i){let c=M[j][i];M[j]=plus(M[j],M[i],-c)}}return M.map(r=>r[N])}
+function setup(B,uNumer,uDen,lock=false){let N=2*B-1,mu=1/B,L=graph(N),A=L.map((row,i)=>row.map((x,j)=>x+(i===j?mu:0))),v=source(N);let labels=[];for(let n=B;n<=N;n++){let q=add(v[n],f(BigInt(uNumer),BigInt(uDen)));labels.push(lock?0:Number(mod(16n*q[0]/q[1],16n)))}let b=Array.from({length:16},(_,j)=>Array.from({length:N},(_,i)=>i<B-1?0:Math.sqrt(N*mu/B)/Math.sqrt(B)*((labels[i-B+1]===j?1:0)-1/16)));let h=b.map(c=>inverseSolve(A,c));let C=sum(b.map((c,j)=>dot(c,h[j])));let p=labels.reduce((counts,j)=>(counts[j]++,counts),Array(16).fill(0)).reduce((s,c)=>s+c*c,0)/(B*B)-1/16;near(Math.max(0,p-C),0,1e-11,"green lower");near(Math.max(0,C-p-N/B*mu/(1+mu)*15/16),0,1e-11,"green upper");return{N,B,mu,A,b,h,C,p,labels}}
+const configs=[4,8,16].flatMap(B=>[false,true].map(lock=>setup(B,0,1,lock)));
+let spec=configs.map((x,i)=>({B:x.B,lock:i%2===1,C:x.C,p:x.p,labels:x.labels}));
+const data=configs[0],N=data.N,d=16*N,A=data.A,h=data.h.flat();
+function mv(q){return Array.from({length:16},(_,j)=>A.map(row=>dot(row,q.slice(j*N,(j+1)*N)))).flat()}
+function calc(y){let X=y[0],P=y[1],qr=y.slice(2,2+d),qi=y.slice(2+d,2+2*d),pr=y.slice(2+2*d,2+3*d),pi=y.slice(2+3*d);let c=Math.cos(X),s=Math.sin(X),hr=scale(h,c),hi=scale(h,s),dr=plus(qr,hr,-1),di=plus(qi,hi,-1),ar=mv(dr),ai=mv(di),force=-dot(ar,hi)+dot(ai,hr),v=P/Math.sqrt(1+P*P),E=Math.sqrt(1+P*P)-1+(dot(pr,pr)+dot(pi,pi)+dot(dr,ar)+dot(di,ai))/2,J=P+dot(qr,pi)-dot(qi,pr);return{f:[v,force,...pr,...pi,...scale(ar,-1),...scale(ai,-1)],E,J,force,P,v}}
+function rk(y,dt){let a=calc(y).f,c=calc(plus(y,a,dt/2)).f,e=calc(plus(y,c,dt/2)).f,g=calc(plus(y,e,dt)).f;return y.map((z,i)=>z+dt*(a[i]+2*c[i]+2*e[i]+g[i])/6)}
+function run(dt,steps,P0){let zeros=Array(d).fill(0),y=[0,P0,...h,...zeros,...zeros,...zeros],start=calc(y),e=0,j=0,turn=0;for(let t=0;t<steps;t++){y=rk(y,dt);let z=calc(y);e=Math.max(e,Math.abs(z.E-start.E));j=Math.max(j,Math.abs(z.J-start.J));if(t===0)turn=z.force/dt}near(e,0,2e-7,"energy");near(j,0,2e-7,"Noether");near(turn,-start.v*data.C,3e-4,"initial drag");return{dt,steps,P0,initialEnergy:start.E,finalP:y[1],maxEnergyDrift:e,maxChargeDrift:j,initialForceDerivativeEstimate:turn,theory:-start.v*data.C}}
+let runs=[run(.005,1000,1),run(.0025,2000,1),run(.005,1000,-1),run(.005,1000,0)];near(runs[0].finalP,runs[1].finalP,2e-7,"step refinement");near(runs[0].finalP,-runs[2].finalP,2e-7,"sign mirror");near(runs[3].finalP,0,1e-14,"stationary control");
+let vel=.2,P=vel/Math.sqrt(1-vel*vel),shift=A.map((row,i)=>row.map((x,j)=>x-(i===j?vel*vel:0))),a=data.b.map(z=>inverseSolve(shift,z)).flat(),z=Array(d).fill(0),y=[0,P,...a,...z,...z,...scale(a,vel)],start=calc(y);
+let maxForce=0,maxError=0;for(let i=1;i<=1000;i++){y=rk(y,.005);let t=i*.005;maxForce=Math.max(maxForce,Math.abs(calc(y).force));let want=[vel*t,P,...scale(a,Math.cos(vel*t)),...scale(a,Math.sin(vel*t)),...scale(a,-vel*Math.sin(vel*t)),...scale(a,vel*Math.cos(vel*t))];maxError=Math.max(maxError,...y.map((x,j)=>Math.abs(x-want[j])))}
+near(maxForce,0,1e-8,"co-moving force");near(maxError,0,1e-8,"co-moving trajectory");
+return {exactChecks:exact,numericalChecks:numeric,spec,runs,comoving:{vel,P,energy:start.E,maxForce,maxError}}}
+console.log(JSON.stringify(probe(),null,2));
