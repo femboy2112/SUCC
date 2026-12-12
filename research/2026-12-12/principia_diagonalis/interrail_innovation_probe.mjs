@@ -51,14 +51,12 @@ function interrailProbe(){
    if(r===1)assert(weights[0]===0n&&weights[1]*3n===den&&weights[2]*3n===2n*den,"mod 3 law");
    if(r===2){let w=[0n,8n,16n,0n,11n,4n,0n,2n,22n];assert(weights.every((x,i)=>x*63n===w[i]*den),"published mod9 control")}
    geoms.push({r,den:den.toString(),weights:r<=2?weights.map(String):null});
-   let z=0n,z2=q-1n,ones=0,states=[],offset=0n,gap=0,started=false;
+   let z=0n,z2=q-1n,ones=0,states=[];
    for(let j=0;j<tape.length;j++){
      const e=Number(tape[j]);states.push(Number(z));
      if(e)ones++;
      z=step(z,e,q);z2=step(z2,e,q);
      if(ones>=r){assert(z===z2,"seed forgetting");sync++}
-     // independently compute the full forward affine offset by modular coefficients.
-     offset=mod((3n**BigInt(e))*offset+BigInt(e)*(1n<<BigInt(j%1)),q); // not used as reference: check below via rolling suffix
    }
    // Replay independently via last r ones and all subsequent intervening zeros.
    let left=0,onesIn=0;
@@ -71,7 +69,7 @@ function interrailProbe(){
        assert(a===BigInt(states[j]),"independent suffix");
      }
    }
-   function measure(word,ss,start,end,reference){
+   function measure(word,ss,start,end){
      let counts=Array(Q).fill(0n),E=Array(Q).fill(0n),one=0n;
      for(let j=start;j<end;j++){let a=ss[j],e=Number(word[j]);counts[a]++;E[a]+=e?-1n:1n;one+=BigInt(e)}
      let M=BigInt(end-start),eta=E.reduce((a,b)=>a+abs(b),0n);
