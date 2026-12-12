@@ -29,7 +29,8 @@ for x in range(3, LIMIT, 4):                 # x = 3 mod 4 (x = 1 mod 4 stops in
         continue
     path = c.path_to_root(x)
     tau = len(path)
-    bits = [v & 1 for v in path] + [1, 0] * 200
+    bits = [v & 1 for v in path] + [0, 1] * 200      # the path ends at 4; the vacuum continuation is 2, 1, 2, 1, ... (parities 0, 1)
+    assert bits == [v & 1 for v in c.orbit(x, tau + 399)]  # independent replay of the padded journal
     n = (tau - 1).bit_length() + 2
     N = sum(1 for v in path if v < (1 << n))
     p = len({tuple(bits[i:i + n]) for i in range(tau)})

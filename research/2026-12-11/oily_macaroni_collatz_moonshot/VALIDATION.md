@@ -24,6 +24,13 @@
 - **Not independent**: probe and tests share `om_core.py`. The independent elements are (i) the brute-force ancestor counts replaying OM-T2 on actual integers, (ii) the stdlib re-verification of numpy-proposed chain nodes, (iii) exact linear algebra for OM-G1, (iv) the 5x+1 and negative-integer controls. No second implementation by another agent exists; none is claimed.
 - The level ≥ 12 certificate vectors are not committed (size); the receipts pin them by SHA-256 and the runs are deterministic on this toolchain. A different BLAS/numpy could produce a different (equally valid) vector with a different hash; validity is established by the exact check, not by the hash.
 
+## Corrections after external audit (2026-12-11, #883 round 2)
+
+- **tightness_probe.py terminal phase (my error).** The path ends at 4 and continues 2, 1, 2, …, i.e. parities 0, 1; the probe padded with 1, 0. Fixed; the probe now also asserts that the padded journal equals an independent orbit replay. Corrected values: p/N minimum 183/70, median 176/35 (was 37/14, 176/35). No theorem depended on the probe; the retirement verdict is unchanged.
+- **Rotation codings (my error).** "Coding of an irrational rotation by one interval has p(n) = n + 1" is true only in the Sturmian case; fixed in SELECTED_ORBIT.md.
+- **Attribution.** Dubickas' precedent for linear complexity lower bounds added.
+- #883's reproduction of this packet (16 tests, 343 055 assertions, matching JSON) is recorded there; the level-16 search was not rerun by them.
+
 ## Not done
 
 - No Lean/formal check of any OM claim. No hosted CI run was dispatched or observed for this branch; no claim that CI passes.

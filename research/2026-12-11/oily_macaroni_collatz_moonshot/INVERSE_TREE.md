@@ -151,7 +151,7 @@ The last two are the same statement as 3 + 1 = 2² (BOUNDARIES.md OM-B3): first-
 
 ## 7. OM-T7 — Conjecture and next falsification opportunities
 
-**CONJECTURED (gap transition).** inf spec(L_D^(a)) > 0 for every 0 < a < 1. By (c) this is sharp. It implies Krasikov's conjecture that the level-k exponents tend to 1 is *consistent*, and is implied by it via OM-T3/OM-T4 together with a chain. Falsification: an exact finite S with c(∂S)/μ_a(S) below any proposed h, or an a < 1 at which the min-linear Perron root stays < 1 for all k (not decidable by finite computation; the observed increments through k = 16 neither stall nor accelerate).
+**CONJECTURED here (gap transition).** inf spec(L_D^(a)) > 0 for every 0 < a < 1. *Update:* the sibling draft #883 (FLUX.md Z1–Z6, round 2) states a proof of exactly this for the unpinned operator, with gap ≥ c(1−b)^9, using Tao's Proposition 1.14; that proof was not audited in this packet, so the status here stays CONJECTURED pending that audit, and the certified range above stands independently of it. By (c) this is sharp. It implies Krasikov's conjecture that the level-k exponents tend to 1 is *consistent*, and is implied by it via OM-T3/OM-T4 together with a chain. Falsification: an exact finite S with c(∂S)/μ_a(S) below any proposed h, or an a < 1 at which the min-linear Perron root stays < 1 for all k (not decidable by finite computation; the observed increments through k = 16 neither stall nor accelerate).
 
 **OPEN.** Whether the true bottom of the spectrum is continuous at a = 1, and the nature of the spectrum at a = 1 itself.
 
