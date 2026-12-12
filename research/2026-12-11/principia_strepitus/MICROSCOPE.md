@@ -4,11 +4,11 @@
 \[
  C_{B,m}=\frac m{B^2}\sum_{i\ne j} O_i O_j\,1_{J_i=J_j}.
 \]
-For any **predetermined** integers $m=m_B\to\infty$ with $m_B\le B^{2-\epsilon}$ eventually for some $\epsilon>0$,
+For any integers $m=m_B\to\infty$ with $m_B\le B^{2-\epsilon}$ eventually for some $\epsilon>0$,
 \[
  C_{B,m_B}-\|\bar f\|_2^2\longrightarrow 0\quad\text{almost surely}.
 \]
-The target can move and need never converge. Applied to the actual source this gives an almost-sure test at all growing shells using only rational BBP gates, by ST9. For an estimator of the unattenuated primitive energy multiply by four. Each prescribed shell can use finite marks. A single archived stream can keep $\lceil 2\log_2(i+1)\rceil$ mark bits per date for dyadic choices of $m$ in this range.
+The target can move and need never converge. Applied to the actual source this gives an almost-sure test at all growing shells using only rational BBP gates, by ST9. For $\|Q_b\bar f\|^2$ multiply the attenuated estimate by four. For IN-08's unnormalized energy multiply it by $16\pi^2$. Each prescribed shell can use finite marks. A single archived stream can keep $\lceil 2\log_2(i+1)\rceil$ mark bits per date for dyadic choices of $m$ in this range.
 
 ## Proof and finite error
 
@@ -32,7 +32,7 @@ The quadratic term uses $\langle\xi_i,\xi_j\rangle$ on each ordered edge. In its
  (m/B^2)^{2p} B^v m^{-v+c}
  \le (m/B^2)^p
 \]
-because $m^{p-v+c}\le m^{p-v/2}\le B^{2p-v}$. Combining terms proves the bound. Take $p>\max(1,1/\epsilon)$ and apply Markov and the first Borel–Cantelli lemma at each positive rational tolerance. Overlap between shells causes no problem. The same proof with a union bound works simultaneously for any polynomial number of predetermined grids by increasing $p$.
+because $m^{p-v+c}\le m^{p-v/2}\le B^{2p-v}$. Combining terms proves the bound. Take $p>\max(1,1/\epsilon)$ and apply Markov and the first Borel–Cantelli lemma at each positive rational tolerance. Overlap between shells causes no problem. The same proof with a union bound works simultaneously for any polynomial number of predetermined grids by increasing $p$. In particular take all integers up to $B^{2-\epsilon}$ with $p>3\max(1,1/\epsilon)$. The conclusion holds even for data-dependent grid sizes within the stated range growing almost surely to infinity. The proof uses the deterministic-grid expectations simultaneously, without conditioning on the realized selection.
 
 ## Where it stops
 
