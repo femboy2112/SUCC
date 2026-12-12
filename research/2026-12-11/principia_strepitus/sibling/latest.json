@@ -1,0 +1,44 @@
+{
+  "merge_bases": {
+    "888/893": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+    "888/894": "03794e2046758c1f80345df7743491fc922dff61",
+    "893/895": "f6cc4a2ed7eede857131338a15d3e6c5e1655678",
+    "894/895": "129234acb83f00ba3f25647b67b89bcedcc143a2"
+  },
+  "results": {
+    "893": {
+      "files": 3,
+      "head": "f6cc4a2ed7eede857131338a15d3e6c5e1655678",
+      "packet": "sortitionis",
+      "probe.py": {
+        "grouped_checks": 70656,
+        "in_validation_verbatim": true,
+        "sha256": "cd7d479eb3ce0f4a1a4036aecf613e52c255b734b67e8df0710f805554220afc"
+      }
+    },
+    "894": {
+      "files": 12,
+      "head": "30737706cdebd4b50ea9ce9b2074e6cd5e58ece2",
+      "independent.py": {
+        "matches_verbatim": true,
+        "sha256": "c16f757fa1ace73680053e505bff317abd1cbeb13b0308ce95e96bdf450c6b69"
+      },
+      "packet": "vacui_generationis",
+      "test_cucc_vacuum.py": {
+        "matches_validation_except_elapsed": true,
+        "normalized_sha256": "afe9bac34f3968f8105c111b61a72065d7ad18c92f4b324a4656abc44f1abfbd",
+        "tests": 8
+      }
+    },
+    "895": {
+      "files": 3,
+      "head": "dd56262346d875c7d8fe264d1d08c8163d6d3085",
+      "packet": "impulsus_vacui",
+      "probe.py": {
+        "grouped_checks": 3068,
+        "in_validation_verbatim": true,
+        "sha256": "a2f94b6bc360c86d1191faf1856c085c7791860b8291537f8abee3a0fd30ed25"
+      }
+    }
+  }
+}

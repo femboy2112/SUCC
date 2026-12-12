@@ -1,0 +1,66 @@
+{
+  "main": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+  "merge_bases": {
+    "887/888": "80c48200e527b3712a2237423114d060bee626a1",
+    "888/889": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+    "888/890": "a548169f7d7f0e63eb6a922feba18f73f3c60275",
+    "888/891": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+    "888/892": "03794e2046758c1f80345df7743491fc922dff61"
+  },
+  "results": {
+    "887": {
+      "files": 8,
+      "head": "80c48200e527b3712a2237423114d060bee626a1",
+      "test_cucc.py": 6
+    },
+    "888": {
+      "files": 38,
+      "head": "03794e2046758c1f80345df7743491fc922dff61",
+      "societatis": {
+        "checks": 77654,
+        "js_equal": true,
+        "second_output_sha256": "9d08b7837e05a0e806eb5b525b986941b198e3528e90d2951bd152186d9fc85d"
+      },
+      "speculi": {
+        "checks": 74373,
+        "js_equal": true,
+        "second_output_sha256": "d905322ba92b6a420704425a22316889b0bc27eb253536d5f6444d86ee65726f"
+      },
+      "tempestivitatis": {
+        "checks": 177733,
+        "js_equal": true,
+        "second_output_sha256": "2bff74dafdfdb2cd4f6dc8447fdb565f6ae17c6bbb6ef6b1d981636ff56dc78d"
+      }
+    },
+    "889": {
+      "files": 9,
+      "head": "6f23b7a849c7c05c8167bed4018bc7b25865b7d7",
+      "probe": {
+        "assertions": 667869,
+        "equal_excluding_python_and_seconds": true
+      },
+      "test_principia_anuli.py": 8
+    },
+    "890": {
+      "concurrent_probe.py": "{'rescue max-atom and primitive-power invariance': 45, 'rescue quotient isometries': 45, 'terminating deficient-word lifts': 789, 'threshold distance cuts': 2340}",
+      "files": 29,
+      "head": "83b0656bae5f7a9359c884f1961b6e3fc34cbd5d",
+      "independent.py": "{'BBP real-metric inverse instability': 40, 'CRT distance thresholds': 1701, 'actual BBP grid forward/reverse': 820, 'actual deficient-word trajectories': 789, 'opposite valuations': 111, 'survivor collision/primitive average': 45, 'ternary aperture fibers': 5655}",
+      "test_cucc_fellowship.py": 6
+    },
+    "891": {
+      "files": 7,
+      "head": "e2bc28725de5afa8749b340b4b29de060b24c04e",
+      "probe": {
+        "assertions": 38171,
+        "equal_excluding_python_and_seconds": true
+      },
+      "test_principia_portarum.py": 8
+    },
+    "892": {
+      "files": 46,
+      "head": "3df283b2d9ef12e1faed5d2c1b5c9eaf664c00a6",
+      "test_cucc_instruction.py": 6
+    }
+  }
+}

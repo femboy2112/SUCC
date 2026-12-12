@@ -1,0 +1,18 @@
+{
+  "squeeze": {
+    "assertion_counts": {
+      "A_ladder": 400,
+      "B_wallis": 7,
+      "C_squeeze": 125,
+      "D_float": 40
+    },
+    "head": "2c7f8354a4dc890f576d8d31e49c59f896ab3179",
+    "match_without_float_section": true,
+    "sha256": "42150c53df13801342f41bfd7da5307afd51341da470ed6a331f335f602e59a3",
+    "tests": "5"
+  },
+  "vg09": {
+    "head": "33a2c9f905919a1748bcc2bd245e52b8656ff821",
+    "matched": "{'finite variance extremum controls': 9324, 'literal merged/split boundary comparisons': 8256, 'whole-clock phase/variance comparisons': 128}"
+  }
+}
