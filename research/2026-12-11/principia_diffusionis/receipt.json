@@ -1,0 +1,389 @@
+{
+  "scope": "standalone V8; exact rational checks except keys ending numeric; two exact prefix enclosure algorithms, not independent investigators; no selected asymptotic proof",
+  "certified_hex_digits": 769,
+  "BBP_steps": 773,
+  "counts": {
+    "source_positive_split": 773,
+    "BBP_prefix_enclosure": 1,
+    "Machin_independent_prefix_enclosure": 1,
+    "prefix_known": 1,
+    "energy_range": 2216,
+    "rotation_cost_square_bound": 2216,
+    "rotation_TV_sandwich": 2216,
+    "rotation_energy_upper": 2216,
+    "maximal_matching_size": 108,
+    "cyclic_entropy_capacity_numeric": 60,
+    "conditional_entropy_continuity_numeric": 60,
+    "native_entropy_capacity_numeric": 60,
+    "entropy_collision_numeric": 60,
+    "signed_matching_Weyl_numeric": 360,
+    "monotone_refinement": 54,
+    "martingale_difference_exact": 47,
+    "finite_injectivity_observed": 6,
+    "partial_bijection_edges": 16800,
+    "debruijn_length": 6,
+    "debruijn_sharp_horizon": 36,
+    "debruijn_exact_rotation": 36,
+    "constant_lock_bright": 12,
+    "exhaustive_capacity_numeric": 2048,
+    "exhaustive_monotone": 1792,
+    "exhaustive_martingale_exact": 1792
+  },
+  "rows": [
+    {
+      "B": 8,
+      "first_observed_unique_depth": 2,
+      "levels": [
+        {
+          "L": 0,
+          "defect_fraction": 0.166666666666,
+          "rotation_unmatched": 1,
+          "distinct": 1,
+          "conditional_entropy_nats": 1.6674619334292946
+        },
+        {
+          "L": 1,
+          "defect_fraction": 0.733333333333,
+          "rotation_unmatched": 1,
+          "distinct": 6,
+          "conditional_entropy_nats": 0.34657359027997264
+        },
+        {
+          "L": 2,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 8,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 3,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 8,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 4,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 8,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 5,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 8,
+          "conditional_entropy_nats": 0
+        }
+      ]
+    },
+    {
+      "B": 16,
+      "first_observed_unique_depth": 2,
+      "levels": [
+        {
+          "L": 0,
+          "defect_fraction": 0.075,
+          "rotation_unmatched": 0.5,
+          "distinct": 1,
+          "conditional_entropy_nats": 2.166084939249829
+        },
+        {
+          "L": 1,
+          "defect_fraction": 0.666666666666,
+          "rotation_unmatched": 0.875,
+          "distinct": 10,
+          "conditional_entropy_nats": 0.4659199968352501
+        },
+        {
+          "L": 2,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 16,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 3,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 16,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 4,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 16,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 5,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 16,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 8,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 16,
+          "conditional_entropy_nats": 0
+        }
+      ]
+    },
+    {
+      "B": 32,
+      "first_observed_unique_depth": 3,
+      "levels": [
+        {
+          "L": 0,
+          "defect_fraction": 0.03125,
+          "rotation_unmatched": 0.4375,
+          "distinct": 1,
+          "conditional_entropy_nats": 2.4636040160518755
+        },
+        {
+          "L": 1,
+          "defect_fraction": 0.4,
+          "rotation_unmatched": 0.9375,
+          "distinct": 13,
+          "conditional_entropy_nats": 0.934003164578061
+        },
+        {
+          "L": 2,
+          "defect_fraction": 0.933333333333,
+          "rotation_unmatched": 1,
+          "distinct": 30,
+          "conditional_entropy_nats": 0.08664339756999316
+        },
+        {
+          "L": 3,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 32,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 4,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 32,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 5,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 32,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 16,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 32,
+          "conditional_entropy_nats": 0
+        }
+      ]
+    },
+    {
+      "B": 64,
+      "first_observed_unique_depth": 4,
+      "levels": [
+        {
+          "L": 0,
+          "defect_fraction": 0.008854166666,
+          "rotation_unmatched": 0.234375,
+          "distinct": 1,
+          "conditional_entropy_nats": 2.700898119133219
+        },
+        {
+          "L": 1,
+          "defect_fraction": 0.230079365079,
+          "rotation_unmatched": 0.859375,
+          "distinct": 16,
+          "conditional_entropy_nats": 1.3528268912562569
+        },
+        {
+          "L": 2,
+          "defect_fraction": 0.933333333333,
+          "rotation_unmatched": 1,
+          "distinct": 59,
+          "conditional_entropy_nats": 0.08664339756999316
+        },
+        {
+          "L": 3,
+          "defect_fraction": 0.983333333333,
+          "rotation_unmatched": 1,
+          "distinct": 63,
+          "conditional_entropy_nats": 0.02166084939249829
+        },
+        {
+          "L": 4,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 64,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 5,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 64,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 32,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 64,
+          "conditional_entropy_nats": 0
+        }
+      ]
+    },
+    {
+      "B": 128,
+      "first_observed_unique_depth": 4,
+      "levels": [
+        {
+          "L": 0,
+          "defect_fraction": 0.008984375,
+          "rotation_unmatched": 0.25,
+          "distinct": 1,
+          "conditional_entropy_nats": 2.7020465854017353
+        },
+        {
+          "L": 1,
+          "defect_fraction": 0.105073352573,
+          "rotation_unmatched": 0.6328125,
+          "distinct": 16,
+          "conditional_entropy_nats": 1.9406490911862866
+        },
+        {
+          "L": 2,
+          "defect_fraction": 0.863888888888,
+          "rotation_unmatched": 0.9921875,
+          "distinct": 111,
+          "conditional_entropy_nats": 0.1896382996326283
+        },
+        {
+          "L": 3,
+          "defect_fraction": 0.991666666666,
+          "rotation_unmatched": 1,
+          "distinct": 127,
+          "conditional_entropy_nats": 0.010830424696249145
+        },
+        {
+          "L": 4,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 128,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 5,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 128,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 64,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 128,
+          "conditional_entropy_nats": 0
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "first_observed_unique_depth": 5,
+      "levels": [
+        {
+          "L": 0,
+          "defect_fraction": 0.003971354166,
+          "rotation_unmatched": 0.1640625,
+          "distinct": 1,
+          "conditional_entropy_nats": 2.7441483665821025
+        },
+        {
+          "L": 1,
+          "defect_fraction": 0.060825220531,
+          "rotation_unmatched": 0.5234375,
+          "distinct": 16,
+          "conditional_entropy_nats": 2.242603338458446
+        },
+        {
+          "L": 2,
+          "defect_fraction": 0.647916666666,
+          "rotation_unmatched": 0.953125,
+          "distinct": 164,
+          "conditional_entropy_nats": 0.5048134814721836
+        },
+        {
+          "L": 3,
+          "defect_fraction": 0.9625,
+          "rotation_unmatched": 1,
+          "distinct": 246,
+          "conditional_entropy_nats": 0.048736911133121154
+        },
+        {
+          "L": 4,
+          "defect_fraction": 0.995833333333,
+          "rotation_unmatched": 1,
+          "distinct": 255,
+          "conditional_entropy_nats": 0.0054152123481245725
+        },
+        {
+          "L": 5,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 256,
+          "conditional_entropy_nats": 0
+        },
+        {
+          "L": 128,
+          "defect_fraction": 1,
+          "rotation_unmatched": 1,
+          "distinct": 256,
+          "conditional_entropy_nats": 0
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "b": 2,
+      "k": 3,
+      "B": 8
+    },
+    {
+      "b": 2,
+      "k": 8,
+      "B": 256
+    },
+    {
+      "b": 3,
+      "k": 4,
+      "B": 81
+    },
+    {
+      "b": 4,
+      "k": 4,
+      "B": 256
+    },
+    {
+      "b": 16,
+      "k": 2,
+      "B": 256
+    },
+    {
+      "b": 16,
+      "k": 3,
+      "B": 4096
+    }
+  ]
+}
