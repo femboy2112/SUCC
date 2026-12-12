@@ -10,6 +10,7 @@
 | packet probe | `python probe.py` | **343 055 exact assertions passed** (A 13 578, B 186 625, C 12 027, D 2 224, E 128 127, F 437, G 37), 13 s; receipt `receipts/receipt.json` |
 | packet tests | `python -W error -m unittest tests.test_oily_macaroni_collatz_moonshot` | 16 tests OK, 2.7 s (stdlib only) |
 | level certificates | `python inverse_tree_bigk.py K P Q` for (11, 21/25), (13, 43/50), (14, 87/100), (15, 22/25), (16, 71/80) | each `verified_exact_int64: true`; receipts with SHA-256 of the certificate vector; level 16: 43 046 721 classes, 561 s |
+| cross-check | numpy-proposed vectors at levels 11 and 13 re-verified by the stdlib routine `om_core.verify_tree_certificate` (separate index construction) | identical SHA-256 to the committed receipts, identical weights, minimum and slack |
 | exponent chain | `python inverse_tree_chain.py` | 16 nodes, levels 4–11, union (0, 0.84], every node re-verified by the stdlib exact routine; 86 s |
 | tightness probe | `python tightness_probe.py` | 229 survivors; OM-S3 holds on all (asserted) and is far from tight (OBSERVED verdict in SELECTED_ORBIT.md OM-S6) |
 | float diagnostic | `python spectral_bottom_observed.py` | OBSERVED finite-aperture bottoms; consistent with OM-T4 (always above the certified λ, below the ray bound in the limit); not a certificate |
