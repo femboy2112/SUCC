@@ -1,0 +1,45 @@
+# Main XXIX validation
+
+The [preflight receipts](preflight.tar.gz) preserve the local outputs, drivers and checksums available when the edition was assembled. SHA-256 is `0ae997931c1745174f6bf10d9ff5afeabe07e9a9f01819ced746b80c6bf2d7d0`. Extract into a new directory and run `sha256sum -c SHA256SUMS` there. All 159 entries passed a fresh extraction. Host paths in the original command logs are diagnostic. [PR #906](https://github.com/femboy2112/SUCC/pull/906) is the record for subsequent frozen-head runs, hosted checks, last ref comparison and actual closeout. This file does not predict those results.
+
+## Local observations
+
+| Gate | Observation and limit |
+|---|---|
+| Baseline | Full clone, clean Main XXVIII `129234acb83f00ba3f25647b67b89bcedcc143a2`. Linux x86-64, Python 3.12.16. Provenance, foundations and ordinal probes passed. Root suite reported 15,092 tests in 917.091 s, OK with two skips. Lean was initially absent. The checkout was installed editable to support subprocess imports |
+| Integration preflight | Same four gates passed. Root suite reported 15,162 tests in 913.947 s, OK without skips. The rehearsal checkout started at local `cbcadd10` with the catalogs under construction. Its research, package, tests, scripts and formal trees match [fe74bada](https://github.com/femboy2112/SUCC/commit/fe74badadf7ace49d2e0e0661b3ed9a908ec46b2). The documentation and registry continued to change. Use the frozen-head run for the decision |
+| Source checks | 72 provenance records, 17 archives byte-identical and 55 mechanical migrations. The [coverage replay](verify.py) verifies exact head, mode, object, ancestry, variant and protection constraints. All 390 files in the recovered Main XXVII receipt archive matched its own manifest |
+| Focused suites | 717 passing invocations including seven repeats under optimized Python. CUCC and fellowship, PRINCIPIA, Oily-Macaroni, reciprocal maps, math memory, round two, institute, ancestral and Observatoris. The [new controls](../../../tests/test_cucc_boundaries.py) also test malformed input and killed suffixes |
+| Workflow replay | All 52 additional command blocks in [ci.yml](../../../.github/workflows/ci.yml) passed locally on Python 3.12. Package installation and full discovery were handled separately. The hosted Python 3.10 and 3.13 jobs have separate evidence |
+| Formal | Lean 4.14.0, commit 410fab728470. Six scripts below passed. Source-faithful carry reported 22 declarations and five rejected mutations. The selected-phase checker additionally reported eight finite theorems, all three positive controls accepted and all three altered claims rejected. No analytic transfer is certified by this result |
+| Registry and status | 261 origins, 3,905 file appearances, 10,068 locators. All 8,157 prior locators survived. Duplicate origin and truncated hash were rejected. Same-name claims resolve by source. The discovery index retains 178 earlier warnings. Its 57-node, 66-edge relation graph checks syntax and references only |
+| Mathematical replays | Five fenced programs from the new frontier pages passed, including widths 1–7, 3,348 transport comparisons and 16,668 prefix tests. Both compiled FOCALIA outputs matched the stored CSV files byte for byte. [Geometry](../../GEOMETRY_FRONTIER.md#6-main-xxix-geometry-replay) records the additional manuscript replay and floating-point limitations |
+| Human edition | A fresh clone accepted the wiki bundle as a fast-forward. All 57 pages, 1,006 navigation links and 269 manuscript references passed the [wiki check](../../WIKI_PUBLICATION_MANIFEST.md). Remote publication remains pending |
+
+A first invocation of the selected-phase checker lacked the mandatory output directory. A cache attempt also lacked the pinned ProofWidgets release tag. Both failures precede the successful kernel run. The dependency pins and exit codes are in `selected-deps.txt`, `selected-status`, `selected-kernel.log` and `selected-phase/kernel-observation.json`. The initial failures remain in the receipt. Negative-control messages inside unit tests are expected. Read each final exit code.
+
+## Reproduce in a full checkout of this edition
+
+Use the project test extras and the pinned Lean toolchain. Run the block in a fresh shell. For the selected-phase check, set `DEPS` to the prepared Mathlib project matching the checked-in manifest. See the [Mathlib workflow](../../../.github/workflows/mathlib_bridge.yml). In the receipts, `drivers/focused` gives the exact discovery patterns and `drivers/ci.py` gives the workflow selection. The extracted `source-audit.py` uses Git and relative paths from the repository root.
+
+```sh
+set -eu
+export PYTHONPATH="$PWD" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python scripts/verify_provenance.py
+python scripts/observer_foundations_probe.py
+python scripts/ordinal_succ_report_probe.py
+python -m unittest discover -s tests -p 'test_*.py'
+python docs/integration/main_xxix/verify.py
+python docs/principia/registry.py --check
+python scripts/build_math_memory.py --check
+python scripts/verify_math_memory_graph.py
+python scripts/check_principia_lean.py
+python scripts/check_observatoris_lean.py
+python scripts/verify_institute_lean.py
+python scripts/verify_round2_operators_lean.py
+python scripts/round2/verify_causal_lean.py
+python scripts/check_source_faithful_carry_lean.py
+python scripts/check_selected_phase_lean.py --dependency-project "$DEPS" --output "$(mktemp -d)"
+```
+
+See the [claim audit](CLAIM_AUDIT.md) for the distinction between an exact replay, a local paper proof and an open asymptotic hypothesis.

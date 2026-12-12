@@ -1,36 +1,34 @@
 # Observational SUCC
 
-**Main XXVIII.** The base-16 normality of π remains **OPEN**. On the original zero-seeded BBP recurrence, it is equivalent to one signed count of distant pairs of rational states. Every sufficiently large integer shell must satisfy the bound at the same fixed width, one hexadecimal digit. The near-block estimate pays for nearby clocks. The new arithmetic estimates control ultra-close pairs and prove a sharp asymptotic deficit of at least $12-16\log 2$ from the maximum **unnormalized** far sum. The locked comparison seed attains this constant. After division by the square of the shell length, the saving tends to zero. The fixed-width cancellation needed for normality is **OPEN**. [Proof and exact inequality](docs/principia/PROOF_SPINE.md) · [Selected-pair estimate](docs/principia/SELECTED_PAIR_ESTIMATE.md) · [Canonical frontier](docs/PI_NORMALITY_FRONTIER.md) · [Human-readable wiki](https://github.com/femboy2112/SUCC/wiki) · [Concept crosswalk](docs/integration/main_xxviii/CONCEPT_CROSSWALK.md)
+**How can a finite observer tell what happened, what can be reconstructed and what remains unknown?** Start with one arithmetic event. Seven successors from zero and two groups of three with one left over describe the same integer. Erase the remainder and the second report fits 6, 7 and 8. The original calculation still exists. What the observer can certify has changed.
 
-| Find | Read |
+## Main XXIX · SUCC × FUCC ∼ CUCC
+
+**SUCC** records the realized history. **FUCC** constructs a declared reciprocal view, retaining the labels needed for reconstruction. **CUCC** checks which pairs and transitions actually occur together on the marked source. Both presentations can be compiled from complete marked data under [explicit hypotheses](docs/CUCC.md). A finite report can still be lossy. The **objective observer** is complete CUCC relative to the full declared family of lawful observations.
+
+The **fellowship** turns this into a protocol. Frodo executes a legal step. Sam keeps its reference, clock and journal. Sméagol proposes a reconstruction. A replay and an independently justified error budget decide whether to accept it. Gollum names the failure in which an aligned report hides that the original source has been lost.
+
+| Start with a question | Read |
 |---|---|
-| The books, their dependencies and the two Observatoris forges | [Principia library](docs/principia/README.md) · [Ingredients by use](docs/principia/INGREDIENTS.md) |
-| The selected source, clocks, theorem texts and exact probes | [Source passport](docs/principia/SOURCE_PASSPORT.md) · [Registry](docs/principia/REGISTRY.md) |
-| Branch coverage, preserved variants and validation status | [Main XXVIII integration audit and handoff](docs/integration/main_xxviii/README.md) · [PR dispositions](docs/integration/main_xxviii/PR_DISPOSITIONS.tsv) · [Concept crosswalk](docs/integration/main_xxviii/CONCEPT_CROSSWALK.md) · [Wiki publication manifest](docs/WIKI_PUBLICATION_MANIFEST.md) |
-| Earlier integration and the pre-synthesis entrypoints | [Main XXVI audit](docs/SUCC_MAIN_XXVI_INTEGRATION_AUDIT_2026-11-16.md) · [Constructive interference atlas](docs/MAIN_XXVI_CONSTRUCTIVE_INTERFERENCE_ATLAS.md) · [Archived Main XXVI README](docs/archive/main_xxvi/README.md) |
+| What is observable, and what could defeat the inference? | [Encyclopedia](docs/wiki/Home.md) · [Foundations](docs/FOUNDATIONS.md) · [Method](docs/METHOD.md) |
+| Which reciprocal maps, clocks, repairs and programs work? | [CUCC and the fellowship](docs/CUCC.md) · [Implementation and tests](docs/ARCHITECTURE.md) |
+| How do carrier geometry, uncertainty, curvature and transport fit together? | [Einstein–Hilbert–Heisenberg–Schrödinger program](docs/GEOMETRY_FRONTIER.md) |
+| Can every positive multiple of three be certified? | [Collatz coverage and two obstructions](docs/COLLATZ_FRONTIER.md) |
+| What would prove normality of π? | [Literal source](docs/principia/SOURCE_PASSPORT.md) · [Proof spine](docs/principia/PROOF_SPINE.md) · [Selected phase](docs/PI_NORMALITY_FRONTIER.md) |
+| Where are the proofs, counterexamples and receipts? | [PRINCIPIA library](docs/principia/README.md) · [Claim ledger](docs/CLAIM_LEDGER.md) · [Integration dossier](docs/integration/main_xxix/README.md) |
+| What should we test next? | [Roadmap](docs/ROADMAP.md) · [Research handoff](docs/integration/main_xxix/NEXT.md) · [Independent Weil program](docs/RH_HANDOFF.md) |
 
+The [bookset](docs/wiki/The-Complete-PRINCIPIA-Bookset.md) here tracks this edition. Check the [publication record](docs/WIKI_PUBLICATION_MANIFEST.md) before using the separately hosted [GitHub wiki](https://github.com/femboy2112/SUCC/wiki).
 
-**How does a finite observer turn causal contact into mathematical knowledge?**
+## What remains open
 
-Observational SUCC studies explicit sources, their evolving carriers, the information
-an observer can recover, and the certificates that justify a conclusion. Category
-theory organizes actual maps and their coherence; exact arithmetic and analysis
-test what survives those maps. Physical and semantic intuition motivates the theory.
-Its mathematical interpretations have separately stated hypotheses.
-
-The [Principia Observatoris synthesis](docs/principia_observatoris/SYNTHESIS.md) gives exact conditions for an observer to preserve actions, make predictions and act on time. Its [theorem register](research/2026-11-14/tenacious_d/UNIFIED_THEOREMS.md) links each result to proofs and countermodels.
-
-The arithmetic program begins with the observer construction.
-
-**source → exact carrier → zero-seed authentication → Dedekind/Yoneda identity
-→ computational observers → signed statistical proof obligations.**
-
-The machinery now identifies and computes the intended π source in several coherent
-ways. The source-selected cancellation needed for normality remains unproved.
+The shift from a pair of reports to a joint test has teeth. Even six weights with identical row and column totals can carry different correlations. In the [isolated six-cell gate](docs/CUCC.md#can-a-marginal-observer-recover-the-hidden-rectangle), one more ternary readout recovers them. For an arithmetic trajectory one must also prove that the required measurements are available on that trajectory.
 
 | Research target | Current status |
 |---|---|
-| Source identities, finite observers and categorical reconstruction | Scoped classical/paper proofs and exact finite certificates; proof authority is stated per result |
+| Typed converse, relative objective quotient, finite gate and repair laws | Definitions and local proofs under stated source, domain and sampling hypotheses |
+| Universal Collatz convergence | **OPEN**. Exact certificates for every positive multiple of three suffice. A finite-address emitter alone does not establish coverage |
+| Dynamical geometry and physical identification | Native operator results and specified models. General physical ER=EPR and quantum gravity remain **OPEN** |
 | TARGET PS, the fixed-width upper bound on the selected distant carry pairs | **OPEN**, equivalent to base-16 normality |
 | R1, a uniform saving in the absolute value of the unit shell harmonic | **OPEN**. A positive lower density of middle-half returns would suffice |
 | Weakest signed rung R0: binary digit changes of π have positive lower shell density (`limsup Re W_(B,1) < 1`) | **OPEN** |
@@ -38,22 +36,7 @@ ways. The source-selected cancellation needed for normality remains unproved.
 | π base-16 normality | **OPEN** |
 | Completed Weil positivity / Riemann hypothesis | **OPEN**, a separate prime–Archimedean program |
 
-For the earlier signed-rung program, see the [mathematical frontier](docs/PI_NORMALITY_FRONTIER.md) and the
-[Main XXV research handoff](docs/MAIN_XXV_HANDOFF.md) (which continues the
-[Main XXIV handoff](docs/MAIN_XXIV_HANDOFF.md)). Exact integration coverage,
-repairs and candidate validation receipts belong to the
-[Main XXV audit](docs/SUCC_MAIN_XXV_INTEGRATION_AUDIT_2026-11-12.md) and
-[manifest](docs/SUCC_MAIN_XXV_INTEGRATION_MANIFEST_2026-11-12.json); the
-[Main XXIV audit](docs/SUCC_MAIN_XXIV_INTEGRATION_AUDIT_2026-11-11.md) and
-[manifest](docs/SUCC_MAIN_XXIV_INTEGRATION_MANIFEST_2026-11-11.json) remain the record of the
-previous consolidation.
-
-Main XXV adds no estimate. It identifies the signed statements strictly between
-"irrational" and "normal" as a ladder (R0 ⟸ R1 ⟸ digit-change density ⟸ … ⟸ normality),
-gives each rung a threshold in the canonical Haar-defect units (`1/4`, `1/60`, …), proves
-that any fixed saving needs a base-16 Diophantine exponent strictly below 1 — which no
-irrationality measure of π can supply — and records where such an exponent is known
-(`log(16/15)`, by import) and why that mechanism does not reach π.
+The [selected-pair estimate](docs/principia/SELECTED_PAIR_ESTIMATE.md) pays a sharp deficit of at least $12-16\log 2$ in the unnormalized far sum. The saving vanishes after division by the square of the shell length. The [overlapping-shell obstruction](docs/PI_NORMALITY_FRONTIER.md) rules out one way of treating the complement as nearly stationary. The arithmetic correlations themselves remain unresolved.
 
 ## Source and exact carrier
 
@@ -170,7 +153,9 @@ python -m observational_succ demo
 python scripts/verify_provenance.py
 python scripts/observer_foundations_probe.py
 python scripts/ordinal_succ_report_probe.py
-python -m unittest discover -s tests -p 'test_zero_anchored*.py'
+python -m unittest discover -s tests -p 'test_cucc*.py'
+python docs/principia/registry.py --check
+python docs/integration/main_xxix/verify.py
 ```
 
 Full native validation is `python -m unittest discover -s tests -p 'test_*.py'`.

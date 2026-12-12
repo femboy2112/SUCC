@@ -1,0 +1,87 @@
+# VI · Collatz and the missing integer
+
+*Part 8 of 10 · ← [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md) · [Contents](The-Complete-PRINCIPIA-Bookset.md) · [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md) →*
+
+**The conjecture remains open.** The useful distinction in this volume is between finding a terminating number in every finite neighborhood of 3, say, and proving that 3 itself terminates. In this small case we can do both. See which argument actually reaches 3.
+
+## Three clocks
+
+| Convention | One tick | Trajectory starting at 3 |
+|---|---|---|
+| Ordinary | Odd goes to $`3x+1`$, even to $`x/2`$. | 3 → 10 → 5 → 16 → 8 → 4 → 2 → 1 |
+| Shortened $`T`$ | Include the first halving in the odd step. | 3 → 5 → 8 → 4 → 2 → 1 |
+| Odd accelerated $`C`$ | Remove all factors of two after each odd step. | 3 → 5 → 1 |
+
+In the last row record the number of halvings $`a=v_2(3x+1)`$. The journal for 3 begins 1, 4, then repeats 2 forever. The fixed point 1 has journal 2, 2, 2, … . This is the **trivial-cycle signature**.
+
+[CONVOLUTIONIS](https://github.com/femboy2112/SUCC/blob/c4c3efe097f2517ab7e2dd1dd51975fd1c7eedfe/research/2026-12-11/principia_convolutionis/README.md) keeps the binary word and the affine factors separately. For a shortened word of length $`m`$ containing $`s`$ odd steps,
+
+```math
+2^m T^m(x)=3^s x+P.
+```
+
+Start with $`P=0`$. Appending parity $`b`$ at step $`j`$, starting at zero, replaces $`P`$ by $`3^bP+b2^j`$. The first two bits of 3 are both odd. They give $`P=5`$, hence $`4T^2(3)=27+5=32`$. Dropping the threes gives a useful binary address but loses the realized affine value.
+
+## Can deviations from the trivial cycle pay themselves back?
+
+[NORMAE CYCLI](https://github.com/femboy2112/SUCC/blob/1b6b952fd6c87f6dfff017a1b574b5a2ca09ee80/research/2026-12-12/principia_normae_cycli/README.md) completes a finite accelerated journal with the fixed-point future. That can reconstruct the original seed with increasing **binary precision** even when it fails to reconstruct its ordinary size. [DEBITI · DE-01](https://github.com/femboy2112/SUCC/blob/9466d1aa70f846a7516a40ed924a78825615f122/research/2026-12-12/principia_debiti/README.md) gives an exact comparison for $`x_i=C^i(x)`$:
+
+```math
+D_m=2m-\sum_{i<m}a_i,\qquad
+\log_2(x_m/x)=D_m-\sum_{i<m}\log_2\frac{4x_i}{3x_i+1}.
+```
+
+Multiply the actual step ratios to verify the equality. At 3 we have $`D_1=1`$ and $`D_2=-1`$. For any odd $`x>1`$ that has never dropped below its start through step $`m`$, the increasing summand forces $`D_m\ge m\log_2(4x/(3x+1))`$. So one strict violation proves descent. **Open** for every starting odd integer. A calculation under random independent valuations never supplies that universal quantifier.
+
+## Why multiples of three suffice
+
+[COMPLETIONIS · CP-05](https://github.com/femboy2112/SUCC/blob/7ac424c52d7d6e0c9c725d64b48117efa6541f06/research/2026-12-12/principia_completionis/README.md) gives a short proof for the ordinary clock. For $`3\nmid n`$, the six residues of $`2^k`$ modulo 9, for $`1\le k\le6`$, are 2, 4, 8, 7, 5, 1. Choose $`k`$ with $`2^k n\equiv1\pmod9`$. Then
+
+```math
+m=(2^k n-1)/3
+```
+
+is a positive odd multiple of 3. Its ordinary odd step produces $`2^k n`$, followed by $`k`$ legal halvings to $`n`$. For $`n=5`$, use $`k=1`$ and recover $`m=3`$. Thus if every positive multiple of three terminates, so does every positive integer. The other implication is immediate. The construction goes **from** a multiple of three. Starting outside multiples of three and trying to enter one in forward time fails.
+
+[FOLIORUM](https://github.com/femboy2112/SUCC/blob/333559e827626c8d87b9fb0702b656fd4b4658d6/research/2026-12-12/principia_foliorum/README.md) gives a second route. On positive odd inputs $`G(x)=4x+1`$ satisfies $`3G(x)+1=4(3x+1)`$. Thus $`C(G(x))=C(x)`$. Exactly one of $`x,G(x),G^2(x)`$ is divisible by 3. The sibling map changes the seed, preserving the accelerated successor. [LEXICOGRAPHIAE](https://github.com/femboy2112/SUCC/blob/c9373234bcbed980f3d80acade034da0d74b614a/research/2026-12-12/principia_lexicographiae/README.md) decodes the extra pairs of halvings by stripping trailing base-four ones. For instance, 3 and 13 both go to 5, using one and three halvings respectively.
+
+### A smaller target and an induction that fails
+
+It even suffices to cover $`12j+3`$ for all $`j\ge0`$. For odd $`x`$, the first nine siblings $`G^r(x)`$, $`0\le r<9`$, visit all residues modulo 9. To see this, use $`G^3(x)\equiv x+3\pmod9`$ together with the three initial residues modulo 3. Select a sibling $`y\equiv5\pmod9`$. Because $`y`$ is odd, $`z=(2y-1)/3`$ belongs to the desired progression. It satisfies $`C(z)=y`$ and $`C^2(z)=C(x)`$.
+
+Why not always find a **smaller** member of that progression joining the very next output? The [relay proposal](https://github.com/femboy2112/SUCC/blob/62f8db8f6e34b450c79d7ed360342475f4ab01e7/research/2026-12-12/principia_diagonalis/WAVEFRONT_FELLOWSHIP.md) works on some families. But whenever a terminating seed sets a record for steps to 1 among smaller terminating members, a smaller member joining its next output in one or more steps would take at least as long to reach 1. That contradicts the record. The output itself is larger, since $`C(12j+3)=18j+5`$. The [record argument](../../docs/COLLATZ_FRONTIER.md) supplies infinitely many such obstructions. A longer forward prefix or a different ordering is needed.
+
+### The price of finding a smaller witness
+
+Take 1731. One odd return takes it to 2597. The smaller 1215 also reaches 2597, but takes seven odd returns. Is seven an accident? Count how many factors of three divide the original seed. Here there is one.
+
+The [join bound](../../docs/COLLATZ_FRONTIER.md) shows that if an odd multiple of three begins with $`r`$ consecutive single halvings after odd steps and has $`h`$ factors of three, any smaller positive odd seed reaching that same endpoint takes **at least** $`r+h+5`$ odd returns. For $`h\ge3`$ add one more. Thus 1215 pays the smallest possible cost. The restriction to single halvings matters. Outside that domain 15 reaches 5 in four odd returns, and 3 reaches 5 in one. A strategy with fixed search depths misses even some proven terminating seeds.
+
+## Start at zero, then test the address
+
+[ACTIVATIONIS FOLIORUM · AF-01–04](https://github.com/femboy2112/SUCC/blob/9fa969be2145c3eb1f7350403654d9f68ca9686e/research/2026-12-12/principia_activationis_foliorum/README.md) begins with $`V_0=0`$ and $`V_{t+1}=4V_t+1`$. The positive terms 1, 5, 21, 85, … satisfy $`3V_t+1=4^t`$. Each reaches 1. Zero is an arithmetic starting marker outside the positive cycle.
+
+Given a word as above and a ternary mark $`c\bmod 3^h`$, select a positive $`t`$ with
+
+```math
+2^m V_t\equiv P+3^s c\pmod{3^{s+h}},\qquad
+x'=\frac{2^m V_t-P}{3^s}.
+```
+
+The clock can be lifted one ternary digit at a time because $`V_{t+3^q}\equiv V_t+3^q\bmod 3^{q+1}`$. Reversing the word now yields a positive legal seed ending at $`V_t`$. Every finite mixed aperture admits such a certificate.
+
+**Try to fool it.** Request the one-bit odd word and residue zero modulo 3. Here $`m=s=P=h=1`$, $`c=0`$. Taking $`t=2`$ gives 3. Taking $`t=11`$ preserves the same observations but gives 932067. Both terminate by construction. Only the first certifies the requested address 3. For a general target $`n`$ the guarantee is $`x'\equiv n\bmod 2^m3^h`$. If both positive numbers are smaller than this modulus they coincide. Proving that kind of height control for every target would be decisive.
+
+## What could still survive?
+
+[SUPERSTITUM](https://github.com/femboy2112/SUCC/blob/9b0712340f6aef43639e9f87c795d8268d2c850c/research/2026-12-11/principia_superstitum/README.md) counts words that can evade a coefficient test. [RECIPROCA COLLATZ](https://github.com/femboy2112/SUCC/blob/9944b5bb396dfef93661979e68b57800a9ef9b15/research/2026-12-11/principia_reciproca_collatz/README.md) uses a different test. With weights $`n^{-a}`$ for $`a>1`$, the graph energy $`\sum_n n^{-a}|f(n)-f(Tn)|^2`$ vanishes exactly on functions constant on each weak component. Component indicators belong to this weighted space. A one-dimensional kernel would prove connectivity. Positivity alone does not give its dimension.
+
+The two Oily–Macaroni investigations must be read separately. [Selected integer](https://github.com/femboy2112/SUCC/blob/1f6c9f327553d59579becea9829306b622662e0a/research/2026-12-11/oily_macaroni_collatz/README.md) retains real height, binary prefix, ternary class and first-hit time. [Moonshot](https://github.com/femboy2112/SUCC/blob/fb75242d61acc23b854f8d8608e26af7c50325af/research/2026-12-11/oily_macaroni_collatz_moonshot/README.md) examines inverse-tree growth and how a spectral gap can lose sensitivity to the selected vertex. The [parity check](https://github.com/femboy2112/SUCC/blob/1f6c9f327553d59579becea9829306b622662e0a/research/2026-12-11/oily_macaroni_collatz/VALIDATION.md) caught a real error in a finite comparison. At a first pin of 2 the continued journal starts 0, 1. Appending 1, 0 changed 136 of 229 window counts. A large terminating set still leaves two possible kinds of exception, a nontrivial cycle and an orbit escaping every finite set.
+
+[DIAGONALIS](https://github.com/femboy2112/SUCC/blob/62f8db8f6e34b450c79d7ed360342475f4ab01e7/research/2026-12-12/principia_diagonalis/README.md) connects the programs by treating the binary digits of $`\pi/16`$ as a shortened parity journal. Compatible prefixes specify a unique **2-adic** seed. Four parity shifts move the completed real reading one hexadecimal place. No proof identifies this seed with a positive ordinary integer or makes its digit frequencies uniform.
+
+[Proof obligations and corrections](../../docs/COLLATZ_FRONTIER.md) · [How finite reachability works](Bookset-Vol-0-The-Ancestral-Root.md)
+
+---
+
+*Part 8 of 10 · ← [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md) · [Contents](The-Complete-PRINCIPIA-Bookset.md) · [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md) →*

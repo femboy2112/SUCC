@@ -1,5 +1,16 @@
 # Which result to use
 
+## Main XXIX choices
+
+| Desired conclusion | Input and admissible step | Counterexample or missing step |
+|---|---|---|
+| Construct a reciprocal instrument | [CP-01–04](../../research/2026-12-12/principia_completionis/README.md) on a marked effective presentation | Parity discards a bit. Do not infer utility without a target and budget |
+| Isolate a relational mode | [CNJ and DG](../CUCC.md) on the realized support, with both orientation and gate mark | Remove a marginal or change the scan |
+| Recover a joint correction | [Fellowship protocol](../CUCC.md#the-fellowship-as-a-typed-protocol) with a promised interval and fault bound | A common-mode alias can reproduce every check |
+| Propagate a supported state | [Moving isometry](../GEOMETRY_FRONTIER.md) with a calibrated generator and clock | Preserving the projector alone leaves the internal rotation free |
+| Certify a positive Collatz seed | [Mixed-radix decoder](../COLLATZ_FRONTIER.md) with an exact terminal lift | First-hit records defeat the one-port rule |
+| Detect a selected BBP mode | [Shared-frame experiment](../PI_NORMALITY_FRONTIER.md) retaining joint phases at genuine clocks | Independent refresh and split replicas can look white on a locked source |
+
 Each row names the object an argument must already possess, the step the dossier supports, and the experiment or countermodel that limits its next use. Use the origin number with the claim ID. The [packet register](PACKETS.md) links the original proof namespaces, protocols and receipts, including parallel formulations.
 
 ## Observers, arithmetic paths and analytic comparisons

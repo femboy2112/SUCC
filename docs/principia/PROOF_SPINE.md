@@ -1,5 +1,7 @@
 # The selected carry criterion for π in base 16
 
+**Main XXIX scope.** This is the π proof spine. [Observer compilation](../CUCC.md), [Collatz certificates](../COLLATZ_FRONTIER.md) and [moving-frame transport](../GEOMETRY_FRONTIER.md) have distinct proof obligations. The [joint digit experiment](../PI_NORMALITY_FRONTIER.md#what-cucc-must-measure) implements the primitive tent in step 3. The obstruction to the PE-07 variation premise eliminates one alternate estimate. It does not change the equivalence in step 6. The [earlier prescribed collision and trimmed entropy gates](../PI_FRONTIER_CONTRACT.md) have different scales and quantifiers.
+
 **OPEN.** On each integer shell, compute the distance between two rational states of the original zero-seeded BBP recurrence. Count close pairs with a triangular weight and subtract the uniform comparison. A one-sided upper bound on the distant pairs, at the single fixed width `1/16`, is necessary and sufficient for π to be base-16 normal. The proof of that equivalence and the arithmetic still owed are given below. [Source passport](SOURCE_PASSPORT.md) · [Canonical frontier](../PI_NORMALITY_FRONTIER.md) · [Proofs and probes by origin](REGISTRY.md)
 
 ## Dependencies and authority

@@ -1,5 +1,15 @@
 # Foundations: a finite, physical observer constructing mathematical knowledge
 
+## The observer relative to a source
+
+The governing question is which distinctions a finite experiment warrants. The common arithmetic carrier specifies legal states and edges. An observer chooses an instrument, acquires an event and retains a record. The record can identify a target even if it fails to identify the whole source. For a deterministic answer $Y$, this requires $Y$ to be constant on each attained record fiber. Two indistinguishable histories with different answers refute recoverability.
+
+The [Main XXIX contract](CUCC.md) realizes this as **SUCC × FUCC ∼ CUCC**. The tilde asks for a specified compatibility relation. The product supplies candidate pairs. Only pairs realized together pass. Keep the chronology of contacts, scope of the reciprocal instrument, unmeasured events, missing mass and transport of frames. A stored prediction is evidence that the prediction was made.
+
+**Objective completeness is relative.** For a declared lawful family $A$ on $R$, quotient by equality of every report in $A$. This gives the least informative common refinement through which all those reports factor. Compatible finite reports need not have a common realizing state. Transition legality and composition require separate checks. The [completion proof and counterexamples](../research/2026-12-12/principia_completionis/README.md) give these boundaries. The [fellowship](CUCC.md#the-fellowship-as-a-typed-protocol) applies them under finite information, error and time budgets.
+
+## Founding formulation
+
 **Additive foundational manuscript:** [Principia Observatoris](principia_observatoris/README.md)
 develops a typed interaction kernel, target/policy separation, exact linear
 prediction defects, finite discrimination and conditional quantum/classical

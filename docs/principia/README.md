@@ -1,6 +1,10 @@
-# The Principia library
+# The PRINCIPIA library
 
-The founding question is what a finite observer can learn about a source by acting on it. In the arithmetic application the source is a particular program with four rational taps and a zero initial register. Its lawful reports identify the program under several different hypotheses. **The signed distant-pair estimate on its actual execution remains open, as do R0, R1 and hexadecimal normality of π.** [Source passport](SOURCE_PASSPORT.md) · [π proof spine](PROOF_SPINE.md) · [Frontier](../PI_NORMALITY_FRONTIER.md)
+Start with the [encyclopedia bookset](../wiki/The-Complete-PRINCIPIA-Bookset.md) for intuition or the [packet directory](PACKETS.md) for proofs. **Main XXIX** indexes 261 origins, with 269 reading entries. The [source crosswalk](../wiki/Bookset-Origin-Crosswalk.md) includes both reconstructed and original packet names. A book can span several packets, and one PR can contain several books.
+
+- [CUCC and the fellowship](../CUCC.md) connects CONIUNCTIONIS, COMPLETIONIS and the computational books.
+- [Geometry](../GEOMETRY_FRONTIER.md) follows the static carrier through local frames, operator domains, transport and candidate actions.
+- [Collatz](../COLLATZ_FRONTIER.md) and [π normality](../PI_NORMALITY_FRONTIER.md) lead to the open arithmetic estimates. [RH](../RH_HANDOFF.md) retains separate evidence.
 
 | I need to… | Start here |
 |---|---|
@@ -8,9 +12,7 @@ The founding question is what a finite observer can learn about a source by acti
 | Translate a symbol, time index, cut, height or reference distribution | [Source passport and glossary](SOURCE_PASSPORT.md) |
 | Locate a named theorem, its source version, executable or validation record | [Registry](REGISTRY.md) · [Packet directory](PACKETS.md) |
 | Trace a historical or formal claim in the wider project | [Existing claim catalog](../math_memory/CLAIM_CATALOG.json) · [Canonical namespace registry](../CLAIM_NAMESPACE_REGISTRY.json) · [Original imports](../../provenance/IMPORT_MANIFEST.json) |
-| Read the whole lineage as a human-readable bookset | [PRINCIPIA bookset wiki](https://github.com/femboy2112/SUCC/wiki/The-Complete-PRINCIPIA-Bookset) · [origin crosswalk](https://github.com/femboy2112/SUCC/wiki/Bookset-Origin-Crosswalk) |
-
-_Main XXVIII (2026-12-10): the registry now holds 210 origins. The later works through the December Gamma-coupled sequence (Operatoris, Virtualis, Sufficientia, Quanta, Selector, the sibling-variant families, Coniunctionis→Luminis) are canonicalised as a human-readable bookset in the wiki — Volume III and the physics-metaphor supplement — with every origin placed through the [origin crosswalk](https://github.com/femboy2112/SUCC/wiki/Bookset-Origin-Crosswalk). The sections below remain the founding record._
+| Check publication history or an earlier wiki revision | [Wiki publication record](../WIKI_PUBLICATION_MANIFEST.md) · [Main XXVIII](../integration/main_xxviii/README.md) |
 
 ## The founding manuscript
 

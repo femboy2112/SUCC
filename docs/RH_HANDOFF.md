@@ -1,5 +1,9 @@
 # Exporting genuine ObsSUCC results to RH repositories
 
+## Main XXIX boundary
+
+Use [CUCC](CUCC.md) to compare two reports on the *same* genuine prime-power and Archimedean history. In particular, record conductor, phase, orientation, clock, tested domain and source versions before taking a kernel or discarding a mode. Prove equality of the resulting signed quadratic form with the completed Weil form on the required class, including every boundary term, and prove the needed sign there. Both the proposed identification from the observer geometry and the general positivity result remain **OPEN**. The positive norm of a projected state, an inverse Hamiltonian and a compatibility graph can all survive replacement of the prime alphabet by a counterfeit. Re-run the controls below before making a transfer.
+
 Observational SUCC is a **source of independent mathematics**, not a satellite repo whose purpose is to solve RH. This protocol preserves that independence while allowing mathematically useful discoveries to travel to [femboy2112/FuckingRH](https://github.com/femboy2112/FuckingRH) and any other RH research repositories.
 
 ## When an RH handoff is justified

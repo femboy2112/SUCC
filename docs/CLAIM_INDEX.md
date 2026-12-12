@@ -1,5 +1,15 @@
 # Claim Index
 
+## Current claims by object
+
+[Main XXIX ledger](CLAIM_LEDGER.md) governs the synthesis. [PRINCIPIA source lookup](principia/REGISTRY.md) retrieves original statements by origin and claim. Use [qualified names](CLAIM_NAMESPACE_REGISTRY.json) and [the crosswalk](integration/main_xxix/CONCEPT_CROSSWALK.md) before matching labels from different manuscripts.
+
+- [Reciprocity, objective completion and the fellowship](CUCC.md) includes source checks, repair assumptions and the six-cell experiment.
+- [Motion, curvature and uncertainty](GEOMETRY_FRONTIER.md) separates operator, model and physical claims.
+- [Collatz](COLLATZ_FRONTIER.md) and [π](PI_NORMALITY_FRONTIER.md) give the quantifiers, recent obstructions and the remaining proof obligations. [Weil positivity](RH_HANDOFF.md) has a separate source contract.
+
+## Historical integrations
+
 **2026-11-01 Operation Main XIX — angular / Laurent-clock frontier (research integration):**
 [architecture](../research/2026-11-01/main_xix/MAIN_XIX_ARCHITECTURE.md) ·
 [claim registry + countermodel ledger](../research/2026-11-01/main_xix/MAIN_XIX_CLAIM_REGISTRY.md) ·

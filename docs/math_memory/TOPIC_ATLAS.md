@@ -46,7 +46,7 @@ Matching Ω across these is a shared scalar, not an isomorphism of sources.
 - **Reduction** (`MM-T-030`, SGO-09/#293): π base-16 normal **IFF** `Ŝ_N(h)=Σe(hU_n)=o(N)` ∀h≠0; the carrier is normality-neutral. The gate is `MM-O-022`.
 - **Authentic source** (`MM-T-017`): four-pole `r(n)=A(n)/D(n)`, `U_n=16^{n−1}π−T_n`.
 - **Best proven moat** (`MM-T-031/032`): carry packing `K_N=O(N/log N)` and the absolute logarithmic loss `|S_N|≤N−(1/14)·(log-count)` — **N−O(log N), normalizes to 1, never o(N)**.
-- **CRT energy gate** (`MM-T-033`, `MM-O-022`): exact CRT Plancherel identity; decay of `E_{N,M}` along admissible `M=16^k3^L=o(N)` would close the gate — **unproved, strictly stronger than normality**.
+- **CRT energy gate** (`MM-T-033`, `MM-O-022`): exact CRT Plancherel identity; decay of `E_{N,M}` along admissible `M=16^k3^L=o(N)` would close the gate — **open**. A prescribed divergent schedule can require more than normality. See [E3–E6](../../research/2026-10-27/PI_CRT_ENERGY_REFINEMENT_OBSTRUCTION.md) for the existential distinction.
 - **Counterfeits/no-gos** (`MM-N-038/039/041`): per-band nonnormal counterfeit (SB-4); LTI delay no-go (echo); signed-pushforward obstruction map. These cap finite-resolution and linear-transport routes.
 
 ## p-adic clocks / adelic / rank / Furstenberg
@@ -66,7 +66,7 @@ Matching Ω across these is a shared scalar, not an isomorphism of sources.
 - **Formal authority**: Lean kernel receipts (pinned mathlib 4.14.0) back the *finite* algebraic cores only; `proof_authority.py` levels gate what counts; no Lean result claims normality or RH.
 - **RH / Weil** (`MM-O-023`): OPEN; positivity without original source + completed Γ/pole/Weil domains does not count.
 
-## Current frontier (smallest open obligation)
+## An alternative to [the current selected-pair criterion](../principia/PROOF_SPINE.md)
 
 Prove `E_{N,M_N}(h)→0` for **one** admissible `M_N=16^{k}3^{L}=o(N)` and every fixed h≠0 — equivalently (`MM-T-030`) the selected real Weyl `o(N)`. Everything above either reduces to this, bounds it from above at `N−O(log N)`, restates it as an equivalence, or refutes a shortcut past it.
 
