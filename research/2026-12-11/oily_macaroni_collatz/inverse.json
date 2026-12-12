@@ -1,0 +1,45 @@
+{
+  "edges": {
+    "accelerated_self_loops": 1,
+    "distinct_sources": 4091,
+    "shared_within_parent": 7596,
+    "unit_odd_parents_through": 500
+  },
+  "integer_coefficients": [
+    1401982,
+    786836,
+    441596,
+    247837,
+    139094,
+    78064,
+    43811,
+    24588,
+    13799,
+    7744,
+    4346,
+    2439,
+    1369,
+    768,
+    431,
+    242,
+    135,
+    76,
+    42,
+    24
+  ],
+  "max_e": 20,
+  "max_intermediate_upper_bound": 10661194638302527,
+  "recurrence_steps": 40,
+  "scale": 1000000,
+  "scope": "exact finite subeigenvector, delta=5/6",
+  "ternary_depth": 10,
+  "verification": {
+    "W_csv_sha256": "75135ad126cbd37269f9630f44ef31822488618012f7917519d38b10ecd586eb",
+    "constant_witness_failures_certified": 59049,
+    "least_lift_odd_representative": 236195,
+    "least_ratio": "1908612040946713/1897155873000000",
+    "max_W": 2565315603,
+    "min_W": 22320416,
+    "unit_lifts_checked": 118098
+  }
+}

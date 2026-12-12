@@ -158,6 +158,34 @@ for H, D, A in ((B.T*B, B.T, C.T), (B*B.T, B, C)):
         r = e-D*f[:, j]
         check("regulated upper", Q[j, j] <= 2*t*f[:, j].dot(f[:, j]) + 2*r.dot(r))
     check("regulated lower", all(Q[j, j]*(H[j, j]+t) >= t for j in range(C.rows)))
+# E5. Reverse-then-forward telescopes use disjoint columns, not rows.
+for i in range(6):
+    Ci = C**i
+    diag = Ci.T*Ci
+    check("fiber Gram", diag.is_diagonal())
+    for j in range(6):
+        actual = Ci.T*(C**j)
+        expected = (C.T**(i-j))*((C**j).T*C**j) if i >= j else diag*C**(j-i)
+        check("mixed transport", actual == expected)
+    if i:
+        f = sum((C**j for j in range(i)), sp.zeros(C.rows))
+        h = sum((C.T**j for j in range(2*i)), sp.zeros(C.rows))*f
+        check("two-port identity", B*B.T*h+B*(C.T**(2*i))*f+Ci == I)
+check("wrong orientation mutation", (C*C.T).is_diagonal() is False)
+# Test CRT separation for the actual residue functions of odd counts.
+for j in (1, 2, 4):
+    mass = [F(0)]*(3**j)
+    for word in product((0, 1), repeat=j):
+        period = 3**sum(word)
+        target = (poly(word)*pow(2**j, -1, period)) % period
+        for y in range(target, 3**j, period):
+            mass[y] += slope(word)**2
+    for d in (2, 5):
+        total = F(0)
+        for y in range(1, 3**j * 2**d + 1):
+            bits = tuple(n & 1 for n in path(y, d)[:-1])
+            total += mass[y % (3**j)]**2*slope(bits)
+        check("CRT averaging", total == 2**d*sum(value**2 for value in mass))
 report["finite_algebra"] = {"labels": [3, N], "regulator": "1/25"}
 
 # Symbolic geometry and work transfer. For a single pulse with constant

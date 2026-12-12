@@ -1,6 +1,6 @@
 # Two local low-energy laws for the infinite pinned operator
 
-**E1–E4 · DISCLOSED / PROVED LOCAL.** The vertex port of the reciprocal
+**E1–E5 · DISCLOSED / PROVED LOCAL.** The vertex port of the reciprocal
 carrier and its edge port have different low-energy weights when observed
 at ordinary integer labels. Their nonzero spectra agree by polar
 decomposition. Their coordinate averages need not agree. No termination
@@ -32,13 +32,13 @@ by label. Thus \(C f(x)=(Tx/x)^{a/2}f(Tx)\), omitting pin values,
  \begin{cases}
  \lambda^{2/a}&a>2,\\
  \lambda\ell&a=2,\\
- \lambda&1<a<2 .
+ \lambda^{2/a}\ell^{1+6/a}&1<a<2 .
  \end{cases}
 \]
 
 Thus the logarithmic exponents (log of either bound on density divided by
 \(\log\lambda\), in the limit) are \(1/a\) for vertices and \(2/a\) for
-edges when \(a\ge2\). In particular at \(a=2\) they are \(1/2\) and \(1\).
+edges for every \(a>1\). In particular at \(a=2\) they are \(1/2\) and \(1\).
 Both averaged zero atoms vanish. This does **not** exclude individual atoms.
 Here we project the infinite operator first and then average coordinates.
 [Green G2](GREEN.md) instead cuts off the graph first, charging the exterior
@@ -133,7 +133,8 @@ cost \(M^{-2}\). As before the remaining terms cost at most
        +2\mathbb E_* A_k^{a-2}1_{A_k\le M}.
 \]
 E1 bounds the first term and kills the second as \(k\to\infty\).
-This gives all three edge upper bounds. By taking \(\lambda\) arbitrarily
+This gives the edge upper bounds for \(a\ge2\) and a preliminary
+\(O_a(\lambda)\) bound for \(1<a<2\), sharpened in E5. By taking \(\lambda\) arbitrarily
 small, both zero-atom densities are zero. Hence subtracting the zero
 atom leaves the same limsup and liminf at each fixed positive \(\lambda\).
 
@@ -257,15 +258,99 @@ Every retained \(y\le MR\) has \(x\le R\), giving lower density
 \(\gg M^{-1}/\sqrt{\log M}\) on the input side. This proves E4
 after averaging, removing the zero atom and changing variables.
 
-**Crucible and scope.** All depth choices may depend on the spectral
-scale. They stay fixed through the integer-density limit. Altering a
-single edge, for instance \(T(3)=3\), produces a disconnected component
-and a zero atom on that component, yet all fixed-depth density arguments
-survive. Indeed the changed finite paths meet a finite neighborhood at
-each fixed depth. This refutes atom exclusion by these averages.
-The proof does pay for a genuinely selected overlap on the indicated
-families. It supplies no effectiveness for a prescribed small label.
-The next probe is to sharpen the edge upper bound for \(1<a<2\) and
-to control the joint residence of the same label at decreasing spectral
-scales. Finite controls are in [action.py](action.py) and
+## E5 · Closing the smaller-exponent gap by using both ports
+
+For \(1<a<2\) one incidence estimate costs only \(O_a(\lambda)\).
+A second one gives the missing power. Below, \(\mathcal A_y\) denotes
+the ordinary label average in the limit \(R\to\infty\) at fixed
+finite depths, or its upper limit if necessary.
+
+Set \(m_j(y)=\|C^j e_y\|^2\), and let \(S_j(y)\ge1\) be the largest
+reverse slope for paths ending at \(y\) through depth \(j\), including
+the empty word. The pointwise counting argument of E4, with the actual
+cap \(S_j(y)\), gives
+\[
+ m_j(y)\ll_a(1+j)S_j(y)^a
+\]
+for all sufficiently large \(y\) at fixed \(j\). By E1 the upper tail
+of \(S_j\) costs at most \(u^{-2}\) at \(u\ge1\), and its largest possible
+value is \((3/2)^j\). Summing over dyadic ranges of \(S_j\) yields
+\[
+       \mathcal A_y m_j(y)^{2/a}\ll_a(1+j)^{1+2/a}.       \tag{2}
+\]
+At a fixed depth \(j\), \(m_j(y)\) equals a bounded function of
+\(y\bmod3^j\) up to \(o(1)\) as \(y\to\infty\). Indeed each word
+appears eventually on its output progression and contributes \(A^a+o(1)\).
+Thus (2) also holds, with the **same** limiting average, conditional
+on any fixed forward word of \(y\), by CRT. This order of limits matters.
+
+For \(i,j\ge0\) let \(h_{ij}(y)=(C^*)^i C^j e_y\). We claim
+\[
+    \mathcal A_y\|h_{ij}(y)\|^{2/a}
+              \ll_a(1+i+j)^{1+2/a}.                      \tag{3}
+\]
+If \(i\ge j\), then
+\(h_{ij}=m_j(y)(C^*)^{i-j}e_y\) since inverse fibers at equal depth
+are disjoint. Apply (2) and CRT. The remaining forward weight averages
+to \(\mathbb E_{\rm fair} A_{i-j}=1\).
+For \(i<j\) set \(d=j-i\). The same disjointness gives coordinates
+\((y/z)^{a/2}m_i(z)\) at \(z\) with \(T^d z=y\). By subadditivity of
+the power \(1/a\),
+\[
+ \|h_{ij}(y)\|^{2/a}
+       \le \sum_{T^d z=y}(y/z)m_i(z)^{2/a}.
+\]
+For a given word \(w\) from \(z\) to \(y\), \(z\) ranges up to
+\(R/A(w)-\beta_w\) in its prescribed class mod \(2^d\) when \(y\le R\).
+Its factor \(y/z\) tends to \(A(w)\), canceling the change in counting
+range. Thus this word's contribution to the upper average is at most
+\(2^{-d}\mathcal A_z m_i(z)^{2/a}\), again by CRT. Summation proves (3).
+
+To see the resulting gain let
+\[
+ f=f_{k,y},\qquad h=\sum_{i<2k}(C^*)^i f
+                    =\sum_{i<2k,\,j<k} h_{ij}(y).
+\]
+Two exact telescopes give
+\[
+         e_y=E h+B(C^*)^{2k} f+C^k e_y.
+\]
+Projection by \(Q=1_{[0,\lambda]}(E)\) bounds the three norms by
+\(\lambda\|h\|,\sqrt\lambda\|(C^*)^{2k} f\|,\|C^k e_y\|\).
+Since \(\|Q e_y\|\le1\), its square is bounded by three times the sum
+of their squares each capped at one. For the first term use
+\(\min(1,t^2)\le t^{2/a}\). The triangle inequality to power
+\(2/a>1\), with at most \(2k^2\) summands, and (3) bound its average by
+\[
+              O_a\!\left(\lambda^{2/a} k^{1+6/a}\right).
+\]
+For the second term use the smaller power \(1/a<1\).
+For each \(j<k\) the formula for \(h_{2k,j}\) and CRT give
+\[
+ \mathcal A_y \|h_{2k,j}(y)\|^{1/a}
+  \le (\mathcal A_y m_j(y)^{2/a})^{1/2}
+                      \mathbb E_{\rm fair} A_{2k-j}^{1/2}
+  \ll_a (1+k)^{1/2+1/a}\rho^k.
+\]
+Thus the second capped square averages
+\(O_a(\lambda^{1/(2a)} k^{3/2+1/a}\rho^k)\).
+For the third use \(\mathcal A_y m_k(y)=r_a^k\) directly from E1 and
+the reverse word count. Take \(k=\lceil C_a\ell\rceil\) with \(C_a\)
+large enough that both exponential remainders are \(O_a(\lambda^{2/a})\).
+This proves the strengthened upper bound.
+
+**Crucible and scope.** The separate \(O(\lambda)\) estimate lost a power
+for \(1<a<2\) by ignoring the second port. The repair uses fixed-depth
+CRT independence and the change of counting range in (3), not a claim
+that the graph carries an invariant uniform probability. All depth
+choices may depend on the spectral scale. They stay fixed through the
+integer-density limit. Altering a single edge, for instance \(T(3)=3\),
+produces a disconnected component and a zero atom on that component,
+yet all fixed-depth density arguments survive. Indeed the changed finite
+paths meet a finite neighborhood at each fixed depth. This refutes atom
+exclusion by these averages. The proof does pay for a genuinely selected
+overlap on the indicated families. It supplies no effectiveness for a
+prescribed small label. The next probe is to sharpen the slowly varying
+factors and control the joint residence of the same label at decreasing
+spectral scales. Finite controls are in [action.py](action.py) and
 [action.json](action.json). No precedence claim is made.
