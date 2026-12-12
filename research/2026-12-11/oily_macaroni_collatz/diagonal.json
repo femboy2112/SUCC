@@ -1,0 +1,109 @@
+{
+  "checks": {
+    "asymptotic_lift_error": 567,
+    "coherent_norm": 9,
+    "depth_cutoff_misses": 4,
+    "depth_no_duplicates": 864,
+    "empty_odd_inverse": 4,
+    "finite_error": 9,
+    "first_hit_tail": 4,
+    "inverse_column_solution": 9,
+    "inverse_slope": 3527,
+    "lap_slope": 9,
+    "literal_prefix": 567,
+    "loop_amplification": 1,
+    "moment_lifts": 6,
+    "mutant_ray": 244,
+    "negative_cycle": 1,
+    "nonvanishing_mutant": 4,
+    "partial_sum": 531,
+    "pin_control": 1,
+    "positive_inverse": 3527,
+    "rail_terminal": 567,
+    "residual_bounds": 531,
+    "reverse_BFS": 864,
+    "simple_head_lower": 9,
+    "source_congruence": 567,
+    "source_large": 9,
+    "sparsity_base": 3,
+    "target_above_floor": 9,
+    "terminal_class": 576,
+    "unique_clock_digit": 2819,
+    "wrong_offset_rejected": 558
+  },
+  "scope": "finite a=2 arithmetic and exact addresses only",
+  "targets": [
+    {
+      "digits_each": 3,
+      "error_bound": "1/500000000",
+      "length": 77,
+      "rail_index": "180734009471153353484",
+      "seed": 1,
+      "target": "52/7"
+    },
+    {
+      "digits_each": 3,
+      "error_bound": "1/500000000",
+      "length": 61,
+      "rail_index": "2571079552842973",
+      "seed": 1,
+      "target": "10"
+    },
+    {
+      "digits_each": 3,
+      "error_bound": "1/500000000",
+      "length": 69,
+      "rail_index": "668172745607764196",
+      "seed": 1,
+      "target": "1000"
+    },
+    {
+      "digits_each": 16,
+      "error_bound": "1/500000000",
+      "length": 77,
+      "rail_index": "283280253808060130502775616",
+      "seed": 1,
+      "target": "52/7"
+    },
+    {
+      "digits_each": 16,
+      "error_bound": "1/500000000",
+      "length": 64,
+      "rail_index": "138967181171789657952730",
+      "seed": 1,
+      "target": "10"
+    },
+    {
+      "digits_each": 16,
+      "error_bound": "1/500000000",
+      "length": 88,
+      "rail_index": "555839599497581896870267500155",
+      "seed": 1,
+      "target": "1000"
+    },
+    {
+      "digits_each": 37,
+      "error_bound": "1/500000000",
+      "length": 77,
+      "rail_index": "2348685587687370962571338122881085580",
+      "seed": 1,
+      "target": "52/7"
+    },
+    {
+      "digits_each": 37,
+      "error_bound": "1/500000000",
+      "length": 86,
+      "rail_index": "2432339345786940723605780201951522874041",
+      "seed": 1,
+      "target": "10"
+    },
+    {
+      "digits_each": 37,
+      "error_bound": "1/500000000",
+      "length": 100,
+      "rail_index": "11764698998882872420402190739026372949035959",
+      "seed": 1,
+      "target": "1000"
+    }
+  ]
+}
