@@ -26,4 +26,4 @@ for m in range(1,9):
             if (1<<K)>3**j: break
         else: count+=1
     assert Fraction(count, Q//2)==z1[m]
-print(json.dumps({'depth':M,'method':'Fraction fluctuation recurrence; separate odd-residue replay at m=1..8','counts':{str(m):str(z0[m]) for m in [21,32,60,64,128]},'haar':{str(m):str(z1[m]) for m in [8,16,32,64,128]},'assertions_passed':11},indent=2))
+print(json.dumps({'depth':M,'method':'Fraction fluctuation recurrence; separate odd-residue replay at m=1..8','counts':{str(m):str(z0[m]) for m in [21,32,60,64,128]},'haar':{str(m):str(z1[m]) for m in [8,16,32,64,128]},'assertions_passed':10},indent=2))
