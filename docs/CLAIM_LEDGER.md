@@ -1,5 +1,26 @@
 # Research claim ledger
 
+## Principia Focalia research draft, 2026-12-11
+
+[Scoped ledger and dependencies](../research/2026-12-11/principia_focalia/README.md).
+**PROVED LOCAL** in the stated models. A fixed bias forces many separate primitive bands.
+A clocked plane wave can continue even with a locked orbit. Avoiding a focal zero
+for the specified Jacobi map at some fixed gain is equivalent to bounded sparse
+scores and sufficient for normality. The conjecture that the raw shift mean
+bounds the selected score on every shell is **REFUTED** at [B = 1024](../research/2026-12-11/principia_focalia/BOUNDS.md).
+The [winding criterion](../research/2026-12-11/principia_focalia/WINDING.md)
+and [weighted crossings](../research/2026-12-11/principia_focalia/TAILS.md)
+give exact equivalences in different prescribed apparatus models.
+[Two-block arithmetic](../research/2026-12-11/principia_focalia/SELECTION.md)
+sharpens the uniform first-moment error and [one-way phase recovery](../research/2026-12-11/principia_focalia/RECIPROCAL.md)
+gives optimal message dimensions under specified access.
+[The signed census](../research/2026-12-11/principia_focalia/CENSUS.md)
+is **CERTIFIED FINITE** through clock 2,097,151 on the stated shells.
+The all-shell estimate at the authenticated zero, TARGET PS, normality of π,
+autonomous source dynamics, physical ER=EPR and quantum gravity remain **OPEN**.
+[Validation](../research/2026-12-11/principia_focalia/VALIDATION.md).
+No prior status changes.
+
 ## Main XXVIII integration, 2026-12-10
 
 The [Principia Magna integration](integration/main_xxviii/README.md) adds the open
@@ -1374,3 +1395,20 @@ and held-out predictor failures. The selected current-block cancellation
 estimate, pi normality and physical field identification remain OPEN / not
 claimed. See the packet's validation record for completed gates and CI scope;
 no imported archive or earlier theorem status is rewritten.
+
+## Principia Disintegrationis — causal rails and authenticated information (2026-12-09)
+
+The [research packet](../research/2026-12-09/principia_disintegrationis/README.md)
+and [scoped ledger](../research/2026-12-09/principia_disintegrationis/CLAIMS.md)
+connect #820's genuine prime charts, #821's full-carrier observation repair,
+and #822's actual bounded-current decoder. A new paid asymptotic chart theorem
+shows that authentic output records reveal little about either rail separately
+while forcing nearly maximal conditional joint dependence. Exact derivations
+also give a reversible digit-history register, the Green-power identity
+`1/6 = unresolved + resolved-between-records + mean-energy`, a protected signed
+diagonal under balanced rail channels, and unique transported spectral births.
+Exact carry/information identities and separately implemented finite probes
+retain source, sign, offset, lock and sample-budget controls. Selected
+chronological cancellation and pi normality remain OPEN; observer refinement
+does not change an existing sample's mean energy. Validation and source scope
+are recorded in the packet; no imported archive or earlier status is rewritten.

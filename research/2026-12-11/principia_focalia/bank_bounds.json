@@ -1,0 +1,96 @@
+{
+  "frequency_bound_exclusive": 3758096384,
+  "max_clock": 32767,
+  "results": [
+    {
+      "B": 16,
+      "lock": "15/8",
+      "lower_nano": 75994837,
+      "modes": 8,
+      "raw_shift_mean": "15/128",
+      "upper_nano": 75994926
+    },
+    {
+      "B": 32,
+      "lock": "31/16",
+      "lower_nano": 51732996,
+      "modes": 10,
+      "raw_shift_mean": "31/512",
+      "upper_nano": 51733088
+    },
+    {
+      "B": 64,
+      "lock": "63/8",
+      "lower_nano": 91424596,
+      "modes": 48,
+      "raw_shift_mean": "63/512",
+      "upper_nano": 91424967
+    },
+    {
+      "B": 128,
+      "lock": "127/16",
+      "lower_nano": 44708118,
+      "modes": 56,
+      "raw_shift_mean": "127/2048",
+      "upper_nano": 44708492
+    },
+    {
+      "B": 256,
+      "lock": "3315/128",
+      "lower_nano": 100350493,
+      "modes": 208,
+      "raw_shift_mean": "3315/32768",
+      "upper_nano": 100351712
+    },
+    {
+      "B": 512,
+      "lock": "6643/256",
+      "lower_nano": 42829542,
+      "modes": 234,
+      "raw_shift_mean": "6643/131072",
+      "upper_nano": 42830763
+    },
+    {
+      "B": 1024,
+      "lock": "5115/64",
+      "lower_nano": 78575681,
+      "modes": 800,
+      "raw_shift_mean": "5115/65536",
+      "upper_nano": 78579440
+    },
+    {
+      "B": 2048,
+      "lock": "10235/128",
+      "lower_nano": 36436487,
+      "modes": 880,
+      "raw_shift_mean": "10235/262144",
+      "upper_nano": 36440248
+    },
+    {
+      "B": 4096,
+      "lock": "495495/2048",
+      "lower_nano": 58997935,
+      "modes": 2904,
+      "raw_shift_mean": "495495/8388608",
+      "upper_nano": 59009315
+    },
+    {
+      "B": 8192,
+      "lock": "991111/4096",
+      "lower_nano": 27647543,
+      "modes": 3146,
+      "raw_shift_mean": "991111/33554432",
+      "upper_nano": 27658924
+    },
+    {
+      "B": 16384,
+      "lock": "1490853/2048",
+      "lower_nano": 44265876,
+      "modes": 10192,
+      "raw_shift_mean": "1490853/33554432",
+      "upper_nano": 44300114
+    }
+  ],
+  "scale": 1000000000,
+  "scope": "both literal raw and cofactor IR-1 scores, finite shells only"
+}

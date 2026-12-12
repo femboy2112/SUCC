@@ -1,0 +1,17 @@
+# PRINCIPIA DYADIS — SUCC/FUCC causal frame and the phase-bearing talisman
+
+Research date 2026-12-11. Additive on Main XXVIII 129234acb83f00ba3f25647b67b89bcedcc143a2. Pinned read-only siblings [GEMINORUM #868](https://github.com/femboy2112/SUCC/tree/1609ae455baeb9e15fccdf4cd2310c3ba5b98ed7/research/2026-12-11/principia_geminorum), [ANGUSTIAE #861 chiral pair](https://github.com/femboy2112/SUCC/blob/b6d24f2132c00d36fae1a41d6ee0c2802ca215f0/research/2026-12-11/principia_angustiae/CHIRAL_PAIR.md), [CURVARUM #867](https://github.com/femboy2112/SUCC/tree/91b4253ac8354fe1fde6961aabb2cc59c22fbd94/research/2026-12-11/principia_curvarum), [FULMINIS #860](https://github.com/femboy2112/SUCC/tree/6c458c5d436d23f8e8d791c9792625cdf0e05cf1/research/2026-12-11/principia_fulminis), [PRAEPARATIONIS #866](https://github.com/femboy2112/SUCC/tree/955314cf37ca0778954d87ea6435b0ddb6eb8986/research/2026-12-11/principia_praeparationis). Main [proof spine](../../../docs/principia/PROOF_SPINE.md). No sibling merged.
+
+Author's proposal: the talisman should internally be a FUCC observer; the two coupled directions of the causal sheet are SUCC and FUCC, like two Einstein nulls. Steelman: independent generators on the space of affine arithmetic laws, rather than the one-dimensional address; normalized null dyad and positive target-space orthogonality are different structures; an arithmetic frame can supply a phase connection; two characteristic directions can interact in one covariant positive-energy action. Neither reality nor arithmetic alone forces a unique Lorentzian metric or physical dimension.
+
+| ID | Scoped result | Authority |
+|---|---|---|
+| DY-01 | Exact affine transformation sheet, noncommuting arithmetic frame, unique declared normalized null metric, flatness | PROVED LOCAL; classical affine-group ingredients |
+| DY-02 | Invariant phase connection and explicit arithmetic braid and literal BBP shortcut holonomies; two-mode chiral phase representation | PROVED LOCAL with chosen connection/calibration |
+| DY-03 | Positive target-space action and locally existing reacting double-null Einstein-wave-map solution; phase current forced at mixed characteristic intersection | PROVED LOCAL |
+| DY-04 | No everywhere-horizontal rank-two sheet for nonzero connection curvature; quantitative mixed-phase stress lower bound; base-only strict alignment obstruction | PROVED LOCAL |
+| DY-05 | Affine half-density unitary and chiral compatibility; finite/bounded exact unitary realization obstruction; pure-gauge connection cannot generate new reaction | PROVED LOCAL |
+| DY-06 | Finite exact and characteristic numerical replay, independent symbolic checks | OBSERVED |
+| DY-07 | Actual solenoid/Γ/BBP source intertwiner, physical localization and cofinal clock, joint 15/17 access, quantum stress, selected cancellation | OPEN |
+
+Read FRAME.md, INTERACTION.md, FRONTIER.md, VALIDATION.md. Distinguish the flat Lorentzian metric on the arithmetic law group, positive Riemannian target metric, and physical spacetime metric varied in the action. The fields are classical, including the phase-bearing representation of a selected chiral code. No actual gravitationally quantized system, full Γ mirror gate, physical wormhole or pi normality proved. No canonical/core/historical changes.

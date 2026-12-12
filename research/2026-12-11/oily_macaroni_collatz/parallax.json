@@ -1,0 +1,31 @@
+{
+  "case_digest": "205875a43da5789e378c67dee12f1c11e70a050d3a2fd63192b46a647deecb03",
+  "counts": {
+    "covers": 45914,
+    "mergers": 502,
+    "nondegenerate_tuples_enumerated": 45662,
+    "nonmergers": 16648,
+    "sign_mutations_killed": 43497,
+    "slope_mutations_killed": 27419,
+    "steps": 91388,
+    "unequal_weight_intervals": 70227
+  },
+  "holdout_p_L_disagreements": [
+    [
+      23,
+      83,
+      41
+    ],
+    [
+      57,
+      257,
+      118
+    ],
+    [
+      133,
+      502,
+      242
+    ]
+  ],
+  "scope": "finite arithmetic only, no asymptotic certification"
+}

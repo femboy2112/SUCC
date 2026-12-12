@@ -1,0 +1,156 @@
+{
+  "calibration": {
+    "ages": [
+      5,
+      6,
+      7
+    ],
+    "certified_misses": {
+      "literal": 0,
+      "literal_as_locked": 249,
+      "locked": 0,
+      "shift_second_endpoint": 252,
+      "wrong_sign": 243
+    },
+    "literal_word": {
+      "entropy_millibits_floor": 7945,
+      "frequencies_of_counts": [
+        [
+          1,
+          242
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "ordered_words_sha256": "d19e3b7fdab76ea6228960da6b89ff9103e6dd553115713f3d1e23aebaf2c8be"
+    },
+    "locked_word": {
+      "entropy_millibits_floor": 7992,
+      "frequencies_of_counts": [
+        [
+          1,
+          254
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "ordered_words_sha256": "7b1f8a0b7106b834b19ddeaf452d603ec36c80737909a9a8d6515c5f5a48ee5b"
+    },
+    "machin_scale_hex_places": 536,
+    "max_circle_error_upper_millionths": {
+      "bound": 37087,
+      "literal": 34319,
+      "locked": 35157
+    },
+    "shear_digits_q": 2,
+    "shell_B": 256,
+    "states_cross_checked": 263
+  },
+  "carry": [
+    {
+      "dimension": 2,
+      "u": 1,
+      "verified": 17
+    },
+    {
+      "dimension": 3,
+      "u": -2,
+      "verified": 273
+    },
+    {
+      "dimension": 4,
+      "u": 7,
+      "verified": 4369
+    },
+    {
+      "dimension": 5,
+      "u": -1,
+      "verified": 69905
+    }
+  ],
+  "holdout": {
+    "ages": [
+      6,
+      7,
+      8
+    ],
+    "certified_misses": {
+      "literal": 0,
+      "literal_as_locked": 531,
+      "locked": 0,
+      "shift_second_endpoint": 534,
+      "wrong_sign": 534
+    },
+    "literal_word": {
+      "entropy_millibits_floor": 8990,
+      "frequencies_of_counts": [
+        [
+          1,
+          486
+        ],
+        [
+          2,
+          34
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "ordered_words_sha256": "894140e224b5daecfa5bb995d47a6743f9141509f309e75d97c636e11b43ae22"
+    },
+    "locked_word": {
+      "entropy_millibits_floor": 9110,
+      "frequencies_of_counts": [
+        [
+          1,
+          551
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "ordered_words_sha256": "8e9f493f05999c3337108c427405a68a96cabf45d4c80afa6854c06767e20f16"
+    },
+    "machin_scale_hex_places": 1138,
+    "max_circle_error_upper_millionths": {
+      "bound": 54070,
+      "literal": 52416,
+      "locked": 50782
+    },
+    "shear_digits_q": 2,
+    "shell_B": 557,
+    "states_cross_checked": 565
+  },
+  "rotation": [
+    {
+      "each_mass": "1/4096",
+      "intervals": 4096,
+      "offset": "0",
+      "words": 4096
+    },
+    {
+      "each_mass": "1/4096",
+      "intervals": 4096,
+      "offset": "1/16",
+      "words": 4096
+    },
+    {
+      "each_mass": "1/4096",
+      "intervals": 4097,
+      "offset": "2/15",
+      "words": 4096
+    },
+    {
+      "each_mass": "1/4096",
+      "intervals": 4369,
+      "offset": "549/997",
+      "words": 4096
+    }
+  ]
+}

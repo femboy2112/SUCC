@@ -1,0 +1,52 @@
+{
+  "checks": {
+    "binary_budget": 193,
+    "budget_constants": 1,
+    "common_cost": 2082,
+    "common_divisibility": 2082,
+    "dependent_pair": 1,
+    "excluded_merger": 255,
+    "forced_old_divisor": 1,
+    "greedy_identity": 49,
+    "height_control": 1,
+    "holdout_nonmerger": 4,
+    "independent_pair": 50,
+    "integer_forms": 49,
+    "list_controls_forms": 967,
+    "merger_control": 1,
+    "minor_bounds": 193,
+    "nonvacuous": 1,
+    "omitted_zero_interval": 1355,
+    "prefix_intersection": 257,
+    "proper_subspace": 44,
+    "subspace_trials": 49,
+    "terminals": 3402,
+    "two_prefixes": 18316,
+    "unit_basis": 49,
+    "unit_coefficient_mutant_rejected": 986
+  },
+  "held_out_length_pieces_mismatches": [
+    [
+      71,
+      1,
+      0
+    ],
+    [
+      122,
+      98,
+      82
+    ],
+    [
+      213,
+      206,
+      204
+    ],
+    [
+      117,
+      0,
+      0
+    ]
+  ],
+  "list_count": 728,
+  "scope": "Finite arithmetic and subspace interfaces, no asymptotic test."
+}

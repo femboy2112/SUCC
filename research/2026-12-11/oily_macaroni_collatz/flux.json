@@ -1,0 +1,51 @@
+{
+  "arithmetic": "exact finite controls only",
+  "checks": {
+    "chronology": 340,
+    "dominance": 27,
+    "dropped_terminal_unit": 625,
+    "exact_parents": 2500,
+    "full_trajectory": 625,
+    "geometric_tail": 7,
+    "large_arithmetic": 1,
+    "last_command_loss": 54,
+    "lift_control": 1,
+    "min_transform": 27,
+    "nonunit_if_not_dropped": 1,
+    "prefix_fixed": 7500,
+    "preimage": 3060,
+    "pushdown": 7,
+    "quarter_powers": 1,
+    "shared_even": 3292,
+    "tenth_powers": 3,
+    "three_rows": 1089,
+    "total_decode": 340,
+    "uniform_kernel": 4,
+    "unit_only": 1,
+    "wrong_lift_rejected": 726
+  },
+  "kernel_rows": [
+    [
+      1,
+      "3/2",
+      "56/9"
+    ],
+    [
+      2,
+      "9/4",
+      "301/18"
+    ],
+    [
+      3,
+      "27/8",
+      "655/18"
+    ],
+    [
+      4,
+      "81/16",
+      "5161/72"
+    ]
+  ],
+  "large_vector": "rerun flux_level18.cpp separately",
+  "min_quarter_ratio": "101/100"
+}

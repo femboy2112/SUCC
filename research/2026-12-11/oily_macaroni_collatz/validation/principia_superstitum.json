@@ -1,0 +1,444 @@
+{
+  "exactAssertions": 4578,
+  "theta": 1.584962500721156,
+  "E": 1.5056438879463006,
+  "delta": 0.07931861277485552,
+  "deltaFraction": 0.05004447281166945,
+  "alpha3": 1.7369655941662063,
+  "delta3": 0.028843669800338034,
+  "rows": [
+    {
+      "m": 1,
+      "cap": 1,
+      "count": "1",
+      "scaledHaarCount": "1",
+      "denominatorPower": 1,
+      "logCountPerStep": 0,
+      "logSurvival": -1,
+      "scaledCount": 0.352172975696337,
+      "scaledDensity": 0.5282594635445055,
+      "meanSlack": 0.5849625007211561,
+      "momentExponent": 0.2,
+      "exponentialSlackMoment": 1.0844717711976986
+    },
+    {
+      "m": 2,
+      "cap": 3,
+      "count": "2",
+      "scaledHaarCount": "3",
+      "denominatorPower": 3,
+      "logCountPerStep": 0.5,
+      "logSurvival": -1.415037499278844,
+      "scaledCount": 0.7015959009907586,
+      "scaledDensity": 1.183943082921905,
+      "meanSlack": 0.8365916681089789,
+      "momentExponent": 0.2,
+      "exponentialSlackMoment": 1.1253314335296525
+    },
+    {
+      "m": 4,
+      "cap": 6,
+      "count": "7",
+      "scaledHaarCount": "13",
+      "denominatorPower": 6,
+      "logCountPerStep": 0.701838730514401,
+      "logSurvival": -2.299560281858908,
+      "scaledCount": 0.8614144145023102,
+      "scaledDensity": 2.0247084340869024,
+      "meanSlack": 1.4167730798077012,
+      "momentExponent": 0.2,
+      "exponentialSlackMoment": 1.2232341199388115
+    },
+    {
+      "m": 8,
+      "cap": 12,
+      "count": "173",
+      "scaledHaarCount": "367",
+      "denominatorPower": 12,
+      "logCountPerStep": 0.9293285284545906,
+      "logSurvival": -3.4803637471567868,
+      "scaledCount": 0.9262522994472241,
+      "scaledDensity": 3.1474536987432793,
+      "meanSlack": 2.1565392428264674,
+      "momentExponent": 0.2,
+      "exponentialSlackMoment": 1.3654128671521941
+    },
+    {
+      "m": 16,
+      "cap": 25,
+      "count": "312455",
+      "scaledHaarCount": "1037374",
+      "denominatorPower": 25,
+      "logCountPerStep": 1.1408305563228969,
+      "logSurvival": -5.015495314085399,
+      "scaledCount": 1.1196025625136634,
+      "scaledDensity": 4.768721369522897,
+      "meanSlack": 2.891404862248079,
+      "momentExponent": 0.2,
+      "exponentialSlackMoment": 1.5376366667196837
+    },
+    {
+      "m": 21,
+      "cap": 33,
+      "count": "39993895",
+      "scaledHaarCount": "151917636",
+      "denominatorPower": 33,
+      "logCountPerStep": 1.2025369740988505,
+      "logSurvival": -5.82128587999571,
+      "scaledCount": 1.167344952812692,
+      "scaledDensity": 5.399706988233856,
+      "meanSlack": 3.21352787126264,
+      "momentExponent": 0.2,
+      "exponentialSlackMoment": 1.6236685972406864
+    },
+    {
+      "m": 32,
+      "cap": 50,
+      "count": "1857112329035",
+      "scaledHaarCount": "6673600722152",
+      "denominatorPower": 50,
+      "logCountPerStep": 1.2736311943503154,
+      "logSurvival": -7.398397487897476,
+      "scaledCount": 1.0537946824974356,
+      "scaledDensity": 6.232444458278206,
+      "meanSlack": 3.8110573206639344,
+      "momentExponent": 0.2,
+      "exponentialSlackMoment": 1.7932901665972942
+    },
+    {
+      "m": 60,
+      "cap": 95,
+      "count": "4327322846731848749589802",
+      "scaledHaarCount": "24371952063544530046031106",
+      "denominatorPower": 95,
+      "logCountPerStep": 1.3639958172767672,
+      "logSurvival": -10.666575819938544,
+      "scaledCount": 1.2847179426272402,
+      "scaledDensity": 7.742915189514039,
+      "meanSlack": 4.421629397950012,
+      "momentExponent": 0.2,
+      "exponentialSlackMoment": 2.0290301734049754
+    },
+    {
+      "m": 64,
+      "cap": 101,
+      "count": "225858413465652228863388831",
+      "scaledHaarCount": "1136111575125541585929259675",
+      "denominatorPower": 101,
+      "logCountPerStep": 1.3678992050588992,
+      "logSurvival": -11.123836912198755,
+      "scaledCount": 1.1362972569114969,
+      "scaledDensity": 7.741184346446535,
+      "meanSlack": 4.568826723101344,
+      "momentExponent": 0.2,
+      "exponentialSlackMoment": 2.0751410391237193
+    },
+    {
+      "m": 128,
+      "cap": 202,
+      "count": "7381856449916452922400626553756546005645615022681673193",
+      "scaledHaarCount": "34180031678041601546101581496444551547542807308449649820",
+      "denominatorPower": 202,
+      "logCountPerStep": 1.4239695375518509,
+      "logSurvival": -17.52080104709114,
+      "scaledCount": 1.032171820859925,
+      "scaledDensity": 8.766381037587646,
+      "meanSlack": 5.285370969773024,
+      "momentExponent": 0.2,
+      "exponentialSlackMoment": 2.4023434282559473
+    },
+    {
+      "m": 256,
+      "cap": 405,
+      "count": "28143215222534407389110028178961351787803644246348751597378396581834789732682277000658020331345443871124534134168",
+      "scaledHaarCount": "148473913380037197528003136878864399730662270497799079738813949575890287714039208180174637459241717350922919538436",
+      "denominatorPower": 405,
+      "logCountPerStep": 1.459174741352017,
+      "logSurvival": -29.05191580355904,
+      "scaledCount": 1.0746735411812458,
+      "scaledDensity": 9.53775065428817,
+      "meanSlack": 5.735204480583439,
+      "momentExponent": 0.2,
+      "exponentialSlackMoment": 2.6890423342453267
+    }
+  ],
+  "residueChecks": [
+    {
+      "m": 1,
+      "Q": "4",
+      "deficient": "1",
+      "actualSurvivors": "1"
+    },
+    {
+      "m": 2,
+      "Q": "16",
+      "deficient": "3",
+      "actualSurvivors": "3"
+    },
+    {
+      "m": 3,
+      "Q": "32",
+      "deficient": "4",
+      "actualSurvivors": "4"
+    },
+    {
+      "m": 4,
+      "Q": "128",
+      "deficient": "13",
+      "actualSurvivors": "13"
+    },
+    {
+      "m": 5,
+      "Q": "256",
+      "deficient": "19",
+      "actualSurvivors": "19"
+    },
+    {
+      "m": 6,
+      "Q": "1024",
+      "deficient": "64",
+      "actualSurvivors": "64"
+    },
+    {
+      "m": 7,
+      "Q": "4096",
+      "deficient": "226",
+      "actualSurvivors": "226"
+    },
+    {
+      "m": 8,
+      "Q": "8192",
+      "deficient": "367",
+      "actualSurvivors": "367"
+    },
+    {
+      "m": 9,
+      "Q": "32768",
+      "deficient": "1295",
+      "actualSurvivors": "1295"
+    },
+    {
+      "m": 10,
+      "Q": "65536",
+      "deficient": "2114",
+      "actualSurvivors": "2114"
+    }
+  ],
+  "counts": [
+    {
+      "m": 1,
+      "X": "127",
+      "survivors": "32",
+      "deficient": "32",
+      "capped": "0",
+      "enumeratedWords": 1
+    },
+    {
+      "m": 1,
+      "X": "1023",
+      "survivors": "256",
+      "deficient": "256",
+      "capped": "0",
+      "enumeratedWords": 1
+    },
+    {
+      "m": 1,
+      "X": "8191",
+      "survivors": "2048",
+      "deficient": "2048",
+      "capped": "0",
+      "enumeratedWords": 1
+    },
+    {
+      "m": 2,
+      "X": "127",
+      "survivors": "24",
+      "deficient": "24",
+      "capped": "0",
+      "enumeratedWords": 2
+    },
+    {
+      "m": 2,
+      "X": "1023",
+      "survivors": "192",
+      "deficient": "192",
+      "capped": "0",
+      "enumeratedWords": 2
+    },
+    {
+      "m": 2,
+      "X": "8191",
+      "survivors": "1536",
+      "deficient": "1536",
+      "capped": "0",
+      "enumeratedWords": 2
+    },
+    {
+      "m": 3,
+      "X": "127",
+      "survivors": "16",
+      "deficient": "16",
+      "capped": "0",
+      "enumeratedWords": 5
+    },
+    {
+      "m": 3,
+      "X": "1023",
+      "survivors": "128",
+      "deficient": "128",
+      "capped": "0",
+      "enumeratedWords": 5
+    },
+    {
+      "m": 3,
+      "X": "8191",
+      "survivors": "1024",
+      "deficient": "1024",
+      "capped": "0",
+      "enumeratedWords": 5
+    },
+    {
+      "m": 4,
+      "X": "127",
+      "survivors": "13",
+      "deficient": "13",
+      "capped": "0",
+      "enumeratedWords": 9
+    },
+    {
+      "m": 4,
+      "X": "1023",
+      "survivors": "104",
+      "deficient": "104",
+      "capped": "0",
+      "enumeratedWords": 9
+    },
+    {
+      "m": 4,
+      "X": "8191",
+      "survivors": "832",
+      "deficient": "832",
+      "capped": "0",
+      "enumeratedWords": 9
+    },
+    {
+      "m": 5,
+      "X": "127",
+      "survivors": "9",
+      "deficient": "9",
+      "capped": "0",
+      "enumeratedWords": 23
+    },
+    {
+      "m": 5,
+      "X": "1023",
+      "survivors": "76",
+      "deficient": "76",
+      "capped": "0",
+      "enumeratedWords": 23
+    },
+    {
+      "m": 5,
+      "X": "8191",
+      "survivors": "608",
+      "deficient": "608",
+      "capped": "0",
+      "enumeratedWords": 23
+    },
+    {
+      "m": 6,
+      "X": "127",
+      "survivors": "9",
+      "deficient": "9",
+      "capped": "0",
+      "enumeratedWords": 59
+    },
+    {
+      "m": 6,
+      "X": "1023",
+      "survivors": "64",
+      "deficient": "64",
+      "capped": "0",
+      "enumeratedWords": 59
+    },
+    {
+      "m": 6,
+      "X": "8191",
+      "survivors": "512",
+      "deficient": "512",
+      "capped": "0",
+      "enumeratedWords": 59
+    },
+    {
+      "m": 7,
+      "X": "127",
+      "survivors": "9",
+      "deficient": "9",
+      "capped": "0",
+      "enumeratedWords": 129
+    },
+    {
+      "m": 7,
+      "X": "1023",
+      "survivors": "57",
+      "deficient": "57",
+      "capped": "0",
+      "enumeratedWords": 129
+    },
+    {
+      "m": 7,
+      "X": "8191",
+      "survivors": "452",
+      "deficient": "452",
+      "capped": "0",
+      "enumeratedWords": 129
+    },
+    {
+      "m": 8,
+      "X": "127",
+      "survivors": "9",
+      "deficient": "9",
+      "capped": "0",
+      "enumeratedWords": 363
+    },
+    {
+      "m": 8,
+      "X": "1023",
+      "survivors": "47",
+      "deficient": "47",
+      "capped": "0",
+      "enumeratedWords": 363
+    },
+    {
+      "m": 8,
+      "X": "8191",
+      "survivors": "367",
+      "deficient": "367",
+      "capped": "0",
+      "enumeratedWords": 363
+    }
+  ],
+  "shadow": [
+    {
+      "m": 1,
+      "seed": "3",
+      "terminal": "5"
+    },
+    {
+      "m": 4,
+      "seed": "31",
+      "terminal": "161"
+    },
+    {
+      "m": 16,
+      "seed": "131071",
+      "terminal": "86093441"
+    },
+    {
+      "m": 64,
+      "seed": "36893488147419103231",
+      "terminal": "6867367640585024969315698178561"
+    }
+  ],
+  "scope": "Exact BigInt finite checks; decimal constants, entropy moments and log-scaled values display/recon only; no asymptotic integer survivor bound."
+}

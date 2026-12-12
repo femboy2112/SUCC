@@ -1,0 +1,157 @@
+{
+  "checks": 464844,
+  "counts": {
+    "direct exact valuation and leading digit": 4076,
+    "dense residue nonzero": 151068,
+    "dense precision sufficient": 151068,
+    "dense valuation independently recovered": 151068,
+    "dense vs direct Fraction": 3612,
+    "complete-cycle exact product": 3924,
+    "reference TV bound": 10,
+    "exact Green upper": 10,
+    "copied parameter locks output": 4,
+    "global information preserved": 4
+  },
+  "rows": [
+    {
+      "B": 32,
+      "divisor": 4,
+      "j3": 1,
+      "j5": 1,
+      "product": 1,
+      "TV": [
+        0,
+        64
+      ],
+      "green_floor_1e12": 31796875000,
+      "complete": 32,
+      "blocks": 5
+    },
+    {
+      "B": 32,
+      "divisor": 5,
+      "j3": 1,
+      "j5": 1,
+      "product": 1,
+      "TV": [
+        0,
+        64
+      ],
+      "green_floor_1e12": 31796875000,
+      "complete": 32,
+      "blocks": 5
+    },
+    {
+      "B": 50,
+      "divisor": 4,
+      "j3": 1,
+      "j5": 1,
+      "product": 1,
+      "TV": [
+        0,
+        100
+      ],
+      "green_floor_1e12": 21136000000,
+      "complete": 50,
+      "blocks": 6
+    },
+    {
+      "B": 50,
+      "divisor": 5,
+      "j3": 1,
+      "j5": 1,
+      "product": 1,
+      "TV": [
+        0,
+        100
+      ],
+      "green_floor_1e12": 21136000000,
+      "complete": 50,
+      "blocks": 6
+    },
+    {
+      "B": 821,
+      "divisor": 4,
+      "j3": 2,
+      "j5": 2,
+      "product": 15,
+      "TV": [
+        412,
+        24630
+      ],
+      "green_floor_1e12": 325183449,
+      "complete": 780,
+      "blocks": 7
+    },
+    {
+      "B": 821,
+      "divisor": 5,
+      "j3": 2,
+      "j5": 1,
+      "product": 3,
+      "TV": [
+        8,
+        4926
+      ],
+      "green_floor_1e12": 7713587815,
+      "complete": 819,
+      "blocks": 3
+    },
+    {
+      "B": 4096,
+      "divisor": 4,
+      "j3": 2,
+      "j5": 2,
+      "product": 15,
+      "TV": [
+        442,
+        122880
+      ],
+      "green_floor_1e12": 163443296,
+      "complete": 4035,
+      "blocks": 13
+    },
+    {
+      "B": 4096,
+      "divisor": 5,
+      "j3": 2,
+      "j5": 2,
+      "product": 15,
+      "TV": [
+        442,
+        122880
+      ],
+      "green_floor_1e12": 163443296,
+      "complete": 4035,
+      "blocks": 13
+    },
+    {
+      "B": 32768,
+      "divisor": 4,
+      "j3": 3,
+      "j5": 2,
+      "product": 45,
+      "TV": [
+        6998,
+        2949120
+      ],
+      "green_floor_1e12": 7327330,
+      "complete": 32355,
+      "blocks": 27
+    },
+    {
+      "B": 32768,
+      "divisor": 5,
+      "j3": 2,
+      "j5": 2,
+      "product": 15,
+      "TV": [
+        616,
+        983040
+      ],
+      "green_floor_1e12": 108578400,
+      "complete": 32670,
+      "blocks": 13
+    }
+  ]
+}

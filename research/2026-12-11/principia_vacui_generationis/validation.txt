@@ -1,0 +1,20 @@
+test_centered_noise (test_cucc_vacuum.VacuumTests.test_centered_noise) ... ok
+test_coupling_energy (test_cucc_vacuum.VacuumTests.test_coupling_energy) ... ok
+test_interval_exchange (test_cucc_vacuum.VacuumTests.test_interval_exchange) ... ok
+test_invalid (test_cucc_vacuum.VacuumTests.test_invalid) ... ok
+test_literal_force_and_rails (test_cucc_vacuum.VacuumTests.test_literal_force_and_rails) ... ok
+test_log_window_noise (test_cucc_vacuum.VacuumTests.test_log_window_noise) ... ok
+test_prefix_cells (test_cucc_vacuum.VacuumTests.test_prefix_cells) ... ok
+test_zero_seed_mutant (test_cucc_vacuum.VacuumTests.test_zero_seed_mutant) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.588s
+
+OK
+window 8 7 max-old-variance 1.3773139806818864
+window 16 8 max-old-variance 2.9955741107460607
+window 32 9 max-old-variance 5.654740597764036
+window 64 10 max-old-variance 11.315135670338812
+window 128 11 max-old-variance 23.169870967174887
+window 256 12 max-old-variance 44.18080290515543
+window 512 13 max-old-variance 88.51119572544762

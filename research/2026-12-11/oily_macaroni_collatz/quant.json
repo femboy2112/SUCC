@@ -1,0 +1,58 @@
+{
+  "nonmerged_rows": 2464,
+  "excluded_merged_rows": 1536,
+  "signed_seed_range": [
+    -25,
+    99
+  ],
+  "lags": [
+    1,
+    8
+  ],
+  "windows": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "mersenne_holdout_lags": [
+    7,
+    39,
+    101
+  ],
+  "formal_joined": [
+    [
+      1,
+      19
+    ],
+    [
+      36,
+      38
+    ],
+    [
+      120,
+      121
+    ],
+    [
+      16200,
+      16201
+    ]
+  ],
+  "formal_cut": 16368,
+  "formal_mesh": [
+    0,
+    6,
+    258,
+    0,
+    256,
+    0
+  ],
+  "raw_deficit_control": "13/256",
+  "formal_determinant_v2": 3076,
+  "mutations": [
+    "changed sum rejected",
+    "repeated rows rejected",
+    "large height alone rejected"
+  ],
+  "scope": "Exact finite interfaces only. No large EF witness or infinite conclusion."
+}

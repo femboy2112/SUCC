@@ -1,0 +1,124 @@
+{
+  "exactAssertions": 187233,
+  "braidTriples": 48564,
+  "braidPairs": 2080,
+  "braidRows": [
+    {
+      "oddOrder": 3,
+      "indistinguishableCenters": 3,
+      "noninvolutivePairs": 0
+    },
+    {
+      "oddOrder": 5,
+      "indistinguishableCenters": 5,
+      "noninvolutivePairs": 0
+    },
+    {
+      "oddOrder": 7,
+      "indistinguishableCenters": 1,
+      "noninvolutivePairs": 42
+    },
+    {
+      "oddOrder": 9,
+      "indistinguishableCenters": 3,
+      "noninvolutivePairs": 54
+    },
+    {
+      "oddOrder": 15,
+      "indistinguishableCenters": 15,
+      "noninvolutivePairs": 0
+    },
+    {
+      "oddOrder": 17,
+      "indistinguishableCenters": 1,
+      "noninvolutivePairs": 272
+    },
+    {
+      "oddOrder": 21,
+      "indistinguishableCenters": 3,
+      "noninvolutivePairs": 378
+    },
+    {
+      "oddOrder": 31,
+      "indistinguishableCenters": 1,
+      "noninvolutivePairs": 930
+    }
+  ],
+  "integerBraidMatrix": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      16,
+      -15
+    ],
+    [
+      256,
+      -240,
+      -15
+    ]
+  ],
+  "coarseCircleImages": 16,
+  "fieldCases": 8715,
+  "fields": [
+    {
+      "fieldSize": 16,
+      "hiddenResolution": 16,
+      "polynomial": "0x13",
+      "fiber": 15,
+      "normOneSize": 1
+    },
+    {
+      "fieldSize": 256,
+      "hiddenResolution": 16,
+      "polynomial": "0x11b",
+      "fiber": 15,
+      "normOneSize": 17
+    },
+    {
+      "fieldSize": 4096,
+      "hiddenResolution": 16,
+      "polynomial": "0x1009",
+      "fiber": 15,
+      "normOneSize": 273
+    },
+    {
+      "fieldSize": 256,
+      "hiddenResolution": 256,
+      "polynomial": "0x11b",
+      "fiber": 255,
+      "normOneSize": 1
+    },
+    {
+      "fieldSize": 4096,
+      "hiddenResolution": 4096,
+      "polynomial": "0x1009",
+      "fiber": 4095,
+      "normOneSize": 1
+    }
+  ],
+  "periodicCases": 196,
+  "historyCases": 40080,
+  "sourceRows": [
+    {
+      "n": 1,
+      "conductorBits": 4
+    },
+    {
+      "n": 4,
+      "conductorBits": 27
+    },
+    {
+      "n": 16,
+      "conductorBits": 131
+    },
+    {
+      "n": 48,
+      "conductorBits": 406
+    }
+  ],
+  "notes": "All tests exact integer/bit-polynomial/BigInt arithmetic. Finite odd-order test groups are torsion subgroups/models, not finite continuous quotients of the connected solenoid. No physical braid, native readout, or normality estimate."
+}

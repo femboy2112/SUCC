@@ -1,0 +1,41 @@
+{
+  "checks": 289763,
+  "channelCases": 24,
+  "complianceCases": 164,
+  "shells": [
+    {
+      "B": 8,
+      "native": 0.126636192507,
+      "falseFriend": 0.922240740736
+    },
+    {
+      "B": 16,
+      "native": 0.08146580425,
+      "falseFriend": 0.92924074074
+    },
+    {
+      "B": 32,
+      "native": 0.025672638758,
+      "falseFriend": 0.933212962962
+    },
+    {
+      "B": 64,
+      "native": 0.009878431666,
+      "falseFriend": 0.935317129629
+    },
+    {
+      "B": 128,
+      "native": 0.008154884515,
+      "falseFriend": 0.936398726851
+    },
+    {
+      "B": 256,
+      "native": 0.004319741346,
+      "falseFriend": 0.936946903935
+    }
+  ],
+  "lock": 0.9375,
+  "grid": 0,
+  "maxRelativeOrAbsoluteFloatingResidual": 7.350975698067061e-15,
+  "notes": "Exact integer/rational checks except labeled floating Einstein/generator sanity checks. Decimal shell values truncated. No root suite or Lean run. Not an asymptotic estimate."
+}

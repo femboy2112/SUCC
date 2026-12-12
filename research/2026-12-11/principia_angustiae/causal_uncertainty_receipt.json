@@ -1,0 +1,275 @@
+{
+  "exactAssertions": 83227,
+  "numericalChecks": 9539,
+  "loopCases": 23795,
+  "cycleCases": 5703,
+  "phaseCases": 23795,
+  "jointCases": 28700,
+  "entropyCases": 225,
+  "nativeCases": 6,
+  "gammaCases": 9,
+  "finite": [
+    {
+      "q": 3,
+      "m": 0,
+      "d": 3,
+      "N": 1,
+      "entropyFloor": 0,
+      "phaseCell": 6.283185307179586
+    },
+    {
+      "q": 5,
+      "m": 0,
+      "d": 5,
+      "N": 1,
+      "entropyFloor": 0,
+      "phaseCell": 6.283185307179586
+    },
+    {
+      "q": 7,
+      "m": 1,
+      "d": 1,
+      "N": 7,
+      "entropyFloor": 1.9459101490553132,
+      "phaseCell": 0.8975979010256552
+    },
+    {
+      "q": 9,
+      "m": 6,
+      "d": 3,
+      "N": 3,
+      "entropyFloor": 1.0986122886681098,
+      "phaseCell": 2.0943951023931953
+    },
+    {
+      "q": 15,
+      "m": 0,
+      "d": 15,
+      "N": 1,
+      "entropyFloor": 0,
+      "phaseCell": 6.283185307179586
+    },
+    {
+      "q": 17,
+      "m": 15,
+      "d": 1,
+      "N": 17,
+      "entropyFloor": 2.833213344056216,
+      "phaseCell": 0.36959913571644626
+    },
+    {
+      "q": 21,
+      "m": 15,
+      "d": 3,
+      "N": 7,
+      "entropyFloor": 1.9459101490553132,
+      "phaseCell": 0.8975979010256552
+    },
+    {
+      "q": 31,
+      "m": 15,
+      "d": 1,
+      "N": 31,
+      "entropyFloor": 3.4339872044851463,
+      "phaseCell": 0.2026833970057931
+    },
+    {
+      "q": 45,
+      "m": 15,
+      "d": 15,
+      "N": 3,
+      "entropyFloor": 1.0986122886681098,
+      "phaseCell": 2.0943951023931953
+    },
+    {
+      "q": 51,
+      "m": 15,
+      "d": 3,
+      "N": 17,
+      "entropyFloor": 2.833213344056216,
+      "phaseCell": 0.36959913571644626
+    },
+    {
+      "q": 63,
+      "m": 15,
+      "d": 3,
+      "N": 21,
+      "entropyFloor": 3.044522437723423,
+      "phaseCell": 0.2991993003418851
+    },
+    {
+      "q": 75,
+      "m": 15,
+      "d": 15,
+      "N": 5,
+      "entropyFloor": 1.6094379124341003,
+      "phaseCell": 1.2566370614359172
+    },
+    {
+      "q": 85,
+      "m": 15,
+      "d": 5,
+      "N": 17,
+      "entropyFloor": 2.833213344056216,
+      "phaseCell": 0.36959913571644626
+    },
+    {
+      "q": 127,
+      "m": 15,
+      "d": 1,
+      "N": 127,
+      "entropyFloor": 4.844187086458591,
+      "phaseCell": 0.049473900056532176
+    },
+    {
+      "q": 255,
+      "m": 15,
+      "d": 15,
+      "N": 17,
+      "entropyFloor": 2.833213344056216,
+      "phaseCell": 0.36959913571644626
+    },
+    {
+      "q": 257,
+      "m": 15,
+      "d": 1,
+      "N": 257,
+      "entropyFloor": 5.54907608489522,
+      "phaseCell": 0.024448191856729907
+    }
+  ],
+  "shells": [
+    {
+      "B": 2,
+      "conductorBits": 20,
+      "blindFactor": "15",
+      "forcingOnlyBlindFactor": "585",
+      "distinct": 2,
+      "positionEntropyNats": 0.6931471805599453,
+      "loopEntropyLowerNats": 10.147433231479601,
+      "forcingOnlyLowerNats": 6.483871585349955,
+      "freshPrimeCount": 0
+    },
+    {
+      "B": 4,
+      "conductorBits": 57,
+      "blindFactor": "15",
+      "forcingOnlyBlindFactor": "36975",
+      "distinct": 4,
+      "positionEntropyNats": 1.3862943611198906,
+      "loopEntropyLowerNats": 34.8502573190599,
+      "forcingOnlyLowerNats": 27.040310232583106,
+      "freshPrimeCount": 1
+    },
+    {
+      "B": 8,
+      "conductorBits": 126,
+      "blindFactor": "15",
+      "forcingOnlyBlindFactor": "514968405",
+      "distinct": 8,
+      "positionEntropyNats": 2.0794415416798357,
+      "loopEntropyLowerNats": 81.87713166430251,
+      "forcingOnlyLowerNats": 64.52556575817323,
+      "freshPrimeCount": 5
+    },
+    {
+      "B": 16,
+      "conductorBits": 249,
+      "blindFactor": "15",
+      "forcingOnlyBlindFactor": "1940377006143675",
+      "distinct": 16,
+      "positionEntropyNats": 2.772588722239781,
+      "loopEntropyLowerNats": 166.566898776963,
+      "forcingOnlyLowerNats": 134.07329029589576,
+      "freshPrimeCount": 9
+    },
+    {
+      "B": 32,
+      "conductorBits": 533,
+      "blindFactor": "15",
+      "forcingOnlyBlindFactor": "9567484304796020535667995",
+      "distinct": 32,
+      "positionEntropyNats": 3.4657359027997248,
+      "loopEntropyLowerNats": 363.040064506773,
+      "forcingOnlyLowerNats": 308.2277021781725,
+      "freshPrimeCount": 19
+    },
+    {
+      "B": 64,
+      "conductorBits": 1106,
+      "blindFactor": "15",
+      "forcingOnlyBlindFactor": "2609362330772070162861342639004442003905344747434872619865",
+      "distinct": 64,
+      "positionEntropyNats": 4.158883083359677,
+      "loopEntropyLowerNats": 759.1561378426799,
+      "forcingOnlyLowerNats": 629.6577318693492,
+      "freshPrimeCount": 35
+    }
+  ],
+  "gamma": [
+    {
+      "rank": 2,
+      "relativeUncertainty": 0.7071067811865475,
+      "dilationUncertainty": 0.7071067811865476,
+      "logPairProductLower": 0.5678618083646002,
+      "logPairProductUpper": 0.5678618084086232
+    },
+    {
+      "rank": 3,
+      "relativeUncertainty": 0.5773502691896258,
+      "dilationUncertainty": 0.8660254037844386,
+      "logPairProductLower": 0.5442430983473038,
+      "logPairProductUpper": 0.5442430984162027
+    },
+    {
+      "rank": 4,
+      "relativeUncertainty": 0.5,
+      "dilationUncertainty": 1,
+      "logPairProductLower": 0.5327503690164096,
+      "logPairProductUpper": 0.5327503691102548
+    },
+    {
+      "rank": 8,
+      "relativeUncertainty": 0.35355339059327373,
+      "dilationUncertainty": 1.4142135623730951,
+      "logPairProductLower": 0.5160174699446514,
+      "logPairProductUpper": 0.5160174701384121
+    },
+    {
+      "rank": 16,
+      "relativeUncertainty": 0.25,
+      "dilationUncertainty": 2,
+      "logPairProductLower": 0.5079125253555166,
+      "logPairProductUpper": 0.5079125257491591
+    },
+    {
+      "rank": 32,
+      "relativeUncertainty": 0.17677669529663687,
+      "dilationUncertainty": 2.8284271247461903,
+      "logPairProductLower": 0.503931475264908,
+      "logPairProductUpper": 0.503931476058159
+    },
+    {
+      "rank": 64,
+      "relativeUncertainty": 0.125,
+      "dilationUncertainty": 4,
+      "logPairProductLower": 0.5019594567596501,
+      "logPairProductUpper": 0.5019594583513663
+    },
+    {
+      "rank": 128,
+      "relativeUncertainty": 0.08838834764831843,
+      "dilationUncertainty": 5.656854249492381,
+      "logPairProductLower": 0.5009781472325364,
+      "logPairProductUpper": 0.5009781504181281
+    },
+    {
+      "rank": 256,
+      "relativeUncertainty": 0.0625,
+      "dilationUncertainty": 8,
+      "logPairProductLower": 0.5004886750439491,
+      "logPairProductUpper": 0.5004886814050894
+    }
+  ],
+  "notes": "Exact modular and rational source checks; separate floating DFT/entropy and trigamma controls. No full conductor-sized state prepared or transformed. Entropy lower bounds displayed approximately, derived analytically. No physical hbar or selected asymptotic cancellation inferred."
+}

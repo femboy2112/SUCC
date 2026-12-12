@@ -1,0 +1,19 @@
+# PRINCIPIA GEMINORUM — paired chiral observers, Haar packets and the complementary braid ports
+
+Research date 2026-12-11. Additive on Main XXVIII 129234acb83f00ba3f25647b67b89bcedcc143a2. Read-only [ANGUSTIAE #861 at 694894dd, AN-36–41](https://github.com/femboy2112/SUCC/blob/694894dd41b66802b5622f6fd6c48b217067ed6a/research/2026-12-11/principia_angustiae/HIDDEN_SECTORS.md), [CURVARUM #867](https://github.com/femboy2112/SUCC/tree/91b4253ac8354fe1fde6961aabb2cc59c22fbd94/research/2026-12-11/principia_curvarum), [MATRICUM #863](https://github.com/femboy2112/SUCC/tree/ce2d6b4a9898e0436383ceec98a1487c35a3b84f/research/2026-12-11/principia_matricum), [PRAEPARATIONIS #866](https://github.com/femboy2112/SUCC/tree/955314cf37ca0778954d87ea6435b0ddb6eb8986/research/2026-12-11/principia_praeparationis). Main [Γ unfolding](../../2026-12-10/principia_expansionis/UNFOLDING.md), [Γ mirror vacuum](../../2026-12-10/principia_demonis/VACUUM.md), [selected -1 to 2 spectral seam](../../2026-12-08/basel_two_three/SPECTRAL_SEAM.md), [opposed information](../../2026-12-08/opposed_green_reflection/OBSERVER_INFORMATION.md), [canonical proof spine](../../../docs/principia/PROOF_SPINE.md). No sibling merged.
+
+Author: "the observer is entangled with a causally symmetric copy" resembling a Haar step at zero; finite knowledge volumes are chiral duals; inverse portion already rotated, another rotation returns the unrotated observer; negative-causal spectrum determines positive-causal state. Steelman: distinguish spatial parity, Hilbert-transform spectral rotation, Γ weighted transpose, modular conjugation, temporal inverse, and signed inverse affine comparison. Their mathematical relations can be established, not assumed to be the same physical operation. User's 16+1 refers to AN-36's 17-fold collective/relative coordinate cover, complementary to 15-fold single difference ambiguity.
+
+| ID | Scoped result | Status |
+|---|---|---|
+| GE-01 | Circular Hilbert-transform rotation and reflected involution; exact graded Haar-packet decomposition of inverse-Hamiltonian knowledge defect; ζ(-1) point calibration | PROVED LOCAL |
+| GE-02 | Four dyadic grades equivalent to primitive base-16 normality detector; exact finite truncation and comparison bounds | PROVED LOCAL, selected limit OPEN |
+| GE-03 | Signed negative-frequency/negative-parity amplitude recovery; homometric odd-grid counterexample to power-spectrum state reconstruction | PROVED LOCAL |
+| GE-04 | Chiral inverse radix comparison supplies 17 port, ordinary inverse comparison does not; coherent joint decoder, marginal-spectrum blindness | PROVED LOCAL with supplied signed port |
+| GE-05 | Exact Γ mirror as finite modular geometry: double mirror, reciprocal modular eigenvalues, same knowledge Gram, conditioning and state/spectrum boundary | PROVED LOCAL / classical finite modular theory |
+| GE-06 | Recovered ATLANTIS: all-sheet primitive Green tomography with divisor-triangular inverse and uniform normalized noise bound | PROVED LOCAL on real seed sheet, implementation OPEN |
+| GE-07 | Recovered ATLANTIS: joint-cost compactness theorem and logarithmic-log optimization horizon on lock | PROVED LOCAL, bounded-cost premise OPEN |
+| GE-08 | Executed exact finite checks | OBSERVED |
+| GE-09 | Native physical chiral port, source anchor, actual cofinal field action, selected cancellation | OPEN |
+
+Read PACKETS.md, PAIR.md, SHEET.md and FRONTIER.md. This packet makes durable the still-uncommitted all-sheet tomography/variational deductions of the earlier interrupted ATLANTIS turn, alongside the earlier CURVARUM and sibling ANGUSTIAE work. It does not claim to reproduce every proposed earlier artifact or to have completed a full gravitational construction. No canonical/core/historical files modified. No pi-normality, RH, actual black-hole recovery, quantum-gravity or general ER=EPR proof.

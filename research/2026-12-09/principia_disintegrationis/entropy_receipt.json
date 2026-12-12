@@ -1,0 +1,997 @@
+{
+  "actual_CRT_cases": [
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 3.7386085007312415,
+        "H_Z_given_T": 3.4567475629608078,
+        "I_A_G_given_T": 3.1914280318460246,
+        "I_Z_G_given_T": 2.909567094075591,
+        "I_Z_T": 0,
+        "net": 0.28186093777043353
+      },
+      "name": "actual_B32_L1_empty",
+      "net_conditional_exact_prime_logs": {
+        "2": "-5/16",
+        "3": "3/8"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "-9/16",
+        "3": "15/32",
+        "5": "5/32"
+      },
+      "samples": 32
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 2.625,
+        "H_Z_given_T": 2.5389097655573916,
+        "I_A_G_given_T": 2.375,
+        "I_Z_G_given_T": 2.2889097655573916,
+        "I_Z_T": 0.9178377974034162,
+        "net": 0.08609023444260838
+      },
+      "name": "actual_B32_L1_clock_mod4",
+      "net_conditional_exact_prime_logs": {
+        "2": "-1/16",
+        "3": "3/32"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "-9/16",
+        "3": "15/32",
+        "5": "5/32"
+      },
+      "samples": 32
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 3.4567475629608078,
+        "net": 0
+      },
+      "name": "actual_B32_L1_full_clock",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "-9/16",
+        "3": "15/32",
+        "5": "5/32"
+      },
+      "samples": 32
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 1.4182524370391922,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 1.4182524370391922,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 3.4567475629608078,
+        "net": 1.4182524370391922
+      },
+      "name": "actual_B32_L1_output",
+      "net_conditional_exact_prime_logs": {
+        "2": "5/16",
+        "3": "15/32",
+        "5": "5/32"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "-9/16",
+        "3": "15/32",
+        "5": "5/32"
+      },
+      "samples": 32
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 5.0,
+        "H_Z_given_T": 4.8125,
+        "I_A_G_given_T": 5.0,
+        "I_Z_G_given_T": 4.8125,
+        "I_Z_T": 0,
+        "net": 0.1875
+      },
+      "name": "actual_B32_L2_empty",
+      "net_conditional_exact_prime_logs": {
+        "2": "3/16"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "51/16"
+      },
+      "samples": 32
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 3.0,
+        "H_Z_given_T": 2.9375,
+        "I_A_G_given_T": 3.0,
+        "I_Z_G_given_T": 2.9375,
+        "I_Z_T": 1.875,
+        "net": 0.0625
+      },
+      "name": "actual_B32_L2_clock_mod4",
+      "net_conditional_exact_prime_logs": {
+        "2": "1/16"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "51/16"
+      },
+      "samples": 32
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 4.8125,
+        "net": 0
+      },
+      "name": "actual_B32_L2_full_clock",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "51/16"
+      },
+      "samples": 32
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 0.1875,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0.1875,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 4.8125,
+        "net": 0.1875
+      },
+      "name": "actual_B32_L2_output",
+      "net_conditional_exact_prime_logs": {
+        "2": "3/16"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "51/16"
+      },
+      "samples": 32
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 5.0,
+        "H_Z_given_T": 4.9375,
+        "I_A_G_given_T": 5.0,
+        "I_Z_G_given_T": 4.9375,
+        "I_Z_T": 0,
+        "net": 0.0625
+      },
+      "name": "actual_B32_L3_empty",
+      "net_conditional_exact_prime_logs": {
+        "2": "1/16"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "113/16"
+      },
+      "samples": 32
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 3.0,
+        "H_Z_given_T": 3.0,
+        "I_A_G_given_T": 3.0,
+        "I_Z_G_given_T": 3.0,
+        "I_Z_T": 1.9375,
+        "net": 0
+      },
+      "name": "actual_B32_L3_clock_mod4",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "113/16"
+      },
+      "samples": 32
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 4.9375,
+        "net": 0
+      },
+      "name": "actual_B32_L3_full_clock",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "113/16"
+      },
+      "samples": 32
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 0.0625,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0.0625,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 4.9375,
+        "net": 0.0625
+      },
+      "name": "actual_B32_L3_output",
+      "net_conditional_exact_prime_logs": {
+        "2": "1/16"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "113/16"
+      },
+      "samples": 32
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 3.772771976854287,
+        "H_Z_given_T": 3.8580661748149776,
+        "I_A_G_given_T": 2.6009951259216155,
+        "I_Z_G_given_T": 2.6862893238823062,
+        "I_Z_T": 0,
+        "net": -0.08529419796069088
+      },
+      "name": "actual_B64_L1_empty",
+      "net_conditional_exact_prime_logs": {
+        "2": "-3/8",
+        "3": "-15/32",
+        "5": "5/16",
+        "7": "7/64"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "-13/8",
+        "3": "15/64",
+        "5": "15/32",
+        "7": "7/64"
+      },
+      "samples": 64
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 3.2771146483360876,
+        "H_Z_given_T": 3.3201597655573916,
+        "I_A_G_given_T": 2.9333646483360876,
+        "I_Z_G_given_T": 2.9764097655573916,
+        "I_Z_T": 0.5379064092575859,
+        "net": -0.04304511722130419
+      },
+      "name": "actual_B64_L1_clock_mod4",
+      "net_conditional_exact_prime_logs": {
+        "2": "1/32",
+        "3": "-3/64"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "-13/8",
+        "3": "15/64",
+        "5": "15/32",
+        "7": "7/64"
+      },
+      "samples": 64
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 3.8580661748149776,
+        "net": 0
+      },
+      "name": "actual_B64_L1_full_clock",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "-13/8",
+        "3": "15/64",
+        "5": "15/32",
+        "7": "7/64"
+      },
+      "samples": 64
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 1.8919338251850224,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 1.8919338251850224,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 3.8580661748149776,
+        "net": 1.8919338251850224
+      },
+      "name": "actual_B64_L1_output",
+      "net_conditional_exact_prime_logs": {
+        "2": "1/8",
+        "3": "15/64",
+        "5": "15/32",
+        "7": "7/64"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "-13/8",
+        "3": "15/64",
+        "5": "15/32",
+        "7": "7/64"
+      },
+      "samples": 64
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 5.8125,
+        "H_Z_given_T": 5.78125,
+        "I_A_G_given_T": 5.75,
+        "I_Z_G_given_T": 5.71875,
+        "I_Z_T": 0,
+        "net": 0.03125
+      },
+      "name": "actual_B64_L2_empty",
+      "net_conditional_exact_prime_logs": {
+        "2": "1/32"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "71/32"
+      },
+      "samples": 64
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 3.96875,
+        "H_Z_given_T": 4.0,
+        "I_A_G_given_T": 3.96875,
+        "I_Z_G_given_T": 4.0,
+        "I_Z_T": 1.78125,
+        "net": -0.03125
+      },
+      "name": "actual_B64_L2_clock_mod4",
+      "net_conditional_exact_prime_logs": {
+        "2": "-1/32"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "71/32"
+      },
+      "samples": 64
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 5.78125,
+        "net": 0
+      },
+      "name": "actual_B64_L2_full_clock",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "71/32"
+      },
+      "samples": 64
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 0.21875,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0.21875,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 5.78125,
+        "net": 0.21875
+      },
+      "name": "actual_B64_L2_output",
+      "net_conditional_exact_prime_logs": {
+        "2": "7/32"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "71/32"
+      },
+      "samples": 64
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 6.0,
+        "H_Z_given_T": 5.96875,
+        "I_A_G_given_T": 5.96875,
+        "I_Z_G_given_T": 5.9375,
+        "I_Z_T": 0,
+        "net": 0.03125
+      },
+      "name": "actual_B64_L3_empty",
+      "net_conditional_exact_prime_logs": {
+        "2": "1/32"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "193/32"
+      },
+      "samples": 64
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 4.0,
+        "H_Z_given_T": 4.0,
+        "I_A_G_given_T": 4.0,
+        "I_Z_G_given_T": 4.0,
+        "I_Z_T": 1.96875,
+        "net": 0
+      },
+      "name": "actual_B64_L3_clock_mod4",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "193/32"
+      },
+      "samples": 64
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 5.96875,
+        "net": 0
+      },
+      "name": "actual_B64_L3_full_clock",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "193/32"
+      },
+      "samples": 64
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 0.03125,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0.03125,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 5.96875,
+        "net": 0.03125
+      },
+      "name": "actual_B64_L3_output",
+      "net_conditional_exact_prime_logs": {
+        "2": "1/32"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "193/32"
+      },
+      "samples": 64
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 3.88349101803284,
+        "H_Z_given_T": 3.935629911983744,
+        "I_A_G_given_T": 1.86597320312727,
+        "I_Z_G_given_T": 1.9181120970781746,
+        "I_Z_T": 0,
+        "net": -0.05213889395090447
+      },
+      "name": "actual_B128_L1_empty",
+      "net_conditional_exact_prime_logs": {
+        "2": "1/64",
+        "3": "3/32",
+        "5": "5/128",
+        "7": "-7/64"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "-61/32",
+        "3": "39/64",
+        "5": "15/64",
+        "7": "21/128"
+      },
+      "samples": 128
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 3.674313746023029,
+        "H_Z_given_T": 3.709393628801725,
+        "I_A_G_given_T": 3.0326030781525786,
+        "I_Z_G_given_T": 3.0676829609312746,
+        "I_Z_T": 0.2262362831820196,
+        "net": -0.03507988277869581
+      },
+      "name": "actual_B128_L1_clock_mod4",
+      "net_conditional_exact_prime_logs": {
+        "2": "-7/64",
+        "3": "3/64"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "-61/32",
+        "3": "39/64",
+        "5": "15/64",
+        "7": "21/128"
+      },
+      "samples": 128
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 3.935629911983744,
+        "net": 0
+      },
+      "name": "actual_B128_L1_full_clock",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "-61/32",
+        "3": "39/64",
+        "5": "15/64",
+        "7": "21/128"
+      },
+      "samples": 128
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 2.6931999707949514,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 2.6931999707949514,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 3.935629911983744,
+        "net": 2.6931999707949514
+      },
+      "name": "actual_B128_L1_output",
+      "net_conditional_exact_prime_logs": {
+        "2": "51/64",
+        "3": "9/16",
+        "5": "15/64",
+        "7": "21/128"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "-61/32",
+        "3": "39/64",
+        "5": "15/64",
+        "7": "21/128"
+      },
+      "samples": 128
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 6.570159765557392,
+        "H_Z_given_T": 6.445159765557392,
+        "I_A_G_given_T": 6.298637206946739,
+        "I_Z_G_given_T": 6.173637206946739,
+        "I_Z_T": 0,
+        "net": 0.125
+      },
+      "name": "actual_B128_L2_empty",
+      "net_conditional_exact_prime_logs": {
+        "2": "1/8"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "45/32",
+        "3": "3/32"
+      },
+      "samples": 128
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 4.90625,
+        "H_Z_given_T": 4.890625,
+        "I_A_G_given_T": 4.800704882778696,
+        "I_Z_G_given_T": 4.785079882778696,
+        "I_Z_T": 1.5545347655573916,
+        "net": 0.015625
+      },
+      "name": "actual_B128_L2_clock_mod4",
+      "net_conditional_exact_prime_logs": {
+        "2": "1/64"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "45/32",
+        "3": "3/32"
+      },
+      "samples": 128
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 6.445159765557392,
+        "net": 0
+      },
+      "name": "actual_B128_L2_full_clock",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "45/32",
+        "3": "3/32"
+      },
+      "samples": 128
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 0.5392152344426084,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0.5392152344426084,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 6.445159765557392,
+        "net": 0.5392152344426084
+      },
+      "name": "actual_B128_L2_output",
+      "net_conditional_exact_prime_logs": {
+        "2": "25/64",
+        "3": "3/32"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "45/32",
+        "3": "3/32"
+      },
+      "samples": 128
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 7.0,
+        "H_Z_given_T": 6.984375,
+        "I_A_G_given_T": 6.96875,
+        "I_Z_G_given_T": 6.953125,
+        "I_Z_T": 0,
+        "net": 0.015625
+      },
+      "name": "actual_B128_L3_empty",
+      "net_conditional_exact_prime_logs": {
+        "2": "1/64"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "321/64"
+      },
+      "samples": 128
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 5.0,
+        "H_Z_given_T": 5.0,
+        "I_A_G_given_T": 4.984375,
+        "I_Z_G_given_T": 4.984375,
+        "I_Z_T": 1.984375,
+        "net": 0
+      },
+      "name": "actual_B128_L3_clock_mod4",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "321/64"
+      },
+      "samples": 128
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 6.984375,
+        "net": 0
+      },
+      "name": "actual_B128_L3_full_clock",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "321/64"
+      },
+      "samples": 128
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 0.015625,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 0.015625,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 6.984375,
+        "net": 0.015625
+      },
+      "name": "actual_B128_L3_output",
+      "net_conditional_exact_prime_logs": {
+        "2": "1/64"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "321/64"
+      },
+      "samples": 128
+    }
+  ],
+  "checks": {
+    "closed_form_exact_controls": 13,
+    "exact_carry_information_decomposition": 49,
+    "exact_carry_vertices": 24256,
+    "exact_conditional_balance": 49,
+    "exact_observer_correction": 49,
+    "exact_transcript_change_identity": 49,
+    "full_clock_zero_uncertainty_controls": 9,
+    "independent_CRT_proxy_checks": 224,
+    "literal_fraction_source_steps": 257
+  },
+  "controls": [
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 4.0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 4.0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 0,
+        "net": 4.0
+      },
+      "name": "lock_M16",
+      "net_conditional_exact_prime_logs": {
+        "2": "4"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "4"
+      },
+      "samples": 16
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 4.0,
+        "H_Z_given_T": 4.0,
+        "I_A_G_given_T": 3.0,
+        "I_Z_G_given_T": 3.0,
+        "I_Z_T": 0,
+        "net": 0
+      },
+      "name": "balanced_extensive_M16",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {},
+      "samples": 16
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 8.0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 8.0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 0,
+        "net": 8.0
+      },
+      "name": "lock_M256",
+      "net_conditional_exact_prime_logs": {
+        "2": "8"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "8"
+      },
+      "samples": 256
+    },
+    {
+      "M": 256,
+      "diagnostic_bits": {
+        "H_A_given_T": 8.0,
+        "H_Z_given_T": 8.0,
+        "I_A_G_given_T": 7.0,
+        "I_Z_G_given_T": 7.0,
+        "I_Z_T": 0,
+        "net": 0
+      },
+      "name": "balanced_extensive_M256",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {},
+      "samples": 256
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 12.0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 12.0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 0,
+        "net": 12.0
+      },
+      "name": "lock_M4096",
+      "net_conditional_exact_prime_logs": {
+        "2": "12"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {
+        "2": "12"
+      },
+      "samples": 4096
+    },
+    {
+      "M": 4096,
+      "diagnostic_bits": {
+        "H_A_given_T": 12.0,
+        "H_Z_given_T": 12.0,
+        "I_A_G_given_T": 11.0,
+        "I_Z_G_given_T": 11.0,
+        "I_Z_T": 0,
+        "net": 0
+      },
+      "name": "balanced_extensive_M4096",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {},
+      "samples": 4096
+    },
+    {
+      "M": 4,
+      "diagnostic_bits": {
+        "H_A_given_T": 2.0,
+        "H_Z_given_T": 2.0,
+        "I_A_G_given_T": 0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 0,
+        "net": 0
+      },
+      "name": "learned_uniform_output_M4_empty",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {},
+      "samples": 16
+    },
+    {
+      "M": 4,
+      "diagnostic_bits": {
+        "H_A_given_T": 2.0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 2.0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 2.0,
+        "net": 2.0
+      },
+      "name": "learned_uniform_output_M4_output",
+      "net_conditional_exact_prime_logs": {
+        "2": "2"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {},
+      "samples": 16
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 4.0,
+        "H_Z_given_T": 4.0,
+        "I_A_G_given_T": 0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 0,
+        "net": 0
+      },
+      "name": "learned_uniform_output_M16_empty",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {},
+      "samples": 256
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 4.0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 4.0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 4.0,
+        "net": 4.0
+      },
+      "name": "learned_uniform_output_M16_output",
+      "net_conditional_exact_prime_logs": {
+        "2": "4"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {},
+      "samples": 256
+    },
+    {
+      "M": 64,
+      "diagnostic_bits": {
+        "H_A_given_T": 6.0,
+        "H_Z_given_T": 6.0,
+        "I_A_G_given_T": 0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 0,
+        "net": 0
+      },
+      "name": "learned_uniform_output_M64_empty",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {},
+      "samples": 4096
+    },
+    {
+      "M": 64,
+      "diagnostic_bits": {
+        "H_A_given_T": 6.0,
+        "H_Z_given_T": 0,
+        "I_A_G_given_T": 6.0,
+        "I_Z_G_given_T": 0,
+        "I_Z_T": 6.0,
+        "net": 6.0
+      },
+      "name": "learned_uniform_output_M64_output",
+      "net_conditional_exact_prime_logs": {
+        "2": "6"
+      },
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {},
+      "samples": 4096
+    },
+    {
+      "M": 16,
+      "diagnostic_bits": {
+        "H_A_given_T": 4.0,
+        "H_Z_given_T": 4.0,
+        "I_A_G_given_T": 3.0,
+        "I_Z_G_given_T": 3.0,
+        "I_Z_T": 0,
+        "net": 0
+      },
+      "name": "independent_8_hidden_bits",
+      "net_conditional_exact_prime_logs": {},
+      "numeric_label": "display only; identities checked as exact prime-log vectors",
+      "output_deficit_exact_prime_logs": {},
+      "samples": 4096
+    }
+  ],
+  "method": "exact rational prime-log vectors; display logarithms only are floating",
+  "scope": "finite identities and calibrated controls; no selected source entropy-rate bound",
+  "status": "passed"
+}
