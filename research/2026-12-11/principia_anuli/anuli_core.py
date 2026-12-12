@@ -135,7 +135,10 @@ def block_product_defect(seq, L: int, cyclic: bool = True):
     (cyclic) law of a finite word: returns (number of (u,v) cells where
     N(u,v) * total != N(u) * N(v), total)."""
     n = len(seq)
-    ext = list(seq) + list(seq[: 2 * L]) if cyclic else list(seq)
+    if type(L) is not int or L < 1 or not n or (not cyclic and n < 2 * L):
+        raise ValueError("positive block length and at least one complete sample required")
+    # The final start needs 2L-1 extra symbols, possibly several whole periods.
+    ext = list(seq) * (1 + (2 * L + n - 2) // n) if cyclic else list(seq)
     total = n if cyclic else n - 2 * L + 1
     joint, left, right = {}, {}, {}
     for i in range(total):

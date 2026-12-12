@@ -12,13 +12,15 @@ ROOT = HERE.parent.parent
 REPO = "https://github.com/femboy2112/SUCC"
 INDEX = HERE / "SOURCE_INDEX.jsonl"
 NAV = HERE / "PACKETS.md"
+NAMESPACES = HERE.parent / "CLAIM_NAMESPACE_REGISTRY.json"
 
 # Locators describe text in a source. They do not assign a theorem status.
 IDENT = r"[A-Z][A-Za-z]*(?:-[A-Z]+)*-?[0-9]+[a-zA-Z]?"
 LABELED = re.compile(r"^(?:\*\*|`|[-*] +\*\*)(?:(?:Theorem|Proposition|Lemma|Claim) +)?" + IDENT + r"\b")
-LEDGER = re.compile(r"^\|\s*(?:\*\*|`)?(" + IDENT + r")\b")
+LEDGER = re.compile(r"^\|\s*\[?(?:\*\*|`)?(" + IDENT + r")\b")
 HEADING = re.compile(r"^#{1,6}\s+(.+)")
 DECL = re.compile(r"^\s*(?:(?:private|protected|noncomputable)\s+)*(?:theorem|lemma|axiom)\s+([\w.']+)")
+MENTION = re.compile(r"(?:https://github\.com/femboy2112/SUCC/pull/|(?<![\w/])#)([1-9]\d*)\b")
 
 
 def git(*args):
@@ -26,8 +28,16 @@ def git(*args):
 
 
 def packets():
+    pins = {}
     with (HERE / "SOURCES.tsv").open(encoding="utf-8") as f:
-        return {p["origin"]: p for p in csv.DictReader(f, delimiter="\t")}
+        for p in csv.DictReader(f, delimiter="\t"):
+            n = p["origin"]
+            if not n or n in pins:
+                raise ValueError(f"Missing or duplicate origin {n!r}")
+            if not all(re.fullmatch("[0-9a-f]{40}", p[k]) for k in ("head", "comparison")):
+                raise ValueError(f"Non-immutable pin for {n}")
+            pins[n] = p
+    return pins
 
 
 def changed_files(pin):
@@ -46,7 +56,7 @@ def role(path):
             ("receipt" in path.lower() or "validation/" in path.lower() or
              name.endswith(".log") or "output" in name)):
         return "record"
-    if p.suffix in {".py", ".js", ".mjs", ".sh"}:
+    if p.suffix in {".py", ".js", ".mjs", ".sh", ".cpp"}:
         if p.parts[0] == "tests" or name.startswith("test_"):
             return "test"
         if p.parts[0] in {"scripts", "research"}:
@@ -63,7 +73,7 @@ def role(path):
     return "artifact"
 
 
-def index_sections(name, blob, kind):
+def index_sections(name, blob, kind, pins, mentions):
     if kind == "formal-source":
         lines = git("cat-file", "blob", blob).decode().splitlines()
         return [[n, s.strip()] for n, s in enumerate(lines, 1) if DECL.match(s)]
@@ -81,10 +91,14 @@ def index_sections(name, blob, kind):
             if re.fullmatch(fence[0] + "{" + str(len(fence)) + ",}", s):
                 fence = ""
             continue
-        mark = re.match(r"^s*(`{3,}|~{3,})", line)
+        mark = re.match(r"^(`{3,}|~{3,})", s)
         if mark:
             fence = mark[1]
             continue
+        # Literal references only. Citations and proof dependencies are different.
+        for origin in MENTION.findall(s):
+            if origin in pins:
+                mentions.setdefault(origin, n)
         h = HEADING.match(s)
         if h:
             sections.append([n, h[1]])
@@ -100,9 +114,12 @@ def entries(pins):
         for path, blob in changed_files(pin):
             kind = role(path)
             row = {"origin": n, "path": path, "blob": blob, "role": kind}
-            sections = index_sections(path, blob, kind)
+            mentions = {}
+            sections = index_sections(path, blob, kind, pins, mentions)
             if sections:
                 row["locators"] = sections
+            if mentions:
+                row["mentions"] = mentions
             yield row
 
 
@@ -120,6 +137,20 @@ def nav(pins, rows):
     seen = set()
     for n, p in pins.items():
         group = [r for r in rows if r["origin"] == n]
+        # One donor can contain several independent manuscripts. Keep each
+        # manuscript's validation links inside its own source directory.
+        if n == "888":
+            books = [r for r in group if r["path"].endswith("/README.md")]
+            books.sort(key=lambda r: "principia_societatis/" not in r["path"])
+            for book in books:
+                folder = Path(book["path"]).parent
+                title = book["locators"][0][1].replace("|", r"\|")
+                links = {Path(r["path"]).name: url(p["head"], r["path"]) for r in group
+                         if Path(r["path"]).parent == folder}
+                out.append(f"| [#{n}]({REPO}/pull/{n}) | {title} | [README.md]({links['README.md']}) "
+                           f"| [Claims]({links['CLAIMS.md']}) · [Validation]({links['VALIDATION.md']}) |")
+            seen.update((r["path"], r["blob"]) for r in group)
+            continue
         notes = [r for r in group if r["path"].startswith("research/") and r["path"].endswith(".md")]
         new_notes = [r for r in notes if (r["path"], r["blob"]) not in seen]
         directory_size = {}
@@ -151,6 +182,18 @@ def nav(pins, rows):
 
 def rebuild(pins, check):
     rows = list(entries(pins))
+    schema = json.loads(NAMESPACES.read_text(encoding="utf-8"))["principia"]
+    if (ROOT / schema["origins"] != HERE / "SOURCES.tsv" or
+            ROOT / schema["locators"] != INDEX):
+        raise ValueError("Principia registry is pointing at the wrong files")
+    by_file = {(row["origin"], row["path"]): row for row in rows}
+    if len(by_file) != len(rows) or set(pins) != {n for n, _ in by_file}:
+        raise ValueError("Duplicate path within origin or empty source delta")
+    for example in schema["examples"]:
+        row = by_file[example["origin"], example["path"]]
+        label = re.compile(re.escape(example["label"]) + r"\b")
+        if not any(label.match(s) for _, s in row.get("locators", [])):
+            raise ValueError(f"Unresolved claim namespace example {example}")
     serialized = "".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n" for r in rows)
     for output, content in [(INDEX, serialized), (NAV, nav(pins, rows))]:
         if check:
@@ -171,8 +214,15 @@ def search(pins, args):
             n, role_name, path = r["origin"], r["role"], r["path"]
             if (args.pr is not None and args.pr != n) or (args.role and args.role != role_name):
                 continue
+            if args.mentions is not None:
+                i = r.get("mentions", {}).get(args.mentions)
+                if i is None:
+                    continue
+                if not query:
+                    print(f"{n} {role_name} {path}:{i} mentions #{args.mentions}\n  {url(pins[n]['head'], path, i)}")
+                    continue
             matches = []
-            if args.text and path.endswith((".md", ".lean", ".txt", ".py", ".js", ".mjs", ".json", ".tsv", ".csv", ".log")):
+            if args.text and path.endswith((".md", ".lean", ".txt", ".py", ".js", ".mjs", ".json", ".tsv", ".csv", ".log", ".cpp")):
                 lines = git("cat-file", "blob", r["blob"]).decode(errors="replace").splitlines()
                 matches = [(i, s.strip()) for i, s in enumerate(lines, 1) if query in s.casefold()]
             elif query:
@@ -189,7 +239,8 @@ if __name__ == "__main__":
     group.add_argument("--check", action="store_true", help="verify the index against the pinned Git objects")
     group.add_argument("--rebuild", action="store_true", help="regenerate both checked-in index files")
     cli.add_argument("--text", action="store_true", help="also search the full pinned texts")
-    cli.add_argument("--pr", "--origin", help="PR number or FQR for the PR-less research ref")
+    cli.add_argument("--pr", "--origin", help="PR number or named research origin (FQR, DIS, ML)")
+    cli.add_argument("--mentions", help="filter files by literal reference to another registered PR number")
     cli.add_argument("--role", help="file role, e.g. record, formal-source or probe-or-script")
     cli.add_argument("query", nargs="?", default="", help="case-insensitive literal substring")
     args = cli.parse_args()

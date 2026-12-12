@@ -16,39 +16,50 @@ def _natural(n, minimum=0):
     return n
 
 
-def basis_word(n, word):
-    """Apply a chronological word in native partial basis arrows."""
+_ADJOINT = {'up': 'down', 'down': 'up', 'zero': 'zero',
+            'succ': 'pred', 'pred': 'succ', 'nonvac': 'nonvac'}
+
+
+def _checked_word(word):
+    """Validate the entire program, including arrows after a killed state."""
+    result = []
+    for op, p in word:
+        if op not in _ADJOINT:
+            raise ValueError('unknown arrow')
+        if type(p) is not int or p not in (PRIMES if op in ('up', 'down', 'zero') else (0,)):
+            raise ValueError('expected a declared prime or the integer zero marker')
+        result.append((op, p))
+    return tuple(result)
+
+
+def _apply(n, word):
     _natural(n, 1)
     for op, p in word:
-        if op in ('up', 'down', 'zero'):
-            if p not in PRIMES or type(p) is not int:
-                raise ValueError('declared genuine prime required')
-            if op == 'up':
-                n *= p
-            elif op == 'down':
-                if n % p:
-                    return None
-                n //= p
-            elif n % p == 0:
+        if op == 'up':
+            n *= p
+        elif op == 'down':
+            if n % p:
                 return None
-        elif (op, p) == ('succ', 0):
+            n //= p
+        elif op == 'zero':
+            if n % p == 0:
+                return None
+        elif op == 'succ':
             n += 1
-        elif (op, p) == ('pred', 0):
-            if n == 1:
-                return None
+        elif n == 1:  # pred and nonvac both kill the origin
+            return None
+        elif op == 'pred':
             n -= 1
-        elif (op, p) == ('nonvac', 0):
-            if n == 1:
-                return None
-        else:
-            raise ValueError('unknown arrow')
     return n
 
 
+def basis_word(n, word):
+    """Apply a finite chronological word in native partial basis arrows."""
+    return _apply(n, _checked_word(word))
+
+
 def inverse_word(word):
-    adj = {'up':'down', 'down':'up', 'zero':'zero',
-           'succ':'pred', 'pred':'succ', 'nonvac':'nonvac'}
-    return tuple((adj[op], p) for op,p in reversed(word))
+    return tuple((_ADJOINT[op], p) for op, p in reversed(_checked_word(word)))
 
 
 def compile_program(program):
@@ -110,7 +121,7 @@ def marked_step(n, branches):
 def marked_inverse(mark, y, branches):
     if _natural(mark) >= len(branches):
         raise ValueError('unknown branch mark')
-    w = branches[mark]
+    w = _checked_word(branches[mark])
     x = basis_word(y,inverse_word(w))
     if x is None or basis_word(x,w)!=y:
         raise ValueError('endpoint outside marked image')
@@ -126,11 +137,13 @@ def collatz_branches(killed=False):
 
 def pushforward(law, branches):
     """Exact signed coefficient pushforward on a disjoint-domain branch family."""
+    # Replay exactly the same finite arrows at every atom, even for iterators.
+    branches = tuple(_checked_word(w) for w in branches)
     out = defaultdict(Q)
     for x,p in law.items():
         if type(p) not in (int,Q):
             raise ValueError('exact coefficient required')
-        hits = [y for w in branches if (y:=basis_word(x,w)) is not None]
+        hits = [y for w in branches if (y:=_apply(x,w)) is not None]
         if len(hits)>1:
             raise ValueError('overlapping domains')
         if hits:

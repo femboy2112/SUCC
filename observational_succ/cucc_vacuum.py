@@ -157,8 +157,17 @@ def joint_table(phases,m,b=16):
 
 
 def chi2_table(table):
-    m,b=len(table),len(table[0])
-    return m*b*sum((p*p for row in table for p in row),Q())-1
+    """Pearson divergence from the uniform law on the whole rectangle.
+
+    This measures dependence alone when both marginals are uniform, as in
+    joint_table. For arbitrary probability tables it also sees marginal bias.
+    """
+    rows = tuple(tuple(rational(p) for p in row) for row in table)
+    if not rows or not rows[0] or any(len(row) != len(rows[0]) for row in rows):
+        raise ValueError('expected a nonempty rectangular table')
+    if any(p < 0 for row in rows for p in row) or sum(map(sum, rows)) != 1:
+        raise ValueError('expected a nonnegative normalized law')
+    return len(rows)*len(rows[0])*sum(p*p for row in rows for p in row)-1
 
 
 def mutant_force(n,N):

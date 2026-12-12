@@ -76,7 +76,8 @@ TRIANGLE = {0: ("emit", 1, 1), 1: ("inc", 0, 2), 2: ("dec", 0, 3, 5), 3: ("inc",
 # ---------------------------------------------------------------- radix rails (Wold decomposition on Fourier indices)
 def rail_coordinates(h: int, b: int):
     """Nonzero frequency h = b^k r with b not dividing r: returns (r, k)."""
-    assert h != 0
+    if type(h) is not int or h == 0 or type(b) is not int or b < 2:
+        raise ValueError("nonzero integer frequency and integer radix >= 2 required")
     k = 0
     while h % b == 0:
         h //= b
@@ -94,7 +95,8 @@ def koopman_adjoint(h: int, b: int):                     # U_b^* e_h = e_{h/b} o
 
 # ---------------------------------------------------------------- closed rails and BBP
 def mult_order(b: int, q: int) -> int:
-    assert gcd(b, q) == 1 and q > 1
+    if type(b) is not int or type(q) is not int or q <= 1 or gcd(b, q) != 1:
+        raise ValueError("expected a unit modulo an integer greater than one")
     o, x = 1, b % q
     while x != 1:
         x = x * b % q
@@ -153,7 +155,9 @@ def best_window_success(seq, L: int, cyclic: bool = True) -> Fraction:
     the last L digits, on the empirical (cyclic) law of a finite tape:
     sum_v max_j N(v, j) / total."""
     n = len(seq)
-    ext = list(seq) + list(seq[: L + 1]) if cyclic else list(seq)
+    if type(L) is not int or L < 0 or not n or (not cyclic and L >= n):
+        raise ValueError("nonnegative aperture and at least one prediction required")
+    ext = list(seq) * (1 + (L + n - 1) // n) if cyclic else list(seq)
     total = n if cyclic else n - L
     counts = {}
     for i in range(total):
