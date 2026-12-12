@@ -1,0 +1,39 @@
+{
+  "checks": 1062901,
+  "counts": {
+    "distinct actual source labels": 79872,
+    "independent local recurrence": 491513,
+    "independent square force": 491513,
+    "tail cardinality": 3
+  },
+  "rows": [
+    {
+      "B": 8192,
+      "exact_trace_energy": "1/6144",
+      "labels": 6144,
+      "primes": [
+        271,
+        263
+      ]
+    },
+    {
+      "B": 32768,
+      "exact_trace_energy": "1/24576",
+      "labels": 24576,
+      "primes": [
+        523,
+        521,
+        541
+      ]
+    },
+    {
+      "B": 65536,
+      "exact_trace_energy": "1/49152",
+      "labels": 49152,
+      "primes": [
+        751,
+        743
+      ]
+    }
+  ]
+}
