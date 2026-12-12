@@ -1,0 +1,117 @@
+{
+  "assertions": {
+    "actual_terminal": 2,
+    "cauchy": 5,
+    "clock": 31801,
+    "different_length_control": 1,
+    "direct_second": 2,
+    "direct_union": 2,
+    "first_crossing": 66,
+    "growth": 200,
+    "legal": 558764,
+    "literal": 31801,
+    "martingale": 200,
+    "normalization": 200,
+    "overshoot": 31801,
+    "real_gain": 2,
+    "record_filter": 66,
+    "same_length_control": 1,
+    "strict": 755885,
+    "tilt": 31801,
+    "union": 5
+  },
+  "cases": [
+    {
+      "classes": 1,
+      "different_lengths": null,
+      "gain": 2,
+      "horizon": 8,
+      "max_multiplicity": 1,
+      "raw": "1/9",
+      "second": "1/9",
+      "union": "1/9",
+      "words": 1
+    },
+    {
+      "classes": 11,
+      "different_lengths": null,
+      "gain": 4,
+      "horizon": 10,
+      "max_multiplicity": 1,
+      "raw": "337/19683",
+      "second": "337/19683",
+      "union": "337/19683",
+      "words": 11
+    },
+    {
+      "classes": 471,
+      "different_lengths": [
+        13,
+        115901,
+        16,
+        32002361
+      ],
+      "gain": 5,
+      "horizon": 16,
+      "max_multiplicity": 1,
+      "raw": "76591/4782969",
+      "second": "230869/14348907",
+      "union": "687691/43046721",
+      "words": 471
+    },
+    {
+      "classes": 15885,
+      "different_lengths": [
+        17,
+        75049082,
+        18,
+        204189245
+      ],
+      "gain": 11,
+      "horizon": 18,
+      "max_multiplicity": 1,
+      "raw": "335111/129140163",
+      "second": "1147577/387420489",
+      "union": "940136/387420489",
+      "words": 15885
+    },
+    {
+      "classes": 15433,
+      "different_lengths": [
+        13,
+        1067498,
+        18,
+        273696731
+      ],
+      "gain": 23,
+      "horizon": 18,
+      "max_multiplicity": 1,
+      "raw": "21169/43046721",
+      "second": "241367/387420489",
+      "union": "166825/387420489",
+      "words": 15433
+    },
+    {
+      "equal_length": [
+        [
+          33,
+          45,
+          10634652749385026,
+          67308779044603
+        ],
+        [
+          33,
+          45,
+          10634652749385026,
+          67308779044607
+        ]
+      ],
+      "gain": 157,
+      "variable_suffixes": [
+        "1221212121221213112121",
+        "3341221211211121111111"
+      ]
+    }
+  ],
+  "total": 1442605
+}
