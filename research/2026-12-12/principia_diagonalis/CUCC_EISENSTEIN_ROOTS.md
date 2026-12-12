@@ -1,0 +1,37 @@
+# DIAGONALIS — primitive CUCC birth cycles and the Eisenstein root lattice
+
+Author cue: "0 -2 +2 0 +2 -2 for the difference between The two-dimensional CUCC sectors W with orthogonal basis, that mean anything?" Additive continuation of DG-111–117 (THREE_ACTIVATION_WAVEFRONTS.md), pinned predecessor 82a3ee421975e8f6a4d303a9b445c48ac2db834d, draft PR #900. AGENTS.md and DG-116 read directly. Use the declared six-cell chart and ordinary counting metric; earlier DG-52–57 supplies the Eisenstein field and DG-106 the local pentadic permutation. Signed contrasts, not automatically physical quantum amplitudes or nonnegative probabilities. No universal Collatz or normality claim.
+
+## DG-118 — primitive integer interactions and wavefront basis (PROVED LOCAL)
+
+Use row-major label a=3q+c with q in {0,1} and c in {0,1,2}. W is one two-dimensional real marginal-null subspace, with orthogonal (not unit-normalized) vectors u=(1,0,-1,-1,0,1), v=(1,-2,1,-1,2,-1). Put
+L=(1,-1,0,-1,1,0), R=(0,-1,1,0,1,-1).
+Then u=L-R, v=L+R, and the author's difference v-u=2R. Each L,R is a primitive signed four-cell rectangle; each has zero row and column sums. This is exact invisibility to linear marginal sums, not an assertion about reduced density matrices of arbitrary pure quantum states. For probability perturbations, a positive baseline and sufficiently small coefficients ensure nonnegative weights.
+
+In the consecutive CRT scan h=0,...,5 the row-major labels activate in order 0,4,2,3,1,5. Thus L first has its complete support at N=5, while R first has its support at N=6. L spans the first relative space and L,R span the second, by DG-113. R is a newly available cycle, not orthogonal to L; the orthogonal increment at the sixth address is R-L/2, with squared norm 3. A different scan can change these birth times. L,R have squared norms 4 and inner product 2. All integral marginal-null vectors are mL+nR for unique integers m,n: the first row is (m,-m-n,n), and the second row is its negative. Their squared norms equal 4(m²+mn+n²). The six shortest nonzero vectors are +/-L,+/-R,+/-(L-R), by completing the square m²+mn+n²=(m+n/2)²+3n²/4. Their angle geometry is a regular hexagon. After an overall metric rescaling and choice of simple roots L,-R, this is the standard A2 root lattice. In contrast, u,v generate an index-two sublattice of the integral relative space, since their coefficient determinant is 2. The factor 2 in the author's difference is a consequence of this nonunit, orthogonal integer basis, not an invariant under arbitrary basis scaling.
+
+## DG-119 — exact Eisenstein identification (PROVED LOCAL)
+
+For a vector (t0,t1,t2,-t0,-t1,-t2) with sum(t)=0, map to z=t0+t1 omega+t2 omega², omega²+omega+1=0. For t integral the image is exactly the ideal (lambda) in Z[omega], lambda=1-omega. Indeed for mL+nR the image is
+z=lambda(m-n omega).
+Since 1,-omega form an integral basis of Z[omega], this is a bijection of the relative integer lattice onto the ideal. Moreover |z|²=(3/4)||w||² in the declared complex embedding (the cross terms use Re omega=-1/2). In particular
+L -> lambda,
+R -> omega²-omega = -delta, delta=omega-omega²,
+u -> 1-omega²,
+v -> -3 omega,
+v-u -> -2 delta.
+The primitive difference direction is a literal Eisenstein ramified element, of norm 3, and delta²=-3. This is the same field/uniformizer as DG-52–57, not an additional assumed phase or an identity between the earlier ternary shadow and this state space. It is an isomorphism of the specified integral lattice with a scaled complex norm, not an identification with a physical field. Cyclically permuting the three ternary columns multiplies z by omega or omega² according to orientation; flipping binary rows negates z. These are actual finite permutations of this contrast lattice. The six root directions follow, without asserting the actual pentadic gate preserves W.
+
+## DG-120 — the pentadic gate pairs primal and dual cycles (PROVED LOCAL)
+
+Let U be DG-106's permutation pi=(0)(1 3 4 2)(5) on the row-major labels and P_W the ordinary orthogonal marginal-null projection. In the ordered L,R basis, Gram matrix H=[[4,2],[2,4]]. Direct substitution gives <L,UL>=<R,UR>=1 and <L,UR>=<R,UL>=0. Hence the projected gate M=P_W U|W sends each primitive cycle exactly to its metric-dual basis vector. Its matrix in this (nonorthogonal) birth basis is
+M=H^-1=(1/6)[[2,-1],[-1,2]].
+The integer numerator is the standard A2 Cartan matrix. The eigenvectors L-R and L+R have eigenvalues 1/2 and 1/6, as in DG-116. This gives a new interpretation of those eigenvalues as reciprocal metric scales of the birth basis. For J reflecting the six labels a->5-a, J(L)=-R, J(R)=-L; J(u)=u and J(v)=-v. Thus M=(1/3)I+(1/6)J on W. Repeated projected gates are a different evolution from the full permutation.
+
+The integer map 6M on the primitive lattice has determinant 3 and image {(a,b) in Z²:a=b mod3}: from (a,b)=(2m-n,-m+2n), a-b=3(m-n); conversely m=(2a+b)/3 and n=(a+2b)/3 are integral under that congruence. In the normalized Eisenstein chart z/lambda=m-n omega this image is exactly the ideal (lambda) because omega=1 mod lambda and the residue field is F3. This is a precise index-three arithmetic stratum of the compressed, rescaled map. It is not multiplication by lambda as a complex-linear map, and does not describe entropy loss or an actual new prime channel. The scaling by 6 is explicitly chosen to clear denominators of the projection in this lattice.
+
+## DG-121 — exact one-gate sector migration of the author's difference (PROVED LOCAL)
+
+For R, U R=(0,1,1,-1,0,-1). The overall sum is zero. Its row sums are (2,-2), column sums (-1,1,0). The mutually orthogonal pure binary and pure ternary projections have squared norms sum(row²)/3=8/3 and sum(col²)/2=1; its relative projection has squared norm 1/3 by DG-120 or norm subtraction. The input has squared norm 4. The exact proportions of squared norm after the full gate are therefore binary 2/3, ternary 1/4, relative 1/12. The same proportions apply to 2R (and L), since scaling multiplies all squared norms by the same factor. This is a literal signed-contrast exchange in a six-cell Hilbert chart. The full gate preserves the norm and returns after four turns. These proportions are not physical transition probabilities for arbitrary input quantum states, not selected Collatz gate frequencies, and not evidence of global arithmetic dissipation. Countercontrol DG-110: the all-five growth prefix has no interior phase activity yet can grow arbitrarily. The next relevant probe is a source-marked transport of these primitive contrast directions across actual neighboring gates, including trit append and source-boundary events; the projected eigenvalues alone do not establish a selected-path estimate or a termination proof.
+
+Validation: executed cucc_root_probe.mjs with exact integer arithmetic, including explicit CRT support births, the basis/reflection identities, Gram and dual-pairing checks; 2401 integral coefficient pairs in [-24,24]^2 checked for norms, Eisenstein coordinates, Cartan compression and four-turn return, 2401 image membership/inverse checks, exactly six shortest vectors in the tested box, and exact squared-norm fractions for L,R,2R. The finite probe supplements direct proofs, not extrapolation. No independent human review, full checkout/root/provenance/observer/ordinal/Lean validation or hosted CI success claimed. Additive files only on existing draft; no main/core/canonical ledger edits, merge, release or manual dispatch.
