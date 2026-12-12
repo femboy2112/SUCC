@@ -1,0 +1,280 @@
+{
+  "checks": 376,
+  "counts": {
+    "all lags separated": 8,
+    "exact square conductor": 2,
+    "literal multiplicative order": 22,
+    "literal square coordinate": 320,
+    "square birth range": 22,
+    "unique square force": 2
+  },
+  "rows": [
+    {
+      "B": 8,
+      "candidate_primes": 0,
+      "chosen": [],
+      "lcm_order": 1,
+      "success": false,
+      "tail_size": 6
+    },
+    {
+      "B": 16,
+      "candidate_primes": 0,
+      "chosen": [],
+      "lcm_order": 1,
+      "success": false,
+      "tail_size": 12
+    },
+    {
+      "B": 32,
+      "candidate_primes": 0,
+      "chosen": [],
+      "lcm_order": 1,
+      "success": false,
+      "tail_size": 24
+    },
+    {
+      "B": 64,
+      "candidate_primes": 1,
+      "chosen": [
+        [
+          23,
+          67,
+          11
+        ]
+      ],
+      "lcm_order": 11,
+      "success": false,
+      "tail_size": 48
+    },
+    {
+      "B": 128,
+      "candidate_primes": 0,
+      "chosen": [],
+      "lcm_order": 1,
+      "success": false,
+      "tail_size": 96
+    },
+    {
+      "B": 256,
+      "candidate_primes": 1,
+      "chosen": [
+        [
+          47,
+          277,
+          23
+        ]
+      ],
+      "lcm_order": 23,
+      "success": false,
+      "tail_size": 192
+    },
+    {
+      "B": 512,
+      "candidate_primes": 1,
+      "chosen": [
+        [
+          67,
+          562,
+          33
+        ]
+      ],
+      "lcm_order": 33,
+      "success": false,
+      "tail_size": 384
+    },
+    {
+      "B": 1024,
+      "candidate_primes": 0,
+      "chosen": [],
+      "lcm_order": 1,
+      "success": false,
+      "tail_size": 768
+    },
+    {
+      "B": 2048,
+      "candidate_primes": 1,
+      "chosen": [
+        [
+          131,
+          2146,
+          65
+        ]
+      ],
+      "lcm_order": 65,
+      "success": false,
+      "tail_size": 1536
+    },
+    {
+      "B": 4096,
+      "candidate_primes": 1,
+      "chosen": [
+        [
+          191,
+          4561,
+          95
+        ]
+      ],
+      "lcm_order": 95,
+      "success": false,
+      "tail_size": 3072
+    },
+    {
+      "B": 8192,
+      "candidate_primes": 4,
+      "chosen": [
+        [
+          271,
+          9181,
+          135
+        ],
+        [
+          263,
+          8647,
+          131
+        ]
+      ],
+      "lcm_order": 17685,
+      "success": true,
+      "tail_size": 6144
+    },
+    {
+      "B": 16384,
+      "candidate_primes": 4,
+      "chosen": [
+        [
+          383,
+          18337,
+          191
+        ],
+        [
+          379,
+          17956,
+          189
+        ]
+      ],
+      "lcm_order": 36099,
+      "success": true,
+      "tail_size": 12288
+    },
+    {
+      "B": 32768,
+      "candidate_primes": 3,
+      "chosen": [
+        [
+          523,
+          34192,
+          261
+        ],
+        [
+          521,
+          33931,
+          65
+        ],
+        [
+          541,
+          36586,
+          135
+        ]
+      ],
+      "lcm_order": 50895,
+      "success": true,
+      "tail_size": 24576
+    },
+    {
+      "B": 65536,
+      "candidate_primes": 7,
+      "chosen": [
+        [
+          751,
+          70501,
+          375
+        ],
+        [
+          743,
+          69007,
+          371
+        ]
+      ],
+      "lcm_order": 139125,
+      "success": true,
+      "tail_size": 49152
+    },
+    {
+      "B": 131072,
+      "candidate_primes": 8,
+      "chosen": [
+        [
+          1063,
+          141247,
+          531
+        ],
+        [
+          1031,
+          132871,
+          515
+        ]
+      ],
+      "lcm_order": 273465,
+      "success": true,
+      "tail_size": 98304
+    },
+    {
+      "B": 262144,
+      "candidate_primes": 13,
+      "chosen": [
+        [
+          1531,
+          292996,
+          765
+        ],
+        [
+          1523,
+          289942,
+          761
+        ]
+      ],
+      "lcm_order": 582165,
+      "success": true,
+      "tail_size": 196608
+    },
+    {
+      "B": 524288,
+      "candidate_primes": 17,
+      "chosen": [
+        [
+          2131,
+          567646,
+          1065
+        ],
+        [
+          2099,
+          550726,
+          1049
+        ]
+      ],
+      "lcm_order": 1117185,
+      "success": true,
+      "tail_size": 393216
+    },
+    {
+      "B": 1048576,
+      "candidate_primes": 21,
+      "chosen": [
+        [
+          3067,
+          1175812,
+          1533
+        ],
+        [
+          3023,
+          1142317,
+          1511
+        ]
+      ],
+      "lcm_order": 2316363,
+      "success": true,
+      "tail_size": 786432
+    }
+  ]
+}

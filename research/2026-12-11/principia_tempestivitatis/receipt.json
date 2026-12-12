@@ -1,0 +1,372 @@
+{
+  "checks": 177733,
+  "games": 26244,
+  "forced": 2880,
+  "cuts": 58656,
+  "stopping": [
+    {
+      "cap": 6,
+      "depth": 4,
+      "lambda": 2,
+      "firstHitLeaves": 1,
+      "markedResidues": 4
+    },
+    {
+      "cap": 6,
+      "depth": 4,
+      "lambda": 3,
+      "firstHitLeaves": 0,
+      "markedResidues": 0
+    },
+    {
+      "cap": 6,
+      "depth": 8,
+      "lambda": 2,
+      "firstHitLeaves": 5,
+      "markedResidues": 8
+    },
+    {
+      "cap": 6,
+      "depth": 8,
+      "lambda": 3,
+      "firstHitLeaves": 1,
+      "markedResidues": 2
+    },
+    {
+      "cap": 6,
+      "depth": 12,
+      "lambda": 2,
+      "firstHitLeaves": 5,
+      "markedResidues": 8
+    },
+    {
+      "cap": 6,
+      "depth": 12,
+      "lambda": 3,
+      "firstHitLeaves": 1,
+      "markedResidues": 2
+    },
+    {
+      "cap": 8,
+      "depth": 4,
+      "lambda": 2,
+      "firstHitLeaves": 1,
+      "markedResidues": 16
+    },
+    {
+      "cap": 8,
+      "depth": 4,
+      "lambda": 3,
+      "firstHitLeaves": 0,
+      "markedResidues": 0
+    },
+    {
+      "cap": 8,
+      "depth": 8,
+      "lambda": 2,
+      "firstHitLeaves": 19,
+      "markedResidues": 46
+    },
+    {
+      "cap": 8,
+      "depth": 8,
+      "lambda": 3,
+      "firstHitLeaves": 6,
+      "markedResidues": 13
+    },
+    {
+      "cap": 8,
+      "depth": 12,
+      "lambda": 2,
+      "firstHitLeaves": 19,
+      "markedResidues": 46
+    },
+    {
+      "cap": 8,
+      "depth": 12,
+      "lambda": 3,
+      "firstHitLeaves": 6,
+      "markedResidues": 13
+    },
+    {
+      "cap": 10,
+      "depth": 4,
+      "lambda": 2,
+      "firstHitLeaves": 1,
+      "markedResidues": 64
+    },
+    {
+      "cap": 10,
+      "depth": 4,
+      "lambda": 3,
+      "firstHitLeaves": 0,
+      "markedResidues": 0
+    },
+    {
+      "cap": 10,
+      "depth": 8,
+      "lambda": 2,
+      "firstHitLeaves": 67,
+      "markedResidues": 232
+    },
+    {
+      "cap": 10,
+      "depth": 8,
+      "lambda": 3,
+      "firstHitLeaves": 31,
+      "markedResidues": 77
+    },
+    {
+      "cap": 10,
+      "depth": 12,
+      "lambda": 2,
+      "firstHitLeaves": 67,
+      "markedResidues": 232
+    },
+    {
+      "cap": 10,
+      "depth": 12,
+      "lambda": 3,
+      "firstHitLeaves": 31,
+      "markedResidues": 77
+    },
+    {
+      "cap": 12,
+      "depth": 4,
+      "lambda": 2,
+      "firstHitLeaves": 1,
+      "markedResidues": 256
+    },
+    {
+      "cap": 12,
+      "depth": 4,
+      "lambda": 3,
+      "firstHitLeaves": 0,
+      "markedResidues": 0
+    },
+    {
+      "cap": 12,
+      "depth": 8,
+      "lambda": 2,
+      "firstHitLeaves": 67,
+      "markedResidues": 928
+    },
+    {
+      "cap": 12,
+      "depth": 8,
+      "lambda": 3,
+      "firstHitLeaves": 31,
+      "markedResidues": 308
+    },
+    {
+      "cap": 12,
+      "depth": 12,
+      "lambda": 2,
+      "firstHitLeaves": 67,
+      "markedResidues": 928
+    },
+    {
+      "cap": 12,
+      "depth": 12,
+      "lambda": 3,
+      "firstHitLeaves": 136,
+      "markedResidues": 413
+    },
+    {
+      "cap": 14,
+      "depth": 4,
+      "lambda": 2,
+      "firstHitLeaves": 1,
+      "markedResidues": 1024
+    },
+    {
+      "cap": 14,
+      "depth": 4,
+      "lambda": 3,
+      "firstHitLeaves": 0,
+      "markedResidues": 0
+    },
+    {
+      "cap": 14,
+      "depth": 8,
+      "lambda": 2,
+      "firstHitLeaves": 67,
+      "markedResidues": 3712
+    },
+    {
+      "cap": 14,
+      "depth": 8,
+      "lambda": 3,
+      "firstHitLeaves": 31,
+      "markedResidues": 1232
+    },
+    {
+      "cap": 14,
+      "depth": 12,
+      "lambda": 2,
+      "firstHitLeaves": 232,
+      "markedResidues": 4042
+    },
+    {
+      "cap": 14,
+      "depth": 12,
+      "lambda": 3,
+      "firstHitLeaves": 136,
+      "markedResidues": 1652
+    }
+  ],
+  "surv": [
+    {
+      "h": 1,
+      "steps": 5,
+      "seeds": 10000,
+      "nonDescenders": 1484
+    },
+    {
+      "h": 2,
+      "steps": 10,
+      "seeds": 10000,
+      "nonDescenders": 648
+    },
+    {
+      "h": 3,
+      "steps": 15,
+      "seeds": 10000,
+      "nonDescenders": 335
+    },
+    {
+      "h": 4,
+      "steps": 20,
+      "seeds": 10000,
+      "nonDescenders": 191
+    }
+  ],
+  "falseAlarm": {
+    "seed": 27,
+    "firstAlarm": 5,
+    "state": 107,
+    "remainingStepsTo1": 36
+  },
+  "cycles": [
+    {
+      "base": 2,
+      "order": 1,
+      "period": 2,
+      "firstAlarmDepth": 1
+    },
+    {
+      "base": 2,
+      "order": 2,
+      "period": 4,
+      "firstAlarmDepth": 2
+    },
+    {
+      "base": 2,
+      "order": 3,
+      "period": 8,
+      "firstAlarmDepth": 3
+    },
+    {
+      "base": 2,
+      "order": 4,
+      "period": 16,
+      "firstAlarmDepth": 4
+    },
+    {
+      "base": 2,
+      "order": 5,
+      "period": 32,
+      "firstAlarmDepth": 5
+    },
+    {
+      "base": 2,
+      "order": 6,
+      "period": 64,
+      "firstAlarmDepth": 6
+    },
+    {
+      "base": 2,
+      "order": 7,
+      "period": 128,
+      "firstAlarmDepth": 7
+    },
+    {
+      "base": 2,
+      "order": 8,
+      "period": 256,
+      "firstAlarmDepth": 8
+    },
+    {
+      "base": 3,
+      "order": 1,
+      "period": 3,
+      "firstAlarmDepth": 1
+    },
+    {
+      "base": 3,
+      "order": 2,
+      "period": 9,
+      "firstAlarmDepth": 2
+    },
+    {
+      "base": 3,
+      "order": 3,
+      "period": 27,
+      "firstAlarmDepth": 3
+    },
+    {
+      "base": 3,
+      "order": 4,
+      "period": 81,
+      "firstAlarmDepth": 4
+    },
+    {
+      "base": 3,
+      "order": 5,
+      "period": 243,
+      "firstAlarmDepth": 5
+    },
+    {
+      "base": 4,
+      "order": 1,
+      "period": 4,
+      "firstAlarmDepth": 1
+    },
+    {
+      "base": 4,
+      "order": 2,
+      "period": 16,
+      "firstAlarmDepth": 2
+    },
+    {
+      "base": 4,
+      "order": 3,
+      "period": 64,
+      "firstAlarmDepth": 3
+    },
+    {
+      "base": 4,
+      "order": 4,
+      "period": 256,
+      "firstAlarmDepth": 4
+    },
+    {
+      "base": 16,
+      "order": 1,
+      "period": 16,
+      "firstAlarmDepth": 1
+    },
+    {
+      "base": 16,
+      "order": 2,
+      "period": 256,
+      "firstAlarmDepth": 2
+    },
+    {
+      "base": 16,
+      "order": 3,
+      "period": 4096,
+      "firstAlarmDepth": 3
+    }
+  ]
+}

@@ -1,0 +1,690 @@
+{
+  "checks": 4731462,
+  "counts": {
+    "aperture domain": 56,
+    "denominator cap": 944,
+    "exact predicted valuation": 1891940,
+    "exact predicted leading digit": 1891940,
+    "full joint rotation injective": 500,
+    "joint cycle closes": 500,
+    "clean joint step": 945470,
+    "literal vs block-cycle histogram": 28,
+    "exact reference TV bound": 28,
+    "unfinished cycle bound": 28,
+    "selected sum Green upper": 28
+  },
+  "rows": [
+    {
+      "B": 32,
+      "divisor": 4,
+      "j3": 1,
+      "j5": 1,
+      "grid3": 1,
+      "grid5": 1,
+      "product": 1,
+      "blocks": 7,
+      "unfinished": 0,
+      "TV": [
+        0,
+        64
+      ],
+      "green": 0.031796875,
+      "ternaryValuations": [
+        3,
+        5
+      ],
+      "quinaryValuations": [
+        3,
+        3
+      ]
+    },
+    {
+      "B": 32,
+      "divisor": 5,
+      "j3": 1,
+      "j5": 1,
+      "grid3": 1,
+      "grid5": 1,
+      "product": 1,
+      "blocks": 7,
+      "unfinished": 0,
+      "TV": [
+        0,
+        64
+      ],
+      "green": 0.031796875,
+      "ternaryValuations": [
+        3,
+        5
+      ],
+      "quinaryValuations": [
+        3,
+        3
+      ]
+    },
+    {
+      "B": 50,
+      "divisor": 4,
+      "j3": 1,
+      "j5": 1,
+      "grid3": 1,
+      "grid5": 1,
+      "product": 1,
+      "blocks": 12,
+      "unfinished": 0,
+      "TV": [
+        0,
+        100
+      ],
+      "green": 0.021136,
+      "ternaryValuations": [
+        3,
+        6
+      ],
+      "quinaryValuations": [
+        3,
+        4
+      ]
+    },
+    {
+      "B": 50,
+      "divisor": 5,
+      "j3": 1,
+      "j5": 1,
+      "grid3": 1,
+      "grid5": 1,
+      "product": 1,
+      "blocks": 12,
+      "unfinished": 0,
+      "TV": [
+        0,
+        100
+      ],
+      "green": 0.021136,
+      "ternaryValuations": [
+        3,
+        6
+      ],
+      "quinaryValuations": [
+        3,
+        4
+      ]
+    },
+    {
+      "B": 92,
+      "divisor": 4,
+      "j3": 2,
+      "j5": 1,
+      "grid3": 3,
+      "grid5": 1,
+      "product": 3,
+      "blocks": 2,
+      "unfinished": 2,
+      "TV": [
+        4,
+        552
+      ],
+      "green": 0.009268010922,
+      "ternaryValuations": [
+        6,
+        6
+      ],
+      "quinaryValuations": [
+        4,
+        4
+      ]
+    },
+    {
+      "B": 92,
+      "divisor": 5,
+      "j3": 1,
+      "j5": 1,
+      "grid3": 1,
+      "grid5": 1,
+      "product": 1,
+      "blocks": 1,
+      "unfinished": 0,
+      "TV": [
+        0,
+        184
+      ],
+      "green": 0.083333333333,
+      "ternaryValuations": [
+        6,
+        6
+      ],
+      "quinaryValuations": [
+        4,
+        4
+      ]
+    },
+    {
+      "B": 200,
+      "divisor": 4,
+      "j3": 2,
+      "j5": 1,
+      "grid3": 3,
+      "grid5": 1,
+      "product": 3,
+      "blocks": 7,
+      "unfinished": 5,
+      "TV": [
+        12,
+        1200
+      ],
+      "green": 0.002910296296,
+      "ternaryValuations": [
+        6,
+        6
+      ],
+      "quinaryValuations": [
+        4,
+        5
+      ]
+    },
+    {
+      "B": 200,
+      "divisor": 5,
+      "j3": 1,
+      "j5": 1,
+      "grid3": 1,
+      "grid5": 1,
+      "product": 1,
+      "blocks": 4,
+      "unfinished": 0,
+      "TV": [
+        0,
+        400
+      ],
+      "green": 0.018420666666,
+      "ternaryValuations": [
+        6,
+        6
+      ],
+      "quinaryValuations": [
+        4,
+        5
+      ]
+    },
+    {
+      "B": 511,
+      "divisor": 4,
+      "j3": 2,
+      "j5": 1,
+      "grid3": 3,
+      "grid5": 1,
+      "product": 3,
+      "blocks": 26,
+      "unfinished": 19,
+      "TV": [
+        4,
+        3066
+      ],
+      "green": 0.007642582897,
+      "ternaryValuations": [
+        5,
+        8
+      ],
+      "quinaryValuations": [
+        5,
+        5
+      ]
+    },
+    {
+      "B": 511,
+      "divisor": 5,
+      "j3": 2,
+      "j5": 1,
+      "grid3": 3,
+      "grid5": 1,
+      "product": 3,
+      "blocks": 26,
+      "unfinished": 19,
+      "TV": [
+        4,
+        3066
+      ],
+      "green": 0.007642582897,
+      "ternaryValuations": [
+        5,
+        8
+      ],
+      "quinaryValuations": [
+        5,
+        5
+      ]
+    },
+    {
+      "B": 821,
+      "divisor": 4,
+      "j3": 2,
+      "j5": 2,
+      "grid3": 3,
+      "grid5": 5,
+      "product": 15,
+      "blocks": 7,
+      "unfinished": 41,
+      "TV": [
+        412,
+        24630
+      ],
+      "green": 0.000325183449,
+      "ternaryValuations": [
+        8,
+        8
+      ],
+      "quinaryValuations": [
+        5,
+        5
+      ]
+    },
+    {
+      "B": 821,
+      "divisor": 5,
+      "j3": 2,
+      "j5": 1,
+      "grid3": 3,
+      "grid5": 1,
+      "product": 3,
+      "blocks": 3,
+      "unfinished": 2,
+      "TV": [
+        8,
+        4926
+      ],
+      "green": 0.007713587815,
+      "ternaryValuations": [
+        8,
+        8
+      ],
+      "quinaryValuations": [
+        5,
+        5
+      ]
+    },
+    {
+      "B": 1493,
+      "divisor": 4,
+      "j3": 2,
+      "j5": 2,
+      "grid3": 3,
+      "grid5": 5,
+      "product": 15,
+      "blocks": 14,
+      "unfinished": 68,
+      "TV": [
+        300,
+        44790
+      ],
+      "green": 0.000233972484,
+      "ternaryValuations": [
+        8,
+        8
+      ],
+      "quinaryValuations": [
+        5,
+        6
+      ]
+    },
+    {
+      "B": 1493,
+      "divisor": 5,
+      "j3": 2,
+      "j5": 1,
+      "grid3": 3,
+      "grid5": 1,
+      "product": 3,
+      "blocks": 6,
+      "unfinished": 2,
+      "TV": [
+        8,
+        8958
+      ],
+      "green": 0.005822813525,
+      "ternaryValuations": [
+        8,
+        8
+      ],
+      "quinaryValuations": [
+        5,
+        6
+      ]
+    },
+    {
+      "B": 4096,
+      "divisor": 4,
+      "j3": 2,
+      "j5": 2,
+      "grid3": 3,
+      "grid5": 5,
+      "product": 15,
+      "blocks": 29,
+      "unfinished": 121,
+      "TV": [
+        442,
+        122880
+      ],
+      "green": 0.000163443296,
+      "ternaryValuations": [
+        7,
+        10
+      ],
+      "quinaryValuations": [
+        6,
+        6
+      ]
+    },
+    {
+      "B": 4096,
+      "divisor": 5,
+      "j3": 2,
+      "j5": 2,
+      "grid3": 3,
+      "grid5": 5,
+      "product": 15,
+      "blocks": 29,
+      "unfinished": 121,
+      "TV": [
+        442,
+        122880
+      ],
+      "green": 0.000163443296,
+      "ternaryValuations": [
+        7,
+        10
+      ],
+      "quinaryValuations": [
+        6,
+        6
+      ]
+    },
+    {
+      "B": 7382,
+      "divisor": 4,
+      "j3": 3,
+      "j5": 2,
+      "grid3": 9,
+      "grid5": 5,
+      "product": 45,
+      "blocks": 15,
+      "unfinished": 317,
+      "TV": [
+        3756,
+        664380
+      ],
+      "green": 0.000018585432,
+      "ternaryValuations": [
+        10,
+        10
+      ],
+      "quinaryValuations": [
+        6,
+        7
+      ]
+    },
+    {
+      "B": 7382,
+      "divisor": 5,
+      "j3": 2,
+      "j5": 2,
+      "grid3": 3,
+      "grid5": 5,
+      "product": 15,
+      "blocks": 12,
+      "unfinished": 32,
+      "TV": [
+        156,
+        221460
+      ],
+      "green": 0.000232029511,
+      "ternaryValuations": [
+        10,
+        10
+      ],
+      "quinaryValuations": [
+        6,
+        7
+      ]
+    },
+    {
+      "B": 10000,
+      "divisor": 4,
+      "j3": 3,
+      "j5": 2,
+      "grid3": 9,
+      "grid5": 5,
+      "product": 45,
+      "blocks": 9,
+      "unfinished": 190,
+      "TV": [
+        1730,
+        900000
+      ],
+      "green": 0.000041190765,
+      "ternaryValuations": [
+        10,
+        10
+      ],
+      "quinaryValuations": [
+        7,
+        7
+      ]
+    },
+    {
+      "B": 10000,
+      "divisor": 5,
+      "j3": 2,
+      "j5": 2,
+      "grid3": 3,
+      "grid5": 5,
+      "product": 15,
+      "blocks": 4,
+      "unfinished": 40,
+      "TV": [
+        230,
+        300000
+      ],
+      "green": 0.000370423555,
+      "ternaryValuations": [
+        10,
+        10
+      ],
+      "quinaryValuations": [
+        7,
+        7
+      ]
+    },
+    {
+      "B": 32768,
+      "divisor": 4,
+      "j3": 3,
+      "j5": 2,
+      "grid3": 9,
+      "grid5": 5,
+      "product": 45,
+      "blocks": 70,
+      "unfinished": 683,
+      "TV": [
+        6998,
+        2949120
+      ],
+      "green": 0.00000732733,
+      "ternaryValuations": [
+        9,
+        11
+      ],
+      "quinaryValuations": [
+        7,
+        8
+      ]
+    },
+    {
+      "B": 32768,
+      "divisor": 5,
+      "j3": 2,
+      "j5": 2,
+      "grid3": 3,
+      "grid5": 5,
+      "product": 15,
+      "blocks": 30,
+      "unfinished": 173,
+      "TV": [
+        616,
+        983040
+      ],
+      "green": 0.0001085784,
+      "ternaryValuations": [
+        9,
+        11
+      ],
+      "quinaryValuations": [
+        7,
+        8
+      ]
+    },
+    {
+      "B": 65536,
+      "divisor": 4,
+      "j3": 3,
+      "j5": 2,
+      "grid3": 9,
+      "grid5": 5,
+      "product": 45,
+      "blocks": 18,
+      "unfinished": 376,
+      "TV": [
+        1810,
+        5898240
+      ],
+      "green": 0.0000411531,
+      "ternaryValuations": [
+        11,
+        12
+      ],
+      "quinaryValuations": [
+        8,
+        8
+      ]
+    },
+    {
+      "B": 65536,
+      "divisor": 5,
+      "j3": 3,
+      "j5": 2,
+      "grid3": 9,
+      "grid5": 5,
+      "product": 45,
+      "blocks": 18,
+      "unfinished": 376,
+      "TV": [
+        1810,
+        5898240
+      ],
+      "green": 0.0000411531,
+      "ternaryValuations": [
+        11,
+        12
+      ],
+      "quinaryValuations": [
+        8,
+        8
+      ]
+    },
+    {
+      "B": 100003,
+      "divisor": 4,
+      "j3": 3,
+      "j5": 2,
+      "grid3": 9,
+      "grid5": 5,
+      "product": 45,
+      "blocks": 12,
+      "unfinished": 193,
+      "TV": [
+        3352,
+        9000270
+      ],
+      "green": 0.000035852395,
+      "ternaryValuations": [
+        12,
+        12
+      ],
+      "quinaryValuations": [
+        8,
+        8
+      ]
+    },
+    {
+      "B": 100003,
+      "divisor": 5,
+      "j3": 3,
+      "j5": 2,
+      "grid3": 9,
+      "grid5": 5,
+      "product": 45,
+      "blocks": 12,
+      "unfinished": 193,
+      "TV": [
+        3352,
+        9000270
+      ],
+      "green": 0.000035852395,
+      "ternaryValuations": [
+        12,
+        12
+      ],
+      "quinaryValuations": [
+        8,
+        8
+      ]
+    },
+    {
+      "B": 250001,
+      "divisor": 4,
+      "j3": 3,
+      "j5": 2,
+      "grid3": 9,
+      "grid5": 5,
+      "product": 45,
+      "blocks": 54,
+      "unfinished": 881,
+      "TV": [
+        3196,
+        22500090
+      ],
+      "green": 0.000013825979,
+      "ternaryValuations": [
+        11,
+        13
+      ],
+      "quinaryValuations": [
+        9,
+        9
+      ]
+    },
+    {
+      "B": 250001,
+      "divisor": 5,
+      "j3": 3,
+      "j5": 2,
+      "grid3": 9,
+      "grid5": 5,
+      "product": 45,
+      "blocks": 54,
+      "unfinished": 881,
+      "TV": [
+        3196,
+        22500090
+      ],
+      "green": 0.000013825979,
+      "ternaryValuations": [
+        11,
+        13
+      ],
+      "quinaryValuations": [
+        9,
+        9
+      ]
+    }
+  ]
+}

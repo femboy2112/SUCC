@@ -1,0 +1,121 @@
+{
+  "checks": 500541,
+  "counts": {
+    "prime certificate": 3,
+    "base order": 3,
+    "order lift and birth parity": 3,
+    "exhaustive nonzero leading coefficient": 32904,
+    "actual Fraction denominator exponent": 4062,
+    "literal denominator cap": 332465,
+    "sparse vs Fraction": 137,
+    "dense actual 65537 leading nonzero": 31808,
+    "65537 sparse vs dense": 10,
+    "large actual birth unit": 6,
+    "actual clean birth transport": 22,
+    "local stride-eight cycle": 65819,
+    "local stride-eight closure": 5,
+    "local log recovers offset": 45,
+    "five-bank CRT offset recovery": 9,
+    "clean phase kickback": 32744,
+    "invariance kills selected character": 492,
+    "locked reversible source": 4
+  },
+  "certificates": [
+    {
+      "p": 17,
+      "d": 2,
+      "entries": 8,
+      "last": 5,
+      "table_sha256": "27deb7b55b48bc15bab4c25fb59c29bacf2e6b7deb78f9637eda83d363a2984e",
+      "table": [
+        [
+          1,
+          13
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          14,
+          5
+        ]
+      ]
+    },
+    {
+      "p": 257,
+      "d": 4,
+      "entries": 128,
+      "last": 236,
+      "table_sha256": "cd4cf6b941e840be7a155cc9a7d81be51374a84653693322ef98cb7e72073296",
+      "table": null
+    },
+    {
+      "p": 65537,
+      "d": 8,
+      "entries": 32768,
+      "last": 940,
+      "table_sha256": "730922367f6cf0bd6069faa33596e48cbcb9d0c4f397aa51239a0a36b5418906",
+      "table": null
+    }
+  ],
+  "large_clock_points": [
+    {
+      "p": 17,
+      "m": 2,
+      "B": "37",
+      "residue": 208
+    },
+    {
+      "p": 17,
+      "m": 3,
+      "B": "615",
+      "residue": 208
+    },
+    {
+      "p": 257,
+      "m": 2,
+      "B": "8257",
+      "residue": 45750
+    },
+    {
+      "p": 257,
+      "m": 3,
+      "B": "2121825",
+      "residue": 45750
+    },
+    {
+      "p": 65537,
+      "m": 2,
+      "B": "536887297",
+      "residue": 985676484
+    },
+    {
+      "p": 65537,
+      "m": 3,
+      "B": "35185982726145",
+      "residue": 985676484
+    }
+  ],
+  "product_grid": 4294967295
+}
