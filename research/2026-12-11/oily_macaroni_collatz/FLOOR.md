@@ -1,6 +1,6 @@
 # A height-dependent bound on the real carry before a repeat
 
-**F1–F3 · DISCLOSED / local proofs.** This combines the selected path estimate of [D4](DIAGONAL.md) with [SV-4 and SV-5b](SURVIVORS.md). It improves the width in SV-5b at very long horizons for prefixes with distinct inputs. We use a short elementary sparsity proof below. Stronger results on the sparsity input exist, for example [paper 28, v3, §§1, 6](https://rstation.ai/problems/collatz/papers/28/v3). We need no power improvement from that preprint.
+**F1–F3 · DISCLOSED / local proofs.** This combines the selected path estimate of [D4](DIAGONAL.md) with [SV-4 and SV-5b](SURVIVORS.md). It improves the width in SV-5b at very long horizons for prefixes with distinct inputs. We use a short elementary sparsity proof below. Stronger results on the sparsity input exist, for example [paper 28, v3, §§1, 6](https://rstation.ai/problems/collatz/papers/28). We need no power improvement from that preprint.
 
 Write $\theta=\log_2 3$, $\alpha=1/\theta$ and $h=H_2(\alpha)=0.94995\ldots$, with $H_2$ the binary entropy in bits. A simple list is a list of distinct positive integers in successive orbit order. For a simple list of **inputs** the very next output may repeat an input.
 
