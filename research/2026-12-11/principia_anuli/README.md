@@ -35,7 +35,7 @@ Research date 2026-12-11. Additive draft on Main XXVIII 129234acb83f00ba3f25647b
 
 ## Next verdict-changing step
 
-Prove decay of the coherence spectrum (AN-C1) from the ternary recursion: the i = 0 corollary reduces ε_{j+1}/ε_j → 2/3 to equidistribution of the signed class sums A_j(·; 3), and the full recursion is a transfer operator on ℤ₃-residues whose contraction on mean-zero data would be a **binary-place mixing theorem for the Collatz conjugacy** — the counterpart at the prime 2 of the 3-adic mixing used by Tao. Cheapest next step: extend the exact class-resolved sums to j ≈ 32 at 3-adic resolution 3³ and test whether ‖A_j(·;3^i) − mean‖₂ / 2^(j/2) stays bounded; a bounded ratio is the precise form of the conjecture, growth refutes it.
+Prove decay of the coherence spectrum (AN-C1) from the ternary recursion: the i = 0 corollary reduces ε_{j+1}/ε_j → 2/3 to equidistribution of the signed class sums A_j(·; 3), and the full recursion is a transfer operator on ℤ₃-residues whose contraction on mean-zero data would be a **binary-place mixing theorem for the Collatz conjugacy** — the counterpart at the prime 2 of the 3-adic mixing used by Tao. The precise form of the conjecture is boundedness of A_j(·;3^i) at the scale 2^(j/2); OBSERVED for j ≤ 21 at i ≤ 1 (A_j/2^(j/2) ∈ [0.44, 2.13], centered class sums below 0.65). Cheapest next step: a chunked direct enumeration to j ≈ 30 (about j·2^j operations; the recursion does not shorten it) recording the class-resolved sums at resolutions 3, 9, 27 — growth of the normalized sums refutes the conjecture, persistence of the positive mean of A_j/2^(j/2) would be a second-order structure worth a proof.
 
 ## Files
 

@@ -113,9 +113,13 @@ def probe_spectrum(Y):
             lhs = c.class_sums(Y[j + 1], 3**i)
             rhs = c.ternary_recursion_rhs(c.class_sums(Y[j], 3**i), c.class_sums(Y[j], 3 ** (i + 1)), j, i)
             ok(S, lhs == rhs, "class-resolved ternary recursion")
+    cls3 = [c.class_sums(Y[j], 3) for j in range(J + 1)]
+    noise = [[j, A[j] / 2 ** (j / 2), [round((v - A[j] / 3) / 2 ** (j / 2), 3) for v in cls3[j]]] for j in range(8, J + 1)]
     n = len(A_EXACT)
     rho = Fraction(3 * sum((1 << j) * A_EXACT[j] for j in range(n)), 4**n - 1)
     return {"A_j": A_EXACT, "eps_j": [A_EXACT[j] / 2**j for j in range(n)],
+            "A_j(c;3) for j <= J": cls3,
+            "OBSERVED (j, A_j/2^(j/2), centered class sums /2^(j/2))": noise,
             "A_j source": f"j <= {J} recomputed here in pure Python; j <= 23 from the numpy replay recorded in VALIDATION.md",
             "rho_24 = Corr(x, Q_24(x))": [rho.numerator, rho.denominator, float(rho)],
             "V_minus / (V_plus + V_minus) at n = 24": float((1 - rho) / 2)}
