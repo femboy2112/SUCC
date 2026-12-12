@@ -1,0 +1,474 @@
+{
+  "assertions": 465404,
+  "sourceThrough": 511,
+  "crtClocks": [
+    1,
+    2,
+    3,
+    7,
+    16,
+    31,
+    64,
+    127,
+    255,
+    511
+  ],
+  "lateNonzeroShadowForcesViolatingLocalSupport": 488,
+  "rows": [
+    {
+      "B": 8,
+      "cls": 1,
+      "old": 1,
+      "fresh": 4,
+      "distinct": 8,
+      "sparseDistinct": 8,
+      "phasePrimes": [
+        41
+      ],
+      "flagPrimes": [
+        73,
+        89,
+        97,
+        113
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 2,
+      "sparseMaxGap": 2,
+      "oldLogProduct": 3.713572066704308,
+      "meanActiveLogWeight": 11.482174926709481,
+      "oldMarginalEntropySum": 1.559581156259877,
+      "rawValidated": true
+    },
+    {
+      "B": 8,
+      "cls": 5,
+      "old": 3,
+      "fresh": 2,
+      "distinct": 8,
+      "sparseDistinct": 8,
+      "phasePrimes": [
+        37
+      ],
+      "flagPrimes": [
+        101,
+        109
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 5,
+      "sparseMaxGap": 5,
+      "oldLogProduct": 11.692083690369657,
+      "meanActiveLogWeight": 14.595590854742415,
+      "oldMarginalEntropySum": 6.238324625039507,
+      "rawValidated": true
+    },
+    {
+      "B": 16,
+      "cls": 1,
+      "old": 4,
+      "fresh": 4,
+      "distinct": 16,
+      "sparseDistinct": 13,
+      "phasePrimes": [
+        73
+      ],
+      "flagPrimes": [
+        137,
+        233
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 7,
+      "sparseMaxGap": 12,
+      "oldLogProduct": 18.081194608096254,
+      "meanActiveLogWeight": 25.71278449088063,
+      "oldMarginalEntropySum": 8.858863931738727,
+      "rawValidated": true
+    },
+    {
+      "B": 16,
+      "cls": 5,
+      "old": 2,
+      "fresh": 6,
+      "distinct": 16,
+      "sparseDistinct": 16,
+      "phasePrimes": [
+        101
+      ],
+      "flagPrimes": [
+        157,
+        173
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 4,
+      "sparseMaxGap": 10,
+      "oldLogProduct": 9.306468399070404,
+      "meanActiveLogWeight": 26.639545460299754,
+      "oldMarginalEntropySum": 4.93867366148961,
+      "rawValidated": true
+    },
+    {
+      "B": 32,
+      "cls": 1,
+      "old": 4,
+      "fresh": 10,
+      "distinct": 32,
+      "sparseDistinct": 32,
+      "phasePrimes": [
+        137
+      ],
+      "flagPrimes": [
+        281,
+        313,
+        353,
+        409,
+        449
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 6,
+      "sparseMaxGap": 7,
+      "oldLogProduct": 21.11850650178937,
+      "meanActiveLogWeight": 51.92190591129794,
+      "oldMarginalEntropySum": 11.058770946557159,
+      "rawValidated": true
+    },
+    {
+      "B": 32,
+      "cls": 5,
+      "old": 6,
+      "fresh": 10,
+      "distinct": 32,
+      "sparseDistinct": 32,
+      "phasePrimes": [
+        149
+      ],
+      "flagPrimes": [
+        293,
+        317,
+        349,
+        389,
+        421
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 6,
+      "sparseMaxGap": 11,
+      "oldLogProduct": 31.1289064693496,
+      "meanActiveLogWeight": 66.02836181854897,
+      "oldMarginalEntropySum": 19.31001202872261,
+      "rawValidated": true
+    },
+    {
+      "B": 64,
+      "cls": 1,
+      "old": 10,
+      "fresh": 18,
+      "distinct": 64,
+      "sparseDistinct": 64,
+      "phasePrimes": [
+        281
+      ],
+      "flagPrimes": [
+        569,
+        641,
+        761,
+        953
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 11,
+      "sparseMaxGap": 24,
+      "oldLogProduct": 58.9303055220431,
+      "meanActiveLogWeight": 117.54764849028504,
+      "oldMarginalEntropySum": 32.195676598500675,
+      "rawValidated": true
+    },
+    {
+      "B": 64,
+      "cls": 5,
+      "old": 11,
+      "fresh": 19,
+      "distinct": 64,
+      "sparseDistinct": 64,
+      "phasePrimes": [
+        269
+      ],
+      "flagPrimes": [
+        653,
+        701,
+        773,
+        829
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 8,
+      "sparseMaxGap": 24,
+      "oldLogProduct": 64.79044812806497,
+      "meanActiveLogWeight": 127.27037275375224,
+      "oldMarginalEntropySum": 42.94918382545122,
+      "rawValidated": true
+    },
+    {
+      "B": 128,
+      "cls": 1,
+      "old": 18,
+      "fresh": 31,
+      "distinct": 128,
+      "sparseDistinct": 128,
+      "phasePrimes": [
+        521
+      ],
+      "flagPrimes": [
+        1153,
+        1289,
+        1409,
+        1553,
+        1657,
+        1801,
+        1913
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 10,
+      "sparseMaxGap": 18,
+      "oldLogProduct": 118.98853327245416,
+      "meanActiveLogWeight": 238.34852004277906,
+      "oldMarginalEntropySum": 72.42725040252876,
+      "rawValidated": true
+    },
+    {
+      "B": 128,
+      "cls": 5,
+      "old": 20,
+      "fresh": 35,
+      "distinct": 128,
+      "sparseDistinct": 128,
+      "phasePrimes": [
+        541
+      ],
+      "flagPrimes": [
+        1181,
+        1277,
+        1429,
+        1549,
+        1669,
+        1789,
+        1933
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 9,
+      "sparseMaxGap": 20,
+      "oldLogProduct": 132.75827082943096,
+      "meanActiveLogWeight": 257.11354793720244,
+      "oldMarginalEntropySum": 93.61682208262934,
+      "rawValidated": true
+    },
+    {
+      "B": 256,
+      "cls": 1,
+      "old": 31,
+      "fresh": 64,
+      "distinct": 256,
+      "sparseDistinct": 256,
+      "phasePrimes": [
+        1033
+      ],
+      "flagPrimes": [
+        2297,
+        2593,
+        2833,
+        3089,
+        3329,
+        3593,
+        3833
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 14,
+      "sparseMaxGap": 37,
+      "oldLogProduct": 225.9406739684238,
+      "meanActiveLogWeight": 489.63486645805534,
+      "oldMarginalEntropySum": 143.6422222146865,
+      "rawValidated": true
+    },
+    {
+      "B": 256,
+      "cls": 5,
+      "old": 35,
+      "fresh": 62,
+      "distinct": 256,
+      "sparseDistinct": 256,
+      "phasePrimes": [
+        1061
+      ],
+      "flagPrimes": [
+        2309,
+        2557,
+        2837,
+        3109,
+        3373,
+        3581,
+        3853
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 10,
+      "sparseMaxGap": 35,
+      "oldLogProduct": 256.176244525561,
+      "meanActiveLogWeight": 506.6330998290706,
+      "oldMarginalEntropySum": 181.81901411532897,
+      "rawValidated": true
+    },
+    {
+      "B": 512,
+      "cls": 1,
+      "old": 64,
+      "fresh": 115,
+      "distinct": 512,
+      "sparseDistinct": 512,
+      "phasePrimes": [
+        2081
+      ],
+      "flagPrimes": [
+        4649,
+        5113,
+        5641,
+        6217,
+        6673,
+        7177,
+        7673
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 15,
+      "sparseMaxGap": 72,
+      "oldLogProduct": 511.550833479546,
+      "meanActiveLogWeight": 1007.329647265511,
+      "oldMarginalEntropySum": 343.41308530528687,
+      "rawValidated": false
+    },
+    {
+      "B": 512,
+      "cls": 5,
+      "old": 63,
+      "fresh": 118,
+      "distinct": 512,
+      "sparseDistinct": 512,
+      "phasePrimes": [
+        2053
+      ],
+      "flagPrimes": [
+        4621,
+        5189,
+        5653,
+        6173,
+        6653,
+        7213,
+        7717
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 16,
+      "sparseMaxGap": 71,
+      "oldLogProduct": 504.42178554556966,
+      "meanActiveLogWeight": 1008.9157135869423,
+      "oldMarginalEntropySum": 376.284844680129,
+      "rawValidated": false
+    },
+    {
+      "B": 1024,
+      "cls": 1,
+      "old": 115,
+      "fresh": 216,
+      "distinct": 1024,
+      "sparseDistinct": 1024,
+      "phasePrimes": [
+        4201
+      ],
+      "flagPrimes": [
+        9209,
+        10273,
+        11257,
+        12281,
+        13313,
+        14369,
+        15361
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 20,
+      "sparseMaxGap": 133,
+      "oldLogProduct": 1000.5322327802836,
+      "meanActiveLogWeight": 1983.212116771524,
+      "oldMarginalEntropySum": 691.2647894616412,
+      "rawValidated": false
+    },
+    {
+      "B": 1024,
+      "cls": 5,
+      "old": 118,
+      "fresh": 215,
+      "distinct": 1024,
+      "sparseDistinct": 1024,
+      "phasePrimes": [
+        4133
+      ],
+      "flagPrimes": [
+        9221,
+        10253,
+        11261,
+        12301,
+        13309,
+        14341,
+        15373
+      ],
+      "unresolved": 0,
+      "fullMaxGap": 15,
+      "sparseMaxGap": 130,
+      "oldLogProduct": 1027.3346454855239,
+      "meanActiveLogWeight": 2061.9097139870833,
+      "oldMarginalEntropySum": 775.3230702598839,
+      "rawValidated": false
+    }
+  ],
+  "apertures": [
+    {
+      "B": 8,
+      "log10H": 4.653646591254663,
+      "log10MinimumGap": -9.811238040377916,
+      "log10CoarseQGTLower": 6.736082425343482,
+      "log10SpacingQGTLower": 10.63641771258838,
+      "shadowTent": 14.987690750787594
+    },
+    {
+      "B": 16,
+      "log10H": 12.654427900392268,
+      "log10MinimumGap": -23.76085544664417,
+      "log10CoarseQGTLower": 15.398850172563936,
+      "log10SpacingQGTLower": 24.348847660463907,
+      "shadowTent": 14.996551969510563
+    },
+    {
+      "B": 32,
+      "log10H": 25.26653555096226,
+      "log10MinimumGap": -51.28728722035572,
+      "log10CoarseQGTLower": 28.641498692691112,
+      "log10SpacingQGTLower": 51.99380442894812,
+      "shadowTent": 14.999122400699568
+    },
+    {
+      "B": 64,
+      "log10H": 53.018393469847226,
+      "log10MinimumGap": -106.88354771556706,
+      "log10CoarseQGTLower": 57.009314322814696,
+      "log10SpacingQGTLower": 107.34807062609443,
+      "shadowTent": 14.999778502630809
+    },
+    {
+      "B": 128,
+      "log10H": 106.8138126153198,
+      "log10MinimumGap": -218.803339779289,
+      "log10CoarseQGTLower": 111.41365981129202,
+      "log10SpacingQGTLower": 219.54736349101867,
+      "shadowTent": 14.999944435206944
+    },
+    {
+      "B": 256,
+      "log10H": 220.86479189815265,
+      "log10MinimumGap": -439.3063620162309,
+      "log10CoarseQGTLower": 226.07011201308086,
+      "log10SpacingQGTLower": 439.70380342253924,
+      "shadowTent": 14.99998610909608
+    }
+  ],
+  "note": "Exact rational source, anchors and 3-primary shadows through 511; larger rows use proved prime transport formulas. Entropy/log/QGT numbers are floating illustrations. No normality inference."
+}

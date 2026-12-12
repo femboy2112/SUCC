@@ -1,0 +1,400 @@
+{
+  "assertions": 93618,
+  "parityDepth": 12,
+  "railDepth": 128,
+  "ternaryDepth": 8,
+  "rows": [
+    {
+      "n": 0,
+      "B": "1",
+      "variance": "0",
+      "sumC": "0",
+      "sumC2": "0"
+    },
+    {
+      "n": 1,
+      "B": "2",
+      "variance": "1",
+      "sumC": "1",
+      "sumC2": "1"
+    },
+    {
+      "n": 2,
+      "B": "4",
+      "variance": "5",
+      "sumC": "8",
+      "sumC2": "30"
+    },
+    {
+      "n": 3,
+      "B": "8",
+      "variance": "21",
+      "sumC": "48",
+      "sumC2": "556"
+    },
+    {
+      "n": 4,
+      "B": "16",
+      "variance": "85",
+      "sumC": "256",
+      "sumC2": "8376"
+    },
+    {
+      "n": 5,
+      "B": "32",
+      "variance": "341",
+      "sumC": "1280",
+      "sumC2": "112432"
+    },
+    {
+      "n": 6,
+      "B": "64",
+      "variance": "1365",
+      "sumC": "6144",
+      "sumC2": "1402848"
+    },
+    {
+      "n": 7,
+      "B": "128",
+      "variance": "5461",
+      "sumC": "28672",
+      "sumC2": "16649920"
+    },
+    {
+      "n": 8,
+      "B": "256",
+      "variance": "21845",
+      "sumC": "131072",
+      "sumC2": "190616448"
+    },
+    {
+      "n": 9,
+      "B": "512",
+      "variance": "87381",
+      "sumC": "589824",
+      "sumC2": "2124268288"
+    },
+    {
+      "n": 10,
+      "B": "1024",
+      "variance": "349525",
+      "sumC": "2621440",
+      "sumC2": "23188839936"
+    },
+    {
+      "n": 11,
+      "B": "2048",
+      "variance": "1398101",
+      "sumC": "11534336",
+      "sumC2": "249068268544"
+    },
+    {
+      "n": 12,
+      "B": "4096",
+      "variance": "5592405",
+      "sumC": "50331648",
+      "sumC2": "2641006540800"
+    }
+  ],
+  "rail": [
+    {
+      "n": 1,
+      "variance": "1",
+      "collatzSignal": "1",
+      "realizedNumerator": "1",
+      "realizedDenominator": "4"
+    },
+    {
+      "n": 2,
+      "variance": "5",
+      "collatzSignal": "7",
+      "realizedNumerator": "7",
+      "realizedDenominator": "16"
+    },
+    {
+      "n": 3,
+      "variance": "21",
+      "collatzSignal": "37",
+      "realizedNumerator": "37",
+      "realizedDenominator": "64"
+    },
+    {
+      "n": 4,
+      "variance": "85",
+      "collatzSignal": "175",
+      "realizedNumerator": "175",
+      "realizedDenominator": "256"
+    },
+    {
+      "n": 5,
+      "variance": "341",
+      "collatzSignal": "781",
+      "realizedNumerator": "781",
+      "realizedDenominator": "1024"
+    },
+    {
+      "n": 6,
+      "variance": "1365",
+      "collatzSignal": "3367",
+      "realizedNumerator": "3367",
+      "realizedDenominator": "4096"
+    },
+    {
+      "n": 7,
+      "variance": "5461",
+      "collatzSignal": "14197",
+      "realizedNumerator": "14197",
+      "realizedDenominator": "16384"
+    },
+    {
+      "n": 8,
+      "variance": "21845",
+      "collatzSignal": "58975",
+      "realizedNumerator": "58975",
+      "realizedDenominator": "65536"
+    }
+  ],
+  "cycles": [
+    {
+      "k": 1,
+      "period": "3"
+    },
+    {
+      "k": 2,
+      "period": "9"
+    },
+    {
+      "k": 3,
+      "period": "27"
+    },
+    {
+      "k": 4,
+      "period": "81"
+    },
+    {
+      "k": 5,
+      "period": "243"
+    },
+    {
+      "k": 6,
+      "period": "729"
+    },
+    {
+      "k": 7,
+      "period": "2187"
+    },
+    {
+      "k": 8,
+      "period": "6561"
+    }
+  ],
+  "periodicIntegerWords": [
+    {
+      "l": 1,
+      "q": "0",
+      "x": "0"
+    },
+    {
+      "l": 1,
+      "q": "1",
+      "x": "-1"
+    },
+    {
+      "l": 2,
+      "q": "0",
+      "x": "0"
+    },
+    {
+      "l": 2,
+      "q": "1",
+      "x": "1"
+    },
+    {
+      "l": 2,
+      "q": "2",
+      "x": "2"
+    },
+    {
+      "l": 2,
+      "q": "3",
+      "x": "-1"
+    },
+    {
+      "l": 3,
+      "q": "0",
+      "x": "0"
+    },
+    {
+      "l": 3,
+      "q": "3",
+      "x": "-5"
+    },
+    {
+      "l": 3,
+      "q": "5",
+      "x": "-7"
+    },
+    {
+      "l": 3,
+      "q": "6",
+      "x": "-10"
+    },
+    {
+      "l": 3,
+      "q": "7",
+      "x": "-1"
+    },
+    {
+      "l": 4,
+      "q": "0",
+      "x": "0"
+    },
+    {
+      "l": 4,
+      "q": "5",
+      "x": "1"
+    },
+    {
+      "l": 4,
+      "q": "10",
+      "x": "2"
+    },
+    {
+      "l": 4,
+      "q": "15",
+      "x": "-1"
+    },
+    {
+      "l": 5,
+      "q": "0",
+      "x": "0"
+    },
+    {
+      "l": 5,
+      "q": "31",
+      "x": "-1"
+    },
+    {
+      "l": 6,
+      "q": "0",
+      "x": "0"
+    },
+    {
+      "l": 6,
+      "q": "21",
+      "x": "1"
+    },
+    {
+      "l": 6,
+      "q": "27",
+      "x": "-5"
+    },
+    {
+      "l": 6,
+      "q": "42",
+      "x": "2"
+    },
+    {
+      "l": 6,
+      "q": "45",
+      "x": "-7"
+    },
+    {
+      "l": 6,
+      "q": "54",
+      "x": "-10"
+    },
+    {
+      "l": 6,
+      "q": "63",
+      "x": "-1"
+    },
+    {
+      "l": 7,
+      "q": "0",
+      "x": "0"
+    },
+    {
+      "l": 7,
+      "q": "127",
+      "x": "-1"
+    }
+  ],
+  "couplings": [
+    {
+      "label": "matched",
+      "plusNumerator": "5592320",
+      "minusNumerator": "0",
+      "denominator": "256"
+    },
+    {
+      "label": "reflected",
+      "plusNumerator": "0",
+      "minusNumerator": "5592320",
+      "denominator": "256"
+    },
+    {
+      "label": "cyclic",
+      "plusNumerator": "5527040",
+      "minusNumerator": "65280",
+      "denominator": "256"
+    },
+    {
+      "label": "shuffle",
+      "plusNumerator": "3234918",
+      "minusNumerator": "2357402",
+      "denominator": "256"
+    }
+  ],
+  "mod3": [
+    {
+      "n": 4,
+      "counts": [
+        "1",
+        "5",
+        "10"
+      ]
+    },
+    {
+      "n": 8,
+      "counts": [
+        "1",
+        "85",
+        "170"
+      ]
+    },
+    {
+      "n": 12,
+      "counts": [
+        "1",
+        "1365",
+        "2730"
+      ]
+    },
+    {
+      "n": 16,
+      "counts": [
+        "1",
+        "21845",
+        "43690"
+      ]
+    },
+    {
+      "n": 20,
+      "counts": [
+        "1",
+        "349525",
+        "699050"
+      ]
+    },
+    {
+      "n": 24,
+      "counts": [
+        "1",
+        "5592405",
+        "11184810"
+      ]
+    }
+  ],
+  "note": "Exact finite BigInt checks. Reference parity ensemble is not a selected positive orbit. No Collatz or pi-normality proof."
+}
