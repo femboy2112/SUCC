@@ -72,7 +72,7 @@ def polynomial(n, circuit):
 
 
 def terminated():
-    # Retain the first five rows and close to a dyadic by replacing just
+    # Retain the first four rows and close to a dyadic by changing
     # one final marked slot, then setting later acceptance to zero.
     k = 4
     base = sum(pole(i+1)/16**(i+1) for i in range(k+1))
