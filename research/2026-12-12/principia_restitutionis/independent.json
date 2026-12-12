@@ -1,0 +1,28 @@
+{
+  "checks": 54747,
+  "counts": {
+    "direct birth recurrence nonzero": 32904,
+    "cross-language certificate endpoint": 3,
+    "exact Fourier Parseval": 80,
+    "exact echo coefficient bound": 20480,
+    "exact translation Dirichlet identity": 1280
+  },
+  "certificates": [
+    {
+      "p": 17,
+      "entries": 8,
+      "last": 5
+    },
+    {
+      "p": 257,
+      "entries": 128,
+      "last": 236
+    },
+    {
+      "p": 65537,
+      "entries": 32768,
+      "last": 940
+    }
+  ],
+  "phase_functions": 80
+}
