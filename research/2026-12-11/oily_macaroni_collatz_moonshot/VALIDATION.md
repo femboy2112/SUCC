@@ -11,6 +11,7 @@
 | packet tests | `python -W error -m unittest tests.test_oily_macaroni_collatz_moonshot` | 16 tests OK, 2.7 s (stdlib only) |
 | level certificates | `python inverse_tree_bigk.py K P Q` for (11, 21/25), (13, 43/50), (14, 87/100), (15, 22/25), (16, 71/80) | each `verified_exact_int64: true`; receipts with SHA-256 of the certificate vector; level 16: 43 046 721 classes, 561 s |
 | exponent chain | `python inverse_tree_chain.py` | 16 nodes, levels 4–11, union (0, 0.84], every node re-verified by the stdlib exact routine; 86 s |
+| tightness probe | `python tightness_probe.py` | 229 survivors; OM-S3 holds on all (asserted) and is far from tight (OBSERVED verdict in SELECTED_ORBIT.md OM-S6) |
 | float diagnostic | `python spectral_bottom_observed.py` | OBSERVED finite-aperture bottoms; consistent with OM-T4 (always above the certified λ, below the ray bound in the limit); not a certificate |
 | full repository suite | `python -m unittest discover -s tests -p 'test_*.py'` | see "Full suite" below |
 
