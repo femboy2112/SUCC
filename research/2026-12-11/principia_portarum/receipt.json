@@ -1,0 +1,167 @@
+{
+ "packet": "PRINCIPIA PORTARUM",
+ "base": "main 129234acb83f00ba3f25647b67b89bcedcc143a2",
+ "python": "3.13.18",
+ "sections": {
+  "A_mirror": {
+   "programs": [
+    "ADDER",
+    "DOUBLER",
+    "PARITY",
+    "RING",
+    "TRIANGLE"
+   ],
+   "seconds": 0.1
+  },
+  "B_no_free": {
+   "TRIANGLE steps=2000": [
+    406,
+    28
+   ],
+   "TRIANGLE steps=20000": [
+    4027,
+    89
+   ],
+   "TRIANGLE steps=200000": [
+    40159,
+    282
+   ],
+   "seconds": 0.0
+  },
+  "C_blind": {
+   "false friend b=2: window-1, window-2 success": [
+    "2/3",
+    "2/3"
+   ],
+   "false friend b=3: window-1, window-2 success": [
+    "4/9",
+    "17/27"
+   ],
+   "false friend b=4: window-1, window-2 success": [
+    "1/3",
+    "31/48"
+   ],
+   "OBSERVED pi hex, N=12000, in-sample best window success (chance 0.0625; in-sample bias grows with 16^L/N)": {
+    "0": 0.06566666666666666,
+    "1": 0.0780065005417118,
+    "2": 0.13335555925987663
+   },
+   "seconds": 0.2
+  },
+  "D_poles": {
+   "seconds": 0.0
+  },
+  "E_bbp": {
+   "OBSERVED coupling of the BBP odd-conductor rails": [
+    {
+     "K": 5,
+     "rails": 17,
+     "log2 prod(orders)": 30.8,
+     "log2 lcm(orders)": 12.8,
+     "coprime-order pairs": [
+      109,
+      136
+     ]
+    },
+    {
+     "K": 10,
+     "rails": 32,
+     "log2 prod(orders)": 75.3,
+     "log2 lcm(orders)": 18.0,
+     "coprime-order pairs": [
+      335,
+      496
+     ]
+    },
+    {
+     "K": 20,
+     "rails": 62,
+     "log2 prod(orders)": 182.6,
+     "log2 lcm(orders)": 45.4,
+     "coprime-order pairs": [
+      1388,
+      1891
+     ]
+    },
+    {
+     "K": 40,
+     "rails": 122,
+     "log2 prod(orders)": 440.7,
+     "log2 lcm(orders)": 84.8,
+     "coprime-order pairs": [
+      4896,
+      7381
+     ]
+    }
+   ],
+   "seconds": 0.3
+  },
+  "F_collatz": {
+   "seconds": 0.0
+  },
+  "G_superposition": {
+   "exact star discrepancy of the K-rail head sum over one joint period": [
+    {
+     "K": 1,
+     "joint period P": 3,
+     "star discrepancy": 0.8669108669108669,
+     "exact": "710/819"
+    },
+    {
+     "K": 2,
+     "joint period P": 30,
+     "star discrepancy": 0.08740540505246387,
+     "exact": "66932/765765"
+    },
+    {
+     "K": 3,
+     "joint period P": 210,
+     "star discrepancy": 0.050016510422189936,
+     "exact": "11107259/222071850"
+    },
+    {
+     "K": 4,
+     "joint period P": 630,
+     "star discrepancy": 0.03155420774936095,
+     "exact": "1642044269/52038836850"
+    },
+    {
+     "K": 5,
+     "joint period P": 6930,
+     "star discrepancy": 0.003510215296956526,
+     "exact": null
+    },
+    {
+     "K": 6,
+     "joint period P": 90090,
+     "star discrepancy": 0.0016322493822361615,
+     "exact": null
+    },
+    {
+     "K": 7,
+     "joint period P": 90090,
+     "star discrepancy": 0.0015677636920013011,
+     "exact": null
+    },
+    {
+     "K": 8,
+     "joint period P": 90090,
+     "star discrepancy": 0.0013819085818152692,
+     "exact": null
+    }
+   ],
+   "seconds": 9.1
+  }
+ },
+ "assertions": {
+  "A_mirror": 17851,
+  "B_no_free": 5,
+  "C_blind": 48,
+  "D_poles": 312,
+  "E_bbp": 634,
+  "F_collatz": 19317,
+  "G_superposition": 4
+ },
+ "assertions_total": 38171,
+ "seconds": 9.9
+}
