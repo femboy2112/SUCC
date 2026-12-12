@@ -1,0 +1,106 @@
+{
+  "cylinders": [
+    {
+      "distinct_output_classes_by_odd_count": 12,
+      "first_reverse_tilt_mass": "9/16",
+      "k": 4,
+      "max_multiplicity": 2,
+      "reverse_union_bound": "1/9"
+    },
+    {
+      "distinct_output_classes_by_odd_count": 127,
+      "first_reverse_tilt_mass": "52335/65536",
+      "k": 8,
+      "max_multiplicity": 6,
+      "reverse_union_bound": "106/729"
+    },
+    {
+      "distinct_output_classes_by_odd_count": 1535,
+      "first_reverse_tilt_mass": "451485/524288",
+      "k": 12,
+      "max_multiplicity": 18,
+      "reverse_union_bound": "116/729"
+    }
+  ],
+  "exact_assertions": 13571,
+  "exact_assertions_by_group": {
+    "Einstein static": 1,
+    "QGT": 1,
+    "all pin null": 1,
+    "chirality": 1,
+    "collision price": 1674,
+    "congruence": 4368,
+    "endpoint": 1517,
+    "finite telescope": 12,
+    "high peak": 5,
+    "inverse slope": 4368,
+    "literal itinerary": 5,
+    "loop metric": 1,
+    "low energy": 5,
+    "mutation": 1,
+    "non-injective present": 1,
+    "regulated lower": 2,
+    "regulated upper": 52,
+    "rotor balance": 1,
+    "simple metric": 1516,
+    "stopping": 3,
+    "tilt": 27,
+    "tilt mass": 3,
+    "uncompensated mutation": 1,
+    "variance inverse rail": 5
+  },
+  "excursions": [
+    {
+      "edge_rayleigh": "622758757/863551055880",
+      "end": 2486,
+      "m": 8,
+      "peak": 636416,
+      "x": 24831
+    },
+    {
+      "edge_rayleigh": "4804416818051160841/4421561668590575981349610",
+      "end": 31066601,
+      "m": 16,
+      "peak": 2035980763136,
+      "x": 3099656191
+    },
+    {
+      "edge_rayleigh": "2084949500784842273429214552491696700818/1862847721477404117242684369478516322974438571871205",
+      "end": 3440087276302423,
+      "m": 33,
+      "peak": 29550124694209245181116416,
+      "x": 45661247124346503167
+    },
+    {
+      "edge_rayleigh": "60317393518524797181466279423986484125154978788386596742915500367438736012436084615041553632421/854909643995237348484015186755152955056462597980813432820158369629969777004111234459731567842546767616509411281931244129615",
+      "end": 33117770408924229319176951401043952486,
+      "m": 79,
+      "peak": 20018463867708918366587762154877523138647763060374520377376768,
+      "x": 245595996544171699127062834070580021186229436415
+    },
+    {
+      "edge_rayleigh": "38832459837209490368082273164194670136208323455798379089916554657860705093809122708801802899046310375213866098159957494564732754896729163171089842499728703189170405025838961800646533/12526041776831452248692912079378756217814417197004416690856373222624186436592983220215465907129674378085979438394394991309750347165059300250313835956365558251682714510412228955762441612309499786082249520752591933879729667863817366478615",
+      "end": 848883755794532399377950849803569507577626700790730664758770847182130462,
+      "m": 151,
+      "peak": 2423134763666631737008843503686997388773042811229290829571089012527799212265357291423961634077499885870026358916120576,
+      "x": 6231569612642507451754151834919360633443963881097590796626354472826967105951229010109267967
+    }
+  ],
+  "finite_algebra": {
+    "labels": [
+      3,
+      28
+    ],
+    "regulator": "1/25"
+  },
+  "matched": {
+    "finite_difference_error_scale": "<1e-7",
+    "squared_norm_rounded": 80.0
+  },
+  "numerical_diagnostics": 2,
+  "scope": "finite exact algebra and floating control only",
+  "unmatched": {
+    "finite_difference_error_scale": ">0.1",
+    "squared_norm_rounded": 96.69891
+  }
+}

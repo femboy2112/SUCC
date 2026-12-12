@@ -209,6 +209,82 @@ No comprehensive priority claim. The starting tools are the
 affine journal and the classical linear form above. The exponentially
 large excursion allowed at other phases never enters the initial height.
 
+## CY-6 · The valuation clock charges both sides of the cut (PROVED LOCAL / DISCLOSED)
+
+Pass to the $m=u$ odd numerators $p_i$, again from the minimum, which
+must be odd because an even numerator would halve. Write
+$2^{a_i}p_{i+1}=3p_i+q$. For a **valuation** lag $0<r<m$ put
+
+$$
+t=\#\{i:a_i\ne a_{i+r}\},\qquad
+V=\sum_i|a_i-a_{i+r}|,\qquad A=\max_i a_i .
+$$
+
+We claim
+
+$$
+\boxed{m < (B+V/2)H_{t-1},\qquad
+A>1+\frac2t\left(\frac{m}{H_{t-1}}-B\right).}
+\tag{5}
+$$
+
+Here $B=\log_2(p_0+q)$ as before. An identical valuation word at a
+nonzero lag would make $p_r=p_0$ by the unique affine fixed point
+equation for a full lap. Hence $t\ge2$, since a single differing letter
+also contradicts equality of sums. The second claim follows from
+$V\le t(A-1)$.
+
+**Proof of the first claim.** On $X=p+q$ the letter $a$ acts by
+$F_a(X)=2^{-a}(3X-2q)+q$. For $X,X'>q$ and $a,b\ge1$,
+
+$$
+\frac{F_b(X')}{F_a(X)}
+\le 2^{(a-b)_+}\max(1,X'/X).
+$$
+
+Indeed $F_b$ has nonnegative intercept so the same-letter ratio bound
+holds. Also $F_b(X)/F_a(X)\le2^{(a-b)_+}$ by the formula. As in CY-2
+the sum of positive exponent differences is $V/2$, hence the initial
+paired log height $Y=\log_2\max(p_0+q,p_r+q)$ is at most $B+V/2$.
+
+Partition the lap into $t$ blocks ending with a mismatch, then a tail
+of $l$ agreements. At the start of a block of length $b$ the numerator
+difference has binary valuation equal to the sum of the first $b-1$
+common letters plus the smaller of the two mismatched letters. Indeed
+at the mismatch the difference multiplied by 3 is a difference of
+two odd numbers times distinct powers of 2. Reverse the common steps.
+This valuation is at least $b$, so $b$ is strictly below the paired
+log height at that point. As $F_a(X)\le3X/2$, each block therefore
+takes its incoming paired log height to less than $\theta$ times that
+height.
+
+Now the last $l$ agreements imply $3^l\mid p_r-p_0$ because their
+forward difference picks up one factor of 3 per letter. The first
+block of length $b_1$ has already given $2^{b_1}\mid p_r-p_0$.
+Both divisors charge the **same nonzero integer**. Consequently
+$b_1+\theta l<Y$ and in particular $b_1+l<Y$. The remaining blocks
+have lengths bounded by $\theta Y,\ldots,\theta^{t-1}Y$. Summing proves
+(5). Splitting the cut into two unrelated blocks would lose a power
+of $\theta$ in this argument.
+
+For $q=1$ and $m\ge2^{36}$ we have $n\le2m$ by the product of the odd
+ratios $2^n=\prod_i(3+1/p_i)\le4^m$. Thus
+$B/m<(9+14.3\cdot37)/2^{36}$ by monotonicity. Equation (5) forces
+$A>0.055m$ if $t\le4$, $A>0.025m$ if $t\le5$, and $A>0.013m$ if
+$t\le6$. To check each constant use the largest $t$ allowed, substitute
+$317/200$ for $\theta$ in $H_{t-1}$ and use the stated rational upper
+bound on $B/m$. These tests are in the receipt.
+
+The [Armstrong notebook's rise lemma](https://github.com/stgoa/collatz/blob/d99505da4bc51849169cce0a7a46f0fce302afd0/areas/cycles/results/rise-lemma/README.md)
+is a precursor for CY-3 and this proof. Its
+[largest-letter reduction](https://github.com/stgoa/collatz/blob/d99505da4bc51849169cce0a7a46f0fce302afd0/areas/cycles/results/largest-letter-rho-reduction.md)
+already gives the qualitative implication from sublinear largest
+letter to growing valuation distance. It reports the respective
+constants 0.0220, 0.0085 and 0.0037 in its large-period regime.
+The comparison concerns those estimates alone. Equation (5) allows
+a macroscopic exceptional letter and does not settle growth of the
+minimum **unweighted** valuation distance.
+
 ## Crucible, scope and next target
 
 Run `python cycles.py` from this directory. The program solves the affine
@@ -216,9 +292,10 @@ fixed point by polynomial evaluation, then iterates the resulting reduced
 numerators directly, checking parity and return. It tests all 2,046 primitive
 positive rational necklaces of lengths 2 through 14, every lag and every
 $D$ through its order. Twelve held-out longer words of lengths 61, 97, 257
-and 512 use selected lags and up to 12 starts. These are **OBSERVED**
-finite checks of formulas. The integer cutoffs above use the separate
-monotonicity proof.
+and 512 use selected lags and up to 12 starts. It independently extracts
+valuation letters by removing powers of 2, checking 9,877 odd-clock
+comparisons. These are **OBSERVED** finite checks of formulas. The
+integer cutoffs above use the separate monotonicity proof.
 
 * **REFUTED without denominator.** The primitive journal consisting of
   one 1 and 31 zeros gives $x_0=1/(2^{32}-3)$, $s(1)=2$. Dropping $q$

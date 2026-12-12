@@ -2,13 +2,17 @@
   "checks": {
     "disjoint_arcs": 1571504,
     "dropping_denominator_rejected": 1,
+    "endpoint_divisibility": 44250,
+    "exact_letter_threshold": 3,
     "gap_transport_at_every_cut": 331774,
     "holdout_primitive": 12,
     "imprimitive_fails_separation": 1,
     "lag_parity": 24249,
     "log_upper_bound": 1,
     "minimum": 2058,
+    "minimum_odd": 2058,
     "odd_gap_carry": 168684,
+    "odd_to_odd": 12798,
     "oriented_ratio_update": 331774,
     "pair_ratio": 331774,
     "parity_and_denominator": 29041,
@@ -17,7 +21,11 @@
     "primitive_literal_return": 2060,
     "short_relation": 248108,
     "source_mutation_rejected_repaired": 1,
-    "threshold_nontrivial": 10
+    "threshold_nontrivial": 10,
+    "two_place_cut": 9877,
+    "valuation_clock_length": 9877,
+    "valuation_ratio": 67586,
+    "valuation_variation": 9877
   },
   "exact_dyadic_thresholds": {
     "36": {
@@ -164,5 +172,10 @@
     "13": 546,
     "14": 915
   },
-  "status": "PASS"
+  "status": "PASS",
+  "valuation_letter_thresholds": {
+    "4": "5497557748042833247/99825778064474767360",
+    "5": "1099511495271018139299/42304743627488126566400",
+    "6": "219902281829200750157783/16752431452562083345858560"
+  }
 }

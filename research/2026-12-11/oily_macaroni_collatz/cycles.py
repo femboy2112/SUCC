@@ -44,6 +44,7 @@ def test_word(w, lags=None):
     n = len(z)
     require(z[0]**10 < (400*q)**10 * n**143, "minimum")
     B_upper = (z[0]+q).bit_length()
+    test_valuation(z, q, lags is None)
     for h in (lags if lags else range(1, n)):
         u = z[h:]+z[:h]
         cuts = [i for i in range(n) if (z[i]-u[i]) % 2]
@@ -85,6 +86,42 @@ def test_word(w, lags=None):
             require(rho == min(gaps) and rho+1 < budget*geom(s//D),
                     "short_relation")
     return dict(n=n, ones=sum(w), q=str(q), minimum_numerator=str(z[0]))
+
+
+def test_valuation(z, q, all_lags):
+    # A shortcut orbit reduced to its odd cuts. Compute letters by v2,
+    # independently of locating the next cut in the original journal.
+    odd = [a for a in z if a % 2]
+    m = len(odd)
+    require(z[0] == odd[0], "minimum_odd")
+    letters = []
+    for i,a in enumerate(odd):
+        f = 3*a+q
+        k = (f & -f).bit_length()-1
+        require(f == odd[(i+1)%m] * (1 << k), "odd_to_odd")
+        letters.append(k)
+    for h in range(1,m):
+        if not all_lags and h not in (1,2,3,m//3,m//2,m-1):
+            continue
+        cuts = [i for i in range(m) if letters[i] != letters[(i+h)%m]]
+        t = len(cuts)
+        V = sum(abs(letters[i]-letters[(i+h)%m]) for i in cuts)
+        require(t >= 2 and V % 2 == 0 and V <= t*(max(letters)-1),
+                "valuation_variation")
+        for i,a in enumerate(odd):
+            b = odd[(i+h)%m]
+            require(max(a,b)+q <= (min(a,b)+q) * (1 << (V//2)),
+                    "valuation_ratio")
+        prefix = cuts[0]+1
+        tail = m-1-cuts[-1]
+        D = abs(odd[0]-odd[h])
+        require(D and D % (2**prefix * 3**tail) == 0, "two_place_cut")
+        for first,last in zip([0]+[c+1 for c in cuts], cuts):
+            power = sum(letters[first:last])+min(letters[last],letters[(last+h)%m])
+            delta = abs(odd[first]-odd[(first+h)%m])
+            require((delta & -delta) == 2**power, "endpoint_divisibility")
+        require(m < ((odd[0]+q).bit_length() + V//2)*geom(t-1),
+                "valuation_clock_length")
 
 
 def threshold(k,D):
@@ -136,9 +173,15 @@ def main():
     require([1,2]*16 == ([1,2]*16)[2:]+[1,2], "imprimitive_fails_separation")
     thresholds = {k:{D:threshold(k,D) for D in (1,2,3,4,8)}
                   for k in (36,100)}
+    letter_bounds = {}
+    for t, lower in [(4,55),(5,25),(6,13)]:
+        estimate = F(2,t)*(1/geom(t-1) - (9+F(143,10)*37)/2**36)
+        require(estimate > F(lower,1000), "exact_letter_threshold")
+        letter_bounds[t] = str(estimate)
     print(json.dumps(dict(status="PASS", checks=dict(counts),
                           primitive_positive_necklaces=totals,
                           long_word_samples=holdout,
+                          valuation_letter_thresholds=letter_bounds,
                           exact_dyadic_thresholds=thresholds),
                      indent=2, sort_keys=True))
 
