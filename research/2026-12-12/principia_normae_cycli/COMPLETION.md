@@ -40,6 +40,8 @@ The first summand of S is 1/3; in an infinite nonterminating path all other summ
                 <=> infinitely many positive xi_m.
 A finite positive or negative xi_m below the real gap threshold does not decide future behavior. The finite probes contain 6,427 positive and 17,276 negative nonterminal completions from seeds that eventually reach 1. Negative intermediate normalization is not a divergence detector. All-ones valuation word (a=1 always) has negative 2-adic seed -1; finite prefixes have genuine positive realizations (TE-06), so 2-adic normal-form recovery alone cannot force positivity of the real limit. No real/p-adic equality theorem is assumed.
 
+**General rational-domain control.** The odd 2-adic rational seed x=1/5 is fixed by the accelerated branch a=3 (3/5+1=8/5). Its cycle completions are xi_m=1/5+(4/5)(8/3)^m. Thus xi_m->1/5 in Z_2 but xi_m->+infinity in R. This is an explicit counterexample to a place-transfer rule for arbitrary odd 2-adic rationals; it is not a positive-integer Collatz counterexample. The positive-integer infinite place-agreement claim remains equivalent to Collatz.
+
 ## NC-03. Exact ternary normalization debt (PROVED LOCAL)
 
 For x_m!=1, the reduced denominator of xi_m equals that of x_0-xi_m:
