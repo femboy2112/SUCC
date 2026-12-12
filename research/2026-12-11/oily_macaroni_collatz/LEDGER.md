@@ -37,7 +37,10 @@ flowchart TD
     B --> G["G2 to G4b box bounds"]
     B --> A["A2 to A4 autonomous model"]
     E --> L["L1 to L3 uniform label limit"]
-    I["I1 and I2 inverse certificate"] --> U["I3 trace transfer"]
+    V["D1 lift and SU-06a inverse fibre"] --> Y["Y1 and Y3 component comparison"]
+    Y --> Z["Y2 quantitative count"]
+    I["I1 and I2 inverse certificate"] --> Z
+    I --> U["I3 trace transfer"]
     G --> U
     U --> C["I4 conditional equality"]
     T["Unverified central slice"] --> C
@@ -62,6 +65,7 @@ flowchart TD
 | [D1–4](DIAGONAL.md) | DISCLOSED. D1 uses CN-03–04 and G1. D2 uses positive integer reverse lifts at every fixed cut. D3 uses matching variational tests. D4 adds an elementary injective count | The two orders of limits can disagree. Check the moving pin boundary or derive a rate on one fixed source |
 | [H1–4](HOLONOMY.md) | DISCLOSED. D2 and D4, geometric lap factor, Riesz duality, domination of first-hit columns | A kernel at the vertex can coexist with a finite inverse at every edge. Look for a uniform column bound after cutting on height |
 | [X1–5](EXIT.md) | DISCLOSED. F1 bounds inverse depth. H3 and summable first-hit columns give trace-norm convergence. X5 charges diagonal weights to distinct merging pairs | The trace decreases. There is no effective rate to zero. Attack the weighted record sum below logarithmic order |
+| [Y1–3](FIBRES.md) | DISCLOSED. Y1 and Y3 use the order of 2 modulo ternary powers and D1. Only Y2 and the $5/6$ specialization of Y3 use I2 | Test growing marks at the same real height. The shifted inverse family is a deterministic odometer |
 | [Finite replays](VALIDATION.md) | OBSERVED. Forward and inverse identities for the checked lifts, exits and matrix entries are CORROBORATED within those finite sets | Shared formulas and same-model reviews are correlated. Independent formal verification remains UNVERIFIED |
 | Universal descent of every positive $x>1$ | CONJECTURED. Both positive nontrivial periods and escape remain open | An upper bound for the X5 sum would address escape alone. A separate primitive-cycle obstruction would still be required |
 

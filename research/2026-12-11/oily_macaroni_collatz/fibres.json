@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "all_unit_collision": 1,
+    "bounded_multiplicity": 406,
+    "finite_weight": 403,
+    "halving_block": 57,
+    "literal_mark": 12953,
+    "literal_unit": 12896,
+    "odd_unique": 6475,
+    "parity": 41395,
+    "positive_congruence": 12953,
+    "shortened_bank_misses": 115,
+    "unit_order": 406
+  },
+  "held_out_multiplicity_bits": [
+    [
+      5,
+      9473
+    ],
+    [
+      5,
+      12622
+    ],
+    [
+      5,
+      12852
+    ]
+  ],
+  "max_multiplicity": 6,
+  "scope": "exact Y1 and finite weight controls only"
+}

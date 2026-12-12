@@ -25,6 +25,8 @@ On main the [2–3 interface](../../2026-11-18/two_three_causal_transport/COLLAT
 | [#880](https://github.com/femboy2112/SUCC/pull/880) | [reciproca_collatz · 9944b5bb](https://github.com/femboy2112/SUCC/blob/9944b5bb396dfef93661979e68b57800a9ef9b15/research/2026-12-11/principia_reciproca_collatz/README.md) | Separate directed history, reciprocal graph, capacity and physical model. Preserve the distinction between kernel and gap. |
 | [#881](https://github.com/femboy2112/SUCC/pull/881) | [superstitum · 9b071234](https://github.com/femboy2112/SUCC/blob/9b0712340f6aef43639e9f87c795d8268d2c850c/research/2026-12-11/principia_superstitum/README.md) | Additional sibling. Exact survival pressure, capped cylinders and attached source counts. Investigate the real carry and target fibres. |
 
+After the initial review, [#882 at 52a2dd02](https://github.com/femboy2112/SUCC/blob/52a2dd027713ecda2ae9e6e6a69854c178b26594/research/2026-12-11/principia_subtractionis/BAKER_MAHLER_WEYL.md) added the shifted Mahler formula for accelerated inverse fibres. [Y1–3](FIBRES.md) rederive the needed part and combine it with I2 to obtain counts and summability equivalence within each component. The other #882 results are outside this dependency chain.
+
 ## Rebuilding the interface
 
 **Observer.** On two commuting clocks with uniform marginals on $2^n$ consecutive labels, each variance is $(4^n-1)/12$. Expanding the sum and difference cancels covariance, giving a total $(4^n-1)/3$. For identical readings the difference vanishes. Independent fair sign refinement of the centered binary coordinate gives $D'=2D+\sigma$ with variance $4V+1$. This last recurrence requires zero covariance with the new sign. No independence of the paired clocks is required for the first identity.

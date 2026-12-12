@@ -11,7 +11,7 @@ sha256sum -c SHA256SUMS
 python replay.py
 ~~~
 
-[replay.py](replay.py) reruns all ten programs and compares their complete standard outputs with the adjacent JSON files. [All ten matched byte for byte](validation/focused.txt). A byte mismatch is an investigation trigger. Some floating diagnostics can vary by platform.
+[replay.py](replay.py) reruns all eleven programs and compares their complete standard outputs with the adjacent JSON files. [All eleven matched byte for byte](validation/focused.txt). A byte mismatch is an investigation trigger. Some floating diagnostics can vary by platform.
 
 | Program | Finite scope or discriminator | Output |
 |---|---|---|
@@ -25,6 +25,7 @@ python replay.py
 | [diagonal.py](diagonal.py) | 567 literal lifts, nine exact symbolic addresses with rational error budgets, loop, ray and inverse tests | [JSON](diagonal.json) |
 | [floor.py](floor.py) | 228,097 literal products and pullbacks, dyadic counts, rise holdouts and a repeat falsifier | [JSON](floor.json) |
 | [exit.py](exit.py) | Every record through 1,024, four delays, 4,096 diagonal estimates, selected independent backward and forward calculations, cycle and escape mutations | [JSON](exit.json) |
+| [fibres.py](fibres.py) | 12,953 marked inputs, 403 finite weighted comparisons and larger exponent holdouts | [JSON](fibres.json) |
 
 The programs intentionally exercise different calculations of the same identities. Some share mathematical derivations. Five parallel research passes used the same model family and therefore cannot serve as blind independent referees. The finite integer witness in I2 is part of a proof because the lift argument exhausts a stated finite quotient. Sampling long paths is not such a certificate.
 
@@ -90,4 +91,4 @@ done
 test "$failed" = 0
 ~~~
 
-The tenth focused replay includes the final exit construction. Broad discovery does not discover these standalone programs. Intermediate research commits skipped the long workflow. The final review commit leaves normal GitHub triggers in place. These receipts concern local execution only.
+The final focused replay includes the first-exit construction and the subsequent fibre comparison with #882. Broad discovery does not discover these standalone programs. Intermediate research commits skipped the long workflow. The review commit and one mathematical follow-up after #882 leave normal GitHub triggers in place. These receipts concern local execution only.

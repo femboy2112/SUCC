@@ -5,7 +5,7 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parent
-names = "parallax quant cycles survivors green inverse action diagonal floor exit".split()
+names = "parallax quant cycles survivors green inverse action diagonal floor exit fibres".split()
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Re-enable assertions before replay.")
