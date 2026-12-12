@@ -1,0 +1,344 @@
+{
+  "checks": 491709,
+  "counts": {
+    "centered recurrence": 24703,
+    "cycle completion identity": 24703,
+    "positive product ledger": 24703,
+    "2-adic completion congruence": 24703,
+    "sharp real separation": 24703,
+    "exact ternary denominator debt": 23703,
+    "exponential denominator debt": 23703,
+    "integrality deadline": 23703,
+    "finite seed control": 1000,
+    "burst contraction bound": 11458,
+    "sharp-gap source family": 21,
+    "sharp-gap strict inequality": 21,
+    "canonical neutral class": 50000,
+    "maximal neutral run": 50000,
+    "defect gate": 50000,
+    "macro endpoint": 50000,
+    "exact charge fibre": 50000,
+    "neutral run exact": 16664,
+    "macro neutral replay": 16622,
+    "charge amplification control": 29,
+    "exact signature word census": 8,
+    "finite count range": 1,
+    "count-only exclusion through 34 injections": 1260,
+    "first unexcluded count class": 1
+  },
+  "seed_control": {
+    "seeds": 1000,
+    "steps": 24703,
+    "max_steps": 66,
+    "negative_nonterminal_completions": 17276,
+    "positive_nonterminal_completions": 6427,
+    "examples": [
+      {
+        "seed": 3,
+        "accelerated_steps": 2,
+        "completion": "3"
+      },
+      {
+        "seed": 5,
+        "accelerated_steps": 1,
+        "completion": "5"
+      },
+      {
+        "seed": 7,
+        "accelerated_steps": 5,
+        "completion": "7"
+      },
+      {
+        "seed": 27,
+        "accelerated_steps": 41,
+        "completion": "27"
+      },
+      {
+        "seed": 97,
+        "accelerated_steps": 43,
+        "completion": "97"
+      },
+      {
+        "seed": 871,
+        "accelerated_steps": 65,
+        "completion": "871"
+      },
+      {
+        "seed": 1999,
+        "accelerated_steps": 15,
+        "completion": "1999"
+      }
+    ]
+  },
+  "sharpness": [
+    [
+      1,
+      "8/9"
+    ],
+    [
+      3,
+      "32/39"
+    ],
+    [
+      5,
+      "128/159"
+    ],
+    [
+      7,
+      "512/639"
+    ],
+    [
+      9,
+      "2048/2559"
+    ],
+    [
+      11,
+      "8192/10239"
+    ],
+    [
+      13,
+      "32768/40959"
+    ],
+    [
+      15,
+      "131072/163839"
+    ],
+    [
+      17,
+      "524288/655359"
+    ],
+    [
+      19,
+      "2097152/2621439"
+    ],
+    [
+      21,
+      "8388608/10485759"
+    ],
+    [
+      23,
+      "33554432/41943039"
+    ],
+    [
+      25,
+      "134217728/167772159"
+    ],
+    [
+      27,
+      "536870912/671088639"
+    ],
+    [
+      29,
+      "2147483648/2684354559"
+    ],
+    [
+      31,
+      "8589934592/10737418239"
+    ],
+    [
+      33,
+      "34359738368/42949672959"
+    ],
+    [
+      35,
+      "137438953472/171798691839"
+    ],
+    [
+      37,
+      "549755813888/687194767359"
+    ],
+    [
+      39,
+      "2199023255552/2748779069439"
+    ],
+    [
+      41,
+      "8796093022208/10995116277759"
+    ]
+  ],
+  "amplification": [
+    [
+      2,
+      "8/25"
+    ],
+    [
+      3,
+      "32/73"
+    ],
+    [
+      4,
+      "128/217"
+    ],
+    [
+      5,
+      "512/649"
+    ],
+    [
+      6,
+      "2048/1945"
+    ],
+    [
+      7,
+      "8192/5833"
+    ],
+    [
+      8,
+      "32768/17497"
+    ],
+    [
+      9,
+      "131072/52489"
+    ],
+    [
+      10,
+      "524288/157465"
+    ],
+    [
+      11,
+      "2097152/472393"
+    ],
+    [
+      12,
+      "8388608/1417177"
+    ],
+    [
+      13,
+      "33554432/4251529"
+    ],
+    [
+      14,
+      "134217728/12754585"
+    ],
+    [
+      15,
+      "536870912/38263753"
+    ],
+    [
+      16,
+      "2147483648/114791257"
+    ],
+    [
+      17,
+      "8589934592/344373769"
+    ],
+    [
+      18,
+      "34359738368/1033121305"
+    ],
+    [
+      19,
+      "137438953472/3099363913"
+    ],
+    [
+      20,
+      "549755813888/9298091737"
+    ],
+    [
+      21,
+      "2199023255552/27894275209"
+    ],
+    [
+      22,
+      "8796093022208/83682825625"
+    ],
+    [
+      23,
+      "35184372088832/251048476873"
+    ],
+    [
+      24,
+      "140737488355328/753145430617"
+    ],
+    [
+      25,
+      "562949953421312/2259436291849"
+    ],
+    [
+      26,
+      "2251799813685248/6778308875545"
+    ],
+    [
+      27,
+      "9007199254740992/20334926626633"
+    ],
+    [
+      28,
+      "36028797018963968/61004779879897"
+    ],
+    [
+      29,
+      "144115188075855872/183014339639689"
+    ],
+    [
+      30,
+      "576460752303423488/549043018919065"
+    ]
+  ],
+  "cycle_census": [
+    {
+      "a1": 1,
+      "words": 2,
+      "positive_fixed_point_words": 0,
+      "integer_fixed_points": 0,
+      "nonexpanding_max": 1
+    },
+    {
+      "a1": 2,
+      "words": 6,
+      "positive_fixed_point_words": 0,
+      "integer_fixed_points": 0,
+      "nonexpanding_max": 2
+    },
+    {
+      "a1": 3,
+      "words": 38,
+      "positive_fixed_point_words": 0,
+      "integer_fixed_points": 0,
+      "nonexpanding_max": 4
+    },
+    {
+      "a1": 4,
+      "words": 210,
+      "positive_fixed_point_words": 0,
+      "integer_fixed_points": 0,
+      "nonexpanding_max": 5
+    },
+    {
+      "a1": 5,
+      "words": 1262,
+      "positive_fixed_point_words": 0,
+      "integer_fixed_points": 0,
+      "nonexpanding_max": 7
+    },
+    {
+      "a1": 6,
+      "words": 8166,
+      "positive_fixed_point_words": 0,
+      "integer_fixed_points": 0,
+      "nonexpanding_max": 8
+    },
+    {
+      "a1": 7,
+      "words": 42205,
+      "positive_fixed_point_words": 0,
+      "integer_fixed_points": 0,
+      "nonexpanding_max": 9
+    },
+    {
+      "a1": 8,
+      "words": 227114,
+      "positive_fixed_point_words": 0,
+      "integer_fixed_points": 0,
+      "nonexpanding_max": 11
+    }
+  ],
+  "first_unexcluded_count_classes": [
+    {
+      "a1": 35,
+      "m": 41,
+      "K": 65,
+      "k": 6,
+      "H": 18
+    }
+  ]
+}

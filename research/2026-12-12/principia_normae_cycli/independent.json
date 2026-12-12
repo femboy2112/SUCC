@@ -1,0 +1,32 @@
+{
+  "checks": 251074,
+  "counts": {
+    "inverse word completion": 24703,
+    "binary cylinder congruence": 24703,
+    "real gap": 24703,
+    "inverse denominator bound": 24703,
+    "direct seed control": 1000,
+    "neutral chain contains source": 50000,
+    "neutral quotient endpoint": 50000,
+    "neutral chain length": 50000,
+    "finite k range": 1,
+    "count-only cycle exclusion": 1260,
+    "first unexcluded class": 1
+  },
+  "seeds": 1000,
+  "steps": 24703,
+  "max": 66,
+  "neg": 17276,
+  "pos": 6427,
+  "maxNeutralChain": 9,
+  "countClassesScanned": 1260,
+  "possible": [
+    {
+      "a1": 35,
+      "m": 41,
+      "K": 65,
+      "k": 6,
+      "H": 18
+    }
+  ]
+}
