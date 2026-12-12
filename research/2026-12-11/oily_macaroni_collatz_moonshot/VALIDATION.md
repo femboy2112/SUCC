@@ -33,4 +33,8 @@
 
 ## Full suite
 
-Started in this session (background) with the packet test file present; not finished at the time of this commit. No pass is claimed until the result is recorded here.
+`python -m unittest discover -s tests -p 'test_*.py'` on this branch (15 092 inherited tests + the 16 packet tests): **Ran 15108 tests in 1298.8 s — 15105 passed, 2 skipped, 1 error.** This is not a clean green run and is not reported as one.
+
+The single error is `test_eodcs_meta_choice_descent.TestMetaChoiceDescent.test_exact_probe_receipt_and_independent_count`: it launches `scripts/meta_choice_descent_probe.py` in a subprocess, which failed with `ModuleNotFoundError: No module named 'observational_succ'` because this container never ran the documented setup step `pip install -e ".[test]"` (the package was importable only through the test runner's working directory). Re-running that module with the repository root on `PYTHONPATH` gives 11/11 OK. The error is an environment artifact of this session, in a file this branch does not touch; it was reproduced and explained rather than dismissed. A clean single-pass run in a properly installed environment (or hosted CI) is still owed and is not claimed.
+
+`| full repository suite |` row above refers to this section.
