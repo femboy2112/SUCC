@@ -1,6 +1,6 @@
 # The entire open Hardy interval from marginal Syracuse mixing
 
-**Z1–Z5 · DISCLOSED / local proof using Tao's published Proposition 1.14.** For the actual positive shortened graph $T$, every $0<b<1$ has a strictly positive lower spectral bound at weight $x^{-b}$. More quantitatively, with an absolute $c>0$,
+**Z1–Z6 · DISCLOSED / local proof using Tao's published Proposition 1.14.** For the actual positive shortened graph $T$, every $0<b<1$ has a strictly positive lower spectral bound at weight $x^{-b}$. More quantitatively, with an absolute $c>0$,
 $$
  \boxed{\sum_{x\ge1} x^{-b}|f(x)-f(Tx)|^2
  \ge c(1-b)^9 \sum_{x\ge1} x^{-b}|f(x)|^2
@@ -183,7 +183,7 @@ The count and (Z32) use no assumption on the fate of $u$. In particular the posi
 * A positive component weight at $b>1$ detects an exceptional component. At $b=1$ the component indicator becomes inadmissible. At $b<1$ even the unpinned operator is coercive. **REFUTED** is the inference from an inverse gap in this regime to forward termination. The missing distinction is already visible on the doubled rays and on the continuous zero spectrum inside the known basin at summable weights.
 * Removing the real-offset bound invalidates the uniform step in (Z25). Omitting the last-letter deletion can allow a nonunit endpoint. Replacing a conditioned endpoint law by iid gap probabilities would not control graph congestion. The uses of marginal averaging have all been paid for by a uniform bound on the exact transport.
 * The interval conclusion suffices without trusting #884's uncommitted high-level vector or rerunning its memory-intensive search. The finite probe [flux.py](flux.py) checks the operator conversion using a small explicit integer witness, the exact marginal recurrences with their infinite geometric tails, fixed-total recovery, final-letter deletion, and overlap of shortened paths. The [receipt](flux.json) concerns only those finite tests. No small numerical experiment establishes (Z26) or the asymptotic gap.
-* **Open.** Can the gap lower power 9 be reduced toward the upper power 2, or can the critical inverse moment of the limiting box law be classified at $a=2$? Universal forward descent, cycle exclusion and absence of escape remain unresolved.
+* **Follow-up.** [SH1–4](SHARP.md) reduce the gap loss to the quadratic power with logarithms. Removing the logarithms and classifying the critical inverse moment of the limiting box law at $a=2$ remain open. Universal forward descent, cycle exclusion and absence of escape remain unresolved.
 
 
 ## Z6. Independent level-18 integer certificate at $b=9/10$

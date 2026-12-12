@@ -6,6 +6,16 @@
 
 Use the shortened map $T(x)=(3^b x+b)/2$ with $b=x\bmod2$. At time $j$ write $A_j(x)=3^{s_j}/2^j$ where $s_j$ counts odd inputs before that date. For $a>1$ the normalized Green cost in the pinned reciprocal graph is $G_a(x)=\sum_{j<\tau_x}(T^jx/x)^a$ until first entry into $\{1,2\}$, infinite on any unpinned component. The following results use three different ways of approaching infinity.
 
+## Second investigation · after drafts #884–887
+
+[**Start with the results and dependency ledger**](ROUND2.md) · [Incoming papers](PROVENANCE.md) · [Execution receipts and the #884 parity correction](VALIDATION.md)
+
+* [Strict peak law](GAINS.md). A large terminal integer can be a new record at least $G$ times some earlier starting label with frequency asymptotic to a positive constant times $G^{-2}$ in the specified growing range. The same coefficient holds within every fixed component. The ternary record law has local dimension $0.682479\ldots$ on [support of dimension $0.949955\ldots$](HORIZON.md). [Coupled observation](COUPLING.md) distinguishes the available relational modes from the energy actually observed in them.
+* [Finite marked cells](OCCUPANCY.md), [component transfer](TRANSFER.md) and [timed descent](DESCENT.md) keep real scale, binary prefix, ternary class and the first-hit clock. The strongest marked range uses the [linear conductor proof](LINEAR.md). The weaker ranges and the operator results have separate derivations.
+* [The full open Hardy interval](FLUX.md), [quadratic critical exponent](SHARP.md) and [fixed-vertex harmonic response](POINT.md) distinguish the possible fates of an individual input. [General parity separation](ROTATIONS.md), [effective complexity exclusions](WINDOWS.md), [consecutive records](RECORDS.md) and [jump-weighted pairs](SHELL.md) constrain the two unresolved cases.
+
+The sections below describe the **first investigation**. Its finite estimates remain useful independently of the stronger results above.
+
 ## 1. Keep one integer in view
 
 Fix a positive integer $x$. Take larger and larger **terminating** integers $n$ agreeing with $x$ to increasing precision in both bases 2 and 3. Put $S_a(x)=\sum_{j\ge0} A_j(x)^a$, following the ordinary parity bits even past the pins. [D1–D4](DIAGONAL.md) prove
@@ -51,10 +61,10 @@ Keep the regulator positive while taking those same arithmetic limits. The spect
 | [Uniform-label limit](LIMIT.md) | The paired regulated responses converge jointly to independent binary and ternary series even for the specified polynomially closing regulator | A selected label can behave differently. Compare D1–4 |
 | [Autonomous action](ACTION.md) | Reversible history, a controller with work exchange, a source-derived quantum metric, and an explicit classical Einstein–Klein–Gordon solution | The rotor admits unbounded negative momentum. The folded mass is nonlocal and tuned. This supplies no physical fuel limit or quantum-gravity inference |
 
-## Next verdict-changing attack
+## First investigation targets and subsequent progress
 
 **Escape.** In [X5](EXIT.md), let $B_{w,d}$ measure the contribution to a new height record $w$ from pairs that meet after $d+1$ steps. Prove $\sum_{w\le X} B_{w,d}=o(\log X)$ for one fixed $d$ and one $a>1$. X5 would then exclude escape. The current shell bound is polynomial. Try the following decomposition before estimating any averages. Group pairs by the common suffix's first return below the meeting label. For the group that stays above it, use F2's uniform carry bound and F3's narrow terminal intervals at fixed binary time. For the complementary group, charge to the new lower start and track multiplicity by the disjoint record columns of X2. A proof must sum over compatible binary times and record targets **without paying for a fresh arbitrary target at every cut**. This is the missing estimate. Counting independent futures of the pair fails immediately because the suffix is shared.
 
-**Cycles.** The order-sensitive bound Q4 is weakest at bounded order, including a near half-turn. Attack this remaining structure with the unequal-weight interval charge at several phases and the large-valuation-letter alternative CY-6. Retain the primitive denominator and test every proposed obstruction on the positive rational necklaces in [cycles.json](cycles.json). A proof also has to address cycles with no good approximate rotation at all.
+**Cycles.** [U4](ROTATIONS.md) now handles the bounded-order gap below. The order-sensitive bound Q4 is weakest at bounded order, including a near half-turn. Attack this remaining structure with the unequal-weight interval charge at several phases and the large-valuation-letter alternative CY-6. Retain the primitive denominator and test every proposed obstruction on the positive rational necklaces in [cycles.json](cycles.json). A proof also has to address cycles with no good approximate rotation at all.
 
 **Transfer back to the original observer problem.** For the BBP complementary winding, repeat the D1 test before asserting that access to all finite marks implies a unique unregulated observable. That would require a source-specific lift or rigidity argument. No conclusion about the digits of $\pi$ follows from the Collatz odometer.

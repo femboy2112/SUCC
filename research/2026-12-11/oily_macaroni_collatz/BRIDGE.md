@@ -1,6 +1,6 @@
 # The joint law beyond the usual conductor
 
-**B1–B3 · proof draft.** The target is a lower bound at a specified integer, with both a real clock and an extra ternary mark on the distant ancestor. We will need simultaneous control for many alternative beginnings of the inverse word. A separate absolute error for each beginning could cost exponentially much. This file proves a summed error estimate at a single residue. [O1](OCCUPANCY.md) converts it to counts of integers.
+**B1–B3, B5 · proof draft.** The target is a lower bound at a specified integer, with both a real clock and an extra ternary mark on the distant ancestor. We will need simultaneous control for many alternative beginnings of the inverse word. A separate absolute error for each beginning could cost exponentially much. This file proves a summed error estimate at a single residue. [O1](OCCUPANCY.md) converts it to counts of integers.
 
 ## Conventions and provenance
 

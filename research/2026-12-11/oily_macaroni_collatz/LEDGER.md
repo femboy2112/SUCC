@@ -1,5 +1,7 @@
 # Local claim ledger and falsifiers
 
+[Second investigation and proof dependencies](ROUND2.md) · [Latest validation, controls and corrections](VALIDATION.md). The entries below preserve the first investigation.
+
 This ledger is scoped to this packet. Each row incorporates the linked manuscript's definitions, quantifiers and proof. **DISCLOSED** means a derivation within those hypotheses, including the named classical inputs or finite certificate. It is a research claim open to review. **CORROBORATED** below applies only to finite identities reached by different calculations. **OBSERVED** records an execution. **REFUTED** requires a specific control. **UNVERIFIED**, **CONJECTURED** and **DARK** carry no proof credit. A result about a hypothetical escaping trajectory is an implication. It does not assert an example.
 
 ## Dependency graph
