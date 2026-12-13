@@ -33,7 +33,7 @@ function verifyActivationBoundary(){
   assert(q>2n**BigInt(m)&&gcd(c,q)===1n,"expanding near-seam denominator");
   let r=A%q,k=1;while(r!==1n){r=r*A%q;k++;assert(k<=Number(q),"order search")}
   let a=F(2n**BigInt(m),q),gap=sub(hz(1,a),F(-1n,12n));
-  assert(mod(A**BigInt(Math.min(k,2)),q)>=0n,"modulus");
+  let check=1n,base=A%q,ex=BigInt(k);while(ex){if(ex&1n)check=check*base%q;base=base*base%q;ex>>=1n}assert(check===1n,"independent modular return");
   assert(mod(c-2n**BigInt(m),q)===0n&&gap[1]===q*q&&gap[0]>0n,"near-seam gap");
   examples.push({m,q:String(q),order:k,alpha:String(a[0])+"/"+String(a[1]),gap:String(gap[0])+"/"+String(gap[1])});
  }
