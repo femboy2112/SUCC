@@ -1,0 +1,27 @@
+PASS 20 exact Green sort/direct cloud cases plus 10 grid/lock controls
+PASS 12 exact quadrature/determinant/wedge/Chebyshev/Cayley groups
+PASS 900 exact literal four-pole corrected return phases
+PASS 6 certified completed-shell one-sided cosine inequalities
+PASS 30 exact radix geometric products (sine-action identity squared via norm)
+B 32 primes 22 primary cases 704 direct transverse checks 6
+actual: E sum / E difference / 4mean det (3892448, 3892449) (5508795, 5508796) (1616346, 1616347)
+locked: E sum / E difference / 4mean det (163624431, 163624432) (5043078, 5043079) (-158581353, -158581352)
+certified det B,p,h,lock 32 131 1 False (4387772, 4387773) (4387772, 4387773)
+certified det B,p,h,lock 32 131 1 True (-248778812, -248778811) (-248778812, -248778811)
+certified det B,p,h,lock 32 131 3 False (-6469489, -6469488) (-6469489, -6469488)
+certified det B,p,h,lock 32 131 3 True (-248487408, -248487407) (-248487408, -248487407)
+certified det B,p,h,lock 32 191 1 False (8679669, 8679670) (8679669, 8679670)
+certified det B,p,h,lock 32 191 1 True (-248689091, -248689090) (-248689091, -248689090)
+certified det B,p,h,lock 32 191 3 False (1863454, 1863455) (1863454, 1863455)
+certified det B,p,h,lock 32 191 3 True (-238285325, -238285324) (-238285325, -238285324)
+certified det B,p,h,lock 32 251 1 False (8754172, 8754173) (8754172, 8754173)
+certified det B,p,h,lock 32 251 1 True (-233246959, -233246958) (-233246959, -233246958)
+certified det B,p,h,lock 32 251 3 False (-5994583, -5994582) (-5994583, -5994582)
+certified det B,p,h,lock 32 251 3 True (-247459564, -247459563) (-247459564, -247459563)
+B 80 primes 49 primary cases 3920 direct transverse checks 6
+actual: E sum / E difference / 4mean det (2728165, 2728166) (2054963, 2054964) (-673203, -673202)
+locked: E sum / E difference / 4mean det (165073475, 165073476) (1990631, 1990632) (-163082845, -163082844)
+B 192 primes 107 primary cases 20544 direct transverse checks 6
+actual: E sum / E difference / 4mean det (719573, 719574) (895695, 895696) (176121, 176122)
+locked: E sum / E difference / 4mean det (165625790, 165625791) (1054121, 1054122) (-164571670, -164571669)
+PASS selected Gaussian primary/orientation energy and wrong-seed checks
