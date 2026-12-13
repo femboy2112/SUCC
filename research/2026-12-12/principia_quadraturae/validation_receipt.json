@@ -1,0 +1,111 @@
+{
+  "source_base": "c856e376f5df297aa961849280fb90b530fd8ecf",
+  "status": "Focused exact local replay only; full repository validation not run.",
+  "quadratic_probe": {
+    "git_blob": "62e0ba1899a25acfc628486c0c61329cfc20c032",
+    "counts": {
+      "matrix": 510,
+      "pairings": 7172,
+      "determinants": 40,
+      "periodic_words": 8190,
+      "block_bounds": 1338,
+      "new_exclusions": 0,
+      "sharp_travel": 7,
+      "variable_blocks": 42594
+    },
+    "fixtures": [
+      {
+        "word": "110000110000000011",
+        "signals": [
+          5,
+          5,
+          80
+        ],
+        "Q": 4753,
+        "R": 75,
+        "linear_threshold": 128,
+        "states": [
+          "66193/52283",
+          "13393/52283",
+          "5968/52283"
+        ]
+      },
+      {
+        "abstract_integer_cycle": [
+          "0",
+          "2",
+          "3",
+          "1"
+        ],
+        "signals": [
+          10,
+          11,
+          -1,
+          -2
+        ]
+      }
+    ]
+  },
+  "anchored_square_probe": {
+    "git_blob": "5b9f538d4501e941dda6fc97184e9a6d7b3fa353",
+    "counts": {
+      "gluing": 2046,
+      "anchored_coordinates": 18434,
+      "isotropic_pairs": 169978,
+      "weighted_partitions": 8279,
+      "greedy_partitions": 1635,
+      "golden": 100,
+      "palettes": 497,
+      "palette_seeds": 606664,
+      "palette_edges": 38841,
+      "palette_cycles": 40
+    },
+    "examples": {
+      "0000011": {
+        "D": 119,
+        "q": 119,
+        "gluing": 1,
+        "invariants": [
+          1,
+          14161
+        ]
+      },
+      "0000101": {
+        "D": 119,
+        "q": 17,
+        "gluing": 1,
+        "invariants": [
+          1,
+          14161
+        ]
+      },
+      "00011011": {
+        "D": 175,
+        "q": 35,
+        "gluing": 5,
+        "invariants": [
+          5,
+          6125
+        ]
+      },
+      "00101101": {
+        "D": 175,
+        "q": 25,
+        "gluing": 25,
+        "invariants": [
+          25,
+          1225
+        ]
+      },
+      "00110101": {
+        "D": 175,
+        "q": 175,
+        "gluing": 7,
+        "invariants": [
+          7,
+          4375
+        ]
+      }
+    }
+  }
+}
