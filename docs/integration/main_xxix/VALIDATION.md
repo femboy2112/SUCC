@@ -56,6 +56,14 @@ Run Python with assertions enabled on fixed_clock.py, uniform_clock.py and short
 
 The short suffix proof uses five finite sets in short_tail.py. Exact equality with each full unit set is checked, with sharpness at 7 modulo 9. Induction supplies the arbitrary exponent, separately from 19,706 suffix regressions. The length in this argument measures ticks of a witness. It does not bound the computational cost of finding one or the trajectory of a prescribed integer.
 
+## Feedback and impedance
+
+The [archive](feedback.tar.gz) includes the two source programs from [SEMICONDUCTORUM](../../../research/2026-12-12/principia_semiconductorum/README.md), a further rational check and raw outputs. Verify SHA256SUMS after extraction. Use Node on probe.mjs and Python on independent.py and return_audit.py with assertions enabled. Compare with revised.json, holdout.txt and return.json.
+
+The first program tested 185,493 ternary mode cases and 300 exact rational spectral splits. An earlier redundant rotation assertion was replaced in the donor history. The corrected version checks the hidden inverse coordinate. The Python program tested 1,257,984 further mode cases and 60 rational splits. Six checks against the hyperbolic cotangent formula use floating arithmetic and a tail estimate. The 1,554 exact support-volume cases and the first 500 positive Collatz seeds corroborate the threshold construction in their finite domains.
+
+The [return calculation](../../GEOMETRY_FRONTIER.md#what-a-finite-hidden-sector-has-to-return) has a separate checker. In 48,616 permutation and aperture cases it counted accessible hidden sites directly from cycles and via return delays. Of these, 44,450 admitted leakage. This repeats the donor's input family. In 105 rational orthogonal splits from Householder reflections it also verified both finite residuals at 805 cutoffs. Those identities retain the unobserved tail. The infinite sum follows from the stated finite-dimensional argument. The bilateral shift falsifies the unrestricted extension.
+
 ## Reproduce in a full checkout of this edition
 
 Use the project test extras and the pinned Lean toolchain. Run the block in a fresh shell. For the selected-phase check, set `DEPS` to the prepared Mathlib project matching the checked-in manifest. See the [Mathlib workflow](../../../.github/workflows/mathlib_bridge.yml). In the receipts, `drivers/focused` gives the exact discovery patterns and `drivers/ci.py` gives the workflow selection. The extracted `source-audit.py` uses Git and relative paths from the repository root.

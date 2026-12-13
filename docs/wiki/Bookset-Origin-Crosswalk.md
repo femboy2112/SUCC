@@ -4,7 +4,7 @@
 
 Find a PR number or title with your browser's search. Each numbered row opens its source at the recorded commit. DIS, ML and FQR are recovered or research references without a numbered PR. The [registry](../../docs/principia/SOURCES.tsv) records the comparison base. The [packet register](../../docs/principia/PACKETS.md) points to receipts. A chapter can discuss more than one origin and a single origin can contain several manuscripts.
 
-**Coverage** · 260 numbered origins plus three references give 263 origins. Nine manuscripts share #888. This yields 271 manuscript entries. Questions are reading prompts. “Per claim” means that the source supplies the scope for each result separately. Status labels apply to the indicated result or model. For conditions and corrections see [Theorem status](Theorem-Status-and-Open-Problems.md).
+**Coverage** · 261 numbered origins plus three references give 264 origins. Nine manuscripts share #888. This yields 272 manuscript entries. Questions are reading prompts. “Per claim” means that the source supplies the scope for each result separately. Status labels apply to the indicated result or model. For conditions and corrections see [Theorem status](Theorem-Status-and-Open-Problems.md).
 
 ## Main XXIX · Volumes IV–VII
 
@@ -62,6 +62,7 @@ These volumes follow the questions across branches. Each source is routed once h
 | 882 | [SUBTRACTIONIS — static arithmetic carrier, frame covariance and history-relative vacuum](https://github.com/femboy2112/SUCC/blob/52a2dd027713ecda2ae9e6e6a69854c178b26594/research/2026-12-11/principia_subtractionis/README.md) | Model or local calculation. Physical interpretation open. |
 | 885 | [DIFFUSIONIS — FUCC horizon spectral escape and causal matching](https://github.com/femboy2112/SUCC/blob/7d4d9e4143469e3ef26cefecb8fe4c312ba0f4da/research/2026-12-11/principia_diffusionis/README.md) | Local instrument. Selected cancellation open. |
 | 886 | [CONNECTIVITATIS — exponential causal reach and static Einstein–Weyl transport](https://github.com/femboy2112/SUCC/blob/e7ad3c343663f4cfc2f9a7dbd9bf0dfb698b430d/research/2026-12-11/principia_connectivitatis/README.md) | Local instrument. Selected cancellation open. |
+| 910 | [SEMICONDUCTORUM — what happens to a hidden signal?](https://github.com/femboy2112/SUCC/blob/9518819a25a01a21aa40cdfd87ce45197d508fae/research/2026-12-12/principia_semiconductorum/README.md) | Finite return laws, specified circuit models and a fixed-frequency Green test. Selected decay open |
 | DIS | [DISINTEGRATIONIS — authentic current records, hidden history and the protected signed diagonal](https://github.com/femboy2112/SUCC/blob/c53f403c8743b8b7271c04a54a43226409409a04/research/2026-12-09/principia_disintegrationis/README.md) | Local instrument. Selected cancellation open. |
 | ML | [MATRICUM ET LIMINIS — native path forms and causal access horizons](https://github.com/femboy2112/SUCC/blob/b851efa3465bdafeb9c3a4719533b99126a77bd7/research/2026-12-11/principia_matricum/README.md) | Model or local calculation. Physical interpretation open. |
 

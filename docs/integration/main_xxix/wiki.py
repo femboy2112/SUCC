@@ -13,7 +13,7 @@ from urllib.parse import unquote
 ROOT = Path(__file__).resolve().parents[3]
 OUT = ROOT / "docs/wiki"
 REPO = "https://github.com/femboy2112/SUCC"
-REV = "4e4b09d6ac7ab12d22d0aaf252c2f9e88bb8731d"
+REV = "2def4738391a1aa4bd500899b1207dad52424fd3"
 REF = re.compile(r"\[\[([^\]\n]+)\]\]")
 WIKI = re.compile(r"\]\(" + re.escape(REPO) + r"/wiki/([^)]+)\)")
 SOURCE = re.compile(r"\]\(" + re.escape(REPO) + r"/(?:tree|blob)/([^/]+)/([^#)]+)")

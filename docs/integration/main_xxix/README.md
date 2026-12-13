@@ -4,11 +4,19 @@
 
 [Concepts](CONCEPT_CROSSWALK.md) · [Claim audit](CLAIM_AUDIT.md) · [Validation](VALIDATION.md) · [Registry](../../principia/REGISTRY.md) · [Wiki revision](../../WIKI_PUBLICATION_MANIFEST.md)
 
-## Final observation for the follow-up
+## Observation including SEMICONDUCTORUM
 
-[All 910 branches](BRANCH_REFRESH.tsv) · [All 891 PRs](PR_REFRESH.tsv) · [51 donor heads](CURRENT_DONORS.tsv) · [Updated ancestry](SUPPLEMENT_DAG.tsv) · [Per-file history](SUPPLEMENT_CHANGES.tsv)
+[911 branches](BRANCH_REFRESH.tsv) · [892 PRs](PR_REFRESH.tsv) · [52 donor heads](CURRENT_DONORS.tsv) · [Additional ancestry](SUPPLEMENT_DAG.tsv) · [Path history](SUPPLEMENT_CHANGES.tsv)
 
-At 01:29:20 UTC on December 13, [#909](https://github.com/femboy2112/SUCC/pull/909) added [DIODORUM](../../../research/2026-12-12/principia_diodorum/README.md). This donor starts at the verified first merge. It therefore contains all 49 earlier closed donors as ancestors. The only maximal tips of the combined 51-donor set are #900 and #909. For authorship the [donor table](CURRENT_DONORS.tsv) retains the first cohort's own inheritance paths and identifies #909 separately. The [earlier observation](https://github.com/femboy2112/SUCC/tree/49ad13cd1b5c6e36d79b7139b6e8dd37f04803e1/docs/integration/main_xxix) remains addressable. Both refresh tables are observations before the next commit. The [#908 checks](https://github.com/femboy2112/SUCC/pull/908) and [#906 closeout](https://github.com/femboy2112/SUCC/pull/906) provide the later states.
+At 01:45:23 UTC on December 13, [#910](https://github.com/femboy2112/SUCC/pull/910) extended #909 while [#908](https://github.com/femboy2112/SUCC/pull/908) ran its checks. The two maximal donors at this cut were #900 and #910. Treat #909 as the author of DIODORUM, inherited by #910. The table records the first cohort and the post-merge stack separately to avoid attributing old work to every later descendant of main. The four open states at that observation are preserved. See the [integration timeline](https://github.com/femboy2112/SUCC/pull/906) for the actual merges, later branch and PR observations and donor dispositions.
+
+[Controlled readout](../../CUCC.md#when-a-parity-mark-controls-a-ternary-readout) · [Return sum rules](../../GEOMETRY_FRONTIER.md#what-a-finite-hidden-sector-has-to-return) · [Fixed-frequency test](../../PI_NORMALITY_FRONTIER.md#testing-the-selected-source-at-one-real-frequency) · [Receipts](VALIDATION.md#feedback-and-impedance)
+
+## DIODORUM observation for the first follow-up
+
+[Earlier 910-branch, 891-PR observation](https://github.com/femboy2112/SUCC/tree/ed9794741cd90f7263129ccc6821fbda87c5a256/docs/integration/main_xxix)
+
+At 01:29:20 UTC on December 13, [#909](https://github.com/femboy2112/SUCC/pull/909) added [DIODORUM](../../../research/2026-12-12/principia_diodorum/README.md). This donor starts at the verified first merge. It therefore contains all 49 earlier closed donors as ancestors. The only maximal tips of that 51-donor set were #900 and #909. For authorship the [donor table](CURRENT_DONORS.tsv) retains the first cohort's own inheritance paths and identifies #909 separately. The [earlier observation](https://github.com/femboy2112/SUCC/tree/49ad13cd1b5c6e36d79b7139b6e8dd37f04803e1/docs/integration/main_xxix) remains addressable. Both refresh tables are observations before the next commit. The [#908 checks](https://github.com/femboy2112/SUCC/pull/908) and [#906 closeout](https://github.com/femboy2112/SUCC/pull/906) provide the later states.
 
 The [instrument law](../../CUCC.md#direction-depends-on-the-instrument) and [common-clock refinement](../../COLLATZ_FRONTIER.md#a-common-clock-for-all-admissible-modular-endpoints) show why preserving direction and both clock counts can still lose the selected integer.
 
@@ -26,7 +34,7 @@ While #906 was validating [DG-128–134](../../COLLATZ_FRONTIER.md#decoder-rings
 
 ## Effective donor dispositions
 
-[CURRENT_DONORS.tsv](CURRENT_DONORS.tsv) gives a single table for 51 donor PRs observed across the cuts. It records the effective head, the containing maximal PRs in the original cohort or the later origin and every manuscript entry path. The verifier recomputes the list, checks every head against the registry and verifies the live manuscript blobs. The pre-closure states stay in the original and supplemental tables. [PR #906](https://github.com/femboy2112/SUCC/pull/906) records the final remote states.
+[CURRENT_DONORS.tsv](CURRENT_DONORS.tsv) gives a single table for 52 donor PRs observed across the cuts. It records the effective head, the containing maximal PRs in the original cohort or the later origin and every manuscript entry path. The verifier recomputes the list, checks every head against the registry and verifies the live manuscript blobs. The pre-closure states stay in the original and supplemental tables. [PR #906](https://github.com/femboy2112/SUCC/pull/906) records the final remote states.
 
 The decoder continuation on #900 arrived during the first frozen run on [2753450d](https://github.com/femboy2112/SUCC/commit/2753450d1ddbc36b2793e2210ccbdcf2dc8cfd5c). Its updated tip, parent order and per-file objects are in the cumulative supplement. The observation below describes the first seven added files. The [decoder comparison](../../COLLATZ_FRONTIER.md#decoder-rings-and-the-precision-of-a-modular-witness) and [extra checks](VALIDATION.md#decoder-follow-up) cover the subsequent work.
 

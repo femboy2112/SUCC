@@ -22,6 +22,10 @@ Keep $U_0=0$, all four signed fractions and all carries. [PE-07](../../PI_NORMAL
 
 Compare exact binary and trit histograms throughout a ripple with one additional joint event. The [rank proof](../../CUCC.md#what-survives-a-whole-ripple-of-gates) predicts one ambiguity at widths at least two on arbitrary input laws. Check the actual constrained carrier and the cost of sampling it. Repeat after erasing a label and after resetting a carry. For a moving representation estimate both the encoded-generator defect and the clock commutator. Preserve the raw experiment and frame correction. The [transport bound](../../GEOMETRY_FRONTIER.md) constrains the model without identifying a physical interaction.
 
+## 4. Test feedback on the selected carrier
+
+[SEMICONDUCTORUM](../../GEOMETRY_FRONTIER.md#what-a-finite-hidden-sector-has-to-return) suggests checking the first moment of return weights against the reachable dimension as the aperture grows. Log the exact off-diagonal blocks and retain contact with the selected parity word. Use an infinite shift, a weak rotation and the visible reset as separate controls. For π, test the [first primitive impedance level](../../PI_NORMALITY_FRONTIER.md#testing-the-selected-source-at-one-real-frequency) at fixed positive frequency with the complete BBP phase. The same test must detect a locked tape. A fit on the fair controller ensemble cannot replace it.
+
 ## What would change the verdict?
 
 A counterexample to a displayed identity reopens the affected local proof. A finite improvement narrows the tested region. A uniform source-specific estimate or a well-founded compiler with a complete domain proof changes the arithmetic ledger. Missing access or missing bounds remain explicit. For [RH](../../RH_HANDOFF.md) require the signed completed test class independently, including negative controls. File the next manuscript, executable, raw receipt and exact parent together. Register the source before using its claim number in another argument.

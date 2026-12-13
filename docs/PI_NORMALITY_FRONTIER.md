@@ -41,6 +41,19 @@ The following are local paper results under the named models. The packets retain
 - [#898 GAUSSIANAE, GA-01–06](../research/2026-12-11/principia_gaussianae/README.md) uses $u=e^{-|x|^2}$ under the planar oscillator ground-state law. This is uniform by the radial change of variables. The Laguerre coefficient of the **effect** has $\log |a_s|/\sqrt{s}\to-2\sqrt{\log(16)/8}$. This excitation index is distinct from the arithmetic clock. At squared error $\eta$ the sharp approximation costs order $1/\eta$ in Gaussian excitation versus $\log^2(1/\eta)/\eta$ in rotor derivative energy. The two representations preserve probability with different kinetic forms. Analytic uniqueness from all endpoint orders assumes a real analytic multiplier on a neighborhood of $[0,1]$. Finite jets still admit polynomial rational shadows.
 - [#899 PERIODORUM, PE-01–05](../research/2026-12-11/principia_periodorum/README.md) separates the four **forcing fractions**, eight roots of $1-u^8/16$, four surviving poles after rational cancellation, and the single conjugate pair sufficient for a representative of the **integral**. For a rational polynomial multiplier the partial fraction criterion $B_{\rm res}=A+C=0$ uses [Baker's linear-forms theorem](https://doi.org/10.1112/S0025579300003843) with the independence hypotheses in PE-01. For a nonzero rational multiple of $\pi$ plus a rational, the rational-affine argument transfers normality in both directions. It gives no classification for the remaining logarithmic periods. Passing to this period class does not identify finite histories. A varying truncation gauge must retain its rational mark. The Gaussian logarithm clock below has near-full denominator growth. Even exact lcm saturation permits a locked rational completion in the PE-05 control.
 
+### Testing the selected source at one real frequency
+
+Use the [rotor port](GEOMETRY_FRONTIER.md#which-part-of-the-circuit-is-arithmetic) of [SC-04–05](../research/2026-12-12/principia_semiconductorum/README.md) with $\sigma=\mu_N-\mathrm{Haar}$ from the actual completed multiplication orbit of $\pi/16$, retaining the zero seed and signed forcing. For every **fixed** $z>0$ the spectral gap gives
+
+$$
+\frac{2\pi^2}{z^2+2\pi^2}J(\sigma)
+\ \le\ Z_\sigma(z)/z\ \le\ J(\sigma).
+$$
+
+Indeed the ratio of the two weights at $h\ne0$ is $\lambda_h/(z^2+\lambda_h)$. Thus decay of this single positive test is equivalent to the same selected equidistribution claim. A variable frequency drifting to infinity defeats the uniform lower bound. For example the point-contact ratio tends to zero even on a locked source.
+
+For $T_b(x)=bx\bmod1$ and $P_b$ the average over translations by $j/b$, the frequencies divisible by $b$ give $Z_{(T_b)_*\sigma}(z/b)/b$ and the rest give $Z_{(I-P_b)\sigma}(z)$. After $L$ splits the nonnegative remainder is bounded by $z\|\sigma\|_{\rm TV}^2/(6b^{2L})$. Hence for the selected empirical differences, a uniformly bounded total variation family, it suffices to show each **fixed** primitive level tends to zero. Positivity makes that necessary as well. The tail bound alone cannot control the first level. Averaging the measure over inverse branches first would change the experiment.
+
 ## A prime component and the obstruction to a smooth complement
 
 **PE-06, local with an external theorem.** Use only in this section the alternative recurrence $V_0=0,\ V_j=(1-i)V_{j-1}+1/j$ and $y_N=\operatorname{Im}V_{8N}$. The power series for $-\log(1-(1+i)/2)$ and $(1-i)^8=16$ give
