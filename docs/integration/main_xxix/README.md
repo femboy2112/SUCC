@@ -4,6 +4,14 @@
 
 [Concepts](CONCEPT_CROSSWALK.md) · [Claim audit](CLAIM_AUDIT.md) · [Validation](VALIDATION.md) · [Registry](../../principia/REGISTRY.md) · [Wiki revision](../../WIKI_PUBLICATION_MANIFEST.md)
 
+## First merge and latest source comparison
+
+[Main at 097d3e1f](https://github.com/femboy2112/SUCC/commit/097d3e1f93a060934c0ac14a606e2fb96df3ec43) has the exact tree tested in [#906](https://github.com/femboy2112/SUCC/pull/906#issuecomment-7663270555). The [49 verified donor dispositions](https://github.com/femboy2112/SUCC/pull/906#issuecomment-7663327980) include 35 marked merged by GitHub and 14 individually closed after verification. The remaining donor, #900, was still advancing.
+
+At 01:21:21 UTC on December 13 the [complete branch list](BRANCH_REFRESH.tsv) and [complete PR list](PR_REFRESH.tsv) covered 909 branches and 890 PRs. The latter records each PR's state, head, base and evidence URL, including individual disposition comments. It fixes the observation before the last integration update. Only #900 and [#908](https://github.com/femboy2112/SUCC/pull/908) were open then. Their final states and the remote main SHA belong to the [live closeout](https://github.com/femboy2112/SUCC/pull/906). The [verifier](verify.py) compares the original observations and the delta against every refreshed head. It checks donor ancestry at the actual first merge separately from the recorded API states.
+
+The [DG-143–148 continuation](../../../research/2026-12-12/principia_diagonalis/OILY_GEOMETRIC_CHARGE.md) at db75b485 added an Oily return clock and two exact probes after the first candidate of #908. All three original files are retained. The [proof and counterexample](../../COLLATZ_FRONTIER.md#when-a-shifted-clock-recovers-the-whole-denominator) contrast the full aligned denominator record with two translated windows. See the [validation receipts](VALIDATION.md#translated-windows-and-denominator-loss).
+
 ## Live continuation after the first merge candidate
 
 While #906 was validating [DG-128–134](../../COLLATZ_FRONTIER.md#decoder-rings-and-the-precision-of-a-modular-witness), #900 supplied the [cyclic obstruction packet](../../../research/2026-12-12/principia_diagonalis/CYCLIC_FORCING_OBSTRUCTION.md). The [effective donor table](CURRENT_DONORS.tsv), [cumulative observations](SUPPLEMENT.json), [supplemental graph](SUPPLEMENT_DAG.tsv) and [file checks](SUPPLEMENT_CHANGES.tsv) include the new head. The live PR state changes after this cut are recorded in the [integration timeline](https://github.com/femboy2112/SUCC/pull/906). The two earlier #900 checkpoints remain exact ancestors. The new chapter and four standalone lab files are unmodified. See the [proof supplement](../../COLLATZ_FRONTIER.md#cyclic-obstructions-and-what-the-block-period-pays).

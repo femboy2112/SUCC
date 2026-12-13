@@ -98,6 +98,14 @@ Does that give an integer cycle? The whole denominator before reduction is $`64^
 
 The [cyclic obstruction manuscript](https://github.com/femboy2112/SUCC/blob/a2ec0dcee665a7630e7054b5db2f54bab2d7c704/research/2026-12-12/principia_diagonalis/CYCLIC_FORCING_OBSTRUCTION.md) develops this test. The [period bound](../../docs/COLLATZ_FRONTIER.md#cyclic-obstructions-and-what-the-block-period-pays) uses the number of distinct block rotations. Neither test says that every possible cycle admits the required blocks.
 
+## Can a shifted clock recover the missing factor?
+
+Read the words 010100 and 001100 in blocks of three. The starting numbers are 14/55 and 4/11. Record only the denominator of the change from one boundary to the next. It is 11 in both cases. Look two blocks ahead and each change is zero, with denominator 1. Look three ahead and both readings are 11 again. The sequence repeats forever. Even a perfect record of this kind misses the factor 5.
+
+The [Oily return clock](https://github.com/femboy2112/SUCC/blob/db75b485f93cdfc3fb37ec9ff17cf563fc779ca4/research/2026-12-12/principia_diagonalis/OILY_GEOMETRIC_CHARGE.md) weights a return after d blocks by 1/d. In both examples the first return is after two blocks. This gives the same harmonic shift, log 2, even though the fractions have different denominators.
+
+Try moving the starting point by **one tick**. For 00011110, compare the window 000 with the next window 001. The changes have denominators 5 and 7. Their least common multiple, 35, is the full state denominator. This works whenever the bit entering the window differs from the one leaving it. The [proof](../../docs/COLLATZ_FRONTIER.md#when-a-shifted-clock-recovers-the-whole-denominator) also explains why the observer must have access to those particular phases. On an integer cycle every denominator here would already be one.
+
 ## What could still survive?
 
 [SUPERSTITUM](https://github.com/femboy2112/SUCC/blob/9b0712340f6aef43639e9f87c795d8268d2c850c/research/2026-12-11/principia_superstitum/README.md) counts words that can evade a coefficient test. [RECIPROCA COLLATZ](https://github.com/femboy2112/SUCC/blob/9944b5bb396dfef93661979e68b57800a9ef9b15/research/2026-12-11/principia_reciproca_collatz/README.md) uses a different test. With weights $`n^{-a}`$ for $`a>1`$, the graph energy $`\sum_n n^{-a}|f(n)-f(Tn)|^2`$ vanishes exactly on functions constant on each weak component. Component indicators belong to this weighted space. A one-dimensional kernel would prove connectivity. Positivity alone does not give its dimension.

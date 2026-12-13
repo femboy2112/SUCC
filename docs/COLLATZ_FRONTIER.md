@@ -310,6 +310,51 @@ For two distinct signals with difference coprime to $C$, normalize them to 0 and
 
 **Limits of the tests.** A unit geometric denominator means that the boundary displacements are integral. They need not be zero. Keep the positive integral exception of repetitions and rotations of 01 in the mechanical family. A short difference of signals is also unnecessary for an obstruction. For 00101111 one has $p=8$, $s=5$, $\Delta=13$, $B=1364$ and $q=13$. Of the 28 pairs of rotations, the smallest absolute trimmed difference is 17. The strict size comparison fails throughout. The exact gcd test succeeds. Coprime length and weight rule out a nontrivial partition into equal-length, equal-weight blocks. The [replay archive](integration/main_xxix/cyclic.tar.gz) includes this control.
 
+### When a shifted clock recovers the whole denominator
+
+The new [partition probe](../research/2026-12-12/principia_diagonalis/oily_charge_probe.py) and [integer replay](../research/2026-12-12/principia_diagonalis/oily_charge_independent.mjs) expose a distinction between a boundary difference and an absolute state. The following local results specify exactly what an observer of **denominators of differences** can recover. Assume a chronological rational cycle for the shortened multiplier-three map, with parity read on the numerator in lowest terms. Include every tick and retain the phase. Write $x_i=a_i/q$ with $\gcd(a_i,q)=1$. The reduced denominator $q$ is constant and prime to six by the cyclic formula and the one-step recurrence. The all-zero word has $q=1$.
+
+**Aperture.** If a window from $i$ has length $L$ and weight $k_i$, write $R_i(L)=\operatorname{den}(x_{i+L}-x_i)$. Block composition gives
+$2^L a_{i+L}=3^{k_i}a_i+qB_i$. Hence
+
+$$
+R_i(L)=\frac{q}{\gcd(q,2^L-3^{k_i})}.
+$$
+
+An observed family of such differences has common denominator equal to $q$ divided by the gcd of $q$ and all its window defects. For cuts on a path, taking differences relative to the first cut gives the same common denominator as adjacent differences, by addition and subtraction. A unit window reveals $q$ because its defect is $\pm1$.
+
+**Aligned clocks lose information.** Suppose each aligned block has length $\ell$, weight $k$, and $X=2^\ell,\ Y=3^k$. Let $Q_d$ be the denominator across $d$ blocks. Put $g=\gcd(q,X-Y)$, $Q_1=q/g$ and $C_d=(X^d-Y^d)/(X-Y)$. Since $(X-Y)/g$ is a unit modulo $Q_1$,
+
+$$
+Q_d=Q_1/\gcd(Q_1,C_d).
+$$
+
+At fixed clocks the **entire** stride record is determined by the first reading. Its returns at $Q_d=1$ are the multiples of the order of $Y/X$ modulo $q$ (order one when $q=1$). For $p^a\Vert q$, let $h_j$ be this order modulo $p^j$. Summing the indicator of $h_j\mid d$ separately at each level gives
+
+$$
+\sum_{d\le N}\frac{v_p(Q_d)}d
+=a H_N-\sum_{j=1}^a \frac{H_{\lfloor N/h_j\rfloor}}{h_j},
+\qquad H_m=\sum_{r=1}^m\frac1r,\quad H_0=0.
+$$
+
+The prime-weighted readout on the left also factors through $Q_1$. The primitive positive words `010 100` and `001 100` have $X=8,Y=3$, full defect $55$ and signals $14,20$. Their base denominators are 55 and 11, but both give $Q_d=11$ at odd strides and 1 at even strides. Any statistic of those denominators alone fails to separate the two. Keeping the signed displacement does separate them, since the first differences are $1/11$ and $3/11$.
+
+**What the Oily normalization measures.** [DG-143–148](../research/2026-12-12/principia_diagonalis/OILY_GEOMETRIC_CHARGE.md) uses the [original sign](https://github.com/femboy2112/SUCC/commit/f515096f499e11ee59fad5ea7c6b011ba4012bb2) $\Omega=\varphi^{-1}-\gamma$. For the fixed order $h$, multiply the harmonic return sum by $h$ to obtain $H_{\lfloor N/h\rfloor}$. Subtract it from $H_N$ to get a limit $\log h$. Reversing the sign convention reverses the reference subtraction. The algebra uses the [harmonic finite part](../research/2026-10-29/oily_triangle_sheet/PASCAL_GOLDEN_HARMONIC.md) and the [opposing-observer normalization](../research/2026-10-29/opposing_bbp_observers/RESEARCH.md) with a new, explicit arithmetic clock. The limit is for fixed $h$. The prime-level orders require an independently specified modulus. Reading the resulting coefficients alone can miss a prime entirely, as the example shows. The reversed geometric weights have constant pointwise product and give a uniform normalized geometric mean, independently of the signals.
+
+**Two translated windows suffice at any nonperiod.** Let $e_i$ be the chronological bits, with indices modulo the word length. For any stride $L$ which is not a period, choose $i$ where $e_i\ne e_{i+L}$. Then
+
+$$
+\operatorname{lcm}(R_i(L),R_{i+1}(L))=q.
+$$
+
+Indeed $k_{i+1}-k_i=e_{i+L}-e_i=\pm1$. The two window defects are odd and prime to 3. Their difference is twice a power of 3, so their gcd is one. Apply the aperture formula. At a period every sampled difference is zero and every denominator is one. Thus all translated windows of a fixed nonperiod recover the entire charge. Finding the two positions adaptively requires access to the mark mismatch. If only one aligned phase is available, the counterexample above applies.
+
+The two readings can both be essential. For `00011110` the defect is $256-81=175$, the signal is 520 and $q=35$. At $L=3$ the first two windows have weights zero and one. Their denominators are 5 and 7. Neither one by itself sees 35. More quantitatively, if $m_L$ positions disagree with their translate, then
+$2\sum_i\log R_i(L)\ge m_L\log q$
+by summing the two-window inequality, since each term is used at most twice. This is a conditional phase-access bound. Even perfect measurement of $q$ leaves the positive integral case $q=1$ to the cycle argument. Aperiodic escape also remains open.
+
+[Exact checks and source comparison](integration/main_xxix/VALIDATION.md#translated-windows-and-denominator-loss)
+
 ### How fast can the first-hit wavefront grow?
 
 **Main XXIX · local theorem with a finite integer certificate.** Put $a=133/100$, $b=267/200$. For all $n\ge4$, and for the reverse binary history space $K$ of CY-03,

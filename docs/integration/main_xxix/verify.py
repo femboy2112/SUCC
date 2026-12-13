@@ -262,6 +262,39 @@ def supplement(write):
             require(path in net and live.get(path) == net[path], path)
         require({p for p in net if p.startswith(row['prefix'])} ==
                 {p for p in live if p.startswith(row['prefix'])}, row)
+    # Check the post-906 / pre-908 observation. This immutable local replay
+    # verifies custody. The GitHub links are the evidence of remote PR state.
+    for name in ("BRANCH_REFRESH.tsv", "PR_REFRESH.tsv"):
+        require(hashlib.sha256((HERE/name).read_bytes()).hexdigest()
+                == delta["snapshot_sha256"][name], name)
+    first = delta["first_merge"]
+    integration = delta["integration_head"]
+    require(first in all_history and integration in all_history, "integration ancestry")
+    first_parents = git("show", "-s", "--format=%P", first).decode().split()
+    require(first_parents == [branches["main"], delta["prior_head"]], first_parents)
+    require(tree(first) == tree(delta["prior_head"]), "first merge tree")
+    branches["main"] = first
+    branches["integration/main-xxix-magna-cucc"] = integration
+    pulls[906] = delta["prior_head"]
+    pulls[delta["integration_pr"]] = integration
+    refresh = list(indexed_rows("BRANCH_REFRESH.tsv"))
+    require(len(refresh) == len(branches)
+            and {r["branch"]: r["head"] for r in refresh} == branches, "branch refresh")
+    pr_rows = list(indexed_rows("PR_REFRESH.tsv"))
+    require(len(pr_rows) == len(pulls)
+            and {int(r["number"]): r["head"] for r in pr_rows} == pulls, "PR refresh")
+    require(set(branches.values()) | set(pulls.values()) <= all_history, "all refreshed tips")
+    require({int(r["number"]) for r in pr_rows if r["state"] == "open"} == {900,908},
+            "open at observation")
+    dispositions = [r for r in pr_rows if "#issuecomment-" in r["evidence"]]
+    first_ancestors = set(git("rev-list", first).decode().split())
+    require({int(r["number"]) for r in dispositions} == (set(range(857,906)) | {907}) - {900},
+            "first donor set")
+    require(all(r["head"] in first_ancestors and r["state"] in ("merged","closed")
+                and r["evidence"].startswith("https://github.com/femboy2112/SUCC/pull/"
+                                            + r["number"] + "#issuecomment-")
+                for r in dispositions), "first donor ancestry and references")
+    print("Verified refreshed refs and", len(dispositions), "first-merge dispositions.")
     require(len(branches) == delta["branches"] and len(pulls) == delta["pulls"], "supplement set")
     for path, data in [('SUPPLEMENT_DAG.tsv', table('branch pr commit tree parents',steps)),
                        ('SUPPLEMENT_CHANGES.tsv',table('commit delta old_mode old_object mode object path status',edits))]:

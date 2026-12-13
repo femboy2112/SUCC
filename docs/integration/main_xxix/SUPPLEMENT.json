@@ -1,22 +1,22 @@
 {
   "prior": "6f8f335ba828114956f8e5c8d342cfcd927ab9b3",
-  "observed_utc": "2026-12-13T00:37:34Z",
+  "observed_utc": "2026-12-13T01:21:21Z",
   "branches": 909,
-  "pulls": 889,
+  "pulls": 890,
   "donors": [
     {
       "branch": "research/principia-diagonalis-cucc-2026-12-12",
       "pr": 900,
       "title": "PRINCIPIA DIAGONALIS — primitive causal scale, BBP–Collatz factor and selected seed escape geometry",
-      "tip": "a2ec0dcee665a7630e7054b5db2f54bab2d7c704",
+      "tip": "db75b485f93cdfc3fb37ec9ff17cf563fc779ca4",
       "from": "62f8db8f6e34b450c79d7ed360342475f4ab01e7",
       "state": "open",
       "draft": true,
       "base": "research/principia-societatis-cucc-2026-12-11",
       "base_sha": "a08738d8b9277e7c0f2634d875ee3afc82fea6df",
-      "updated_utc": "2026-12-13T00:36:52Z",
+      "updated_utc": "2026-12-13T01:19:25Z",
       "prefix": "research/2026-12-12/principia_diagonalis/",
-      "evidence": "https://github.com/femboy2112/SUCC/tree/a2ec0dcee665a7630e7054b5db2f54bab2d7c704",
+      "evidence": "https://github.com/femboy2112/SUCC/tree/db75b485f93cdfc3fb37ec9ff17cf563fc779ca4",
       "disposition": "MAXIMAL"
     },
     {
@@ -25,14 +25,22 @@
       "title": "PRINCIPIA CYCLOTRONIS — first-hit root tower, inverse fractal, fermionic determinant and partition boundary",
       "tip": "2afade5eb4fae9918c66f144330ac5a2e61b6e91",
       "from": "9fa969be2145c3eb1f7350403654d9f68ca9686e",
-      "state": "open",
+      "state": "closed",
       "draft": true,
       "base": "research/principia-activationis-foliorum-2026-12-12",
       "base_sha": "9fa969be2145c3eb1f7350403654d9f68ca9686e",
-      "updated_utc": "2026-12-13T00:02:47Z",
+      "updated_utc": "2026-12-13T01:04:56Z",
       "prefix": "research/2026-12-12/principia_cyclotronis/",
       "evidence": "https://github.com/femboy2112/SUCC/tree/2afade5eb4fae9918c66f144330ac5a2e61b6e91",
       "disposition": "MAXIMAL"
     }
-  ]
+  ],
+  "first_merge": "097d3e1f93a060934c0ac14a606e2fb96df3ec43",
+  "integration_head": "88b7002a4d3d1c9de085075014d92639028dc03a",
+  "integration_pr": 908,
+  "prior_head": "5a626589799eb6f1dcdcacfbe7312fa978b973ec",
+  "snapshot_sha256": {
+    "BRANCH_REFRESH.tsv": "86b64a90fa17461e1ccbb9dc0760407c1869e450ef949d0f908d1a92faba72a2",
+    "PR_REFRESH.tsv": "d062aeb76a75af399dd52902859b9826d544b4cf26604e9094d4456bcd6dedeb"
+  }
 }
