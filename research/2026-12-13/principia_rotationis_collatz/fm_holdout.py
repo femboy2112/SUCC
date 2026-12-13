@@ -104,5 +104,4 @@ def test():
       harmonic_smoke_checks=harmonic_checks,cycle_smoke_checks=cycle_checks,max_parseval_error=max_parseval_error,
       controls=controls,compiled_word_entries=bank_words,compiled_odd_labels=len(selected),synthetic_band=band),indent=2))
 
-
 if __name__=='__main__':test()
