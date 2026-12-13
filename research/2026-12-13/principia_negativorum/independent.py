@@ -54,7 +54,8 @@ def inv(A):
         x=R[k][k]; R[k]=[v/x for v in R[k]]
         for i in range(n):
             if i==k: continue
-            x=R[i][k]; R[i]=[u-x*v for u,v in zip(R[i],R[k])]
+            x=R[i][k]
+            R[i]=[u-x*v for u,v in zip(R[i],R[k])]
     return [r[n:] for r in R]
 
 
