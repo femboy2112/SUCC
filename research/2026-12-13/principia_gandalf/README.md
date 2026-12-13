@@ -172,3 +172,7 @@ Exact standalone SymPy rational checks executed in a separate Python runtime: pr
 ## Continuation — Gandalf III
 
 [Selected CUCC primitive coupling (GA-14–18)](CUCC_PRIMITIVE_COUPLING.md) identifies primitive Green energy with the inverse-cycle-Laplacian action of the actual joint digit experiment, gives a signed piecewise-linear kernel and four binary aperture rails, and isolates the selected prime/complement covariance with a finite cyclic-diagonal table criterion. [Exact standalone source and countermodel checks](verify_cucc.py) include literal BBP and alternative Gaussian-clock receipts. The selected mixed decay estimate and pi normality remain open.
+
+## Continuation — Gandalf IV
+
+[Multi-prime whitening and irreducible CUCC resonance (GA-19–24)](CUCC_RESONANCE.md) applies Bourgain–Chang incomplete composite-modulus power sums to any fixed number of actual good prime rails. The resulting Gram bound pays every transverse mixed harmonic and all proper marginals of fixed-order joint couplings. The fixed-resolution mixed table approaches the Haar-on-fibers reference with the original common-sum law retained. Exact rational per-shell wrong-seed controls preserve all prime rails while locking the sum, and a bounded proper-order KL-closure criterion isolates a possible source-specific next attack. [Exact standalone verifier](verify_resonance.py) includes independent reference-table integration, primary/CRT/clock checks and locked-seed mutations. The common selected resonant diagonal, native closure and pi normality remain OPEN.
