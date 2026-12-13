@@ -1,0 +1,79 @@
+{
+  "scope": "Exact modular JS checks and 55-digit quadrature smoke checks. Large-m integrals truncated at x=300; no interval certification.",
+  "python_blob": "fe2d7ad10217ae3a5ea91a214778f2c4599f6ce3",
+  "braid": {
+    "clocks": 64,
+    "hexagons": 400000,
+    "yb": 200000,
+    "echoes": 40000,
+    "orderChecks": 448,
+    "radicalCases": 270,
+    "radicalTests": 119835
+  },
+  "rows": [
+    {
+      "m": 4,
+      "affinity": "0.9054981949853292",
+      "scaled_affinity": "0.4527490974926646",
+      "squared_overlap": "0.8199269811216893",
+      "equal_prior_error": "0.2878249432200437",
+      "scaled_error": "0.2878249432200437"
+    },
+    {
+      "m": 16,
+      "affinity": "0.7099528815628761",
+      "scaled_affinity": "0.7099528815628761",
+      "squared_overlap": "0.5040330940394311",
+      "equal_prior_error": "0.1478754105573679",
+      "scaled_error": "0.5915016422294716"
+    },
+    {
+      "m": 64,
+      "affinity": "0.4462843138947795",
+      "scaled_affinity": "0.8925686277895589",
+      "squared_overlap": "0.199169688828534",
+      "equal_prior_error": "0.0525543856591435",
+      "scaled_error": "0.840870170546296"
+    },
+    {
+      "m": 256,
+      "affinity": "0.2421924783149309",
+      "scaled_affinity": "0.9687699132597237",
+      "squared_overlap": "0.05865719655232829",
+      "equal_prior_error": "0.01488588882416755",
+      "scaled_error": "0.9526968847467231"
+    },
+    {
+      "m": 1024,
+      "affinity": "0.1239789049495379",
+      "scaled_affinity": "0.9918312395963028",
+      "squared_overlap": "0.01537076887248654",
+      "equal_prior_error": "0.003857573088252848",
+      "scaled_error": "0.9875387105927291"
+    },
+    {
+      "m": 4096,
+      "affinity": "0.06237082553383058",
+      "scaled_affinity": "0.9979332085412892",
+      "squared_overlap": "0.003890119877771532",
+      "equal_prior_error": "0.0009734776281353631",
+      "scaled_error": "0.9968410912106119"
+    },
+    {
+      "m": 16384,
+      "affinity": "0.03123380402722106",
+      "scaled_affinity": "0.999481728871074",
+      "squared_overlap": "0.0009755505140108506",
+      "equal_prior_error": "0.0002439471387091971",
+      "scaled_error": "0.9992074801528712"
+    },
+    {
+      "m": 65536,
+      "affinity": "0.01562297395801381",
+      "scaled_affinity": "0.999870333312884",
+      "squared_overlap": "0.0002440773152927777",
+      "equal_prior_error": "6.102305263614747e-5",
+      "scaled_error": "0.9998016943906402"
+    }
+  ]
+}
