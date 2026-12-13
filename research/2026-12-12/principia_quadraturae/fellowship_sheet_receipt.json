@@ -1,0 +1,73 @@
+{
+  "predecessor": "b973e813a6d41ef07ef38e6c7d22bd60ae65738d",
+  "scope": "Exact finite integer transport and certificate gluing. No asymptotic mixing claim.",
+  "js": {
+    "wordChecks": 236599,
+    "flowChecks": 329036,
+    "componentChecks": 344448,
+    "controls": 3087
+  },
+  "python": {
+    "version_note": "SciPy 1.17.0 for integer flow; stdlib Fraction and BFS for gluing",
+    "flowConfigurations": 30,
+    "edges": 1225178,
+    "gluingConfigurations": 36,
+    "composedCertificates": 202835,
+    "maximumRootClock": 152,
+    "executedBlobs": [
+      "a99c72ca8a40a12e9e3145d2197f8ef228c7886c",
+      "9c4e1904f27a8420eddaf8a0889bd392250afb03"
+    ]
+  },
+  "cutChecks": {
+    "sheets": 1715,
+    "pairs": 109760,
+    "mutants": 6615,
+    "integer": 8400,
+    "allAssignments": 67860,
+    "improvements": 1818
+  },
+  "m16": [
+    {
+      "depth": 0,
+      "direct": "1334323/3127410",
+      "glued": "1334323/3127410"
+    },
+    {
+      "depth": 1,
+      "direct": "1284719/3127410",
+      "glued": "1284719/3127410"
+    },
+    {
+      "depth": 2,
+      "direct": "354001/1042470",
+      "glued": "981601/3127410"
+    },
+    {
+      "depth": 4,
+      "direct": "120037/521235",
+      "glued": "278156/1563705"
+    },
+    {
+      "depth": 8,
+      "direct": "3994/34749",
+      "glued": "157373/3127410"
+    },
+    {
+      "depth": 12,
+      "direct": "187951/3127410",
+      "glued": "56839/3127410"
+    }
+  ],
+  "m20": {
+    "histories": 184756,
+    "targetCells": 39366,
+    "depth": 12,
+    "regions": 770,
+    "before": "92967871/213914844",
+    "after": "34919633/1212184116",
+    "rootCertificates": 38596,
+    "maxRootClock": 149,
+    "directFlowExecuted": false
+  }
+}
