@@ -1,0 +1,1277 @@
+{
+  "B": 536870912,
+  "proxyDenom": "1099511627776",
+  "checks": 134,
+  "paths": 2852224,
+  "edgeCount": 4174284,
+  "rows": [
+    {
+      "H": 64,
+      "K": 8,
+      "d": 0,
+      "emptyRows": 56,
+      "missingUnits": 229288278,
+      "missingApprox": 0.42708269879221916,
+      "weightErrorBound": 1.3417593436315656e-7,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 1.2672171578742564e-7
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 229288278,
+          "denom": 536870912,
+          "approx": 0.42708269879221916,
+          "errorBound": 1.3417593436315656e-7
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 917153112,
+          "denom": 2147483648,
+          "approx": 0.42708269879221916,
+          "errorBound": 1.3790304365102202e-7
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 229288278,
+          "denom": 536870912,
+          "approx": 0.42708269879221916,
+          "errorBound": 1.490843715146184e-7
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 229288278,
+          "denom": 536870912,
+          "approx": 0.42708269879221916,
+          "errorBound": 1.7890124581754208e-7
+        }
+      ]
+    },
+    {
+      "H": 64,
+      "K": 8,
+      "d": 4,
+      "emptyRows": 26,
+      "missingUnits": 75757328,
+      "missingApprox": 0.14110901951789856,
+      "weightErrorBound": 1.3417593436315656e-7,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 1.2672171578742564e-7
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 147407383,
+          "denom": 536870912,
+          "approx": 0.27456764690577984,
+          "errorBound": 1.3417593436315656e-7
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 561410299,
+          "denom": 2147483648,
+          "approx": 0.2614270425401628,
+          "errorBound": 1.3790304365102202e-7
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 119188150,
+          "denom": 536870912,
+          "approx": 0.2220052294433117,
+          "errorBound": 1.490843715146184e-7
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 75757328,
+          "denom": 536870912,
+          "approx": 0.14110901951789856,
+          "errorBound": 1.7890124581754208e-7
+        }
+      ]
+    },
+    {
+      "H": 64,
+      "K": 8,
+      "d": 8,
+      "emptyRows": 12,
+      "missingUnits": 30222785,
+      "missingApprox": 0.05629432387650013,
+      "weightErrorBound": 1.3417593436315656e-7,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 1.2672171578742564e-7
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 70180808,
+          "denom": 536870912,
+          "approx": 0.13072194159030914,
+          "errorBound": 1.3417593436315656e-7
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 252503999,
+          "denom": 2147483648,
+          "approx": 0.1175813372246921,
+          "errorBound": 1.3790304365102202e-7
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 41961575,
+          "denom": 536870912,
+          "approx": 0.078159524127841,
+          "errorBound": 1.490843715146184e-7
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 30222785,
+          "denom": 536870912,
+          "approx": 0.05629432387650013,
+          "errorBound": 1.7890124581754208e-7
+        }
+      ]
+    },
+    {
+      "H": 64,
+      "K": 8,
+      "d": 16,
+      "emptyRows": 8,
+      "missingUnits": 20785474,
+      "missingApprox": 0.03871596232056618,
+      "weightErrorBound": 1.3417593436315656e-7,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 1.2672171578742564e-7
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 20785474,
+          "denom": 536870912,
+          "approx": 0.03871596232056618,
+          "errorBound": 1.3417593436315656e-7
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 83141896,
+          "denom": 2147483648,
+          "approx": 0.03871596232056618,
+          "errorBound": 1.3790304365102202e-7
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 20785474,
+          "denom": 536870912,
+          "approx": 0.03871596232056618,
+          "errorBound": 1.490843715146184e-7
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 20785474,
+          "denom": 536870912,
+          "approx": 0.03871596232056618,
+          "errorBound": 1.7890124581754208e-7
+        }
+      ]
+    },
+    {
+      "H": 64,
+      "K": 8,
+      "d": 32,
+      "emptyRows": 8,
+      "missingUnits": 20785474,
+      "missingApprox": 0.03871596232056618,
+      "weightErrorBound": 1.3417593436315656e-7,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 1.2672171578742564e-7
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 20785474,
+          "denom": 536870912,
+          "approx": 0.03871596232056618,
+          "errorBound": 1.3417593436315656e-7
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 83141896,
+          "denom": 2147483648,
+          "approx": 0.03871596232056618,
+          "errorBound": 1.3790304365102202e-7
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 20785474,
+          "denom": 536870912,
+          "approx": 0.03871596232056618,
+          "errorBound": 1.490843715146184e-7
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 20785474,
+          "denom": 536870912,
+          "approx": 0.03871596232056618,
+          "errorBound": 1.7890124581754208e-7
+        }
+      ]
+    },
+    {
+      "H": 64,
+      "K": 8,
+      "d": 64,
+      "emptyRows": 2,
+      "missingUnits": 4153413,
+      "missingApprox": 0.007736334577202797,
+      "weightErrorBound": 1.3417593436315656e-7,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 1.2672171578742564e-7
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 4153413,
+          "denom": 536870912,
+          "approx": 0.007736334577202797,
+          "errorBound": 1.3417593436315656e-7
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 16613652,
+          "denom": 2147483648,
+          "approx": 0.007736334577202797,
+          "errorBound": 1.3790304365102202e-7
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 4153413,
+          "denom": 536870912,
+          "approx": 0.007736334577202797,
+          "errorBound": 1.490843715146184e-7
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 4153413,
+          "denom": 536870912,
+          "approx": 0.007736334577202797,
+          "errorBound": 1.7890124581754208e-7
+        }
+      ]
+    },
+    {
+      "H": 256,
+      "K": 16,
+      "d": 0,
+      "emptyRows": 240,
+      "missingUnits": 240510223,
+      "missingApprox": 0.44798520021140575,
+      "weightErrorBound": 5.068868631497025e-7,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 4.919784259982407e-7
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 240510223,
+          "denom": 536870912,
+          "approx": 0.44798520021140575,
+          "errorBound": 5.068868631497025e-7
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 962040892,
+          "denom": 2147483648,
+          "approx": 0.44798520021140575,
+          "errorBound": 5.143410817254335e-7
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 240510223,
+          "denom": 536870912,
+          "approx": 0.44798520021140575,
+          "errorBound": 5.367037374526262e-7
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 240510223,
+          "denom": 536870912,
+          "approx": 0.44798520021140575,
+          "errorBound": 5.963374860584736e-7
+        }
+      ]
+    },
+    {
+      "H": 256,
+      "K": 16,
+      "d": 4,
+      "emptyRows": 175,
+      "missingUnits": 131472112,
+      "missingApprox": 0.2448858916759491,
+      "weightErrorBound": 5.068868631497025e-7,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 4.919784259982407e-7
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 153527433,
+          "denom": 536870912,
+          "approx": 0.28596712835133076,
+          "errorBound": 5.068868631497025e-7
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 574410310,
+          "denom": 2147483648,
+          "approx": 0.2674806443974376,
+          "errorBound": 5.143410817254335e-7
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 135662413,
+          "denom": 536870912,
+          "approx": 0.2526909355074167,
+          "errorBound": 5.367037374526262e-7
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 131472112,
+          "denom": 536870912,
+          "approx": 0.2448858916759491,
+          "errorBound": 5.963374860584736e-7
+        }
+      ]
+    },
+    {
+      "H": 256,
+      "K": 16,
+      "d": 8,
+      "emptyRows": 130,
+      "missingUnits": 90877230,
+      "missingApprox": 0.169272031635046,
+      "weightErrorBound": 5.068868631497025e-7,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 4.919784259982407e-7
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 90877230,
+          "denom": 536870912,
+          "approx": 0.169272031635046,
+          "errorBound": 5.068868631497025e-7
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 363508920,
+          "denom": 2147483648,
+          "approx": 0.169272031635046,
+          "errorBound": 5.143410817254335e-7
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 90877230,
+          "denom": 536870912,
+          "approx": 0.169272031635046,
+          "errorBound": 5.367037374526262e-7
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 90877230,
+          "denom": 536870912,
+          "approx": 0.169272031635046,
+          "errorBound": 5.963374860584736e-7
+        }
+      ]
+    },
+    {
+      "H": 256,
+      "K": 16,
+      "d": 16,
+      "emptyRows": 89,
+      "missingUnits": 61149996,
+      "missingApprox": 0.11390074342489243,
+      "weightErrorBound": 5.068868631497025e-7,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 4.919784259982407e-7
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 61149996,
+          "denom": 536870912,
+          "approx": 0.11390074342489243,
+          "errorBound": 5.068868631497025e-7
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 244599984,
+          "denom": 2147483648,
+          "approx": 0.11390074342489243,
+          "errorBound": 5.143410817254335e-7
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 61149996,
+          "denom": 536870912,
+          "approx": 0.11390074342489243,
+          "errorBound": 5.367037374526262e-7
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 61149996,
+          "denom": 536870912,
+          "approx": 0.11390074342489243,
+          "errorBound": 5.963374860584736e-7
+        }
+      ]
+    },
+    {
+      "H": 256,
+      "K": 16,
+      "d": 32,
+      "emptyRows": 69,
+      "missingUnits": 52134304,
+      "missingApprox": 0.09710770845413208,
+      "weightErrorBound": 5.068868631497025e-7,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 4.919784259982407e-7
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 52134304,
+          "denom": 536870912,
+          "approx": 0.09710770845413208,
+          "errorBound": 5.068868631497025e-7
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 208537216,
+          "denom": 2147483648,
+          "approx": 0.09710770845413208,
+          "errorBound": 5.143410817254335e-7
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 52134304,
+          "denom": 536870912,
+          "approx": 0.09710770845413208,
+          "errorBound": 5.367037374526262e-7
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 52134304,
+          "denom": 536870912,
+          "approx": 0.09710770845413208,
+          "errorBound": 5.963374860584736e-7
+        }
+      ]
+    },
+    {
+      "H": 256,
+      "K": 16,
+      "d": 64,
+      "emptyRows": 8,
+      "missingUnits": 3740834,
+      "missingApprox": 0.006967846304178238,
+      "weightErrorBound": 5.068868631497025e-7,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 4.919784259982407e-7
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 5886881,
+          "denom": 536870912,
+          "approx": 0.010965170338749886,
+          "errorBound": 5.068868631497025e-7
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 14963336,
+          "denom": 2147483648,
+          "approx": 0.006967846304178238,
+          "errorBound": 5.143410817254335e-7
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 3740834,
+          "denom": 536870912,
+          "approx": 0.006967846304178238,
+          "errorBound": 5.367037374526262e-7
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 3740834,
+          "denom": 536870912,
+          "approx": 0.006967846304178238,
+          "errorBound": 5.963374860584736e-7
+        }
+      ]
+    },
+    {
+      "H": 1024,
+      "K": 32,
+      "d": 0,
+      "emptyRows": 992,
+      "missingUnits": 246707487,
+      "missingApprox": 0.4595285039395094,
+      "weightErrorBound": 0.000001967913703992963,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.000001938096829690039
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 246707487,
+          "denom": 536870912,
+          "approx": 0.4595285039395094,
+          "errorBound": 0.000001967913703992963
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 986829948,
+          "denom": 2147483648,
+          "approx": 0.4595285039395094,
+          "errorBound": 0.0000019828221411444247
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 246707487,
+          "denom": 536870912,
+          "approx": 0.4595285039395094,
+          "errorBound": 0.00000202754745259881
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 246707487,
+          "denom": 536870912,
+          "approx": 0.4595285039395094,
+          "errorBound": 0.000002146814949810505
+        }
+      ]
+    },
+    {
+      "H": 1024,
+      "K": 32,
+      "d": 4,
+      "emptyRows": 849,
+      "missingUnits": 154649774,
+      "missingApprox": 0.2880576513707638,
+      "weightErrorBound": 0.000001967913703992963,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.000001938096829690039
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 173775458,
+          "denom": 536870912,
+          "approx": 0.3236820138990879,
+          "errorBound": 0.000001967913703992963
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 670613316,
+          "denom": 2147483648,
+          "approx": 0.31227866001427174,
+          "errorBound": 0.0000019828221411444247
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 160778394,
+          "denom": 536870912,
+          "approx": 0.2994730956852436,
+          "errorBound": 0.00000202754745259881
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 154649774,
+          "denom": 536870912,
+          "approx": 0.2880576513707638,
+          "errorBound": 0.000002146814949810505
+        }
+      ]
+    },
+    {
+      "H": 1024,
+      "K": 32,
+      "d": 8,
+      "emptyRows": 631,
+      "missingUnits": 97487082,
+      "missingApprox": 0.18158384039998055,
+      "weightErrorBound": 0.000001967913703992963,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.000001938096829690039
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 129686353,
+          "denom": 536870912,
+          "approx": 0.24155965633690357,
+          "errorBound": 0.000001967913703992963
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 509578832,
+          "denom": 2147483648,
+          "approx": 0.2372911348938942,
+          "errorBound": 0.0000019828221411444247
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 120519773,
+          "denom": 536870912,
+          "approx": 0.22448557056486607,
+          "errorBound": 0.00000202754745259881
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 102186613,
+          "denom": 536870912,
+          "approx": 0.19033739902079105,
+          "errorBound": 0.000002146814949810505
+        }
+      ]
+    },
+    {
+      "H": 1024,
+      "K": 32,
+      "d": 16,
+      "emptyRows": 290,
+      "missingUnits": 37257208,
+      "missingApprox": 0.0693969577550888,
+      "weightErrorBound": 0.000001967913703992963,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.000001938096829690039
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 92926684,
+          "denom": 536870912,
+          "approx": 0.173089437186718,
+          "errorBound": 0.000001967913703992963
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 362540156,
+          "denom": 2147483648,
+          "approx": 0.1688209157437086,
+          "errorBound": 0.0000019828221411444247
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 83760104,
+          "denom": 536870912,
+          "approx": 0.15601535141468048,
+          "errorBound": 0.00000202754745259881
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 65426944,
+          "denom": 536870912,
+          "approx": 0.12186717987060547,
+          "errorBound": 0.000002146814949810505
+        }
+      ]
+    },
+    {
+      "H": 1024,
+      "K": 32,
+      "d": 32,
+      "emptyRows": 24,
+      "missingUnits": 2219287,
+      "missingApprox": 0.004133744165301323,
+      "weightErrorBound": 0.000001967913703992963,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.000001938096829690039
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 70559107,
+          "denom": 536870912,
+          "approx": 0.13142657838761806,
+          "errorBound": 0.000001967913703992963
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 273069848,
+          "denom": 2147483648,
+          "approx": 0.1271580569446087,
+          "errorBound": 0.0000019828221411444247
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 61392527,
+          "denom": 536870912,
+          "approx": 0.11435249261558056,
+          "errorBound": 0.00000202754745259881
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 43059367,
+          "denom": 536870912,
+          "approx": 0.08020432107150555,
+          "errorBound": 0.000002146814949810505
+        }
+      ]
+    },
+    {
+      "H": 1024,
+      "K": 32,
+      "d": 64,
+      "emptyRows": 2,
+      "missingUnits": 178002,
+      "missingApprox": 0.0003315545618534088,
+      "weightErrorBound": 0.000001967913703992963,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.000001938096829690039
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 9529907,
+          "denom": 536870912,
+          "approx": 0.017750835046172142,
+          "errorBound": 0.000001967913703992963
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 28953048,
+          "denom": 2147483648,
+          "approx": 0.013482313603162766,
+          "errorBound": 0.0000019828221411444247
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 363327,
+          "denom": 536870912,
+          "approx": 0.0006767492741346359,
+          "errorBound": 0.00000202754745259881
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 178002,
+          "denom": 536870912,
+          "approx": 0.0003315545618534088,
+          "errorBound": 0.000002146814949810505
+        }
+      ]
+    },
+    {
+      "H": 4096,
+      "K": 64,
+      "d": 0,
+      "emptyRows": 4032,
+      "missingUnits": 250549654,
+      "missingApprox": 0.46668509766459465,
+      "weightErrorBound": 0.000007752387318760157,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.00000769275357015431
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 250549654,
+          "denom": 536870912,
+          "approx": 0.46668509766459465,
+          "errorBound": 0.000007752387318760157
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 1002198616,
+          "denom": 2147483648,
+          "approx": 0.46668509766459465,
+          "errorBound": 0.00000778220419306308
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 250549654,
+          "denom": 536870912,
+          "approx": 0.46668509766459465,
+          "errorBound": 0.000007871654815971851
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 250549654,
+          "denom": 536870912,
+          "approx": 0.46668509766459465,
+          "errorBound": 0.00000811018981039524
+        }
+      ]
+    },
+    {
+      "H": 4096,
+      "K": 64,
+      "d": 4,
+      "emptyRows": 3734,
+      "missingUnits": 171188262,
+      "missingApprox": 0.31886298581957817,
+      "weightErrorBound": 0.000007752387318760157,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.00000769275357015431
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 190168173,
+          "denom": 536870912,
+          "approx": 0.35421582497656345,
+          "errorBound": 0.000007752387318760157
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 729134306,
+          "denom": 2147483648,
+          "approx": 0.33952961955219507,
+          "errorBound": 0.00000778220419306308
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 175765262,
+          "denom": 536870912,
+          "approx": 0.32738831266760826,
+          "errorBound": 0.000007871654815971851
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 171188262,
+          "denom": 536870912,
+          "approx": 0.31886298581957817,
+          "errorBound": 0.00000811018981039524
+        }
+      ]
+    },
+    {
+      "H": 4096,
+      "K": 64,
+      "d": 8,
+      "emptyRows": 3127,
+      "missingUnits": 123230818,
+      "missingApprox": 0.2295352853834629,
+      "weightErrorBound": 0.000007752387318760157,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.00000769275357015431
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 155737545,
+          "denom": 536870912,
+          "approx": 0.2900837827473879,
+          "errorBound": 0.000007752387318760157
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 597344734,
+          "denom": 2147483648,
+          "approx": 0.2781603178009391,
+          "errorBound": 0.00000778220419306308
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 130132099,
+          "denom": 536870912,
+          "approx": 0.24238992296159267,
+          "errorBound": 0.000007871654815971851
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 123230818,
+          "denom": 536870912,
+          "approx": 0.2295352853834629,
+          "errorBound": 0.00000811018981039524
+        }
+      ]
+    },
+    {
+      "H": 4096,
+      "K": 64,
+      "d": 16,
+      "emptyRows": 1817,
+      "missingUnits": 60529078,
+      "missingApprox": 0.11274419352412224,
+      "weightErrorBound": 0.000007752387318760157,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.00000769275357015431
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 113916251,
+          "denom": 536870912,
+          "approx": 0.21218555234372616,
+          "errorBound": 0.000007752387318760157
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 430509278,
+          "denom": 2147483648,
+          "approx": 0.2004715045914054,
+          "errorBound": 0.00000778220419306308
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 92038214,
+          "denom": 536870912,
+          "approx": 0.17143453285098076,
+          "errorBound": 0.000007871654815971851
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 60529078,
+          "denom": 536870912,
+          "approx": 0.11274419352412224,
+          "errorBound": 0.00000811018981039524
+        }
+      ]
+    },
+    {
+      "H": 4096,
+      "K": 64,
+      "d": 32,
+      "emptyRows": 404,
+      "missingUnits": 10517700,
+      "missingApprox": 0.019590742886066437,
+      "weightErrorBound": 0.000007752387318760157,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.00000769275357015431
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 81359598,
+          "denom": 536870912,
+          "approx": 0.15154406055808067,
+          "errorBound": 0.000007752387318760157
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 303242930,
+          "denom": 2147483648,
+          "approx": 0.14120849315077066,
+          "errorBound": 0.00000778220419306308
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 60221627,
+          "denom": 536870912,
+          "approx": 0.11217152141034603,
+          "errorBound": 0.000007871654815971851
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 18650679,
+          "denom": 536870912,
+          "approx": 0.034739596769213676,
+          "errorBound": 0.00000811018981039524
+        }
+      ]
+    },
+    {
+      "H": 4096,
+      "K": 64,
+      "d": 64,
+      "emptyRows": 54,
+      "missingUnits": 1399413,
+      "missingApprox": 0.0026066098362207413,
+      "weightErrorBound": 0.000007752387318760157,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.00000769275357015431
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 13545082,
+          "denom": 536870912,
+          "approx": 0.02522968128323555,
+          "errorBound": 0.000007752387318760157
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 29883840,
+          "denom": 2147483648,
+          "approx": 0.01391574740409851,
+          "errorBound": 0.00000778220419306308
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 1399413,
+          "denom": 536870912,
+          "approx": 0.0026066098362207413,
+          "errorBound": 0.000007871654815971851
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 1399413,
+          "denom": 536870912,
+          "approx": 0.0026066098362207413,
+          "errorBound": 0.00000811018981039524
+        }
+      ]
+    },
+    {
+      "H": 16384,
+      "K": 128,
+      "d": 0,
+      "emptyRows": 16256,
+      "missingUnits": 253161908,
+      "missingApprox": 0.4715507999062538,
+      "weightErrorBound": 0.00003077101428061724,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.00003065174678340554
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 253161908,
+          "denom": 536870912,
+          "approx": 0.4715507999062538,
+          "errorBound": 0.00003077101428061724
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 1012647632,
+          "denom": 2147483648,
+          "approx": 0.4715507999062538,
+          "errorBound": 0.000030830648029223084
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 253161908,
+          "denom": 536870912,
+          "approx": 0.4715507999062538,
+          "errorBound": 0.000031009549275040627
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 253161908,
+          "denom": 536870912,
+          "approx": 0.4715507999062538,
+          "errorBound": 0.000031486619263887405
+        }
+      ]
+    },
+    {
+      "H": 16384,
+      "K": 128,
+      "d": 4,
+      "emptyRows": 15682,
+      "missingUnits": 185506769,
+      "missingApprox": 0.3455332834273577,
+      "weightErrorBound": 0.00003077101428061724,
+      "pressure": [
+        {
+          "c": "1/1",
+          "deficitUnits": 200043621,
+          "denom": 536870912,
+          "approx": 0.372610280290246,
+          "errorBound": 0.00003077101428061724
+        }
+      ]
+    },
+    {
+      "H": 16384,
+      "K": 128,
+      "d": 8,
+      "emptyRows": 14146,
+      "missingUnits": 141895539,
+      "missingApprox": 0.2643010374158621,
+      "weightErrorBound": 0.00003077101428061724,
+      "pressure": [
+        {
+          "c": "1/1",
+          "deficitUnits": 172281332,
+          "denom": 536870912,
+          "approx": 0.32089898735284805,
+          "errorBound": 0.00003077101428061724
+        }
+      ]
+    },
+    {
+      "H": 16384,
+      "K": 128,
+      "d": 16,
+      "emptyRows": 9719,
+      "missingUnits": 79167816,
+      "missingApprox": 0.14746154844760895,
+      "weightErrorBound": 0.00003077101428061724,
+      "pressure": [
+        {
+          "c": "1/1",
+          "deficitUnits": 133119193,
+          "denom": 536870912,
+          "approx": 0.24795381911098957,
+          "errorBound": 0.00003077101428061724
+        }
+      ]
+    },
+    {
+      "H": 16384,
+      "K": 128,
+      "d": 32,
+      "emptyRows": 3623,
+      "missingUnits": 25488198,
+      "missingApprox": 0.04747546836733818,
+      "weightErrorBound": 0.00003077101428061724,
+      "pressure": [
+        {
+          "c": "1/1",
+          "deficitUnits": 89639360,
+          "denom": 536870912,
+          "approx": 0.16696631908416748,
+          "errorBound": 0.00003077101428061724
+        }
+      ]
+    },
+    {
+      "H": 16384,
+      "K": 128,
+      "d": 64,
+      "emptyRows": 572,
+      "missingUnits": 4047581,
+      "missingApprox": 0.007539207115769386,
+      "weightErrorBound": 0.00003077101428061724,
+      "pressure": [
+        {
+          "c": "1/2",
+          "deficitUnits": 536870912,
+          "denom": 1073741824,
+          "approx": 0.5,
+          "errorBound": 0.00003065174678340554
+        },
+        {
+          "c": "1/1",
+          "deficitUnits": 14455753,
+          "denom": 536870912,
+          "approx": 0.026925938203930855,
+          "errorBound": 0.00003077101428061724
+        },
+        {
+          "c": "5/4",
+          "deficitUnits": 16190324,
+          "denom": 2147483648,
+          "approx": 0.007539207115769386,
+          "errorBound": 0.000030830648029223084
+        },
+        {
+          "c": "2/1",
+          "deficitUnits": 4047581,
+          "denom": 536870912,
+          "approx": 0.007539207115769386,
+          "errorBound": 0.000031009549275040627
+        },
+        {
+          "c": "4/1",
+          "deficitUnits": 4047581,
+          "denom": 536870912,
+          "approx": 0.007539207115769386,
+          "errorBound": 0.000031486619263887405
+        }
+      ]
+    }
+  ]
+}
