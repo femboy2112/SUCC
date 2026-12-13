@@ -1,0 +1,40 @@
+{
+  "determinants": {
+    "large_prime_certificates": 53,
+    "sign_mutations_rejected": 60,
+    "small_positive": 19,
+    "triples": 60
+  },
+  "shells": {
+    "17": {
+      "cofactor": {
+        "grid_bits": 84,
+        "zero_pairs": 17
+      },
+      "raw": {
+        "grid_bits": 271,
+        "zero_pairs": 17
+      }
+    },
+    "61": {
+      "cofactor": {
+        "grid_bits": 346,
+        "zero_pairs": 61
+      },
+      "raw": {
+        "grid_bits": 1030,
+        "zero_pairs": 61
+      }
+    },
+    "137": {
+      "cofactor": {
+        "grid_bits": 766,
+        "zero_pairs": 137
+      },
+      "raw": {
+        "grid_bits": 2352,
+        "zero_pairs": 137
+      }
+    }
+  }
+}

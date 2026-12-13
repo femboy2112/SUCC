@@ -1,5 +1,23 @@
 # Architecture of Observational SUCC
 
+## Implementation map for Main XXIX
+
+The [typed contract](CUCC.md) fixes terminology. A useful computation carries the source version, actual event, allowed operation and domain, cutoff and clock, raw coordinates, orientation and transport, exclusions, uncertainty and evidence status through every layer. Use the [source passport](principia/SOURCE_PASSPORT.md) before composing two results.
+
+| Layer | Entry | Check that can fail |
+|---|---|---|
+| Realization and reciprocal coordinates | [Native one-based radix tools](../observational_succ/reciprocal_succ_fucc.py) · [tests](../tests/test_reciprocal_succ_fucc.py) | Drop a remainder, relabel a prime or remove the origin |
+| Compatible observations | [Context and CouplingSheet](../observational_succ/cucc.py) | Wrong basis, repeated world, incomplete law or virtual affine input |
+| Error-limited repair | [ResidueGuard](../observational_succ/cucc_fellowship.py) | Admit an alias outside the promised interval or exceed the erasure budget |
+| Programs with retained marks | [Instruction algebra](../observational_succ/cucc_instruction.py) | Merge colliding outputs, erase a branch index or consume a generator twice |
+| Literal BBP | [Vacuum, rail and relative digit controls](../observational_succ/cucc_vacuum.py) | Change the force, omit the tail, refresh the common frame or erase the clock |
+| Independent guards | [Boundary tests](../tests/test_cucc_boundaries.py) · [per-module tests](CUCC.md#implementation-map) | Replay in ordinary and optimized Python. Check mass, sign and real branch legality |
+| Geometry and evolution | [Moving subspace and clock budget](GEOMETRY_FRONTIER.md) | Change the connection or hold support fixed while rotating the internal law |
+
+These APIs are opt-in finite instruments. They accept mathematical source declarations. The caller still has to establish provenance and adequacy. A signed array, a probability law, a ket and a positive integer have distinct admissible operations. Physical field dynamics, automatic source authentication, a complete observer and infinite certificate coverage have no production implementation.
+
+## Earlier layers and interfaces
+
 The additive [Principia Observatoris manuscript](principia_observatoris/README.md)
 organizes the observer kernel and its current preservation/failure theorems.
 Its [reference register](principia_observatoris/REFERENCE.md) separates lawful

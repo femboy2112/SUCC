@@ -1,4 +1,16 @@
-# Main XXVIII research roadmap
+# Research roadmap · Main XXIX
+
+## Current research frontier
+
+The [research handoff](integration/main_xxix/NEXT.md) gives the next falsifiers and exact acceptance conditions. The [dossier](integration/main_xxix/README.md) identifies the frozen donors behind this edition.
+
+1. **Collatz coverage.** Target every $12j+3$. Construct an actual finite terminating word or a well-founded descent with a proved decrease. Charge the terminal lift and check adversarial long runs before inferring coverage. [Coverage theorem and obstructions](COLLATZ_FRONTIER.md)
+2. **Paired measurement.** Transport the six-cell reconstruction through a common history with known carry. Check rank after erasure or aliasing, then compare prediction under equal cost. [CUCC](CUCC.md)
+3. **π.** Attack signed mixed correlations at the actual zero. Test the locked complementary phase before pursuing a marginal estimate. [Frontier](PI_NORMALITY_FRONTIER.md)
+4. **Dynamics.** Derive the marked interaction and price its clock reach. Test both the moving support and its internal generator. [Geometry](GEOMETRY_FRONTIER.md)
+5. **RH.** Keep the completed signed form and its source controls on a separate ledger. [Handoff](RH_HANDOFF.md)
+
+## Prior campaigns · Main XXVIII and earlier
 
 **First open theorem.** Bound the signed occupation of distant pairs for the original zero-seeded BBP recurrence, at the fixed tent width $1/16$ and on every sufficiently large integer shell. The [canonical frontier](PI_NORMALITY_FRONTIER.md) states the inequality. The [proof spine](principia/PROOF_SPINE.md) gives its equivalence to base-16 normality and the exact cofactor-carry numerator.
 

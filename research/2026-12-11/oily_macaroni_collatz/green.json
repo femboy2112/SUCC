@@ -1,0 +1,265 @@
+{
+  "cells": [
+    {
+      "Q": 2,
+      "R": 4096,
+      "X": 256,
+      "cells": 21,
+      "collision_target": 593,
+      "floor_1e10_exterior_energy": 173234,
+      "hits": 26,
+      "horizon": 20,
+      "minmax_rank_lower_bounds": {
+        "1/10": 11,
+        "1/100": 1,
+        "1/2": 21,
+        "1/20": 3
+      },
+      "starts_times": [
+        [
+          263,
+          2
+        ],
+        [
+          274,
+          10
+        ],
+        [
+          284,
+          18
+        ],
+        [
+          285,
+          18
+        ],
+        [
+          310,
+          7
+        ]
+      ]
+    },
+    {
+      "Q": 2,
+      "R": 16384,
+      "X": 2048,
+      "cells": 161,
+      "collision_target": 4616,
+      "floor_1e10_exterior_energy": 50266,
+      "hits": 216,
+      "horizon": 20,
+      "minmax_rank_lower_bounds": {
+        "1/10": 58,
+        "1/100": 2,
+        "1/2": 158,
+        "1/20": 22
+      },
+      "starts_times": [
+        [
+          2051,
+          2
+        ],
+        [
+          2156,
+          10
+        ],
+        [
+          2157,
+          10
+        ],
+        [
+          2158,
+          10
+        ],
+        [
+          2264,
+          18
+        ],
+        [
+          2265,
+          18
+        ],
+        [
+          2266,
+          18
+        ],
+        [
+          2268,
+          18
+        ],
+        [
+          2269,
+          18
+        ],
+        [
+          2428,
+          7
+        ],
+        [
+          2429,
+          7
+        ],
+        [
+          2544,
+          15
+        ],
+        [
+          2548,
+          15
+        ],
+        [
+          2549,
+          15
+        ],
+        [
+          2552,
+          15
+        ],
+        [
+          2554,
+          15
+        ]
+      ]
+    }
+  ],
+  "matrices": [
+    {
+      "R": 12,
+      "actual_neumann_nullity": 2,
+      "mutation_leaky_cap3": "1/756",
+      "mutation_neumann_nullity": 3,
+      "regularized_pin_trace_loss": "56588885117105790517286777624/6896628203959493908270078035"
+    },
+    {
+      "R": 24,
+      "actual_neumann_nullity": 4,
+      "mutation_leaky_cap3": "1/3060",
+      "mutation_neumann_nullity": 5,
+      "regularized_pin_trace_loss": "200568858185344821099539327634725514897343869305431789486101622519906904/11851418920368146249579800389156067934515665308445338639493547790624955"
+    },
+    {
+      "R": 35,
+      "actual_neumann_nullity": 6,
+      "mutation_leaky_cap3": "1/3060",
+      "mutation_neumann_nullity": 7,
+      "regularized_pin_trace_loss": "9508632438555361155394370249451105402950875963478051293613108370764783129856496862396/375667487274891453540497486393107092786976242623553727630843462872335634613216526415"
+    }
+  ],
+  "rails": [
+    {
+      "floor_1e6_scaled_green2": 5629629,
+      "m": 1,
+      "x_bits": 2,
+      "y_bits": 3
+    },
+    {
+      "floor_1e6_scaled_green2": 4679292,
+      "m": 2,
+      "x_bits": 8,
+      "y_bits": 9
+    },
+    {
+      "floor_1e6_scaled_green2": 4729767,
+      "m": 3,
+      "x_bits": 25,
+      "y_bits": 27
+    },
+    {
+      "floor_1e6_scaled_green2": 4768785,
+      "m": 4,
+      "x_bits": 79,
+      "y_bits": 81
+    },
+    {
+      "floor_1e6_scaled_green2": 4786126,
+      "m": 5,
+      "x_bits": 240,
+      "y_bits": 243
+    },
+    {
+      "floor_1e6_scaled_green2": 4793834,
+      "m": 6,
+      "x_bits": 725,
+      "y_bits": 729
+    },
+    {
+      "floor_1e6_scaled_green2": 4797259,
+      "m": 7,
+      "x_bits": 2183,
+      "y_bits": 2187
+    },
+    {
+      "floor_1e6_scaled_green2": 4799458,
+      "m": 9,
+      "x_bits": 19678,
+      "y_bits": 19683
+    },
+    {
+      "floor_1e6_scaled_green2": 4799893,
+      "m": 11,
+      "x_bits": 177140,
+      "y_bits": 177147
+    }
+  ],
+  "scope": "finite exact controls, a=2, no asymptotic lift",
+  "sieve": [
+    {
+      "H": 2,
+      "J": 2,
+      "Y": 729,
+      "depth": 6,
+      "incoming": 487,
+      "max_incoming": 2,
+      "prefix_budget": "369/512",
+      "remaining": 433,
+      "removed_high": 99,
+      "removed_terminal": 297
+    },
+    {
+      "H": 2,
+      "J": 2,
+      "Y": 2187,
+      "depth": 7,
+      "incoming": 1909,
+      "max_incoming": 4,
+      "prefix_budget": "369/512",
+      "remaining": 1567,
+      "removed_high": 297,
+      "removed_terminal": 567
+    },
+    {
+      "H": 2,
+      "J": 2,
+      "Y": 6561,
+      "depth": 8,
+      "incoming": 4213,
+      "max_incoming": 2,
+      "prefix_budget": "52335/65536",
+      "remaining": 3727,
+      "removed_high": 936,
+      "removed_terminal": 2754
+    }
+  ],
+  "tilt": [
+    {
+      "Q": 2,
+      "depth": 12,
+      "fair_hit": "189/512",
+      "literal_count": 1512,
+      "tilted_hit": "451485/524288"
+    },
+    {
+      "Q": 5,
+      "depth": 12,
+      "fair_hit": "57/512",
+      "literal_count": 456,
+      "tilted_hit": "318249/524288"
+    },
+    {
+      "Q": 13,
+      "depth": 12,
+      "fair_hit": "51/2048",
+      "literal_count": 102,
+      "tilted_hit": "3462021/8388608"
+    }
+  ]
+}

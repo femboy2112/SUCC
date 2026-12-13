@@ -1,0 +1,46 @@
+# MA-04–05 — Closed entropy exchange is not automatically a random observation law
+
+All entropies use natural logs unless explicitly converted. Keep the law of an empirical clock sample separate from entropy of an actual physical state.
+
+## MA-04. The conserved joint ledger
+
+For a fixed finite bipartite closed system OC evolving unitarily, S(OC) stays fixed. By definition
+    S(C|O)=S(OC)-S(O),
+    I(O:C)=S(O)+S(C)-S(OC).
+Hence Delta S(O)=-Delta S(C|O), while Delta S(O)+Delta S(C)=Delta I(O:C). These are exact identities, not a new thermodynamic conservation law. For pure global states, S(O)=S(C) and S(C|O)=-S(O). The two marginal entropies can rise together, e.g. evolving a product to a Bell state; the compensating quantity is conditional entropy, which can be negative in quantum theory. No monotonicity implied by reversible dynamics. For increasing cuts of a fixed global state use a well-defined finite joint entropy or finite approximants; no subtraction of two infinite entropies. Canonical typicality (Popescu, Short, Winter, https://arxiv.org/abs/quant-ph/0511225) gives typical thermal subsystems in specified constrained ensembles; it is not a theorem that the actual BBP source is typical or that every closed unitary trajectory equilibrates.
+
+For the finite classical analogue let the carrier label Z have a distribution of finite Shannon entropy, and let O_j be deterministic accumulated observations of it, each extending the previous record. Then exactly
+    H(O_j)+H(Z|O_j)=H(Z).
+Consequently each new record's conditional entropy is a nonnegative decrease of H(Z|O_j); the sum over all steps is <=H(Z). If the conditional residual reaches zero, the label is determined and every further deterministic observation of that label has zero conditional entropy. Even without full recovery the increments tend to zero. Thus a closed finite *total* classical entropy reservoir cannot supply an indefinite stream of new independent uniform digits at positive entropy rate. If one allows fresh quantum measurements, their choices, environment, records, noncommuting observables and preparation must be accounted for separately. A finite observer repeatedly discarding records is not the same as the nested complete record.
+
+Countercontrols:
+* The uniform ensemble of all 16³ labels, revealing one digit at a time, exactly transfers log 16 per reveal from residual conditional entropy to accumulated observation entropy, then runs out. 
+* Take a uniform starting offset in the repeating tape 0,1,...,15,0,... . Its one-symbol law is exactly uniform; its k-word entropy is log 16 for every k>=1, and all subsequent digits are determined by the first. Maximally uncertain one-symbol observations are not independent.
+* Add a uniform independent mask key to a fixed locked label modulo 16 and keep the key. The observed label is uniform; conditioned on the key the locked input is known. Reversibility and maximum marginal entropy can coexist with nonnormal input (compare RC-04 and LIMINIS). 
+* For a finite Hamiltonian H, Gibbs reference rho_beta=e^(-beta H)/Z gives D(rho||rho_beta)=beta Tr rho H+log Z-S(rho). At a fixed energy the maximum entropy reference (when that energy matches a Gibbs state) need not be uniform. It is uniform on a degenerate energy sector when that is the specified accessible reference. Merely reaching a constrained entropy maximum does not prove Haar. Entropy and energy are not universal proportional quantities.
+
+The complete selected arithmetic tape is deterministic; its empirical law can still be normal. Distinguish observer uncertainty about a label, entropy of stored records, physical entropy, and the empirical law obtained by sampling a specified chronology. The finite closed entropy accounting alone predicts no fresh conditional information at saturation, not uniform independent empirical words.
+
+## MA-05. A different finite resource: relative entropy deficit from uniform words
+
+Let b=16 and z_{n+1}=b z_n mod1 be the completed orbit z_n={16^n pi/16} from the literal four-pole zero seed, or an arbitrary completed radix tape for controls. Use the canonical half-open digit convention; choose a consistent expansion at ambiguous terminating numbers. On each shell I_B=[B,2B) let q_(B,k) be the distribution of the first k digits of z_n for n chosen uniformly on the B actual clock labels. Define
+    D_B(k)=k log b-H(q_(B,k))=D(q_(B,k)||uniform_(b^k)), D_B(0)=0.
+This is the information deficit relative to the uniform word law, not thermodynamic entropy production. The chain rule gives
+    D_B(k+1)-D_B(k)=log b-H(next digit|first k digits)>=0.
+Thus a deeper finite probe can only increase the total deficit. The cap H(q)<=log B implies D_B(k)>=k log b-log B. Even a normal source cannot be expected to give unbounded word depth at one fixed finite shell. A finite entropy cap on the whole observer, as opposed to a deficit cap, would not select normality.
+
+Quantitative fixed-word inequality: let 1<=r<=L and take the first J=floor(L/r) disjoint r-digit chunks of the length-L word. Let q_j be their marginal distributions (offset jr for j=0..J-1). Shift of the empirical clock shell gives TV(q_j,q_(B,r))<=jr/B<=L/B, since overlapping clocks share the same deterministic words. Shannon subadditivity with the remaining fewer than r symbols yields D_B(L)>=sum_j D(q_j||uniform_(b^r)). Pinsker in nats, D>=2 TV², and the triangle inequality imply
+    D_B(L) >= 2 floor(L/r) [TV(q_(B,r),uniform)-L/B]_+²,
+or
+    TV(q_(B,r),uniform) <= L/B+sqrt(D_B(L)/(2 floor(L/r))).
+This supplies a uniform explicit comparison without using entropy-continuity estimates in an exponentially growing alphabet. Standard entropy chain rule/subadditivity and Pinsker are the imported ingredients. The statement uses the actual overlapping digit chronology, not independent block samples.
+
+For any fixed C>0 and any integer Lmax(B)->infinity with Lmax(B)=o(B) (e.g. floor(log_b B)), define the largest affordable depth
+    L_C(B)=max {0<=L<=Lmax(B): D_B(L)<=C}.
+Then along covering dyadic shells:
+    pi base-16 normal iff L_C(B)->infinity.
+If normal, for every fixed L the empirical word law on dyadic shells converges to uniform (subtract prefix counts), so D_B(L)->0 by finite-dimensional continuity and the maximum eventually exceeds L. Conversely if L_C->infinity, the bound gives TV(q_(B,r),uniform)->0 for every fixed r. The covering shells and ordinary radix invariance give the canonical primitive/Weyl criterion; one can directly sum the shell errors for prefixes or approximate circle functions by cylinders. To justify arbitrary prefix endpoints from covering dyadic shells, use the completed-shift invariance argument of the canonical proof spine: any weak limit of arbitrary initial prefix empirical measures is invariant, and if a positive fraction at intermediate endpoints were biased then the enclosing dyadic shell or prefix Haar would express Haar as a nontrivial convex combination of invariant laws. Haar for the radix map is ergodic, so is extreme. More explicitly dyadic shell limits Haar imply dyadic prefix limits Haar; for arbitrary prefix length take a subsequence with N/next dyadic endpoint bounded away from zero, extract limiting laws for prefix and complement (complement of vanishing fraction is irrelevant), and use the invariant extremality. This also follows from the proof spine's covering-shell theorem. For completed irrational pi no terminating ambiguity. No proof of L_C->infinity on the actual source is offered. The criterion needs no specified rate, fixed L(B) profile, or summability of p_B. This differs from RE-04's irreversible per-shell impulse budget. A periodic uniform marginal control has D_B(k) approximately (k-1)log b, so does not pass growing depth. A constant lock has D_B(k)=k log b. Bounded deficit is the quantity that could make the author’s statistical-vacuum idea precise.
+
+A related closed-budget idealization: for a genuine probability law of an infinite digit sequence, finite total D(prefix||uniform) implies sum of expected conditional KL deficits finite by the same chain rule; conditional predictions approach uniform in mean TV by Pinsker (and along realized histories almost surely, since the sum of nonnegative random conditional KL has finite expectation). This permits entropy growing without bound while the deficit is finite. A stationary law with bounded D(prefix) must be the uniform product law: the disjoint-block inequality above with no shift error and arbitrarily large L forces each fixed word uniform. These are probability-law theorems, not an identification of a deterministic single tape with a random ensemble or a physical entropy law.
+
+Native finite replay: use exact rational fractional U_n and strict positive tail upper bound 1/(8n+1)^2 from the proof spine. For each requested k, if floors of b^k frac U_n and b^k(frac U_n+upper bound) agree, the completed word is certified (reduce modulo b^k). Otherwise flag ambiguity rather than guess. The recorded shells B=16..512, k<=floor(log_b B), had no ambiguous readings. Counts are exact; logs are floating evaluations, not interval-certified entropy values. No general transfer of arbitrary growing word partitions from raw/cofactor values is assumed.

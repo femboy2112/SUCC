@@ -1,0 +1,15 @@
+# PRINCIPIA LIMINIS — quantitative inverse-key horizons and the cost of reopening access
+
+2026-12-11. Additive follow-up on Main XXVIII 129234acb83f00ba3f25647b67b89bcedcc143a2. Independent working branch, after concurrent MATRICUM #863 at ce2d6b4a9898e0436383ceec98a1487c35a3b84f advanced the originally empty branch. Do not overwrite or duplicate its theorem authority. Read-only sibling [MATRICUM #863](https://github.com/femboy2112/SUCC/tree/ce2d6b4a9898e0436383ceec98a1487c35a3b84f/research/2026-12-11/principia_matricum) (MT-01–08); [FORMARUM #862](https://github.com/femboy2112/SUCC/tree/d7eafcce062ec101db53b441f6da2317df2fe720/research/2026-12-11/principia_formarum); [FULMINIS #860](https://github.com/femboy2112/SUCC/tree/6c458c5d436d23f8e8d791c9792625cdf0e05cf1/research/2026-12-11/principia_fulminis); [CALORIS #859](https://github.com/femboy2112/SUCC/tree/361c76b0f8e3e0180b58d201dcc2aba645924403/research/2026-12-11/principia_caloris). Main [Γ unfolding](../../2026-12-10/principia_expansionis/UNFOLDING.md), [clock collector](../../2026-12-10/principia_transportis/TRANSPORT.md), [proof spine](../../../docs/principia/PROOF_SPINE.md). The first independent commit object b851efa3465bdafeb9c3a4719533b99126a77bd7 was created but its update lease was rejected because #863's head had advanced. This addendum carries the distinct new results and the executed replay; no competing branch is overwritten, no sibling merged.
+
+Author's hypothesis: energy concentrated into a minimal causal rail reacts on the virtual field, potentially creating a horizon; arithmetic remains reversible but access to the causal key is restricted, with possible recovery through radiation correlations. Three separate maps are required: arithmetic record preparation, causal accessibility, and actual local stress/quantum geometry. They are not identified here.
+
+| ID | Scoped result | Status |
+|---|---|---|
+| LI-01 | Native mixed-radix Fourier prefix/suffix separation: all-measurement upper bound on exterior label recovery, exact phase invisibility, exact full decoder | PROVED LOCAL |
+| LI-02 | Returning-access conformal cut entropy implies negative flux somewhere; quantitative total and negative-energy lower bounds | PROVED LOCAL in specified 2D conformal probe |
+| LI-03 | Explicit finite entropy-return ray map, exact pulse integral and late radix/horizon comparison | PROVED LOCAL |
+| LI-04 | Exact rational independent implementation of MT-04's resolvent bracket on selected cofactor; native forms, marks and hostile controls | OBSERVED finite, inherited proof; selected limit OPEN |
+| LI-05 | Physical source/energy scale, causal algebra, localized rail formation, evaporation/recovery and selected cancellation | OPEN |
+
+Read ACCESS_AND_RETURN.md, FRONTIER.md, VALIDATION.md. The arithmetic prefix access bound uses a declared reference ensemble, not selected BBP statistics. The conformal entropy is not automatically arithmetic entropy, Bekenstein-Hawking entropy, or a Page curve of an actual black hole. No physical negative-energy source constructed, no general ER=EPR, no physical quantum gravity or pi-normality proof.

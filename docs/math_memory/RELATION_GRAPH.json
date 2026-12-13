@@ -514,7 +514,7 @@
       "title": "CRT Plancherel identity and the energy gate",
       "statement": "Exact finite CRT Plancherel identity sum_{u,v}|W_N(u,v)|^2 = M sum_t|sum_{n==t mod M} z_n|^2; the per-residue energy E_{N,M}(h) is the L2 obstruction along arithmetic progressions mod M=16^k 3^L.",
       "scope": "M=16^k 3^L by the 2-adic+3-adic CRT clock.",
-      "limitation": "The identity is exact; the DECAY of E_{N,M} is NOT proved and is strictly stronger than normality.",
+      "limitation": "Decay is open. E3–E6 distinguish a fixed modulus or an existential slow schedule (equivalence at all fixed nonzero frequencies) from a prescribed growing schedule (stronger on general tapes).",
       "next_probe": "Prove E_{N,M_N}->0 for one admissible M_N=o(N).",
       "provenance": [
         {
@@ -1269,7 +1269,7 @@
       "source": "MM-N-038",
       "target": "MM-T-033",
       "relation": "constrains",
-      "evidence": "Per-band counterfeit caps any fixed-resolution energy route; forces growing M_N."
+      "evidence": "A finite band of frequencies is insufficient. This does not force a growing progression modulus."
     },
     {
       "source": "MM-N-039",

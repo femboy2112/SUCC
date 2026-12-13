@@ -12,6 +12,69 @@
     },
     "note": "FQIDs are machine-parseable and stable: once minted here, a namespace's fq_prefix does not change, so a proof-extraction pipeline can key off it permanently."
   },
+  "principia": {
+    "scope": "All Principia origins. A keyed locator identifies source text. It grants no supplement FQID or proof authority.",
+    "key": [
+      "origin",
+      "original_path",
+      "one_based_line"
+    ],
+    "origins": "docs/principia/SOURCES.tsv",
+    "locators": "docs/principia/SOURCE_INDEX.jsonl",
+    "disambiguation": "Join on origin for an immutable head and comparison. Use the original path even where a sibling has been relocated. Read every local ID with its manuscript and source line. Shared text or identical IDs do not certify independent results.",
+    "examples": [
+      {
+        "origin": "861",
+        "path": "research/2026-12-11/principia_angustiae/FRONTIER.md",
+        "label": "AN-01"
+      },
+      {
+        "origin": "889",
+        "path": "research/2026-12-11/principia_anuli/README.md",
+        "label": "AN-01"
+      },
+      {
+        "origin": "870",
+        "path": "research/2026-12-11/principia_incertitudinis/README.md",
+        "label": "IN-01"
+      },
+      {
+        "origin": "892",
+        "path": "research/2026-12-11/principia_instructionis/CLAIMS.md",
+        "label": "IN-01"
+      },
+      {
+        "origin": "888",
+        "path": "research/2026-12-11/principia_dealbationis/CLAIMS.md",
+        "label": "DE-01"
+      },
+      {
+        "origin": "901",
+        "path": "research/2026-12-12/principia_debiti/README.md",
+        "label": "DE-01"
+      },
+      {
+        "origin": "863",
+        "path": "research/2026-12-11/principia_matricum/README.md",
+        "label": "MT-01"
+      },
+      {
+        "origin": "ML",
+        "path": "research/2026-12-11/principia_matricum/README.md",
+        "label": "ML-01"
+      },
+      {
+        "origin": "DIS",
+        "path": "research/2026-12-09/principia_disintegrationis/CLAIMS.md",
+        "label": "RD-01"
+      },
+      {
+        "origin": "905",
+        "path": "research/2026-12-12/principia_completionis/README.md",
+        "label": "CP-03"
+      }
+    ]
+  },
   "namespaces": [
     {
       "namespace": "PI_SELECTED_PHASE_FORGE",

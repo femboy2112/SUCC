@@ -1,5 +1,16 @@
 # Source passport and notation
 
+## Before translating between books
+
+A usable [CUCC record](../CUCC.md) identifies the carrier and version, event, branch, domain, retained labels, clock origin, cutoff, basis, sign, joint law and excluded states. Save raw and transported coordinates together. Record whether a datum was observed, reconstructed on a stated promise, simulated, or proposed. An adaptive frame needs its connection term.
+
+| Clock | Translation that must travel with the data |
+|---|---|
+| Native radix and reciprocal instruments | One-based $n-1=p(q-1)+r$ in the native module. CP-02 also uses zero-based $x=pu+r$. Preserve $r$ and the origin defect |
+| [Collatz](../COLLATZ_FRONTIER.md) | One accelerated odd gap $a$ costs $a$ shortened ticks or $a+1$ ordinary ticks. Reversing requires $a$ and divisibility. The zero origin of the emitter is a formal state |
+| [Vacuum and Gaussian](../PI_NORMALITY_FRONTIER.md) | The first raw fractional part is $2/15$. Add $T_1$ for the true fractional part. The alternative complex clock reads the imaginary part at $8N$ and multiplies by four with a one-tick shift and explicit error |
+| [Geometry](../GEOMETRY_FRONTIER.md) | Specify the measure, inner product, generator domain, sign, units, clock and allowed subspace. The calibrated action scale has no automatic physical identification |
+
 ## The actual clock
 
 Fix the radix $b=16$, the literal zero seed $U_0=0$, and integer times $n\ge1$. The original signed injection, unwrapped register, positive tail and two circle phases are

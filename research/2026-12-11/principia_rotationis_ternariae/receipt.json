@@ -1,0 +1,354 @@
+{
+  "checks": 681438,
+  "counts": {
+    "source valuation cap": 192,
+    "independent dense prefix": 4,
+    "period cycle": 78,
+    "joint period cycle": 78,
+    "actual leading ternary unit": 672609,
+    "dense selected replay": 8302,
+    "sparse cycle histogram": 6,
+    "source sample cardinality": 6,
+    "selected TV block bound": 6,
+    "selected joint TV bound": 6,
+    "sparse gate count": 6,
+    "selected exact Green upper": 6,
+    "primitive Green nonnegative": 6,
+    "other-prime order exclusion": 20,
+    "full ternary order": 5,
+    "frozen free coset": 45,
+    "frozen exact free grid": 5,
+    "progression divisibility": 58
+  },
+  "shells": [
+    {
+      "m": 4,
+      "B": 11,
+      "j": 2,
+      "grid": 3,
+      "impulses": 3,
+      "blocks": 2,
+      "tv": [
+        4,
+        66
+      ],
+      "jointTV": [
+        110,
+        330
+      ],
+      "green": 0.009871441689,
+      "primitiveGreen": 0.00983288137,
+      "upperTV": 0.36363636363636365
+    },
+    {
+      "m": 6,
+      "B": 92,
+      "j": 2,
+      "grid": 3,
+      "impulses": 3,
+      "blocks": 2,
+      "tv": [
+        4,
+        552
+      ],
+      "jointTV": [
+        52,
+        2760
+      ],
+      "green": 0.009268010922,
+      "primitiveGreen": 0.009231807754,
+      "upperTV": 0.043478260869565216
+    },
+    {
+      "m": 8,
+      "B": 821,
+      "j": 3,
+      "grid": 9,
+      "impulses": 9,
+      "blocks": 5,
+      "tv": [
+        46,
+        14778
+      ],
+      "jointTV": [
+        748,
+        73890
+      ],
+      "green": 0.001029588063,
+      "primitiveGreen": 0.001025566664,
+      "upperTV": 0.048721071863580996
+    },
+    {
+      "m": 10,
+      "B": 7382,
+      "j": 4,
+      "grid": 27,
+      "impulses": 27,
+      "blocks": 14,
+      "tv": [
+        676,
+        398628
+      ],
+      "jointTV": [
+        13064,
+        1993140
+      ],
+      "green": 0.000114443863,
+      "primitiveGreen": 0.000113997118,
+      "upperTV": 0.04930913031698727
+    },
+    {
+      "m": 12,
+      "B": 66431,
+      "j": 4,
+      "grid": 27,
+      "impulses": 27,
+      "blocks": 14,
+      "tv": [
+        676,
+        3587274
+      ],
+      "jointTV": [
+        24512,
+        17936370
+      ],
+      "green": 0.000114313472,
+      "primitiveGreen": 0.000113866939,
+      "upperTV": 0.005479369571435023
+    },
+    {
+      "m": 14,
+      "B": 597872,
+      "j": 5,
+      "grid": 81,
+      "impulses": 81,
+      "blocks": 41,
+      "tv": [
+        23132,
+        96855264
+      ],
+      "jointTV": [
+        458444,
+        484276320
+      ],
+      "green": 0.00001270164,
+      "primitiveGreen": 0.000012652024,
+      "upperTV": 0.005486124120213022
+    }
+  ],
+  "frozen": [
+    {
+      "m": 4,
+      "S": 0,
+      "e": 3,
+      "head": 11,
+      "grid": 3,
+      "compositeWitnesses": [
+        [
+          55,
+          5
+        ]
+      ]
+    },
+    {
+      "m": 8,
+      "S": 0,
+      "e": 7,
+      "head": 821,
+      "grid": 3,
+      "compositeWitnesses": [
+        [
+          4375,
+          5
+        ]
+      ]
+    },
+    {
+      "m": 12,
+      "S": 0,
+      "e": 11,
+      "head": 66431,
+      "grid": 3,
+      "compositeWitnesses": [
+        [
+          354295,
+          5
+        ]
+      ]
+    },
+    {
+      "m": 14,
+      "S": 1,
+      "e": 12,
+      "head": 597872,
+      "grid": 9,
+      "compositeWitnesses": [
+        [
+          1062883,
+          353
+        ],
+        [
+          2125765,
+          5
+        ],
+        [
+          3188647,
+          7
+        ],
+        [
+          4251529,
+          163
+        ]
+      ]
+    },
+    {
+      "m": 14,
+      "S": 2,
+      "e": 11,
+      "head": 597872,
+      "grid": 27,
+      "compositeWitnesses": [
+        [
+          354295,
+          5
+        ],
+        [
+          708589,
+          7
+        ],
+        [
+          1062883,
+          353
+        ],
+        [
+          1417177,
+          103
+        ],
+        [
+          1771471,
+          13
+        ],
+        [
+          2125765,
+          5
+        ],
+        [
+          2480059,
+          397
+        ],
+        [
+          2834353,
+          331
+        ],
+        [
+          3188647,
+          7
+        ],
+        [
+          3542941,
+          61
+        ],
+        [
+          3897235,
+          5
+        ],
+        [
+          4251529,
+          163
+        ],
+        [
+          4605823,
+          1993
+        ]
+      ]
+    }
+  ],
+  "progressions": [
+    {
+      "S": 0,
+      "e0": 3,
+      "numberOfForbiddenCandidates": 1,
+      "orders": [
+        20
+      ]
+    },
+    {
+      "S": 1,
+      "e0": 2,
+      "numberOfForbiddenCandidates": 4,
+      "orders": [
+        18,
+        18,
+        20,
+        12
+      ]
+    },
+    {
+      "S": 2,
+      "e0": 3,
+      "numberOfForbiddenCandidates": 13,
+      "orders": [
+        20,
+        27,
+        162,
+        30,
+        30,
+        60,
+        378,
+        27,
+        486,
+        135,
+        48,
+        145,
+        18
+      ]
+    },
+    {
+      "S": 3,
+      "e0": 2,
+      "numberOfForbiddenCandidates": 40,
+      "orders": [
+        18,
+        18,
+        20,
+        12,
+        6,
+        27,
+        126,
+        28,
+        162,
+        45,
+        198,
+        30,
+        92,
+        55,
+        30,
+        272,
+        34,
+        60,
+        294,
+        342,
+        378,
+        198,
+        164,
+        27,
+        40,
+        66,
+        486,
+        100,
+        58,
+        135,
+        42,
+        48,
+        48,
+        102,
+        630,
+        145,
+        308,
+        136,
+        18,
+        102
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5092 @@
+{
+  "schema": "succ-integration-remote-inventory/v1",
+  "date": "2026-12-12",
+  "repository": "femboy2112/SUCC",
+  "notes": [
+    "Point-in-time paginated remote refs; not an atomic snapshot. Re-fetch on integration start; detect changes to main and tips.",
+    "Archive prefix is a naming class, not proof of preservation. No ancestry/patch-equivalence, working-tree or CI classification performed.",
+    "Includes COMPLETIONIS research branch before inventory commit and before opening its draft PR. Treat that branch's recorded tip as a prior checkpoint.",
+    "No claim that no-PR branches contain unique changes or need merging."
+  ],
+  "stats": {
+    "branches": 907,
+    "unique_branch_names": 907,
+    "distinct_tip_shas": 901,
+    "archive_prefix": 154,
+    "non_archive": 753,
+    "open_prs": 48,
+    "open_pr_heads": 48,
+    "non_archive_without_open_pr": 704,
+    "stacked_prs": 13,
+    "main_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+    "branch_pagination_complete": true,
+    "pr_pagination_complete": true
+  },
+  "branches": [
+    {
+      "name": "aletheia/cursed-categories-dedekind-yoneda-2026-11-10",
+      "sha": "857a159c69899ad556b0069834a4fbe7affd7b54",
+      "protected": false
+    },
+    {
+      "name": "aletheia/principia-incrementi-origin-cost-2026-12-09",
+      "sha": "208c2a2f70cf20f200cc09b56a9ac2acb4f2cbff",
+      "protected": false
+    },
+    {
+      "name": "aletheia/principia-interferentiae-complementary-carries-2026-12-09",
+      "sha": "3e936ce6e62020e7f18807d886cbf4ac4a0def4a",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/integration/gaussian-moat-audit-2026-10-12",
+      "sha": "a851db14e3355e5bce64a8dd801f43e05ceb4cc2",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/integration/succ-carrier-complete-2026-10-13",
+      "sha": "4ca9ad445e2be867901360c0c30c3ec62858a3a7",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/integration/succ-consolidation-2026-10-11",
+      "sha": "9352f9c693625f73711713b0af52ef86fa9dd25e",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/absorbing-hard-succ-finite-transmission-2026-10-10",
+      "sha": "507d4f9314c55c83e32f3de341877e655d0ae53c",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/alexander-horned-source-observer-2026-10-14",
+      "sha": "c1571796143604b64edaf8a4eab2f347caf90c00",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/alexander-wild-ambient-observer-2026-10-14",
+      "sha": "2feb678f9d29c2b5d520b084be62cde328a8941f",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/all-places-model-interaction-zeta-2026-10-14",
+      "sha": "b7ebe2a02aa1a700f491a56d957c41bae0d20736",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/arithmetic-meta-weil-boundary-2026-10-14",
+      "sha": "205ffd020dd2a320eeac70a91a2a2700c969c048",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/basis-indexed-boundary-transport-2026-10-11",
+      "sha": "501b598014ce95884921298e2548933e646d6a8d",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/black-sun-ii-coverage-theory-2026-10-14",
+      "sha": "1dc31daa660e24ee5368024865a2d4ba81426be0",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/black-sun-iii-wild-limits-2026-10-14",
+      "sha": "1031b21ea6ef14dd57b7d86d067339e50dd0f268",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/black-sun-independent-campaign-2026-10-14",
+      "sha": "cba5cca8a25079e2bf5eb630c769a4ac082e39ad",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/black-sun-iv-zeno-completion-2026-10-14",
+      "sha": "7b998bcc427a397a00fd8c2d7cb74280de187d0d",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/cambrian-observational-realization-2026-10-13",
+      "sha": "bdb1fcfce875ee6c51fc62f78fbb4111582caadc",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/carrier-indexed-unification-2026-10-13",
+      "sha": "9e7589e522aff990189aa8a14f6ee2fa5a28dd81",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/carrier-locked-dual-succ-rigidity-2026-10-13",
+      "sha": "e62b7cae95ac07e548c4112a6bb97398e7d69bd4",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/carrier-relative-identifiability-realization-2026-10-12",
+      "sha": "3751caee7a1e2eb12ffa38dba2181a80ba701ea6",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/categorical-repair-discovery-2026-10-12",
+      "sha": "a5462ea4ef655bba7dd67fbc16ec048acfb994d1",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/cegis-categorical-discovery-2026-10-13",
+      "sha": "34f2806a30cdff81316dbcbd6973f66f4414202c",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/certified-contour-suzuki-2026-10-14",
+      "sha": "36a6b4fd12daf5489956391b06224dfa402fc76b",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/chaos-quotients-source-debt-2026-10-12",
+      "sha": "8d32b2302f97f5e3a04e3a4b1a6d6419e634190e",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/circle-cross-language-translation-2026-10-11",
+      "sha": "cb2b4750ac2fffafde8d6153da4b62f626f0e7a8",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/contextual-heuristic-inference-2026-10-12",
+      "sha": "45597a5750971130e3399ed69c03e107bdc28c70",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/covariant-epistemic-momentum-descent-2026-10-12",
+      "sha": "82f518cda67c9f80054a0b973a5c12bbd248a309",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/diagonal-adelic-zeta-source-reciprocity-2026-10-12",
+      "sha": "04c04f715ed08db91ab531897047420a7299e15a",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/diagonal-ice-climber-tower-holonomy-2026-10-12",
+      "sha": "a737061cf880292261a63a703b73eb3f198a6600",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/discrete-derivative-succ-integration-2026-10-11",
+      "sha": "c6475f319a3560db4109d6e68bae402670c5b639",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/dual-e-boundary-correlation-2026-10-12",
+      "sha": "dc109306a8b55611f6217e956f6a1b8de543d001",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/empirical-carrier-higgs-spectral-2026-10-13",
+      "sha": "fb1380651bbae251055b22a2fac377430f67ec8d",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/eodcs-causal-nerode-moonshot-2026-10-13",
+      "sha": "00bc0d44cb011b1d333aa0fa8549d6b402662317",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/eodcs-posets-cegis-covers-2026-10-13",
+      "sha": "091b9e6ecb0f4bb1a162db2e97ef0f8d9a00f6ed",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/eodcs-relational-choice-2026-10-13",
+      "sha": "b17c357e2aa6aee17ae87115b8620a51a262e1fc",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/euler-global-transport-minus-one-2026-10-11",
+      "sha": "48a5ae5feea38bb0408b2beb777ca2bb07fc60d5",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/evolutionary-obstruction-synthesis-2026-10-13",
+      "sha": "b2774ca485db4b5b4f7ce92e535220352fb3af2f",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/field-relative-closure-obstruction-calculus-2026-10-12",
+      "sha": "d1e64948f60662601074c1738d355b3456a17dcf",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/finite-source-weil-negative-depth-2026-10-14",
+      "sha": "dc6b7e3adbfb67c2913c145a4efb95fe3d50b1bc",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/gaussian-moat-certificate-duality-2026-10-12",
+      "sha": "b606b78bb8ea716fd30fe858043b971c0d43a788",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/gaussian-moat-voltage-transport-2026-10-11",
+      "sha": "68b33157df2086355c00300fc7b534251f6b09c0",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/gaussian-weil-conditional-certificates-2026-10-14",
+      "sha": "3270d4b9d992042c7c2bebbe784916f544ac565c",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/genetic-categorical-model-fusion-2026-10-12",
+      "sha": "1cb30a3d92420f1197fc1615a68fb4309c0e036d",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/global-model-sandwich-2026-10-14",
+      "sha": "8ce8ebbc4ea26d6a0f53f1f243a8b9a7932461c0",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/historical-maxwell-lorentz-obstruction-repair-2026-10-12",
+      "sha": "f44bb04b1d8f542b4ebb402ee93d3d534a5d66fe",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/ideal-frame-completion-trichotomy-2026-10-10",
+      "sha": "c7908a9ed69476b6f6640881eaf3a6176c485df9",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/knowledge-ladder-synchronization-2026-10-10",
+      "sha": "12ec972eb8ec5de09faa1deaefeee0ad6bad0a98",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/local-global-yoneda-gluing-2026-10-12",
+      "sha": "8110536ecc6851028d5eef2f3143815b8f9bac3c",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/logistic-observer-tree-2026-10-12",
+      "sha": "2414c23eed7726a529992e89925b53d45e36c5d0",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/mahler-clock-kummer-succ-2026-10-11",
+      "sha": "285d60efd00c22b6c1cc69c3a40a869a8d6421e8",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/many-worlds-atlas-2026-10-13",
+      "sha": "bd0e0d6d2b507546bc73d0cc6da2272747d0829d",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/many-worlds-swarm-2026-10-13",
+      "sha": "759c30c72a2927212cdbfa41365800da96e5d515",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/meta-interaction-contour-descent-2026-10-14",
+      "sha": "527cd89acc7603880d398147582ed10e780cbff9",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/misiurewicz-chaotic-phase-e-2026-10-12",
+      "sha": "b9d84bb39594a7b35d214288ca914e516f23660e",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/no-ghost-causal-gluing-2026-10-13",
+      "sha": "c13b614652355b9ab6d317d4ed8d0760629ec73e",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/noncommuting-source-proof-transport-2026-10-11",
+      "sha": "1c1a83d5194f0541fd85e77d3f90bd2fec376e8e",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/observational-succ-foundation-import-2026-10-10",
+      "sha": "b024a486d5226c515b7fd644653c96afd3115e49",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/observer-relative-dynamic-fourier-virtual-zeros-2026-10-12",
+      "sha": "c17538418aed8bfe84876f0014acbbf421ede513",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/operational-yoneda-policy-descent-2026-10-11",
+      "sha": "f060d465a808877210a02bae4c37b73268513a5d",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/pascal-rotated-gamma-transport-2026-10-14",
+      "sha": "a29170d4ff76899b18f2ac17748f42cb336cd20d",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/positive-carrier-realization-2026-10-13",
+      "sha": "619f07541d64bff47b0f4762702e8593df9bdae7",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/prime-form-heat-mellin-2026-10-14",
+      "sha": "53934b3a5a980bb0f6e1001241822da5b6d928e5",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/proof-backaction-debt-zeno-2026-10-11",
+      "sha": "3c350bee700c804b4177d483f2896107a0f1e5d4",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/proof-carrier-backaction-2026-10-11",
+      "sha": "78b5497e2088cb5f886d65127f1d59b7d584532e",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/property-proof-graph-bootstrap-2026-10-13",
+      "sha": "11781889a3822d8f2602716fdc12f80755f1b399",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/proto-succ-variable-unit-lift-2026-10-11",
+      "sha": "45e98b9d273d231a22ec5b6991e95267a9867930",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/real-place-weil-identification-2026-10-14",
+      "sha": "55307fec354be0c671562233ca744907cf716ca5",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/recursive-meta-interaction-coercivity-2026-10-14",
+      "sha": "cc0d50bb2585db254cf865c66522b9a356eb9d4d",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/relative-delta-basis-transport-2026-10-11",
+      "sha": "9c20965fd3b00a9af3e9ff0aab0d7e0e3ad87568",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/residue-one-adeles-and-zeta-p-2026-10-11",
+      "sha": "aea86d91673349f1cf5a686e55244bf80546f4ed",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/shadow-succ-fucc-global-inference-2026-10-12",
+      "sha": "65f79f306770085b74dcc2cf101d910c592316f9",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/shared-carrier-boundary-descent-2026-10-12",
+      "sha": "4733d5e5534bf64f8f41d57e9da05ecc5bc42c61",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/signed-weiI-h1-spectral-tail-2026-10-14",
+      "sha": "bb5b6f96f78df0d9472a60441501024e0e2b904e",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/signed-weil-h1-spectral-tail-2026-10-14",
+      "sha": "526bad9e55ec2506c52b0dc2ac2cf2b4252a2473",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/source-driven-dynamic-boundary-inverse-2026-10-12",
+      "sha": "a085d754e037498a20cbb4d2330e3ce02d2f60c2",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/source-interaction-adelic-analytic-gluing-2026-10-14",
+      "sha": "9405013730d8b11d016e42736146243a77ff3d5e",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/source-relative-coverage-2026-10-12",
+      "sha": "a65acc4000ecbe8d53d20464cf7fe68747c56c28",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/source-relative-precision-transport-2026-10-11",
+      "sha": "8feac0a49095780f924ab0dc271210d6c7db2063",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/structural-coupling-discovery-2026-10-13",
+      "sha": "cf36f907ac042f82c349b4c601083473836e34ca",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/succ-gaussian-global-constraint-2026-10-14",
+      "sha": "6c9e1cb1d6bac0acb7ce38890ede6390881a2202",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/suzuki-canonical-moment-schur-2026-10-14",
+      "sha": "f6539057daaf7c98df1c069c98d90d6be2e5d0ca",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/suzuki-signed-tail-resolvent-2026-10-14",
+      "sha": "ddd8f7a1a3d47fe5d91ebbda9360b3aa19c8fff4",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-a01-2026-10-13",
+      "sha": "9e032ba01cc9f4deba3b0cacb4c8feb31029064a",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-a02-2026-10-13",
+      "sha": "ae6313aa94f660c68233639150b159d5905fdf70",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-a03-2026-10-13",
+      "sha": "bb1c00ff04259d7d0c53727a18597b4fba3ee5cc",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-a04-2026-10-13",
+      "sha": "ea25dcc76244d2cbcc23edd2d77739141b7c1ca4",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-a05-2026-10-13",
+      "sha": "b13b898af05231f9812bebd2f0359c01572ce8a2",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-a06-2026-10-13",
+      "sha": "907c2bd93e3d80de584f944b0cf74592c6771bc2",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-a07-2026-10-13",
+      "sha": "f1326308e212c17711c59ed8889726b538ad6b54",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-a08-2026-10-13",
+      "sha": "0c1183a522de92332c0ad2a375bfaed80796e140",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-b09-2026-10-13",
+      "sha": "e3c6cc115204ad3ec2e5d145e786f84aafec6b0c",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-b10-2026-10-13",
+      "sha": "ed1a58c47c17c91d6aeb0478ca7833264e521b62",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-b11-2026-10-13",
+      "sha": "fb284c209e38436f8ebeef194cabb65cafb465ce",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-b12-2026-10-13",
+      "sha": "24842dfc26517f068f0e0730b3c557ac7f1b4819",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-b13-2026-10-13",
+      "sha": "670fec92aeade4da452f26f022f8461aae8cab58",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-b14-2026-10-13",
+      "sha": "f22efcf2aa86f0ae2b8484a7e9f50e40f54efc2a",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-b15-2026-10-13",
+      "sha": "531c29e1fec53f9016e93740627452763985364c",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-b16-2026-10-13",
+      "sha": "e9b53fa9839bc3d70c5fe03110ff9403428ec08c",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-c17-2026-10-13",
+      "sha": "a999435614fd44851ebe8ba11f730700ae0ccc71",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-c18-2026-10-13",
+      "sha": "8128bf406b41fd93acdf004245ca7cff2644f762",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-c19-2026-10-13",
+      "sha": "e6c792b26f2497ba8cb7a266cc518ec79d59fd56",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-c20-2026-10-13",
+      "sha": "a497325e198c133887756eb036fb25f7689098c3",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-c21-2026-10-13",
+      "sha": "553b3a60b965b3b1453c02feacf406a900a56641",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-c22-2026-10-13",
+      "sha": "5f4341eb3c25c552beeec42f85c8095411c2d3e1",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-c23-2026-10-13",
+      "sha": "f8bd942af0f618268a511106e738c75776670f4b",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-c24-2026-10-13",
+      "sha": "f51ecf200d8a61a96e75bd7b25a2d640752aac66",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-d25-2026-10-13",
+      "sha": "7960148cc1f6428462bb6cb20c3a26717022581c",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-d26-2026-10-13",
+      "sha": "c9176a3955a00cb887a40ce23b008c2b478a5bf1",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-d27-2026-10-13",
+      "sha": "8f3aa1b05d8f896cba930e7ed25917bc04ba1ac7",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-d28-2026-10-13",
+      "sha": "6074afd28f60a1f27ffa26e396f892226d23c46a",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-d29-2026-10-13",
+      "sha": "0054cb46ebe3ae5286aca12a7a7f38095da78dea",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-d30-2026-10-13",
+      "sha": "bf58ce0cb2ee6f82ffda069db3486e50ac6aa8f2",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-d31-2026-10-13",
+      "sha": "c5b25dbeaa6595ebcd882b1e6c7c7760c96332a4",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-d32-2026-10-13",
+      "sha": "7133c2b54549723bb210ada4d6cb34d7979bca9b",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-e33-2026-10-13",
+      "sha": "abae499ee1cb6730db0626aa0be948bcf0e75dcd",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-e34-2026-10-13",
+      "sha": "6d6960b431c20c91ff24ddb9cb37423a0789be3d",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-e35-2026-10-13",
+      "sha": "ec56f3e395d3d4281dae93e58a7041312b1e19ca",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-e36-2026-10-13",
+      "sha": "bb38e57f7091c19c31e0a2e415c8a90af680f285",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-e37-2026-10-13",
+      "sha": "80914ab3728479d5ef83c0e8fd6935f0bf901c41",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-e38-2026-10-13",
+      "sha": "c05c2bd69d43ecf9a725bbbf3ee5f0d496149e8a",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-e39-2026-10-13",
+      "sha": "063db61b7eab30c84d7886a2d47210e3ec507cc1",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-e40-2026-10-13",
+      "sha": "4e44507e07803606c6f0561ba443c1b513722450",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-f41-2026-10-13",
+      "sha": "aeefd7ec2a7f50e45a1446e1995c7f6289c158a9",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-f42-2026-10-13",
+      "sha": "94916961e1fe87648ab8a2b66bede23076419265",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-f43-2026-10-13",
+      "sha": "f7a9754c41ca487d85dc379d5936608ecb49104b",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-f44-2026-10-13",
+      "sha": "acc1942011cb8fbc7fdcd3e2e48d169af3d74bfc",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-f45-2026-10-13",
+      "sha": "8669b2f614d9bcbbe07820c796c14539a1df6807",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-f46-2026-10-13",
+      "sha": "202ee73782c28e813610e9b1d52c5430548cdde2",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-f47-2026-10-13",
+      "sha": "bbd730929cd32a5594aef8386ed0cea8163dd3c3",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-f48-2026-10-13",
+      "sha": "8dacc56cec68b2e998529caf31f34fb5beeaa1d3",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-parallel-audit-2026-10-13",
+      "sha": "e0ae020047b9555cf9075e01463a56ccc3e2890e",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-rx-c19-2026-10-13",
+      "sha": "49445ea3437fb450a85dbcef9f5cc613104142d7",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-x01-2026-10-13",
+      "sha": "d9631e3008051628a45bd6373ef35e884d3a7384",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-x02-2026-10-13",
+      "sha": "090d6e593b2fa9b9ea431e898f653e72f933ab50",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-x03-2026-10-13",
+      "sha": "51dd16c7ff0d2ccea97f74ae6092d2d4a834cc40",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-x04-2026-10-13",
+      "sha": "c60f8cb8e611255b1f46b0d0f70f5f4052cde648",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-x05-2026-10-13",
+      "sha": "71fda26bd4c39feed2156ab3338a1c767ced5d65",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-x06-2026-10-13",
+      "sha": "a80d3d6d5e8850d857a1861e6c22b9c5c6551a54",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-x07-2026-10-13",
+      "sha": "57618f394b9f1aab9fd2c5c06483f98a36751afc",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-x08-2026-10-13",
+      "sha": "a9e7dd45dc88d5b78983270998819b00d106fba9",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-x09-2026-10-13",
+      "sha": "9f31555080a2a55ea977d03da934bb9774a33d36",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-x10-2026-10-13",
+      "sha": "01d7fe81855cd2cd73535827b38649cd3ce8962b",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-x11-2026-10-13",
+      "sha": "30d630504ee429bfcba8be83f921eb57a2b8eb36",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/swm-x12-2026-10-13",
+      "sha": "71b222fae2a84723cc900b47614943a25f6c966c",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/tlica-genie-self-anchor-gauge-2026-10-13",
+      "sha": "b877743765df31e889afce1e2f023c87e674e823",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/twin-frame-invariance-circle-2026-10-11",
+      "sha": "61a0409a57fd85961809638a4c3cc41e099abf4b",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/voyager-observational-profinite-completion-2026-10-13",
+      "sha": "5eb09e7cba36ec01b8f9d6834b78b5766fd93935",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/weil-idealhard-obstruction-2026-10-14",
+      "sha": "a6221339136d7ad9917d21a503b2fc37ff0643e8",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/wild-adelic-embedding-solenoid-2026-10-14",
+      "sha": "721778bf7df28ab52a57346c8d8f4f31bf2b2c13",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/wild-embedding-boundary-descent-2026-10-14",
+      "sha": "751bb22cea7b98b1e24ca55865b6af75f942e806",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/xi-complex-contour-weil-residue-2026-10-14",
+      "sha": "bb5b6f96f78df0d9472a60441501024e0e2b904e",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/xi-theta-certified-jets-cave-2026-10-14",
+      "sha": "96fbc5eac5705573014c0c8bbd4fc85c63bf1fd9",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/zeno-completion-ambient-weil-2026-10-14",
+      "sha": "06fb76755624905006b7aba76153b15ff0f4f8f9",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/zeno-finite-global-proof-calculus-2026-10-14",
+      "sha": "cd9091572d11d85e0007e9b87e2004b6d3d85f63",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/zeno-limit-transport-calculus-2026-10-14",
+      "sha": "3147a485b3c4fa0b6d14df2cab1ec4bd6d024dbe",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/zeno-proof-debt-synthesis-2026-10-14",
+      "sha": "8f80abcbd58c793c2b649654ad8a3a0c0326f7ec",
+      "protected": false
+    },
+    {
+      "name": "archive/2026-10-14/research/zero-centered-residue-observers-2026-10-13",
+      "sha": "b7fbba74fedd6e6734b1d2b129a72bdff4dd9843",
+      "protected": false
+    },
+    {
+      "name": "astra-cloud/duck-pi-kernel-2026-10-21",
+      "sha": "bf55ab16dde844524318faf312ad30c2d7184c9f",
+      "protected": false
+    },
+    {
+      "name": "astra-cloud/vii-arithmetic-2026-10-20",
+      "sha": "04dc97022d4b75e8d229128de50509c413d86b8b",
+      "protected": false
+    },
+    {
+      "name": "astra-cloud/vii-operator-2026-10-20",
+      "sha": "d3e0ccf671b2ddc2a9e94549db77f60955ee7580",
+      "protected": false
+    },
+    {
+      "name": "astra-cloud/vii-slope-2026-10-20",
+      "sha": "e8c12ca0eac57dcffce59747ad160330f6225756",
+      "protected": false
+    },
+    {
+      "name": "ccr-db6a5bf5-l6g6wu",
+      "sha": "5b7470c677135600c39f817064695308b86756f9",
+      "protected": false
+    },
+    {
+      "name": "docs/author-analogy-provenance-ledger-2026-10-28",
+      "sha": "a1d01657356669ca141bab67b2fe146c6f0f9322",
+      "protected": false
+    },
+    {
+      "name": "docs/main-xxviii-entrypoints-crosswalk-2026-12-10",
+      "sha": "7d45460b3d8bef1395374e6205e417938ac1a1bd",
+      "protected": false
+    },
+    {
+      "name": "docs/math-render-entrypoints-545-2026-11-08",
+      "sha": "17e5997a6500d353da11dcd05e5a13b3f0eb50c3",
+      "protected": false
+    },
+    {
+      "name": "evidence/succ-main-xxii-final-validation",
+      "sha": "397882d152bc752d402dbf47b829816db097bb7a",
+      "protected": false
+    },
+    {
+      "name": "evidence/succ-main-xxiv-final-validation",
+      "sha": "97dd90d13019fb7296c4f11dba54e2ddd991fd22",
+      "protected": false
+    },
+    {
+      "name": "evidence/succ-main-xxvii-final-validation",
+      "sha": "33606acdf7f2ea12c2b5f9006f7a097fc5907090",
+      "protected": false
+    },
+    {
+      "name": "fix/main-xix-pr-count-2026-11-01",
+      "sha": "de0a954ab457a5c9c0241924e7d5b1183ac52b78",
+      "protected": false
+    },
+    {
+      "name": "integrate/academic-main-ix-pi-circle-source-2026-10-23",
+      "sha": "f986507851e34636f60bee657dcdf0771a934380",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-academic-carrier-trunk-2026-10-15",
+      "sha": "fc22d88409ab551b27f8f2f4cad4af10a2e200d5",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-academic-main-ii-2026-10-16",
+      "sha": "8c5d3396b73a0e6efa286f704121817301e994bd",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-academic-main-iii-2026-10-16",
+      "sha": "1d0bfe49b0b5c5f8420281800c0dfa98a41e154a",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-academic-main-v-2026-10-19",
+      "sha": "b3dd21ddd116a31774b7bed98d8cb3a2f2987637",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-academic-main-vi-proof-forge-2026-10-20",
+      "sha": "8002ecdf8f187ddfcda2789f012f7aeb1aa6246b",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-academic-main-vii-2026-10-20",
+      "sha": "950e2aaf3b59d5c19837c2a20cf70b014ead8845",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-academic-main-viii-2026-10-21",
+      "sha": "134759e7106391970f12fe9d6ae8ba6650a49e56",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xiii-pi-frontier-2026-10-28",
+      "sha": "b85d18c25b270a04a5b8eb0c3977bf13d9976d61",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xiv-source-faithful-2026-10-28",
+      "sha": "0a3115a594591dab893969cc9b62a5a710c8b518",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xix-angular-laurent-frontier-2026-11-01",
+      "sha": "00ce4c1c6beaed65d0c7e0eeb795e3e3fcd9d417",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xv-triangle-genesis-2026-10-29",
+      "sha": "13982b3db0301dc4200e8aad6e9625428032629d",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xvi-triangle-repair-2026-10-29",
+      "sha": "1ca20805e5612480421f081930fa8b2d918f51f5",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xvii-carrier-selected-frontier-2026-10-31",
+      "sha": "3ccf37fd1453f999a0e9f5f3bafcf0a1a0149f58",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xviii-signed-frontier-2026-10-31",
+      "sha": "9d53754b222fd71dc7765a869773c37d0f71772c",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xx-history-first-2026-11-05",
+      "sha": "fc6ea27802784c50482ed09ea34d6e3aa411e213",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xxi-pinbed-reunification-2026-11-07",
+      "sha": "08c6627e0df11de8bfeba64d0f954b21a85ca0c7",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xxii-aphex-haar-parity",
+      "sha": "33b18ae61478c346550b12e6c84ca7d8481c6bad",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xxiii-intrinsic-frontier",
+      "sha": "50481e49592af00d87c602f671a28f3503709de0",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xxiv-categorical",
+      "sha": "9e68b830e834d5560b95bd4c428fb5f079e9db33",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xxv-frontier-rungs",
+      "sha": "312b5af27bcc5327f7bb4e83513b65f52a41019b",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xxvi-constructive-interference",
+      "sha": "554de88c17a09fc24777fbe5101730dbd6b44ebf",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xxvi-validation-evidence",
+      "sha": "1bdc1bae72ad244fee6e46450952b3661b33ce1d",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xxvii-principia-magna-2026-12-07",
+      "sha": "98d5fe0e6dd5ad7a96bb3e8ebc74adc0fa5c46f5",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-main-xxviii-principia-magna-2026-12-10",
+      "sha": "2fb72256731b932a9ca149a09ad1f4e8002feb92",
+      "protected": false
+    },
+    {
+      "name": "integration/succ-selected-current-megaround-2026-11-03",
+      "sha": "8650996e58c78e5e9db3504adb12e84b04bf98ca",
+      "protected": false
+    },
+    {
+      "name": "main",
+      "sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "protected": false
+    },
+    {
+      "name": "research/abc-clock-green-tao-2026-10-19",
+      "sha": "b6c9f5003648a3bf688f76d9c6aa84f643bc3bda",
+      "protected": false
+    },
+    {
+      "name": "research/academic-main-iii-repairs-2026-10-16",
+      "sha": "23f7d91b877dcbf887461e15f0d93b989d089a8d",
+      "protected": false
+    },
+    {
+      "name": "research/academic-main-iv-continuation-targets-2026-10-18",
+      "sha": "3c39e8c2615c41667460674c533028264bf5bd96",
+      "protected": false
+    },
+    {
+      "name": "research/academic-transmutation-2026-10-18",
+      "sha": "81684b4b8956f9f5da56c376ba7e4339277eb665",
+      "protected": false
+    },
+    {
+      "name": "research/adaptive-arctan-harmonic-frame-2026-11-01",
+      "sha": "702cf6fa45c9e6d10bd48c84efe7d3c4389a9037",
+      "protected": false
+    },
+    {
+      "name": "research/adelic-odometer-real-phase-bridge-2026-11-06",
+      "sha": "45c5d41435fdf94998d81901b0e58b9fa7775106",
+      "protected": false
+    },
+    {
+      "name": "research/aletheia-bbp-causal-loop-holonomy-2026-11-15",
+      "sha": "de3682c2f0a94c1f65770d5744c2d5e26b37d7d6",
+      "protected": false
+    },
+    {
+      "name": "research/aletheia-bbp-circle-seam-2026-11-15",
+      "sha": "a991aa8ada68f5fa9d18bbc6fb6aaf2da842b281",
+      "protected": false
+    },
+    {
+      "name": "research/aletheia-bbp-gamma-phase-window-2026-11-15",
+      "sha": "595c4e8f64b5a3578f343d486eb98c2440bd7ef1",
+      "protected": false
+    },
+    {
+      "name": "research/amv-moonshot-a-beck-chevalley-2026-10-19",
+      "sha": "9952e6725e681477cf00cef80a112e788a07d35e",
+      "protected": false
+    },
+    {
+      "name": "research/amv-moonshot-b-maxcut-repair-2026-10-19",
+      "sha": "fbb056ddc6a1c54fe5b47c52a698fb74929bc8aa",
+      "protected": false
+    },
+    {
+      "name": "research/amv-moonshot-c-hologram-naturality-2026-10-19",
+      "sha": "2ede8b26ad8c5e707d7e6a10f8089609afb8b655",
+      "protected": false
+    },
+    {
+      "name": "research/amv-moonshot-d-abc-moment-2026-10-19",
+      "sha": "52adcea7cb3209fa152c5c2c4ba4e4b59fa59279",
+      "protected": false
+    },
+    {
+      "name": "research/amv-moonshot-e-rh-source-2026-10-19",
+      "sha": "ba6c2c9f33a2c0cedf4ad14e38e6de941a273d88",
+      "protected": false
+    },
+    {
+      "name": "research/analytic-exile-frequency-ladder-2026-11-04",
+      "sha": "a0a2619578a88182c73420901c99994699eb2024",
+      "protected": false
+    },
+    {
+      "name": "research/aphex-precision-haar-feedback-2026-11-09",
+      "sha": "c8763d74b0db0145f574db9bde67d922430080fa",
+      "protected": false
+    },
+    {
+      "name": "research/aphex-two-fiber-haar-contrast-2026-11-09",
+      "sha": "df624aa98579303d3ca0e2a312e7ca6423f4a0c9",
+      "protected": false
+    },
+    {
+      "name": "research/apollo-prime-active-domain-2026-10-15",
+      "sha": "2796c3ff20331b392d28c4fe542e94de3c7e49f4",
+      "protected": false
+    },
+    {
+      "name": "research/apollo-prime-interference-source-determinacy-2026-10-15",
+      "sha": "bf1bb848cfc9076b954d530b7a4ce255a4d70d5f",
+      "protected": false
+    },
+    {
+      "name": "research/apollo-suzuki-second-third-jet-2026-10-15",
+      "sha": "cb7b804d8624dcf5247eac34cf59e969577c6ccb",
+      "protected": false
+    },
+    {
+      "name": "research/archimedean-numerator-oily-shear-2026-11-03",
+      "sha": "5f69d87d8bddde4f7136229289bc9ebde430c5f0",
+      "protected": false
+    },
+    {
+      "name": "research/arctan-chiral-solenoid-relative-bbp-2026-11-01",
+      "sha": "2ec2a406399277af361ca4da8f257e1ce726b8b9",
+      "protected": false
+    },
+    {
+      "name": "research/arctan-reciprocity-irrational-mirror-2026-11-01",
+      "sha": "8ccec135f8abf64f0ea44fab555d9ac1e1b787e1",
+      "protected": false
+    },
+    {
+      "name": "research/arithmetic-cylinder-collision-2026-10-30",
+      "sha": "5f05181339ea97a56999ca8b8ab10a2009c6c84d",
+      "protected": false
+    },
+    {
+      "name": "research/arithmetic-energy-momentum-shell-2026-10-30",
+      "sha": "3d9c16063e7a0ec69f9713065f5007375ea3a917",
+      "protected": false
+    },
+    {
+      "name": "research/arithmetic-wavefront-spectral-response-2026-10-16",
+      "sha": "95dbf40553e54c901e9998e14b1b9d67298fa89e",
+      "protected": false
+    },
+    {
+      "name": "research/arity-0-5-loop-spinor-gns-2026-11-12",
+      "sha": "220df67b4ee3f558de63f08cc76ed52b34138302",
+      "protected": false
+    },
+    {
+      "name": "research/army-sub-log-collision-2026-11-02",
+      "sha": "9ea4f42487518c3479560cfa8e7233660769ee38",
+      "protected": false
+    },
+    {
+      "name": "research/astra-cloud-abc-correlations-2026-10-20",
+      "sha": "1c6f2adfe3ebbd1dc6613e9adb4e95bdef2f3e29",
+      "protected": false
+    },
+    {
+      "name": "research/astra-cloud-crt-ascent-2026-10-20",
+      "sha": "7466f0d4bfca0ae00ff4d4b355bb14cba4bbb544",
+      "protected": false
+    },
+    {
+      "name": "research/astra-cloud-formal-proofs-2026-10-20",
+      "sha": "fd16f5766629e02cb92c0ca0607afad45799f2cc",
+      "protected": false
+    },
+    {
+      "name": "research/astra-cloud-goldbach-harmonic-2026-10-20",
+      "sha": "d0fa95d49040b70439a0ef72cf2ed754ff88824d",
+      "protected": false
+    },
+    {
+      "name": "research/astra-cloud-hostile-holdouts-2026-10-20",
+      "sha": "a86c37ef87526c339bebfd21d0232bcf2f5b45a4",
+      "protected": false
+    },
+    {
+      "name": "research/astra-cloud-institute-report-2026-10-20",
+      "sha": "4d9580aedf66211b839dd65237da382eaaffb557",
+      "protected": false
+    },
+    {
+      "name": "research/astra-cloud-operator-theory-2026-10-20",
+      "sha": "fca107cde969b68566699d9da98944a363c89434",
+      "protected": false
+    },
+    {
+      "name": "research/authentic-fredholm-completion-witness-2026-10-17",
+      "sha": "0fa1fb4e05acbed9bee48f865ddf7e9933f049dc",
+      "protected": false
+    },
+    {
+      "name": "research/basel-crt-omega-phasebridge-2026-11-10",
+      "sha": "f736be193d2c16a660ef94c35aab2ed5dc6dc893",
+      "protected": false
+    },
+    {
+      "name": "research/basel-line-circle-native-green-2026-10-30",
+      "sha": "1573ec5b8fbd60b251cb16741bd5165271ec6dbf",
+      "protected": false
+    },
+    {
+      "name": "research/basel-two-three-observer",
+      "sha": "fbd789f2f304a63a48b999a92e6991bf0cec1c5f",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-2adic-boundary-conservation-2026-11-06",
+      "sha": "c550cd4089db0367464ff38884797e06359fbcbc",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-arithmetic-barrier-2026-10-30",
+      "sha": "fe9da9b0942f046cc67b02c4fed825ef74aa675a",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-atomic-two-quadratic-gaussian-2026-10-26",
+      "sha": "48bbfc78f499fbcac6e0b51f06a3ec60aa693731",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-borwein-kernel-discrepancy-crucible-2026-11-17",
+      "sha": "74b9f4806fdfebca4be66e2c5bfdbd9b5fc2273a",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-chiral-seven-plusminus-four-2026-11-15",
+      "sha": "9d1a2bf6c3ed8c767003bc78f366269b8b3f48cc",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-coupled-oracle-fibration-2026-11-12",
+      "sha": "117d06e126d8ae4fc6d41e3786a3aad350637be6",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-euler-gamma-prime-passport-2026-11-09",
+      "sha": "483ff352c4abb14a36d173008dd74d5856651bac",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-fixedpoint-graph-resonance-2026-11-10",
+      "sha": "c214f60ce35eb1b99eee3557c262b096f73708c4",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-form-prime-causal-transduction-2026-11-20",
+      "sha": "3ab2d5caad781f0f5cad1b464ade0fe718f4a60d",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-frobenius-prime-saturation-2026-11-04",
+      "sha": "4383bd31340af700e312f13d7ef28af090c152d5",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-infinity-thread-mesoscopic-gluing-2026-11-06",
+      "sha": "06b46d5715153412215947a0e9ee4800c9bd9a5f",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-observer-talisman",
+      "sha": "d6cc05d280845d4389375d00a284fef6028d7862",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-persistent-mode-boundaries",
+      "sha": "5a629e0e50b5da87720dfe67ab8cb5cd7078d75c",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-pi-slot-source-phase-lift-2026-11-15",
+      "sha": "94c7252ac7db3c8b14229544087119bd9cc01933",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-prime-character-primal-quotient-2026-11-04",
+      "sha": "4ff640637d18b8161599402f7c6ba23388a63652",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-prime-stroboscopic-crt-2026-10-30",
+      "sha": "1a1524de28b155139d8fe84ea90fc2f117fbb9f3",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-random-norm-weaving-2026-11-15",
+      "sha": "55236438e6f38dadcb207011ff3bc7086d41fea0",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-reflected-haar-seam-2026-11-20",
+      "sha": "1f0be9cc91ceffa1e61e608542be1e561e70a5c0",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-resolvent-observer-rigidity-2026-10-28",
+      "sha": "ad19e3794f1d8da4a81418d38a4fc731b7d355c7",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-riemann-sphere-path-seam-2026-10-31",
+      "sha": "4f49abd7bf50ceebf5281a39a3f3d4dca8841450",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-scalar-twins",
+      "sha": "f59125c655360ce86ccfdf6a609565835bd770ec",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-source-euler-gamma-matrix-deformation-2026-11-09",
+      "sha": "8fd3b189a07e6632b0e6b8923f9cd7ab3f6918c1",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-spatial-haar-two-digit-lift-2026-11-09",
+      "sha": "4caae7652b430974448437bc716da9a3edba5fd9",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-two-three-causal-transport-2026-11-18",
+      "sha": "7d2648374a9123e433c6d62c0a88933194a361c7",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-virtual-gauge-circle-chirp-2026-11-04",
+      "sha": "f3327bdce023fe3f68d4c5431b5a7c2b53dac2ed",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-volume-algebra-2026-11-15",
+      "sha": "55bcde3d0c5ceb47d50cb499bd39f4a97c96bfc5",
+      "protected": false
+    },
+    {
+      "name": "research/bbp-wilson-holonomy-seed-fisher-2026-11-01",
+      "sha": "b225a0e12cc0637ddc9ab9a1f3dbcafc93a8a871",
+      "protected": false
+    },
+    {
+      "name": "research/bidirectional-cut-hilbert-2026-10-18",
+      "sha": "a2ea6859416f0cb6a2939ec577453c6ea9227a84",
+      "protected": false
+    },
+    {
+      "name": "research/bidirectional-source-history-2026-10-22",
+      "sha": "9c33925a7b294a794579873a6ca2dff6645596fd",
+      "protected": false
+    },
+    {
+      "name": "research/borg-mahler-boundary-observers-2026-11-20",
+      "sha": "855b6cdfe6fb17683d7493358b6f1b0c61e97b55",
+      "protected": false
+    },
+    {
+      "name": "research/borwein-abc-height-contact-2026-10-19",
+      "sha": "b073a3dfce62cd1e2e48fcf65838349c085d9ac3",
+      "protected": false
+    },
+    {
+      "name": "research/borwein-delta-prime-clock-2026-10-19",
+      "sha": "414efb07f396af4a8d15ffed9fe36d6567fda95a",
+      "protected": false
+    },
+    {
+      "name": "research/boundary-filter-complexity-2026-11-12",
+      "sha": "18a32aa23e1861a67b9f8d904f625b41aac00c1a",
+      "protected": false
+    },
+    {
+      "name": "research/carrier-action-quantum-symplectic-bbp-2026-10-31",
+      "sha": "ab87a8d825d41dce846da2d93e776e2c760e9bf1",
+      "protected": false
+    },
+    {
+      "name": "research/carrier-adelic-jet-transport-2026-10-30",
+      "sha": "e14916aa2b4dfc2cce948facc729fb02ce1efafa",
+      "protected": false
+    },
+    {
+      "name": "research/carrier-first-certified-transport-2026-10-30",
+      "sha": "a4282dc5ba659f4e2f40cd316ec7737601692952",
+      "protected": false
+    },
+    {
+      "name": "research/carrier-hbar-selected-alias-energy-2026-11-02",
+      "sha": "ef6f8894741cac8d952e9fd12d49e4aa7d13fa25",
+      "protected": false
+    },
+    {
+      "name": "research/carrier-realization-maxcyl-2026-10-30",
+      "sha": "3857e70472cac7c572528cc6d4198246e57d36df",
+      "protected": false
+    },
+    {
+      "name": "research/carrier-relative-entropy-laurent-signed-lag-2026-11-01",
+      "sha": "a3802f2c1574362a4fb38cc85ab149a0ccb847f2",
+      "protected": false
+    },
+    {
+      "name": "research/carrier-relative-lem-fuckedfields-2026-10-20",
+      "sha": "8cf5948524a199c270afb553a67fdd1b08b3b463",
+      "protected": false
+    },
+    {
+      "name": "research/carrier-relative-path-measure-2026-10-31",
+      "sha": "cf23b8cfc39f56935c432ed764adf0a33efb0d7e",
+      "protected": false
+    },
+    {
+      "name": "research/carrier-tate-weil-2026-10-15",
+      "sha": "abc1063da53e69ce268bb00151fe4a234909b8ab",
+      "protected": false
+    },
+    {
+      "name": "research/carry-quadrature-2026-11-15",
+      "sha": "fec5cdda24ca36328e123b0b367a0628491e1eb8",
+      "protected": false
+    },
+    {
+      "name": "research/carry-safe-observer-proof-forge-2026-10-23",
+      "sha": "074f0d2c43fa6bc1c897f0d27fff2dbbed66d9e1",
+      "protected": false
+    },
+    {
+      "name": "research/categorical-source-gluing-independent-audit-2026-11-01",
+      "sha": "a62c5385681890d40e7ca05127e0cc5d71e8b9c0",
+      "protected": false
+    },
+    {
+      "name": "research/categorical-source-three-frame-2026-11-01",
+      "sha": "45a841e868184062ee4e30b7ba4e7fa5bcef4216",
+      "protected": false
+    },
+    {
+      "name": "research/causal-235-local-dynamics-2026-11-18",
+      "sha": "12287d565f383d7274e6b613f34010dba15a81f9",
+      "protected": false
+    },
+    {
+      "name": "research/causal-correlation-seams-2026-11-27",
+      "sha": "dd1dd7478809d0991c72f98795c3072ba807d8a1",
+      "protected": false
+    },
+    {
+      "name": "research/causal-echo-tomography-moment-null-2026-11-02",
+      "sha": "1bbc2b69d79a5c85df10459c13173563ca44bcd3",
+      "protected": false
+    },
+    {
+      "name": "research/causal-generator-reconstruction-2026-11-19",
+      "sha": "73bbe2bfd603dc3ffc06375366b200ab5a429737",
+      "protected": false
+    },
+    {
+      "name": "research/causal-jacobian-probe-lattice-2026-11-19",
+      "sha": "15154b8b63969faa76ad2b161aad54f41cae1c63",
+      "protected": false
+    },
+    {
+      "name": "research/causal-lorentz-dual-gluing-2026-11-03",
+      "sha": "8383f69f5eb92eb037dde84f686cf3c77e043c2e",
+      "protected": false
+    },
+    {
+      "name": "research/causal-negative-orders-2026-11-15",
+      "sha": "2c73e6388b24c7a66683d089733105d14acda08a",
+      "protected": false
+    },
+    {
+      "name": "research/causal-noise-bbp-strepitus",
+      "sha": "c83b7db95829cde94f22449591958d1f41bc2805",
+      "protected": false
+    },
+    {
+      "name": "research/causal-origami-yoneda-seams-2026-11-20",
+      "sha": "b0ca06d6346863e03b00565067c6526ed4295225",
+      "protected": false
+    },
+    {
+      "name": "research/causal-relevance-proximity-2026-11-13",
+      "sha": "ab31057590a59b2bfbd5dbcd7126b2aefc7a2b55",
+      "protected": false
+    },
+    {
+      "name": "research/causal-response-rotation-2026-11-02",
+      "sha": "0a69fe3d7260170248e2ef3bf1f1eb5de1b0c0f6",
+      "protected": false
+    },
+    {
+      "name": "research/cayley-inverse-pi-two-sheet-2026-11-09",
+      "sha": "b26a607cc47b41f5f79e9ecd462c7891b42342d8",
+      "protected": false
+    },
+    {
+      "name": "research/cayley-source-observer-soundness-2026-11-09",
+      "sha": "3f1b67d6c319bf4ee9f42941da829cd1f778a3af",
+      "protected": false
+    },
+    {
+      "name": "research/chiral-target-descent-reassembly-2026-10-27",
+      "sha": "dc59810de9dd0b97d07ad48be8e045fe6756b082",
+      "protected": false
+    },
+    {
+      "name": "research/chronological-tent-boundary",
+      "sha": "0fef4c27bd0191354959e0fa30a7808a6897d35f",
+      "protected": false
+    },
+    {
+      "name": "research/circle-diameter-recursive-path-ratio-2026-11-01",
+      "sha": "6fedcbe445f856878ecb1b1d9a0a84ad97a77e2e",
+      "protected": false
+    },
+    {
+      "name": "research/circle-line-source-stability-2026-10-28",
+      "sha": "6adf1a74e3d85355ee94f0087b27e2c3b7f125d8",
+      "protected": false
+    },
+    {
+      "name": "research/circle-path-electric-natural-extension-2026-11-03",
+      "sha": "f47e3768631cd1628c1390d529811c911e0f6443",
+      "protected": false
+    },
+    {
+      "name": "research/classical-affine-carrier-2026-10-15",
+      "sha": "91d494b2d7f1821cae625ddbeb5cd4daa0fa90bf",
+      "protected": false
+    },
+    {
+      "name": "research/classical-tate-schwartz-gluing-2026-10-15",
+      "sha": "d7bb6010bc1a6e53691977de1221b86d32a818bb",
+      "protected": false
+    },
+    {
+      "name": "research/codex-ultra-finiteband-crt-cylinder-2026-10-30",
+      "sha": "fa598e3a5a1111c3445200f1ddf48dcdea6bdc09",
+      "protected": false
+    },
+    {
+      "name": "research/cofinal-schur-telescope-2026-10-16",
+      "sha": "dc497bc5ea9c6fb655e9ea48adb0b237e7dd8fc9",
+      "protected": false
+    },
+    {
+      "name": "research/collatz-parity-dual-categories-2026-11-20",
+      "sha": "29bf7d85d06d75d7592867168ac7a9c9239a2968",
+      "protected": false
+    },
+    {
+      "name": "research/collective-observer-2026-10-16",
+      "sha": "f7cc849d588629fec0db1d73a5418456b5087ed2",
+      "protected": false
+    },
+    {
+      "name": "research/compiled-knowledge-probe-2026-11-15",
+      "sha": "96f76f27ae1e68d28ca94d5b8a7e2504a76f1d62",
+      "protected": false
+    },
+    {
+      "name": "research/computational-continuum-time-source-history-2026-11-16",
+      "sha": "e55f09fc71742495986f63a096342a8d6a634a6f",
+      "protected": false
+    },
+    {
+      "name": "research/connes-oriented-local-trace-2026-10-18",
+      "sha": "64aa0810d9016c9c6948034d0543424f46db011e",
+      "protected": false
+    },
+    {
+      "name": "research/constant-curvature-finite-history-2026-11-01",
+      "sha": "74de5c986c5bce2e8486450ce6475b3b6c1f68e0",
+      "protected": false
+    },
+    {
+      "name": "research/constructive-fourier-atoms-2026-11-20",
+      "sha": "e01a28d36b6b5121a210a5d80510b0307d8e9782",
+      "protected": false
+    },
+    {
+      "name": "research/cosmic-fingerprint-reference-interferometry-2026-11-02",
+      "sha": "c71b18dba200c2d227d9c084bbb9d8399f81ede3",
+      "protected": false
+    },
+    {
+      "name": "research/cototient-dual-gamma-pascal-2026-10-29",
+      "sha": "cf27c6f35d98fc88451e81ad5d586bdfaead24ef",
+      "protected": false
+    },
+    {
+      "name": "research/count-out-observer-source-2026-10-30",
+      "sha": "ba66c2e4217d1d6eec407b142ed467c48e39ed1c",
+      "protected": false
+    },
+    {
+      "name": "research/counterfactual-triangle-carrier-rigidity-2026-10-31",
+      "sha": "def05a7cc3bc14efa71a47a0886189727669e5f6",
+      "protected": false
+    },
+    {
+      "name": "research/critical-carry-observer-jets-fixed-radius-2026-11-05",
+      "sha": "95490b46f986532e268bbcc4b8dd17838fdf4553",
+      "protected": false
+    },
+    {
+      "name": "research/critical-chirp-ratchet-2026-11-04",
+      "sha": "c9dfcdf057c4870f113e898464e4821c2ff5fedf",
+      "protected": false
+    },
+    {
+      "name": "research/critical-chirp-source-audit-2026-11-04",
+      "sha": "00b6385b6e7420b5e108e6766dcf2f7dda875f59",
+      "protected": false
+    },
+    {
+      "name": "research/critical-fejer-source-hilbert-2026-11-06",
+      "sha": "e463a191d82355c707662bdbfb4bf2150fdd4eb7",
+      "protected": false
+    },
+    {
+      "name": "research/cursed-categories-dedekind-yoneda-2026-11-10",
+      "sha": "4a319fdf68b905c52f184ad06862d0eef17bca06",
+      "protected": false
+    },
+    {
+      "name": "research/curvatura-prime-birth-cancellation-2026-12-03",
+      "sha": "c9e3f988e7661bc90ce43af398dc6fa8acea8ab2",
+      "protected": false
+    },
+    {
+      "name": "research/curvatura-self-quotient-2026-12-03",
+      "sha": "2e5bd2bfd8075b58c7c74ced7dd1d32788d4aeb5",
+      "protected": false
+    },
+    {
+      "name": "research/curvatura-source-defect-2026-12-03",
+      "sha": "b8a4aa2dca386e59ec9d8baea18e305ea2f50505",
+      "protected": false
+    },
+    {
+      "name": "research/curvatura-unavoidable-defects-2026-12-02",
+      "sha": "0ba55f26145d92fcfae17cb6d9d9470210a1b11e",
+      "protected": false
+    },
+    {
+      "name": "research/deepseek-pdq-megaswarm-2026-10-16",
+      "sha": "98f50bb7ef59022bc15d5ba63706182c8a28b960",
+      "protected": false
+    },
+    {
+      "name": "research/deepseek-primitive-abc-effective-2026-10-28",
+      "sha": "7c79883cdc5dc75812ce7ecc0f5f871785b57670",
+      "protected": false
+    },
+    {
+      "name": "research/deepseek-v4-cylinder-proof-forge-2026-10-30",
+      "sha": "5a54cd1a4200f3b0e673f6c3feecff76bf6b6dc6",
+      "protected": false
+    },
+    {
+      "name": "research/defect-window-tomography-2026-11-16",
+      "sha": "7e406514ffdd1dac932cdfa6a0e1bf12b8059ebf",
+      "protected": false
+    },
+    {
+      "name": "research/digit-remainder-interferometer-2026-11-20",
+      "sha": "4772b5cafbc52dc4b75451bdddc3cfc9b21ca3ba",
+      "protected": false
+    },
+    {
+      "name": "research/dirac-comb-gamma-continuum-2026-10-16",
+      "sha": "849b241801578542997972eb46f3c8d309b36d0c",
+      "protected": false
+    },
+    {
+      "name": "research/direct-quotient-pontryagin-transfer-2026-10-17",
+      "sha": "c8ed4929cb4659de5dfbd8c8c11475e723ec2c2d",
+      "protected": false
+    },
+    {
+      "name": "research/directional-inertia-entropy-q6-carry-2026-10-29",
+      "sha": "4be1da2aa57599197652df2b13265fb09ef5fede",
+      "protected": false
+    },
+    {
+      "name": "research/dodeca-triangle-quadrilateral-2026-12-08",
+      "sha": "6578d74d3fba4998d4dae30e40403003f7865d96",
+      "protected": false
+    },
+    {
+      "name": "research/double-triangle-shared-field-fourier-2026-10-30",
+      "sha": "00b073fb9adedcda91cc499540add10dfcfabc66",
+      "protected": false
+    },
+    {
+      "name": "research/driven-pinbed-observability-2026-11-07",
+      "sha": "92b98bc025dcdb5ae4d919709ceaa6263d9b53fc",
+      "protected": false
+    },
+    {
+      "name": "research/dual-jet-bbp-source-rigidity-2026-10-27",
+      "sha": "58ba9ab2dfd822cc5ca14d70b67288f38045009e",
+      "protected": false
+    },
+    {
+      "name": "research/dual-radix-collatz-seam-2026-11-20",
+      "sha": "5085b558cbba28bfc347d12865baeb892379af17",
+      "protected": false
+    },
+    {
+      "name": "research/dual-slope-exterior-ascent-2026-10-20",
+      "sha": "9372c669892a2a29fb8c16f0fa20c11815f650df",
+      "protected": false
+    },
+    {
+      "name": "research/dual-variational-schur-source-gates-2026-10-16",
+      "sha": "6a067c1c40e644f589d170a4eaaa1923a25fc200",
+      "protected": false
+    },
+    {
+      "name": "research/dual-zero-cayley-real-carrier-2026-11-04",
+      "sha": "7e91606f15dc5e4dbf4d9105f5110df3c4b7d6cd",
+      "protected": false
+    },
+    {
+      "name": "research/dyadic-zeta-prime-exposure-2026-10-30",
+      "sha": "e8a4978207871a47466cdbb6f15cc86fae784164",
+      "protected": false
+    },
+    {
+      "name": "research/e-ladder-consensus-lambda-2026-10-16",
+      "sha": "940f089d10926ecbdf24ee9e3483c993042b9275",
+      "protected": false
+    },
+    {
+      "name": "research/echo-succ-green-filter-transport-2026-10-27",
+      "sha": "ae5dad40bfcbcd7a50676ed61c297fdc46846f37",
+      "protected": false
+    },
+    {
+      "name": "research/edge-carrier-reconstruction-2026-10-15",
+      "sha": "7cc16f9a3a23b0a2f87bd7c9639cd5bd0757209b",
+      "protected": false
+    },
+    {
+      "name": "research/edge-seed-tomography-selected-pi-2026-10-31",
+      "sha": "d3907a7937b10dbf51f3926e0dd3460d5ff12353",
+      "protected": false
+    },
+    {
+      "name": "research/eodcs-choice-descent-meta-2026-10-19",
+      "sha": "9dbf9402103b24234cb701530179545b28467ffa",
+      "protected": false
+    },
+    {
+      "name": "research/epoch-critical-fejer-transfer-2026-11-06",
+      "sha": "eda162b5610d4a9d66bb3c3acbcdc728cbc0eccd",
+      "protected": false
+    },
+    {
+      "name": "research/equivariant-redundancy-weil-2026-10-18",
+      "sha": "8216c6fc042704aecd5fb7872facd681216e4be7",
+      "protected": false
+    },
+    {
+      "name": "research/euler-factors-selected-place",
+      "sha": "d89c0444f2d666686fe64390ad4eba1dde02486e",
+      "protected": false
+    },
+    {
+      "name": "research/euler-gamma-odd-split-gaussian-2026-11-03",
+      "sha": "057a68c4b4e01439e76c2050c28309a4858b9dc2",
+      "protected": false
+    },
+    {
+      "name": "research/europa-weyl-source-2026-11-04",
+      "sha": "bf103c4a25bbd83b6cfbad1dd77895928300ddd9",
+      "protected": false
+    },
+    {
+      "name": "research/factorial-borwein-holographic-clock-2026-10-19",
+      "sha": "329c71c7deeae13f292a291b58d40820a2f3f23f",
+      "protected": false
+    },
+    {
+      "name": "research/farey-height-shields-coherent-observer-2026-11-10",
+      "sha": "88cd40b478ec823151cb6c08b04b67596efb3ada",
+      "protected": false
+    },
+    {
+      "name": "research/farey-totient-gamma-quarterturn-eisenstein-2026-10-29",
+      "sha": "bcc86f1f5edcb9696ae11451fb6dffede1530434",
+      "protected": false
+    },
+    {
+      "name": "research/fejer-gamma-return-amplitudes-2026-11-06",
+      "sha": "a265269ae915641e05002e4508a3e7551ffea5cf",
+      "protected": false
+    },
+    {
+      "name": "research/feynman-rigorous-bbp-propagator-2026-11-01",
+      "sha": "661553f182c425b06b5339ed02d7739a0ae72380",
+      "protected": false
+    },
+    {
+      "name": "research/fibonacci-circle-triangle-learning-2026-11-08",
+      "sha": "07b218efadf6daa91dab6e2637485860a1b0cef2",
+      "protected": false
+    },
+    {
+      "name": "research/fibonacci-epicycle-demon-normality-2026-10-30",
+      "sha": "992b3f9d77f1016300f1daf7db3c88da7392269b",
+      "protected": false
+    },
+    {
+      "name": "research/fibonacci-triangle-extrusion-2026-10-30",
+      "sha": "f316d1b1e87291a89c4d4034ccf27a947e7088ad",
+      "protected": false
+    },
+    {
+      "name": "research/field-closure-inverse-limit-rh-2026-10-15",
+      "sha": "a7a5cd92ce004e1f689fddd9268ed9a04a40d5eb",
+      "protected": false
+    },
+    {
+      "name": "research/figure-eight-pow2-hensel-2026-11-03",
+      "sha": "9eea9e3e89022b9a57716f21b31ffc3e69f0552f",
+      "protected": false
+    },
+    {
+      "name": "research/final-pin-carry-2026-11-05",
+      "sha": "80540392cc2e59ddb16e2d24461714c5848b8ce7",
+      "protected": false
+    },
+    {
+      "name": "research/final-pin-clausen-2026-11-05",
+      "sha": "1f5b33906603004c8f1e5a17c7170331e4e834b1",
+      "protected": false
+    },
+    {
+      "name": "research/final-pin-referee-2026-11-05",
+      "sha": "20c29687385e0426d99ad81c386108aded482f4a",
+      "protected": false
+    },
+    {
+      "name": "research/finite-field-superposition-triangle-2026-10-29",
+      "sha": "9c85894428e4ca1f8609d9ea1a79af1f51f1551f",
+      "protected": false
+    },
+    {
+      "name": "research/first-prime-binary-shear-ternary-trident-crt-2026-10-27",
+      "sha": "73a124637444c0e51cae1ace1e70d8c65dd28eb9",
+      "protected": false
+    },
+    {
+      "name": "research/floor-layercake-prime-carry-2026-11-09",
+      "sha": "642323361df57567d16d7b24e5472e282dc898b1",
+      "protected": false
+    },
+    {
+      "name": "research/floor-volume-weaving-2026-11-15",
+      "sha": "bf27f7ec8e757482613808bff693ba520ac13b3b",
+      "protected": false
+    },
+    {
+      "name": "research/four-pole-nine-pythagorean-golden-2026-11-08",
+      "sha": "601317501bfa470c5d8d777546d90a382cb773db",
+      "protected": false
+    },
+    {
+      "name": "research/four-pole-path-interference-source-alias-2026-10-31",
+      "sha": "f6abb3a91426c7a23efab100ed9d002b60a082bc",
+      "protected": false
+    },
+    {
+      "name": "research/four-pole-three-channel-poisson-matrix-2026-11-08",
+      "sha": "efcb9985d0a240ea6d5c580de97445e57f5d12b7",
+      "protected": false
+    },
+    {
+      "name": "research/fourier-gamma-cyclotomic-resets-2026-11-08",
+      "sha": "44a4a96d2180a66524f882e4a1d50309fc8c97a9",
+      "protected": false
+    },
+    {
+      "name": "research/fourier-yoneda-pinbed-2026-11-07",
+      "sha": "e8a4126754dc95eddeca758ea92ead50246da630",
+      "protected": false
+    },
+    {
+      "name": "research/frontier-rungs-restricted-exponent-2026-11-12",
+      "sha": "29ecc96d7d812b64ab6d15994ee9ab56dfd1dabc",
+      "protected": false
+    },
+    {
+      "name": "research/fucc-rh-human-readable-spine-2026-11-22",
+      "sha": "f29d6deaf12585bbd8b2f77d66587cbf8260da9d",
+      "protected": false
+    },
+    {
+      "name": "research/fucc-succ-factorial-gamma-moment-lift-2026-10-16",
+      "sha": "b8e147d8d53d4c3bd2e48d1f0ad06f3e59bf1b21",
+      "protected": false
+    },
+    {
+      "name": "research/full-four-prime-residual-schur-2026-10-17",
+      "sha": "f038076a377b8906789994524664023bc8dd871f",
+      "protected": false
+    },
+    {
+      "name": "research/furstenberg-kempner-firewall-2026-10-27",
+      "sha": "0e36f9c5107ffac97e642ef00511ec4a6f6bdd8d",
+      "protected": false
+    },
+    {
+      "name": "research/gamma16-yoneda-bbp-2026-11-09",
+      "sha": "c0e5681762d0c13b38fb14a76937db17a9658e95",
+      "protected": false
+    },
+    {
+      "name": "research/gamma-band-dealias-interleaving-2026-10-16",
+      "sha": "6623fd11b710a40dc5f9cd2375ba74d759be0245",
+      "protected": false
+    },
+    {
+      "name": "research/gamma-boundary-form-covariance-2026-10-18",
+      "sha": "d479e5007cb253facf77b6926547b2d490f21fd4",
+      "protected": false
+    },
+    {
+      "name": "research/gamma-cancellation-packets-2026-10-18",
+      "sha": "089467b38e5ae2f096dba49a91ab96e9ff48c671",
+      "protected": false
+    },
+    {
+      "name": "research/gamma-fucc-finite-bath-fredholm-2026-10-17",
+      "sha": "b9bb7324e7e7ccbc51e6fe3c5af61d08e238911e",
+      "protected": false
+    },
+    {
+      "name": "research/gamma-haar-window-backdoor-2026-11-02",
+      "sha": "70f4146d9bcb39e45026e88cc141ddad656f337d",
+      "protected": false
+    },
+    {
+      "name": "research/gamma-nonsplit-carry-tower-2026-11-16",
+      "sha": "cf46c9dac20b2ac58675ac7f98937e488307cbf7",
+      "protected": false
+    },
+    {
+      "name": "research/gamma-orthogonal-sphere-solenoid-2026-11-05",
+      "sha": "2ea21654bfe1f1ec1e4310ef5f71a653200f3e84",
+      "protected": false
+    },
+    {
+      "name": "research/gamma-phase-disintegration-2026-11-15",
+      "sha": "fb3a685e40798417077ba548cda62f10eff0cb41",
+      "protected": false
+    },
+    {
+      "name": "research/gamma-prime-real-holonomy-2026-10-30",
+      "sha": "2b0628f52e9d88993c2e3ffa30b9748adfb781f0",
+      "protected": false
+    },
+    {
+      "name": "research/gamma-prime-window-pigeonhole-2026-11-04",
+      "sha": "247030219931ef0722e973eb909960ee4ea7eeac",
+      "protected": false
+    },
+    {
+      "name": "research/gamma-prybar-checkpoint-capacity-2026-11-04",
+      "sha": "af5c7ba30ea57d725bd334310798357d50f12fce",
+      "protected": false
+    },
+    {
+      "name": "research/gamma-seam-cascade-2026-11-02",
+      "sha": "7c7f26ea3ebb530744d695cf485b0e35d0997143",
+      "protected": false
+    },
+    {
+      "name": "research/gamma-twist-selected-phase-2026-10-30",
+      "sha": "abf51bf061f583d0e38a915c2e1bae5e28ddaace",
+      "protected": false
+    },
+    {
+      "name": "research/gauge-coded-sphere-tower-russian-doll-2026-11-05",
+      "sha": "56747eb11cd56de7a6f75dfbbab3cb94721d0427",
+      "protected": false
+    },
+    {
+      "name": "research/gauge-complete-normality-probes-2026-11-13",
+      "sha": "2128708b14d45493a2a8e48d967b098299b2556d",
+      "protected": false
+    },
+    {
+      "name": "research/gaussian-causal-yoneda-2026-11-19",
+      "sha": "833afa532c61cf30c64c11a5a72490e823c91095",
+      "protected": false
+    },
+    {
+      "name": "research/gaussian-circle-longlag-pinbed-2026-11-10",
+      "sha": "c876ff417ac1a7c9045127e7becb2de0d75c466a",
+      "protected": false
+    },
+    {
+      "name": "research/gaussian-halfdensity-kresidual-2026-10-18",
+      "sha": "6fb1dba87ed273350a636b14b248fccacfb88934",
+      "protected": false
+    },
+    {
+      "name": "research/gaussian-unit-frobenius-gluing-2026-11-03",
+      "sha": "7237c2ae8b7b98557f39e47e8988b033404b587a",
+      "protected": false
+    },
+    {
+      "name": "research/global-prior-fejer-golden-2026-11-02",
+      "sha": "92f7d4684a1ec68bf0346e0e74ec763e03d8c3b4",
+      "protected": false
+    },
+    {
+      "name": "research/global-signed-source-2026-10-27",
+      "sha": "848bad224fef455a9f87ed19e947c936d309c965",
+      "protected": false
+    },
+    {
+      "name": "research/goldbach-seinfeld-infinite-bins-zero-boundary-2026-10-27",
+      "sha": "eeb2a48ea1b43967ea385009a3f8ec280b2efa69",
+      "protected": false
+    },
+    {
+      "name": "research/golden-aperture-fejer-triangle-2026-11-07",
+      "sha": "298f60d826a1f733b7eb09740b94248d8e40af60",
+      "protected": false
+    },
+    {
+      "name": "research/green-pascal-oily-carry-martingale-2026-10-29",
+      "sha": "e418e465b7b0669997d8c67fcbcbd48c1df1681f",
+      "protected": false
+    },
+    {
+      "name": "research/green-tail-sharpening-2026-11-02",
+      "sha": "0bbd53306f79d644606d991ee7495801723599d9",
+      "protected": false
+    },
+    {
+      "name": "research/green-tao-clock-ap-2026-10-19",
+      "sha": "7e8984e0cb5d138760719018e5ac6ec2ab511b26",
+      "protected": false
+    },
+    {
+      "name": "research/grokking-abiogenesis-2026-11-26",
+      "sha": "f700686d3b634b98b7104f4fdcfd047a3b1fb4c8",
+      "protected": false
+    },
+    {
+      "name": "research/half-power-two-three-horizon-2026-10-31",
+      "sha": "33d53f576fe2c2e847e51c24ccf7a94aa6ec6f10",
+      "protected": false
+    },
+    {
+      "name": "research/hannibal-source-collision-2026-11-02",
+      "sha": "61bab5cb354e6143fd2fd7ce229ef1b8e9902538",
+      "protected": false
+    },
+    {
+      "name": "research/hannibal-weyl-encirclement-2026-11-02",
+      "sha": "cc4356887234a3b82acd0f34ff2bdc7288316de7",
+      "protected": false
+    },
+    {
+      "name": "research/harmonic-pisot-boundary-2026-11-07",
+      "sha": "c8c5cf0488b3667b0f603983e9ad3766ba78e546",
+      "protected": false
+    },
+    {
+      "name": "research/hidden-memory-schur-telescope-2026-10-17",
+      "sha": "6c3f768de3cca5c494ec46681f8997b28e482608",
+      "protected": false
+    },
+    {
+      "name": "research/hilbert-carrier-completion-2026-10-14",
+      "sha": "2da47bd86c63225aae3d64279d789ea1a805b428",
+      "protected": false
+    },
+    {
+      "name": "research/hilbert-curve-cube-zeno-certificates-2026-10-14",
+      "sha": "18a5de46ccc26d367201de4fd9310d4c44f3b763",
+      "protected": false
+    },
+    {
+      "name": "research/hilbert-fractal-source-strata-2026-10-14",
+      "sha": "10d9a8195ba3148de6e90f732d40d3fa6aedf299",
+      "protected": false
+    },
+    {
+      "name": "research/hilbert-prime-weil-operator-atlas-2026-10-14",
+      "sha": "88eca261bae1381b83d018163d0945c3434a3385",
+      "protected": false
+    },
+    {
+      "name": "research/history-first-shell-duality-2026-11-05",
+      "sha": "cd6721585f42236b23d2d5ff8fa5bd160dddc213",
+      "protected": false
+    },
+    {
+      "name": "research/holographic-boundary-filter-tomography-2026-11-12",
+      "sha": "f133e37b2dc736a1200a6cb15184291b4557e0fd",
+      "protected": false
+    },
+    {
+      "name": "research/holographic-boundary-filters-2026-11-12",
+      "sha": "8fa0fe392f8c59f168a5d59a1f9c998c9e0de814",
+      "protected": false
+    },
+    {
+      "name": "research/holographic-ordered-boundary-filter-forge-2026-11-12",
+      "sha": "db9fb4b84672050efa79b13377f1e73364598a14",
+      "protected": false
+    },
+    {
+      "name": "research/holographic-triangle-source-seam-2026-11-06",
+      "sha": "ff99fa2861b370d1aac0a76f01e2d8505c5a8740",
+      "protected": false
+    },
+    {
+      "name": "research/human-t-action-snapshot-dirac-2026-10-30",
+      "sha": "adb0a53a4b86793b084b8ea122e88674a9c74adc",
+      "protected": false
+    },
+    {
+      "name": "research/inertial-information-boundary-2026-10-29",
+      "sha": "262ed838b30b7ec50f4d05a4ec8fa1c977970dec",
+      "protected": false
+    },
+    {
+      "name": "research/inertial-relative-observer-gamma-memory-2026-10-29",
+      "sha": "3c3bda317d81bb4fab2989c206249276fc0cf100",
+      "protected": false
+    },
+    {
+      "name": "research/inertial-relative-origin-q6-carry-2026-10-29",
+      "sha": "89bb5edf53b3c421a931a3492e5e59da30728dc7",
+      "protected": false
+    },
+    {
+      "name": "research/inertial-su2-gyro-common-carrier-2026-11-03",
+      "sha": "5599ebd35bda64ad817e1b30d5aaa486e7049b35",
+      "protected": false
+    },
+    {
+      "name": "research/inferential-dichotomies-pi-measures",
+      "sha": "74241f4721a7928951326c48e7014590e27f0b75",
+      "protected": false
+    },
+    {
+      "name": "research/infinite-gamma-carleman-boundary-2026-10-18",
+      "sha": "8c46cca801b57a6381dfac08e41731ca70d38904",
+      "protected": false
+    },
+    {
+      "name": "research/infinite-qubit-cluster-source-gluing-2026-11-05",
+      "sha": "effbd923578a160ddbb792265a6a5ed311ff342f",
+      "protected": false
+    },
+    {
+      "name": "research/innovation-arithmetic-decoupling-2026-11-11",
+      "sha": "8de33430fb35dc0360dacff92c4ee1e4364ad458",
+      "protected": false
+    },
+    {
+      "name": "research/institute-nucleus-2026-10-18",
+      "sha": "e42096ec0186228dd0f748767599e470f2ca2e1d",
+      "protected": false
+    },
+    {
+      "name": "research/intellectual-provenance-steelman-crucible-2026-11-09",
+      "sha": "4826345762cd7ed4ccc46dfdc8a2a7e52a5457f7",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-actio-information-capacity-2026-12-06",
+      "sha": "22eecd1b79272c26d705fbfae5961f65baeec568",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-additive-tacks-2026-12-06",
+      "sha": "fd1a0309173c29bdccf2658e099014c9dea86162",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-anchored-escape-2026-12-06",
+      "sha": "be4e19d042c1b3e4ab671ce55259a499d9626117",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-binary-parameter-rigidity-2026-12-07",
+      "sha": "04911ab7a8b73fa06dac26ecf128141b9b07cfab",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-branch-firewall-2026-12-07",
+      "sha": "77f7f11a5c38d697d1b44409bfb8c81d3dc6d272",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-causal-horizon-lag-2026-12-07",
+      "sha": "e69b8d99ddf4904081341c2993a13238b59f2f3b",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-causal-precision-crt-sieve-2026-12-08",
+      "sha": "d28a00b1a6e4145392daa0303a945c6215d94453",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-causal-prime-reversal-2026-12-06",
+      "sha": "dff9dcbb5665298f145a7f1adb94a418e00e9583",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-complementary-conductor-2026-12-06",
+      "sha": "fb14cbfab8d83c2069d1bf9f1abb9588cf427035",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-decimal-winding-2026-12-06",
+      "sha": "d37a403f8e688403728c4e6f0b1a29b26bf98cc4",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-deep-carrier-convolution-2026-12-06",
+      "sha": "db88eaff02816b8c9b4fe142b1674c4a7d0372c8",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-dilation-atom-resolvent-2026-12-08",
+      "sha": "957a2edd10d1564aaa8ec402e361a5a383130c44",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-evaluation-germ-2026-12-08",
+      "sha": "526481f8aa46a13bb89b4f6f3c9de09849ea6ea0",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-firewall-primitive-resonance-2026-12-07",
+      "sha": "5b94defe64b976ec46d90cabc905388346d5f46c",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-gemini-matched-carrier-2026-12-06",
+      "sha": "e4ab55d5d85accaf35fdb86212c702f4fc7ae9db",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-global-observer-causal-2026-12-07",
+      "sha": "a43bfa0a0cbfa4f59dd09ba7737ace36e800978a",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-global-observer-resonance-2026-12-07",
+      "sha": "98c1b1fca7a2feb0ba2dba4e49330ba8fe9f09df",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-harmonic-dual-seam-2026-12-08",
+      "sha": "b4b60ef7ea8ddbe4159644bcb909517833d387f4",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-harmonica-successor-2026-12-06",
+      "sha": "70fe8ff904d95a7ab2b4fbf7d0986c813450bcac",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-horizon-branch-excess-2026-12-07",
+      "sha": "fbd24ff4b18521be2f2f8c6ec78e021a56909555",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-latent-defect-recovery-2026-12-06",
+      "sha": "5c35462d2e7815661a0e7f6235ce5213dbbbd253",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-mantissa-cocycle-2026-12-06",
+      "sha": "f92f37bbf1623eb07b7a8309e9d749e5bda18809",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-mixed-history-filter-2026-12-07",
+      "sha": "b26a649be9081c8541bcc6ad5847176cb749a3c7",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-moving-path-budget-2026-12-06",
+      "sha": "682bb6e12ed00defcd406c5a1c79736757d9184a",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-nine-clock-reversal-2026-12-06",
+      "sha": "b076665f38d268712e7ab13324f5a0adcbed4f0c",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-normalized-scalar-twin-2026-12-07",
+      "sha": "e41453bfb6e85faf6bd80d9ed80958d9250ee7be",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-normalized-weight-twin-2026-12-07",
+      "sha": "ba54013e28621c8d300361a256d7f9eb04edfa83",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-ordinal-strand-separation-2026-12-06",
+      "sha": "d850fd2c9390750def417bc63650815977fd9b2b",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-path-first-2026-12-06",
+      "sha": "d8b3f9bd036325ec9e2edf96a689ebe3a798ff14",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-reciprocal-descent-2026-12-06",
+      "sha": "0cbef134a9c95332b3a13e8758e935ae1bcd6793",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-reflected-adelic-germ-2026-12-08",
+      "sha": "91e1b3c703deeb0063978cbd335c5774f132c393",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-reflected-half-density-2026-12-06",
+      "sha": "809785dd3c1e233861363f582f05b6529670bf47",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-retained-zero-winding-2026-12-07",
+      "sha": "239d287addf6b63b60ba91e1c8c157ed3982f6c1",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-rotated-observer-escape-2026-12-06",
+      "sha": "ec0e599b0bb05fdee9f80a8e8b230f33b1a1e4b7",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-seed-tape-transducer-2026-12-06",
+      "sha": "1ba2f23dc8e1e98762ced9c3bd5f186fdf18ef11",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-signed-winding-replay-2026-12-07",
+      "sha": "38fb978de39d8108cdc5d1a7e80c6a98cafa7c2d",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-sparse-lane-gamma-2026-12-06",
+      "sha": "0100f326f081a580890dac1f583115f59f086078",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-tack-anchor-log-derivative-2026-12-06",
+      "sha": "6dd1c6b7fe67002daced03063f1a25cfcd29d31a",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-talisman-fresh-rigidity-2026-12-07",
+      "sha": "1541e4b27fdb9e63c2a5cf2679c35dd50a2974ae",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-tape-operator-resonance-2026-12-06",
+      "sha": "cd1467110edf23ca5de1aee1942be90b4888e978",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-ternary-skew-shuffle-2026-12-08",
+      "sha": "dea76c7754b8c3da4869f2fd80805b5ef2457fe0",
+      "protected": false
+    },
+    {
+      "name": "research/interferentia-zeta-successor-resolvent-2026-12-06",
+      "sha": "1c2f630fba15c29615ff87fcf4df537b3dafb025",
+      "protected": false
+    },
+    {
+      "name": "research/iroh-grh-prime-pi-2026-11-23",
+      "sha": "697624c2b9ffa1bae81429d99ba5f1a3d9772630",
+      "protected": false
+    },
+    {
+      "name": "research/j0-observer-disclosure",
+      "sha": "048f076540c5e48f0eb65b7f7dab377b1f9f433d",
+      "protected": false
+    },
+    {
+      "name": "research/jacobian-objective-gluing-2026-11-19",
+      "sha": "5a71c7e33f0445236fd4f69da872ca5c71d1530d",
+      "protected": false
+    },
+    {
+      "name": "research/joint-carry-odd-cofiber-2026-11-03",
+      "sha": "057a68c4b4e01439e76c2050c28309a4858b9dc2",
+      "protected": false
+    },
+    {
+      "name": "research/joint-character-entropy-source-2026-11-06",
+      "sha": "d2960bacf939fbdfa76c81648b031e182e97d1a6",
+      "protected": false
+    },
+    {
+      "name": "research/joint-time-lag-response-2026-11-13",
+      "sha": "7306e766c0bc212af1d93bb349358bebb579ff42",
+      "protected": false
+    },
+    {
+      "name": "research/kepler-ii-orthogonal-entropy-carry-2026-10-29",
+      "sha": "0a1e6ffef8823711104ca8b4d1de5bdbdfa6cd26",
+      "protected": false
+    },
+    {
+      "name": "research/kepler-iii-selected-phase-shrinking-target-2026-10-29",
+      "sha": "857970275ceb957cc52cf98553e1960ad5c988c8",
+      "protected": false
+    },
+    {
+      "name": "research/lambda-inside-out-source-branch-duality-2026-10-26",
+      "sha": "0c306a889f425418c29cbea3193205fb80c0575e",
+      "protected": false
+    },
+    {
+      "name": "research/lambert-w-entropy-amplification-2026-11-08",
+      "sha": "820aae2dc71c54244635d4051a51cb9e638349ec",
+      "protected": false
+    },
+    {
+      "name": "research/laurent-clock-sharpness-all-orders-2026-11-01",
+      "sha": "a5752c3d3403c1b01b0a3b71a3241d77fdc87a59",
+      "protected": false
+    },
+    {
+      "name": "research/leah-gamma-twist-2026-11-12",
+      "sha": "7f11088bf5e3d216ca0f6ae57da1544e17c46d1c",
+      "protected": false
+    },
+    {
+      "name": "research/leah-gamma-twist-2026-11-13",
+      "sha": "00897c94289fc94a491429d4054d548afe20b7c2",
+      "protected": false
+    },
+    {
+      "name": "research/learning-yoneda-source-cancellation-2026-11-07",
+      "sha": "c225c994f93c15779c472fdc60ea5ce18f5f18c6",
+      "protected": false
+    },
+    {
+      "name": "research/line-sheet-gamma-sublog-multiprime-2026-11-02",
+      "sha": "f60ebe5885c1de1f618d52445de77e089e841d3a",
+      "protected": false
+    },
+    {
+      "name": "research/logarithmic-bbp-dirac-oily-gamma-2026-10-27",
+      "sha": "aa270c4ed733e8220d02748c3cf8a83047e8258b",
+      "protected": false
+    },
+    {
+      "name": "research/lonely-runner-referee-cubic-2026-10-28",
+      "sha": "6174ad022a0dead14bc6a0a4d30ec41ac0ed6c99",
+      "protected": false
+    },
+    {
+      "name": "research/lorentz-clock-triangular-tiling-2026-10-30",
+      "sha": "903fdb77ba92f14c620d7c0ab50229a2823b2ac9",
+      "protected": false
+    },
+    {
+      "name": "research/lorentz-gamma-null-continuum-2026-10-30",
+      "sha": "bb9bbe5f6223f804b267d67c9fb9f209c06bb44f",
+      "protected": false
+    },
+    {
+      "name": "research/macrolag-prime-witness-vs-real-shadow-2026-11-02",
+      "sha": "25700292b854f4c3a12b505f321b6c1294c96c7d",
+      "protected": false
+    },
+    {
+      "name": "research/main-xiv-independent-integration-audit-2026-10-28",
+      "sha": "249f5778c2df6a81adbe7576a86d5f0cee28d7c7",
+      "protected": false
+    },
+    {
+      "name": "research/main-xx-carry-transport-forge-2026-11-05",
+      "sha": "8da6eefbb0e23b47dc81809d46ebb30e568fc2ce",
+      "protected": false
+    },
+    {
+      "name": "research/math-memory-farey-gauss-consolidation-2026-10-27",
+      "sha": "5682f63b0c7e5f4d3a6b42fd50a92a9b4bd5c6fd",
+      "protected": false
+    },
+    {
+      "name": "research/max-root-polya-observer-bridge-2026-10-28",
+      "sha": "3a4f7e1307d2de26020a00438a42220a23683e65",
+      "protected": false
+    },
+    {
+      "name": "research/maximal-source-entropy-2026-10-18",
+      "sha": "e1b1676202410dc206791d693749f047a0fefeed",
+      "protected": false
+    },
+    {
+      "name": "research/mesoscopic-spectral-army-2026-11-02",
+      "sha": "20acb35a42b6ae5fb9260c041ed3a1aa47429484",
+      "protected": false
+    },
+    {
+      "name": "research/minimal-pole-fermat-gamma-bridge-2026-10-29",
+      "sha": "5092dc70ecf2ff6b969d63e0a884045b3887d29f",
+      "protected": false
+    },
+    {
+      "name": "research/mobius-index-infinity-2026-10-18",
+      "sha": "a17197697c0ea0259592500b233419fbedf691cf",
+      "protected": false
+    },
+    {
+      "name": "research/mobius-reciprocal-mirror-2026-11-02",
+      "sha": "66d85548755920603911f086c5d26addf91c797c",
+      "protected": false
+    },
+    {
+      "name": "research/moonshot-phase-echo-triangulation-2026-11-01",
+      "sha": "8ffb247eb008eb1f2eeee3d1d06687e1c857366e",
+      "protected": false
+    },
+    {
+      "name": "research/multiplace-bbp-difference-resolvent-2026-10-31",
+      "sha": "ba8bc0d3636af19c93f5983094456e44ecac457c",
+      "protected": false
+    },
+    {
+      "name": "research/noether-radix-ward-2026-10-30",
+      "sha": "419cf7c280e7be11542ecbd6edef6c70fa7050e5",
+      "protected": false
+    },
+    {
+      "name": "research/nonpisot-pisot-ramification-2026-10-30",
+      "sha": "7f47df4cba808c4c6fa63b90a47c1f9555105c64",
+      "protected": false
+    },
+    {
+      "name": "research/normal-digit-frame-reset-stoneham-choice-2026-10-30",
+      "sha": "2d4fcc6db5657a2559b0e28ca8c8e1413b6c4548",
+      "protected": false
+    },
+    {
+      "name": "research/null-fiber-observer-boundary-2026-12-03",
+      "sha": "1a34fa6df326a024012d868552ea4cf806ba1a04",
+      "protected": false
+    },
+    {
+      "name": "research/null-jet-seed-virtual-tower-2026-11-23",
+      "sha": "d6fde02a8d810d361b8f7b97fbf3eb029ec6a7d3",
+      "protected": false
+    },
+    {
+      "name": "research/null-operation-memory-neutrality-2026-11-18",
+      "sha": "4e6e38d1578cc7a1425728964b6911c17e7ba17d",
+      "protected": false
+    },
+    {
+      "name": "research/observer-bridge-busy-beaver-coherence-2026-11-04",
+      "sha": "de5e7cef12453e7efa8f41488d09d2e8ace64235",
+      "protected": false
+    },
+    {
+      "name": "research/observer-carrier-model-adequacy-2026-10-30",
+      "sha": "e4773979802cf0ef3a8d46444acb6bc5966788a9",
+      "protected": false
+    },
+    {
+      "name": "research/observer-haar-causal-volume-2026-11-15",
+      "sha": "85a14bb68aeae31d3a2796350529fda9a5c39072",
+      "protected": false
+    },
+    {
+      "name": "research/observer-headed-yoneda-gps-2026-11-20",
+      "sha": "c910be34f935be7b3c1c4c6344648a5b5ca9d34a",
+      "protected": false
+    },
+    {
+      "name": "research/observer-lag-return-boundary-2026-11-04",
+      "sha": "bc2d7b01b6b0a37cb79994e180758e98681aa68e",
+      "protected": false
+    },
+    {
+      "name": "research/observer-n-source-selection-2026-10-28",
+      "sha": "b89fac9aff8bc0ef20dc0f1beda0020d0141701f",
+      "protected": false
+    },
+    {
+      "name": "research/observer-relative-bbp-rivals",
+      "sha": "07c88a93412a9f8add530b70d86a010d0db69e8f",
+      "protected": false
+    },
+    {
+      "name": "research/observer-tate-bijective-descent-2026-10-15",
+      "sha": "8ce326b28ed0b4a86d4f51c9a6923c507c06a947",
+      "protected": false
+    },
+    {
+      "name": "research/observers-schur-complement-2026-10-16",
+      "sha": "24d0f18a103fb2add32ee817fdfefb4ff401ed27",
+      "protected": false
+    },
+    {
+      "name": "research/odd-place-adelic-triangle-2026-11-06",
+      "sha": "2016e3bd96b3aefc3902380bce8e0ca0bac9d547",
+      "protected": false
+    },
+    {
+      "name": "research/oily-carry-resonance-2026-10-26",
+      "sha": "a34c4484059e667202b97d5ab4102560987b1406",
+      "protected": false
+    },
+    {
+      "name": "research/oily-hbar-moving-alias-vs-weyl-2026-11-02",
+      "sha": "85189e389ca1568636a7fedb7b2d6268b8eae447",
+      "protected": false
+    },
+    {
+      "name": "research/oily-logarithm-levy-carry-2026-10-29",
+      "sha": "e02933591e7b7486376acb9847e00fd01d9ae498",
+      "protected": false
+    },
+    {
+      "name": "research/oily-macaroni-collatz-moonshot-2026-12-11",
+      "sha": "fb75242d61acc23b854f8d8608e26af7c50325af",
+      "protected": false
+    },
+    {
+      "name": "research/oily-macaroni-collatz-selected",
+      "sha": "1f6c9f327553d59579becea9829306b622662e0a",
+      "protected": false
+    },
+    {
+      "name": "research/oily-macaroni-laplace-mellin-2026-10-26",
+      "sha": "8e9d8a4d7d42bb0931f899ac221f27fccf090b36",
+      "protected": false
+    },
+    {
+      "name": "research/oily-macaroni-naming-provenance-2026-10-29",
+      "sha": "f515096f499e11ee59fad5ea7c6b011ba4012bb2",
+      "protected": false
+    },
+    {
+      "name": "research/oily-macaroni-source-mellin-hilbert-2026-10-26",
+      "sha": "c41af6b0a1e96a7758cbf891cd56014be743beb0",
+      "protected": false
+    },
+    {
+      "name": "research/oily-macaroni-totient-third-shadow-2026-10-26",
+      "sha": "a8c7c85b7a1900d422090f1757c174e7aac69f44",
+      "protected": false
+    },
+    {
+      "name": "research/oily-one-boundary-log-characters-2026-10-27",
+      "sha": "7d45145c3982bd8fc279a5e85e9c46e927f58050",
+      "protected": false
+    },
+    {
+      "name": "research/oily-order-statistic-golden-sheet-2026-10-29",
+      "sha": "ee2ccc87c39ff36c020fb8a02170c12e6c85c0a5",
+      "protected": false
+    },
+    {
+      "name": "research/oily-polya-carry-source-forge-2026-10-28",
+      "sha": "fec9b7a72dd6b8c7550d7915070ee8094f2b94a2",
+      "protected": false
+    },
+    {
+      "name": "research/oily-stoneham-pathsheet-2026-10-29",
+      "sha": "b51e6a895afc521f7cf16271615234b8979f9467",
+      "protected": false
+    },
+    {
+      "name": "research/omega-haar-dagger-quantum-bridge-2026-11-10",
+      "sha": "762c99952fc28c46754cb2d30a3adf0a52816721",
+      "protected": false
+    },
+    {
+      "name": "research/omega-haar-intrinsic-carrier-mellin-2026-11-10",
+      "sha": "62c71759ba2271c2d7243326718d882e2c9c1b1c",
+      "protected": false
+    },
+    {
+      "name": "research/one-object-residual-schur-2026-10-15",
+      "sha": "c6e1df0c52ff11024e5efa9f68633e8fbc7fde7c",
+      "protected": false
+    },
+    {
+      "name": "research/one-object-signed-cancellation-shorting-2026-10-15",
+      "sha": "6748cb8dd9d0eb186be18a75ed9ae1d94e9e898b",
+      "protected": false
+    },
+    {
+      "name": "research/one-object-tate-weil-suzuki-connes-2026-10-15",
+      "sha": "04b6d8ede12c58afe4a244b11297663c33260de1",
+      "protected": false
+    },
+    {
+      "name": "research/operation-causal-vacuum-2026-12-09",
+      "sha": "29c33f827ea1e55e317fbe0d140498b3438e9c8b",
+      "protected": false
+    },
+    {
+      "name": "research/operation-kepler-gamma-tiling-2026-10-29",
+      "sha": "171c445e6dd8aa32a60d653263924b9f3b0e800e",
+      "protected": false
+    },
+    {
+      "name": "research/operational-axioms-observer-source-2026-11-04",
+      "sha": "d5b2fbbd25e1d4ef3246ab21b79046169943a56d",
+      "protected": false
+    },
+    {
+      "name": "research/operational-triangle-kernel-tomography-2026-10-29",
+      "sha": "9c245420ea7cb3fe66bb6bdedfbbf4767744e313",
+      "protected": false
+    },
+    {
+      "name": "research/operatoris-critical-scale-delay-sieve-2026-12-08",
+      "sha": "d81483982ba6a3b3d4d76449d7c84de51dff2694",
+      "protected": false
+    },
+    {
+      "name": "research/opposed-green-reflection",
+      "sha": "54341a59a9de6c85453c936c9d4425e6b32cd351",
+      "protected": false
+    },
+    {
+      "name": "research/opposing-bbp-observers-oily-disagreement-2026-10-29",
+      "sha": "3d7f8d1a2dd4d3145c899daddd15377c4b0b632e",
+      "protected": false
+    },
+    {
+      "name": "research/orbit-clock-genesis-lcm-mobius-2026-10-17",
+      "sha": "dea8b7f982fd3eb2361ccd5a12d360bcadfa3689",
+      "protected": false
+    },
+    {
+      "name": "research/ordinal-authentic-suzuki-margin-2026-10-15",
+      "sha": "2ace9051858050b5252f8da7ad444159c726359d",
+      "protected": false
+    },
+    {
+      "name": "research/ordinal-carrier-information",
+      "sha": "db79c6b9bc9a53c6f160a3e3e54d79c3fff688fe",
+      "protected": false
+    },
+    {
+      "name": "research/ordinal-disclosure-bbp",
+      "sha": "3ac3b8274f54c73468743a5c40fd5f4e60eb6fec",
+      "protected": false
+    },
+    {
+      "name": "research/ordinal-ranked-succ-goodstein-2026-10-15",
+      "sha": "0ad337829a97f213f7f7a91542f86b4ea2f73573",
+      "protected": false
+    },
+    {
+      "name": "research/oriented-mobius-adelic-descent-2026-10-18",
+      "sha": "793f559ecf4fee9c9b03b98020bb20e3d7e36f3e",
+      "protected": false
+    },
+    {
+      "name": "research/origin-locked-oily-prime-frames-2026-10-28",
+      "sha": "8345ce2854663b1c40924db5d4efe020bcad521c",
+      "protected": false
+    },
+    {
+      "name": "research/origin-locked-spectral-fingerprint-2026-11-08",
+      "sha": "2455ecf9db52b42397c9fd842954898ec3c1cc0c",
+      "protected": false
+    },
+    {
+      "name": "research/original-continuum-residual-schur-2026-10-18",
+      "sha": "f309d9104ba480c1999c962af1df7c50f19e1bfe",
+      "protected": false
+    },
+    {
+      "name": "research/original-four-schur-certified-trial-2026-10-16",
+      "sha": "8a65f0bb5babb6be625059b81d63824c4526234b",
+      "protected": false
+    },
+    {
+      "name": "research/paired-unit-zero-bell-coupling-2026-11-05",
+      "sha": "378a77eefa084225f30a209c27a2b4bc54897e72",
+      "protected": false
+    },
+    {
+      "name": "research/pascal-2-3-conjugacy-pisot-probe-2026-10-31",
+      "sha": "91e06fd21b2e301d5d73df4415d6cf60ec9d79cd",
+      "protected": false
+    },
+    {
+      "name": "research/pascal-oily-source-phase-moonshot-2026-10-29",
+      "sha": "4d4d49b575b476cc33f762d2b6a7fd6d1b924655",
+      "protected": false
+    },
+    {
+      "name": "research/pauli-fekete-bbp-orbit-exclusion-2026-11-05",
+      "sha": "727a97a006e929243e0fee1ab44cf52dc68e2c8f",
+      "protected": false
+    },
+    {
+      "name": "research/periodic-mixed-lag-source-2026-10-27",
+      "sha": "6a187a61b19e389ed61e336a5d1c208bd21d773a",
+      "protected": false
+    },
+    {
+      "name": "research/pi-16x16-gamma-spectral-holdout-2026-11-09",
+      "sha": "40f2fca0d6101c3391fea9174399b0bf63c55e72",
+      "protected": false
+    },
+    {
+      "name": "research/pi-adelic-additive-character-holonomy-2026-11-08",
+      "sha": "46b96e61ea8a309546b399da328c9bfcc077ada2",
+      "protected": false
+    },
+    {
+      "name": "research/pi-adelic-all-rank-transport-2026-10-27",
+      "sha": "73181be7892c04e5d04b18104889567449fa85be",
+      "protected": false
+    },
+    {
+      "name": "research/pi-alias-valve-oriented-lag-2026-11-04",
+      "sha": "a61a3968239ee40448fd3ed2eae0b5652c92b5d3",
+      "protected": false
+    },
+    {
+      "name": "research/pi-all-prime-carry-boundary-crt-2026-11-08",
+      "sha": "ff52b3d8cfe4a94c30716596bda4ce960d054f73",
+      "protected": false
+    },
+    {
+      "name": "research/pi-carrier-collision-2026-11-15",
+      "sha": "8097d9e802da1d83a615d8812e74279820f5ae7e",
+      "protected": false
+    },
+    {
+      "name": "research/pi-gamma-prime-carry-2026-10-21",
+      "sha": "b8588ca4351224597a7f47bfc604f188cb74dbf8",
+      "protected": false
+    },
+    {
+      "name": "research/pi-gaussian-ramification-prime7-mirror-2026-10-27",
+      "sha": "95ee2f1fab851afe1517d8ec5a0589885842426f",
+      "protected": false
+    },
+    {
+      "name": "research/pi-interference-atlas-2026-11-15",
+      "sha": "895c0ae63af7b09548c608a1b0b6f298cea0e6d1",
+      "protected": false
+    },
+    {
+      "name": "research/pi-inverse-charge-laplace-hadamard-overlap-2026-11-08",
+      "sha": "fd5ef563148cf805da112c8b05aeabcb62f578b9",
+      "protected": false
+    },
+    {
+      "name": "research/pi-laplace-critical-adic-scattering-2026-11-08",
+      "sha": "f33705847afa9a4ff4fe6fdeb30f24754494345c",
+      "protected": false
+    },
+    {
+      "name": "research/pi-normality-crucible-frontier-2026-11-17",
+      "sha": "9ff8544c799b5e4c8eb1db33127438bc3f221045",
+      "protected": false
+    },
+    {
+      "name": "research/pi-normality-framework-spine-2026-11-02",
+      "sha": "043937ea0fd20315e6f8867e37a040fd50e478d9",
+      "protected": false
+    },
+    {
+      "name": "research/pi-parity-oddcrt-winding-pressure-2026-11-09",
+      "sha": "259238b7d71277605b26ab0a391334b5891b0e3c",
+      "protected": false
+    },
+    {
+      "name": "research/pi-polygon-normality-path-defect-2026-10-20",
+      "sha": "8f9444c3984e4b981422d400c4c3ebde7a0a6715",
+      "protected": false
+    },
+    {
+      "name": "research/pi-prime7-mirror-source-descent-2026-10-27",
+      "sha": "68c00f5eee86c215dd09271b35b0647a5b56f16e",
+      "protected": false
+    },
+    {
+      "name": "research/pi-proof-forge-integration-audit-2026-10-27",
+      "sha": "2f08faa337b44f1ef197bd7100b6b98aa153d23d",
+      "protected": false
+    },
+    {
+      "name": "research/pi-renorm-transport-barrier-2026-11-03",
+      "sha": "e21ff757dd55caccf6ecd51a51eba654d81f8d06",
+      "protected": false
+    },
+    {
+      "name": "research/pi-seed-source-admissibility-rank-2026-11-14",
+      "sha": "f5d9a7d7d1c0d2cec48898d930a8905cd31ba5cc",
+      "protected": false
+    },
+    {
+      "name": "research/pi-selected-boundary-crt-finite-spectral-2026-10-27",
+      "sha": "fca58d3e0289e57596dd8ca74bace325a450df31",
+      "protected": false
+    },
+    {
+      "name": "research/pi-selected-current-shift-coupling-2026-11-03",
+      "sha": "c0f9c3bb89c8cb473aa2c7edbd24b5ed20acf71d",
+      "protected": false
+    },
+    {
+      "name": "research/pi-signed-cancellation-obstruction-2026-10-27",
+      "sha": "76f3799658fde8a2eff649b0bd4926a2173918d0",
+      "protected": false
+    },
+    {
+      "name": "research/pi-signed-pushforward-obstruction-2026-10-26",
+      "sha": "7989be5753341c5e74d570e8fea51e00129d2d0a",
+      "protected": false
+    },
+    {
+      "name": "research/pi-solenoid-digit-natural-extension-2026-10-27",
+      "sha": "b93a787a31957eae74d2748f87f1c0db3dda9fee",
+      "protected": false
+    },
+    {
+      "name": "research/pi-ternary-bbp-certified-digit-handle-2026-10-27",
+      "sha": "d47ff32e47104cca73264d99c9ec1088f20e7c1f",
+      "protected": false
+    },
+    {
+      "name": "research/pi-two-bit-sheet-value-machine-2026-10-27",
+      "sha": "91d908b775241df6a7f91e9de843c88e6774e0c9",
+      "protected": false
+    },
+    {
+      "name": "research/pi-two-three-adic-joint-clock-rigidity-2026-10-31",
+      "sha": "8558a95b2a28a20c63e5df7f2995755e84c4e642",
+      "protected": false
+    },
+    {
+      "name": "research/pi-variable-length-source-memory-2026-10-27",
+      "sha": "00f43cb871a71526bf520f646f594bcece5dbced",
+      "protected": false
+    },
+    {
+      "name": "research/piecewise-suzuki-certified-resolvent-2026-10-17",
+      "sha": "1a84799575ca38a33ed552cf94a0850b5632525e",
+      "protected": false
+    },
+    {
+      "name": "research/pinbed-yoneda-fourier-relative-truth-2026-11-07",
+      "sha": "a8f592b8106226fb065f0101358c01f7cc04d5e1",
+      "protected": false
+    },
+    {
+      "name": "research/pisot-gamma-conjugate-seam-2026-11-02",
+      "sha": "b682b1f8ea21a1ae1efd529b6011e87453a7e0b6",
+      "protected": false
+    },
+    {
+      "name": "research/pisot-hopf-arithmetic-relativity-2026-10-28",
+      "sha": "f10632ee4c922c95256f80245284c752162dbe2d",
+      "protected": false
+    },
+    {
+      "name": "research/pisot-lagrangian-arithmetic-curvature-2026-10-30",
+      "sha": "5a4acddf08cc7296ddcc64af872495c5b35f4f8f",
+      "protected": false
+    },
+    {
+      "name": "research/pointed-circle-solenoid-two-adic-clock-2026-10-27",
+      "sha": "5ea12570aec86c3a8b555e927c10337804568a62",
+      "protected": false
+    },
+    {
+      "name": "research/pointed-cocategory-bbp-haar-2026-11-05",
+      "sha": "f7060c813a3d1642d60a6b9a58ec39bf4f900449",
+      "protected": false
+    },
+    {
+      "name": "research/polya-demon-source-relative-budget-2026-10-28",
+      "sha": "6770de1d20400115031354ef1a797f3328ff892e",
+      "protected": false
+    },
+    {
+      "name": "research/pontryagin-finite-adelic-duality-2026-10-15",
+      "sha": "d239c27d3759de71de316180f48dfc097be6aff5",
+      "protected": false
+    },
+    {
+      "name": "research/portable-prime-sundial-rational-succ-2026-10-19",
+      "sha": "10cac57069060efea94ac5a34f400acddcf2d318",
+      "protected": false
+    },
+    {
+      "name": "research/prime-active-source-weil-spline-schur-2026-10-16",
+      "sha": "8bfc4a7c34645614221eeebe06540a375fdab958",
+      "protected": false
+    },
+    {
+      "name": "research/prime-archimedean-weil-bbp-2026-11-10",
+      "sha": "75dc9f9a230c5c71b3f580c5ac2f17780ba1d560",
+      "protected": false
+    },
+    {
+      "name": "research/prime-birth-carry-junction-2026-11-08",
+      "sha": "49eb8b857509826d528ce14a8ec98f3ab794e751",
+      "protected": false
+    },
+    {
+      "name": "research/prime-cofactor-gamma-golden-defect-2026-11-02",
+      "sha": "80dc4d8b54574e03843f198ff833e2add469422a",
+      "protected": false
+    },
+    {
+      "name": "research/prime-cofactor-nonconspiracy-2026-11-02",
+      "sha": "9af143a3e7e55965fe03352fcba86a685b4b2673",
+      "protected": false
+    },
+    {
+      "name": "research/prime-compensation-fictitious-force-2026-11-16",
+      "sha": "ea7eecd38e83b2b60887cfacd5ce2a8cf854f7ea",
+      "protected": false
+    },
+    {
+      "name": "research/prime-fixed-point-observer-2026-11-12",
+      "sha": "774191e7679cd63c56bdb105541ce21c8ee27448",
+      "protected": false
+    },
+    {
+      "name": "research/prime-fixedpoint-cylindrical-interferometer-2026-11-12",
+      "sha": "dbc7fed19189016f6ab27550f3e84940b632b09b",
+      "protected": false
+    },
+    {
+      "name": "research/prime-frobenius-denominator-and-spectral-gap-2026-11-06",
+      "sha": "f6560d9378b76ec4bca2e8b2bfbef591e0020fa3",
+      "protected": false
+    },
+    {
+      "name": "research/prime-hinge-chiral-edge-relative-jump-2026-10-17",
+      "sha": "e9e09201b4414ed6e5e98183bde1b150ef74fdb2",
+      "protected": false
+    },
+    {
+      "name": "research/prime-jet-genesis-affine-rigidity-2026-10-17",
+      "sha": "1bcebd265ee78ae6faef5995467df6c1d85b42cf",
+      "protected": false
+    },
+    {
+      "name": "research/prime-jet-signed-reservoir-archimedean-gauge-2026-11-05",
+      "sha": "a2905c9e1770fea519193839433bdca4bd29336f",
+      "protected": false
+    },
+    {
+      "name": "research/prime-jet-volterra-boundary-2026-11-05",
+      "sha": "cac249276f2354bed4f1218663b258770056cedd",
+      "protected": false
+    },
+    {
+      "name": "research/prime-ladder-ravel-audit-2026-10-27",
+      "sha": "809504e11cebe043383b8a0a0eaf3b080b085300",
+      "protected": false
+    },
+    {
+      "name": "research/prime-path-nerve-reflection-2026-11-16",
+      "sha": "6ece172c5f7faa22955129374cb93db005316c94",
+      "protected": false
+    },
+    {
+      "name": "research/prime-pisot-field-zero-transport-2026-10-28",
+      "sha": "f7baa52f0052a29687cf729d1cbe9e1bcc828dc6",
+      "protected": false
+    },
+    {
+      "name": "research/prime-square-wavefront-2026-11-20",
+      "sha": "ec4f99bbd9ec34461ba7393c15833b966284cc05",
+      "protected": false
+    },
+    {
+      "name": "research/prime-three-channel-phase-tomography-2026-11-08",
+      "sha": "34403d5c5d0ae9f37cb78e3c9d68c1e55c11a627",
+      "protected": false
+    },
+    {
+      "name": "research/prime-two-surplus-dual-resolvent-2026-10-17",
+      "sha": "eb62620300add80f8b38ebf0f7cd54c2a3c5ae36",
+      "protected": false
+    },
+    {
+      "name": "research/primorial-factorial-phase-clocks-2026-10-19",
+      "sha": "74436bcfb346781eba5796c52baea59accb6734e",
+      "protected": false
+    },
+    {
+      "name": "research/principia-activationis-coupled-wavefront-2026-12-09",
+      "sha": "ed3d41f9ce0f66088e04f690428872d44a1ab0ae",
+      "protected": false
+    },
+    {
+      "name": "research/principia-activationis-foliorum-2026-12-12",
+      "sha": "9fa969be2145c3eb1f7350403654d9f68ca9686e",
+      "protected": false
+    },
+    {
+      "name": "research/principia-angusti-rail-2026-12-11",
+      "sha": "8e1ca57e439e364bb8ead56323f430699832367a",
+      "protected": false
+    },
+    {
+      "name": "research/principia-anuli-2026-12-11",
+      "sha": "6f23b7a849c7c05c8167bed4018bc7b25865b7d7",
+      "protected": false
+    },
+    {
+      "name": "research/principia-aperturae-old-charge-block-capacity-2026-12-09",
+      "sha": "9e8c3d0567a378160b764d3e802c0a0b5b989860",
+      "protected": false
+    },
+    {
+      "name": "research/principia-aperturae-spectralis-grh-orientation-2026-12-09",
+      "sha": "a814f3d68566bff75ce7941aa94508acb34d5384",
+      "protected": false
+    },
+    {
+      "name": "research/principia-atlantis-2026-12-11",
+      "sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "protected": false
+    },
+    {
+      "name": "research/principia-baker-weyl-native-births-2026-12-09",
+      "sha": "8e85d861cc9d8d93af85b1836a6676b263bf3e7a",
+      "protected": false
+    },
+    {
+      "name": "research/principia-bbp-causal-volume-rewrite-2026-11-14",
+      "sha": "397eec34c3637c876ab4e4f71f7c9a5359f75535",
+      "protected": false
+    },
+    {
+      "name": "research/principia-bifurcationis-fucc-complexity-2026-12-09",
+      "sha": "07993d014b74e5fc52200dc2ec5ae51c0f5b47c0",
+      "protected": false
+    },
+    {
+      "name": "research/principia-caloris-quantum-stress-2026-12-11",
+      "sha": "361c76b0f8e3e0180b58d201dcc2aba645924403",
+      "protected": false
+    },
+    {
+      "name": "research/principia-causalis-adelic-paths-2026-12-09",
+      "sha": "fdc7f652c4d60dbba12591d37e44595e3620fa6d",
+      "protected": false
+    },
+    {
+      "name": "research/principia-cavitatis-causal-casimir-2026-12-09",
+      "sha": "243b3cd0d3962b53e5e7805d19117f5b3be9d610",
+      "protected": false
+    },
+    {
+      "name": "research/principia-circuitus-spectral-return-2026-12-09",
+      "sha": "aa23cad52bf923a74273b9ca545edcf5f80f1d33",
+      "protected": false
+    },
+    {
+      "name": "research/principia-circuitus-vacui-2026-12-10",
+      "sha": "093f4c8a07ccb5b333a69dde90d3a4c2e75b40dc",
+      "protected": false
+    },
+    {
+      "name": "research/principia-codicis-2026-12-10",
+      "sha": "da2b8beef6066b626f6013f3a9e3b7d6431ceb69",
+      "protected": false
+    },
+    {
+      "name": "research/principia-cogitationis-gedanken-2026-12-10",
+      "sha": "0f0edcab63a5ae2124fba38ed313525efa28be96",
+      "protected": false
+    },
+    {
+      "name": "research/principia-cohaerentiae-2026-12-10",
+      "sha": "30955139734fa5dacb2414a5b06828235e9f790d",
+      "protected": false
+    },
+    {
+      "name": "research/principia-comitum-lagged-observer-relay-2026-12-09",
+      "sha": "49681cc6c2e25073983b817ad0f806c074809394",
+      "protected": false
+    },
+    {
+      "name": "research/principia-communionis-origin-band-2026-12-09",
+      "sha": "8ff7af641e65c45b4503fa99e7cefb8444503dc2",
+      "protected": false
+    },
+    {
+      "name": "research/principia-complete-interferometer-atlas-2026-11-15",
+      "sha": "bbe8b815754edf08c69e613d40ef8062f0edfa91",
+      "protected": false
+    },
+    {
+      "name": "research/principia-completionis-cucc-2026-12-12",
+      "sha": "2f1a68f3fcc6339ccbb48af4aaaab73b9cdfbb4f",
+      "protected": false
+    },
+    {
+      "name": "research/principia-compressionis-2026-12-10",
+      "sha": "ef541fee53af74dcc36061edb1fc7104e0b58415",
+      "protected": false
+    },
+    {
+      "name": "research/principia-coni-minkowski-zeta-screen-2026-12-09",
+      "sha": "24ca0c4309bcf2e735b70e752353c7aa0e832ea5",
+      "protected": false
+    },
+    {
+      "name": "research/principia-coniunctionis-cucc-2026-12-11",
+      "sha": "80c48200e527b3712a2237423114d060bee626a1",
+      "protected": false
+    },
+    {
+      "name": "research/principia-coniunctionis-triangle-hamiltonian-2026-12-09",
+      "sha": "e099de82177097dc25d0d3f390ffc5519b148909",
+      "protected": false
+    },
+    {
+      "name": "research/principia-connectivitatis-local-weyl-2026-12-11",
+      "sha": "e7ad3c343663f4cfc2f9a7dbd9bf0dfb698b430d",
+      "protected": false
+    },
+    {
+      "name": "research/principia-connexus-signed-arithmetic-bridges-2026-12-09",
+      "sha": "545affce47ef5d31b882a3ae9de49c339d415d20",
+      "protected": false
+    },
+    {
+      "name": "research/principia-consociationis-forward-rails-2026-12-09",
+      "sha": "f9a09eee9180aecaafadc45c24e2098cbeb6d564",
+      "protected": false
+    },
+    {
+      "name": "research/principia-consortii-origin-steady-band-2026-12-09",
+      "sha": "0f72b2f411de6029d15e2f87841e9c4874e915d2",
+      "protected": false
+    },
+    {
+      "name": "research/principia-conversionis-gamma-fucc-continuum-2026-12-09",
+      "sha": "e759e088cbe93cb76e1b00180753bb8b364540bf",
+      "protected": false
+    },
+    {
+      "name": "research/principia-convolutionis-2026-12-11",
+      "sha": "c4c3efe097f2517ab7e2dd1dd51975fd1c7eedfe",
+      "protected": false
+    },
+    {
+      "name": "research/principia-curvarum-2026-12-11",
+      "sha": "91b4253ac8354fe1fde6961aabb2cc59c22fbd94",
+      "protected": false
+    },
+    {
+      "name": "research/principia-curvatura-recursive-synthesis-2026-12-02",
+      "sha": "290e9141bf5e7c7bbfecf756a18d7053ccde4834",
+      "protected": false
+    },
+    {
+      "name": "research/principia-curvaturae-2026-12-11",
+      "sha": "ece554edb9102be76a539e2c1cdfd44ca6de1734",
+      "protected": false
+    },
+    {
+      "name": "research/principia-debiti-collatz-2026-12-12",
+      "sha": "9466d1aa70f846a7516a40ed924a78825615f122",
+      "protected": false
+    },
+    {
+      "name": "research/principia-decoherentiae-hidden-rail-escape-2026-12-09",
+      "sha": "c5a03c0c7e9b4814c79524848b3f9c022adf950f",
+      "protected": false
+    },
+    {
+      "name": "research/principia-demonis-epistemic-loop-2026-12-10",
+      "sha": "de473294581745f31646e45e6569cdcc7ac37e17",
+      "protected": false
+    },
+    {
+      "name": "research/principia-diagonalis-cucc-2026-12-12",
+      "sha": "82a3ee421975e8f6a4d303a9b445c48ac2db834d",
+      "protected": false
+    },
+    {
+      "name": "research/principia-diagrammatica-2026-12-10",
+      "sha": "597866901505d203d1b017b3a232c55279559b03",
+      "protected": false
+    },
+    {
+      "name": "research/principia-differentialis-virtual-observer-2026-12-09",
+      "sha": "f9186beae1a9ab541a063fb98408092ea29610df",
+      "protected": false
+    },
+    {
+      "name": "research/principia-diffusionis-fucc-horizon-2026-12-11",
+      "sha": "7d4d9e4143469e3ef26cefecb8fe4c312ba0f4da",
+      "protected": false
+    },
+    {
+      "name": "research/principia-dilatationis-causal-echo-2026-12-09",
+      "sha": "502bd8fa07775d39b57660e64287acf8c4d6b32b",
+      "protected": false
+    },
+    {
+      "name": "research/principia-directionis-winding-innovation-2026-12-09",
+      "sha": "151a499ccd120b9e4d5f391b82aa055cd92f7c93",
+      "protected": false
+    },
+    {
+      "name": "research/principia-disclosure-target-relative-echo-knowledge-2026-12-09",
+      "sha": "7d4ba7c7328ba3f10abc4724ba2ce55d3f8f0d89",
+      "protected": false
+    },
+    {
+      "name": "research/principia-disintegrationis-causal-rails-2026-12-09",
+      "sha": "c53f403c8743b8b7271c04a54a43226409409a04",
+      "protected": false
+    },
+    {
+      "name": "research/principia-duorum-bernoulli-clock-aperture-2026-12-09",
+      "sha": "b6227d682bdbd454057a9c9c057495c6aa151228",
+      "protected": false
+    },
+    {
+      "name": "research/principia-duplicis-prime-deficit-thermal-2026-12-09",
+      "sha": "c87be16487539ec1a396dc278aea8c9fe493a738",
+      "protected": false
+    },
+    {
+      "name": "research/principia-dyadis-2026-12-11",
+      "sha": "354b464a8d806a4deac9db1a2574949e96b0d2a3",
+      "protected": false
+    },
+    {
+      "name": "research/principia-embedding-three-sectors-2026-12-09",
+      "sha": "35256dda697d99207bd45a22e1b4ec1116b368a1",
+      "protected": false
+    },
+    {
+      "name": "research/principia-expansionis-observational-gr-2026-12-10",
+      "sha": "5c7f62c99d2c1034536855900080fd30f892c4c9",
+      "protected": false
+    },
+    {
+      "name": "research/principia-explicationis-knowledge-unwrapping-2026-12-09",
+      "sha": "6299ef67209dd4a2c284a67d37a5e69c8edfc67c",
+      "protected": false
+    },
+    {
+      "name": "research/principia-explicationis-negative-rail-2026-12-09",
+      "sha": "7ebb7ac7a0b47f37f2bbaa432937c81a09108a4c",
+      "protected": false
+    },
+    {
+      "name": "research/principia-extrusionis-native-curvature-holonomy-2026-12-09",
+      "sha": "f007b8ef67b5088decd32c7872850cf1664a81cb",
+      "protected": false
+    },
+    {
+      "name": "research/principia-extrusionis-triangle-einstein-hilbert-2026-12-09",
+      "sha": "003f389870eb606c5c99d8d2fd41063d40c6d54f",
+      "protected": false
+    },
+    {
+      "name": "research/principia-fidelitatis-cucc-2026-12-11",
+      "sha": "83b0656bae5f7a9359c884f1961b6e3fc34cbd5d",
+      "protected": false
+    },
+    {
+      "name": "research/principia-focalia-sparse-bands-2026-12-11",
+      "sha": "14ea34868bc3c0a769d05af8f453e7bc4776c7bc",
+      "protected": false
+    },
+    {
+      "name": "research/principia-foliorum-cucc-2026-12-12",
+      "sha": "333559e827626c8d87b9fb0702b656fd4b4658d6",
+      "protected": false
+    },
+    {
+      "name": "research/principia-formarum-2026-12-11",
+      "sha": "d7eafcce062ec101db53b441f6da2317df2fe720",
+      "protected": false
+    },
+    {
+      "name": "research/principia-forward-suspension-gamma-zeta-2026-11-14",
+      "sha": "582e6bea90268b58262ac0f32e6ab23bfaae1951",
+      "protected": false
+    },
+    {
+      "name": "research/principia-fulminis-2026-12-11",
+      "sha": "6c458c5d436d23f8e8d791c9792625cdf0e05cf1",
+      "protected": false
+    },
+    {
+      "name": "research/principia-gamma-genesis-mellin-wavefront-2026-11-14",
+      "sha": "8b1673036fa624c3b2e9e43d67bddcbae7f44b86",
+      "protected": false
+    },
+    {
+      "name": "research/principia-gauge-anchored-source-2026-11-14",
+      "sha": "4f4b171b05d27e9da59a23593819e46b14b8e2d1",
+      "protected": false
+    },
+    {
+      "name": "research/principia-gauge-frontier-rh-barely-2026-11-14",
+      "sha": "f5d9a7d7d1c0d2cec48898d930a8905cd31ba5cc",
+      "protected": false
+    },
+    {
+      "name": "research/principia-gaussianae-bbp-2026-12-11",
+      "sha": "a4c6472e76a592efad09f0d653f26944f34291b7",
+      "protected": false
+    },
+    {
+      "name": "research/principia-geminorum-2026-12-11",
+      "sha": "1609ae455baeb9e15fccdf4cd2310c3ba5b98ed7",
+      "protected": false
+    },
+    {
+      "name": "research/principia-gyroscopii-relational-charge-2026-12-09",
+      "sha": "6a08e05910d9badf365d4196c0e2b8e580347166",
+      "protected": false
+    },
+    {
+      "name": "research/principia-holographiae-embedded-observer-2026-12-09",
+      "sha": "734fc24fc381b6e001849a1c66b7f5dbc97e9f6b",
+      "protected": false
+    },
+    {
+      "name": "research/principia-horizontis-curved-causal-coupling-2026-12-09",
+      "sha": "cb46296c49670990eadbfa1249b7b3167e8915b8",
+      "protected": false
+    },
+    {
+      "name": "research/principia-impulsus-vacui-2026-12-11",
+      "sha": "dd56262346d875c7d8fe264d1d08c8163d6d3085",
+      "protected": false
+    },
+    {
+      "name": "research/principia-incarnationis-native-gravity-2026-12-09",
+      "sha": "78ecc3d640dbd43f3296f6087ff6446d83f098cb",
+      "protected": false
+    },
+    {
+      "name": "research/principia-incertitudinis-2026-12-11",
+      "sha": "717610682d2aab1f63a4b139eddc6d8ef7b02186",
+      "protected": false
+    },
+    {
+      "name": "research/principia-influence-current-2026-12-09",
+      "sha": "9e61c4f724dad640d4f0995f168385ee68168d43",
+      "protected": false
+    },
+    {
+      "name": "research/principia-instructionis-cucc-2026-12-11",
+      "sha": "3df283b2d9ef12e1faed5d2c1b5c9eaf664c00a6",
+      "protected": false
+    },
+    {
+      "name": "research/principia-integralis-einstein-hilbert-2026-12-09",
+      "sha": "ffbcc7e6bf335f9a5cc375ae97590f769f202db5",
+      "protected": false
+    },
+    {
+      "name": "research/principia-interferentia-spectral-exclusion-2026-12-05",
+      "sha": "e860b161744da810822ab0e791c71e50dea63044",
+      "protected": false
+    },
+    {
+      "name": "research/principia-interferentiae-codicis-2026-12-10",
+      "sha": "e9691db0c0ad79492cfae5cedead668ef16e42be",
+      "protected": false
+    },
+    {
+      "name": "research/principia-interioris-2026-12-11",
+      "sha": "d03cda27656a4f357dfdbef1a32990fbf799df72",
+      "protected": false
+    },
+    {
+      "name": "research/principia-intermedia-2026-11-26",
+      "sha": "863952de0eb4d7a039fea73f10606203308635ea",
+      "protected": false
+    },
+    {
+      "name": "research/principia-intermedia-arithmetic-seams-2026-11-26",
+      "sha": "139c03ec599e4dd4b564c81e46fa62dd3e39faca",
+      "protected": false
+    },
+    {
+      "name": "research/principia-intertextus-fisher-horizon-2026-12-09",
+      "sha": "8cca4394c307c52a113fa05a4777e91dcacaa84a",
+      "protected": false
+    },
+    {
+      "name": "research/principia-intertextus-native-field-intertwiner-2026-12-09",
+      "sha": "2a5363839e23e4b6167729dcf53f91d88a619aee",
+      "protected": false
+    },
+    {
+      "name": "research/principia-lexicographiae-cucc-2026-12-12",
+      "sha": "c9373234bcbed980f3d80acade034da0d74b614a",
+      "protected": false
+    },
+    {
+      "name": "research/principia-liminis-2026-12-11",
+      "sha": "b1bfce97da34cd04b6469236b6e451655814f0a5",
+      "protected": false
+    },
+    {
+      "name": "research/principia-luminis-arithmetic-horizon-2026-12-09",
+      "sha": "707fb828ef8626b4b4789aa2ff0633adac3ea3d9",
+      "protected": false
+    },
+    {
+      "name": "research/principia-luminis-critical-null-loop-2026-12-10",
+      "sha": "3b89efaae2a3e91f7666fa510ea0233e4803a7fb",
+      "protected": false
+    },
+    {
+      "name": "research/principia-machinae-adaptive-collatz-plates-2026-12-09",
+      "sha": "964433a65dcee621175f7da3bf1a24687606eb28",
+      "protected": false
+    },
+    {
+      "name": "research/principia-massae-2026-12-11",
+      "sha": "ac549ef3ee83104654c86c4ace22a9eafffa547d",
+      "protected": false
+    },
+    {
+      "name": "research/principia-math-of-mathematics-2026-11-24",
+      "sha": "c5757d48a6788e1513e4276b111f7cdad075055f",
+      "protected": false
+    },
+    {
+      "name": "research/principia-matricum-2026-12-11",
+      "sha": "ce2d6b4a9898e0436383ceec98a1487c35a3b84f",
+      "protected": false
+    },
+    {
+      "name": "research/principia-motus-2026-12-11",
+      "sha": "dc379908fbfffc16e64a448be1ce77d65664f628",
+      "protected": false
+    },
+    {
+      "name": "research/principia-nexuum-2026-12-11",
+      "sha": "73540c3617b7f64bac4c5cb4ce04d70680d9dba7",
+      "protected": false
+    },
+    {
+      "name": "research/principia-noetheriana-selected-carry-2026-12-09",
+      "sha": "b035aa621c39b68854cebb95d3ddadc4c7febda5",
+      "protected": false
+    },
+    {
+      "name": "research/principia-noetheris-primordial-ward-diagrams-2026-12-09",
+      "sha": "ee4828601f7d38ee0f6c4253244c0d11e6bbbfa7",
+      "protected": false
+    },
+    {
+      "name": "research/principia-nucleationis-vacuum-activation-2026-12-09",
+      "sha": "838f3ce1dccb4233ec5d6ad54e18f6a2ae5854cb",
+      "protected": false
+    },
+    {
+      "name": "research/principia-observatoris-equivariant-choice-trichotomy-2026-11-14",
+      "sha": "9728718f3d04eda8c7aef83de23be549ec52eca8",
+      "protected": false
+    },
+    {
+      "name": "research/principia-observatoris-identity-observer-2026-11-14",
+      "sha": "926313492a8e2e601943891a31542125f980c484",
+      "protected": false
+    },
+    {
+      "name": "research/principia-observatoris-kernel-2026-11-13",
+      "sha": "f9efa624da06a28e1a8ac99a56499acd11197928",
+      "protected": false
+    },
+    {
+      "name": "research/principia-observatoris-lawful-probe-budget-2026-11-14",
+      "sha": "a459d531050bda54856d01c2c0ec3e4be7ce07cb",
+      "protected": false
+    },
+    {
+      "name": "research/principia-observatoris-lorentz-energy-2026-11-14",
+      "sha": "157d0555c584797956bbbb5a67b9bd8ab1be9fa7",
+      "protected": false
+    },
+    {
+      "name": "research/principia-observatoris-source-coupled-recursive-observer-2026-11-14",
+      "sha": "e852e217c8969793909a3200b780eb6d20453742",
+      "protected": false
+    },
+    {
+      "name": "research/principia-observatoris-source-entropy-gr-2026-11-14",
+      "sha": "b235c67fa73d4237af303ed6e1d7300ce6ec513b",
+      "protected": false
+    },
+    {
+      "name": "research/principia-observatoris-tenacious-d",
+      "sha": "e712ee7abdc523b648b527bb9339090508812783",
+      "protected": false
+    },
+    {
+      "name": "research/principia-operatoris-iii-oily-quantum-action",
+      "sha": "d32a9c22f8e81d7ada284b404fa03ee9060b0cf0",
+      "protected": false
+    },
+    {
+      "name": "research/principia-operatoris-spectral-observer-2026-12-08",
+      "sha": "d700658e9ead34756a8e7f0c380581398c8f5062",
+      "protected": false
+    },
+    {
+      "name": "research/principia-orientationis-j0-causal-rails-2026-12-09",
+      "sha": "63c60e25323190799a8c66b75da906e0c4f11c8c",
+      "protected": false
+    },
+    {
+      "name": "research/principia-originis-primordial-selection-2026-12-09",
+      "sha": "e48e0acc5e7b333689afd8fb834e2e02052fc0b3",
+      "protected": false
+    },
+    {
+      "name": "research/principia-parallaxeos-2026-12-11",
+      "sha": "e09fc2fb0ff8afeaa13107ba023ae895b5cbb733",
+      "protected": false
+    },
+    {
+      "name": "research/principia-parallaxeos-common-reality-2026-12-10",
+      "sha": "05846d26b31020789515b6703c2a020d80f0bc61",
+      "protected": false
+    },
+    {
+      "name": "research/principia-periodorum-pisot-gaussian-2026-12-11",
+      "sha": "b1f2d18e1ea685400e14bb0f158bfb93e2a5cfde",
+      "protected": false
+    },
+    {
+      "name": "research/principia-pi-resonant-phase-interferometer-2026-11-14",
+      "sha": "89c6f645938c3f1e4f002f5e81411f458db1689c",
+      "protected": false
+    },
+    {
+      "name": "research/principia-pontis-categorical-er-epr-2026-12-09",
+      "sha": "db5249fd288a168bb1b843eca8dbf4d42427b33c",
+      "protected": false
+    },
+    {
+      "name": "research/principia-portarum-2026-12-11",
+      "sha": "e2bc28725de5afa8749b340b4b29de060b24c04e",
+      "protected": false
+    },
+    {
+      "name": "research/principia-potestatis-prime-charge-forces-2026-12-09",
+      "sha": "64c01df4be0608e41989d6b3e8d4a0913256282a",
+      "protected": false
+    },
+    {
+      "name": "research/principia-praeparationis-2026-12-11",
+      "sha": "955314cf37ca0778954d87ea6435b0ddb6eb8986",
+      "protected": false
+    },
+    {
+      "name": "research/principia-praeteriti-bilateral-zero-prime-aperture-2026-12-09",
+      "sha": "62ef362b0d8fa0d7a4399d8605fbbaf78549b7da",
+      "protected": false
+    },
+    {
+      "name": "research/principia-quadraturae-causal-sine-2026-12-09",
+      "sha": "4ea0f71f6f8c7939451d12047fff9a2fd0c5259c",
+      "protected": false
+    },
+    {
+      "name": "research/principia-quanta-causal-clock-spectrum-2026-12-08",
+      "sha": "efc6dd6260f0127a13e059901f2ffe607e5b383d",
+      "protected": false
+    },
+    {
+      "name": "research/principia-quantum-haar-gamma-steering-2026-11-14",
+      "sha": "9dc78d8e999f8c53b5a87c95363b5f99ec21bb4e",
+      "protected": false
+    },
+    {
+      "name": "research/principia-quotientis-target-safe-origin-2026-12-09",
+      "sha": "ef2b9180a58be6a6b1db81b8366e347e417febb7",
+      "protected": false
+    },
+    {
+      "name": "research/principia-ramificationis-hidden-rail-entropy-2026-12-09",
+      "sha": "5b6056c456a61c52681493524638c6e6195e582f",
+      "protected": false
+    },
+    {
+      "name": "research/principia-reciproca-collatz-2026-12-11",
+      "sha": "9944b5bb396dfef93661979e68b57800a9ef9b15",
+      "protected": false
+    },
+    {
+      "name": "research/principia-reciprocitatis-2026-12-10",
+      "sha": "12f88c1d67a5a361a83d28381e6303ab34c78372",
+      "protected": false
+    },
+    {
+      "name": "research/principia-reconstructionis-2026-12-11",
+      "sha": "4095db342825d0e9cea4557631bb55b6b07fc6a4",
+      "protected": false
+    },
+    {
+      "name": "research/principia-reflexionis-observer-birth-2026-12-09",
+      "sha": "8757ea6efdd32fa66ef4842b7712c42ffed753e2",
+      "protected": false
+    },
+    {
+      "name": "research/principia-reflexiva-nucleation-2026-11-26",
+      "sha": "0787e6863028ef87421aceaec46035267540cee8",
+      "protected": false
+    },
+    {
+      "name": "research/principia-relativitatis-selected-frames-2026-12-09",
+      "sha": "5f02a4eb69fbef51e788fdaea178c21b1dc80593",
+      "protected": false
+    },
+    {
+      "name": "research/principia-reparationis-prime-slits-2026-12-09",
+      "sha": "56bd916ebc413a18219ec13f8fa0a537597983e0",
+      "protected": false
+    },
+    {
+      "name": "research/principia-reverberationis-ordered-echo-seams-2026-12-09",
+      "sha": "39b28f9c6f37f5cb576edcca107463d4e83751b7",
+      "protected": false
+    },
+    {
+      "name": "research/principia-selector-frozen-prime-product-2026-12-08",
+      "sha": "49ab8267f9dc0dc9c7e32306d4194f743c80f5a4",
+      "protected": false
+    },
+    {
+      "name": "research/principia-societatis-cucc-2026-12-11",
+      "sha": "1b6b952fd6c87f6dfff017a1b574b5a2ca09ee80",
+      "protected": false
+    },
+    {
+      "name": "research/principia-sortitionis-vacuum-bbp-2026-12-11",
+      "sha": "f6cc4a2ed7eede857131338a15d3e6c5e1655678",
+      "protected": false
+    },
+    {
+      "name": "research/principia-source-auth-field-closure-2026-11-14",
+      "sha": "83ade09a46fefa88fbbddfb5bcc483d8f689586f",
+      "protected": false
+    },
+    {
+      "name": "research/principia-spectroscopia-2026-12-10",
+      "sha": "351831bd79cd31f4bb8fc25ed69a600f5ef42ba7",
+      "protected": false
+    },
+    {
+      "name": "research/principia-subtractionis-static-carrier-2026-12-11",
+      "sha": "52a2dd027713ecda2ae9e6e6a69854c178b26594",
+      "protected": false
+    },
+    {
+      "name": "research/principia-sufficientia-analytic-abel-2026-12-08",
+      "sha": "c45d32871662c1d386dfb193889c2d55b0e140aa",
+      "protected": false
+    },
+    {
+      "name": "research/principia-superstitum-2026-12-11",
+      "sha": "9b0712340f6aef43639e9f87c795d8268d2c850c",
+      "protected": false
+    },
+    {
+      "name": "research/principia-talisman-dual-volume-2026-12-07",
+      "sha": "3053fb9dde1c886f6a20cdf0a7bcaa0c66b13a1a",
+      "protected": false
+    },
+    {
+      "name": "research/principia-talisman-local-conductor-2026-12-07",
+      "sha": "a156c9bc40da0cfd4160c99a939104c230eb7072",
+      "protected": false
+    },
+    {
+      "name": "research/principia-talisman-primitive-carry-sweep-2026-12-07",
+      "sha": "7171c78787981102266bde9829cc9271294c277c",
+      "protected": false
+    },
+    {
+      "name": "research/principia-talismanis-adelic-cofinality-2026-12-09",
+      "sha": "bf9ab2675a7b0e3288a117328b7de50430cb2634",
+      "protected": false
+    },
+    {
+      "name": "research/principia-talismanis-airgap-local-response-2026-12-09",
+      "sha": "d55ed578dfea5820499436348259ca5a3a7af750",
+      "protected": false
+    },
+    {
+      "name": "research/principia-transductionis-hidden-energy-2026-12-09",
+      "sha": "f44ff7d435ef7e1bbfc71b62793d937c4a18aa08",
+      "protected": false
+    },
+    {
+      "name": "research/principia-transitus-authenticated-echo-2026-12-09",
+      "sha": "2df7178a857336c7b2db37b54d50045b1ad94bcf",
+      "protected": false
+    },
+    {
+      "name": "research/principia-transitus-nulli-j0-causal-rail-2026-12-09",
+      "sha": "8cd6fffb72cd38e930684ecd7587bf239929484b",
+      "protected": false
+    },
+    {
+      "name": "research/principia-transportis-moving-parallax-2026-12-10",
+      "sha": "2246c084cea2b7b847b681bc7af577d391685f89",
+      "protected": false
+    },
+    {
+      "name": "research/principia-transversalis-authenticated-cross-spectrum-2026-12-09",
+      "sha": "b176eb20da6843a4adcc360862988fed712c1a60",
+      "protected": false
+    },
+    {
+      "name": "research/principia-trinitatis-embedded-observer-2026-12-09",
+      "sha": "84c5bd79bc81ef5b4c898f68fc05f92c8a1d867b",
+      "protected": false
+    },
+    {
+      "name": "research/principia-trinitatis-reciprocal-triangle-2026-12-09",
+      "sha": "4c41f6e05742f71acbc764eaf01623240626db27",
+      "protected": false
+    },
+    {
+      "name": "research/principia-vacui-compressi-2026-12-11",
+      "sha": "2c7f8354a4dc890f576d8d31e49c59f896ab3179",
+      "protected": false
+    },
+    {
+      "name": "research/principia-vacui-generationis-2026-12-11",
+      "sha": "33a2c9f905919a1748bcc2bd245e52b8656ff821",
+      "protected": false
+    },
+    {
+      "name": "research/principia-vacui-inertial-talisman-2026-12-09",
+      "sha": "bbc919b8e9c0837d599f4e59296d6ca6d1ef8924",
+      "protected": false
+    },
+    {
+      "name": "research/principia-vacui-observer-steering-2026-12-09",
+      "sha": "afb623c1beb1807bc50468dc77c404843620e1d1",
+      "protected": false
+    },
+    {
+      "name": "research/principia-vacui-prime-cuts-2026-12-09",
+      "sha": "73d33fc6791a02431100fbd28e3c38bedbdc6e09",
+      "protected": false
+    },
+    {
+      "name": "research/principia-vinculi-causal-entanglement-aperture-2026-12-09",
+      "sha": "5a60e01c793c40a9b7b6d70f740dd6730157a290",
+      "protected": false
+    },
+    {
+      "name": "research/principia-vinculorum-2026-12-11",
+      "sha": "6020440a225657afdccd1324868510312443ead0",
+      "protected": false
+    },
+    {
+      "name": "research/principia-virtualis-ii-affine-field-ternary-chirp-2026-12-08",
+      "sha": "82174cf3f150e8eaec836903f58e944588ba87c1",
+      "protected": false
+    },
+    {
+      "name": "research/principia-virtualis-primary-ramp-2026-12-08",
+      "sha": "58c5a07ef5b28f2acc43a1804a03943d50ac29eb",
+      "protected": false
+    },
+    {
+      "name": "research/principia-yonedae-positive-rail-2026-12-09",
+      "sha": "86cafdf42d94623a0a9c97bbf15be2fd8f6a4ab3",
+      "protected": false
+    },
+    {
+      "name": "research/principia-zero-generated-seed-rigidity-2026-11-14",
+      "sha": "3ce3ce42b3e40b41bea019e9c154891bcafb77b1",
+      "protected": false
+    },
+    {
+      "name": "research/pro-pi-normality-full-source-offensive-2026-11-17",
+      "sha": "2f0b160c52c5a2126dc8b783c8368127874ddb13",
+      "protected": false
+    },
+    {
+      "name": "research/probability-operations-ifs-2026-10-30",
+      "sha": "9dce8c27ea1083554daaf0b48df44bcf81081b53",
+      "protected": false
+    },
+    {
+      "name": "research/proof-forge-iii-2026-10-20",
+      "sha": "3e1ef648896821321423e6642f1de4a458a0c791",
+      "protected": false
+    },
+    {
+      "name": "research/proof-forge-mason-stothers-2026-10-20",
+      "sha": "e2f92a6b7e3835c3223abc294688ad9b85045811",
+      "protected": false
+    },
+    {
+      "name": "research/prove-obligation-A-x3-defect-2026-11-02",
+      "sha": "ebaf3cc81f86bdeafebcb7f4f9d3e0fe5db2adce",
+      "protected": false
+    },
+    {
+      "name": "research/q6-gamma-abel-carry-tiling-2026-10-29",
+      "sha": "4a396badd6069a8011352133c02ec09af35b2bf6",
+      "protected": false
+    },
+    {
+      "name": "research/quadratic-pisot-galois-tate-reflection-2026-11-06",
+      "sha": "5dad2bd474104bfad97b1a0b3313c06521e73439",
+      "protected": false
+    },
+    {
+      "name": "research/rad-ris-prime-gated-succ-2026-10-19",
+      "sha": "eeadf00729dafff3c784251c969ec2afd331818f",
+      "protected": false
+    },
+    {
+      "name": "research/rank-two-chiral-e-tower-source-gluing-2026-10-27",
+      "sha": "a0e4bfd9c218dfdc83ed9d5684ce8d8e4624cde5",
+      "protected": false
+    },
+    {
+      "name": "research/ratio-fiber-two-three-joining-twist-2026-11-10",
+      "sha": "b58d9dfa536832435b4f6b6b77bead02b100ce83",
+      "protected": false
+    },
+    {
+      "name": "research/ravel-consolidation-manifest-2026-10-28",
+      "sha": "6283ff68023c30130f005c8be20a12237ed517b0",
+      "protected": false
+    },
+    {
+      "name": "research/ravel-module-graph-audit-2026-10-28",
+      "sha": "6fa4a9001d87841110ede950730cc8cd2ac68677",
+      "protected": false
+    },
+    {
+      "name": "research/ravel-rh-weil-gap-2026-10-28",
+      "sha": "cfa74912c557a8206024d1ad88e452fa03b79ac7",
+      "protected": false
+    },
+    {
+      "name": "research/ravel-signed-cancellation-core-2026-10-28",
+      "sha": "446ff5a2bdf83a9bc0847e98e57d817d564559dd",
+      "protected": false
+    },
+    {
+      "name": "research/realized-path-entropy-momentum-bbp-2026-10-31",
+      "sha": "00ba302898a8c81d3dbea0f4dd29f541a0f3d158",
+      "protected": false
+    },
+    {
+      "name": "research/recursive-carrier-realization-gyroscope-2026-11-06",
+      "sha": "f45e4459f2efa6a94bfa5adcf8184c57aa028c55",
+      "protected": false
+    },
+    {
+      "name": "research/recursive-carrier-triangle-2026-10-29",
+      "sha": "b6a3815ceb505de0b1f570eae3ff5be75cdbe99c",
+      "protected": false
+    },
+    {
+      "name": "research/recursive-haar-yoneda-bbp-blocking-2026-11-09",
+      "sha": "35a664c19e91ab5bd11678c82566ce88336e0309",
+      "protected": false
+    },
+    {
+      "name": "research/residual-steady-window-balance-2026-11-02",
+      "sha": "16e4d36369822e669f214b455481c25a93ba294c",
+      "protected": false
+    },
+    {
+      "name": "research/rh-carrier-tate-functor-2026-10-15",
+      "sha": "e1cfae4fba4632e1e936d57943263e470467d27b",
+      "protected": false
+    },
+    {
+      "name": "research/rh-observer-extension-certified",
+      "sha": "6255b84b538994975910cc738761620d3b69f9ff",
+      "protected": false
+    },
+    {
+      "name": "research/rigidity-forge-2026-10-20",
+      "sha": "cbc4010458c00be995b8af3f229c9bba410301e2",
+      "protected": false
+    },
+    {
+      "name": "research/rotor-shuffle-trace",
+      "sha": "9a071699945287b45766278ca533e8a5953e8d59",
+      "protected": false
+    },
+    {
+      "name": "research/round2-morphism-2026-10-18",
+      "sha": "b40601fc44584da249d2cc894126edd07cce3eb4",
+      "protected": false
+    },
+    {
+      "name": "research/round2-signed-2026-10-18",
+      "sha": "a84d2ed9767b893ed6f698cefd92f8de190643b4",
+      "protected": false
+    },
+    {
+      "name": "research/scale-adelic-open-place-source-pinning-2026-11-08",
+      "sha": "f999bdd8ebd90c80e06a1484e128d1dda31d2fb6",
+      "protected": false
+    },
+    {
+      "name": "research/scott-omega-causal-weld-recipe-2026-11-09",
+      "sha": "afabc458323ef2e3a20ce2bae77239c4190819c5",
+      "protected": false
+    },
+    {
+      "name": "research/seeded-zak-arithmetic-seam-2026-10-31",
+      "sha": "6a23d0735f30c68200a93ff4725c54c0cc8b5975",
+      "protected": false
+    },
+    {
+      "name": "research/seinfeld-path-disintegration-2026-10-26",
+      "sha": "c094b38d399c073f5c2f9d9fe7a1a3584f5cb724",
+      "protected": false
+    },
+    {
+      "name": "research/seinfeld-selection-reinforcement-memory-2026-10-26",
+      "sha": "935c2db4c36ff56d90acd82eae30bcce15b6a053",
+      "protected": false
+    },
+    {
+      "name": "research/selected-branch-cross-energy-2026-10-26",
+      "sha": "79344c62c39c96755b742700b3d4d22fa60d86da",
+      "protected": false
+    },
+    {
+      "name": "research/selected-finiteband-dispersion-2026-10-30",
+      "sha": "f650aab0c8710b502f3e08ec1cb2b351c26b2b3f",
+      "protected": false
+    },
+    {
+      "name": "research/selected-orbit-final-pin-2026-11-05",
+      "sha": "dad940dc69ae02f71119e8fbb908cca98e6e0846",
+      "protected": false
+    },
+    {
+      "name": "research/selected-pi-lag-fireworks-2026-10-31",
+      "sha": "f8b588b18ce20910069f39e154a87567c4bd6637",
+      "protected": false
+    },
+    {
+      "name": "research/selected-pi-signed-lag-forge-astra-2026-10-31",
+      "sha": "030ee84b8b7f655fcf433375bfc0b347e0483c89",
+      "protected": false
+    },
+    {
+      "name": "research/selected-prime-phase-cofactor-2026-11-01",
+      "sha": "ec9c5a98772c60ab06bd4bb0a3d52a751a8bdc6a",
+      "protected": false
+    },
+    {
+      "name": "research/selected-prime-window-energy-2026-11-01",
+      "sha": "b99518cf93048d87c7cfecd43587bf95dc502c87",
+      "protected": false
+    },
+    {
+      "name": "research/selected-seed-superposition-horizon-2026-10-31",
+      "sha": "5721c048b54430b3d2195d63ba4d1a9ec0794f99",
+      "protected": false
+    },
+    {
+      "name": "research/selected-zero-boundary-diophantine-slip-2026-10-30",
+      "sha": "5f350af7808532e55d74e80c948c02bb385c6e70",
+      "protected": false
+    },
+    {
+      "name": "research/selected-zero-boundary-signed-2026-11-01",
+      "sha": "4199edb0fd411ab5feb2800504f61a4ccba57fae",
+      "protected": false
+    },
+    {
+      "name": "research/shen-tzu-weyl-form-2026-11-02",
+      "sha": "fc72b1769ad74bfbb123e2b182a427fb4404fca4",
+      "protected": false
+    },
+    {
+      "name": "research/sherman-gs05-signed-cascade-2026-11-02",
+      "sha": "119b7cd6ddfee695c740f14379037c8b112da478",
+      "protected": false
+    },
+    {
+      "name": "research/source-covariant-ims-fucc-resonance-2026-10-17",
+      "sha": "b49904ca529de4204e602c415842159fe7a3ebf6",
+      "protected": false
+    },
+    {
+      "name": "research/source-first-bbp-collatz-parity-2026-11-20",
+      "sha": "8372048dff415c47da120afdff5df7696820dfe7",
+      "protected": false
+    },
+    {
+      "name": "research/source-jump-spectral-polar-schur-2026-10-17",
+      "sha": "a60e52a05459b619f2c8cbf557636f4a76b68e65",
+      "protected": false
+    },
+    {
+      "name": "research/source-minimality-clock-carry-renewal-2026-10-17",
+      "sha": "3512c24bd582f8572d98bc0728d2cf947b7e7d2f",
+      "protected": false
+    },
+    {
+      "name": "research/source-selected-analytic-symbolic-gate-2026-11-22",
+      "sha": "e77421c9dc7e1d40733f9415eaac1d6f67420151",
+      "protected": false
+    },
+    {
+      "name": "research/source-selected-hensel-jacobian-2026-11-19",
+      "sha": "62e630bac03a532ce2a09b1f0d5918f5c383bec7",
+      "protected": false
+    },
+    {
+      "name": "research/source-sound-calculus-intrinsic-lcm-2026-11-04",
+      "sha": "b96befcb671644e374272a8465ac247ac0d3f527",
+      "protected": false
+    },
+    {
+      "name": "research/spacetime-triangle-zero-spine-fourier-2026-10-30",
+      "sha": "7ce94d38479c22c3d427753812e38207515dc868",
+      "protected": false
+    },
+    {
+      "name": "research/spectral-obstruction-selected-seed-2026-11-06",
+      "sha": "34d1c1f40b34f2dcf76283f307062069c87a579c",
+      "protected": false
+    },
+    {
+      "name": "research/split-inert-gamma-lag-2026-11-03",
+      "sha": "cdb01d73839f08cb10b46f51d42afecf44469ee2",
+      "protected": false
+    },
+    {
+      "name": "research/stationary-e2-gamma-observer-2026-11-03",
+      "sha": "a5ea2c51446feb1e48099f18730fc60fa2f45d8e",
+      "protected": false
+    },
+    {
+      "name": "research/succ-gamma-volume-2026-11-14",
+      "sha": "e14d46c17a65e1e5f231c619657b9332caa181c0",
+      "protected": false
+    },
+    {
+      "name": "research/succ-knowledge-volume-2026-11-14",
+      "sha": "5258eec596ddc882a9063eb6bd01d4e955fe5971",
+      "protected": false
+    },
+    {
+      "name": "research/succ-lambda-observation-calculus-2026-10-16",
+      "sha": "f4f3d83f4cd38722a49ff9605b3667db0816bfad",
+      "protected": false
+    },
+    {
+      "name": "research/succ-lonely-runner-exact-certificates-2026-10-28",
+      "sha": "27af9600ddd8acacea7a1822921083821c5dbf6e",
+      "protected": false
+    },
+    {
+      "name": "research/succ-main-xii-math-memory-integration-2026-10-27",
+      "sha": "5491cf893fd12644d25fda63653666fb7a4ef82a",
+      "protected": false
+    },
+    {
+      "name": "research/succ-prime-archimedean-ratio-fiber-2026-11-10",
+      "sha": "896c9ff3ceec5eb062a72cf5fc9230b6f80e2467",
+      "protected": false
+    },
+    {
+      "name": "research/succ-yean-proof-teeth-ultra-2026-10-15",
+      "sha": "5d6d717312eebee648d3cfb092875eb4120bb4b3",
+      "protected": false
+    },
+    {
+      "name": "research/summation-snapshot-arrows-2026-10-30",
+      "sha": "287b9e9214f0214586cb6f0a993e29b58bed496a",
+      "protected": false
+    },
+    {
+      "name": "research/suzuki-30mode-neumann-ci-recovery-2026-10-15",
+      "sha": "d2a85cd1fdc66bc353f2d9897666a48abcfc8ae8",
+      "protected": false
+    },
+    {
+      "name": "research/suzuki-30mode-neumann-dual-gauge-2026-10-15",
+      "sha": "256cb6813e5ae23ea80bc450492dfde32f03d0ec",
+      "protected": false
+    },
+    {
+      "name": "research/suzuki-full30-residual-swarm-2026-10-15",
+      "sha": "44d7f699dc2e3e29225d2aad0557bfb1360c97e1",
+      "protected": false
+    },
+    {
+      "name": "research/suzuki-mixed30-gamma-tail-2026-10-15",
+      "sha": "0d3bf50873fd6152457f883c29a481a136c456be",
+      "protected": false
+    },
+    {
+      "name": "research/suzuki-weil-finite-to-global-2026-10-13",
+      "sha": "34bdfef82631dcc8f9d144a823ed81b34ac8e988",
+      "protected": false
+    },
+    {
+      "name": "research/swm-f48-2026-10-13",
+      "sha": "8dacc56cec68b2e998529caf31f34fb5beeaa1d3",
+      "protected": false
+    },
+    {
+      "name": "research/tate-bessel-seven-low-schur-2026-10-15",
+      "sha": "21a1d6854df56b99e9846b311a1035455a6d6d88",
+      "protected": false
+    },
+    {
+      "name": "research/tate-central-reflection-prime-jet-2026-10-15",
+      "sha": "c0f35c6c7b9a6e81704e3ba1c10f4a7891580588",
+      "protected": false
+    },
+    {
+      "name": "research/tate-eta-bernoulli-transducer-2026-10-15",
+      "sha": "9bcb7f4cc28128fa6171c1479d3d804b24e32bd3",
+      "protected": false
+    },
+    {
+      "name": "research/tate-lattice-finite-global-descent-2026-10-15",
+      "sha": "1a1123d2f4cc7112fab4c12e1556ad5df6309117",
+      "protected": false
+    },
+    {
+      "name": "research/tate-mellin-prime-fucc-escape-2026-10-16",
+      "sha": "d7545a1c5fe7b16d12af877513283f802f3d151d",
+      "protected": false
+    },
+    {
+      "name": "research/tate-prime-clock-uv-transducer-2026-10-15",
+      "sha": "82b9f6730833074a778ba88c71bdef2546cc6409",
+      "protected": false
+    },
+    {
+      "name": "research/tate-source-fourier-conductor-2026-10-14",
+      "sha": "940f0a47ef25b8b553c2f0b45032b37e68c23b02",
+      "protected": false
+    },
+    {
+      "name": "research/tate-suzuki-fourier-high-moment-2026-10-15",
+      "sha": "e7d1f1cee0357ae78db07545fc8e2571f3aedd47",
+      "protected": false
+    },
+    {
+      "name": "research/tate-suzuki-zero-shift-source-range-2026-10-15",
+      "sha": "44d7f699dc2e3e29225d2aad0557bfb1360c97e1",
+      "protected": false
+    },
+    {
+      "name": "research/tate-weighted-bessel-four-low-2026-10-15",
+      "sha": "e4572ffdd7daebd98cfb3da188d1274774df5085",
+      "protected": false
+    },
+    {
+      "name": "research/tau-saddle-optimal-virtual-observer-2026-11-05",
+      "sha": "16b0809b1f1426e77dad52381c3ac3fbeb187e3f",
+      "protected": false
+    },
+    {
+      "name": "research/tenaciousd-haar-successor-junction-2026-11-09",
+      "sha": "1597ddab8c4dab909b84e698eb47008b5e3ae46f",
+      "protected": false
+    },
+    {
+      "name": "research/terminal-form-domain-wall-crucible-2026-11-16",
+      "sha": "fc723029eddd7d3f32dff12218cd9c6bfa916f84",
+      "protected": false
+    },
+    {
+      "name": "research/tessaiga-iroh-clock-factorial-2026-10-17",
+      "sha": "9b6833569d9baf8407faf8d5dff860bb0ff2e8de",
+      "protected": false
+    },
+    {
+      "name": "research/theorem-forge-ii-2026-10-19",
+      "sha": "e7938edc24feb2528f0c5d39aa6d652d60539f3b",
+      "protected": false
+    },
+    {
+      "name": "research/theta-gamma-extruded-triangle-dual-interference-2026-11-08",
+      "sha": "9a11fb7a28c27abe702275e352c817cb7b59c51a",
+      "protected": false
+    },
+    {
+      "name": "research/three-channel-balanced-epoch-2026-11-08",
+      "sha": "90711d2e9dc73020acbc4cde1ad058b62ef54a4d",
+      "protected": false
+    },
+    {
+      "name": "research/three-channel-native-h3-wave-2026-10-30",
+      "sha": "384fe179250a172c2e667c387fdb55bf9589e7a0",
+      "protected": false
+    },
+    {
+      "name": "research/three-count-hail-mary-2026-11-15",
+      "sha": "b8e0454d5c295bdc582bd5ddb5c794b484b6ad1b",
+      "protected": false
+    },
+    {
+      "name": "research/time-extruded-operational-triangle-2026-10-30",
+      "sha": "269b6024b03b67a5732449e7cb2391a36134ccc5",
+      "protected": false
+    },
+    {
+      "name": "research/totient-selected-pascal-gamma-2026-10-29",
+      "sha": "44912760eca39069ef5b980a492a1feabc9f6149",
+      "protected": false
+    },
+    {
+      "name": "research/triangle-action-current-2026-12-09",
+      "sha": "048920ba0355d5bbef4f283d35471b1eaef06540",
+      "protected": false
+    },
+    {
+      "name": "research/triangle-categorical-fabric-2026-10-30",
+      "sha": "7b5a2b4534aa5e71865046ca8d3f723d8002b9fe",
+      "protected": false
+    },
+    {
+      "name": "research/triangle-silver-return-spectrum-2026-11-06",
+      "sha": "9b53501e37f6bb9ab5bd6f63cadf4cbfc1607749",
+      "protected": false
+    },
+    {
+      "name": "research/triangular-harmonic-gamma-bbp-2026-10-29",
+      "sha": "95f368719a1e020e8bf5b9312b10260a94a0a519",
+      "protected": false
+    },
+    {
+      "name": "research/unit-prime-succ-equivalence-2026-10-16",
+      "sha": "53c53e91bd1b46071d6437fed0e68c9b337892a0",
+      "protected": false
+    },
+    {
+      "name": "research/unit-prime-tate-log-clock-2026-10-16",
+      "sha": "7705897a1eee363bbbc3d48b05612e3db2c298d9",
+      "protected": false
+    },
+    {
+      "name": "research/unit-succ-pascal-gamma-seam-2026-10-31",
+      "sha": "7833a238012bb8e70ff363a3bcf6d60354ecb795",
+      "protected": false
+    },
+    {
+      "name": "research/unit-successor-closed-carrier-square",
+      "sha": "bccacd194260d4c552561a9f3f0daa193fb84d00",
+      "protected": false
+    },
+    {
+      "name": "research/unit-unit-differential-pascal-shadow-2026-11-02",
+      "sha": "43adc90badfc6b8abc1631a4332c09cda007ccb7",
+      "protected": false
+    },
+    {
+      "name": "research/universal-N-pascal-gamma-zeta-prime-2026-10-30",
+      "sha": "725377a64748ab0c442d16a61509b99687412505",
+      "protected": false
+    },
+    {
+      "name": "research/universal-nz-carrier-2026-10-30",
+      "sha": "1c6ce7d7ee83a0bd751bde8092e46ff798855fd3",
+      "protected": false
+    },
+    {
+      "name": "research/virtual-prior-causal-inflation-2026-10-28",
+      "sha": "34c8301575da9f98e6d094de771cf41d0f2683ad",
+      "protected": false
+    },
+    {
+      "name": "research/virtualis-causal-solenoid-primary-seam-2026-12-08",
+      "sha": "39e5a17aa13c943d0f03e0e8dff5b29d3efba8d0",
+      "protected": false
+    },
+    {
+      "name": "research/wavefront-preobservation-prior-inflation-2026-10-28",
+      "sha": "e2defca8b7741efe5aada9d9114a1cc89e0b6bf9",
+      "protected": false
+    },
+    {
+      "name": "research/weyl-borg-microlocal-fourier-2026-11-02",
+      "sha": "bd5d2544bea8037df6d52fc3b64eb8fe7adf5979",
+      "protected": false
+    },
+    {
+      "name": "research/weyl-mirror-slowmesh-2026-11-02",
+      "sha": "1478b51cf1370411aea6ec42c09d080598384528",
+      "protected": false
+    },
+    {
+      "name": "research/wtf-global-calibration-source-resonance-2026-10-26",
+      "sha": "239df54f5f56fdaba3bf4edfc282cdcabecea3c2",
+      "protected": false
+    },
+    {
+      "name": "research/wtf-global-integration-audit-2026-10-26",
+      "sha": "8a9e8accc1d259d2c09c23a051652c0eed44380e",
+      "protected": false
+    },
+    {
+      "name": "research/x3-rigidity-frontier-2026-11-02",
+      "sha": "e5f0aa93853c5036fdb242ff741431d4b6f33d48",
+      "protected": false
+    },
+    {
+      "name": "research/x3-rigidity-machinery-2026-11-02",
+      "sha": "b39b2766895635477d05286f512ab62eda7d90dc",
+      "protected": false
+    },
+    {
+      "name": "research/xi-cayley-prime-horodisk-jensen-2026-11-08",
+      "sha": "b90a04f58ebfa8f848a114480b41c79d3990300e",
+      "protected": false
+    },
+    {
+      "name": "research/yang-mills-4d-source-gauge-2026-11-13",
+      "sha": "0faa85a798de5b0b9af4d62295f405165b408eb7",
+      "protected": false
+    },
+    {
+      "name": "research/yang-mills-existence-succ-2026-11-13",
+      "sha": "a8da424c84869d737462fdec0a64d7921a92eb50",
+      "protected": false
+    },
+    {
+      "name": "research/yang-mills-quantum-graph-haar-2026-11-13",
+      "sha": "28497c5491ddbd3b61d1d7f7dc85698589cad6a2",
+      "protected": false
+    },
+    {
+      "name": "research/yean-proof-kernel-crosspollination-2026-10-15",
+      "sha": "0f86ba2478a72bf90cf33a4ee192cb2265d992dd",
+      "protected": false
+    },
+    {
+      "name": "research/ym4d-physical-mass-gap-certificate-2026-11-13",
+      "sha": "3178267ab37318e3fd09bf17cc9804773bc91726",
+      "protected": false
+    },
+    {
+      "name": "research/ym-coupled-wilson-constructive-2026-11-13",
+      "sha": "ff26085264d9f69043e875bb8f38cc4afc4f97b7",
+      "protected": false
+    },
+    {
+      "name": "research/yoneda-circle-collision-pressure-2026-11-05",
+      "sha": "749931f0f357c60ef4e21879d96b0306999f428f",
+      "protected": false
+    },
+    {
+      "name": "research/zak-jackson-alias-prefix-2026-10-31",
+      "sha": "ca156a69cae170b18c5e3c000274525e5d094a4a",
+      "protected": false
+    },
+    {
+      "name": "research/zero-anchored-identity-kernel-2026-11-10",
+      "sha": "bc19dea9339b7a39b4761dc52a38126ade43ed67",
+      "protected": false
+    },
+    {
+      "name": "research/zero-anchored-lambda-haar-2026-11-10",
+      "sha": "f4d79c6e0573ec9257d9e3f07b504ad3da24c25a",
+      "protected": false
+    },
+    {
+      "name": "research/zero-anchored-lambda-haar-compiler-2026-11-10",
+      "sha": "41bbbe56bbb36bcbf2a171669bf508caea6f688b",
+      "protected": false
+    },
+    {
+      "name": "research/zero-boundary-dispersion-2026-10-30",
+      "sha": "6cf5050ff2cfd92e7a0c8876da5233be6ff117f5",
+      "protected": false
+    },
+    {
+      "name": "research/zero-frame-bispectrum-audit-2026-11-04",
+      "sha": "61cdf240d0c2e75afe934dde6c98ce71a783a832",
+      "protected": false
+    },
+    {
+      "name": "research/zero-frame-coupling-2026-11-04",
+      "sha": "c49cc0951981883c8f9a66e3b9c27be18c4fd4b1",
+      "protected": false
+    },
+    {
+      "name": "research/zero-object-casimir-seed-pressure-2026-11-05",
+      "sha": "4243b6c5dda90d49969c62f99b3f3aae73300ebe",
+      "protected": false
+    },
+    {
+      "name": "research/zero-one-formal-character-bbp-log-germ-2026-10-27",
+      "sha": "50b920a44aa07aba03c96f6d3c4dbc3010c2159c",
+      "protected": false
+    },
+    {
+      "name": "research/zero-origin-spectral-flux-2026-11-08",
+      "sha": "b52f9affcac8be85f532fbe4e667e7ac01159b30",
+      "protected": false
+    },
+    {
+      "name": "research/zero-seed-martingale-clausen-cut-2026-11-05",
+      "sha": "9911dc3421ff0b5b56ee04fb2e86ec34eb2e21fa",
+      "protected": false
+    },
+    {
+      "name": "research/zero-seed-radix-microscope-2026-11-10",
+      "sha": "81c2dccb443e951b890ae55ad7a6f837c5609366",
+      "protected": false
+    },
+    {
+      "name": "research/zero-seed-signed-differential-seams-2026-11-20",
+      "sha": "d3de74a1cb410813cf56e4fc7a83a43e83642288",
+      "protected": false
+    },
+    {
+      "name": "research/zero-seed-two-carry-r0-2026-11-21",
+      "sha": "1ab5eee2a7ff52baba83c2b9a98a0cd9737a02ae",
+      "protected": false
+    }
+  ],
+  "open_prs": [
+    {
+      "number": 904,
+      "title": "PRINCIPIA ACTIVATIONIS FOLIORUM — zero-origin certificate emitter, component wavefront and horizon defects",
+      "url": "https://github.com/femboy2112/SUCC/pull/904",
+      "head": "research/principia-activationis-foliorum-2026-12-12",
+      "head_sha": "9fa969be2145c3eb1f7350403654d9f68ca9686e",
+      "base": "research/principia-foliorum-cucc-2026-12-12",
+      "base_sha": "333559e827626c8d87b9fb0702b656fd4b4658d6",
+      "draft": true,
+      "updated_at": "2026-12-12T21:38:35Z"
+    },
+    {
+      "number": 903,
+      "title": "PRINCIPIA FOLIORUM — canonical Collatz leaves and constructive mixed-radix certificate compiler",
+      "url": "https://github.com/femboy2112/SUCC/pull/903",
+      "head": "research/principia-foliorum-cucc-2026-12-12",
+      "head_sha": "333559e827626c8d87b9fb0702b656fd4b4658d6",
+      "base": "research/principia-lexicographiae-cucc-2026-12-12",
+      "base_sha": "c9373234bcbed980f3d80acade034da0d74b614a",
+      "draft": true,
+      "updated_at": "2026-12-12T19:42:31Z"
+    },
+    {
+      "number": 902,
+      "title": "PRINCIPIA LEXICOGRAPHIAE — base-four Collatz decoder, mixed-radix return map and ternary inverse ambiguity",
+      "url": "https://github.com/femboy2112/SUCC/pull/902",
+      "head": "research/principia-lexicographiae-cucc-2026-12-12",
+      "head_sha": "c9373234bcbed980f3d80acade034da0d74b614a",
+      "base": "research/principia-debiti-collatz-2026-12-12",
+      "base_sha": "9466d1aa70f846a7516a40ed924a78825615f122",
+      "draft": true,
+      "updated_at": "2026-12-12T19:28:25Z"
+    },
+    {
+      "number": 901,
+      "title": "PRINCIPIA DEBITI — trivial-cycle action, binary loans and ternary repayment clocks",
+      "url": "https://github.com/femboy2112/SUCC/pull/901",
+      "head": "research/principia-debiti-collatz-2026-12-12",
+      "head_sha": "9466d1aa70f846a7516a40ed924a78825615f122",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-12T17:48:18Z"
+    },
+    {
+      "number": 900,
+      "title": "PRINCIPIA DIAGONALIS — primitive causal scale, BBP–Collatz factor and selected seed escape geometry",
+      "url": "https://github.com/femboy2112/SUCC/pull/900",
+      "head": "research/principia-diagonalis-cucc-2026-12-12",
+      "head_sha": "82a3ee421975e8f6a4d303a9b445c48ac2db834d",
+      "base": "research/principia-societatis-cucc-2026-12-11",
+      "base_sha": "a08738d8b9277e7c0f2634d875ee3afc82fea6df",
+      "draft": true,
+      "updated_at": "2026-12-12T23:19:17Z"
+    },
+    {
+      "number": 899,
+      "title": "PRINCIPIA PERIODORUM — Pisot–Gaussian period quotient, one-lane clock and selected prime cancellation",
+      "url": "https://github.com/femboy2112/SUCC/pull/899",
+      "head": "research/principia-periodorum-pisot-gaussian-2026-12-11",
+      "head_sha": "b1f2d18e1ea685400e14bb0f158bfb93e2a5cfde",
+      "base": "research/principia-gaussianae-bbp-2026-12-11",
+      "base_sha": "a4c6472e76a592efad09f0d653f26944f34291b7",
+      "draft": true,
+      "updated_at": "2026-12-12T04:46:33Z"
+    },
+    {
+      "number": 898,
+      "title": "PRINCIPIA GAUSSIANAE — marked Gaussian BBP rails, spectral asymptotics and pole rigidity",
+      "url": "https://github.com/femboy2112/SUCC/pull/898",
+      "head": "research/principia-gaussianae-bbp-2026-12-11",
+      "head_sha": "a4c6472e76a592efad09f0d653f26944f34291b7",
+      "base": "research/principia-impulsus-vacui-2026-12-11",
+      "base_sha": "dd56262346d875c7d8fe264d1d08c8163d6d3085",
+      "draft": true,
+      "updated_at": "2026-12-12T04:14:34Z"
+    },
+    {
+      "number": 897,
+      "title": "PRINCIPIA STREPITUS — from Gaussian vacuum curvature to marked BBP digits and an all-depth local limit",
+      "url": "https://github.com/femboy2112/SUCC/pull/897",
+      "head": "research/causal-noise-bbp-strepitus",
+      "head_sha": "c83b7db95829cde94f22449591958d1f41bc2805",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-12T04:13:19Z"
+    },
+    {
+      "number": 896,
+      "title": "PRINCIPIA VACUI COMPRESSI — Gaussian ⇒ π audited: digit shifts as squeezing, the vacuum firewall, and the vacuum-window normality test",
+      "url": "https://github.com/femboy2112/SUCC/pull/896",
+      "head": "research/principia-vacui-compressi-2026-12-11",
+      "head_sha": "2c7f8354a4dc890f576d8d31e49c59f896ab3179",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-12T03:59:21Z"
+    },
+    {
+      "number": 895,
+      "title": "PRINCIPIA IMPULSUS VACUI — BBP recoil, optimal vacuum resolution cost and signed boundary determinant",
+      "url": "https://github.com/femboy2112/SUCC/pull/895",
+      "head": "research/principia-impulsus-vacui-2026-12-11",
+      "head_sha": "dd56262346d875c7d8fe264d1d08c8163d6d3085",
+      "base": "research/principia-sortitionis-vacuum-bbp-2026-12-11",
+      "base_sha": "f6cc4a2ed7eede857131338a15d3e6c5e1655678",
+      "draft": true,
+      "updated_at": "2026-12-12T03:57:19Z"
+    },
+    {
+      "number": 894,
+      "title": "PRINCIPIA VACUI GENERATIONIS — BBP vacuum first-exit, Gaussian noise and CUCC relative phase",
+      "url": "https://github.com/femboy2112/SUCC/pull/894",
+      "head": "research/principia-vacui-generationis-2026-12-11",
+      "head_sha": "33a2c9f905919a1748bcc2bd245e52b8656ff821",
+      "base": "research/principia-societatis-cucc-2026-12-11",
+      "base_sha": "5a50998f71b3d2a64a1b4850e25c88ce170f68fe",
+      "draft": true,
+      "updated_at": "2026-12-12T03:58:42Z"
+    },
+    {
+      "number": 893,
+      "title": "PRINCIPIA SORTITIONIS — exact BBP vacuum lottery, causal boundary and exponentially close rational shadows",
+      "url": "https://github.com/femboy2112/SUCC/pull/893",
+      "head": "research/principia-sortitionis-vacuum-bbp-2026-12-11",
+      "head_sha": "f6cc4a2ed7eede857131338a15d3e6c5e1655678",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-12T03:39:27Z"
+    },
+    {
+      "number": 892,
+      "title": "PRINCIPIA INSTRUCTIONIS — native guarded arithmetic instruction algebra and Abel Green calculus",
+      "url": "https://github.com/femboy2112/SUCC/pull/892",
+      "head": "research/principia-instructionis-cucc-2026-12-11",
+      "head_sha": "3df283b2d9ef12e1faed5d2c1b5c9eaf664c00a6",
+      "base": "research/principia-societatis-cucc-2026-12-11",
+      "base_sha": "03794e2046758c1f80345df7743491fc922dff61",
+      "draft": true,
+      "updated_at": "2026-12-12T03:32:03Z"
+    },
+    {
+      "number": 891,
+      "title": "PRINCIPIA PORTARUM — the fellowship as a programmable gate array: Coburn completeness, limits of universality, and normality as finite-aperture blindness",
+      "url": "https://github.com/femboy2112/SUCC/pull/891",
+      "head": "research/principia-portarum-2026-12-11",
+      "head_sha": "e2bc28725de5afa8749b340b4b29de060b24c04e",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-12T03:30:00Z"
+    },
+    {
+      "number": 890,
+      "title": "PRINCIPIA FIDELITATIS — CUCC fault guards, protected survivor chronology and BBP repair",
+      "url": "https://github.com/femboy2112/SUCC/pull/890",
+      "head": "research/principia-fidelitatis-cucc-2026-12-11",
+      "head_sha": "83b0656bae5f7a9359c884f1961b6e3fc34cbd5d",
+      "base": "research/principia-societatis-cucc-2026-12-11",
+      "base_sha": "213bdbe9722253bc55766dfb93ade98cb15deb7b",
+      "draft": true,
+      "updated_at": "2026-12-12T03:10:48Z"
+    },
+    {
+      "number": 889,
+      "title": "PRINCIPIA ANULI — the Ring: Sméagol/Gollum duality of the third observer, Collatz coherence spectrum and the synchronization horizon",
+      "url": "https://github.com/femboy2112/SUCC/pull/889",
+      "head": "research/principia-anuli-2026-12-11",
+      "head_sha": "6f23b7a849c7c05c8167bed4018bc7b25865b7d7",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-12T02:58:13Z"
+    },
+    {
+      "number": 888,
+      "title": "PRINCIPIA SOCIETATIS — the source-anchored CUCC fellowship and intervention calculus",
+      "url": "https://github.com/femboy2112/SUCC/pull/888",
+      "head": "research/principia-societatis-cucc-2026-12-11",
+      "head_sha": "1b6b952fd6c87f6dfff017a1b574b5a2ca09ee80",
+      "base": "research/principia-coniunctionis-cucc-2026-12-11",
+      "base_sha": "80c48200e527b3712a2237423114d060bee626a1",
+      "draft": true,
+      "updated_at": "2026-12-12T17:52:49Z"
+    },
+    {
+      "number": 887,
+      "title": "PRINCIPIA CONIUNCTIONIS — CUCC third-observer integration candidate",
+      "url": "https://github.com/femboy2112/SUCC/pull/887",
+      "head": "research/principia-coniunctionis-cucc-2026-12-11",
+      "head_sha": "80c48200e527b3712a2237423114d060bee626a1",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-12T02:19:43Z"
+    },
+    {
+      "number": 886,
+      "title": "PRINCIPIA CONNECTIVITATIS — exponential causal reach and static Einstein–Weyl transport",
+      "url": "https://github.com/femboy2112/SUCC/pull/886",
+      "head": "research/principia-connectivitatis-local-weyl-2026-12-11",
+      "head_sha": "e7ad3c343663f4cfc2f9a7dbd9bf0dfb698b430d",
+      "base": "research/principia-diffusionis-fucc-horizon-2026-12-11",
+      "base_sha": "7d4d9e4143469e3ef26cefecb8fe4c312ba0f4da",
+      "draft": true,
+      "updated_at": "2026-12-12T02:09:43Z"
+    },
+    {
+      "number": 885,
+      "title": "PRINCIPIA DIFFUSIONIS — FUCC horizon spectral escape and causal matching",
+      "url": "https://github.com/femboy2112/SUCC/pull/885",
+      "head": "research/principia-diffusionis-fucc-horizon-2026-12-11",
+      "head_sha": "7d4d9e4143469e3ef26cefecb8fe4c312ba0f4da",
+      "base": "research/principia-subtractionis-static-carrier-2026-12-11",
+      "base_sha": "52a2dd027713ecda2ae9e6e6a69854c178b26594",
+      "draft": true,
+      "updated_at": "2026-12-12T01:44:02Z"
+    },
+    {
+      "number": 884,
+      "title": "OPERATION OILY-MACARONI: Collatz moonshot — certified Hardy inequality, x^0.8875 inverse-tree flux, window separation and boundary theorems",
+      "url": "https://github.com/femboy2112/SUCC/pull/884",
+      "head": "research/oily-macaroni-collatz-moonshot-2026-12-11",
+      "head_sha": "fb75242d61acc23b854f8d8608e26af7c50325af",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-12T02:50:27Z"
+    },
+    {
+      "number": 883,
+      "title": "Operation Oily-Macaroni — selected Collatz paths, Green limits and the escape kernel",
+      "url": "https://github.com/femboy2112/SUCC/pull/883",
+      "head": "research/oily-macaroni-collatz-selected",
+      "head_sha": "1f6c9f327553d59579becea9829306b622662e0a",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-12T02:27:35Z"
+    },
+    {
+      "number": 882,
+      "title": "PRINCIPIA SUBTRACTIONIS — static arithmetic carrier, frame covariance and history-relative vacuum",
+      "url": "https://github.com/femboy2112/SUCC/pull/882",
+      "head": "research/principia-subtractionis-static-carrier-2026-12-11",
+      "head_sha": "52a2dd027713ecda2ae9e6e6a69854c178b26594",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-12T01:24:46Z"
+    },
+    {
+      "number": 881,
+      "title": "PRINCIPIA SUPERSTITUM: exact Collatz survivor pressure and source-conditioned entropy",
+      "url": "https://github.com/femboy2112/SUCC/pull/881",
+      "head": "research/principia-superstitum-2026-12-11",
+      "head_sha": "9b0712340f6aef43639e9f87c795d8268d2c850c",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-12T00:46:41Z"
+    },
+    {
+      "number": 880,
+      "title": "PRINCIPIA RECIPROCA COLLATZ: adelic uncertainty, reciprocal vacuum and Green resistance",
+      "url": "https://github.com/femboy2112/SUCC/pull/880",
+      "head": "research/principia-reciproca-collatz-2026-12-11",
+      "head_sha": "9944b5bb396dfef93661979e68b57800a9ef9b15",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-12T00:41:21Z"
+    },
+    {
+      "number": 879,
+      "title": "PRINCIPIA CONVOLUTIONIS: Collatz signal unwrapping, covariance rail and 3-adic odometer",
+      "url": "https://github.com/femboy2112/SUCC/pull/879",
+      "head": "research/principia-convolutionis-2026-12-11",
+      "head_sha": "c4c3efe097f2517ab7e2dd1dd51975fd1c7eedfe",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-12T00:27:39Z"
+    },
+    {
+      "number": 878,
+      "title": "PRINCIPIA PARALLAXEOS: robust old-prime clock parallax, matched sheet and coherent source pin",
+      "url": "https://github.com/femboy2112/SUCC/pull/878",
+      "head": "research/principia-parallaxeos-2026-12-11",
+      "head_sha": "e09fc2fb0ff8afeaa13107ba023ae895b5cbb733",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T22:51:09Z"
+    },
+    {
+      "number": 877,
+      "title": "PRINCIPIA VINCULORUM: native arithmetic tethers, vanishing anchor, and two-bank clock code",
+      "url": "https://github.com/femboy2112/SUCC/pull/877",
+      "head": "research/principia-vinculorum-2026-12-11",
+      "head_sha": "6020440a225657afdccd1324868510312443ead0",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T19:23:18Z"
+    },
+    {
+      "number": 876,
+      "title": "PRINCIPIA MASSAE: dressed inertia, closed entropy ledger and affordable causal depth",
+      "url": "https://github.com/femboy2112/SUCC/pull/876",
+      "head": "research/principia-massae-2026-12-11",
+      "head_sha": "ac549ef3ee83104654c86c4ace22a9eafffa547d",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T19:21:47Z"
+    },
+    {
+      "number": 875,
+      "title": "PRINCIPIA NEXUUM: subjective carrier tethers, mass debt and Γ criticality",
+      "url": "https://github.com/femboy2112/SUCC/pull/875",
+      "head": "research/principia-nexuum-2026-12-11",
+      "head_sha": "73540c3617b7f64bac4c5cb4ce04d70680d9dba7",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T19:08:40Z"
+    },
+    {
+      "number": 874,
+      "title": "PRINCIPIA FOCALIA: sparse BBP bands, paired Green uncertainty and optical focusing",
+      "url": "https://github.com/femboy2112/SUCC/pull/874",
+      "head": "research/principia-focalia-sparse-bands-2026-12-11",
+      "head_sha": "14ea34868bc3c0a769d05af8f453e7bc4776c7bc",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T19:00:50Z"
+    },
+    {
+      "number": 873,
+      "title": "PRINCIPIA RECONSTRUCTIONIS: retarded interior reconciliation and FUCC verification impulse",
+      "url": "https://github.com/femboy2112/SUCC/pull/873",
+      "head": "research/principia-reconstructionis-2026-12-11",
+      "head_sha": "4095db342825d0e9cea4557631bb55b6b07fc6a4",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T17:47:07Z"
+    },
+    {
+      "number": 872,
+      "title": "PRINCIPIA CURVATURAE: source-induced relative curvature and causal uncertainty budget",
+      "url": "https://github.com/femboy2112/SUCC/pull/872",
+      "head": "research/principia-curvaturae-2026-12-11",
+      "head_sha": "ece554edb9102be76a539e2c1cdfd44ca6de1734",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T17:30:34Z"
+    },
+    {
+      "number": 871,
+      "title": "PRINCIPIA INTERIORIS: continuum interior, contact logarithm and calibrated affine moments",
+      "url": "https://github.com/femboy2112/SUCC/pull/871",
+      "head": "research/principia-interioris-2026-12-11",
+      "head_sha": "d03cda27656a4f357dfdbef1a32990fbf799df72",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T17:26:47Z"
+    },
+    {
+      "number": 870,
+      "title": "PRINCIPIA INCERTITUDINIS: causal affine uncertainty, paired quantum metric and native entropy strata",
+      "url": "https://github.com/femboy2112/SUCC/pull/870",
+      "head": "research/principia-incertitudinis-2026-12-11",
+      "head_sha": "717610682d2aab1f63a4b139eddc6d8ef7b02186",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T14:13:30Z"
+    },
+    {
+      "number": 869,
+      "title": "PRINCIPIA DYADIS: SUCC/FUCC null frame and a reciprocal chiral Einstein wave map",
+      "url": "https://github.com/femboy2112/SUCC/pull/869",
+      "head": "research/principia-dyadis-2026-12-11",
+      "head_sha": "354b464a8d806a4deac9db1a2574949e96b0d2a3",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T13:55:30Z"
+    },
+    {
+      "number": 868,
+      "title": "PRINCIPIA GEMINORUM: chiral observer pair, Haar Green grading and complementary braid ports",
+      "url": "https://github.com/femboy2112/SUCC/pull/868",
+      "head": "research/principia-geminorum-2026-12-11",
+      "head_sha": "1609ae455baeb9e15fccdf4cd2310c3ba5b98ed7",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T13:27:46Z"
+    },
+    {
+      "number": 867,
+      "title": "PRINCIPIA CURVARUM: geometric semiring, marked shortcut costs and source-relative drag",
+      "url": "https://github.com/femboy2112/SUCC/pull/867",
+      "head": "research/principia-curvarum-2026-12-11",
+      "head_sha": "91b4253ac8354fe1fde6961aabb2cc59c22fbd94",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T12:56:53Z"
+    },
+    {
+      "number": 866,
+      "title": "PRINCIPIA PRAEPARATIONIS: retarded causal preparation and radiative records",
+      "url": "https://github.com/femboy2112/SUCC/pull/866",
+      "head": "research/principia-praeparationis-2026-12-11",
+      "head_sha": "955314cf37ca0778954d87ea6435b0ddb6eb8986",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T07:29:17Z"
+    },
+    {
+      "number": 865,
+      "title": "PRINCIPIA MOTUS: reciprocal momentum transduction and finite horizon clock budgets",
+      "url": "https://github.com/femboy2112/SUCC/pull/865",
+      "head": "research/principia-motus-2026-12-11",
+      "head_sha": "dc379908fbfffc16e64a448be1ce77d65664f628",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T07:10:20Z"
+    },
+    {
+      "number": 864,
+      "title": "PRINCIPIA LIMINIS: quantitative Gamma access horizons and returning-radiation budgets",
+      "url": "https://github.com/femboy2112/SUCC/pull/864",
+      "head": "research/principia-liminis-2026-12-11",
+      "head_sha": "b1bfce97da34cd04b6469236b6e451655814f0a5",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T07:01:44Z"
+    },
+    {
+      "number": 863,
+      "title": "PRINCIPIA MATRICUM: native quadratic forms, inverse keys and causal horizons",
+      "url": "https://github.com/femboy2112/SUCC/pull/863",
+      "head": "research/principia-matricum-2026-12-11",
+      "head_sha": "ce2d6b4a9898e0436383ceec98a1487c35a3b84f",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T06:52:26Z"
+    },
+    {
+      "number": 862,
+      "title": "PRINCIPIA FORMARUM: coupled history quadratic forms and spontaneous rail selection",
+      "url": "https://github.com/femboy2112/SUCC/pull/862",
+      "head": "research/principia-formarum-2026-12-11",
+      "head_sha": "d7eafcce062ec101db53b441f6da2317df2fe720",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T06:16:28Z"
+    },
+    {
+      "number": 861,
+      "title": "PRINCIPIA ANGUSTIAE: minimal causal throats and exact reacting null-compliance countermodel",
+      "url": "https://github.com/femboy2112/SUCC/pull/861",
+      "head": "research/principia-angusti-rail-2026-12-11",
+      "head_sha": "8e1ca57e439e364bb8ead56323f430699832367a",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T14:11:09Z"
+    },
+    {
+      "number": 860,
+      "title": "PRINCIPIA FULMINIS: reciprocal rail birth, selective quantum transport and expanding statistical fields",
+      "url": "https://github.com/femboy2112/SUCC/pull/860",
+      "head": "research/principia-fulminis-2026-12-11",
+      "head_sha": "6c458c5d436d23f8e8d791c9792625cdf0e05cf1",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T05:42:18Z"
+    },
+    {
+      "number": 859,
+      "title": "PRINCIPIA CALORIS: exact vacuum stress on the native base and the static-vacuum false friend",
+      "url": "https://github.com/femboy2112/SUCC/pull/859",
+      "head": "research/principia-caloris-quantum-stress-2026-12-11",
+      "head_sha": "361c76b0f8e3e0180b58d201dcc2aba645924403",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T05:09:34Z"
+    },
+    {
+      "number": 858,
+      "title": "PRINCIPIA COHAERENTIAE: chronological receiver, phase lifetime and null-clock gates",
+      "url": "https://github.com/femboy2112/SUCC/pull/858",
+      "head": "research/principia-cohaerentiae-2026-12-10",
+      "head_sha": "30955139734fa5dacb2414a5b06828235e9f790d",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T05:00:54Z"
+    },
+    {
+      "number": 857,
+      "title": "PRINCIPIA RECIPROCITATIS: exact branch interferometry and higher-order vacuum",
+      "url": "https://github.com/femboy2112/SUCC/pull/857",
+      "head": "research/principia-reciprocitatis-2026-12-10",
+      "head_sha": "12f88c1d67a5a361a83d28381e6303ab34c78372",
+      "base": "main",
+      "base_sha": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+      "draft": true,
+      "updated_at": "2026-12-11T04:49:17Z"
+    }
+  ]
+}

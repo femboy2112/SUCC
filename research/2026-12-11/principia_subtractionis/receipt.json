@@ -1,0 +1,60 @@
+{
+  "scope": "standalone V8; exact rational/finite matrix checks except explicitly numeric entropy and aperture; pair_terms is work count not independent assertions",
+  "counts": {
+    "source_positive_split": 256,
+    "forcing_bounds": 256,
+    "affine_seed_transport": 496,
+    "cofactor_aperture": 248,
+    "moving_lock_tail": 248,
+    "terminal_lock": 5,
+    "pair_terms": 65472,
+    "tent_cofactor_transport": 5,
+    "lock_lower_bound": 5,
+    "tent_range": 15,
+    "mahler_coefficients": 9840,
+    "odometer_unique": 9840,
+    "inverse_fiber_conjugacy": 39360,
+    "odometer_cycle": 8,
+    "reference_frame": 300,
+    "actual_frame": 300,
+    "echo_frame": 24,
+    "response_frame": 24,
+    "discrete_response_increment": 300,
+    "discrete_response_telescope": 24,
+    "entropy_permutation_numeric": 96,
+    "seed_aperture_numeric": 105
+  },
+  "shells": [
+    {
+      "B": 8,
+      "raw": 0.126636192507914,
+      "cofactor": 0.126636032806277,
+      "lock": 0.936598461506923
+    },
+    {
+      "B": 16,
+      "raw": 0.081465804250624,
+      "cofactor": 0.081465804250595,
+      "lock": 0.937275105232154
+    },
+    {
+      "B": 32,
+      "raw": 0.025672638758545,
+      "cofactor": 0.025672638758545,
+      "lock": 0.937444056870668
+    },
+    {
+      "B": 64,
+      "raw": 0.009878431666922,
+      "cofactor": 0.009878431666922,
+      "lock": 0.937486062676925
+    },
+    {
+      "B": 128,
+      "raw": 0.008154884515431,
+      "cofactor": 0.008154884515431,
+      "lock": 0.937496522551672
+    }
+  ],
+  "maxApertureError": 2.0657127763154897
+}

@@ -1,0 +1,30 @@
+# RE-04 — A recurrent FUCC verification cost, not repeated reconstruction
+
+The author wants persistent hidden coupling to resist nonnormal observers. RE-03 refutes the inference from update cost alone. Instead attach the SECOND outgoing port xi of RE-02 to a closed actual affine-generator orbit of the source-calibrated packet from IT-05. This tests existing structure, rather than paying to reconstruct it again.
+
+For an actual shell [B,2B), B dyadic, define a_B=a(mu_B), M_B=||a_B||²=J_prim(mu_B)/2. Obtain the finite exterior r_B with mesh Q_B=b*4^ceil(log_2 B) as in RE-01, optionally cutoff L_B>=B², and let m_B=||r_B||². Then
+    0<=M_B-m_B<=h_B+1/(2pi² L_B),
+where omit the second term if no cutoff. Both terms summable over B=2^j. For every actual shell IT-05 gives a normalized positive-momentum packet plus trivial vacuum
+    psi(r)=sqrt(1-s0)|vac>+sum_(k>0 primitive) (r_k/k)|g_k>,
+    s0=sum |r_k|²/k²<=m_B<=C².
+Here g_k are disjoint real triangular bumps of width parameter delta=1/4 centered at k, with known phases. On positive momentum component P=k-variable multiplication, K=i(p partial_p+1/2). On vacuum both generators zero. Form the coherently marked reflected pair of IN-03/IT-05 at relative phase zero. It has <K>=0 on either wing, and
+    V_F=||K psi||²=48 m_B+3s0/4.
+Thus 48 m_B<=V_F<=195 m_B/4. Its generator form domain holds by the graph-norm sum, not by twice differentiating the triangular bump. The packet retains actual Fourier phases from the nodal data, not invented stochastic weights. Uniform accuracy of the signal is absolute, not guaranteed relative to a vanishing M_B.
+
+At X in [2B,2B+1], the shell data through 2B-1 are already available. Put t=X-2B, lambda(t)=4 t²(1-t)², theta=0, g=(exp(lambda),0) in the affine law group. Let Psi_r(g) be the inverse-orbit chiral pair, and choose the boundary difference z(X)=Psi_r(g)-Psi_r(identity). At endpoints z=z'=0; outside the disjoint audit intervals use z=0. This subtraction is a fixed vector within that interval, not a change of derivatives or normalization of the source. It permits continuous matching of the wave boundary without asserting the underlying shell-state preparation, switching or control is free. The profile is C^1 in Hilbert norm, since the packets are in the generator domain. Its squared derivative follows exactly from the unitary orbit:
+    gamma(X)=||z'(X)||²=V_F lambda'(t)².
+One-dimensional polynomial integration yields int_0^1 lambda'^2=32/105. This makes the verification cost a generator-variance measurement in our actual affine representation, not an independently fitted damping coefficient. The timing, scale and actual profile are declared; no native material construction yet.
+
+Combine this port and the lagged prefix reconstruction f in the SINGLE action RE-02. A_aud=(32/105) sum V_F over completed cofinal audits (tail/partial interval for arbitrary start). The energy flux is gamma v², but the integrated forward impulse is gamma dX even when v becomes very small. Thus a slowing clock cannot evade this specific audit's impulse. The absolute reconstruction impulse is bounded by A_rec even on arbitrarily slow forward intervals. For any globally forward cofinal trajectory, P>=0 and
+    A_aud(X(t))<=P0+A_rec
+by the exact impulse equation. Hence sum V_F finite, equivalently sum M_B finite using the summable mesh/cutoff error. Conversely if sum M_B finite then A_aud finite and any P0>A_rec+A_aud ensures cofinal positive-speed evolution. This proves the following conditional but exact model criterion:
+
+    EXISTS finite P0 with a forward cofinal solution
+       iff sum_(B dyadic) J_prim(mu_B)<infty
+       iff sum_(B dyadic) p_B<infty.
+
+The last equivalence uses GE-02's fixed constant primitive-tent comparison. Finite starts omit finitely many audits and leave the criterion unchanged. For actual original-zero BBP, this implies pi base-16 normal by the proof spine. It is NOT an iff with ordinary normality: summability is strictly stronger as a condition on general sequences of positive defects; no equivalence for the selected source has been established. Crucially existence of the cofinal actual solution has not been proved. No external energy, incoming waves or reset of the reconstruction field allowed in this model. Preparation of z from the shell and physical transduction are not paid by merely writing a static position profile. The result applies to forward trajectories, not arbitrary reversals or alternate measurement protocols. A fixed finite cutoff across infinite stages is not a faithful full criterion; use the full packet or the growing cutoffs with summable error.
+
+Hostile control: constant phase tape has constant M_B=C²>0. Mesh captures the single contact at zero exactly (or any fixed off-grid contact with diminishing error). With growing cutoffs the audit impulses have a positive late floor. No cofinal forward finite P is possible with the audit, whereas reconstruction alone can advance indefinitely. Even a fixed positive cutoff keeps this specific lock bright; other sources can hide bias outside a fixed finite cutoff. The uniform-grid control can have small M_B; finite odd-grid atoms retain ultraviolet contact structure independently of M_B. No conclusion from local contact coefficients or merely observing finite progress.
+
+In the finite executed ODE replay (L=48 fixed, actual projected prefix and shell, m0=1, P0=3, T=80), the lock without audit continues near X=76.81; with audit it approaches X=8.35 and essentially exhausts kinetic energy. The actual source with audit advances to X=50.53 with positive P about .652. The latter is finite evidence of the model's behavior only, not a cofinal feasibility result. This does not infer a physical momentum budget from a numerical simulation. The absolute impulse criterion is the analytic result, not extrapolation from these runs.

@@ -1,0 +1,5 @@
+# AN-24–29 validation
+
+Pinned parent 4ba098a81fd47e89ed2de8dad9b6dd5a8a1d7c7e, Main XXVIII 129234ac. Repo instructions checked; no core or historical files modified. Read-only dependencies MO-01–03 #865 and PP-01–03 #866 pinned in theory. The exact same probe function saved in source_drag_probe.js ran in the V8 tool environment; reproduce with node source_drag_probe.js (Node CLI itself not separately run).
+
+4781 exact integer/rational assertions, 3150 co-moving coordinate checks, 80 phase controls, 108 finite/infinite control cases, 45 prescribed-speed force cases, and 402 labeled floating RK4 checks of reduced core/radiation energy at finite time. Native source recurrence through clock 32 checks unwrapped authentication vs phase alias. Rational bank checks use 4d², not evaluated transcendental sines. Sparse, static and sharp alternating controls retained. Floating dynamics is not an interval certificate, asymptotic verification, or Einstein PDE simulation; the stopping proof imports and specializes PP-03. No local checkout, full repository suite, provenance, Lean or hosted CI verified. No manual CI dispatch. Four additive files.

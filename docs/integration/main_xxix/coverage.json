@@ -1,0 +1,39 @@
+{
+  "base_commits": 5965,
+  "branch": {
+    "BASE_ANCESTRY": 856,
+    "INHERITED": 9,
+    "INTEGRATION": 1,
+    "MAXIMAL": 42
+  },
+  "commits": 6159,
+  "distinct_tips": 902,
+  "events": {
+    "DELETION": 6,
+    "HISTORY": 4598,
+    "OTHER_PATH": 638,
+    "SAME": 49224
+  },
+  "first_parent_events": 54466,
+  "net": {
+    "IDENTICAL": 937,
+    "REBUILT": 1,
+    "RECONCILED": 2,
+    "RELOCATED": 9,
+    "REPAIRED": 4
+  },
+  "new_events": {
+    "HISTORY": 87,
+    "OTHER_PATH": 9,
+    "SAME": 739
+  },
+  "path_changes": 746,
+  "pr": {
+    "BASE_ANCESTRY": 838,
+    "INHERITED": 9,
+    "INTEGRATION": 1,
+    "MAXIMAL": 40
+  },
+  "repeated_patch_groups": 106,
+  "unique_donors": 43
+}

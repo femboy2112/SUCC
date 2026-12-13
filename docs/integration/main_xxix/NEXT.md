@@ -1,0 +1,21 @@
+# Next research handoff
+
+## 1. Cover the selected Collatz leaf
+
+Fix the positive odd return $C$, the original input $n=12j+3$ and the chronological gap sum $K_m$. The priority target is a finite legal word for each $j$ with $2^{K_m}-B_m=3^{m+1}(4j+1)$. See the [decoder, new lower bounds and controls](../../COLLATZ_FRONTIER.md). This progression suffices for every positive multiple of three and hence every positive integer.
+
+Try **adaptive forward depth** or a different well-founded rank. For a smaller same-lane witness $z$ at a preterminal join $C^s(z)=C^r(n)$, record $s-r$, the number of initial single halvings and the ternary valuation of $n$. At a first-hit record, necessarily $s<r$. During an initial rise of gap ones, necessarily $s\ge r+v_3(n)+5$. Therefore search *after* that rise on record candidates. Keep direct terminal words as a separate route. The control 1731 and 1215 attains the first sharp bound. Arbitrarily long known terminating rises stress any proposed uniform cap. A valid proof needs coverage of the original integers and termination of the search or induction at every input.
+
+The [new partition test](../../COLLATZ_FRONTIER.md#a-clock-obstruction-for-the-partition-test) also rules out clocks below the displayed resource floor. Try to bound the unnormalized missing-label product on a specified feasible schedule. First test it on 27 at shortened depths 28 and 70 and on the distinct cycle for the modified multiplier. Any argument using just the normalized cyclic spectra fails this control.
+
+## 2. Attack a signed BBP correlation
+
+Keep $U_0=0$, all four signed fractions and all carries. [PE-07](../../PI_NORMALITY_FRONTIER.md) cannot use small total variation on every late shell. For a good prime, bin the true complementary phases and measure cancellation of the corresponding primary phases *inside each bin*. Preserve full chronology and a separately shuffled control. The sufficient R1 test asks for two positive-density groups in one complement arc but antipodal primary arcs. The stronger sufficient test takes the large-shell limit before refining the bins. Include the inverse weighting and the changed-seed lock. Do not replace the estimate by a search over many unmarked modes. [TARGET PS](../../principia/PROOF_SPINE.md) stays the direct all-shell target.
+
+## 3. Test joint access before dynamical interpretation
+
+Compare exact binary and trit histograms throughout a ripple with one additional joint event. The [rank proof](../../CUCC.md#what-survives-a-whole-ripple-of-gates) predicts one ambiguity at widths at least two on arbitrary input laws. Check the actual constrained carrier and the cost of sampling it. Repeat after erasing a label and after resetting a carry. For a moving representation estimate both the encoded-generator defect and the clock commutator. Preserve the raw experiment and frame correction. The [transport bound](../../GEOMETRY_FRONTIER.md) constrains the model without identifying a physical interaction.
+
+## What would change the verdict?
+
+A counterexample to a displayed identity reopens the affected local proof. A finite improvement narrows the tested region. A uniform source-specific estimate or a well-founded compiler with a complete domain proof changes the arithmetic ledger. Missing access or missing bounds remain explicit. For [RH](../../RH_HANDOFF.md) require the signed completed test class independently, including negative controls. File the next manuscript, executable, raw receipt and exact parent together. Register the source before using its claim number in another argument.

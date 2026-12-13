@@ -1,0 +1,114 @@
+{
+  "principia_convolutionis": {
+    "pinned_receipt_sha256": "8ea7a952b7555eb7fb72b567a40001d82cafcc78344a5fea927ea7f02a2663d2",
+    "fresh_stdout_sha256": "2c90ed9de3a0bcfe2b3ea5374c6c1eda1a63e43d19d82b7d11f3db42fa7508c8",
+    "pinned_then_replayed": {}
+  },
+  "principia_parallaxeos": {
+    "pinned_receipt_sha256": "6538733a9cc98011438fc575f8a75b7f8b5cacdc5cbf2837d184c6a694ba0bd1",
+    "fresh_stdout_sha256": "a37f4b7d9c0d2bf855ec5b4e90ccb0b0dc2c6864e5cfd1454ca0a201e66c63e5",
+    "pinned_then_replayed": {
+      "/marked/0/W/1": [
+        -0.04531444141604629,
+        -0.04531444141604628
+      ],
+      "/marked/0/unnormalizedOverlap/1": [
+        -0.04531444141604629,
+        -0.04531444141604628
+      ],
+      "/marked/2/W/1": [
+        0.061939995071241385,
+        0.06193999507124137
+      ],
+      "/marked/2/unnormalizedOverlap/1": [
+        0.061939995071241385,
+        0.06193999507124137
+      ],
+      "/marked/6/err": [
+        0.01021012184626378,
+        0.010210121846263836
+      ],
+      "/marked/6/normalizedOverlapMagnitude": [
+        0.35645448495316717,
+        0.3564544849531673
+      ],
+      "/marked/6/unnormalizedOverlap/1": [
+        0.3482354556491414,
+        0.34823545564914143
+      ],
+      "/marked/19/W/0": [
+        -0.04068869595272867,
+        -0.0406886959527287
+      ],
+      "/marked/19/err": [
+        0.00019101766132288513,
+        0.00019101766132286933
+      ],
+      "/marked/20/err": [
+        0.00039018280546083853,
+        0.00039018280546083327
+      ],
+      "/marked/20/normalizedOverlapMagnitude": [
+        0.0947774509300523,
+        0.09477745093005227
+      ],
+      "/marked/20/unnormalizedOverlap/1": [
+        0.03914638650481985,
+        0.039146386504819795
+      ],
+      "/marked/24/err": [
+        4.160402084287579e-06,
+        4.1604020842743535e-06
+      ],
+      "/marked/24/unnormalizedOverlap/0": [
+        -0.022010131257203927,
+        -0.022010131257203913
+      ],
+      "/marked/26/W/0": [
+        -0.008515671618822442,
+        -0.008515671618822449
+      ],
+      "/marked/26/err": [
+        6.692537910127631e-06,
+        6.692537910129058e-06
+      ]
+    }
+  },
+  "principia_reciproca_collatz": {
+    "pinned_receipt_sha256": "322d8b601002dad95ebf9e822b5fdff9d8736199bc3aac0025a8dfab8865faec",
+    "fresh_stdout_sha256": "342fffb3d7338ebe6a4cba4749dadb9bd49dfe2642b822c9058b5f8cb58b1a08",
+    "pinned_then_replayed": {
+      "/fourier/0/maxErr": [
+        7.943391059517133e-32,
+        6.162975822039155e-32
+      ],
+      "/fourier/3/maxErr": [
+        5.712926414787777e-31,
+        5.62923168140206e-31
+      ],
+      "/fourier/15/maxErr": [
+        3.0889156072572227e-29,
+        3.0913621987563974e-29
+      ],
+      "/fourier/16/maxErr": [
+        1.1213228754712957e-29,
+        1.1097442586182576e-29
+      ]
+    }
+  },
+  "principia_superstitum": {
+    "pinned_receipt_sha256": "4f89827f321a7791667f1e5693920b726f9ac51c094424f382b911a452fdf54e",
+    "fresh_stdout_sha256": "ef003879ae195a8451a4099ba17c2f8db71680453c5cce8eb6e8e9291bdc67fd",
+    "pinned_then_replayed": {
+      "/base": [
+        "129234acb83f00ba3f25647b67b89bcedcc143a2",
+        "MISSING"
+      ]
+    }
+  },
+  "principia_vinculorum": {
+    "pinned_receipt_sha256": "ed7bdf47da3bbe1be357f2f2bb9b47b43ee0a46ee3a3ed663f7dda87b56dd041",
+    "fresh_stdout_sha256": "dc32dc9760e0a404241e731f0d8759afb9dd2dea315618b1dfdcebb08332ba33",
+    "pinned_then_replayed": {}
+  }
+}

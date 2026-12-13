@@ -1,0 +1,34 @@
+{
+  "algebra": {
+    "box": 37,
+    "generator_count": 4,
+    "shifts": 19
+  },
+  "checks": {
+    "arc_labels": 526,
+    "box_growth": 1,
+    "duplicate_shift_rejected": 1,
+    "elimination": 8,
+    "false_short_horizon": 6,
+    "forward_convolution": 526,
+    "head_can_cancel": 8,
+    "integral_endpoint": 1677,
+    "inverse_group": 1677,
+    "last_crossing": 247,
+    "literal_window": 526,
+    "max_term": 8,
+    "normal_relation": 8,
+    "normalization_collapses_proportional": 8,
+    "normalized_nonzero": 8,
+    "overlap_margin": 526,
+    "periodic_overlap": 5450,
+    "phase_sign_mutation": 11,
+    "pivot_determinant": 1,
+    "shift_closure": 76,
+    "telescope": 1677,
+    "terminal_phase": 12,
+    "true_zero": 8,
+    "wrong_sign": 8
+  },
+  "scope": "finite algebra and parsing only, no EF or ESS certificate"
+}

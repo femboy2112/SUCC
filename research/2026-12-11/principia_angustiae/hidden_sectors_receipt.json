@@ -1,0 +1,83 @@
+{
+  "exactAssertions": 232215,
+  "braidCases": 76409,
+  "crtCases": 255,
+  "towerCases": 360,
+  "twirlCases": 5,
+  "lagCases": 240,
+  "tower": [
+    {
+      "r": 1,
+      "fiber": "15",
+      "greenUpper": 0.00074074074
+    },
+    {
+      "r": 2,
+      "fiber": "225",
+      "greenUpper": 0.000003292181
+    },
+    {
+      "r": 3,
+      "fiber": "3375",
+      "greenUpper": 1.4631e-8
+    },
+    {
+      "r": 4,
+      "fiber": "50625",
+      "greenUpper": 6.5e-11
+    },
+    {
+      "r": 5,
+      "fiber": "759375",
+      "greenUpper": 0
+    },
+    {
+      "r": 6,
+      "fiber": "11390625",
+      "greenUpper": 0
+    }
+  ],
+  "native": [
+    {
+      "B": 4,
+      "k": 1,
+      "L": 5,
+      "J": 0.029007163438,
+      "lagEnergy": 0.079416749781,
+      "signedUpper": 0.109717687021
+    },
+    {
+      "B": 8,
+      "k": 1,
+      "L": 5,
+      "J": 0.016763476355,
+      "lagEnergy": 0.028097424163,
+      "signedUpper": 0.050201164814
+    },
+    {
+      "B": 16,
+      "k": 1,
+      "L": 5,
+      "J": 0.018168740807,
+      "lagEnergy": 0.037601620846,
+      "signedUpper": 0.0556579985
+    },
+    {
+      "B": 32,
+      "k": 1,
+      "L": 5,
+      "J": 0.002948531777,
+      "lagEnergy": 0.032047783718,
+      "signedUpper": 0.037736092317
+    },
+    {
+      "B": 64,
+      "k": 1,
+      "L": 5,
+      "J": 0.001201679193,
+      "lagEnergy": 0.030624380426,
+      "signedUpper": 0.033910303642
+    }
+  ],
+  "notes": "All checks exact integer/rational arithmetic; displayed decimals truncated. Native raw source through clock 151. No selected asymptotic estimate, physical simulation or CI verification."
+}

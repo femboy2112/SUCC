@@ -1,0 +1,81 @@
+{
+  "buffered_reader": {
+    "horizon": 32,
+    "input_reads_in_fixture_order": [
+      33,
+      33,
+      33,
+      33,
+      33,
+      56,
+      56
+    ]
+  },
+  "conditioning": {
+    "conditional_cells": 48,
+    "hostile_missing_digits": 14,
+    "hostile_variance_rate": "1/6",
+    "reference": "7/19"
+  },
+  "determinant": {
+    "binary_two_state_choices_by_determinant": {
+      "0": 26,
+      "1": 20,
+      "2": 24,
+      "3": 4,
+      "4": 7
+    }
+  },
+  "exact_rational_partition": {
+    "atoms": 12544,
+    "depth": 3,
+    "independent_joint_support": 16777216,
+    "mass_each_word": "1/4096",
+    "mean_loss_delete_all_pulses": "615863723/3136573440",
+    "mean_pulses": [
+      "47/15",
+      "106/819",
+      "829/19635"
+    ],
+    "observed_joint_support": 8448,
+    "scaled_rounding_variances": [
+      "26/225",
+      "3248444/16769025",
+      "108877794626/586396035225"
+    ],
+    "words_per_tape": 4096
+  },
+  "homogeneous_emitter": [
+    {
+      "N": 8,
+      "required_prime_count": 11,
+      "states_at_least": 13
+    },
+    {
+      "N": 16,
+      "required_prime_count": 21,
+      "states_at_least": 28
+    },
+    {
+      "N": 64,
+      "required_prime_count": 71,
+      "states_at_least": 125
+    },
+    {
+      "N": 256,
+      "required_prime_count": 235,
+      "states_at_least": 528
+    },
+    {
+      "N": 1024,
+      "required_prime_count": 794,
+      "states_at_least": 2183
+    }
+  ],
+  "pulse_intersections": {
+    "excluded_pairs": 35,
+    "other_pairs": 218,
+    "sum_joint_probabilities": "8594846340830621677186038523303920443601577545082017056588550610029925750782825667/470221961980564429148949953311174024135849423418784965756682738287271560664317952000",
+    "zero_tail_after": 24
+  }
+}

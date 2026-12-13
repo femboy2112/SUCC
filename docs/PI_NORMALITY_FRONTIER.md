@@ -1,6 +1,185 @@
-# π base-16 normality — Main XXVIII frontier
+# π base-16 normality — Main XXIX frontier
 
-_Current integration: Main XXVIII (repository main `40a20286`). The criterion and its status are unchanged; the human-readable exposition is in the [π-normality wiki page](https://github.com/femboy2112/SUCC/wiki/The-Pi-Normality-Program) and the [frontier ladder](https://github.com/femboy2112/SUCC/wiki/The-Frontier-Ladder-R0-R1-and-TARGET-PS). Dated sections below are the historical record._
+**OPEN** for the literal zero seed. [TARGET PS and the proof spine](principia/PROOF_SPINE.md) remain the canonical all-shell criterion. R1 (uniform escape of the first character from unit modulus) and R0 (escape of its real part from one) are still open. The main change is a sharper understanding of **which joint measurement could help**. The split Gaussian limit, a bound for an isolated prime component and the finite certification of any requested digit coexist with an unresolved signed average. One proposed way of controlling that average fails on overlapping shells, as proved below.
+
+## The selected experiment
+
+Follow the [source passport](principia/SOURCE_PASSPORT.md). Fix $b=16$, $e(t)=\exp(2\pi i t)$, $U_0=0$ and, for $n\ge1$,
+
+$$
+r_n=\frac4{8n-7}-\frac2{8n-4}-\frac1{8n-3}-\frac1{8n-2},
+\qquad U_n=bU_{n-1}+r_n,\quad
+x_n=\{U_n\},\quad z_n=\{U_n+T_n\}=\{b^n\pi/16\}.
+$$
+
+Here $T_n=\sum_{j\ge1}b^{-j}r_{n+j}$ lies in $(0,(8n+1)^{-2})$. Keep the integer winding, residues, clock and original force. The identity uses the [classical BBP series](https://ntrs.nasa.gov/citations/19970009337). Each nonzero integer $h$ is fixed before taking $B\to\infty$ over **all** integer starts. In the shell $I_B=[B,2B)\cap\mathbb Z$, write $W_B(h)=B^{-1}\sum_{n\in I_B}e(hz_n)$. Substituting $x_n$ costs at most $2\pi|h|/(8B+1)^2$ in this mean. The completed shift gives $|W_B(16h)-W_B(h)|\le 2/B$. Raw digits require a separate carry argument.
+
+**Clock correction to [PORTARUM PT-06](../research/2026-12-11/principia_portarum/THEOREMS.md).** With $t_k=r_{k+1}$ the first raw phase is $2/15$, while $\{\pi\}=2/15+T_1$. The $k=1,\ldots,K$ experiment omits the translated $k=0$ contribution, still $2/15$ modulo one at every later tick. Keep the first injection and the completion tail. The tested periodic orbit has its own indexing and star discrepancy. The [STREPITUS audit](../research/2026-12-11/principia_strepitus/FRONTIER.md) shows why the joint rail period (faster than any fixed power of $K$) exceeds the $O(\log K)$ horizon certified by unforced propagation of the prefix error. Complete periods alone cannot substitute for consecutive selected ticks. The same audit bounds the **primitive Abel norm** cost of raw-to-completed transport by $O(\sqrt{\log B}/B)$ at $r=B/(B+1)$, including seed zero. A shared random ternary displacement has a different law from refreshing it at every tick.
+
+## What CUCC must measure
+
+[VG-06](../research/2026-12-11/principia_vacui_generationis/COUPLING.md) supplies an exact relative experiment. Draw $N$ uniformly from $I_B$, independently draw $u$ Haar on the circle, and put $v=\{u+x_N\}$ and $D=\lfloor16v\rfloor$. Each frame separately is Haar for **any** tape. Discard the clock for the joint law while retaining the audit record. If $p_j(u)=\Pr(D=j\mid u)$, the Pearson divergence from Haar times the uniform digit law is
+
+$$
+X_B=16\int\sum_j(p_j(u)-1/16)^2\,du
+=\frac{16}{B^2}\sum_{n,m\in I_B}(1-16\|x_n-x_m\|_{\mathbb T})_+-1 .
+$$
+
+Integrating the common grid origin counts exactly the interval overlap in this formula. Pinsker and $\log x\le x-1$ give $X_B/32\le I(u;D)\le X_B$ in nats. For $m\ge16$ equal input bins the loss in Pearson divergence is at most $128/m$, by projecting the one-hot digit functions onto those bins. This is implemented in [cucc_vacuum.py](../observational_succ/cucc_vacuum.py) by the exact rational functions **chi2_tent**, **joint_table** and **chi2_table**. Supplied phases still require source authentication. For fixed $B$ the continuous $(u,v)$ law is singular. Increasing the output resolution $q$ incurs $I(u;\lfloor qv\rfloor)\ge\max(0,\log(q/B))$.
+
+The tent has positive Fourier weights on every $16\nmid h$ and zero weight on every nonzero multiple of 16. The actual shift supplies the missing modes. A fixed uniform 16-point grid also gives $X_B=0$ but lacks this shift law. On the actual tape $X_B\to0$ is equivalent to normality, after transporting the cloud and removing the near-block mask as in TARGET PS below. The target is the correlation **after mixing clocks**, not the mean of per-clock divergences. In [ST5–9](../research/2026-12-11/principia_strepitus/TRIAD.md) every pair of reports has the product law. The three-way Pearson divergence after the same mixing is $\sum_{h\ne0}|W_B(h)|^2/(4\pi^2 h^2)$, half the inverse-Hamiltonian quadratic form for $-\frac12\partial_t^2$ with the constant mode removed. Its per-clock value is always $1/12$. Losing the shared anchor erases the contrast. This is the precise fellowship failure mode.
+
+## Evidence and limits by packet
+
+The following are local paper results under the named models. The packets retain their own claim IDs, original proofs and validation scopes. Their common BBP input makes them dependent checks of representations.
+
+- [#893 SORTITIONIS, V-01–05](../research/2026-12-11/principia_sortitionis/README.md) factors the force at each $k=n-1$ into adjacent fractions $1/[(8k+j+1)(8k+j+2)]$ of multiplicities $(4,4,4,2,1)$. A fair-bit acceptance event has probability $\pi/16$. At depth $n$ the **unweighted** sum of the surviving conditional probabilities modulo one is $z_n$ even as their probability-weighted quadratic residual is $O(n16^{-n})$. The rational-moment shadow preserves any prescribed finite prefix and all polynomial endpoint orders while changing the completed number to a rational. Its altered later forcing excludes it from the literal source class. A finite expected bit cost does not remove unbounded counter requirements.
+- [#894 VACUI GENERATIONIS, VG-01–03](../research/2026-12-11/principia_vacui_generationis/GENERATION.md) merges the 15 slots to one threshold per first-exit shell. There are exactly $n+1$ unresolved cells. The [VG-09 optimum](../research/2026-12-11/principia_vacui_generationis/CONCURRENT.md) of $256/225$ whole hex symbols assumes those shell masses are preserved on their **original input cells**. Unrestricted reranking in ST13 can reach $16/15$. The [VG-04 replica variance witness](../research/2026-12-11/principia_vacui_generationis/NOISE.md) occurs in each logarithmic window. The [VG-08 rational control](../research/2026-12-11/principia_vacui_generationis/CRUCIBLE.md) retains odd denominators, the zero seed, any finite prefix and the stopping law. VG-07's entropy argument requires aggregate alignment with the selected sum. Preserving almost every individual phase of $s$ orthogonal characters already costs at least $(1-o(1))\log s$ nats, exhausting the proposed sublogarithmic budget.
+- [#895 IMPULSUS VACUI, IV-01–06](../research/2026-12-11/principia_impulsus_vacui/README.md) realizes the marked intervals on a uniform relative rotor. A simultaneous translation symmetry preserves total momentum spectrally, even when sharp individual kinetic energies diverge. Smoothing can preserve the acceptance probability while reversing the imposed chirality reverses mean recoil. With mark lengths $\ell_i$, the diagonal determinant $\prod_i e(-h16^n\ell_i)=e(-hz_n)$ retains the sign. Recoil power alone loses it. The coherent distinguishability bound assumes fresh uniform rotor inputs and common intervening controls. Physical preparation remains unverified.
+- [#896 VACUI COMPRESSI, VC-01–07](../research/2026-12-11/principia_vacui_compressi/README.md) uses the unilateral raising shift $S$ and its adjoint $S^*$ as the lowering phase operator. Wallis bounds enclose $\pi$. A displaced Gaussian $N(c,\sigma^2)$ at a radix shift has mode $e(h16^n c)\exp(-2\pi^2\sigma^2h^2 16^{2n})$. The VC-04 numerical rate assumes $\sigma^2=1/2$. Under the VC-06 change to density $e^{-\pi x^2}$ the variance is $1/(2\pi)$, so the rate changes with units. The loss of center sensitivity persists for each fixed positive variance. A fixed wrapped Gaussian tested at **every** translate against the deterministic orbit detects normality because no Fourier weight vanishes. It gives no estimate for that orbit.
+- [#897 STREPITUS](../research/2026-12-11/principia_strepitus/README.md) separates [masked Green response and finite certification, ST19–22](../research/2026-12-11/principia_strepitus/GAUSSIAN.md) from the [distributional result, ST11–14](../research/2026-12-11/principia_strepitus/BOUNDARY.md). Mean replica variance is of order $B$ on $B^\delta\le H\le B$ windows at $B$, fixed $0<\delta\le1$, including the unsplit layout. The [all-depth local Gaussian law, ST15–18](../research/2026-12-11/principia_strepitus/RESONANCE.md) uses **split** slots and independent continuations, with variance $\gg\log\log n$. For integer success count $C_n$, the centered statistic has $e(h(C_n-\mathbb E C_n))=e(-hz_n)$ exactly. Standardization at the central peak cannot estimate this reciprocal peak. [ST25–26](../research/2026-12-11/principia_strepitus/DIAGONAL.md) allow transfer through carries at vanishing angular error in density. A single reused random coordinate can otherwise make moving digits appear normal even at target zero.
+- [#898 GAUSSIANAE, GA-01–06](../research/2026-12-11/principia_gaussianae/README.md) uses $u=e^{-|x|^2}$ under the planar oscillator ground-state law. This is uniform by the radial change of variables. The Laguerre coefficient of the **effect** has $\log |a_s|/\sqrt{s}\to-2\sqrt{\log(16)/8}$. This excitation index is distinct from the arithmetic clock. At squared error $\eta$ the sharp approximation costs order $1/\eta$ in Gaussian excitation versus $\log^2(1/\eta)/\eta$ in rotor derivative energy. The two representations preserve probability with different kinetic forms. Analytic uniqueness from all endpoint orders assumes a real analytic multiplier on a neighborhood of $[0,1]$. Finite jets still admit polynomial rational shadows.
+- [#899 PERIODORUM, PE-01–05](../research/2026-12-11/principia_periodorum/README.md) separates the four **forcing fractions**, eight roots of $1-u^8/16$, four surviving poles after rational cancellation, and the single conjugate pair sufficient for a representative of the **integral**. For a rational polynomial multiplier the partial fraction criterion $B_{\rm res}=A+C=0$ uses [Baker's linear-forms theorem](https://doi.org/10.1112/S0025579300003843) with the independence hypotheses in PE-01. For a nonzero rational multiple of $\pi$ plus a rational, the rational-affine argument transfers normality in both directions. It gives no classification for the remaining logarithmic periods. Passing to this period class does not identify finite histories. A varying truncation gauge must retain its rational mark. The Gaussian logarithm clock below has near-full denominator growth. Even exact lcm saturation permits a locked rational completion in the PE-05 control.
+
+## A prime component and the obstruction to a smooth complement
+
+**PE-06, local with an external theorem.** Use only in this section the alternative recurrence $V_0=0,\ V_j=(1-i)V_{j-1}+1/j$ and $y_N=\operatorname{Im}V_{8N}$. The power series for $-\log(1-(1+i)/2)$ and $(1-i)^8=16$ give
+
+$$
+|y_N-16^N\pi/4|\le 3/(8N+1).
+$$
+
+Compare $e(4h y_N)$ with $e(hz_{N+1})$ at cost at most $24\pi|h|/(8N+1)$, then pay $2/B$ for the shell shift. For a prime $4B<p\le8B$ the $p$-primary component on $I_B$ is
+
+$$
+R_p(N)=\frac{[16^N\sigma_p a_{\lfloor8N/p\rfloor}]_p}{p},
+\qquad (a_1,a_2,a_3)=(1/2,3/4,5/6),\quad \sigma_p=(-1)^{(p-1)/2}.
+$$
+
+Reduce rationals modulo $p$ by inverting the denominator. Only the multiples $p,2p,3p$ can contribute after multiplying by $p$ and reducing, and Frobenius supplies the conjugation sign. Write $C_p(N)=y_N-R_p(N)\pmod1$. For good primes $\operatorname{ord}_p(16)\ge p^{1/3}$, PE-06 gives $O_h(B^{1-\epsilon})$ on **every consecutive subinterval** for the sum of $e(hR_p)$ at fixed nonzero $h$, some $0<\epsilon<1$. This uses [Bourgain–Glibichuk–Konyagin](https://doi.org/10.1112/S0024610706022721) on a prime-field subgroup, [Theorem 1.1 in Kowalski's exposition](https://people.math.ethz.ch/~kowalski/small-subgroups.pdf), followed by a twisted second moment and Fourier completion on the period. At most $O(B^{2/3}/\log B)$ primes in this band fail the order test by taking prime divisors of $\prod_{j\le (8B)^{1/3}}(16^j-1)$. This bound is for an isolated component.
+
+### Main XXIX correction to PE-07 — overlapping shells
+
+**Proved locally.** For fixed integer $h\ne0$, let
+
+$$
+D(B,p)=\sum_{N=B}^{2B-2}|e(h C_p(N+1))-e(h C_p(N))|.
+$$
+
+Partial summation in PE-07 is valid. Its proposed antecedent, a choice of good $p=p(B)$ with $D(B,p)=o(B^\epsilon)$ on every late shell, is **refuted**. In fact, for every sufficiently large $B$ divisible by four, any choice of good primes on the three shells starting at $B,3B/2,9B/4$ has at least one $D\ge c B$ with $c>0$ independent of those choices. The proof combines PE-05 with the short digit record argument of [ST12](../research/2026-12-11/principia_strepitus/BOUNDARY.md). No assertion about the sign of the full sum follows.
+
+**Proof.** The first and last prime bands are disjoint. Two adjacent shells $I_A,I_{3A/2}$ therefore have distinct chosen primes $p,q$. Their overlap has length $A/2$. Cut it at changes of either floor in the component formula. There are at most five pieces, so some piece has length at least $A/10$. On it,
+
+$$
+C_p(N)-C_q(N)=R_q(N)-R_p(N)=16^N a/(pq)\pmod1,
+\qquad \gcd(a,pq)=1 .
+$$
+
+Indeed both component coefficients are units in their respective fields for large $A$. The common $y_N$ cancels. On consecutive ticks in the piece the increment of this difference, multiplied by $h$, is $s_N=15h16^N a/(pq)$ modulo one. Its reduced denominator stays $pq$ once $p,q>15|h|$.
+
+Take blocks of $M=\lfloor A^{1/3}\rfloor$ consecutive increments. In each block the $s_N$ are distinct by the order modulo $p$. Their first $L=\lceil3\log_{16} A\rceil$ radix digits distinguish them since $16^L>pq$ eventually. Call an angle interior if its circle distance to zero is at least $1/32$. Outside the interior successive digits must stay all zero or all fifteen in each uninterrupted run, since multiplication by 16 sends the two extreme neighborhoods into different halves. Thus the number of length-$L$ words with at most $\rho L$ interior visits is at most
+
+$$
+2\sum_{j\le \rho L}\binom Lj32^j
+\le 2(L+1)\exp(L[\mathcal H(\rho)+\rho\log32])=o(M)
+$$
+
+for a sufficiently small fixed $\rho>0$, with binary entropy $\mathcal H$ in nats. Continue the same modular progression for word counting beyond a block if necessary. At least half its starting words contain more than $\rho L$ visits. Each date is counted at most $L$ times and at most $L$ dates outside the block are used, giving at least $\rho M/2-L$ interior dates **inside**. Tiling the piece and discarding its last partial block gives $\gg A$ interior increments. Each costs at least $2\sin(\pi/32)$ in the variation of $e(h(C_p-C_q))$. By the product rule for differences of unit complex numbers that variation is at most $D(A,p)+D(3A/2,q)$. Since $A\ge B$, this proves the claim.
+
+The argument holds even for a different shared tape $y_N$ as long as the two components and the overlap are unchanged. It excludes an all-shell $o(B)$ total variation bound and also $o(B)$ total absolute error approximations by $o(B)$ variation weights, since replacing weights adds at most twice their summed errors. It leaves open cancellation **against** an oscillating complement, and does not preclude an unusually quiet isolated shell.
+
+### What a Fourier approximation must pay
+
+**Main XXIX, proved locally.** Even allowing arbitrary real frequencies, bounded sums of absolute coefficients cannot approximate every late complementary weight $w_p(N)=e(hC_p(N))$ accurately. On the same three shells suppose that each weight admits a finite sum $\sum c_j e(\theta_j N)$ with mean absolute error at most $10^{-8}$ on its shell and $\sum |c_j|\le M$, where $M\ge1$. Then
+
+$$
+M^2\log(2M)\gg\log B .
+$$
+
+**Proof.** Use the same overlap piece of length at least $A/10$. Each approximation can be replaced by a sum with at most $K=\lceil10^{16}M^2\rceil$ terms, the same coefficient budget and mean error at most $2\cdot10^{-8}$. Indeed sample $M(c_j/|c_j|)e(\theta_j N)$ with probability $|c_j|/M$ for each nonzero term, using zero for the remaining probability. The average of $K$ independent samples has pointwise expected squared deviation at most $M^2/K$ from the original sum. Cauchy and averaging over ticks give a deterministic draw with the claimed bound. These are auxiliary samples of functions, with no change to the arithmetic law.
+
+Flag ticks where either shortened approximation has error greater than $1/100$. There are at most $(A+3A/2)\cdot 2\cdot10^{-6}$ flags, a fraction at most $5\cdot10^{-5}$ of the piece. Tiling with blocks of $m=\lfloor A^{1/3}\rfloor$ ticks and dropping the remainder gives a block with at most $10^{-4}m$ flags for large $A$. With $L=\lceil3\log_{16}A\rceil$, at least $m/2$ starts in that block give a complete length-$L$ window with at most $L/100$ flags, since each flag is used at most $L$ times.
+
+For each such start record the initial angle of every retained exponential in $\lceil1000M\rceil$ equal bins, the flagged positions, and at each flag the angle of $w_p\overline{w_q}$ in 64 equal bins. Identical records give the following bounds.
+
+- At equal unflagged offsets the same frequencies advance by identical amounts. Each shortened sum differs between starts by at most $2\pi/1000$. Each exact weight therefore differs by less than $0.027$ in complex modulus. The two exact products differ by less than $0.054$, hence by less than $1/32$ in circle distance since $|e(t)-1|\ge4\|t\|_{\mathbb T}$.
+- At flagged offsets the product angles differ by at most $1/64$ directly.
+
+But the product angles are $h16^N a/(pq)$ modulo one. They are distinct at those starts by the order condition, separated by at least $1/(pq)$, and advance under multiplication by 16. Remaining within $1/32$ for $L$ steps would require initial distance below $16^{1-L}/32<1/(pq)$. Thus different starts need different records. Counting them gives
+
+$$
+m/2\le\lceil1000M\rceil^{2K}
+ (L+1)\exp\big(L[\mathcal H(1/100)+(\log64)/100]\big).
+$$
+
+The second factor is $O(A^{1/6})$ because $3[\mathcal H(1/100)+(\log64)/100]/\log16<1/6$. Taking logarithms proves the result. Fixed budget, even with a growing number of frequencies, is thereby excluded. This applies only to the stated approximation tolerance and moving good-prime bands.
+
+**A surviving sufficient condition, open.** PE-06's twisted estimate also bounds $\sum_{N\in I_B}e(hR_p(N)+\theta N)$ uniformly in real $\theta$. On each of the at most three constant-coefficient pieces, expand the periodic factor in the $T=\operatorname{ord}_p(16)$ frequencies $j/T$. Each normalized coefficient is $O_h(p^{-\delta})$, where $\delta>0$ is the exponent in PE-06's character-twisted subgroup bound, since that bound is $O(Tp^{-\delta})$. The geometric sums over the shifted grid have total absolute value $O(B+T\log(2T))$ by ordering distances to integers, bounding the nearest terms by $B$ and the rest by reciprocal distances. Thus any approximation of the actual complement with mean absolute error $o(1)$ and coefficient budget $o(B^\delta/\log B)$ would suffice for cancellation at that $h$. There is a gap between the logarithmic lower bound just proved and this power-saving threshold. No approximation in that gap is supplied.
+
+### Next tests on the actual arithmetic
+
+1. **A sufficient R1 test, open.** Seek a fixed $\delta>0$ and, for every large $B$, a good $p$ and an arc of length $1/16$ containing $\{4C_p(N)\}$ for two groups of at least $\delta B$ clocks each. Require their $\{4R_p(N)\}$ to occupy two arcs of length $1/16$ with antipodal centers, one arc per group. Across groups the completed sum angles before the tail correction are at least $3/8$ apart. The ordered pair identity for $1-|\operatorname{mean}e(4y_N)|^2$ gives a lower bound $2\delta^2(1-\cos(3\pi/4))$. The $O(B^{-1})$ transfer gives R1. The marginal PE-06 estimate cannot guarantee both groups in the same complement arc. Test the inverse weighting $C_p=-R_p$ as a negative control.
+2. **A sufficient full cancellation test, open.** For each fixed $h\ne0$, partition the actual $\{4h C_p(N)\}$ into $m$ equal bins, using a single good $p$ per shell. Bound the sum of the absolute within-bin sums of $e(4hR_p(N))$, divided by $B$. Its limsup tending to zero as $m\to\infty$ suffices by replacing each complementary phase by its bin center at cost $\pi/m$. Preserve the selected time and do not shuffle the two columns.
+3. **Direct original-source alternative, open.** [PIN1–5](../research/2026-12-11/principia_strepitus/PIN.md) obtains $O_u(1/B)$ average squared bias across $\gg B$ products for fixed $u\ne0$. The desired product has indices $(16u,-u,0,\ldots)$, weighted sum zero, ordinary sum $15u$. It retains the selected phase $e(15u z_t)$ up to the proved drift. Bound this **specified** member for every fixed $u$. The changed seed $-\pi/16$ obeys the high-entropy estimate while concentrating the near-unit budget on exactly this member. This is a required control alongside zero-seeded, altered-force shadows.
+
+<details>
+<summary>Exact finite calibration of the overlapping-shell argument</summary>
+
+This control checks the prime formula by an independent rational recurrence, then counts interior increments away from coefficient cuts. The zero frequency and same-prime mutation must have zero visits. Reversing the sign of the component in the replay broke the denominator check, as required. The counts test the formula only. The lower bound above uses the proof.
+
+```python
+from fractions import Fraction as F
+from math import isqrt
+
+def rail(p, n):
+    k = 8*n//p
+    im = {1: F(1,2), 2: F(3,4), 3: F(5,6)}[k]
+    sign = 1 if p%4 == 1 else -1
+    r = sign * pow(16,n,p) * im.numerator * pow(im.denominator,-1,p)
+    return F(r%p,p)
+
+def inside(delta):
+    return F(1,32) <= delta%1 <= F(31,32)
+
+x = y = F(0)
+observed = {}
+for j in range(1, 8*576):
+    x,y = x+y+F(1,j), y-x
+    if j%8 == 0:
+        observed[j//8] = y
+for B,p,q in [(128,577,1031), (192,1031,1187)]:
+    for A,r in [(B,p), (3*B//2,q)]:
+        assert 4*A < r <= 8*A
+        assert all(r%d for d in range(2,isqrt(r)+1))
+        assert all(pow(16,j,r)!=1 for j in range(1,r) if j**3<r)
+        for n in range(A,2*A):
+            assert (observed[n]-rail(r,n)).denominator%r != 0
+    for h in [0,1,-15,63]:
+        counts = [0,0]
+        for n in range(3*B//2,2*B-1):
+            if any(8*n//r != 8*(n+1)//r for r in [p,q]):
+                continue
+            D = rail(q,n)-rail(p,n)
+            assert D.denominator == p*q
+            assert (rail(q,n+1)-rail(p,n+1)-16*D)%1 == 0
+            counts[0] += inside(15*h*D)
+            counts[1] += inside(15*h*(rail(p,n)-rail(p,n)))
+        print(B,h,*counts)
+```
+
+Observed on Python 3, with columns in the order $h=0,1,-15,63$.
+
+| Adjacent starts | Primes | Distinct-prime counts | Same-prime counts |
+|---|---|---|---|
+| 128, 192 | 577, 1031 | 0, 59, 62, 57 | 0, 0, 0, 0 |
+| 192, 288 | 1031, 1187 | 0, 87, 88, 89 | 0, 0, 0, 0 |
+
+</details>
+
+## Earlier frontiers and retained estimates
+
+
+_Historical edition, Main XXVIII (repository main `40a20286`). The criterion and its status are unchanged; the human-readable exposition is in the [π-normality wiki page](https://github.com/femboy2112/SUCC/wiki/The-Pi-Normality-Program) and the [frontier ladder](https://github.com/femboy2112/SUCC/wiki/The-Frontier-Ladder-R0-R1-and-TARGET-PS). Dated sections below are the historical record._
 
 **2026-12-08. TARGET PS, π base-16 normality, R1 and R0 remain OPEN.** The preferred criterion is one signed pair count at one fixed width. Its proof uses the actual BBP chronology and the literal zero seed. The completed Weil positivity and RH obligations belong to a separate program. [Proof spine](principia/PROOF_SPINE.md) · [Source passport](principia/SOURCE_PASSPORT.md) · [Principia library](principia/README.md) · [RH handoff](RH_HANDOFF.md)
 

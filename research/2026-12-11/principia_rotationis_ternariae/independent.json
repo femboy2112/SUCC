@@ -1,0 +1,150 @@
+{
+  "checks": 674619,
+  "counts": {
+    "actual frozen denominator and period": 1,
+    "actual frozen uniform triple": 1,
+    "actual non-ternary complement fixed": 1,
+    "certified q-adic real approximation": 180,
+    "dense selected leading residue": 671685,
+    "dense valuation cap": 135,
+    "direct Fraction leading residue": 924,
+    "non-omitted primary preserved": 864,
+    "one omitted primary bank and dyadic congruence": 216,
+    "rational shadow target": 9,
+    "shadow perturbation size": 171,
+    "shadow positive decreasing": 216,
+    "shadow telescoping": 216
+  },
+  "shadows": [
+    {
+      "beta": "76699/390625",
+      "prefix": 1,
+      "q": 5
+    },
+    {
+      "beta": "5992112452/30517578125",
+      "prefix": 4,
+      "q": 5
+    },
+    {
+      "beta": "1462918079267159681/7450580596923828125",
+      "prefix": 10,
+      "q": 5
+    },
+    {
+      "beta": "161702/823543",
+      "prefix": 1,
+      "q": 7
+    },
+    {
+      "beta": "19024112706/96889010407",
+      "prefix": 4,
+      "q": 7
+    },
+    {
+      "beta": "767691567692441083/3909821048582988049",
+      "prefix": 10,
+      "q": 7
+    },
+    {
+      "beta": "347845/1771561",
+      "prefix": 1,
+      "q": 11
+    },
+    {
+      "beta": "5092801411/25937424601",
+      "prefix": 4,
+      "q": 11
+    },
+    {
+      "beta": "1091687211664618364/5559917313492231481",
+      "prefix": 10,
+      "q": 11
+    }
+  ],
+  "shells": [
+    {
+      "B": 11,
+      "j": 2,
+      "jointTV": [
+        110,
+        330
+      ],
+      "m": 4,
+      "tv": [
+        4,
+        66
+      ]
+    },
+    {
+      "B": 92,
+      "j": 2,
+      "jointTV": [
+        52,
+        2760
+      ],
+      "m": 6,
+      "tv": [
+        4,
+        552
+      ]
+    },
+    {
+      "B": 821,
+      "j": 3,
+      "jointTV": [
+        748,
+        73890
+      ],
+      "m": 8,
+      "tv": [
+        46,
+        14778
+      ]
+    },
+    {
+      "B": 7382,
+      "j": 4,
+      "jointTV": [
+        13064,
+        1993140
+      ],
+      "m": 10,
+      "tv": [
+        676,
+        398628
+      ]
+    },
+    {
+      "B": 66431,
+      "j": 4,
+      "jointTV": [
+        24512,
+        17936370
+      ],
+      "m": 12,
+      "tv": [
+        676,
+        3587274
+      ]
+    },
+    {
+      "B": 597872,
+      "j": 5,
+      "jointTV": [
+        458444,
+        484276320
+      ],
+      "m": 14,
+      "tv": [
+        23132,
+        96855264
+      ]
+    }
+  ],
+  "smallFrozen": {
+    "B": 11,
+    "denominator": "76784965817741472215925",
+    "period": "270270"
+  }
+}

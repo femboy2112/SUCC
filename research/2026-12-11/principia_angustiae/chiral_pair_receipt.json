@@ -1,0 +1,95 @@
+{
+  "exactAssertions": 27952,
+  "rotationCases": 4000,
+  "fieldCases": 255,
+  "fourierCases": 1000,
+  "cumulativeCases": 96,
+  "profileCases": 146,
+  "coercivityCases": 105,
+  "sectors": [
+    {
+      "k": 1,
+      "fixed": "15",
+      "antiFixed": "17",
+      "quarterTurn": "4",
+      "eigenvalueOne": "5",
+      "otherThreeMultiplicity": "4",
+      "cases": 1000
+    },
+    {
+      "k": 2,
+      "fixed": "255",
+      "antiFixed": "257",
+      "quarterTurn": "16",
+      "eigenvalueOne": "65",
+      "otherThreeMultiplicity": "64",
+      "cases": 1000
+    },
+    {
+      "k": 3,
+      "fixed": "4095",
+      "antiFixed": "4097",
+      "quarterTurn": "64",
+      "eigenvalueOne": "1025",
+      "otherThreeMultiplicity": "1024",
+      "cases": 1000
+    },
+    {
+      "k": 4,
+      "fixed": "65535",
+      "antiFixed": "65537",
+      "quarterTurn": "256",
+      "eigenvalueOne": "16385",
+      "otherThreeMultiplicity": "16384",
+      "cases": 1000
+    }
+  ],
+  "native": [
+    {
+      "B": 4,
+      "M": 3,
+      "total": 0.029007163438,
+      "even": 0.020615593728,
+      "odd": 0.008391569709,
+      "delayed": 0.095464779019,
+      "clockError": 0.205165063991
+    },
+    {
+      "B": 8,
+      "M": 3,
+      "total": 0.016763476355,
+      "even": 0.012443301342,
+      "odd": 0.004320175012,
+      "delayed": 0.045533934589,
+      "clockError": 0.056242868045
+    },
+    {
+      "B": 16,
+      "M": 3,
+      "total": 0.018168740807,
+      "even": 0.002380156056,
+      "odd": 0.015788584751,
+      "delayed": 0.06715610844,
+      "clockError": 0.014772965532
+    },
+    {
+      "B": 32,
+      "M": 3,
+      "total": 0.002948531777,
+      "even": 0.000803171105,
+      "odd": 0.002145360672,
+      "delayed": 0.055936901912,
+      "clockError": 0.003789407227
+    },
+    {
+      "B": 64,
+      "M": 3,
+      "total": 0.001201679193,
+      "even": 0.000610302712,
+      "odd": 0.00059137648,
+      "delayed": 0.052212066854,
+      "clockError": 0.000959871593
+    }
+  ],
+  "notes": "Exact integer/rational and GF(2)-polynomial checks; decimal displays truncated. No numerical spectral cutoff used to prove infinite Fourier identities; no selected asymptotic estimate or physical implementation."
+}

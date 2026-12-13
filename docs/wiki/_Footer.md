@@ -1,0 +1,1 @@
+[Home](Home.md) · [Books](The-Complete-PRINCIPIA-Bookset.md) · [Status](What-SUCC-Has-and-Has-Not-Proved.md) · [Claim ledger](../../docs/CLAIM_LEDGER.md) · [Source registry](../../docs/principia/REGISTRY.md)

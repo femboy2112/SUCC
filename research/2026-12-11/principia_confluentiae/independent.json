@@ -1,0 +1,99 @@
+{
+  "certified_carries": 129,
+  "checks": 6978,
+  "counts": {
+    "Machin certified carry": 129,
+    "actual completed phase source containment": 129,
+    "beta bracket against independent Machin": 128,
+    "identity source pin": 65,
+    "independent Green pair identity": 6,
+    "independent Machin contained in BBP interval": 1,
+    "literal birth coordinate": 2872,
+    "literal sampler branch": 576,
+    "p-integral coordinate": 2872,
+    "primitive projection nonnegative": 6,
+    "scalar false friend": 1,
+    "tail reweighting bound": 128,
+    "unit character mean numerator -1": 65
+  },
+  "galois": [
+    {
+      "B": 8,
+      "rails": 5
+    },
+    {
+      "B": 16,
+      "rails": 9
+    },
+    {
+      "B": 32,
+      "rails": 18
+    },
+    {
+      "B": 64,
+      "rails": 33
+    }
+  ],
+  "raw_shells": [
+    {
+      "B": 2,
+      "energy_floor_1e8": 7930358,
+      "moments_floor_1e6": [
+        758779,
+        576005,
+        437453
+      ],
+      "primitive_floor_1e8": 7916698
+    },
+    {
+      "B": 4,
+      "energy_floor_1e8": 1450358,
+      "moments_floor_1e6": [
+        752743,
+        691535,
+        659100
+      ],
+      "primitive_floor_1e8": 1432914
+    },
+    {
+      "B": 8,
+      "energy_floor_1e8": 838173,
+      "moments_floor_1e6": [
+        768416,
+        673244,
+        616338
+      ],
+      "primitive_floor_1e8": 836422
+    },
+    {
+      "B": 16,
+      "energy_floor_1e8": 908437,
+      "moments_floor_1e6": [
+        627208,
+        484350,
+        406226
+      ],
+      "primitive_floor_1e8": 905355
+    },
+    {
+      "B": 32,
+      "energy_floor_1e8": 147426,
+      "moments_floor_1e6": [
+        632726,
+        500228,
+        428446
+      ],
+      "primitive_floor_1e8": 146691
+    },
+    {
+      "B": 64,
+      "energy_floor_1e8": 60083,
+      "moments_floor_1e6": [
+        697591,
+        563018,
+        482601
+      ],
+      "primitive_floor_1e8": 59811
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "base": "129234acb83f00ba3f25647b67b89bcedcc143a2",
+  "exactAssertions": 29551,
+  "rows": [
+    {
+      "name": "BBP",
+      "weight": "unit",
+      "path": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coherent": "75/16",
+      "virtual": "0/1",
+      "geometricGap": "0",
+      "fanGap": "0"
+    },
+    {
+      "name": "BBP",
+      "weight": "unit",
+      "path": [
+        1,
+        2,
+        6
+      ],
+      "coherent": "27/16",
+      "virtual": "3/1",
+      "geometricGap": "10",
+      "fanGap": "24"
+    },
+    {
+      "name": "BBP",
+      "weight": "unit",
+      "path": [
+        1,
+        3,
+        6
+      ],
+      "coherent": "27/16",
+      "virtual": "3/1",
+      "geometricGap": "5",
+      "fanGap": "12"
+    },
+    {
+      "name": "BBP",
+      "weight": "unit",
+      "path": [
+        1,
+        6
+      ],
+      "coherent": "7087/8400",
+      "virtual": "2018/525",
+      "geometricGap": "20",
+      "fanGap": "46"
+    },
+    {
+      "name": "BBP",
+      "weight": "fan",
+      "path": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coherent": "195/16",
+      "virtual": "0/1",
+      "geometricGap": "0",
+      "fanGap": "0"
+    },
+    {
+      "name": "BBP",
+      "weight": "fan",
+      "path": [
+        1,
+        2,
+        6
+      ],
+      "coherent": "67/16",
+      "virtual": "8/1",
+      "geometricGap": "10",
+      "fanGap": "24"
+    },
+    {
+      "name": "BBP",
+      "weight": "fan",
+      "path": [
+        1,
+        3,
+        6
+      ],
+      "coherent": "635/144",
+      "virtual": "70/9",
+      "geometricGap": "5",
+      "fanGap": "12"
+    },
+    {
+      "name": "BBP",
+      "weight": "fan",
+      "path": [
+        1,
+        6
+      ],
+      "coherent": "17429/7280",
+      "virtual": "4456/455",
+      "geometricGap": "20",
+      "fanGap": "46"
+    },
+    {
+      "name": "lock",
+      "weight": "unit",
+      "path": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coherent": "75/16",
+      "virtual": "0/1",
+      "geometricGap": "0",
+      "fanGap": "0"
+    },
+    {
+      "name": "lock",
+      "weight": "unit",
+      "path": [
+        1,
+        2,
+        6
+      ],
+      "coherent": "75/16",
+      "virtual": "0/1",
+      "geometricGap": "10",
+      "fanGap": "24"
+    },
+    {
+      "name": "lock",
+      "weight": "unit",
+      "path": [
+        1,
+        3,
+        6
+      ],
+      "coherent": "75/16",
+      "virtual": "0/1",
+      "geometricGap": "5",
+      "fanGap": "12"
+    },
+    {
+      "name": "lock",
+      "weight": "unit",
+      "path": [
+        1,
+        6
+      ],
+      "coherent": "75/16",
+      "virtual": "0/1",
+      "geometricGap": "20",
+      "fanGap": "46"
+    },
+    {
+      "name": "lock",
+      "weight": "fan",
+      "path": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coherent": "195/16",
+      "virtual": "0/1",
+      "geometricGap": "0",
+      "fanGap": "0"
+    },
+    {
+      "name": "lock",
+      "weight": "fan",
+      "path": [
+        1,
+        2,
+        6
+      ],
+      "coherent": "195/16",
+      "virtual": "0/1",
+      "geometricGap": "10",
+      "fanGap": "24"
+    },
+    {
+      "name": "lock",
+      "weight": "fan",
+      "path": [
+        1,
+        3,
+        6
+      ],
+      "coherent": "195/16",
+      "virtual": "0/1",
+      "geometricGap": "5",
+      "fanGap": "12"
+    },
+    {
+      "name": "lock",
+      "weight": "fan",
+      "path": [
+        1,
+        6
+      ],
+      "coherent": "195/16",
+      "virtual": "0/1",
+      "geometricGap": "20",
+      "fanGap": "46"
+    }
+  ],
+  "momentControl": {
+    "first": "6/49",
+    "second": "18/2401",
+    "pX": "351/784",
+    "pY": "381/784"
+  },
+  "marks": [
+    {
+      "name": "zero",
+      "marks": [
+        "0/1",
+        "0/1",
+        "0/1",
+        "0/1",
+        "0/1",
+        "0/1",
+        "0/1",
+        "0/1"
+      ],
+      "firstHalf": -1
+    },
+    {
+      "name": "real half",
+      "marks": [
+        "1/2",
+        "1/32",
+        "1/512",
+        "1/8192",
+        "1/131072",
+        "1/2097152",
+        "1/33554432",
+        "1/536870912"
+      ],
+      "firstHalf": 0
+    },
+    {
+      "name": "stable alias",
+      "marks": [
+        "0/1",
+        "1/2",
+        "31/32",
+        "511/512",
+        "8191/8192",
+        "131071/131072",
+        "2097151/2097152",
+        "33554431/33554432"
+      ],
+      "firstHalf": 1
+    },
+    {
+      "name": "deep stable alias",
+      "marks": [
+        "0/1",
+        "0/1",
+        "0/1",
+        "0/1",
+        "1/2",
+        "31/32",
+        "511/512",
+        "8191/8192"
+      ],
+      "firstHalf": 4
+    }
+  ],
+  "scope": "Exact rational and BigInt identities only; no physical trajectory or asymptotic arithmetic calculation."
+}

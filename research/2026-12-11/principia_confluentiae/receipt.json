@@ -1,0 +1,98 @@
+{
+  "checks": 29668,
+  "counts": {
+    "four poles to positive gates": 512,
+    "acceptance range": 512,
+    "monotone force": 512,
+    "uniform integer rejection": 128,
+    "causal head": 97,
+    "exact finite BBP conservation": 97,
+    "vacuum martingale tower": 96,
+    "beta tail bracket": 81,
+    "positive omitted mass": 81,
+    "positive packing intervals": 936,
+    "accepted rank inverse": 936,
+    "rejected rank inverse": 936,
+    "packing mass conservation": 936,
+    "exact geometric accepted tail": 936,
+    "threshold conditional variance": 2736,
+    "threshold inverse radix transfer": 19152,
+    "optimal threshold event overlap": 256,
+    "actual BBP threshold mean Green identity": 6,
+    "actual primitive projection energy": 6,
+    "centered step norm": 357,
+    "circular centered-step distance": 357,
+    "scalar vacuum-energy false friend": 1,
+    "one-gate rational counterfeit": 1
+  },
+  "packing": 936,
+  "prefix": 2736,
+  "transfer": 19152,
+  "overlap": 256,
+  "rawSourceDiagnostics": [
+    {
+      "B": 2,
+      "energyApprox": 0.07930358,
+      "primitiveApprox": 0.07916698
+    },
+    {
+      "B": 4,
+      "energyApprox": 0.01450358,
+      "primitiveApprox": 0.01432914
+    },
+    {
+      "B": 8,
+      "energyApprox": 0.00838173,
+      "primitiveApprox": 0.00836422
+    },
+    {
+      "B": 16,
+      "energyApprox": 0.00908437,
+      "primitiveApprox": 0.00905355
+    },
+    {
+      "B": 32,
+      "energyApprox": 0.00147426,
+      "primitiveApprox": 0.00146691
+    },
+    {
+      "B": 64,
+      "energyApprox": 0.00060083,
+      "primitiveApprox": 0.00059811
+    }
+  ],
+  "tailClocks": [
+    {
+      "n": 0,
+      "betaUpper": "1/2"
+    },
+    {
+      "n": 1,
+      "betaUpper": "1/90"
+    },
+    {
+      "n": 2,
+      "betaUpper": "1/306"
+    },
+    {
+      "n": 4,
+      "betaUpper": "1/1122"
+    },
+    {
+      "n": 8,
+      "betaUpper": "1/4290"
+    },
+    {
+      "n": 16,
+      "betaUpper": "1/16770"
+    },
+    {
+      "n": 32,
+      "betaUpper": "1/66306"
+    },
+    {
+      "n": 64,
+      "betaUpper": "1/263682"
+    }
+  ]
+}

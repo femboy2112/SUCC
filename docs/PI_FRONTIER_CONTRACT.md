@@ -455,32 +455,15 @@ quantified over all $h\ne0$ it yields base-16 normality. **Status: OPEN.**
 
 ---
 
-## Route B — prescribed real collision / trimmed joint entropy (#278, SCE-07)
+## Route B — prescribed real collisions and trimmed joint entropy
 
-**Statement to prove (collision form).** At scale parameter $c=2/5$, the
-prescribed-scale real-cell collision kernel satisfies
+**Main XXIX clarification.** The earlier wording conflated two sufficient conditions. Both are open. Neither names the fixed-width [TARGET PS](principia/PROOF_SPINE.md).
 
-$$K_p(1)=p^{\,o(1)}\qquad(\text{SCE-07}),$$
+- [SCE-07](../research/2026-10-24/PI_SOURCE_COLLISION_ENTROPY.md) takes primes $p=8u+1$ with $\operatorname{ord}_p(16)>\sqrt p/\log p$. Set $M=16^{\lfloor(2/5)\log_{16}p\rfloor}$. Count **all ordered pairs** of raw states at times in $[u+1,4u]$ within circle distance $1/M$. Multiply by $M/(3u)^2$. The desired upper bound is $p^\epsilon$ for each $\epsilon>0$ and all sufficiently large such primes.
+- [The trimmed criterion](../research/2026-10-24/PI_TRIMMED_JOINT_ENTROPY.md) allows a vanishing exceptional mass with the stated transport and coverage. For example a uniform law on $b^d$ cells mixed with mass $1/d$ at a point returns to uniform by removing that mass. Before trimming its normalized collision is $1+(b^d-1)/d^2$. This finite example defeats an unqualified equivalence of the two budgets.
+- [SB-3 residue energy](../research/2026-10-27/PI_CRT_ENERGY_REFINEMENT_OBSTRUCTION.md) measures signed progressions. Quantify over **every fixed nonzero frequency**. A fixed modulus or the existence of a sufficiently slow admissible growing schedule gives an equivalence. A preassigned divergent schedule can require more even on normal tapes (E3–E6). The signed phase and arithmetic labels distinguish this experiment from spatial collision counts.
 
-or equivalently the source-authenticated **trimmed** joint real-cell collision
-excess of #278 is subexponential.
-
-**Normalization / quantifiers.** $p$ the prime-window parameter $\to\infty$;
-collisions counted on the *real* circle cells, with the trimmed joint law (not
-the dyadic residue collisions, which are a different quantity).
-
-**What is already in hand (EXACT).** Exact BBP transport costs at most a factor
-two; the all-gain stationary-law classification is elementary and needs no entropy
-premise; all-rank and source-matching moving-prime controls preserve the scope of
-the reduction. The classical upper-only frequency criterion is only a motivation.
-
-**Debt.** Prove the subexponential collision bound **with real-circle, prime-window
-coverage** and whatever global transport is needed; dyadic residue collisions do
-**not** substitute.
-
-**Implication if discharged.** A subexponential trimmed collision excess bounds
-the second moment of the selected occupation, forcing $S_N(h)=o(N)$ through the
-#278 reduction. **Status: OPEN.**
+Authentic real-circle transport and the original windows matter in each route. Dyadic residue collisions cannot be substituted.
 
 ---
 
