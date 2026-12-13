@@ -64,6 +64,14 @@ The first program tested 185,493 ternary mode cases and 300 exact rational spect
 
 The [return calculation](../../GEOMETRY_FRONTIER.md#what-a-finite-hidden-sector-has-to-return) has a separate checker. In 48,616 permutation and aperture cases it counted accessible hidden sites directly from cycles and via return delays. Of these, 44,450 admitted leakage. This repeats the donor's input family. In 105 rational orthogonal splits from Householder reflections it also verified both finite residuals at 805 cutoffs. Those identities retain the unobserved tail. The infinite sum follows from the stated finite-dimensional argument. The bilateral shift falsifies the unrestricted extension.
 
+## Future tests and the hidden record
+
+[Source article](../../../research/2026-12-12/principia_daemonis/README.md) · [Additional results](../../CUCC.md#safe-forgetting-under-a-declared-family-of-future-tests) · [Checks and raw outputs](forgetting.tar.gz). After checking SHA256SUMS, use Node on probe.mjs and native_return.mjs and Python with assertions on independent.py and nonuniform.py. Compare with probe.json, return.json, replay.json and nonuniform.json.
+
+The source programs reproduced 33,100 finite machines, 4,374 thermal cases, 128 exact BBP seed comparisons, 264,625 injections and 391,893 actual shortened steps on the delayed-return families. These counts come from distinct tests on related constructions. The extension checked 14,815 routings across 289 nonuniform or uniform instances by integer majorization and products of integer powers. A correlated full-marginal bath gives a direct counterexample to the unqualified counting argument.
+
+[Additional frozen logs](diagonalis-diodorum.tar.gz) contain 49ad13cd (charged) and ed979474 (rel908). Both passed all four required gates without skips. An interrupted earlier run at ed979474 (release) is retained separately. It stopped during an environment restart and has no root verdict. Only the completed repeated run supplies the claim. The hosted runs at earlier heads were superseded by updated PR heads. The current check and merge receipts are on the integration PRs linked from [#906](https://github.com/femboy2112/SUCC/pull/906).
+
 ## Reproduce in a full checkout of this edition
 
 Use the project test extras and the pinned Lean toolchain. Run the block in a fresh shell. For the selected-phase check, set `DEPS` to the prepared Mathlib project matching the checked-in manifest. See the [Mathlib workflow](../../../.github/workflows/mathlib_bridge.yml). In the receipts, `drivers/focused` gives the exact discovery patterns and `drivers/ci.py` gives the workflow selection. The extracted `source-audit.py` uses Git and relative paths from the repository root.

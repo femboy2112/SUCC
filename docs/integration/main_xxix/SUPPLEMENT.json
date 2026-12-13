@@ -1,8 +1,8 @@
 {
   "prior": "6f8f335ba828114956f8e5c8d342cfcd927ab9b3",
-  "observed_utc": "2026-12-13T01:45:23Z",
-  "branches": 911,
-  "pulls": 892,
+  "observed_utc": "2026-12-13T01:58:28Z",
+  "branches": 913,
+  "pulls": 893,
   "donors": [
     {
       "branch": "research/principia-diagonalis-cucc-2026-12-12",
@@ -63,6 +63,21 @@
       "prefix": "research/2026-12-12/principia_semiconductorum/",
       "evidence": "https://github.com/femboy2112/SUCC/tree/9518819a25a01a21aa40cdfd87ce45197d508fae",
       "disposition": "CHILD_OF_909"
+    },
+    {
+      "branch": "research/principia-daemonis-2026-12-12",
+      "pr": 911,
+      "title": "PRINCIPIA DAEMONIS — minimally visible forgetting, thermal debt and anchored causal circuitry",
+      "tip": "c93b1ae97bf5c2b9ce8ee585e2401bd8435935fa",
+      "from": "9518819a25a01a21aa40cdfd87ce45197d508fae",
+      "state": "open",
+      "draft": true,
+      "base": "research/principia-semiconductorum-2026-12-12",
+      "base_sha": "9518819a25a01a21aa40cdfd87ce45197d508fae",
+      "updated_utc": "2026-12-13T01:54:55Z",
+      "prefix": "research/2026-12-12/principia_daemonis/",
+      "evidence": "https://github.com/femboy2112/SUCC/tree/c93b1ae97bf5c2b9ce8ee585e2401bd8435935fa",
+      "disposition": "CHILD_OF_910"
     }
   ],
   "first_merge": "097d3e1f93a060934c0ac14a606e2fb96df3ec43",
@@ -70,7 +85,10 @@
   "integration_pr": 908,
   "prior_head": "5a626589799eb6f1dcdcacfbe7312fa978b973ec",
   "snapshot_sha256": {
-    "BRANCH_REFRESH.tsv": "dca3c69bf621b5ae4af4fe5c3b0c3b48d9356b4cd4cc9b18510821a5a521d912",
-    "PR_REFRESH.tsv": "1d92c754d76b70044cc964809a3a5eab42890fa28374d3237c0072113c33311c"
+    "BRANCH_REFRESH.tsv": "e7f8aaa62e0ad21962c0da9250a1b12c6d1696fb0fc027077412f9486789dfea",
+    "PR_REFRESH.tsv": "69524cafc53d2d096c0091c940a3287dae034b60de549531244e574a4cbe2fe2"
+  },
+  "alias_at_cut": {
+    "research/principia-actionis-2026-12-12": "c93b1ae97bf5c2b9ce8ee585e2401bd8435935fa"
   }
 }

@@ -8,11 +8,11 @@ The main-repository edition is browsable directly. **Separate GitHub Wiki public
 
 | Object | Verified value |
 |---|---|
-| Native revision in the [incremental bundle](integration/main_xxix/wiki.bundle) | `2def4738391a1aa4bd500899b1207dad52424fd3` |
-| Native tree | `c8dfd8a6523039c18b802b006d4ade4917b01eb8` |
+| Native revision in the [incremental bundle](integration/main_xxix/wiki.bundle) | `57f3a9b83cf072b7a5bcf67bf737f3bc47e19089` |
+| Native tree | `40113582fc6b3b1d04e5d27db7efba06779288a1` |
 | Structure | 57 Markdown files including the sidebar and footer. All previous pages survive. Volumes IV–VII add the fellowship, geometry, Collatz and selected π |
 | Navigation | 1,006 links between pages. All pages reachable from the home page and shared navigation |
-| Provenance | 272 registered entries across 264 origins. 354 historical links resolve against pinned commits. The other 373 links resolve against this edition |
+| Provenance | 273 registered entries across 265 origins. 356 historical links resolve against pinned commits. The other 375 links resolve against this edition |
 | Rehearsal | Fetched the bundle into a second clean public clone, fast-forwarded, then checked the repository rendering and links |
 
 The [renderer](integration/main_xxix/wiki.py) converts the wiki links for repository browsing. The native commit retains GitHub Wiki syntax. To check the publication using an independent wiki clone, run from the root of a full SUCC clone. Choose an unused destination. A changed remote tip needs reconciliation before publication.
@@ -25,7 +25,7 @@ test "$(git -C "$wiki" rev-parse HEAD)" = 72256e15ae3dacafd9c2e2de3ea4bc8b62b8b0
 bundle="$PWD/docs/integration/main_xxix/wiki.bundle"
 git -C "$wiki" bundle verify "$bundle"
 git -C "$wiki" fetch "$bundle" refs/heads/master
-test "$(git -C "$wiki" rev-parse FETCH_HEAD)" = 2def4738391a1aa4bd500899b1207dad52424fd3
+test "$(git -C "$wiki" rev-parse FETCH_HEAD)" = 57f3a9b83cf072b7a5bcf67bf737f3bc47e19089
 git -C "$wiki" merge --ff-only FETCH_HEAD
 python docs/integration/main_xxix/wiki.py "$wiki"
 ```

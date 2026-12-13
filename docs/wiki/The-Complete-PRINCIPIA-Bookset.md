@@ -71,7 +71,7 @@ Read the parts top to bottom; each page carries **← Previous / Next →** link
 | 7 | [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md) | A static carrier, evolving frames, uncertainty, relative curvature, hidden feedback and horizon access. |
 | 8 | [Collatz and coverage](Bookset-Vol-VI-Collatz-and-Coverage.md) | Directed paths, fixed clocks, return denominators and the missing height bound for a selected integer. |
 | 9 | [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md) | Fair-bit and Gaussian generation, marked BBP transport, prime projections and the remaining signed correlation. |
-| 10 | [Origin Crosswalk](Bookset-Origin-Crosswalk.md) | One route for each of the 264 registry origins, with links to the manuscripts. |
+| 10 | [Origin Crosswalk](Bookset-Origin-Crosswalk.md) | One route for each of the 265 registry origins, with links to the manuscripts. |
 
 ---
 

@@ -26,6 +26,8 @@ Compare exact binary and trit histograms throughout a ripple with one additional
 
 [SEMICONDUCTORUM](../../GEOMETRY_FRONTIER.md#what-a-finite-hidden-sector-has-to-return) suggests checking the first moment of return weights against the reachable dimension as the aperture grows. Log the exact off-diagonal blocks and retain contact with the selected parity word. Use an infinite shift, a weak rotation and the visible reset as separate controls. For π, test the [first primitive impedance level](../../PI_NORMALITY_FRONTIER.md#testing-the-selected-source-at-one-real-frequency) at fixed positive frequency with the complete BBP phase. The same test must detect a locked tape. A fit on the fair controller ensemble cannot replace it.
 
+Run [the delayed-retrieval family](../../COLLATZ_FRONTIER.md#how-long-a-ternary-label-can-disappear) against any proposed compression. Admit a later parity probe and compare the revised quotient with the old one. Repeat at fixed initial height. For the BBP tape, distinguish exact unwrapped origins before assigning any observed loss to a physical reset.
+
 ## What would change the verdict?
 
 A counterexample to a displayed identity reopens the affected local proof. A finite improvement narrows the tested region. A uniform source-specific estimate or a well-founded compiler with a complete domain proof changes the arithmetic ledger. Missing access or missing bounds remain explicit. For [RH](../../RH_HANDOFF.md) require the signed completed test class independently, including negative controls. File the next manuscript, executable, raw receipt and exact parent together. Register the source before using its claim number in another argument.

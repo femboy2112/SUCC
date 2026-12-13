@@ -215,6 +215,12 @@ Each count is the full number of ternary units. For $1\le s\le4$ the endpoint is
 
 **Selection control.** At $M=3$ from class 1 the three-tick word 100 reaches class 2. It is realized by 13, which goes through 20 and 10 to 5. The integer 1 has the same starting residue but its three labels are 101. The graph cannot choose the word for that specific integer. Even synchronous reachability leaves universal coverage open. [Replay results and negative controls](integration/main_xxix/VALIDATION.md#directed-reachability-and-fixed-clocks).
 
+## How long a ternary label can disappear
+
+[DM-08](../research/2026-12-12/principia_daemonis/NATIVE_RETURN.md) supplies a family of actual positive inputs. Take $x_h=2^Lh-1$ for $1\le h\le 3^k$ with $L\ge k\ge1$. Induction gives $T^j(x_h)=3^j2^{L-j}h-1$ through time $L$. Each earlier input is odd. The initial ternary labels modulo $3^k$ cover all residues. From tick $k$ through tick $L$ they all read $-1$. The next $r$ parity bits determine $3^L h-1$ modulo $2^r$, hence $h$ modulo $2^r$. The exact worst-case retrieval depth is $\lceil k\log_2 3\rceil$ bits after the common prefix.
+
+Two inputs can thus be invisible to this ternary probe for as long as desired. This changes the input heights with $L$. It does not give an arbitrarily long delay for a fixed finite set of starting integers. More generally, the first $m$ parity bits and the **initial** ternary residue modulo $3^k$ identify exactly the class modulo $2^m3^k$. The final residue alone can already have lost information. Every pair of distinct integers eventually differs in a parity experiment. The multiplier-five control also permits delayed retrieval, so the phenomenon cannot decide capture at 1.
+
 ## Survivor, spectral and proof audit
 
 **SUPERSTITUM #881.** [ST-01–03](../research/2026-12-11/principia_superstitum/PRESSURE.md) obtains order $m^{-3/2}2^{-\delta m}$ for strict coefficient survival under iid gap weights $2^{-a}$, with $\theta=\log_2 3$ and $\delta=\theta-\theta\log_2\theta+(\theta-1)\log_2(\theta-1)$. The recurrence uses the classical strict-positive fluctuation identity. [ST-05–06](../research/2026-12-11/principia_superstitum/SOURCE.md) retains $x\le B_i/(2^{K_i}-3^i)$ at every positive denominator on an actual no-descent prefix. The error of one count per residue class becomes material at fixed seed. A reference entropy deficit is a necessary cost, with no source-specific upper bound yet.

@@ -1,6 +1,6 @@
 # The PRINCIPIA library
 
-Start with the [encyclopedia bookset](../wiki/The-Complete-PRINCIPIA-Bookset.md) for intuition or the [packet directory](PACKETS.md) for proofs. **Main XXIX** indexes 264 origins, with 272 reading entries. The [source crosswalk](../wiki/Bookset-Origin-Crosswalk.md) includes both reconstructed and original packet names. A book can span several packets, and one PR can contain several books.
+Start with the [encyclopedia bookset](../wiki/The-Complete-PRINCIPIA-Bookset.md) for intuition or the [packet directory](PACKETS.md) for proofs. **Main XXIX** indexes 265 origins, with 273 reading entries. The [source crosswalk](../wiki/Bookset-Origin-Crosswalk.md) includes both reconstructed and original packet names. A book can span several packets, and one PR can contain several books.
 
 - [CUCC and the fellowship](../CUCC.md) connects CONIUNCTIONIS, COMPLETIONIS and the computational books.
 - [Geometry](../GEOMETRY_FRONTIER.md) follows the static carrier through local frames, operator domains, transport and candidate actions.

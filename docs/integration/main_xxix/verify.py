@@ -243,7 +243,7 @@ def supplement(write):
         require(branches.get(branch, old) == old and pulls.get(number,old) == old, row)
         branches[branch] = pulls[number] = tip
         require(tip in all_history and prior in all_history, row)
-        comparison = {909: delta["first_merge"], 910: pins[909]["head"]}.get(number, prior)
+        comparison = {909: delta["first_merge"], 910: pins[909]["head"], 911: pins[910]["head"]}.get(number, prior)
         require(git('merge-base',tip,comparison).decode().strip() == old, row)
         commits = git('log','--topo-order','--reverse','--format=%H %T %P',old+'..'+tip)
         require(commits, 'empty supplement')
@@ -274,6 +274,7 @@ def supplement(write):
     first_parents = git("show", "-s", "--format=%P", first).decode().split()
     require(first_parents == [branches["main"], delta["prior_head"]], first_parents)
     require(tree(first) == tree(delta["prior_head"]), "first merge tree")
+    branches["research/principia-actionis-2026-12-12"] = pulls[911]  # alias at this observation
     branches["main"] = first
     branches["integration/main-xxix-magna-cucc"] = integration
     pulls[906] = delta["prior_head"]
@@ -285,7 +286,7 @@ def supplement(write):
     require(len(pr_rows) == len(pulls)
             and {int(r["number"]): r["head"] for r in pr_rows} == pulls, "PR refresh")
     require(set(branches.values()) | set(pulls.values()) <= all_history, "all refreshed tips")
-    require({int(r["number"]) for r in pr_rows if r["state"] == "open"} == {900,908,909,910},
+    require({int(r["number"]) for r in pr_rows if r["state"] == "open"} == {900,908,909,910,911},
             "open at observation")
     dispositions = [r for r in pr_rows if "#issuecomment-" in r["evidence"]]
     first_ancestors = set(git("rev-list", first).decode().split())
@@ -307,18 +308,18 @@ def supplement(write):
     active = {int(r['number']) for r in indexed_rows("PR_DISPOSITIONS.tsv")
               if r["state"] == "open" and r["disposition"] != "INTEGRATION"}
     # Do not credit a child of the first merge with originating those donors.
-    active.update(row["pr"] for row in delta["donors"] if row["pr"] not in {909,910})
-    late, child = 909, 910
+    active.update(row["pr"] for row in delta["donors"] if row["pr"] not in {909,910,911})
+    late, child, last = 909, 910, 911
     require(git("merge-base", pulls[late], first).decode().strip() == first, "post-merge parent")
-    require(set(git("merge-base","--independent",*(pulls[n] for n in sorted(active | {late,child})))
-                .decode().split()) == {pulls[900],pulls[child]}, "effective ancestry")
+    require(set(git("merge-base","--independent",*(pulls[n] for n in sorted(active | {late,child,last})))
+                .decode().split()) == {pulls[900],pulls[last]}, "effective ancestry")
     tip_to_pr = {pulls[n]:n for n in sorted(active)}
     maximal = git("merge-base","--independent",*tip_to_pr).decode().split()
     ancestors = {tip_to_pr[tip]: set(git('rev-list',tip).decode().split()) for tip in maximal}
     manuscripts = defaultdict(list)
     for line in (HERE / "../../principia/SOURCE_INDEX.jsonl").read_text(encoding="utf8").splitlines():
         r = json.loads(line)
-        if r["origin"].isdigit() and int(r["origin"]) in (active | {late,child}) and r["path"].endswith("/README.md"):
+        if r["origin"].isdigit() and int(r["origin"]) in (active | {late,child,last}) and r["path"].endswith("/README.md"):
             require(live[r["path"]][1] == r["blob"], r["path"])
             manuscripts[int(r["origin"])].append(r["path"])
     rows = []
@@ -338,6 +339,10 @@ def supplement(write):
     rows.append((child, pulls[child], "CHILD_OF_909", str(child),
                  ",".join(sorted(manuscripts[child])),
                  "https://github.com/"+spec["repository"]+"/pull/"+str(child)))
+    require(pins[last]["head"] == pulls[last] and manuscripts[last], "hidden record origin")
+    rows.append((last, pulls[last], "CHILD_OF_910", str(last),
+                 ",".join(sorted(manuscripts[last])),
+                 "https://github.com/"+spec["repository"]+"/pull/"+str(last)))
     listing = table("pr head disposition via_pr manuscript_paths evidence",rows)
     dest = HERE / 'CURRENT_DONORS.tsv'
     if write:

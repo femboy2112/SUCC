@@ -89,6 +89,14 @@ Four circuit comparisons help keep the questions separate.
 
 The comparisons specify which measurement is being made. Turning them into a physical identification would require a physical model and evidence.
 
+## Is it safe to forget a label?
+
+Suppose you see only remainders modulo three. Start with 7, 15 and 23. They have different remainders. After one shortened Collatz step they become 11, 23 and 35. All three now read 2 modulo three. They continue to match for two more steps, reaching 26, 53 and 80.
+
+Now watch the next two parity bits. You get even–odd, odd–even and even–even. The labels return. A summary designed only for the ternary report would have merged three states that a later experiment can distinguish. [DAEMONIS](https://github.com/femboy2112/SUCC/blob/c93b1ae97bf5c2b9ce8ee585e2401bd8435935fa/research/2026-12-12/principia_daemonis/README.md) shows how to make the delay arbitrarily long by choosing larger starting numbers. The [general calculation](../../docs/COLLATZ_FRONTIER.md#how-long-a-ternary-label-can-disappear) gives the exact number of bits required.
+
+Three quantities need different experiments. How much uncertainty did the observer discard? How much of the signal is still visible? How much physical energy reached a bath? A reversible change of coordinates can hide a signal from one detector without erasing its record. Even a bath that looks random can be correlated with the information it receives. The [packing rule and bath example](../../docs/CUCC.md#safe-forgetting-under-a-declared-family-of-future-tests) explain why that initial correlation matters.
+
 ## Connectivity as a test
 
 [DIFFUSIONIS](https://github.com/femboy2112/SUCC/blob/7d4d9e4143469e3ef26cefecb8fe4c312ba0f4da/research/2026-12-11/principia_diffusionis/README.md) asks how much of a selected record can be matched to a different predecessor with the same future suffix. [CONNECTIVITATIS](https://github.com/femboy2112/SUCC/blob/e7ad3c343663f4cfc2f9a7dbd9bf0dfb698b430d/research/2026-12-11/principia_connectivitatis/README.md) limits the lag allowed for the match. A graph may contain every possible edge while the selected path repeatedly uses one. Count actual unmatched records at each declared depth and lag. The required large-shell control is **open**.
