@@ -4,9 +4,13 @@
 
 [Concepts](CONCEPT_CROSSWALK.md) · [Claim audit](CLAIM_AUDIT.md) · [Validation](VALIDATION.md) · [Registry](../../principia/REGISTRY.md) · [Wiki revision](../../WIKI_PUBLICATION_MANIFEST.md)
 
+## Live continuation after the first merge candidate
+
+While #906 was validating [DG-128–134](../../COLLATZ_FRONTIER.md#decoder-rings-and-the-precision-of-a-modular-witness), #900 supplied the [cyclic obstruction packet](../../../research/2026-12-12/principia_diagonalis/CYCLIC_FORCING_OBSTRUCTION.md). The [effective donor table](CURRENT_DONORS.tsv), [cumulative observations](SUPPLEMENT.json), [supplemental graph](SUPPLEMENT_DAG.tsv) and [file checks](SUPPLEMENT_CHANGES.tsv) include the new head. The live PR state changes after this cut are recorded in the [integration timeline](https://github.com/femboy2112/SUCC/pull/906). The two earlier #900 checkpoints remain exact ancestors. The new chapter and four standalone lab files are unmodified. See the [proof supplement](../../COLLATZ_FRONTIER.md#cyclic-obstructions-and-what-the-block-period-pays).
+
 ## Effective donor dispositions
 
-[CURRENT_DONORS.tsv](CURRENT_DONORS.tsv) gives a single table for the 50 open donors observed across both cuts. It records the effective head, all containing maximal PRs and every manuscript entry path. The verifier recomputes the list, checks every head against the registry and verifies the live manuscript blobs. The pre-closure states stay in the original and supplemental tables. [PR #906](https://github.com/femboy2112/SUCC/pull/906) records the final remote states.
+[CURRENT_DONORS.tsv](CURRENT_DONORS.tsv) gives a single table for the 50 open donors observed across the cuts. It records the effective head, all containing maximal PRs and every manuscript entry path. The verifier recomputes the list, checks every head against the registry and verifies the live manuscript blobs. The pre-closure states stay in the original and supplemental tables. [PR #906](https://github.com/femboy2112/SUCC/pull/906) records the final remote states.
 
 The decoder continuation on #900 arrived during the first frozen run on [2753450d](https://github.com/femboy2112/SUCC/commit/2753450d1ddbc36b2793e2210ccbdcf2dc8cfd5c). Its updated tip, parent order and per-file objects are in the cumulative supplement. The observation below describes the first seven added files. The [decoder comparison](../../COLLATZ_FRONTIER.md#decoder-rings-and-the-precision-of-a-modular-witness) and [extra checks](VALIDATION.md#decoder-follow-up) cover the subsequent work.
 

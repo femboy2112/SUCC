@@ -32,6 +32,12 @@ The [first frozen checkout](first-frozen.tar.gz) passed all four required gates 
 
 The [decoder receipts](decoder.tar.gz) retain the Node result, the independent Python matrix log and a separate binary-lifting replay. Run Python on decoder_audit.py in the extracted directory. The Node run enumerated 8,032 primitive words through length 12 with four multiplier choices. The rational-matrix check solved 904 systems and checked 568 modular cases. The lifting replay included 12,535 cyclic quotient checks, 11,175 transient checks and an extension to length 16 for multiplier 3. These counts overlap. See the [direct prime-power controls](decoder_controls.py) for an explicit failure at 361.
 
+## Cyclic obstruction continuation
+
+[Five-file donor](../../../research/2026-12-12/principia_diagonalis/CYCLIC_FORCING_OBSTRUCTION.md) · [Raw outputs, checksums and two further replays](cyclic.tar.gz). Extract the archive and run Python with assertions enabled on cyclic_audit.py and block_audit.py from that directory. The four donor outputs are cyclic.json (Node rotations), cycle.json (Python census), block.json (Python carries) and palette.json (Node palettes). The independent code uses integer prefix lifting, rotated block signals and arithmetic checks. Shared inputs and overlapping cases limit independence.
+
+All four probes passed. Of 17,532 localized tests, the direct size check excluded 17,029, trimming excluded 17,280 and the geometric gcd excluded 17,530. The two residual tests both cancelled 73 and failed the second factor. Comparing with the range-only test on 38,552 arithmetic block lists gave 1,296 additional exclusions under the period conditions. The proof uses an injective signal alphabet modulo the binary scale. The noninjective list (0,1,3) at scales 2 and 1 is an explicit failure outside this hypothesis. The palette script discards its first accumulator before the indexed calculation. Only the second computation determines its result. No asymptotic assertion rests on the counts.
+
 ## Reproduce in a full checkout of this edition
 
 Use the project test extras and the pinned Lean toolchain. Run the block in a fresh shell. For the selected-phase check, set `DEPS` to the prepared Mathlib project matching the checked-in manifest. See the [Mathlib workflow](../../../.github/workflows/mathlib_bridge.yml). In the receipts, `drivers/focused` gives the exact discovery patterns and `drivers/ci.py` gives the workflow selection. The extracted `source-audit.py` uses Git and relative paths from the repository root.

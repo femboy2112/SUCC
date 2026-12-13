@@ -8,6 +8,8 @@ Try **adaptive forward depth** or a different well-founded rank. For a smaller s
 
 The [new partition test](../../COLLATZ_FRONTIER.md#a-clock-obstruction-for-the-partition-test) also rules out clocks below the displayed resource floor. Try to bound the unnormalized missing-label product on a specified feasible schedule. First test it on 27 at shortened depths 28 and 70 and on the distinct cycle for the modified multiplier. Any argument using just the normalized cyclic spectra fails this control.
 
+For periodic alternatives, test whether primitive words have a short unequal rotation or a decomposition into equal-length, equal-weight blocks of large least period. The [period bound](../../COLLATZ_FRONTIER.md#cyclic-obstructions-and-what-the-block-period-pays) then gives an obstruction. Keep the 73 cancellation and the noninjective palette as controls. A separate route is needed for words without the assumed decomposition and for nonrepeating escape.
+
 ## 2. Attack a signed BBP correlation
 
 Keep $U_0=0$, all four signed fractions and all carries. [PE-07](../../PI_NORMALITY_FRONTIER.md) cannot use small total variation on every late shell. For a good prime, bin the true complementary phases and measure cancellation of the corresponding primary phases *inside each bin*. Preserve full chronology and a separately shuffled control. The sufficient R1 test asks for two positive-density groups in one complement arc but antipodal primary arcs. The stronger sufficient test takes the large-shell limit before refining the bins. Include the inverse weighting and the changed-seed lock. Do not replace the estimate by a search over many unmarked modes. [TARGET PS](../../principia/PROOF_SPINE.md) stays the direct all-shell target.

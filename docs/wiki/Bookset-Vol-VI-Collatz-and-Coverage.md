@@ -88,7 +88,15 @@ A proposed repeating story has to bring its starting value back to itself. Read 
 
 A reader testing modulo 5 finds no conflict. Another testing modulo 19 gets the same answer. Those are all the primes in 1805. But $`1805=5\cdot19^2`$, and the right side contains only one factor of 19. A reader who can resolve the second power sees the obstruction. The exact answer is $`56/19`$, a rational cycle that no integer realizes. This is one reason Sam must keep the resolution of a successful test in the record.
 
-[Source and exact checks](https://github.com/femboy2112/SUCC/blob/774ec9a470ca28aa7473f294b0c9ee84d21925a9/research/2026-12-12/principia_diagonalis/decoder_rings_independent.py) · [The four controls](../../docs/COLLATZ_FRONTIER.md#decoder-rings-and-the-precision-of-a-modular-witness)
+[Source and exact checks](https://github.com/femboy2112/SUCC/blob/774ec9a470ca28aa7473f294b0c9ee84d21925a9/research/2026-12-12/principia_diagonalis/decoder_rings_independent.py) · [Arithmetic controls](../../docs/COLLATZ_FRONTIER.md#decoder-rings-and-the-precision-of-a-modular-witness)
+
+## A cancelled factor can hide a second test
+
+Take the two six-tick histories 101000 and 000011. Each has two odd steps. Their signals are 7 and 80. Look at a proposed cycle made by putting them end to end. The common length and odd count give two scales, 64 and 9. The difference of the signals is 73, exactly the sum of those scales. One part of the return condition cancels completely.
+
+Does that give an integer cycle? The whole denominator before reduction is $`64^2-9^2=73\cdot55`$. The signal for the joined word is $`9\cdot7+64\cdot80=73\cdot71`$. The proposed starting value is $`71/55`$. It still fails. Comparing the state at the ends of blocks can miss what fixes the state itself.
+
+The [cyclic obstruction manuscript](https://github.com/femboy2112/SUCC/blob/a2ec0dcee665a7630e7054b5db2f54bab2d7c704/research/2026-12-12/principia_diagonalis/CYCLIC_FORCING_OBSTRUCTION.md) develops this test. The [period bound](../../docs/COLLATZ_FRONTIER.md#cyclic-obstructions-and-what-the-block-period-pays) uses the number of distinct block rotations. Neither test says that every possible cycle admits the required blocks.
 
 ## What could still survive?
 

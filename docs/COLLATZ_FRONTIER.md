@@ -253,6 +253,63 @@ Thus the obstruction class of $w$ has order $q=|\Delta|/\gcd(\Delta,B)$, the red
 
 For $h=3$ and any reduced odd denominator $3^d q$, $3\nmid q$, one forward step preserves $q$ and replaces $d$ by $\max(0,d-e)$ for parity $e$. This follows by cancellation in the even or odd numerator. A prefix leading to a decoded period cannot repair a nontrivial core. [Direct modular checks and arithmetic controls](integration/main_xxix/decoder_controls.py) reproduce the examples above with the marked recursions (the phase endpoint example follows by applying the map once). These tests decide individual marked words. They give no bound on the periods that must be examined and do not address aperiodic escapes.
 
+### Cyclic obstructions and what the block period pays
+
+Use [DG-135–142](../research/2026-12-12/principia_diagonalis/CYCLIC_FORCING_OBSTRUCTION.md) with the [rotation probe](../research/2026-12-12/principia_diagonalis/cyclic_obstruction_probe.mjs), [word replay](../research/2026-12-12/principia_diagonalis/cycle_obstruction_probe.py), [carry checks](../research/2026-12-12/principia_diagonalis/block_carry_probe.py) and [palette checks](../research/2026-12-12/principia_diagonalis/block_palette_probe.mjs). The following local deductions use multiplier 3 and chronological bits. Write $B$ for the literal affine numerator.
+
+**Exact rotation test.** Let $w=uv$ have length $p$ and weight $0<s<p$, with prefix $u$ of length $k$ and weight $t$. Write $\Delta=2^p-3^s$, $g=\gcd(\Delta,B(w))$, $q=|\Delta|/g$. Block composition gives
+
+$$
+2^kB(vu)-3^tB(uv)=\Delta B(u).
+$$
+
+If $vu\ne uv$, remove the common prefix and suffix of the two strings and write $\delta$ for the difference of the remaining signals. This removes only powers of 2 and 3 from the full difference. Both are units modulo $\Delta$. Subtracting $2^kB(uv)$ gives
+
+$$
+\gcd(\Delta,\delta)=g\,\gcd(q,2^k-3^t).
+$$
+
+For $a=|ks-pt|>0$, the extra factor divides both $2^a-1$ and $3^a-1$ by eliminating powers between $2^p\equiv3^s$ and $2^k\equiv3^t$. Thus it is 1 for $a=1,2,3$. At $a=4$, take 00111 and $k=3$. Here $\Delta=5$, $g=1$, but $B$ changes from 76 to 31 and the difference has gcd 5 with $\Delta$.
+
+**A local change to a repetition.** Let $U$ have length $\ell$ and weight $0<s<\ell$. Set $X=2^\ell$, $Y=3^s$, $H=X-Y$, $C=(X^r-Y^r)/H$. Replace $t$ of $r$ consecutive copies, $0<t<r$, by a different string $V$ of the same length and weight as $U^t$. For $Z=B(VU^{r-t})$ and $\delta=B(V)-B(U^t)$,
+
+$$
+Z=C B(U)+Y^{r-t}\delta,\qquad
+g_C=\gcd(C,\delta),\qquad
+q(VU^{r-t})=\frac C{g_C}\,\frac{|H|}{\gcd(H,Z/g_C)}.
+$$
+
+Indeed $Y$ is a unit modulo $C$ and $C/g_C$ is coprime to $Z/g_C$. Common-prefix and suffix trimming again preserves $g_C$. Both factors matter. For 101000 and 000011 with $r=2,t=1$, the difference is $73=C$ and the remaining denominator is 55.
+
+A sufficient bound for **either sign of $H$** is $8(r-1)\ge11t$. Moving a 1 one place later across a 0 increases $B$ by a positive power product of 2 and 3. Thus the extreme arrangements put all ones first or last. Distinct fixed-length words have distinct $B$ by successively reading its parity and removing the first bit using $B(ew)=e3^{|w|_1}+2B(w)$ at known weight. With $M=\max(X,Y)$,
+
+$$
+0<|\delta|\le(2^{t(\ell-s)}-1)(3^{ts}-2^{ts})
+<X^t(3/2)^{st}<M^{11t/8}\le M^{r-1}<C
+$$
+
+since $(3/2)^8<3^3$. This forces $q>1$. The sharper exponent $1+\log_3(3/2)$ also works by retaining the strict inequality before $M^{11t/8}$.
+
+**Period-sensitive carry bound.** More generally use coprime integers $X>Y\ge1$ and nonconstant integer block signals $b_0,\ldots,b_{r-1}$ of least cyclic period $d$. Assume distinct signal values have distinct residues modulo $X$. This holds for fixed length and weight at $X=2^\ell$ because $B\bmod X$ determines the parity cylinder via $3^s n+B\equiv0\bmod X$. Put $R=\max b_i-\min b_i$, $H=X-Y$, $C=(X^r-Y^r)/H$, $Z_j=\sum_{i=0}^{r-1} b_{j+i}X^iY^{r-1-i}$ with cyclic indices, $q_C=C/\gcd(C,Z_0)$. Then
+
+$$
+q_C R\ \ge\ H(d-1)+2Y,\qquad q_C R\ \ge\ 2X+Y\quad(d\ge3).
+$$
+
+To prove it, $XZ_{j+1}=YZ_j+HC b_j$ implies that all $A_j=q_C Z_j/C$ are integers since $X$ is a unit modulo $C$. They agree modulo $H$ since $X\equiv Y$ is a unit there. Put $h_j=(A_j-A_0)/H$. Then
+
+$$
+q_C b_j-A_0=Xh_{j+1}-Yh_j.
+$$
+
+Equal $h_j$ determine equal $b_j$ modulo $X$ since $q_C$ is a unit there. Injectivity therefore forces the same signal, the same next $h$, and identical subsequent lists. Conversely identical rotations have equal $h$. Thus there are $d$ distinct integers $h_j$, of width at least $d-1$. On entering their maximum, the right side is at least $H\max h+Y$. On entering their minimum it is at most $H\min h-Y$. With $W=\max h-\min h$, subtraction gives $q_C R\ge HW+2Y$.
+
+For $d\ge3$ we have $W\ge2$. If either entry jumps at least two units, the bound improves to $HW+3Y\ge2X+Y$. Otherwise there must be both an upward and a downward jump of size at least two somewhere in the cycle. Indeed if all upward jumps were unit steps, then starting at the minimum the distinct integers would have to ascend consecutively to the maximum and jump straight back. The same argument applies after sign reversal. Since $Xh_{j+1}-Yh_j=Hh_j+X(h_{j+1}-h_j)$, those two jumps give $q_C R\ge4X-HW$. Averaging this with $HW+2Y$ proves the second bound. Dropping injectivity fails at $X=2,Y=1,b=(0,1,3)$, where $d=3$, $q_C=1$, $R=3$.
+
+For two distinct signals with difference coprime to $C$, normalize them to 0 and 1. Translation adds a multiple of $C$ to $Z_0$ and the difference is a unit, so $q_C$ is unchanged. The same bound then holds with $R=1$. These are tests for marked words with a specified block decomposition. They neither force such a decomposition for an arbitrary source nor exclude an aperiodic escape.
+
+**Limits of the tests.** A unit geometric denominator means that the boundary displacements are integral. They need not be zero. Keep the positive integral exception of repetitions and rotations of 01 in the mechanical family. A short difference of signals is also unnecessary for an obstruction. For 00101111 one has $p=8$, $s=5$, $\Delta=13$, $B=1364$ and $q=13$. Of the 28 pairs of rotations, the smallest absolute trimmed difference is 17. The strict size comparison fails throughout. The exact gcd test succeeds. Coprime length and weight rule out a nontrivial partition into equal-length, equal-weight blocks. The [replay archive](integration/main_xxix/cyclic.tar.gz) includes this control.
+
 ### How fast can the first-hit wavefront grow?
 
 **Main XXIX · local theorem with a finite integer certificate.** Put $a=133/100$, $b=267/200$. For all $n\ge4$, and for the reverse binary history space $K$ of CY-03,
