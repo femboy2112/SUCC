@@ -4,7 +4,7 @@
 
 Find a PR number or title with your browser's search. Each numbered row opens its source at the recorded commit. DIS, ML and FQR are recovered or research references without a numbered PR. The [registry](../../docs/principia/SOURCES.tsv) records the comparison base. The [packet register](../../docs/principia/PACKETS.md) points to receipts. A chapter can discuss more than one origin and a single origin can contain several manuscripts.
 
-**Coverage** · 259 numbered origins plus three references give 262 origins. Nine manuscripts share #888. This yields 270 manuscript entries. Questions are reading prompts. “Per claim” means that the source supplies the scope for each result separately. Status labels apply to the indicated result or model. For conditions and corrections see [Theorem status](Theorem-Status-and-Open-Problems.md).
+**Coverage** · 260 numbered origins plus three references give 263 origins. Nine manuscripts share #888. This yields 271 manuscript entries. Questions are reading prompts. “Per claim” means that the source supplies the scope for each result separately. Status labels apply to the indicated result or model. For conditions and corrections see [Theorem status](Theorem-Status-and-Open-Problems.md).
 
 ## Main XXIX · Volumes IV–VII
 
@@ -80,6 +80,7 @@ These volumes follow the questions across branches. Each source is routed once h
 | 903 | [FOLIORUM — canonical Collatz leaves and constructive mixed-radix certificate compiler](https://github.com/femboy2112/SUCC/blob/333559e827626c8d87b9fb0702b656fd4b4658d6/research/2026-12-12/principia_foliorum/README.md) | Conditional tests and local arithmetic. Coverage open. |
 | 904 | [ACTIVATIONIS FOLIORUM — zero-origin certificate emitter, component wavefront and horizon defects](https://github.com/femboy2112/SUCC/blob/9fa969be2145c3eb1f7350403654d9f68ca9686e/research/2026-12-12/principia_activationis_foliorum/README.md) | Conditional tests and local arithmetic. Coverage open. |
 | 907 | [CYCLOTRONIS — first hits, cyclic spectra and the missing-label product](https://github.com/femboy2112/SUCC/blob/2afade5eb4fae9918c66f144330ac5a2e61b6e91/research/2026-12-12/principia_cyclotronis/README.md) | Local proofs with classical inputs. Coverage open |
+| 909 | [DIODORUM — which arithmetic moves can be reversed?](https://github.com/femboy2112/SUCC/blob/be1533ae050fcff2326814b7daa798a0545724e6/research/2026-12-12/principia_diodorum/README.md) | Local results on observation and modular paths. Selection remains open |
 
 ### [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md)
 

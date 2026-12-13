@@ -166,6 +166,55 @@ The target for $2^e$ is a unit equal to $-1$ modulo 3, and 2 generates the units
 
 The fellowship may relay any local halt whose co-source, word, positive domain, clock and height witness agree. An odd component at height $H$ either exits through one source or contains one cycle. Its root membership certifies the actual forward path stayed inside the aperture. The number of exits is $H/12+O(1)$ even if every fixed input eventually joins. A summable positive weight such as $(x!)^{-2}$ instead measures a decreasing unresolved mass including unseen labels. A zero limit is equivalent to convergence everywhere. No fixed precision test forces it. The altered odd rule $5x+1$ supports the same construction of addresses but has distinct accelerated cycles through 1 and 13.
 
+## A common clock for all admissible modular endpoints
+
+[DIODORUM, DI-01–05](../research/2026-12-12/principia_diodorum/README.md) classifies the directed graph at an odd modulus. Its edges $g_0(x)=x/2$ and $g_1(x)=(3x+1)/2$ use modular division. A vertex records an entire residue class. If a factor 3 is visible, every odd edge enters the ternary units and both edges keep that set invariant. Outside it, each strongly connected component is an orbit of the even permutation. Without a factor of 3 the whole graph is strongly connected. The following refinement synchronizes both clocks.
+
+**Local theorem.** Let $M=3^s m$ be odd, with $3\nmid m$. Choose any source residue $x$ and destination $y$ modulo $M$, requiring $3\nmid y$ if $s>0$. There is an integer $L=L(m)$, the same for every pair, such that some chronological word with
+
+$$
+\text{length }2L+3s,\qquad \text{odd count }L+s
+$$
+
+takes $x$ to $y$ in the graph. One can take $L=0$ for $m=1$, and $L=O((1+\log m)^2)$ otherwise. Some positive integer at most $M\,2^{2L+3s}$ in class $x$ realizes the entire word. The coefficient 3 in the ternary term is sharp for a uniform linear bound with exactly $s$ odd steps when $m=1$.
+
+**Proof on the factor coprime to six.** The two-tick choices 10 and 01 send $z$ to $(3z+c)/4$ for $c=1,2$ respectively. They have identical length and weight. From a nonempty proper set of residues their union grows by at least one element. Indeed the first image has the same size and the second translates it by the generator $1/4$. This already proves coverage at $L=m-1$. All greater pair counts also work.
+
+For the shorter bound assume $m>1$ and choose each pair by an independent fair bit. This is a counting device for constructing paths. At frequency $h\ne0\bmod m$ the modulus of the Fourier coefficient of the endpoint law is
+
+$$
+\prod_{i=0}^{L-1}|\cos(\pi t_i/m)|,\qquad
+t_i\equiv h\,4^{-1}(3/4)^i\pmod m,\qquad |t_i|<m/2.
+$$
+
+Indeed each independent increment contributes a mean of two phases separated by $2\pi t_i/m$. The deterministic initial term contributes a phase of modulus one. None of the $t_i$ vanishes, even when $h$ is a nonunit.
+
+Let $B$ be the least positive integer with $7\cdot4^{B-1}\ge m$. In every string of $B$ consecutive terms some $|t_i|\ge m/7$. Otherwise $4t_{i+1}-3t_i$ is divisible by $m$ with absolute value strictly below $m$, hence zero. Iteration forces the first term to be divisible by $4^{B-1}$, contradicting its nonzero size below $m/7$. Write $\rho=\cos(\pi/7)<1$. Fourier inversion bounds the error in each atom relative to $1/m$ by $(m-1)\rho^{\lfloor L/B\rfloor}$. In particular one may take
+
+$$
+L=\min\{m-1,\ B(1+\lfloor\log(m-1)/(-\log\rho)\rfloor)\}.
+$$
+
+Use the growth argument when the first bound wins. The second makes the relative error strictly below one. This estimate concerns the artificial pair law, with no distributional assertion about the orbit of a fixed integer.
+
+**Ternary suffix.** For a word of length $n$ and weight $j$, the endpoint is $(3^j z+B_w)/2^n$. We need a suffix that is constant with value $y$ modulo $3^s$. There is a direct $4s$ construction. Work backwards from a unit $y$. Choose $1\le e\le4$ so that $2^e y$ is 4 or 7 modulo 9. The two exponents of the required parity differ by two and give distinct values congruent to one modulo 3. Thus at least one works. Replace $y$ by $(2^e y-1)/3$, still a unit. This inverts a 1 followed by $e-1$ zeros and drops one known ternary digit. Repeat, reverse the list of blocks and pad on the left with zeros.
+
+For the $3s$ version use the following small [finite certificate](integration/main_xxix/diode.tar.gz) in short_tail.py. Its entire enumeration rule is to choose the $j$ positions of the ones, start at the stated input and compose $g_0,g_1$ in order. Record distinct residues. All outputs are units because at least one odd edge occurs.
+
+| Length | Ones | Starting values | Modulus | Distinct outputs |
+|---:|---:|---|---:|---:|
+| 3 | 1 | 0 | 3 | 2 |
+| 6 | 2 | 0 | 9 | 6 |
+| 9 | 3 | 0 | 27 | 18 |
+| 12 | 4 | 0 | 81 | 54 |
+| 12 | 4 | 1, 2 | 243 | 162 |
+
+Each count is the full number of ternary units. For $1\le s\le4$ the endpoint is independent of the input modulo $3^s$, by its slope, so the first four rows suffice. For $s>4$ use the fifth row for $y\bmod243$ to choose a last block and an input unit modulo 3. Then $(2^{12}y-B_w)/81$ is a well-defined unit modulo $3^{s-4}$, congruent to that input modulo 3. Apply induction to reach it and append the last block. The empty suffix works for $s=0$. Sharpness at $s=2$ follows already from destination 7 modulo 9. Inverting the last odd step with its following zeros requires an even gap. Gap two gives a multiple of 3 before that step, impossible after the preceding odd step. Gap four gives a preimage congruent to one modulo 3, needing a preceding gap of at least two. Length six works, for example 101000.
+
+**Putting the clocks together.** The ternary suffix is a permutation modulo $m$. Choose the prefix of $L$ pairs to hit the inverse image of $y$ there. The suffix enforces $y$ on both factors. The unique parity cylinder modulo $2^{2L+3s}$ intersects the prescribed residue class by CRT. The least positive representative gives the asserted bound. All paths at this clock have the same valuation vector and can have different additive signals.
+
+**Selection control.** At $M=3$ from class 1 the three-tick word 100 reaches class 2. It is realized by 13, which goes through 20 and 10 to 5. The integer 1 has the same starting residue but its three labels are 101. The graph cannot choose the word for that specific integer. Even synchronous reachability leaves universal coverage open. [Replay results and negative controls](integration/main_xxix/VALIDATION.md#directed-reachability-and-fixed-clocks).
+
 ## Survivor, spectral and proof audit
 
 **SUPERSTITUM #881.** [ST-01–03](../research/2026-12-11/principia_superstitum/PRESSURE.md) obtains order $m^{-3/2}2^{-\delta m}$ for strict coefficient survival under iid gap weights $2^{-a}$, with $\theta=\log_2 3$ and $\delta=\theta-\theta\log_2\theta+(\theta-1)\log_2(\theta-1)$. The recurrence uses the classical strict-positive fluctuation identity. [ST-05–06](../research/2026-12-11/principia_superstitum/SOURCE.md) retains $x\le B_i/(2^{K_i}-3^i)$ at every positive denominator on an actual no-descent prefix. The error of one count per residue class becomes material at fixed seed. A reference entropy deficit is a necessary cost, with no source-specific upper bound yet.

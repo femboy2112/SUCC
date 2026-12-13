@@ -106,6 +106,14 @@ The [Oily return clock](https://github.com/femboy2112/SUCC/blob/db75b485f93cdfc3
 
 Try moving the starting point by **one tick**. For 00011110, compare the window 000 with the next window 001. The changes have denominators 5 and 7. Their least common multiple, 35, is the full state denominator. This works whenever the bit entering the window differs from the one leaving it. The [proof](../../docs/COLLATZ_FRONTIER.md#when-a-shifted-clock-recovers-the-whole-denominator) also explains why the observer must have access to those particular phases. On an integer cycle every denominator here would already be one.
 
+## A one-way street and a choice of starting numbers
+
+Divide an even integer by two. If it was divisible by three, it still is. Now take an odd step. The result is always 2 modulo 3. Once the path leaves the multiples of three, it can never go back. This is a real one-way restriction. An observer who can write down the inverse formula still has to check whether a proposed predecessor is legal.
+
+[DIODORUM](https://github.com/femboy2112/SUCC/blob/be1533ae050fcff2326814b7daa798a0545724e6/research/2026-12-12/principia_diodorum/README.md) asks how far that observation goes. Imagine a map on which each point stands for all the numbers with the same remainder. At an odd modulus, the points left after the one-way cut can all reach each other. The [common-clock theorem](../../docs/COLLATZ_FRONTIER.md#a-common-clock-for-all-admissible-modular-endpoints) even lets us prescribe the same total number of ticks and odd steps across all permitted journeys for that modulus.
+
+Here is the catch. Both 1 and 13 leave remainder 1 on division by three. Over three ticks, 13 follows odd, even, even and lands at 5. The number 1 follows odd, even, odd and lands at 2. Their final remainders agree again. A route, a clock and both endpoint remainders can describe a perfectly real trip made by the wrong traveler. Sam has to retain the identity of the starting number.
+
 ## What could still survive?
 
 [SUPERSTITUM](https://github.com/femboy2112/SUCC/blob/9b0712340f6aef43639e9f87c795d8268d2c850c/research/2026-12-11/principia_superstitum/README.md) counts words that can evade a coefficient test. [RECIPROCA COLLATZ](https://github.com/femboy2112/SUCC/blob/9944b5bb396dfef93661979e68b57800a9ef9b15/research/2026-12-11/principia_reciproca_collatz/README.md) uses a different test. With weights $`n^{-a}`$ for $`a>1`$, the graph energy $`\sum_n n^{-a}|f(n)-f(Tn)|^2`$ vanishes exactly on functions constant on each weak component. Component indicators belong to this weighted space. A one-dimensional kernel would prove connectivity. Positivity alone does not give its dimension.

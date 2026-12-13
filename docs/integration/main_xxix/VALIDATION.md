@@ -40,11 +40,21 @@ All four probes passed. Of 17,532 localized tests, the direct size check exclude
 
 ## Translated windows and denominator loss
 
-The [two frozen checkouts](merged-and-continuation.tar.gz) contain raw logs for 5a626589 (directory final, #906) and 88b7002a (directory continuation, first candidate of #908). Both passed 15,162 root tests without skips, the three required probes, all 717 focused invocations, the seven formal drivers and 52 additional workflow blocks. Check SHA256SUMS from the extraction root. The first merge has the tree of 5a626589. Its 19 hosted PR jobs passed. The later #908 update adds three source files and refreshed documentation. Its own gate results belong to [#908](https://github.com/femboy2112/SUCC/pull/908).
+The [two frozen checkouts](merged-and-continuation.tar.gz) contain raw logs for 5a626589 (directory final, #906) and 88b7002a (directory continuation, first candidate of #908). Both passed 15,162 root tests without skips, the three required probes, all 717 focused invocations, the seven formal drivers and 52 additional workflow blocks. Check SHA256SUMS from the extraction root. The first merge has the tree of 5a626589. Its 19 hosted PR jobs passed. The later #908 update adds three source files and refreshed documentation. A subsequent update adds DIODORUM and its common-clock refinement. Final gate results belong to [#908](https://github.com/femboy2112/SUCC/pull/908).
 
 At db75b485 both DG-148 source probes reproduced their reported counts. The [replay archive](charge.tar.gz) contains the Python and Node sources, their JSON outputs, SHA256SUMS and phase_audit.py. In the extracted directory run Python on oily_charge_probe.py and phase_audit.py, then Node on oily_charge_independent.mjs. Compare with py.json, phase.json and js.json respectively. The harmonic checks in the first program include 305 abstract prime-level coefficient comparisons. They need not describe realized cycles. Its 20,474 partitions are a specified sample, with all two-block cuts, the finest partition and the single block. The Node program uses a different sample. The numbers of cases cannot be added as independent witnesses.
 
 The [additional proof](../../COLLATZ_FRONTIER.md#when-a-shifted-clock-recovers-the-whole-denominator) uses two translated windows at a mismatch. The new script reconstructs rotations by composing inverse affine steps on all 8,190 words of lengths one through twelve. It checks 90,114 stride choices and 458,748 marked pairs. In 5,144 pairs neither denominator alone was sufficient. The first recorded example, 00011110 at length three, gives 5 and 7 for a denominator of 35. The signed values in the two-word control distinguish the states even when all aligned denominator data agree. These finite tests support the algebra and fix its observational scope.
+
+## Directed reachability and fixed clocks
+
+[DIODORUM](../../../research/2026-12-12/principia_diodorum/README.md) · [Common-clock proof](../../COLLATZ_FRONTIER.md#a-common-clock-for-all-admissible-modular-endpoints) · [Source programs, additional checks and raw outputs](diode.tar.gz)
+
+After extraction verify SHA256SUMS. Use Node on probe.mjs and Python on independent.py to reproduce replay.json and holdout.txt. The donor breadth-first search compared 585,276 directed pairs on 76 odd moduli, plus 35,700 lift checks. Kosaraju's algorithm on the 75 odd moduli from 153 through 301 returned 229 components. The 6,630 additional Fourier checks use integer indices. The source implementations and holdout ranges differ. They share the same declared map.
+
+Run Python with assertions enabled on fixed_clock.py, uniform_clock.py and short_tail.py for fixed.json, uniform.json and tail.json. The first tests a variable-length ternary suffix. The second checks the elementary common-length construction with a four-tick allowance per ternary digit. It compared 174,080 frequency windows and 157,216 modular lifts. For 77,411 lifts a positive least residue would disagree with the witness at the first bit. This count depends on the word choice. It estimates no selected-orbit probability.
+
+The short suffix proof uses five finite sets in short_tail.py. Exact equality with each full unit set is checked, with sharpness at 7 modulo 9. Induction supplies the arbitrary exponent, separately from 19,706 suffix regressions. The length in this argument measures ticks of a witness. It does not bound the computational cost of finding one or the trajectory of a prescribed integer.
 
 ## Reproduce in a full checkout of this edition
 
