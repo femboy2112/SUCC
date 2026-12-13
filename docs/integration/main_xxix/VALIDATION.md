@@ -18,6 +18,14 @@ The [preflight receipts](preflight.tar.gz) preserve the local outputs, drivers a
 
 A first invocation of the selected-phase checker lacked the mandatory output directory. A cache attempt also lacked the pinned ProofWidgets release tag. Both failures precede the successful kernel run. The dependency pins and exit codes are in `selected-deps.txt`, `selected-status`, `selected-kernel.log` and `selected-phase/kernel-observation.json`. The initial failures remain in the receipt. Negative-control messages inside unit tests are expected. Read each final exit code.
 
+## Live supplement · #900 and #907
+
+The [new source pins](SUPPLEMENT.json) give 262 origins, 270 entries, 3,912 file appearances and 10,090 locators. The updated bundle also passed a fresh public-clone rehearsal. The original archive above preserves the earlier cut. Use the earlier commit 6f8f335b when replaying its source-audit driver, which compares the first cut with Main XXVIII.
+
+[Supplement receipts and independent replays](supplement.tar.gz) include the full Node outputs and Python summaries for both packets. Check the enclosed SHA256SUMS. In that directory run Python on replay.py and on full_audit.py with probe.json as its argument. The accelerated-gap reconstruction matched all nine first-hit census snapshots through depth 28. The direct affine replay matched 65,534 primitive labels through depth 15 and checked one further layer. Of 3,920 checked lifts, 147 reached the other terminal port at the comparison time. Some observations repeat the same lift. Neither run supplies independent mathematical sources.
+
+Run [clock_weights.py](clock_weights.py) with Python 3. It checks the integer inequalities at each of 177,147 lifts for each vector and rejects replacing the upper factor with 4/3 on that vector. The [deduction](../../COLLATZ_FRONTIER.md#how-fast-can-the-first-hit-wavefront-grow) uses these inequalities at all depths by induction.
+
 ## Reproduce in a full checkout of this edition
 
 Use the project test extras and the pinned Lean toolchain. Run the block in a fresh shell. For the selected-phase check, set `DEPS` to the prepared Mathlib project matching the checked-in manifest. See the [Mathlib workflow](../../../.github/workflows/mathlib_bridge.yml). In the receipts, `drivers/focused` gives the exact discovery patterns and `drivers/ci.py` gives the workflow selection. The extracted `source-audit.py` uses Git and relative paths from the repository root.

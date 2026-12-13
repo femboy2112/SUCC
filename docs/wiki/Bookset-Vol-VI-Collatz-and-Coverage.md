@@ -72,6 +72,16 @@ The clock can be lifted one ternary digit at a time because $`V_{t+3^q}\equiv V_
 
 **Try to fool it.** Request the one-bit odd word and residue zero modulo 3. Here $`m=s=P=h=1`$, $`c=0`$. Taking $`t=2`$ gives 3. Taking $`t=11`$ preserves the same observations but gives 932067. Both terminate by construction. Only the first certifies the requested address 3. For a general target $`n`$ the guarantee is $`x'\equiv n\bmod 2^m3^h`$. If both positive numbers are smaller than this modulus they coincide. Proving that kind of height control for every target would be decisive.
 
+## Two clocks, one missing number
+
+Start at 4. The shortened path is $`4\to2\to1`$. The clock that stops on entering the cycle reads **one**. The clock that waits for 1 reads **two**. [DIAGONALIS, DG-122–127](https://github.com/femboy2112/SUCC/blob/bdb31e116a9ba2ff6c25abf963e3d346ce9dab97/research/2026-12-12/principia_diagonalis/CYCLOTOMIC_FELLOWSHIP.md) uses the first clock. [CYCLOTRONIS, CY-01–07](https://github.com/femboy2112/SUCC/blob/2afade5eb4fae9918c66f144330ac5a2e61b6e91/research/2026-12-12/principia_cyclotronis/README.md) uses the second. Outside the cycle, the positive integer labels in layer $`m`$ of the first construction are exactly the first hits at $`m+1`$ of the second. The reason is that the last two steps must be the ones above.
+
+Now try $`1/3`$. Its numerator is odd, and one shortened step takes it to 1. The construction works in the larger world where denominators can be powers of three. An observer keeping just one parity bit can mistake 1 for that fraction. The actual integer goes to 2. Even two successful endings can tell different stories about the source.
+
+The second book associates one wheel of $`x`$ equally spaced points with each certified label $`x`$. Large wheels look uniform even if a different cycle is missing. To keep track of missing labels, let each unresolved $`x=12j+3`$ contribute a factor $`1+z^x+z^{2x}+\cdots`$. The first nonconstant power of the product tells you exactly which label is missing first. At 28 shortened ticks it is 27. At 70 ticks 27 arrives. The challenge is to prove that every fixed power eventually disappears.
+
+The [clock bound](../../docs/COLLATZ_FRONTIER.md#how-fast-can-the-first-hit-wavefront-grow) counts how many labels could have arrived by a given time. It also narrows the dimension of the space of backward histories. Counting capacity alone does not tell us whether the particular number we need has arrived.
+
 ## What could still survive?
 
 [SUPERSTITUM](https://github.com/femboy2112/SUCC/blob/9b0712340f6aef43639e9f87c795d8268d2c850c/research/2026-12-11/principia_superstitum/README.md) counts words that can evade a coefficient test. [RECIPROCA COLLATZ](https://github.com/femboy2112/SUCC/blob/9944b5bb396dfef93661979e68b57800a9ef9b15/research/2026-12-11/principia_reciproca_collatz/README.md) uses a different test. With weights $`n^{-a}`$ for $`a>1`$, the graph energy $`\sum_n n^{-a}|f(n)-f(Tn)|^2`$ vanishes exactly on functions constant on each weak component. Component indicators belong to this weighted space. A one-dimensional kernel would prove connectivity. Positivity alone does not give its dimension.

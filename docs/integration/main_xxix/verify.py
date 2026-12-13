@@ -221,6 +221,56 @@ def sum_mask(items):
     return result
 
 
+def supplement(write):
+    """Verify every new tip between the original snapshot and this edition."""
+    delta = json.loads((HERE / 'SUPPLEMENT.json').read_text(encoding='utf8'))
+    prior = delta["prior"]
+    live = tree('HEAD')
+    all_history = set(git('rev-list','HEAD').decode().split())
+    protected = set(tree(prior))
+    spec = json.loads((HERE / "snapshot.json").read_text(encoding="utf8"))
+    pins = {int(r["origin"]): r for r in indexed_rows("../../principia/SOURCES.tsv")
+            if r["origin"].isdigit()}
+    branches = {r["branch"]:r["tip"] for r in indexed_rows("BRANCHES.tsv")}
+    pulls = {int(r["number"]):r["tip"] for r in indexed_rows("PR_DISPOSITIONS.tsv")}
+    require(spec["anchor"] in git("rev-list",prior).decode().split(),"prior ancestry")
+    edits = []
+    steps = []
+    for row in delta['donors']:
+        tip, old = row['tip'], row['from']
+        number, branch = row["pr"], row["branch"]
+        require(pins[number]["head"] == tip and pins[number]["comparison"] == row["base_sha"], row)
+        require(branches.get(branch, old) == old and pulls.get(number,old) == old, row)
+        branches[branch] = pulls[number] = tip
+        require(tip in all_history and prior in all_history, row)
+        require(git('merge-base',tip,prior).decode().strip() == old, row)
+        commits = git('log','--topo-order','--reverse','--format=%H %T %P',old+'..'+tip)
+        require(commits, 'empty supplement')
+        for line in commits.decode().splitlines():
+            h,t,*parents = line.split()
+            steps.append((row['branch'],row['pr'],h,t,','.join(parents)))
+            changes = git('diff','--raw','--no-abbrev','--no-renames',parents[0],h)
+            for event in changes.decode().splitlines():
+                info, path = event.split('\t')
+                m0,m,a,b,flag = info[1:].split()
+                require(path.startswith(row['prefix']) and path not in protected, path)
+                require(flag in ('A','M'), event)
+                status = 'IDENTICAL' if live.get(path) == (m,b) else 'HISTORY'
+                edits.append((h,flag,m0,a,m,b,path,status))
+        net = tree(tip)
+        for path in {event[6] for event in edits if event[6].startswith(row['prefix'])}:
+            require(path in net and live.get(path) == net[path], path)
+        require({p for p in net if p.startswith(row['prefix'])} ==
+                {p for p in live if p.startswith(row['prefix'])}, row)
+    require(len(branches) == delta["branches"] and len(pulls) == delta["pulls"], "supplement set")
+    for path, data in [('SUPPLEMENT_DAG.tsv', table('branch pr commit tree parents',steps)),
+                       ('SUPPLEMENT_CHANGES.tsv',table('commit delta old_mode old_object mode object path status',edits))]:
+        if write:
+            (HERE/path).write_bytes(data)
+        require((HERE/path).read_bytes() == data, path)
+    print('Supplement verified', len(steps), 'commits and', len(edits), 'path events.')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--write", action="store_true", help="rebuild derivative tables from immutable inputs")
@@ -233,6 +283,7 @@ def main():
             saved = gzip.decompress(p.read_bytes()) if name.endswith(".gz") else p.read_bytes()
             require(saved == raw,"stale or altered "+name)
         print(name,len(raw),hashlib.sha256(raw).hexdigest())
+    supplement(args.write)
     print("All indexed heads reachable. Source, relocation and variant checks passed.")
 
 

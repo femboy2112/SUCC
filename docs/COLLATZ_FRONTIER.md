@@ -184,6 +184,100 @@ Use the shortened graph with $D f=f-f\circ T$, $H=D^*D$ on $\ell^2(x^{-b})$ and,
 
 **Corrections and controls.** Scope [OM-B1–2](../research/2026-12-11/oily_macaroni_collatz_moonshot/BOUNDARIES.md) to the displayed fixed-modulus monotone class and the listed analogues. A variable-resolution comparison also needs the same effective chart at both labels. An unchanged transfer to $5x+1$ fails with the old pins, since $T_5(1)=3$ and the odd child of 3 is 1 outside the interior. A bound for that mutation must state its domain and boundary terms anew. In the finite window test, the first omitted pin is 2. The corrected [#884 probe](../research/2026-12-11/oily_macaroni_collatz_moonshot/tightness_probe.py) pads with 0,1. [#883 preserves the discrepancy](../research/2026-12-11/oily_macaroni_collatz/VALIDATION.md) and the two-method check. Keep the corrected minimum $183/70$ on the 229 tested paths separate from any asymptotic claim.
 
+## First-hit roots and a clock budget
+
+[DIAGONALIS #900](../research/2026-12-12/principia_diagonalis/CYCLOTOMIC_FELLOWSHIP.md) and [CYCLOTRONIS #907, CY-01–07](../research/2026-12-12/principia_cyclotronis/README.md) arrived on different branches. The following deductions use the shortened clock. The letter $S_n$ denotes the **first** hit of 1 at time $n$, not the accelerated odd clock.
+
+### Which roots survive the integer guard?
+
+For $m\ge1$, write a primitive numerator modulo $3\cdot2^m$ as $p=3d+r$, $r=1,2$. Use the $m$ bits of $d$ from most significant to least as a chronological journal and invert them from terminal $3-r$, using $y\mapsto 2y$ and $y\mapsto(2y-1)/3$. This is the [rational-root probe](../research/2026-12-12/principia_diagonalis/cyclotomic_fellowship_probe.mjs). On rationals with odd denominator, parity is well-defined. Since $p$ is odd, the final bit is zero at terminal 2 and one at terminal 1. The last predecessor is respectively 4 or $1/3$. Neither belongs to the cycle. Invariance of the cycle rules out an earlier entry. A nonintegral denominator $3^a$ in lowest terms persists under inversion and its exponent increases at every odd inverse. Thus only the first port can give integers, always positive.
+
+**Clock identity · PROVED LOCAL.** The integral roots at depth $m$ are exactly $S_{m+1}$. In one direction append the even step $2\to1$. In the other, every integer first hit of 1 after at least two steps has suffix $4\to2\to1$. Drop the last zero, recover $d$ and use $p=3d+1$. If $\xi_{m+1}$ is the chronological root of CY-02, this gives the exact phase transport
+
+$$
+\exp(2\pi i p/(3\cdot2^m))=\exp(2\pi i/(3\cdot2^m))\,\xi_{m+1}.
+$$
+
+This identification uses an **integer** guard. The following refinement uses the [independent rational inverse tree](../research/2026-12-12/principia_diagonalis/cyclotomic_fellowship_independent.py). Write $d$ now for the denominator exponent.
+
+Let $I_m$ be the count of integral roots. Then $I_1=I_2=1$. An integral parent gives one even child and another integral child precisely at $y\equiv2\bmod3$. At most one child of any integral parent can branch at the next generation, since a branching parent has $2y\equiv1\bmod3$. A fractional parent stays fractional under inversion, with reduced denominator exponent increasing by exactly the inverse bit. Thus $I_m-I_{m-1}\le I_{m-2}$ for $m\ge3$. Define $a_1=1$ and $a_t=2I_{t-1}-I_t$ for $t\ge2$, the numbers first becoming fractional at each inverse depth. For $d\ge1$ the exact count at debt $d$ is
+
+$$
+\#\{x:\operatorname{den}(x)=3^d\}=\sum_{t=1}^{m+1-d}a_t\binom{m-t}{d-1}.
+$$
+
+After the first failure the remaining inverse bits are free, with precisely $d-1$ ones required. For a uniform word with $s$ ones, $s-d$ counts the odd inversions preserving integrality. Consequently
+
+$$
+\mathbb E[s-d]=\sum_{t=2}^m\frac{I_t-I_{t-1}}{2^t}
+\le \sum_{t=3}^\infty\frac{F_{t-2}}{2^t}=\tfrac12
+$$
+
+by the Fibonacci bound with $F_1=F_2=1$. In particular $\mathbb E[d]\ge m/2-1/2$. This average concerns primitive labels alone.
+
+**Port check.** At $\ell\ge m$ with $Q=2^\ell>|a|$, take the least positive integer $n\equiv a/3^d\bmod Q$ for a fractional root. Then $3^dn=a+Qj$, $0<j<3^d$. Identical parity words through $\ell$ shortened steps with $u$ odd events give $T^\ell(n)=t'+3^{u-d}j$ where $t'=T^\ell(a/3^d)\in\{1,2\}$ and $u\ge d$. A different endpoint can still be terminal. It is 2 exactly when $t'=1,u=d,j=1$. For $a/3^d=1/3,\ell=1$ the lift is $n=1$ and $T(n)=2$. The mismatch alone certifies neither failure to enter the cycle nor divergence. A repaired positive lift with a longer repunit continuation also changes the input. Universal coverage requires certificates for the original integers.
+
+**Reading [DG-122–127](../research/2026-12-12/principia_diagonalis/CYCLOTOMIC_FELLOWSHIP.md).** For a nonintegral root with even numerator, halving preserves *being* a ternary unit and swaps the two unit residues. In DG-126 the post-prefix bound $2G$ applies to the least solution $1\le k\le G$. Replacing $k$ by $k+rG$ for positive $r$ gives another certificate whose tail takes $2rG$ more shortened clocks. The DG-127 aperture is essential. A fixed $n$ and a fixed root satisfy $2^\ell\mid (3^dn-a)$ if their first $\ell$ bits agree. Once $2^\ell>3^d n+|a|$ this forces equality. A moving family of roots can also move the required threshold.
+
+
+### Exactly which shadows swap terminal ports?
+
+This sharpens DG-125 under its original $2^\ell>|a|$ condition. Write $I_r$ for the integer first-entry count at depth $r\ge1$. If the least lift ends at the other port, $t'=1$, $u=d$, $j=1$. The reference cycle contributes an odd event in every two steps, so $\ell=m$ or $\ell=m+1$. These two cases have respective counts
+
+$$
+1+\sum_{1\le r\le m-2,\ r\equiv m\, (2)}I_r
+\qquad\text{and}\qquad
+I_{m+1}-1.
+$$
+
+At $\ell=m$ the localized history enters via $1/3\to1$. The integer therefore ends by $1\to2$. Its penultimate state is 1 precisely for the indicated earlier first-entry depths and one choice of initial cycle state. At $\ell=m+1$ the localized history ends via $4\to2\to1$. The integer ends by $8\to4\to2$, so its first entry occurs at $m+1$. Exclude the all-even history, which has $u=0$.
+
+For the converse, take any integer $n$ just counted with word $w$, use $Q=2^\ell$ and put $x=(3^u n-Q)/3^u$. Here $u>0$, so the fraction is reduced. The affine identity $3^u n+B_w=2Q$ with $B_w>0$ gives $|3^u n-Q|<Q$. Thus $x$ has the same prefix as $n$, ends at 1 and has least lift $n$ (indeed $0<n<Q$). Reversing the final odd bit gives $1/3$ in the first case, and reversing the last two even bits gives 4 in the second. This proves the required first-entry depths. Different histories give different roots. The count concerns distinct pairs of root and clock. A probe that increases several requested clocks to the same height threshold can repeat the same pair.
+
+[Direct replay](integration/main_xxix/port_counts.py) through depth 16 checks both classes. The 147 observed swaps in the original 3,920 checks reduce to 97 distinct pairs.
+
+### The two root spectra
+
+For every $n\ge6$ the chronological polynomial of CY-02 fails rational Galois closure. At depth six numerator 8 comes from 20. Numerator 40 would require the seed $19/3$ (the word is 101000). Prepending $n-6$ zeros multiplies each seed by $2^{n-6}$ and keeps both numerators fixed. Multiplication of the phase numerator by 5 remains a Galois automorphism. The full determinant in CY-05 instead uses **all** roots for each integer label. Its normalized roots tend to Haar even in the $5x+1$ control. Arithmetic coverage needs the unnormalized multiplicities. For uniqueness of the CY-05 basin equation impose constant coefficient zero, coefficient of $z$ equal to one and all coefficients in $\{0,1\}$. Otherwise the zero series already supplies a spurious solution.
+
+### How fast can the first-hit wavefront grow?
+
+**Main XXIX · local theorem with a finite integer certificate.** Put $a=133/100$, $b=267/200$. For all $n\ge4$, and for the reverse binary history space $K$ of CY-03,
+
+$$
+\frac{1435243}{2919041}\,a^{n-4}\le \#S_n\le 2811436\, b^n,
+\qquad
+\log_2 a\le\dim_H K\le\log_2 b.
+$$
+
+The upper constant for the whole tree is intentionally coarse. For the count $C_H$ of distinct **lane** labels in $S_0,\dots,S_H$ we have the sharper bound
+
+$$
+C_H\le \frac{2811436}{1341458}\frac{b^H-1}{b-1}.
+$$
+
+**Proof.** Use two integer-valued periodic weights $l,u$ of modulus $N=3^{10}$. Sum child weights over $2y$ and, only for $y\equiv2\bmod 3$, $(2y-1)/3$. Denote this operation by $R$. The following construction and [exact checker](integration/main_xxix/clock_weights.py) specify the entire certificate.
+
+1. Start $l$ at the indicator of ternary units and $u$ at the constant one. Repeat 50 times. At each residue $y$ replace the vector entry by the minimum for $l$, maximum for $u$, of the current child sum over the three lifts $y+jN$, $0\le j<3$. Use the old vector throughout a pass.
+2. The checker evaluates the actual child formulas on **every** residue modulo $3N$, including the extra trit consumed by division. It verifies $100Rl\ge133l$ and $200Ru\le267u$. The respective minimum slacks on positive support are 148869 and 67. It checks the supports and constants used below. This finite comparison proves the inequalities on every positive integer by periodicity. No convergence of the construction is required.
+3. The upper vector has $u(1)=2811436$ and minimum one. Deleting the recurrent edge only decreases the sum. Iteration proves the upper count. On units its minimum is 1341458. Each lane element is odd and has a unit parent, which supplies at most one odd child. Sum the unit-parent bound at depths $0,\ldots,H-1$.
+4. Start the lower construction at 5 in $S_4$. No backward path there revisits 1. The initial weight is $l(5)=1435243$ and the largest is 2919041. Iteration proves the lower count. Split mass at each positive-weight vertex in proportion to the children's lower weights. The product telescopes to at most $(2919041/1435243)a^{-k}$ on a length-$k$ extension. A real interval at that dyadic scale meets a bounded number of cylinders, and single paths have mass zero. The mass distribution bound gives the lower dimension. Covering by the first-hit cylinders gives the upper dimension.
+
+The [classical inverse-tree literature](https://websites.umich.edu/lagarias/doc/3x%2B1trees.pdf) distinguishes full trees, trees pruned to units and random models. Our finite comparison uses actual children throughout. It sharpens the displayed CY-03 interval. No claim of literature priority is made. The same upper vector fails at $4/3$ already at $y=1$. That failure rejects this certificate at that factor, leaving the optimal exponent open.
+
+### A clock obstruction for the partition test
+
+Let $X\to\infty$, $q=e^{-1/X}$ and $Q_H(q)$ be the CY-07 reciprocal product over lane labels unresolved at shortened depth $H$. Removing the first $C_H$ labels would remove the largest summands. Since $-\log(1-t)\ge t$,
+
+$$
+\log Q_H(q)\ge
+\frac{\exp(-(3+12C_H)/X)}{1-\exp(-12/X)} .
+$$
+
+Consequently a schedule delivering $\log Q_H(q)=o(\log^2 X)$ must have $12C_H/X-\log X+2\log\log X\to+\infty$. In particular $H\ge(\log X+\log\log X)/\log b-O(1)$. This is a necessary resource bound. A clock alone gives no location information about the remaining holes. At depth 28 the first missing label is 27 and it reaches 1 at shortened time 70.
+
+**Conditional strengthening.** If the entire [O1 occupancy draft](../research/2026-12-11/oily_macaroni_collatz/OCCUPANCY.md), including its [bridge hypotheses](../research/2026-12-11/oily_macaroni_collatz/BRIDGE.md), holds, even $\liminf_{X\to\infty}X^{-1}\log Q_{H(X)}(e^{-1/X})=0$ suffices. Indeed a bad lane label has a bad unit successor $y$. Apply O1 to the fixed cell $3\bmod12$ in $[X/2,X)$. At least a constant times $X/y$ of these labels reach $y$, so they stay unresolved forever. Each contributes at least $-\log(1-e^{-1})$. This implication inherits the full pointwise occupancy input. The independent single-rail argument in CY-07 needs no such input. Neither radial upper estimate is established.
+
 ## Next discriminating checks
 
 1. For each certificate rewrite store $(n,z,r,s)$, both exact gap words and their shared endpoint. Require $0<z<n$ in the same lane or an independently verified terminal witness. Stress record inputs and long growth prefixes at high ternary valuation. A failed bounded search leaves the seed unresolved.

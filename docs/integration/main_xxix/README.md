@@ -4,6 +4,10 @@
 
 [Concepts](CONCEPT_CROSSWALK.md) · [Claim audit](CLAIM_AUDIT.md) · [Validation](VALIDATION.md) · [Registry](../../principia/REGISTRY.md) · [Wiki revision](../../WIKI_PUBLICATION_MANIFEST.md)
 
+## Latest supplement · 00:05:15 UTC on December 13
+
+The [supplement](SUPPLEMENT.json) extends the tables below to **909 branches, 889 PRs and 50 open donors at this observation**. Overlay by branch name and PR number. [#900](https://github.com/femboy2112/SUCC/pull/900) advanced through DG-127. New [#907](https://github.com/femboy2112/SUCC/pull/907) adds CYCLOTRONIS on #904, making #904 an inherited donor for the extended set. The integration itself then pointed at [6f8f335b](https://github.com/femboy2112/SUCC/commit/6f8f335ba828114956f8e5c8d342cfcd927ab9b3). No other branch or pull head moved from the snapshot. [Seven commits](SUPPLEMENT_DAG.tsv) added [seven files](SUPPLEMENT_CHANGES.tsv) without conflicts. All seven remain byte-identical, with authorship in the ancestry. [The proof supplement](../../COLLATZ_FRONTIER.md#first-hit-roots-and-a-clock-budget) identifies the integer subset of the rational root tower and bounds the first-hit clock.
+
 ## What is preserved
 
 The [handoff](../../../handoffs/ASTRA_MAIN_XXIX_CUCC_INTEGRATION_2026-12-12.md) began on [Main XXVIII](../main_xxviii/README.md). A full Git checkout at `129234acb83f00ba3f25647b67b89bcedcc143a2` had one worktree, a clean index, no untracked work and no stash. The baseline ran separately from the single candidate. No author-local machine was mounted. Files never committed to an accessible source cannot be inventoried. Interrupted ATLANTIS and inertia work is attested only through surviving reports and recovered portions in #867–868 and #875–876. No inferred reconstruction is treated as original bytes.
