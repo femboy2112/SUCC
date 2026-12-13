@@ -168,3 +168,7 @@ Exact standalone SymPy rational checks executed in a separate Python runtime: pr
 ## Continuation — Gandalf II
 
 [Oily-macaroni action ledger (GA-08–13)](OILY_MACARONI_ACTION.md) derives the exact signed-flow cost, deadline, dual discrimination threshold, heat record, covering decomposition and selected radix-orbit reduction. [Standalone verification](verify_action.py) records exact finite checks. Native arithmetic cost and selected-source transfer remain open.
+
+## Continuation — Gandalf III
+
+[Selected CUCC primitive coupling (GA-14–18)](CUCC_PRIMITIVE_COUPLING.md) identifies primitive Green energy with the inverse-cycle-Laplacian action of the actual joint digit experiment, gives a signed piecewise-linear kernel and four binary aperture rails, and isolates the selected prime/complement covariance with a finite cyclic-diagonal table criterion. [Exact standalone source and countermodel checks](verify_cucc.py) include literal BBP and alternative Gaussian-clock receipts. The selected mixed decay estimate and pi normality remain open.
