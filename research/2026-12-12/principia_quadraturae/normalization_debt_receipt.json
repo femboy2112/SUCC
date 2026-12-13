@@ -1,0 +1,265 @@
+{
+  "bootstrap": [
+    {
+      "r": 1,
+      "old": "2",
+      "new": "32"
+    },
+    {
+      "r": 2,
+      "old": "32",
+      "new": "160"
+    },
+    {
+      "r": 3,
+      "old": "160",
+      "new": "190"
+    },
+    {
+      "r": 4,
+      "old": "190",
+      "new": "197"
+    },
+    {
+      "r": 5,
+      "old": "197",
+      "new": "198"
+    }
+  ],
+  "offWitness": [
+    3
+  ],
+  "globalD": "198",
+  "offCriticalD": "240",
+  "rectangle": {
+    "successes": 22,
+    "failures": 2355,
+    "entries": 54188
+  },
+  "sheets": 516,
+  "thin": 33024,
+  "sign": 5488,
+  "phase": 129,
+  "local": 635,
+  "rows": [
+    {
+      "kind": "complex",
+      "m": 0,
+      "chargeNumerator": "1",
+      "chargeDenominator": "1"
+    },
+    {
+      "kind": "complex",
+      "m": 1,
+      "chargeNumerator": "8",
+      "chargeDenominator": "8"
+    },
+    {
+      "kind": "complex",
+      "m": 2,
+      "chargeNumerator": "64",
+      "chargeDenominator": "64"
+    },
+    {
+      "kind": "complex",
+      "m": 4,
+      "chargeNumerator": "6204",
+      "chargeDenominator": "4096"
+    },
+    {
+      "kind": "complex",
+      "m": 8,
+      "chargeNumerator": "63069616",
+      "chargeDenominator": "16777216"
+    },
+    {
+      "kind": "complex",
+      "m": 16,
+      "chargeNumerator": "6417461959626844",
+      "chargeDenominator": "281474976710656"
+    },
+    {
+      "kind": "complex",
+      "m": 32,
+      "chargeNumerator": "64459623270761366680431457715564",
+      "chargeDenominator": "79228162514264337593543950336"
+    },
+    {
+      "kind": "complex",
+      "m": 64,
+      "chargeNumerator": "6426515418812900394729154842931002035271784084072923769539194604",
+      "chargeDenominator": "6277101735386680763835789423207666416102355444464034512896"
+    },
+    {
+      "kind": "complex",
+      "m": 128,
+      "chargeNumerator": "63954285910133585974504094542760107331061757603180902027166638893651742656063937171516132249323252862464351419445451881644696816",
+      "chargeDenominator": "39402006196394479212279040100143613805079739270465446667948293404245721771497210611414266254884915640806627990306816"
+    },
+    {
+      "kind": "signed_real",
+      "m": 0,
+      "chargeNumerator": "1",
+      "chargeDenominator": "1"
+    },
+    {
+      "kind": "signed_real",
+      "m": 1,
+      "chargeNumerator": "9",
+      "chargeDenominator": "5"
+    },
+    {
+      "kind": "signed_real",
+      "m": 2,
+      "chargeNumerator": "53",
+      "chargeDenominator": "25"
+    },
+    {
+      "kind": "signed_real",
+      "m": 4,
+      "chargeNumerator": "1581",
+      "chargeDenominator": "625"
+    },
+    {
+      "kind": "signed_real",
+      "m": 8,
+      "chargeNumerator": "1111645",
+      "chargeDenominator": "390625"
+    },
+    {
+      "kind": "signed_real",
+      "m": 16,
+      "chargeNumerator": "454725513405",
+      "chargeDenominator": "152587890625"
+    },
+    {
+      "kind": "signed_real",
+      "m": 32,
+      "chargeNumerator": "69839459612244991095165",
+      "chargeDenominator": "23283064365386962890625"
+    },
+    {
+      "kind": "signed_real",
+      "m": 64,
+      "chargeNumerator": "1626303127739219315194690264442637555123462909",
+      "chargeDenominator": "542101086242752217003726400434970855712890625"
+    },
+    {
+      "kind": "signed_real",
+      "m": 128,
+      "chargeNumerator": "881620763116683566495985725455661247119389582744447150067349978624354545064387474995824125",
+      "chargeDenominator": "293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625"
+    },
+    {
+      "kind": "phase_cancel",
+      "m": 0,
+      "chargeNumerator": "2",
+      "chargeDenominator": "2"
+    },
+    {
+      "kind": "phase_cancel",
+      "m": 1,
+      "chargeNumerator": "4",
+      "chargeDenominator": "4"
+    },
+    {
+      "kind": "phase_cancel",
+      "m": 2,
+      "chargeNumerator": "32",
+      "chargeDenominator": "8"
+    },
+    {
+      "kind": "phase_cancel",
+      "m": 4,
+      "chargeNumerator": "512",
+      "chargeDenominator": "32"
+    },
+    {
+      "kind": "phase_cancel",
+      "m": 8,
+      "chargeNumerator": "131072",
+      "chargeDenominator": "512"
+    },
+    {
+      "kind": "phase_cancel",
+      "m": 16,
+      "chargeNumerator": "8589934592",
+      "chargeDenominator": "131072"
+    },
+    {
+      "kind": "phase_cancel",
+      "m": 32,
+      "chargeNumerator": "36893488147419103232",
+      "chargeDenominator": "8589934592"
+    },
+    {
+      "kind": "phase_cancel",
+      "m": 64,
+      "chargeNumerator": "680564733841876926926749214863536422912",
+      "chargeDenominator": "36893488147419103232"
+    },
+    {
+      "kind": "phase_cancel",
+      "m": 128,
+      "chargeNumerator": "231584178474632390847141970017375815706539969331281128078915168015826259279872",
+      "chargeDenominator": "680564733841876926926749214863536422912"
+    },
+    {
+      "kind": "passive",
+      "m": 0,
+      "chargeNumerator": "1",
+      "chargeDenominator": "1"
+    },
+    {
+      "kind": "passive",
+      "m": 1,
+      "chargeNumerator": "5",
+      "chargeDenominator": "5"
+    },
+    {
+      "kind": "passive",
+      "m": 2,
+      "chargeNumerator": "25",
+      "chargeDenominator": "25"
+    },
+    {
+      "kind": "passive",
+      "m": 4,
+      "chargeNumerator": "625",
+      "chargeDenominator": "625"
+    },
+    {
+      "kind": "passive",
+      "m": 8,
+      "chargeNumerator": "390625",
+      "chargeDenominator": "390625"
+    },
+    {
+      "kind": "passive",
+      "m": 16,
+      "chargeNumerator": "152587890625",
+      "chargeDenominator": "152587890625"
+    },
+    {
+      "kind": "passive",
+      "m": 32,
+      "chargeNumerator": "23283064365386962890625",
+      "chargeDenominator": "23283064365386962890625"
+    },
+    {
+      "kind": "passive",
+      "m": 64,
+      "chargeNumerator": "542101086242752217003726400434970855712890625",
+      "chargeDenominator": "542101086242752217003726400434970855712890625"
+    },
+    {
+      "kind": "passive",
+      "m": 128,
+      "chargeNumerator": "293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625",
+      "chargeDenominator": "293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625"
+    }
+  ],
+  "scope": "Exact arithmetic tests. All actual-zeta bounds use the prior rigorous moment interval upper endpoints and strip symmetry, not zero positions. The four finite spectral controls are declared synthetic models.",
+  "sourceBlob": "60c555af96d990dc3a6fc0375ce56dc39c3fd415",
+  "base": "a7fcb44248ba55c7a9e41dd734bde4b817b76f0c"
+}
