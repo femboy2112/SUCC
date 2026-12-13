@@ -29,7 +29,11 @@ def residue(e, M):
     upper = 2**e+math.log(Z)+math.log(2)
     assert lower-2e-10 <= H-truncated <= upper+2e-10
     a = math.exp(-e*math.log(M))
-    assert TV <= 1-a*(1-1/Z)+2e-11
+    assert abs(p.min()-M**(-s))<2e-12
+    assert np.all(p>=a/M-2e-14)
+    assert TV <= 1-a+2e-11
+    assert abs(p[:1].sum()-p.max())<2e-12
+    assert abs(np.sum(head)-alpha)<2e-11
     delta = e
     tv_bound = max((2/delta)**e-1+delta,e*math.log(2/delta),1/Z)
     assert abs(TV-(1-a))<=tv_bound+2e-11
