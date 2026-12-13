@@ -164,3 +164,7 @@ In the dialogue's provisional energy mnemonic, E^2= m^2c^4 + p^2c^2 (E^2 CUCC, m
 ## Validation receipt
 
 Exact standalone SymPy rational checks executed in a separate Python runtime: primitive susceptibility trace from cyclotomic derivatives equals J2(m)/6, Phi_m(1) equals the prime-power norm for all 2<=m<=128; exact rational matrices for 2<=m<=16 satisfy C^T=-C, (Q-C^2)/2=2 Delta^+, trace=(m^2-1)/6 where G=iC. No tolerance, no digit oracle. The companion script reproduces these finite checks. These are sanity checks, not independent proof of universal arithmetic statements. Full repository provenance, unittest, observer-foundations and ordinal-report commands were NOT run in a repository checkout by this session (connector-only write path); CI and integration remain to be verified. No claims of green CI or merge.
+
+## Continuation — Gandalf II
+
+[Oily-macaroni action ledger (GA-08–13)](OILY_MACARONI_ACTION.md) derives the exact signed-flow cost, deadline, dual discrimination threshold, heat record, covering decomposition and selected radix-orbit reduction. [Standalone verification](verify_action.py) records exact finite checks. Native arithmetic cost and selected-source transfer remain open.
