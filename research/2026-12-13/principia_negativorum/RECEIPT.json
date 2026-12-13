@@ -1,0 +1,434 @@
+{
+  "scope": "Exact modular/rational implementation checks, two locally executed Python files, and separately marked floating Stirling smoke. No full repository suite, no universality inference.",
+  "source_base": "4f36fefefd779962d8dd1f76a36e103bd8972408",
+  "donors": {
+    "quadraturae": "02f7ad5da71d812d0414cc69ff19599f4f0ed90b",
+    "gandalf": "4045a42531935e2a241469dacc722cfac2da7f68"
+  },
+  "javascript": {
+    "probe.mjs": {
+      "blob": "9d647a5966becb4b535a8fb46b6298823d063e79",
+      "replay": {
+        "words": 16382,
+        "legalSteps": 196610,
+        "greenChecks": 196610,
+        "negative": 2860,
+        "zero": 13,
+        "positive": 13509,
+        "rows": [
+          {
+            "L": 1,
+            "negative": 1,
+            "zero": 1,
+            "positive": 0
+          },
+          {
+            "L": 2,
+            "negative": 1,
+            "zero": 1,
+            "positive": 2
+          },
+          {
+            "L": 3,
+            "negative": 4,
+            "zero": 1,
+            "positive": 3
+          },
+          {
+            "L": 4,
+            "negative": 5,
+            "zero": 1,
+            "positive": 10
+          },
+          {
+            "L": 5,
+            "negative": 6,
+            "zero": 1,
+            "positive": 25
+          },
+          {
+            "L": 6,
+            "negative": 22,
+            "zero": 1,
+            "positive": 41
+          },
+          {
+            "L": 7,
+            "negative": 29,
+            "zero": 1,
+            "positive": 98
+          },
+          {
+            "L": 8,
+            "negative": 37,
+            "zero": 1,
+            "positive": 218
+          },
+          {
+            "L": 9,
+            "negative": 130,
+            "zero": 1,
+            "positive": 381
+          },
+          {
+            "L": 10,
+            "negative": 176,
+            "zero": 1,
+            "positive": 847
+          },
+          {
+            "L": 11,
+            "negative": 562,
+            "zero": 1,
+            "positive": 1485
+          },
+          {
+            "L": 12,
+            "negative": 794,
+            "zero": 1,
+            "positive": 3301
+          },
+          {
+            "L": 13,
+            "negative": 1093,
+            "zero": 1,
+            "positive": 7098
+          }
+        ],
+        "integerOrbits": [
+          {
+            "period": 1,
+            "min": "0"
+          },
+          {
+            "period": 1,
+            "min": "-1"
+          },
+          {
+            "period": 2,
+            "min": "1"
+          },
+          {
+            "period": 3,
+            "min": "-10"
+          },
+          {
+            "period": 11,
+            "min": "-136"
+          }
+        ],
+        "shadowCases": 2742,
+        "shadowSteps": 93243,
+        "periodReturns": 545,
+        "congruenceCases": 895,
+        "materialized": 124,
+        "exactEscapeCases": 2742
+      }
+    },
+    "reflection_probe.mjs": {
+      "blob": "5eb0966d5ee98c9f7d9fe0e502247a084fbd2b21",
+      "replay": {
+        "negativeNonconstant": 2847,
+        "complementStates": 33454,
+        "forcingScaleChecks": 33454,
+        "positiveIntegerCycles": 12,
+        "constantControls": 13,
+        "total": [
+          {
+            "L": 1,
+            "negativeFixedPoints": 1,
+            "primitivePoints": 1,
+            "primitiveOrbits": 1
+          },
+          {
+            "L": 2,
+            "negativeFixedPoints": 1,
+            "primitivePoints": 0,
+            "primitiveOrbits": 0
+          },
+          {
+            "L": 3,
+            "negativeFixedPoints": 4,
+            "primitivePoints": 3,
+            "primitiveOrbits": 1
+          },
+          {
+            "L": 4,
+            "negativeFixedPoints": 5,
+            "primitivePoints": 4,
+            "primitiveOrbits": 1
+          },
+          {
+            "L": 5,
+            "negativeFixedPoints": 6,
+            "primitivePoints": 5,
+            "primitiveOrbits": 1
+          },
+          {
+            "L": 6,
+            "negativeFixedPoints": 22,
+            "primitivePoints": 18,
+            "primitiveOrbits": 3
+          },
+          {
+            "L": 7,
+            "negativeFixedPoints": 29,
+            "primitivePoints": 28,
+            "primitiveOrbits": 4
+          },
+          {
+            "L": 8,
+            "negativeFixedPoints": 37,
+            "primitivePoints": 32,
+            "primitiveOrbits": 4
+          },
+          {
+            "L": 9,
+            "negativeFixedPoints": 130,
+            "primitivePoints": 126,
+            "primitiveOrbits": 14
+          },
+          {
+            "L": 10,
+            "negativeFixedPoints": 176,
+            "primitivePoints": 170,
+            "primitiveOrbits": 17
+          },
+          {
+            "L": 11,
+            "negativeFixedPoints": 562,
+            "primitivePoints": 561,
+            "primitiveOrbits": 51
+          },
+          {
+            "L": 12,
+            "negativeFixedPoints": 794,
+            "primitivePoints": 768,
+            "primitiveOrbits": 64
+          },
+          {
+            "L": 13,
+            "negativeFixedPoints": 1093,
+            "primitivePoints": 1092,
+            "primitiveOrbits": 84
+          }
+        ],
+        "examples": [
+          {
+            "seed": "-1",
+            "word": "1",
+            "complement": "0",
+            "numerator": "0",
+            "denominator": "1",
+            "forcing": "1"
+          },
+          {
+            "seed": "-5",
+            "word": "110",
+            "complement": "001",
+            "numerator": "4",
+            "denominator": "5",
+            "forcing": "5"
+          },
+          {
+            "seed": "-17",
+            "word": "11110111000",
+            "complement": "00001000111",
+            "numerator": "5296",
+            "denominator": "1967",
+            "forcing": "1967"
+          }
+        ]
+      }
+    },
+    "mixed_support.mjs": {
+      "blob": "e35710bd30d8b547ea4958408ca254e7b847f3bf",
+      "replay": {
+        "cases": 2976,
+        "steps": 12624,
+        "maxExponent": "1458",
+        "shadowCongruences": 1740,
+        "shadowMaterialized": 836,
+        "shadowSteps": 6052,
+        "shadowMax": "27103491"
+      }
+    }
+  },
+  "python": {
+    "independent.py": {
+      "blob": "54a69807777d4a713030a558860523701f719da9",
+      "local_hash_match": true,
+      "executed": {
+        "abel_bernoulli_entries": 2660,
+        "decoded_words": 1363,
+        "reflected_value_checks": 11946,
+        "green_inverse_entries": 2870,
+        "residue_cylinders": 2046,
+        "rational_rotation_steps": 18434,
+        "explicit_terminating_exits": 123,
+        "exit_prefix_steps": 1093,
+        "max_exit_exponent": 6359,
+        "cycles": [
+          {
+            "seed": 0,
+            "cycle": [
+              0
+            ],
+            "word": "0",
+            "period": 1,
+            "odd": 0,
+            "determinant": 1,
+            "zeta_values": [
+              "0"
+            ],
+            "green_action": "0"
+          },
+          {
+            "seed": 1,
+            "cycle": [
+              1,
+              2
+            ],
+            "word": "10",
+            "period": 2,
+            "odd": 1,
+            "determinant": 1,
+            "zeta_values": [
+              "-1/6",
+              "1/12"
+            ],
+            "green_action": "1/16"
+          },
+          {
+            "seed": -1,
+            "cycle": [
+              -1
+            ],
+            "word": "1",
+            "period": 1,
+            "odd": 1,
+            "determinant": -1,
+            "zeta_values": [
+              "-1/12"
+            ],
+            "green_action": "0"
+          },
+          {
+            "seed": -5,
+            "cycle": [
+              -5,
+              -7,
+              -10
+            ],
+            "word": "110",
+            "period": 3,
+            "odd": 2,
+            "determinant": -1,
+            "zeta_values": [
+              "-1/6",
+              "-1/6",
+              "1/6"
+            ],
+            "green_action": "2/27"
+          },
+          {
+            "seed": -17,
+            "cycle": [
+              -17,
+              -25,
+              -37,
+              -55,
+              -82,
+              -41,
+              -61,
+              -91,
+              -136,
+              -68,
+              -34
+            ],
+            "word": "11110111000",
+            "period": 11,
+            "odd": 7,
+            "determinant": -139,
+            "zeta_values": [
+              "-7/132",
+              "-91/132",
+              "-127/132",
+              "-115/132",
+              "-5/12",
+              "-79/132",
+              "-5/12",
+              "17/132",
+              "137/132",
+              "173/132",
+              "125/132"
+            ],
+            "green_action": "34/121"
+          }
+        ]
+      }
+    },
+    "periodic_zeta.py": {
+      "blob": "b17ebf0d05d5d8c185041cbfffa9707a57240426",
+      "local_hash_match": true,
+      "executed": {
+        "exact_counts": 512,
+        "log_partition_interval": [
+          "125066129064691/100000000000000",
+          "25013226025601/20000000000000"
+        ],
+        "positive_rational_partition_residue_interval": [
+          "7157884837613/50000000000000",
+          "14315769827449/100000000000000"
+        ],
+        "tail_upper": "1063313/100000000000000",
+        "negative_radius_smoke": 0.5176484188105113,
+        "cusp_coefficient_smoke": 5.465590169072644,
+        "asymptotic_smoke": [
+          {
+            "L": 16,
+            "first_negative_weight": 11,
+            "normalized_count": 0.7320187482655397,
+            "predicted_prefactor": 1.22602607702932,
+            "ratio": 0.5970662141536437
+          },
+          {
+            "L": 64,
+            "first_negative_weight": 41,
+            "normalized_count": 1.2067936629721654,
+            "predicted_prefactor": 1.4281756742411773,
+            "ratio": 0.8449896498995915
+          },
+          {
+            "L": 256,
+            "first_negative_weight": 162,
+            "normalized_count": 1.4644893660478064,
+            "predicted_prefactor": 1.5382869441088218,
+            "ratio": 0.9520261298819196
+          },
+          {
+            "L": 1024,
+            "first_negative_weight": 647,
+            "normalized_count": 1.1906965235263538,
+            "predicted_prefactor": 1.211123052080895,
+            "ratio": 0.9831342252800445
+          },
+          {
+            "L": 4096,
+            "first_negative_weight": 2585,
+            "normalized_count": 1.3547218592723835,
+            "predicted_prefactor": 1.3599905263614063,
+            "ratio": 0.996125953095336
+          },
+          {
+            "L": 16384,
+            "first_negative_weight": 10338,
+            "normalized_count": 1.2635680063489885,
+            "predicted_prefactor": 1.264894663133576,
+            "ratio": 0.9989511721226644
+          }
+        ]
+      }
+    }
+  }
+}
