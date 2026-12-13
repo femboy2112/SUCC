@@ -65,7 +65,7 @@ function probe(){
    ok(a*a+b*b===c*c,"unitary");
    let x=frac(a,c),y=frac(b,c);
    ok(eq(add(mul(x,x),mul(y,y)),frac(1n)),"coherent return");
-   ok(eq(add(mul(x,x),mul(y,y)),add(mul(x,x),mul(y,y))),"normalization");
+   ok(eq(add(mul(frac(-1n),mul(y,x)),mul(x,y)),frac(0n)),"inverse hidden coordinate");
    ok(!eq(mul(x,x),frac(1n)),"reset mutation");
    coherentCases++;
  }
