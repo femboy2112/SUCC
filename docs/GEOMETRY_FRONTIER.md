@@ -123,6 +123,60 @@ For a finite closed bipartite unitary, $\Delta S(O)=-\Delta S(C|O)$ and $\Delta 
 
 [DIFFUSIONIS #885, DFU-01–04](../research/2026-12-11/principia_diffusionis/THEOREMS.md) resolves why this is compatible with full recoverability. For actual digit $J$ and its next $L$ digits $V_L$, the score $E_B(L)=b\sum_v p(v)\sum_j p(j|v)^2-1$ is the sum of squared projections of the $b-1$ nonconstant predecessor characters onto the future-suffix subspace. At fixed $B$ for an irrational orbit the full future eventually separates clocks, so $E_B\to b-1$. Normality is equivalent to $E_B(L)\to0$ as $B\to\infty$ for **every fixed** $L$. Indeed the primitive character factors through $J$ up to a suffix phase approximable within $2\pi |h|b^{-L-1}$. Then take $L\to\infty$ and use the radix shift for nonprimitive modes. A de Bruijn cycle of order $k$ puts the whole transition at $L=k$ and illustrates the order-of-limits problem. The actual selected decay is open.
 
+### What a finite hidden sector has to return
+
+[SEMICONDUCTORUM, SC-03](../research/2026-12-12/principia_semiconductorum/README.md) distinguishes a closed unitary step from a reset. Write
+
+$$
+U=\begin{pmatrix}A&B\\ C&D\end{pmatrix}
+\quad\text{on } H_{\rm seen}\oplus H_{\rm hidden},
+\qquad r=\dim H_{\rm hidden}<\infty,
+\qquad K_j=BD^jC.
+$$
+
+Here $K_j$ is the amplitude for entry into the hidden space, $j$ more steps inside it, and a return. It is a term of a memory kernel. Once a contribution returns, this calculation removes it from subsequent steps. Coherent evolution without that intervention also contains other paths and cross terms. The weights below are squared norms for this specified path family.
+
+**Local sum rules.** Set $W=\operatorname{span}_{j\ge0}D^j\operatorname{ran} C$ and $d=\dim W$. Then
+
+$$
+\sum_{j\ge0}K_j^*K_j=C^*C=I-A^*A,\qquad
+\sum_{j\ge0}(j+1)\|K_j\|_{\rm HS}^2=d .
+$$
+
+The second identity counts accessible hidden dimensions in units of one hidden tick. The Hilbert–Schmidt norm sums over an orthonormal family of input directions. It is not the return time of an arbitrary single input. For an individual $x$ the first identity accounts for all of $\|Cx\|^2$. The finite-window bound is
+
+$$
+\sum_{j\ge N}\|K_jx\|^2
+=\|D^NCx\|^2\le \frac{d}{N+1}\|x\|^2.
+$$
+
+**Proof.** A unit-modulus eigenvector of the contraction $D$ is also an eigenvector of $D^*$ with the conjugate eigenvalue, by equality in the norm inequality. Since $I-DD^*=CC^*$, it is orthogonal to the range of $C$ and hence to $W$. Thus $D|_W$ has spectral radius below one. Also $W^\perp$ is invariant under $D^*$, which is isometric there by the same identity. Finite dimension makes that restriction unitary. The splitting reduces $D$ and $D^NC\to0$.
+
+Now $B^*B=I-D^*D$ gives the telescoping operator identity through index $N-1$, with remainder $C^*D^{*N}D^NC$. For the second sum take traces of the other defect:
+
+$$
+\|D^jC\|_{\rm HS}^2
+=\|D^j\|_{\rm HS}^2-\|D^{j+1}\|_{\rm HS}^2.
+$$
+
+Summing gives $r-(r-d)=d$. The left side is the tail $\sum_{i\ge j}\|K_i\|_{\rm HS}^2$ by the first telescoping argument. Exchanging the nonnegative sums proves the moment identity. The tails decrease, so their $N$th value is at most $d/(N+1)$. This proves the bound. If $Cx\ne0$, some $K_jx\ne0$ for $0\le j<d$, since otherwise Cayley–Hamilton on $W$ would make them all vanish.
+
+**Timing matters.** A cycle through one visible site and $r$ hidden sites attains the first-return bound. For a two-dimensional rotation with squared sine $\epsilon>0$, the squared kernel weights are $\epsilon^2(1-\epsilon)^j$. Their sum is $\epsilon$ and their first moment with weight $j+1$ is one. Weak coupling can make a short observation almost silent even at fixed rank. At $\epsilon=0$ the reachable dimension vanishes. An infinite bilateral shift with one observed site has a nonzero entry and no return at any delay. Finiteness matters.
+
+[Exact rational and permutation checks](integration/main_xxix/VALIDATION.md#feedback-and-impedance) test the finite residual before taking limits.
+
+### Which part of the circuit is arithmetic?
+
+[SC-04–07](../research/2026-12-12/principia_semiconductorum/README.md) supplies a particular passive realization. On the zero-mean circle rotor, $\lambda_h=2\pi^2h^2$. For a finite real signed measure $\sigma$ of mass zero and real $z>0$, define
+
+$$
+Z_\sigma(z)=\sum_{h\ne0}\frac{|\widehat\sigma(h)|^2z}{z^2+\lambda_h}.
+$$
+
+The finite oscillator stores energy and the port pairs velocity with drive. The small-$z$ slope is the inverse-rotor energy $J(\sigma)$ by dominated convergence. At point contact $\delta_0-\mathrm{Haar}$ the slope is $1/6$, and the transform is $\coth(z/\sqrt2)/\sqrt2-1/z$. Sending $z$ to positive infinity first at finite cutoff gives zero. Removing the cutoff first gives the limit $1/\sqrt2$. This difference between Laplace limits carries no claim of heat on the frequency axis.
+
+Yoneda preserves arrows under its full hypotheses. A linear realization with encoder $E$ additionally needs $E^*G_{\rm out}E=G_{\rm in}$ for the chosen metrics. Multiplication by two fails for two Euclidean metrics. An inverse-transpose rule for the paired flow preserves power in invertible real coordinates. The Borwein readout measures a different property. A single uniform half-width 2 and two independent half-widths 1 both have support radius 2, yet the probabilities of landing in $[-1,1]$ are $1/2$ and $3/4$. The support threshold detects a crossing. It does not retain the convolution law, its chronology or a physical capacitance.
+
 ### Next decisive test
 
 Predeclare a family of increasing suffix depths, permissible support and independent clock calibration. At each aperture retain both the best matching and a deficient subset of clocks as its dual certificate. Measure the support error and internal error of §2 separately. Repeat with a basis rotation, an omitted connection, a phase twist, a changed seed, a degenerate memory and a fully balanced cycle. A gain that also goes dark on the lock fails discrimination. An apparent speed advantage with a nonzero endpoint clock mismatch fails transport. A finite pass supports the specified implementation only. The arithmetic target is still a signed interval discrepancy or short-window collision estimate on the genuine history [CT-02/04](../research/2026-12-11/principia_connectivitatis/TRANSPORT.md), or directly [TARGET PS](principia/PROOF_SPINE.md). The independent physics target is a source-driven local coupling and conserved, calibrated stress on a common geometry.

@@ -8,6 +8,8 @@
 | Isolate a relational mode | [CNJ and DG](../CUCC.md) on the realized support, with both orientation and gate mark | Remove a marginal or change the scan |
 | Recover a joint correction | [Fellowship protocol](../CUCC.md#the-fellowship-as-a-typed-protocol) with a promised interval and fault bound | A common-mode alias can reproduce every check |
 | Propagate a supported state | [Moving isometry](../GEOMETRY_FRONTIER.md) with a calibrated generator and clock | Preserving the projector alone leaves the internal rotation free |
+| Minimize visible uncertainty | [DM-02–03 and the packing extension](../CUCC.md#safe-forgetting-under-a-declared-family-of-future-tests) with exact microscopic decoding | A new future action or a required background distribution changes the problem |
+| Account for hidden flux | [SC-03 and the first-moment identity](../GEOMETRY_FRONTIER.md#what-a-finite-hidden-sector-has-to-return) for a finite hidden sector | The infinite bilateral shift can carry a pulse away forever |
 | Reach a modular target with prescribed clocks | [DI-04 and the common-clock proof](../COLLATZ_FRONTIER.md#a-common-clock-for-all-admissible-modular-endpoints) with a free lift in the starting class | An observed residue and valuation vector cannot choose the original integer |
 | Certify a positive Collatz seed | [Mixed-radix decoder](../COLLATZ_FRONTIER.md) with an exact terminal lift | First-hit records defeat the one-port rule |
 | Compare terminal phases with actual first hits | [DG-122–127 and CY-01–07](../COLLATZ_FRONTIER.md#first-hit-roots-and-a-clock-budget) with the integer guard and a one-tick shift | The wrong terminal port can still be in the cycle. Even Haar determinant roots can miss a whole component |

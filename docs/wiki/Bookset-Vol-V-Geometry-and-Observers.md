@@ -74,6 +74,29 @@ D=HW-WK-i\hbar\dot W.
 
 Integrating the operator norm of this discrepancy and dividing by $`\hbar`$ bounds the final encoding error. The [finite transport proof](../../docs/GEOMETRY_FRONTIER.md) then tests how far a realization must move across arithmetic clocks. A change of coordinates alone can leave the entire arithmetic tape intact.
 
+## Where did the pulse go?
+
+Imagine three seats in a circle. A pulse moves one seat per tick, and only the first seat is visible. The pulse disappears for two ticks and then comes back. Now put the seats along an infinite street. The same two blank readings can precede an entirely different future.
+
+[SEMICONDUCTORUM](https://github.com/femboy2112/SUCC/blob/9518819a25a01a21aa40cdfd87ce45197d508fae/research/2026-12-12/principia_semiconductorum/README.md) turns the question into a test of unitary motion with a finite hidden space. Send a pulse in and collect each part the first time it comes out. The sum of the returned squared amplitudes equals the amount that went in. Count each part once for every tick it spent inside, then sum over a full orthonormal set of input directions. The result is exactly the number of hidden dimensions that can be reached. With the three seats the pulse visits two hidden ones, so the weighted answer is two. The [proof and timing examples](../../docs/GEOMETRY_FRONTIER.md#what-a-finite-hidden-sector-has-to-return) explain why a very weak coupling can still hide the return for a long time.
+
+Four circuit comparisons help keep the questions separate.
+
+- An **arithmetic gate** can pass one ternary signal while blocking another. The parity word sets the gate. Repeating a measurement and taking another step can give different answers.
+- A **transformer** preserves a chosen pairing only with the corresponding change of the dual variable. A faithful Yoneda description alone does not supply this calibration.
+- An **inductor** describes the low-frequency response of a specified rotor model. The [same response test](../../docs/PI_NORMALITY_FRONTIER.md#testing-the-selected-source-at-one-real-frequency) still needs a decay estimate on the actual digits of π.
+- A **threshold store** can tell when the total width in a Borwein integral crosses one. Equal total width can give different readings. The whole distribution matters.
+
+The comparisons specify which measurement is being made. Turning them into a physical identification would require a physical model and evidence.
+
+## Is it safe to forget a label?
+
+Suppose you see only remainders modulo three. Start with 7, 15 and 23. They have different remainders. After one shortened Collatz step they become 11, 23 and 35. All three now read 2 modulo three. They continue to match for two more steps, reaching 26, 53 and 80.
+
+Now watch the next two parity bits. You get even–odd, odd–even and even–even. The labels return. A summary designed only for the ternary report would have merged three states that a later experiment can distinguish. [DAEMONIS](https://github.com/femboy2112/SUCC/blob/c93b1ae97bf5c2b9ce8ee585e2401bd8435935fa/research/2026-12-12/principia_daemonis/README.md) shows how to make the delay arbitrarily long by choosing larger starting numbers. The [general calculation](../../docs/COLLATZ_FRONTIER.md#how-long-a-ternary-label-can-disappear) gives the exact number of bits required.
+
+Three quantities need different experiments. How much uncertainty did the observer discard? How much of the signal is still visible? How much physical energy reached a bath? A reversible change of coordinates can hide a signal from one detector without erasing its record. Even a bath that looks random can be correlated with the information it receives. The [packing rule and bath example](../../docs/CUCC.md#safe-forgetting-under-a-declared-family-of-future-tests) explain why that initial correlation matters.
+
 ## Connectivity as a test
 
 [DIFFUSIONIS](https://github.com/femboy2112/SUCC/blob/7d4d9e4143469e3ef26cefecb8fe4c312ba0f4da/research/2026-12-11/principia_diffusionis/README.md) asks how much of a selected record can be matched to a different predecessor with the same future suffix. [CONNECTIVITATIS](https://github.com/femboy2112/SUCC/blob/e7ad3c343663f4cfc2f9a7dbd9bf0dfb698b430d/research/2026-12-11/principia_connectivitatis/README.md) limits the lag allowed for the match. A graph may contain every possible edge while the selected path repeatedly uses one. Count actual unmatched records at each declared depth and lag. The required large-shell control is **open**.

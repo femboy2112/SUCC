@@ -4,7 +4,7 @@ Use the [packet directory](PACKETS.md) to open the relevant manuscript and its v
 
 ## Finding a source in Main XXIX
 
-The [frozen source table](SOURCES.tsv) distinguishes **263 origins**. Each row pins an authored head and its comparison commit. The [packet register](PACKETS.md) gives **271 reading entries** because the nine manuscripts in [#888](https://github.com/femboy2112/SUCC/pull/888) have separate starting texts, local ledgers and evidence. Open [SOCIETATIS](../../research/2026-12-11/principia_societatis/README.md) for the fellowship and [NORMAE CYCLI](../../research/2026-12-12/principia_normae_cycli/README.md) for the Collatz normalization. Their shared origin does not make the claims interchangeable.
+The [frozen source table](SOURCES.tsv) distinguishes **265 origins**. Each row pins an authored head and its comparison commit. The [packet register](PACKETS.md) gives **273 reading entries** because the nine manuscripts in [#888](https://github.com/femboy2112/SUCC/pull/888) have separate starting texts, local ledgers and evidence. Open [SOCIETATIS](../../research/2026-12-11/principia_societatis/README.md) for the fellowship and [NORMAE CYCLI](../../research/2026-12-12/principia_normae_cycli/README.md) for the Collatz normalization. Their shared origin does not make the claims interchangeable.
 
 | Source question | Lookup from the repository root |
 |---|---|

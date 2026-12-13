@@ -68,10 +68,10 @@ Read the parts top to bottom; each page carries **← Previous / Next →** link
 | 4 | [The Gamma-Coupled Program](Bookset-Vol-III-The-Gamma-Coupled-Program.md) | Operatoris, Virtualis, Sufficientia/Quanta/Selector, the six sibling-variant families, the Coniunctionis → Luminis Gamma-coupled arc, and the diagrammatic/compression strand. |
 | 5 | [Physics-Metaphor Bodies — supplement](Bookset-Supplement-Physics-Metaphor-Bodies.md) | The ~40 December-9 single-packet physical-metaphor dossiers (Casimir, holography, Noether/Ward, Lorentz, thermal/KMS), each a labelled supplement — every one a **MODEL/analogy**, not a physics result. |
 | 6 | [CUCC and the fellowship](Bookset-Vol-IV-CUCC-and-the-Fellowship.md) | Marked reciprocal construction, relative objective completion, repair and programmable arithmetic. |
-| 7 | [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md) | A static carrier, evolving frames, uncertainty, relative curvature and horizon access. |
+| 7 | [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md) | A static carrier, evolving frames, uncertainty, relative curvature, hidden feedback and horizon access. |
 | 8 | [Collatz and coverage](Bookset-Vol-VI-Collatz-and-Coverage.md) | Directed paths, fixed clocks, return denominators and the missing height bound for a selected integer. |
 | 9 | [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md) | Fair-bit and Gaussian generation, marked BBP transport, prime projections and the remaining signed correlation. |
-| 10 | [Origin Crosswalk](Bookset-Origin-Crosswalk.md) | One route for each of the 263 registry origins, with links to the manuscripts. |
+| 10 | [Origin Crosswalk](Bookset-Origin-Crosswalk.md) | One route for each of the 265 registry origins, with links to the manuscripts. |
 
 ---
 

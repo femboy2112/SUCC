@@ -1,8 +1,8 @@
 {
   "prior": "6f8f335ba828114956f8e5c8d342cfcd927ab9b3",
-  "observed_utc": "2026-12-13T01:29:20Z",
-  "branches": 910,
-  "pulls": 891,
+  "observed_utc": "2026-12-13T01:58:28Z",
+  "branches": 913,
+  "pulls": 893,
   "donors": [
     {
       "branch": "research/principia-diagonalis-cucc-2026-12-12",
@@ -48,14 +48,47 @@
       "prefix": "research/2026-12-12/principia_diodorum/",
       "evidence": "https://github.com/femboy2112/SUCC/tree/be1533ae050fcff2326814b7daa798a0545724e6",
       "disposition": "AFTER_FIRST_MERGE"
+    },
+    {
+      "branch": "research/principia-semiconductorum-2026-12-12",
+      "pr": 910,
+      "title": "PRINCIPIA SEMICONDUCTORUM — controlled arithmetic transmission, virtual impedance and horizon feedback",
+      "tip": "9518819a25a01a21aa40cdfd87ce45197d508fae",
+      "from": "be1533ae050fcff2326814b7daa798a0545724e6",
+      "state": "open",
+      "draft": true,
+      "base": "research/principia-diodorum-2026-12-12",
+      "base_sha": "be1533ae050fcff2326814b7daa798a0545724e6",
+      "updated_utc": "2026-12-13T01:41:43Z",
+      "prefix": "research/2026-12-12/principia_semiconductorum/",
+      "evidence": "https://github.com/femboy2112/SUCC/tree/9518819a25a01a21aa40cdfd87ce45197d508fae",
+      "disposition": "CHILD_OF_909"
+    },
+    {
+      "branch": "research/principia-daemonis-2026-12-12",
+      "pr": 911,
+      "title": "PRINCIPIA DAEMONIS — minimally visible forgetting, thermal debt and anchored causal circuitry",
+      "tip": "c93b1ae97bf5c2b9ce8ee585e2401bd8435935fa",
+      "from": "9518819a25a01a21aa40cdfd87ce45197d508fae",
+      "state": "open",
+      "draft": true,
+      "base": "research/principia-semiconductorum-2026-12-12",
+      "base_sha": "9518819a25a01a21aa40cdfd87ce45197d508fae",
+      "updated_utc": "2026-12-13T01:54:55Z",
+      "prefix": "research/2026-12-12/principia_daemonis/",
+      "evidence": "https://github.com/femboy2112/SUCC/tree/c93b1ae97bf5c2b9ce8ee585e2401bd8435935fa",
+      "disposition": "CHILD_OF_910"
     }
   ],
   "first_merge": "097d3e1f93a060934c0ac14a606e2fb96df3ec43",
-  "integration_head": "49ad13cd1b5c6e36d79b7139b6e8dd37f04803e1",
+  "integration_head": "ed9794741cd90f7263129ccc6821fbda87c5a256",
   "integration_pr": 908,
   "prior_head": "5a626589799eb6f1dcdcacfbe7312fa978b973ec",
   "snapshot_sha256": {
-    "BRANCH_REFRESH.tsv": "4574835ac259db7f2219990d441f4862724340fc6e27d836cef2abd550f19071",
-    "PR_REFRESH.tsv": "7538a2bc0cd6e7cb17498f4ca39df37d51e63e697bbbd3b55da2e76c283dae2a"
+    "BRANCH_REFRESH.tsv": "e7f8aaa62e0ad21962c0da9250a1b12c6d1696fb0fc027077412f9486789dfea",
+    "PR_REFRESH.tsv": "69524cafc53d2d096c0091c940a3287dae034b60de549531244e574a4cbe2fe2"
+  },
+  "alias_at_cut": {
+    "research/principia-actionis-2026-12-12": "c93b1ae97bf5c2b9ce8ee585e2401bd8435935fa"
   }
 }

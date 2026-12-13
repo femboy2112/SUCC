@@ -4,6 +4,8 @@ A report can be correct about the wrong object. Follow the marks in this table b
 
 | Starting point | What carries over | Required distinction | Read next |
 |---|---|---|---|
+| Future experiments | A behavioral quotient permits safe compression for its own declared tests | The ternary report can be constant while later binary probes recover the entire label | [DAEMONIS](../../COLLATZ_FRONTIER.md#how-long-a-ternary-label-can-disappear) |
+| Controlled arithmetic transmission | A parity journal controls a conditional-expectation projection. A unitary compression gives a path-dependent memory term | Applying the same projection twice can differ from composing the actual controlled steps | [Controller and readout](../../CUCC.md#when-a-parity-mark-controls-a-ternary-readout) |
 | Arithmetic direction | A slope transports valuation differences. Legal arrows and observation costs need additional data | A fixed vector can admit every eligible modular target, while each actual integer has one next state | [DIODORUM](../../CUCC.md#direction-depends-on-the-instrument) |
 | Ancestral relation and Observatoris | A finite witness is a legal marked path from a source | Forgetting a state can invent paths in the quotient | [Founding books](../../principia/README.md) |
 | SUCC chronology | Realized visits and a retained journal | Realizing an arithmetic address and executing its Collatz trajectory are different events | [Birth and address](../../COLLATZ_FRONTIER.md) |
