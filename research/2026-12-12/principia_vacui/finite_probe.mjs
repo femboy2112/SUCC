@@ -15,11 +15,12 @@ function probe(){
    let pg=Array.from({length:k},(_,j)=>weights.slice(j*m,(j+1)*m).reduce((a,b)=>a+b,0));
    for(let i=0;i<D;i++){
       let j=Math.floor(i/m),r=Q(pg[j],m*N);
-      ok(eq(r,Q(pg[j],m*N)),"orbit density");
+      const twirl=div(sum(Array.from({length:m},(_,shift)=>Q(weights[j*m+(i%m+shift)%m],N))),Q(m));
+      ok(eq(r,twirl),"explicit cyclic twirl");
+      ok(eq(mul(r,Q(m)),Q(pg[j],N)),"preserve orbit mass");
       orbitCases++;
    }
    // Conditional expectation with actual law, not uniform twirl.
-   const mean=Q(sum(f.map((v,i)=>mul(v,Q(weights[i]))))[0],1); // unused check replaced by explicit normalized mean
    const mu=div(sum(f.map((v,i)=>mul(v,Q(weights[i])))),Q(N));
    const g=pg.map((w,j)=>div(sum(f.slice(j*m,(j+1)*m).map((v,i)=>mul(v,Q(weights[j*m+i])))),Q(w)));
    const varAll=sum(f.map((v,i)=>mul(Q(weights[i],N),sq(sub(v,mu)))));
