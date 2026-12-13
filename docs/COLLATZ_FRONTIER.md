@@ -166,6 +166,55 @@ The target for $2^e$ is a unit equal to $-1$ modulo 3, and 2 generates the units
 
 The fellowship may relay any local halt whose co-source, word, positive domain, clock and height witness agree. An odd component at height $H$ either exits through one source or contains one cycle. Its root membership certifies the actual forward path stayed inside the aperture. The number of exits is $H/12+O(1)$ even if every fixed input eventually joins. A summable positive weight such as $(x!)^{-2}$ instead measures a decreasing unresolved mass including unseen labels. A zero limit is equivalent to convergence everywhere. No fixed precision test forces it. The altered odd rule $5x+1$ supports the same construction of addresses but has distinct accelerated cycles through 1 and 13.
 
+## A common clock for all admissible modular endpoints
+
+[DIODORUM, DI-01–05](../research/2026-12-12/principia_diodorum/README.md) classifies the directed graph at an odd modulus. Its edges $g_0(x)=x/2$ and $g_1(x)=(3x+1)/2$ use modular division. A vertex records an entire residue class. If a factor 3 is visible, every odd edge enters the ternary units and both edges keep that set invariant. Outside it, each strongly connected component is an orbit of the even permutation. Without a factor of 3 the whole graph is strongly connected. The following refinement synchronizes both clocks.
+
+**Local theorem.** Let $M=3^s m$ be odd, with $3\nmid m$. Choose any source residue $x$ and destination $y$ modulo $M$, requiring $3\nmid y$ if $s>0$. There is an integer $L=L(m)$, the same for every pair, such that some chronological word with
+
+$$
+\text{length }2L+3s,\qquad \text{odd count }L+s
+$$
+
+takes $x$ to $y$ in the graph. One can take $L=0$ for $m=1$, and $L=O((1+\log m)^2)$ otherwise. Some positive integer at most $M\,2^{2L+3s}$ in class $x$ realizes the entire word. The coefficient 3 in the ternary term is sharp for a uniform linear bound with exactly $s$ odd steps when $m=1$.
+
+**Proof on the factor coprime to six.** The two-tick choices 10 and 01 send $z$ to $(3z+c)/4$ for $c=1,2$ respectively. They have identical length and weight. From a nonempty proper set of residues their union grows by at least one element. Indeed the first image has the same size and the second translates it by the generator $1/4$. This already proves coverage at $L=m-1$. All greater pair counts also work.
+
+For the shorter bound assume $m>1$ and choose each pair by an independent fair bit. This is a counting device for constructing paths. At frequency $h\ne0\bmod m$ the modulus of the Fourier coefficient of the endpoint law is
+
+$$
+\prod_{i=0}^{L-1}|\cos(\pi t_i/m)|,\qquad
+t_i\equiv h\,4^{-1}(3/4)^i\pmod m,\qquad |t_i|<m/2.
+$$
+
+Indeed each independent increment contributes a mean of two phases separated by $2\pi t_i/m$. The deterministic initial term contributes a phase of modulus one. None of the $t_i$ vanishes, even when $h$ is a nonunit.
+
+Let $B$ be the least positive integer with $7\cdot4^{B-1}\ge m$. In every string of $B$ consecutive terms some $|t_i|\ge m/7$. Otherwise $4t_{i+1}-3t_i$ is divisible by $m$ with absolute value strictly below $m$, hence zero. Iteration forces the first term to be divisible by $4^{B-1}$, contradicting its nonzero size below $m/7$. Write $\rho=\cos(\pi/7)<1$. Fourier inversion bounds the error in each atom relative to $1/m$ by $(m-1)\rho^{\lfloor L/B\rfloor}$. In particular one may take
+
+$$
+L=\min\{m-1,\ B(1+\lfloor\log(m-1)/(-\log\rho)\rfloor)\}.
+$$
+
+Use the growth argument when the first bound wins. The second makes the relative error strictly below one. This estimate concerns the artificial pair law, with no distributional assertion about the orbit of a fixed integer.
+
+**Ternary suffix.** For a word of length $n$ and weight $j$, the endpoint is $(3^j z+B_w)/2^n$. We need a suffix that is constant with value $y$ modulo $3^s$. There is a direct $4s$ construction. Work backwards from a unit $y$. Choose $1\le e\le4$ so that $2^e y$ is 4 or 7 modulo 9. The two exponents of the required parity differ by two and give distinct values congruent to one modulo 3. Thus at least one works. Replace $y$ by $(2^e y-1)/3$, still a unit. This inverts a 1 followed by $e-1$ zeros and drops one known ternary digit. Repeat, reverse the list of blocks and pad on the left with zeros.
+
+For the $3s$ version use the following small [finite certificate](integration/main_xxix/diode.tar.gz) in short_tail.py. Its entire enumeration rule is to choose the $j$ positions of the ones, start at the stated input and compose $g_0,g_1$ in order. Record distinct residues. All outputs are units because at least one odd edge occurs.
+
+| Length | Ones | Starting values | Modulus | Distinct outputs |
+|---:|---:|---|---:|---:|
+| 3 | 1 | 0 | 3 | 2 |
+| 6 | 2 | 0 | 9 | 6 |
+| 9 | 3 | 0 | 27 | 18 |
+| 12 | 4 | 0 | 81 | 54 |
+| 12 | 4 | 1, 2 | 243 | 162 |
+
+Each count is the full number of ternary units. For $1\le s\le4$ the endpoint is independent of the input modulo $3^s$, by its slope, so the first four rows suffice. For $s>4$ use the fifth row for $y\bmod243$ to choose a last block and an input unit modulo 3. Then $(2^{12}y-B_w)/81$ is a well-defined unit modulo $3^{s-4}$, congruent to that input modulo 3. Apply induction to reach it and append the last block. The empty suffix works for $s=0$. Sharpness at $s=2$ follows already from destination 7 modulo 9. Inverting the last odd step with its following zeros requires an even gap. Gap two gives a multiple of 3 before that step, impossible after the preceding odd step. Gap four gives a preimage congruent to one modulo 3, needing a preceding gap of at least two. Length six works, for example 101000.
+
+**Putting the clocks together.** The ternary suffix is a permutation modulo $m$. Choose the prefix of $L$ pairs to hit the inverse image of $y$ there. The suffix enforces $y$ on both factors. The unique parity cylinder modulo $2^{2L+3s}$ intersects the prescribed residue class by CRT. The least positive representative gives the asserted bound. All paths at this clock have the same valuation vector and can have different additive signals.
+
+**Selection control.** At $M=3$ from class 1 the three-tick word 100 reaches class 2. It is realized by 13, which goes through 20 and 10 to 5. The integer 1 has the same starting residue but its three labels are 101. The graph cannot choose the word for that specific integer. Even synchronous reachability leaves universal coverage open. [Replay results and negative controls](integration/main_xxix/VALIDATION.md#directed-reachability-and-fixed-clocks).
+
 ## Survivor, spectral and proof audit
 
 **SUPERSTITUM #881.** [ST-01–03](../research/2026-12-11/principia_superstitum/PRESSURE.md) obtains order $m^{-3/2}2^{-\delta m}$ for strict coefficient survival under iid gap weights $2^{-a}$, with $\theta=\log_2 3$ and $\delta=\theta-\theta\log_2\theta+(\theta-1)\log_2(\theta-1)$. The recurrence uses the classical strict-positive fluctuation identity. [ST-05–06](../research/2026-12-11/principia_superstitum/SOURCE.md) retains $x\le B_i/(2^{K_i}-3^i)$ at every positive denominator on an actual no-descent prefix. The error of one count per residue class becomes material at fixed seed. A reference entropy deficit is a necessary cost, with no source-specific upper bound yet.
@@ -252,6 +301,108 @@ Thus the obstruction class of $w$ has order $q=|\Delta|/\gcd(\Delta,B)$, the red
 * Dyadic phase $1/2$ identifies journals $1000\ldots$ and $0111\ldots$. Their seeds $-1/3\to0$ and $-2\to-1$ have the same core but different debt. Keep the marked binary expansion.
 
 For $h=3$ and any reduced odd denominator $3^d q$, $3\nmid q$, one forward step preserves $q$ and replaces $d$ by $\max(0,d-e)$ for parity $e$. This follows by cancellation in the even or odd numerator. A prefix leading to a decoded period cannot repair a nontrivial core. [Direct modular checks and arithmetic controls](integration/main_xxix/decoder_controls.py) reproduce the examples above with the marked recursions (the phase endpoint example follows by applying the map once). These tests decide individual marked words. They give no bound on the periods that must be examined and do not address aperiodic escapes.
+
+### Cyclic obstructions and what the block period pays
+
+Use [DG-135–142](../research/2026-12-12/principia_diagonalis/CYCLIC_FORCING_OBSTRUCTION.md) with the [rotation probe](../research/2026-12-12/principia_diagonalis/cyclic_obstruction_probe.mjs), [word replay](../research/2026-12-12/principia_diagonalis/cycle_obstruction_probe.py), [carry checks](../research/2026-12-12/principia_diagonalis/block_carry_probe.py) and [palette checks](../research/2026-12-12/principia_diagonalis/block_palette_probe.mjs). The following local deductions use multiplier 3 and chronological bits. Write $B$ for the literal affine numerator.
+
+**Exact rotation test.** Let $w=uv$ have length $p$ and weight $0<s<p$, with prefix $u$ of length $k$ and weight $t$. Write $\Delta=2^p-3^s$, $g=\gcd(\Delta,B(w))$, $q=|\Delta|/g$. Block composition gives
+
+$$
+2^kB(vu)-3^tB(uv)=\Delta B(u).
+$$
+
+If $vu\ne uv$, remove the common prefix and suffix of the two strings and write $\delta$ for the difference of the remaining signals. This removes only powers of 2 and 3 from the full difference. Both are units modulo $\Delta$. Subtracting $2^kB(uv)$ gives
+
+$$
+\gcd(\Delta,\delta)=g\,\gcd(q,2^k-3^t).
+$$
+
+For $a=|ks-pt|>0$, the extra factor divides both $2^a-1$ and $3^a-1$ by eliminating powers between $2^p\equiv3^s$ and $2^k\equiv3^t$. Thus it is 1 for $a=1,2,3$. At $a=4$, take 00111 and $k=3$. Here $\Delta=5$, $g=1$, but $B$ changes from 76 to 31 and the difference has gcd 5 with $\Delta$.
+
+**A local change to a repetition.** Let $U$ have length $\ell$ and weight $0<s<\ell$. Set $X=2^\ell$, $Y=3^s$, $H=X-Y$, $C=(X^r-Y^r)/H$. Replace $t$ of $r$ consecutive copies, $0<t<r$, by a different string $V$ of the same length and weight as $U^t$. For $Z=B(VU^{r-t})$ and $\delta=B(V)-B(U^t)$,
+
+$$
+Z=C B(U)+Y^{r-t}\delta,\qquad
+g_C=\gcd(C,\delta),\qquad
+q(VU^{r-t})=\frac C{g_C}\,\frac{|H|}{\gcd(H,Z/g_C)}.
+$$
+
+Indeed $Y$ is a unit modulo $C$ and $C/g_C$ is coprime to $Z/g_C$. Common-prefix and suffix trimming again preserves $g_C$. Both factors matter. For 101000 and 000011 with $r=2,t=1$, the difference is $73=C$ and the remaining denominator is 55.
+
+A sufficient bound for **either sign of $H$** is $8(r-1)\ge11t$. Moving a 1 one place later across a 0 increases $B$ by a positive power product of 2 and 3. Thus the extreme arrangements put all ones first or last. Distinct fixed-length words have distinct $B$ by successively reading its parity and removing the first bit using $B(ew)=e3^{|w|_1}+2B(w)$ at known weight. With $M=\max(X,Y)$,
+
+$$
+0<|\delta|\le(2^{t(\ell-s)}-1)(3^{ts}-2^{ts})
+<X^t(3/2)^{st}<M^{11t/8}\le M^{r-1}<C
+$$
+
+since $(3/2)^8<3^3$. This forces $q>1$. The sharper exponent $1+\log_3(3/2)$ also works by retaining the strict inequality before $M^{11t/8}$.
+
+**Period-sensitive carry bound.** More generally use coprime integers $X>Y\ge1$ and nonconstant integer block signals $b_0,\ldots,b_{r-1}$ of least cyclic period $d$. Assume distinct signal values have distinct residues modulo $X$. This holds for fixed length and weight at $X=2^\ell$ because $B\bmod X$ determines the parity cylinder via $3^s n+B\equiv0\bmod X$. Put $R=\max b_i-\min b_i$, $H=X-Y$, $C=(X^r-Y^r)/H$, $Z_j=\sum_{i=0}^{r-1} b_{j+i}X^iY^{r-1-i}$ with cyclic indices, $q_C=C/\gcd(C,Z_0)$. Then
+
+$$
+q_C R\ \ge\ H(d-1)+2Y,\qquad q_C R\ \ge\ 2X+Y\quad(d\ge3).
+$$
+
+To prove it, $XZ_{j+1}=YZ_j+HC b_j$ implies that all $A_j=q_C Z_j/C$ are integers since $X$ is a unit modulo $C$. They agree modulo $H$ since $X\equiv Y$ is a unit there. Put $h_j=(A_j-A_0)/H$. Then
+
+$$
+q_C b_j-A_0=Xh_{j+1}-Yh_j.
+$$
+
+Equal $h_j$ determine equal $b_j$ modulo $X$ since $q_C$ is a unit there. Injectivity therefore forces the same signal, the same next $h$, and identical subsequent lists. Conversely identical rotations have equal $h$. Thus there are $d$ distinct integers $h_j$, of width at least $d-1$. On entering their maximum, the right side is at least $H\max h+Y$. On entering their minimum it is at most $H\min h-Y$. With $W=\max h-\min h$, subtraction gives $q_C R\ge HW+2Y$.
+
+For $d\ge3$ we have $W\ge2$. If either entry jumps at least two units, the bound improves to $HW+3Y\ge2X+Y$. Otherwise there must be both an upward and a downward jump of size at least two somewhere in the cycle. Indeed if all upward jumps were unit steps, then starting at the minimum the distinct integers would have to ascend consecutively to the maximum and jump straight back. The same argument applies after sign reversal. Since $Xh_{j+1}-Yh_j=Hh_j+X(h_{j+1}-h_j)$, those two jumps give $q_C R\ge4X-HW$. Averaging this with $HW+2Y$ proves the second bound. Dropping injectivity fails at $X=2,Y=1,b=(0,1,3)$, where $d=3$, $q_C=1$, $R=3$.
+
+For two distinct signals with difference coprime to $C$, normalize them to 0 and 1. Translation adds a multiple of $C$ to $Z_0$ and the difference is a unit, so $q_C$ is unchanged. The same bound then holds with $R=1$. These are tests for marked words with a specified block decomposition. They neither force such a decomposition for an arbitrary source nor exclude an aperiodic escape.
+
+**Limits of the tests.** A unit geometric denominator means that the boundary displacements are integral. They need not be zero. Keep the positive integral exception of repetitions and rotations of 01 in the mechanical family. A short difference of signals is also unnecessary for an obstruction. For 00101111 one has $p=8$, $s=5$, $\Delta=13$, $B=1364$ and $q=13$. Of the 28 pairs of rotations, the smallest absolute trimmed difference is 17. The strict size comparison fails throughout. The exact gcd test succeeds. Coprime length and weight rule out a nontrivial partition into equal-length, equal-weight blocks. The [replay archive](integration/main_xxix/cyclic.tar.gz) includes this control.
+
+### When a shifted clock recovers the whole denominator
+
+The new [partition probe](../research/2026-12-12/principia_diagonalis/oily_charge_probe.py) and [integer replay](../research/2026-12-12/principia_diagonalis/oily_charge_independent.mjs) expose a distinction between a boundary difference and an absolute state. The following local results specify exactly what an observer of **denominators of differences** can recover. Assume a chronological rational cycle for the shortened multiplier-three map, with parity read on the numerator in lowest terms. Include every tick and retain the phase. Write $x_i=a_i/q$ with $\gcd(a_i,q)=1$. The reduced denominator $q$ is constant and prime to six by the cyclic formula and the one-step recurrence. The all-zero word has $q=1$.
+
+**Aperture.** If a window from $i$ has length $L$ and weight $k_i$, write $R_i(L)=\operatorname{den}(x_{i+L}-x_i)$. Block composition gives
+$2^L a_{i+L}=3^{k_i}a_i+qB_i$. Hence
+
+$$
+R_i(L)=\frac{q}{\gcd(q,2^L-3^{k_i})}.
+$$
+
+An observed family of such differences has common denominator equal to $q$ divided by the gcd of $q$ and all its window defects. For cuts on a path, taking differences relative to the first cut gives the same common denominator as adjacent differences, by addition and subtraction. A unit window reveals $q$ because its defect is $\pm1$.
+
+**Aligned clocks lose information.** Suppose each aligned block has length $\ell$, weight $k$, and $X=2^\ell,\ Y=3^k$. Let $Q_d$ be the denominator across $d$ blocks. Put $g=\gcd(q,X-Y)$, $Q_1=q/g$ and $C_d=(X^d-Y^d)/(X-Y)$. Since $(X-Y)/g$ is a unit modulo $Q_1$,
+
+$$
+Q_d=Q_1/\gcd(Q_1,C_d).
+$$
+
+At fixed clocks the **entire** stride record is determined by the first reading. Its returns at $Q_d=1$ are the multiples of the order of $Y/X$ modulo $q$ (order one when $q=1$). For $p^a\Vert q$, let $h_j$ be this order modulo $p^j$. Summing the indicator of $h_j\mid d$ separately at each level gives
+
+$$
+\sum_{d\le N}\frac{v_p(Q_d)}d
+=a H_N-\sum_{j=1}^a \frac{H_{\lfloor N/h_j\rfloor}}{h_j},
+\qquad H_m=\sum_{r=1}^m\frac1r,\quad H_0=0.
+$$
+
+The prime-weighted readout on the left also factors through $Q_1$. The primitive positive words `010 100` and `001 100` have $X=8,Y=3$, full defect $55$ and signals $14,20$. Their base denominators are 55 and 11, but both give $Q_d=11$ at odd strides and 1 at even strides. Any statistic of those denominators alone fails to separate the two. Keeping the signed displacement does separate them, since the first differences are $1/11$ and $3/11$.
+
+**What the Oily normalization measures.** [DG-143–148](../research/2026-12-12/principia_diagonalis/OILY_GEOMETRIC_CHARGE.md) uses the [original sign](https://github.com/femboy2112/SUCC/commit/f515096f499e11ee59fad5ea7c6b011ba4012bb2) $\Omega=\varphi^{-1}-\gamma$. For the fixed order $h$, multiply the harmonic return sum by $h$ to obtain $H_{\lfloor N/h\rfloor}$. Subtract it from $H_N$ to get a limit $\log h$. Reversing the sign convention reverses the reference subtraction. The algebra uses the [harmonic finite part](../research/2026-10-29/oily_triangle_sheet/PASCAL_GOLDEN_HARMONIC.md) and the [opposing-observer normalization](../research/2026-10-29/opposing_bbp_observers/RESEARCH.md) with a new, explicit arithmetic clock. The limit is for fixed $h$. The prime-level orders require an independently specified modulus. Reading the resulting coefficients alone can miss a prime entirely, as the example shows. The reversed geometric weights have constant pointwise product and give a uniform normalized geometric mean, independently of the signals.
+
+**Two translated windows suffice at any nonperiod.** Let $e_i$ be the chronological bits, with indices modulo the word length. For any stride $L$ which is not a period, choose $i$ where $e_i\ne e_{i+L}$. Then
+
+$$
+\operatorname{lcm}(R_i(L),R_{i+1}(L))=q.
+$$
+
+Indeed $k_{i+1}-k_i=e_{i+L}-e_i=\pm1$. The two window defects are odd and prime to 3. Their difference is twice a power of 3, so their gcd is one. Apply the aperture formula. At a period every sampled difference is zero and every denominator is one. Thus all translated windows of a fixed nonperiod recover the entire charge. Finding the two positions adaptively requires access to the mark mismatch. If only one aligned phase is available, the counterexample above applies.
+
+The two readings can both be essential. For `00011110` the defect is $256-81=175$, the signal is 520 and $q=35$. At $L=3$ the first two windows have weights zero and one. Their denominators are 5 and 7. Neither one by itself sees 35. More quantitatively, if $m_L$ positions disagree with their translate, then
+$2\sum_i\log R_i(L)\ge m_L\log q$
+by summing the two-window inequality, since each term is used at most twice. This is a conditional phase-access bound. Even perfect measurement of $q$ leaves the positive integral case $q=1$ to the cycle argument. Aperiodic escape also remains open.
+
+[Exact checks and source comparison](integration/main_xxix/VALIDATION.md#translated-windows-and-denominator-loss)
 
 ### How fast can the first-hit wavefront grow?
 

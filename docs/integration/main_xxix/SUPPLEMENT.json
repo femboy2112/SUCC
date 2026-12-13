@@ -1,22 +1,22 @@
 {
   "prior": "6f8f335ba828114956f8e5c8d342cfcd927ab9b3",
-  "observed_utc": "2026-12-13T00:20:42Z",
-  "branches": 909,
-  "pulls": 889,
+  "observed_utc": "2026-12-13T01:29:20Z",
+  "branches": 910,
+  "pulls": 891,
   "donors": [
     {
       "branch": "research/principia-diagonalis-cucc-2026-12-12",
       "pr": 900,
       "title": "PRINCIPIA DIAGONALIS — primitive causal scale, BBP–Collatz factor and selected seed escape geometry",
-      "tip": "774ec9a470ca28aa7473f294b0c9ee84d21925a9",
+      "tip": "db75b485f93cdfc3fb37ec9ff17cf563fc779ca4",
       "from": "62f8db8f6e34b450c79d7ed360342475f4ab01e7",
       "state": "open",
       "draft": true,
       "base": "research/principia-societatis-cucc-2026-12-11",
       "base_sha": "a08738d8b9277e7c0f2634d875ee3afc82fea6df",
-      "updated_utc": "2026-12-13T00:18:47Z",
+      "updated_utc": "2026-12-13T01:19:25Z",
       "prefix": "research/2026-12-12/principia_diagonalis/",
-      "evidence": "https://github.com/femboy2112/SUCC/tree/774ec9a470ca28aa7473f294b0c9ee84d21925a9",
+      "evidence": "https://github.com/femboy2112/SUCC/tree/db75b485f93cdfc3fb37ec9ff17cf563fc779ca4",
       "disposition": "MAXIMAL"
     },
     {
@@ -25,14 +25,37 @@
       "title": "PRINCIPIA CYCLOTRONIS — first-hit root tower, inverse fractal, fermionic determinant and partition boundary",
       "tip": "2afade5eb4fae9918c66f144330ac5a2e61b6e91",
       "from": "9fa969be2145c3eb1f7350403654d9f68ca9686e",
-      "state": "open",
+      "state": "closed",
       "draft": true,
       "base": "research/principia-activationis-foliorum-2026-12-12",
       "base_sha": "9fa969be2145c3eb1f7350403654d9f68ca9686e",
-      "updated_utc": "2026-12-13T00:02:47Z",
+      "updated_utc": "2026-12-13T01:04:56Z",
       "prefix": "research/2026-12-12/principia_cyclotronis/",
       "evidence": "https://github.com/femboy2112/SUCC/tree/2afade5eb4fae9918c66f144330ac5a2e61b6e91",
       "disposition": "MAXIMAL"
+    },
+    {
+      "branch": "research/principia-diodorum-2026-12-12",
+      "pr": 909,
+      "title": "PRINCIPIA DIODORUM — arithmetic causal diodes, aperture debt and directed Collatz reachability",
+      "tip": "be1533ae050fcff2326814b7daa798a0545724e6",
+      "from": "097d3e1f93a060934c0ac14a606e2fb96df3ec43",
+      "state": "open",
+      "draft": true,
+      "base": "main",
+      "base_sha": "097d3e1f93a060934c0ac14a606e2fb96df3ec43",
+      "updated_utc": "2026-12-13T01:28:55Z",
+      "prefix": "research/2026-12-12/principia_diodorum/",
+      "evidence": "https://github.com/femboy2112/SUCC/tree/be1533ae050fcff2326814b7daa798a0545724e6",
+      "disposition": "AFTER_FIRST_MERGE"
     }
-  ]
+  ],
+  "first_merge": "097d3e1f93a060934c0ac14a606e2fb96df3ec43",
+  "integration_head": "49ad13cd1b5c6e36d79b7139b6e8dd37f04803e1",
+  "integration_pr": 908,
+  "prior_head": "5a626589799eb6f1dcdcacfbe7312fa978b973ec",
+  "snapshot_sha256": {
+    "BRANCH_REFRESH.tsv": "4574835ac259db7f2219990d441f4862724340fc6e27d836cef2abd550f19071",
+    "PR_REFRESH.tsv": "7538a2bc0cd6e7cb17498f4ca39df37d51e63e697bbbd3b55da2e76c283dae2a"
+  }
 }

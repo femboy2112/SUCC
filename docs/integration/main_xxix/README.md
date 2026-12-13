@@ -4,9 +4,29 @@
 
 [Concepts](CONCEPT_CROSSWALK.md) · [Claim audit](CLAIM_AUDIT.md) · [Validation](VALIDATION.md) · [Registry](../../principia/REGISTRY.md) · [Wiki revision](../../WIKI_PUBLICATION_MANIFEST.md)
 
+## Final observation for the follow-up
+
+[All 910 branches](BRANCH_REFRESH.tsv) · [All 891 PRs](PR_REFRESH.tsv) · [51 donor heads](CURRENT_DONORS.tsv) · [Updated ancestry](SUPPLEMENT_DAG.tsv) · [Per-file history](SUPPLEMENT_CHANGES.tsv)
+
+At 01:29:20 UTC on December 13, [#909](https://github.com/femboy2112/SUCC/pull/909) added [DIODORUM](../../../research/2026-12-12/principia_diodorum/README.md). This donor starts at the verified first merge. It therefore contains all 49 earlier closed donors as ancestors. The only maximal tips of the combined 51-donor set are #900 and #909. For authorship the [donor table](CURRENT_DONORS.tsv) retains the first cohort's own inheritance paths and identifies #909 separately. The [earlier observation](https://github.com/femboy2112/SUCC/tree/49ad13cd1b5c6e36d79b7139b6e8dd37f04803e1/docs/integration/main_xxix) remains addressable. Both refresh tables are observations before the next commit. The [#908 checks](https://github.com/femboy2112/SUCC/pull/908) and [#906 closeout](https://github.com/femboy2112/SUCC/pull/906) provide the later states.
+
+The [instrument law](../../CUCC.md#direction-depends-on-the-instrument) and [common-clock refinement](../../COLLATZ_FRONTIER.md#a-common-clock-for-all-admissible-modular-endpoints) show why preserving direction and both clock counts can still lose the selected integer.
+
+## First merge and previous source comparison
+
+[Main at 097d3e1f](https://github.com/femboy2112/SUCC/commit/097d3e1f93a060934c0ac14a606e2fb96df3ec43) has the exact tree tested in [#906](https://github.com/femboy2112/SUCC/pull/906#issuecomment-7663270555). The [49 verified donor dispositions](https://github.com/femboy2112/SUCC/pull/906#issuecomment-7663327980) include 35 marked merged by GitHub and 14 individually closed after verification. The remaining donor, #900, was still advancing.
+
+At 01:21:21 UTC on December 13 the [previous branch and PR tables](https://github.com/femboy2112/SUCC/tree/49ad13cd1b5c6e36d79b7139b6e8dd37f04803e1/docs/integration/main_xxix) covered 909 branches and 890 PRs. The PR table records each PR's state, head, base and evidence URL, including individual disposition comments. It fixes the observation at that earlier cut. Only #900 and [#908](https://github.com/femboy2112/SUCC/pull/908) were open then. Their final states and the remote main SHA belong to the [live closeout](https://github.com/femboy2112/SUCC/pull/906). The [verifier](verify.py) compares the original observations and the delta against every refreshed head. It checks donor ancestry at the actual first merge separately from the recorded API states.
+
+The [DG-143–148 continuation](../../../research/2026-12-12/principia_diagonalis/OILY_GEOMETRIC_CHARGE.md) at db75b485 added an Oily return clock and two exact probes after the first candidate of #908. All three original files are retained. The [proof and counterexample](../../COLLATZ_FRONTIER.md#when-a-shifted-clock-recovers-the-whole-denominator) contrast the full aligned denominator record with two translated windows. See the [validation receipts](VALIDATION.md#translated-windows-and-denominator-loss).
+
+## Live continuation after the first merge candidate
+
+While #906 was validating [DG-128–134](../../COLLATZ_FRONTIER.md#decoder-rings-and-the-precision-of-a-modular-witness), #900 supplied the [cyclic obstruction packet](../../../research/2026-12-12/principia_diagonalis/CYCLIC_FORCING_OBSTRUCTION.md). The [effective donor table](CURRENT_DONORS.tsv), [cumulative observations](SUPPLEMENT.json), [supplemental graph](SUPPLEMENT_DAG.tsv) and [file checks](SUPPLEMENT_CHANGES.tsv) include the new head. The live PR state changes after this cut are recorded in the [integration timeline](https://github.com/femboy2112/SUCC/pull/906). The two earlier #900 checkpoints remain exact ancestors. The new chapter and four standalone lab files are unmodified. See the [proof supplement](../../COLLATZ_FRONTIER.md#cyclic-obstructions-and-what-the-block-period-pays).
+
 ## Effective donor dispositions
 
-[CURRENT_DONORS.tsv](CURRENT_DONORS.tsv) gives a single table for the 50 open donors observed across both cuts. It records the effective head, all containing maximal PRs and every manuscript entry path. The verifier recomputes the list, checks every head against the registry and verifies the live manuscript blobs. The pre-closure states stay in the original and supplemental tables. [PR #906](https://github.com/femboy2112/SUCC/pull/906) records the final remote states.
+[CURRENT_DONORS.tsv](CURRENT_DONORS.tsv) gives a single table for 51 donor PRs observed across the cuts. It records the effective head, the containing maximal PRs in the original cohort or the later origin and every manuscript entry path. The verifier recomputes the list, checks every head against the registry and verifies the live manuscript blobs. The pre-closure states stay in the original and supplemental tables. [PR #906](https://github.com/femboy2112/SUCC/pull/906) records the final remote states.
 
 The decoder continuation on #900 arrived during the first frozen run on [2753450d](https://github.com/femboy2112/SUCC/commit/2753450d1ddbc36b2793e2210ccbdcf2dc8cfd5c). Its updated tip, parent order and per-file objects are in the cumulative supplement. The observation below describes the first seven added files. The [decoder comparison](../../COLLATZ_FRONTIER.md#decoder-rings-and-the-precision-of-a-modular-witness) and [extra checks](VALIDATION.md#decoder-follow-up) cover the subsequent work.
 

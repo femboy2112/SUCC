@@ -1,8 +1,8 @@
 # The Complete PRINCIPIA Bookset
 
-*Contents page of the PRINCIPIA reading path. Read the ten parts in order, or jump from the table below; each part carries **← Previous / Next →** links. Hub: [Home](Home.md) · Scoreboard: [What SUCC Has and Has Not Proved](What-SUCC-Has-and-Has-Not-Proved.md)*
+Read the ten parts in order or use the table to jump to a volume. [Home](Home.md) · [What SUCC Has and Has Not Proved](What-SUCC-Has-and-Has-Not-Proved.md)
 
-This is the **contents page** for the **PRINCIPIA Bookset** — the manuscript-first side of the project. Where the [Encyclopedia](Encyclopedia-of-Observational-SUCC.md) organizes the theory by *concept*, the bookset preserves the actual historical *lineage*: who wrote what, in what order, inheriting which problem from which earlier manuscript. This is the index and lineage map. The ten parts themselves are separate pages, listed in reading order below; each carries **← Previous / Next →** links so the whole Principia can be read straight through.
+The [Encyclopedia](Encyclopedia-of-Observational-SUCC.md) follows one idea across several books. This reading path follows the manuscripts themselves. Each volume describes the question it inherited, what changed, and what the next volume had to resolve.
 
 ---
 
@@ -69,9 +69,9 @@ Read the parts top to bottom; each page carries **← Previous / Next →** link
 | 5 | [Physics-Metaphor Bodies — supplement](Bookset-Supplement-Physics-Metaphor-Bodies.md) | The ~40 December-9 single-packet physical-metaphor dossiers (Casimir, holography, Noether/Ward, Lorentz, thermal/KMS), each a labelled supplement — every one a **MODEL/analogy**, not a physics result. |
 | 6 | [CUCC and the fellowship](Bookset-Vol-IV-CUCC-and-the-Fellowship.md) | Marked reciprocal construction, relative objective completion, repair and programmable arithmetic. |
 | 7 | [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md) | A static carrier, evolving frames, uncertainty, relative curvature and horizon access. |
-| 8 | [Collatz and coverage](Bookset-Vol-VI-Collatz-and-Coverage.md) | Why matching every finite word leaves a height problem for each selected integer. |
+| 8 | [Collatz and coverage](Bookset-Vol-VI-Collatz-and-Coverage.md) | Directed paths, fixed clocks, return denominators and the missing height bound for a selected integer. |
 | 9 | [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md) | Fair-bit and Gaussian generation, marked BBP transport, prime projections and the remaining signed correlation. |
-| 10 | [Origin Crosswalk](Bookset-Origin-Crosswalk.md) | One route for each of the 262 registry origins, with links to the manuscripts. |
+| 10 | [Origin Crosswalk](Bookset-Origin-Crosswalk.md) | One route for each of the 263 registry origins, with links to the manuscripts. |
 
 ---
 

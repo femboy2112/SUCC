@@ -88,7 +88,31 @@ A proposed repeating story has to bring its starting value back to itself. Read 
 
 A reader testing modulo 5 finds no conflict. Another testing modulo 19 gets the same answer. Those are all the primes in 1805. But $`1805=5\cdot19^2`$, and the right side contains only one factor of 19. A reader who can resolve the second power sees the obstruction. The exact answer is $`56/19`$, a rational cycle that no integer realizes. This is one reason Sam must keep the resolution of a successful test in the record.
 
-[Source and exact checks](https://github.com/femboy2112/SUCC/blob/774ec9a470ca28aa7473f294b0c9ee84d21925a9/research/2026-12-12/principia_diagonalis/decoder_rings_independent.py) · [The four controls](../../docs/COLLATZ_FRONTIER.md#decoder-rings-and-the-precision-of-a-modular-witness)
+[Source and exact checks](https://github.com/femboy2112/SUCC/blob/774ec9a470ca28aa7473f294b0c9ee84d21925a9/research/2026-12-12/principia_diagonalis/decoder_rings_independent.py) · [Arithmetic controls](../../docs/COLLATZ_FRONTIER.md#decoder-rings-and-the-precision-of-a-modular-witness)
+
+## A cancelled factor can hide a second test
+
+Take the two six-tick histories 101000 and 000011. Each has two odd steps. Their signals are 7 and 80. Look at a proposed cycle made by putting them end to end. The common length and odd count give two scales, 64 and 9. The difference of the signals is 73, exactly the sum of those scales. One part of the return condition cancels completely.
+
+Does that give an integer cycle? The whole denominator before reduction is $`64^2-9^2=73\cdot55`$. The signal for the joined word is $`9\cdot7+64\cdot80=73\cdot71`$. The proposed starting value is $`71/55`$. It still fails. Comparing the state at the ends of blocks can miss what fixes the state itself.
+
+The [cyclic obstruction manuscript](https://github.com/femboy2112/SUCC/blob/a2ec0dcee665a7630e7054b5db2f54bab2d7c704/research/2026-12-12/principia_diagonalis/CYCLIC_FORCING_OBSTRUCTION.md) develops this test. The [period bound](../../docs/COLLATZ_FRONTIER.md#cyclic-obstructions-and-what-the-block-period-pays) uses the number of distinct block rotations. Neither test says that every possible cycle admits the required blocks.
+
+## Can a shifted clock recover the missing factor?
+
+Read the words 010100 and 001100 in blocks of three. The starting numbers are 14/55 and 4/11. Record only the denominator of the change from one boundary to the next. It is 11 in both cases. Look two blocks ahead and each change is zero, with denominator 1. Look three ahead and both readings are 11 again. The sequence repeats forever. Even a perfect record of this kind misses the factor 5.
+
+The [Oily return clock](https://github.com/femboy2112/SUCC/blob/db75b485f93cdfc3fb37ec9ff17cf563fc779ca4/research/2026-12-12/principia_diagonalis/OILY_GEOMETRIC_CHARGE.md) weights a return after d blocks by 1/d. In both examples the first return is after two blocks. This gives the same harmonic shift, log 2, even though the fractions have different denominators.
+
+Try moving the starting point by **one tick**. For 00011110, compare the window 000 with the next window 001. The changes have denominators 5 and 7. Their least common multiple, 35, is the full state denominator. This works whenever the bit entering the window differs from the one leaving it. The [proof](../../docs/COLLATZ_FRONTIER.md#when-a-shifted-clock-recovers-the-whole-denominator) also explains why the observer must have access to those particular phases. On an integer cycle every denominator here would already be one.
+
+## A one-way street and a choice of starting numbers
+
+Divide an even integer by two. If it was divisible by three, it still is. Now take an odd step. The result is always 2 modulo 3. Once the path leaves the multiples of three, it can never go back. This is a real one-way restriction. An observer who can write down the inverse formula still has to check whether a proposed predecessor is legal.
+
+[DIODORUM](https://github.com/femboy2112/SUCC/blob/be1533ae050fcff2326814b7daa798a0545724e6/research/2026-12-12/principia_diodorum/README.md) asks how far that observation goes. Imagine a map on which each point stands for all the numbers with the same remainder. At an odd modulus, the points left after the one-way cut can all reach each other. The [common-clock theorem](../../docs/COLLATZ_FRONTIER.md#a-common-clock-for-all-admissible-modular-endpoints) even lets us prescribe the same total number of ticks and odd steps across all permitted journeys for that modulus.
+
+Here is the catch. Both 1 and 13 leave remainder 1 on division by three. Over three ticks, 13 follows odd, even, even and lands at 5. The number 1 follows odd, even, odd and lands at 2. Their final remainders agree again. A route, a clock and both endpoint remainders can describe a perfectly real trip made by the wrong traveler. Sam has to retain the identity of the starting number.
 
 ## What could still survive?
 

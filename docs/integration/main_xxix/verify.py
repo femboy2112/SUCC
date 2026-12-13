@@ -243,7 +243,8 @@ def supplement(write):
         require(branches.get(branch, old) == old and pulls.get(number,old) == old, row)
         branches[branch] = pulls[number] = tip
         require(tip in all_history and prior in all_history, row)
-        require(git('merge-base',tip,prior).decode().strip() == old, row)
+        comparison = delta["first_merge"] if number == 909 else prior
+        require(git('merge-base',tip,comparison).decode().strip() == old, row)
         commits = git('log','--topo-order','--reverse','--format=%H %T %P',old+'..'+tip)
         require(commits, 'empty supplement')
         for line in commits.decode().splitlines():
@@ -262,6 +263,39 @@ def supplement(write):
             require(path in net and live.get(path) == net[path], path)
         require({p for p in net if p.startswith(row['prefix'])} ==
                 {p for p in live if p.startswith(row['prefix'])}, row)
+    # Check the post-906 / pre-908 observation. This immutable local replay
+    # verifies custody. The GitHub links are the evidence of remote PR state.
+    for name in ("BRANCH_REFRESH.tsv", "PR_REFRESH.tsv"):
+        require(hashlib.sha256((HERE/name).read_bytes()).hexdigest()
+                == delta["snapshot_sha256"][name], name)
+    first = delta["first_merge"]
+    integration = delta["integration_head"]
+    require(first in all_history and integration in all_history, "integration ancestry")
+    first_parents = git("show", "-s", "--format=%P", first).decode().split()
+    require(first_parents == [branches["main"], delta["prior_head"]], first_parents)
+    require(tree(first) == tree(delta["prior_head"]), "first merge tree")
+    branches["main"] = first
+    branches["integration/main-xxix-magna-cucc"] = integration
+    pulls[906] = delta["prior_head"]
+    pulls[delta["integration_pr"]] = integration
+    refresh = list(indexed_rows("BRANCH_REFRESH.tsv"))
+    require(len(refresh) == len(branches)
+            and {r["branch"]: r["head"] for r in refresh} == branches, "branch refresh")
+    pr_rows = list(indexed_rows("PR_REFRESH.tsv"))
+    require(len(pr_rows) == len(pulls)
+            and {int(r["number"]): r["head"] for r in pr_rows} == pulls, "PR refresh")
+    require(set(branches.values()) | set(pulls.values()) <= all_history, "all refreshed tips")
+    require({int(r["number"]) for r in pr_rows if r["state"] == "open"} == {900,908,909},
+            "open at observation")
+    dispositions = [r for r in pr_rows if "#issuecomment-" in r["evidence"]]
+    first_ancestors = set(git("rev-list", first).decode().split())
+    require({int(r["number"]) for r in dispositions} == (set(range(857,906)) | {907}) - {900},
+            "first donor set")
+    require(all(r["head"] in first_ancestors and r["state"] in ("merged","closed")
+                and r["evidence"].startswith("https://github.com/femboy2112/SUCC/pull/"
+                                            + r["number"] + "#issuecomment-")
+                for r in dispositions), "first donor ancestry and references")
+    print("Verified refreshed refs and", len(dispositions), "first-merge dispositions.")
     require(len(branches) == delta["branches"] and len(pulls) == delta["pulls"], "supplement set")
     for path, data in [('SUPPLEMENT_DAG.tsv', table('branch pr commit tree parents',steps)),
                        ('SUPPLEMENT_CHANGES.tsv',table('commit delta old_mode old_object mode object path status',edits))]:
@@ -272,14 +306,19 @@ def supplement(write):
     # original cutoff tables so historical tips are still verifiable.
     active = {int(r['number']) for r in indexed_rows("PR_DISPOSITIONS.tsv")
               if r["state"] == "open" and r["disposition"] != "INTEGRATION"}
-    active.update(row["pr"] for row in delta["donors"])
+    # Do not credit a child of the first merge with originating those donors.
+    active.update(row["pr"] for row in delta["donors"] if row["pr"] != 909)
+    late = 909
+    require(git("merge-base", pulls[late], first).decode().strip() == first, "post-merge parent")
+    require(set(git("merge-base","--independent",*(pulls[n] for n in sorted(active | {late})))
+                .decode().split()) == {pulls[900],pulls[late]}, "effective ancestry")
     tip_to_pr = {pulls[n]:n for n in sorted(active)}
     maximal = git("merge-base","--independent",*tip_to_pr).decode().split()
     ancestors = {tip_to_pr[tip]: set(git('rev-list',tip).decode().split()) for tip in maximal}
     manuscripts = defaultdict(list)
     for line in (HERE / "../../principia/SOURCE_INDEX.jsonl").read_text(encoding="utf8").splitlines():
         r = json.loads(line)
-        if r["origin"].isdigit() and int(r["origin"]) in active and r["path"].endswith("/README.md"):
+        if r["origin"].isdigit() and int(r["origin"]) in (active | {late}) and r["path"].endswith("/README.md"):
             require(live[r["path"]][1] == r["blob"], r["path"])
             manuscripts[int(r["origin"])].append(r["path"])
     rows = []
@@ -291,12 +330,17 @@ def supplement(write):
         rows.append((n,tip,"MAXIMAL" if tip in maximal else "INHERITED",
                      ",".join(map(str,via)),",".join(sorted(manuscripts[n])),
                      "https://github.com/"+spec["repository"]+"/pull/"+str(n)))
+    require(pins[late]["head"] == pulls[late] and manuscripts[late], "new packet")
+    rows.append((late, pulls[late], "AFTER_FIRST_MERGE", str(late),
+                 ",".join(sorted(manuscripts[late])),
+                 "https://github.com/"+spec["repository"]+"/pull/"+str(late)))
     listing = table("pr head disposition via_pr manuscript_paths evidence",rows)
     dest = HERE / 'CURRENT_DONORS.tsv'
     if write:
         dest.write_bytes(listing)
     require(dest.read_bytes() == listing, dest.name)
-    print("Effective donor list verified", len(active), "PRs via",len(maximal),"maximal PR heads.")
+    print("Verified",len(rows),"donor PRs. The initial cohort has",len(maximal),
+          "maximal PR heads. The later child begins at the first merge.")
     print('Supplement verified', len(steps), 'commits and', len(edits), 'path events.')
 
 
