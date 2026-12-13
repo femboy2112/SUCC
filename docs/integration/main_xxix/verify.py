@@ -268,6 +268,35 @@ def supplement(write):
         if write:
             (HERE/path).write_bytes(data)
         require((HERE/path).read_bytes() == data, path)
+    # Present the effective open donor set after all observations. Retain the
+    # original cutoff tables so historical tips are still verifiable.
+    active = {int(r['number']) for r in indexed_rows("PR_DISPOSITIONS.tsv")
+              if r["state"] == "open" and r["disposition"] != "INTEGRATION"}
+    active.update(row["pr"] for row in delta["donors"])
+    tip_to_pr = {pulls[n]:n for n in sorted(active)}
+    maximal = git("merge-base","--independent",*tip_to_pr).decode().split()
+    ancestors = {tip_to_pr[tip]: set(git('rev-list',tip).decode().split()) for tip in maximal}
+    manuscripts = defaultdict(list)
+    for line in (HERE / "../../principia/SOURCE_INDEX.jsonl").read_text(encoding="utf8").splitlines():
+        r = json.loads(line)
+        if r["origin"].isdigit() and int(r["origin"]) in active and r["path"].endswith("/README.md"):
+            require(live[r["path"]][1] == r["blob"], r["path"])
+            manuscripts[int(r["origin"])].append(r["path"])
+    rows = []
+    for n in sorted(active):
+        tip = pulls[n]
+        require(tip == pins[n]["head"] and tip in all_history and manuscripts[n], n)
+        via = sorted(number for number,history in ancestors.items() if tip in history)
+        require(via, n)
+        rows.append((n,tip,"MAXIMAL" if tip in maximal else "INHERITED",
+                     ",".join(map(str,via)),",".join(sorted(manuscripts[n])),
+                     "https://github.com/"+spec["repository"]+"/pull/"+str(n)))
+    listing = table("pr head disposition via_pr manuscript_paths evidence",rows)
+    dest = HERE / 'CURRENT_DONORS.tsv'
+    if write:
+        dest.write_bytes(listing)
+    require(dest.read_bytes() == listing, dest.name)
+    print("Effective donor list verified", len(active), "PRs via",len(maximal),"maximal PR heads.")
     print('Supplement verified', len(steps), 'commits and', len(edits), 'path events.')
 
 

@@ -4,9 +4,15 @@
 
 [Concepts](CONCEPT_CROSSWALK.md) · [Claim audit](CLAIM_AUDIT.md) · [Validation](VALIDATION.md) · [Registry](../../principia/REGISTRY.md) · [Wiki revision](../../WIKI_PUBLICATION_MANIFEST.md)
 
-## Latest supplement · 00:05:15 UTC on December 13
+## Effective donor dispositions
 
-The [supplement](SUPPLEMENT.json) extends the tables below to **909 branches, 889 PRs and 50 open donors at this observation**. Overlay by branch name and PR number. [#900](https://github.com/femboy2112/SUCC/pull/900) advanced through DG-127. New [#907](https://github.com/femboy2112/SUCC/pull/907) adds CYCLOTRONIS on #904, making #904 an inherited donor for the extended set. The integration itself then pointed at [6f8f335b](https://github.com/femboy2112/SUCC/commit/6f8f335ba828114956f8e5c8d342cfcd927ab9b3). No other branch or pull head moved from the snapshot. [Seven commits](SUPPLEMENT_DAG.tsv) added [seven files](SUPPLEMENT_CHANGES.tsv) without conflicts. All seven remain byte-identical, with authorship in the ancestry. [The proof supplement](../../COLLATZ_FRONTIER.md#first-hit-roots-and-a-clock-budget) identifies the integer subset of the rational root tower and bounds the first-hit clock.
+[CURRENT_DONORS.tsv](CURRENT_DONORS.tsv) gives a single table for the 50 open donors observed across both cuts. It records the effective head, all containing maximal PRs and every manuscript entry path. The verifier recomputes the list, checks every head against the registry and verifies the live manuscript blobs. The pre-closure states stay in the original and supplemental tables. [PR #906](https://github.com/femboy2112/SUCC/pull/906) records the final remote states.
+
+The decoder continuation on #900 arrived during the first frozen run on [2753450d](https://github.com/femboy2112/SUCC/commit/2753450d1ddbc36b2793e2210ccbdcf2dc8cfd5c). Its updated tip, parent order and per-file objects are in the cumulative supplement. The observation below describes the first seven added files. The [decoder comparison](../../COLLATZ_FRONTIER.md#decoder-rings-and-the-precision-of-a-modular-witness) and [extra checks](VALIDATION.md#decoder-follow-up) cover the subsequent work.
+
+## First supplement · 00:05:15 UTC on December 13
+
+The first seven commits in the [supplement](SUPPLEMENT.json) extended the tables below to **909 branches, 889 PRs and 50 open donors at this observation**. Overlay by branch name and PR number. [#900](https://github.com/femboy2112/SUCC/pull/900) advanced through DG-127. New [#907](https://github.com/femboy2112/SUCC/pull/907) adds CYCLOTRONIS on #904, making #904 an inherited donor for the extended set. The integration itself then pointed at [6f8f335b](https://github.com/femboy2112/SUCC/commit/6f8f335ba828114956f8e5c8d342cfcd927ab9b3). No other branch or pull head moved from the snapshot. [Seven commits](SUPPLEMENT_DAG.tsv) added [seven files](SUPPLEMENT_CHANGES.tsv) without conflicts. All seven remain byte-identical, with authorship in the ancestry. [The proof supplement](../../COLLATZ_FRONTIER.md#first-hit-roots-and-a-clock-budget) identifies the integer subset of the rational root tower and bounds the first-hit clock.
 
 ## What is preserved
 

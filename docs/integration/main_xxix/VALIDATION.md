@@ -20,11 +20,17 @@ A first invocation of the selected-phase checker lacked the mandatory output dir
 
 ## Live supplement · #900 and #907
 
-The [new source pins](SUPPLEMENT.json) give 262 origins, 270 entries, 3,912 file appearances and 10,090 locators. The updated bundle also passed a fresh public-clone rehearsal. The original archive above preserves the earlier cut. Use the earlier commit 6f8f335b when replaying its source-audit driver, which compares the first cut with Main XXVIII.
+At [2753450d](https://github.com/femboy2112/SUCC/commit/2753450d1ddbc36b2793e2210ccbdcf2dc8cfd5c) there were 262 origins, 270 entries, 3,912 file appearances and 10,090 locators. The updated bundle also passed a fresh public-clone rehearsal. The original archive above preserves the earlier cut. Use the earlier commit 6f8f335b when replaying its source-audit driver, which compares the first cut with Main XXVIII.
 
 [Supplement receipts and independent replays](supplement.tar.gz) include the full Node outputs and Python summaries for both packets. Check the enclosed SHA256SUMS. In that directory run Python on replay.py and on full_audit.py with probe.json as its argument. The accelerated-gap reconstruction matched all nine first-hit census snapshots through depth 28. The direct affine replay matched 65,534 primitive labels through depth 15 and checked one further layer. Of 3,920 checked lifts, 147 reached the other terminal port at the comparison time. Some observations repeat the same lift. Neither run supplies independent mathematical sources.
 
 Run [clock_weights.py](clock_weights.py) with Python 3. It checks the integer inequalities at each of 177,147 lifts for each vector and rejects replacing the upper factor with 4/3 on that vector. The [deduction](../../COLLATZ_FRONTIER.md#how-fast-can-the-first-hit-wavefront-grow) uses these inequalities at all depths by induction.
+
+## Decoder follow-up
+
+The [first frozen checkout](first-frozen.tar.gz) passed all four required gates at 2753450d. Its 15,162 tests completed in 900.759 s without skips. A further three-file update to #900 brought the [cumulative supplement](SUPPLEMENT.json) through DG-134. The register now contains 3,915 file appearances and 10,098 locators across 262 origins. [PR #906](https://github.com/femboy2112/SUCC/pull/906) records validation at the later head.
+
+The [decoder receipts](decoder.tar.gz) retain the Node result, the independent Python matrix log and a separate binary-lifting replay. Run Python on decoder_audit.py in the extracted directory. The Node run enumerated 8,032 primitive words through length 12 with four multiplier choices. The rational-matrix check solved 904 systems and checked 568 modular cases. The lifting replay included 12,535 cyclic quotient checks, 11,175 transient checks and an extension to length 16 for multiplier 3. These counts overlap. See the [direct prime-power controls](decoder_controls.py) for an explicit failure at 361.
 
 ## Reproduce in a full checkout of this edition
 

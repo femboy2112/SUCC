@@ -82,6 +82,14 @@ The second book associates one wheel of $`x`$ equally spaced points with each ce
 
 The [clock bound](../../docs/COLLATZ_FRONTIER.md#how-fast-can-the-first-hit-wavefront-grow) counts how many labels could have arrived by a given time. It also narrows the dimension of the space of backward histories. Counting capacity alone does not tell us whether the particular number we need has arrived.
 
+## A test that passes at every prime and still fails
+
+A proposed repeating story has to bring its starting value back to itself. Read 00010011101 from left to right, taking the even branch for a zero and the odd branch for a one. After eleven steps the return condition is $`1805x=5320`$. Could this be a cycle of ordinary integers?
+
+A reader testing modulo 5 finds no conflict. Another testing modulo 19 gets the same answer. Those are all the primes in 1805. But $`1805=5\cdot19^2`$, and the right side contains only one factor of 19. A reader who can resolve the second power sees the obstruction. The exact answer is $`56/19`$, a rational cycle that no integer realizes. This is one reason Sam must keep the resolution of a successful test in the record.
+
+[Source and exact checks](https://github.com/femboy2112/SUCC/blob/774ec9a470ca28aa7473f294b0c9ee84d21925a9/research/2026-12-12/principia_diagonalis/decoder_rings_independent.py) · [The four controls](../../docs/COLLATZ_FRONTIER.md#decoder-rings-and-the-precision-of-a-modular-witness)
+
 ## What could still survive?
 
 [SUPERSTITUM](https://github.com/femboy2112/SUCC/blob/9b0712340f6aef43639e9f87c795d8268d2c850c/research/2026-12-11/principia_superstitum/README.md) counts words that can evade a coefficient test. [RECIPROCA COLLATZ](https://github.com/femboy2112/SUCC/blob/9944b5bb396dfef93661979e68b57800a9ef9b15/research/2026-12-11/principia_reciproca_collatz/README.md) uses a different test. With weights $`n^{-a}`$ for $`a>1`$, the graph energy $`\sum_n n^{-a}|f(n)-f(Tn)|^2`$ vanishes exactly on functions constant on each weak component. Component indicators belong to this weighted space. A one-dimensional kernel would prove connectivity. Positivity alone does not give its dimension.
