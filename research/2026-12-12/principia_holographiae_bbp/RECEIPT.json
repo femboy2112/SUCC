@@ -1,0 +1,306 @@
+{
+  "scope": "Recorded numeric outputs of the executed local Python and JS probes; phase cells exact, character readouts floating smoke tests. No full CI or extrapolation.",
+  "python_blob": "70bba4c9398eb10cf3e53b73a9470d3d750a8f64",
+  "rails": [
+    {
+      "B": 8192,
+      "s": 6144,
+      "primes": [
+        257,
+        263,
+        269,
+        271
+      ],
+      "orders": [
+        4,
+        131,
+        67,
+        135
+      ],
+      "rail_steps": 65532,
+      "worst_lag_multiplicity": 2,
+      "gcd": 1,
+      "components": 1,
+      "seven_subsets": 0
+    },
+    {
+      "B": 16384,
+      "s": 12288,
+      "primes": [
+        367,
+        373,
+        379,
+        383
+      ],
+      "orders": [
+        183,
+        93,
+        189,
+        191
+      ],
+      "rail_steps": 131068,
+      "worst_lag_multiplicity": 2,
+      "gcd": 1,
+      "components": 1,
+      "seven_subsets": 0
+    },
+    {
+      "B": 65536,
+      "s": 49152,
+      "primes": [
+        727,
+        733,
+        739,
+        743,
+        751,
+        757,
+        761
+      ],
+      "orders": [
+        121,
+        61,
+        123,
+        371,
+        375,
+        189,
+        95
+      ],
+      "rail_steps": 917497,
+      "worst_lag_multiplicity": 2,
+      "gcd": 1,
+      "components": 1,
+      "seven_subsets": 1
+    },
+    {
+      "B": 131072,
+      "s": 98304,
+      "primes": [
+        1031,
+        1033,
+        1039,
+        1049,
+        1051,
+        1061,
+        1063,
+        1069
+      ],
+      "orders": [
+        515,
+        129,
+        519,
+        131,
+        175,
+        265,
+        531,
+        89
+      ],
+      "rail_steps": 2097144,
+      "worst_lag_multiplicity": 2,
+      "gcd": 1,
+      "components": 1,
+      "seven_subsets": 8
+    },
+    {
+      "B": 262144,
+      "s": 196608,
+      "primes": [
+        1451,
+        1453,
+        1459,
+        1471,
+        1481,
+        1483,
+        1487,
+        1489,
+        1493,
+        1499,
+        1511,
+        1523,
+        1531
+      ],
+      "orders": [
+        725,
+        363,
+        243,
+        245,
+        185,
+        741,
+        743,
+        186,
+        373,
+        749,
+        755,
+        761,
+        765
+      ],
+      "rail_steps": 6815731,
+      "worst_lag_multiplicity": 2,
+      "gcd": 1,
+      "components": 1,
+      "seven_subsets": 1716
+    }
+  ],
+  "selected_phases": [
+    {
+      "B": 4096,
+      "s": 3072,
+      "hex_digits": 8,
+      "certified_cells": 3072,
+      "records": [
+        {
+          "h": 1,
+          "weyl_squared": 0.00042503657873847934,
+          "min_conditional": 0.026761626833934755,
+          "max_conditional": 0.026761626833934755,
+          "cell_error": 1.4629180792671596e-9
+        },
+        {
+          "h": 2,
+          "weyl_squared": 0.00025019951738372337,
+          "min_conditional": 0.03427228850639057,
+          "max_conditional": 0.03427228850639057,
+          "cell_error": 2.9258361585343192e-9
+        },
+        {
+          "h": 3,
+          "weyl_squared": 0.00033678313697491676,
+          "min_conditional": 0.030316176604889878,
+          "max_conditional": 0.030316176604889878,
+          "cell_error": 4.388754237801479e-9
+        },
+        {
+          "h": 5,
+          "weyl_squared": 0.0002096390794723423,
+          "min_conditional": 0.02707453345814689,
+          "max_conditional": 0.02707453345814689,
+          "cell_error": 7.314590396335798e-9
+        }
+      ]
+    },
+    {
+      "B": 8192,
+      "s": 6144,
+      "hex_digits": 8,
+      "certified_cells": 6144,
+      "records": [
+        {
+          "h": 1,
+          "weyl_squared": 0.00007617987404766289,
+          "min_conditional": 0.0004561365934854413,
+          "max_conditional": 0.02280324034502265,
+          "cell_error": 1.4629180792671596e-9
+        },
+        {
+          "h": 2,
+          "weyl_squared": 0.00005492548843847393,
+          "min_conditional": 0.0009472041078804125,
+          "max_conditional": 0.021206858945273105,
+          "cell_error": 2.9258361585343192e-9
+        },
+        {
+          "h": 3,
+          "weyl_squared": 0.0001403914716778506,
+          "min_conditional": 0.0008755596018234169,
+          "max_conditional": 0.02248806204558448,
+          "cell_error": 4.388754237801479e-9
+        },
+        {
+          "h": 5,
+          "weyl_squared": 0.000017154652314084596,
+          "min_conditional": 0.0009490155219400136,
+          "max_conditional": 0.023330193353790312,
+          "cell_error": 7.314590396335798e-9
+        }
+      ]
+    },
+    {
+      "B": 16384,
+      "s": 12288,
+      "hex_digits": 8,
+      "certified_cells": 12288,
+      "records": [
+        {
+          "h": 1,
+          "weyl_squared": 0.00006314643715917341,
+          "min_conditional": 0.007373829172800738,
+          "max_conditional": 0.01580419543561784,
+          "cell_error": 1.4629180792671596e-9
+        },
+        {
+          "h": 2,
+          "weyl_squared": 0.00031272304754414597,
+          "min_conditional": 0.007574222497999891,
+          "max_conditional": 0.015620332054666878,
+          "cell_error": 2.9258361585343192e-9
+        },
+        {
+          "h": 3,
+          "weyl_squared": 0.0000135119794357243,
+          "min_conditional": 0.006485457013924522,
+          "max_conditional": 0.015267341689709751,
+          "cell_error": 4.388754237801479e-9
+        },
+        {
+          "h": 5,
+          "weyl_squared": 0.000009820162576850646,
+          "min_conditional": 0.006312970054075995,
+          "max_conditional": 0.018255213428003902,
+          "cell_error": 7.314590396335798e-9
+        }
+      ]
+    },
+    {
+      "B": 65536,
+      "s": 49152,
+      "hex_digits": 8,
+      "certified_cells": 49152,
+      "records": [
+        {
+          "h": 1,
+          "weyl_squared": 0.00000836713762173583,
+          "min_conditional": 0.001363829687843064,
+          "max_conditional": 0.007900795278226265,
+          "cell_error": 1.4629180792671596e-9
+        },
+        {
+          "h": 2,
+          "weyl_squared": 0.000041565229297473376,
+          "min_conditional": 0.0012148835224737864,
+          "max_conditional": 0.00769938180030338,
+          "cell_error": 2.9258361585343192e-9
+        },
+        {
+          "h": 3,
+          "weyl_squared": 0.000015150025954519013,
+          "min_conditional": 0.0013789888863153202,
+          "max_conditional": 0.007571221848794074,
+          "cell_error": 4.388754237801479e-9
+        },
+        {
+          "h": 5,
+          "weyl_squared": 0.000017544476863444653,
+          "min_conditional": 0.001498553197463384,
+          "max_conditional": 0.00763331212043739,
+          "cell_error": 7.314590396335798e-9
+        }
+      ]
+    }
+  ],
+  "channels": {
+    "channel_cases": 589,
+    "channel_labels": 12493,
+    "matrix_support_checks": 301661
+  },
+  "stitch": {
+    "graphs": 80,
+    "edges": 25913,
+    "decoders": 2453,
+    "cuts": 344,
+    "phasePairs": 169308
+  },
+  "negative_control": {
+    "B": 1024,
+    "eligible_rails": 0,
+    "conditional_minimum": "undefined, excluded after initial attempt"
+  }
+}
