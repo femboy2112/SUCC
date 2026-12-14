@@ -1,0 +1,15 @@
+M1 P=1 true=0 bound-1=4141 below_n0=1
+M1 P=2 true=0 bound-1=4141 below_n0=0
+M1 P=3 true=0 bound-1=4143 below_n0=3
+M1 P=4 true=0 bound-1=4147 below_n0=3
+M1 P=5 true=0 bound-1=4163 below_n0=9
+M1 P=6 true=0 bound-1=4219 below_n0=11
+M1 P=7 true=0 bound-1=4422 below_n0=34
+M1 P=8 true=0 bound-1=5146 below_n0=63
+M2 literal B=1024 t_lo=7.6723423610e-02 false_bound=1.1901855469e-02 falsified=True
+M2 literal B=4096 t_lo=6.4802224735e-02 false_bound=6.6804885864e-03 falsified=True
+M2 shallit_y B=1024 t_lo=9.9895833333e-01 false_bound=9.9798177083e-01 falsified=True
+M2 shallit_y B=4096 t_lo=9.9973958333e-01 false_bound=9.9949544271e-01 falsified=True
+M2 W1_zsc05 B=1024 t_lo=9.7291666667e-01 false_bound=9.4752604167e-01 falsified=True
+M2 W1_zsc05 B=4096 t_lo=9.8645833333e-01 false_bound=9.7376302083e-01 falsified=True
+ALL_MUTANTS_KILLED

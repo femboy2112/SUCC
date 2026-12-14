@@ -1,0 +1,43 @@
+{
+  "bounds": [
+    {
+      "power": 1,
+      "prior": 2,
+      "excluded_through": 32,
+      "margin": "829/2000000"
+    },
+    {
+      "power": 2,
+      "prior": 32,
+      "excluded_through": 160,
+      "margin": "25147/128000000000"
+    },
+    {
+      "power": 3,
+      "prior": 160,
+      "excluded_through": 190,
+      "margin": "131882313/13718000000000000"
+    },
+    {
+      "power": 4,
+      "prior": 190,
+      "excluded_through": 197,
+      "margin": "358219714053989/28616631139000000000000000"
+    },
+    {
+      "power": 5,
+      "prior": 197,
+      "excluded_through": 198,
+      "margin": "595975147241/634540940000000000000000"
+    }
+  ],
+  "offcritical_D": 240,
+  "rectangle_entries": 54188,
+  "independent_moment_cells": 3444,
+  "thinning_cells": 3280,
+  "sign_prediction_cases": 320,
+  "synthetic_strip_edge_checks": 128,
+  "executed_blob": "bdeff99a5552471895e4f039a6bb1d68d85a0317",
+  "source_receipt_blob": "60c555af96d990dc3a6fc0375ce56dc39c3fd415",
+  "scope": "Exact local Fraction output and independently compared coarse source interval bounds. No numerical nontrivial zero inputs. Rectangle count from analytic theorem; finite strip-mode tests synthetic."
+}

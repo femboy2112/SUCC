@@ -1,0 +1,37 @@
+{
+  "predecessor": "76a194ce3693f97fd4b2020718e4a42a0f7da26b",
+  "js": {
+    "commit": "3f9ccbe8f1cec0340c953db4d193d76d1fa53a3a",
+    "cycles": 2628,
+    "columns": 127020,
+    "unitary": 2628,
+    "quadratures": 2628,
+    "contrasts": 900,
+    "mixed": 900,
+    "hostile": 900,
+    "native": 12285,
+    "wordChecks": 36855,
+    "sl2": 625,
+    "design": 5184
+  },
+  "python": {
+    "commit": "cd8934421e8b4d5e9da6be93d32888e816b3c32c",
+    "executed_blob": "6790f38655f285c3ab277b6ee92e3d277bddb059",
+    "interval_cases": 40,
+    "inverse_cases": 105,
+    "gamma_terms": 512,
+    "first": {
+      "ell": "1/8",
+      "t": "1/128",
+      "lower": "25139953336343319231786375083/1000000000000000000000000000000",
+      "upper": "280739274850737768088691753/10000000000000000000000000000"
+    },
+    "last": {
+      "ell": "1/2",
+      "t": "1/8",
+      "lower": "765054363504392048431045349/8000000000000000000000000000",
+      "upper": "3080180299586960934097386229/31250000000000000000000000000"
+    }
+  },
+  "scope": "Exact integer/Fraction calculations and outward rational source intervals, no nontrivial zero positions. The continuum bound is a separate analytic proof. Both implementations authored by same model; not external review. Full repository local suites not executed."
+}

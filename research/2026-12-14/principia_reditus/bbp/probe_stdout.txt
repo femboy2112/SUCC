@@ -1,0 +1,52 @@
+== A. source identities
+PASS A1 r(n) closed form (120k^2+151k+47)/(512k^4+...+15), k=n-1, n<=3000
+PASS A2 symbolic identity r(n) == closed form (all n)
+PASS A3 r(n) > r(n+1) for all n>=1 (coefficient-sign proof in m=n-1>=0) {"num_coeffs": [122880, 662016, 1360896, 1330440, 620136, 110709], "den_degree": 8}
+PASS A4 r(n+1)/15 < (8n+1)^-2 for n>=0 (all coefficients positive) {"coeffs": [6720, 13072, 8353, 1753]}
+PASS A5 same-forcing mutation U_n(c) = U_n(0) + 16^n c exactly (5 seeds, n<=300)
+== B. certified digits from U_G (G=33100)
+PASS B1 bracket U_n < 16^n alpha < U_n + r(n+1)/15 consistent with certified interval (n<=64)
+PASS B2 certified digit count {"N_cert": 33095, "G": 33100}
+== C. lock depths / XB-03
+PASS C1 XB-03 effective bound k_n^(P) < 41n+42P-41 (n>=1), k_0 <= 42P on all certified n, P<=8 {"Pmax": 8}
+== D0. self tests
+PASS D0a sorted Green formula == naive O(B^2) pair sum (6 random clouds)
+PASS D0b two antipodal atoms J = 1/24
+PASS D0c single atom J = 1/6
+PASS D0d cross energy via union == naive
+PASS D0e Kronecker cross-correlation == naive
+PASS D0f cell kernel: uniform-on-one-cell energy = 1/6 + w^2/6 - w/3; Haar energy 0
+== D. shell energies / AP energies / rational mutations
+   shell B=1024 J=2.7697575718e-04
+   shell B=4096 J=3.8609023848e-05
+   shell B=16384 J=5.4491760696e-06
+PASS D1 AP energy E_P exactly invariant under every rational mutation c=1/q, ord_q(16)|P
+PASS D2 J(pooled literal) <= E_P and J(pooled mutated) <= E_P (convexity)
+PASS D3 sector identity sum_l ||A_l||^2 = E_P, ||A_0||^2 = J(pooled) (P=2,4; literal & mutated)
+== E. controls: tent laws and anti-locking readouts
+PASS E0 GA-24-type 3-power lock shadows 0 from time 0: k_0 >= 2053 > 42 (violates XB-03) {"B": 1024, "d": "3^5182"}
+   shell B=1024 done
+   shell B=4096 done
+   shell B=16384 done
+PASS E1 collapse controls (coherent, Shallit y, x_N, W1, dyadic shell lock, GA lock) have t_{B,16}(0) > 1/2 on every shell
+PASS E2 dyadic seed 3/16^5: 16^n c integer for all n>=5 (orbit coincides)
+PASS E3 fixed rational targets xi=a/q have P-periodic digits: k_0 >= 600-P > 42P (violate XB-03) {"1/7": {"P": 3, "k0_censored_at_least": 600, "exceeds_42P": true}, "1/15": {"P": 1, "k0_censored_at_least": 600, "exceeds_42P": true}, "5/17": {"P": 2, "k0_censored_at_least": 600, "exceeds_42P": true}, "1/257": {"P": 4, "k0_censored_at_least": 600, "exceeds_42P": true}}
+PASS E4 dyadic shell lock alpha+c_B satisfies XB-03 at every n (finite for n<2B, theorem beyond) {"1024": {"violations": 0, "censored_before_2B": 0, "k_B_P1": 1023}, "4096": {"violations": 0, "censored_before_2B": 0, "k_B_P1": 4095}, "16384": {"violations": 0, "censored_before_2B": 0, "k_B_P1": 16383}}
+PASS E5 Shallit control y=K/16 obeys the XB-03 inequality on all uncensored n (P<=8)
+PASS E6 Thue-Morse control: every uncensored P-periodic stretch has length <= 2P (P<=8)
+== F. Shallit B(16,v) continued fractions
+PASS F1 Shallit Thm 8 partial-quotient distribution reproduced for B(16,v), v=1..10 (finite consistency only)
+PASS F2 Legendre/Shallit bound |K-p/q| > 1/(20q^2) on all convergents with q < 16^256 (finite) {"min_20q2_gap": "1.102939e+00"}
+== G. base-16 BF-06 analogue (exact truncated models)
+   D=2 done
+   D=3 done
+PASS G1 D=2 model: J(pooled) = eps^4 * const EXACTLY (pooled = Haar - eps^2 v(x)v) {"const": "1/96"}
+PASS G2 J(pooled) <= E2 and J(mutated pooled) <= E2 in all models (convexity)
+PASS G3 D=2 discretization dependence: point-mass constant = 1/64 (cell-smeared constant = 1/96) {"point_mass": "1/64", "cell_smeared": "1/96"}
+== I. audit-response receipts
+PASS I1 K1 witness: U_1(0) = r(1) = 47/15 > 0 but U_1(-alpha) = r(1) - pi < 0 (certified pi > 47/15)
+PASS I2 K2 witness: literal orbit fully 1/256-locked on [100,4300) (aspect 43) to xi = A/(16^4302-1); XB-03(b) height bound not violated {"window": [100, 4300], "P": 4302, "L": 4200, "xb03b_bound_gt": 184700}
+PASS I3 K3 log2 control: k_n^(P) <= max(2P-1, ceil(log2 n)) for all uncensored n >= max(4,2^(P-1)), P<=8, n < 2^20
+PASS I4 K3 log2 control: certified t_{B,16}(0) enclosure >= proved bound (1-bad/B)(1-16^(1-R)/15) at B=2^10,2^13,2^16,2^19 {"1024": "9.11458333e-01", "8192": "9.28906218e-01", "65536": "9.40738932e-01", "524288": "9.49206543e-01"}
+PASS I5 XB-05(b') non-collapse lemma, falsification test: certified lower enclosure of t_{B,16}(0) <= 1 - B^-1 sum min(1,16^-l_n) <= 1 - (16/256) change-density (literal, y, W1, TM; 3 shells) {"instances_certified_by_upper_enclosure": {"literal": ["1024", "4096", "16384"], "shallit_y": [], "W1_zsc05": [], "thue_morse_12": ["1024", "4096", "16384"]}}
+ALL_PASS 34 checks 49.8 s (elapsed; not in RECEIPT)

@@ -1,0 +1,139 @@
+# PRINCIPIA GANDALF VII — analytic Collatz execution, signal generation and Fourier inverse basin
+
+2026-12-13. Additive continuation of [GA-31–34](CHEBYSHEV_COLLATZ.md) at parent b62ba9eee4414b8867dc6a7823158094836a99c1. Main observed 4f36fefefd779962d8dd1f76a36e103bd8972408; PR #921 open draft. Author asks to reverse the Chebyshev compiler through SUCC × FUCC ~ CUCC, generating the actual arithmetic Collatz forms or their signal. Read the parent and [CONVOLUTIONIS CN-01–05](../../2026-12-11/principia_convolutionis/README.md) directly at the pinned state, with [canonical Collatz frontier](../../../docs/COLLATZ_FRONTIER.md). AGENTS.md governs. No main/core/frozen-import/canonical-ledger edits. Classical Chebyshev identities, Laurent characters, affine Collatz word composition, parity-cylinder bijection and root-of-unity projectors are not priority claims. The contribution is their explicit executable coupling and inverse signal-bank construction.
+
+Use shortened Collatz C(n)=(3^b n+b)/2 with b=n mod 2 in {0,1}; ordinary odd 3n+1 without division uses a different clock. Work with n>0 unless explicitly extending the formula to all integers for a legality proof. For chronological word w=b_0...b_(m-1), s=sum b_j, P_w(a)=sum_(j<m) b_j 2^j a^(sum_(l>j)b_l). Then Q=P_w(1), c=P_w(3), 2^m C^m(n)=3^s n+c on the word's actual cylinder. CN-01 is the donor for this affine signal. In this packet analytic state means a full exact oriented polynomial or character, NOT a single sampled value of a cosine or circle phase.
+
+## GA-35 — the analytic successor engine [PROVED LOCAL / DISCLOSED]
+
+In the formal Laurent ring C[z,z^-1], represent n by Z_n=z^n. Equivalently on the oriented circle z=exp(i theta), write
+
+    Z_n(theta)=T_n(X)+i sin(theta) U_(n-1)(X), X=cos(theta).
+
+Use T_0=1, U_-1=0. The antipodal readout is Z_n(-1)=(-1)^n (in angular notation Z_n(pi)), so b=(1-Z_n(-1))/2. Define pullback E_d:f(z)->f(z^d) and decimation D_d on the image of E_d by D_d(z^(dk))=z^k, extended linearly. E_d is injective on Laurent polynomials, with image the monomials supported at multiples of d. This is not an arbitrary pointwise root on S^1.
+
+The step is
+
+    C_hat(Z)=D_2(z^b Z^(3^b)), b=(1-Z(-1))/2.
+
+On Z_n, the parity evaluation makes 3^b n+b even and positive. The output is exactly Z_(C(n)). This is a conjugacy onto the declared positive-frequency character states (a restatement of the arithmetic rule in an analytic algebra), not a claim about arbitrary Fourier superpositions. It generates its own chronological parity bits rather than receiving a precomputed word. The encoding of n is injective for full functions/formal characters, not for single phase samples. n=0 is a separate fixed state, excluded from the positive source.
+
+### Exact real polynomial implementation (no arithmetic next-state oracle)
+
+Represent Z_n as pair (P,Q)=(T_n,U_(n-1)). Multiplication in the oriented-circle coordinate ring is
+
+    (P,Q) * (R,S)=(PR-(1-X²)QS, PS+QR).
+
+The identity is (1,0) and the one-tick rotation is (X,1). Conjugation is (P,-Q). This is the algebra of P+i sin(theta)Q; no numerical trigonometry. Starting from the given seed's pair, evaluate P(-1); if it is -1, cube the pair and multiply by (X,1); if +1, leave it unchanged. The intermediate pair represents Z_(2k) for k=C(n). By the double-angle identities,
+
+    P_intermediate(X)=T_k(2X²-1),
+    Q_intermediate(X)=2X U_(k-1)(2X²-1).
+
+The analytic engine now writes the first polynomial and Q_intermediate/(2X) as even polynomials and substitutes X²=(Y+1)/2. This yields exactly (T_k(Y),U_(k-1)(Y)). The existence and integral coefficients of the output follow from the identity on genuine character states; the implementation checks evenness and exact divisions. The parity test and all polynomial operations are internal to this implementation. The integer Collatz function appears only in the verifier's independent comparison path. An arbitrary input polynomial is not certified as a character merely by passing an antipode test; the starting-state contract is essential.
+
+One can use only a single normalized T_n if positive orientation is already guaranteed: recover its companion by U_(n-1)=T_n'/n, with n=deg T_n>0. For odd n the numerator polynomial to decimate is
+
+    X T_3(P) - (1-X²)(4P²-1) P'/deg(P) = T_(3n+1)(X).
+
+This uses the cosine addition identity and U_2(P)=4P²-1. The even branch simply decimates P. Retaining the pair is cleaner and makes orientation explicit. Seam jets decode n as Q(1)=n and P'(1)=n²; the latter alone loses sign on an extended signed carrier. The exact dense polynomial representation may be much larger than binary integer storage (degree n), so this is not a speedup or a bound on orbit length. The familiar 1↔2 cycle becomes (X,1)↔(2X²-1,2X).
+
+## GA-36 — synchronous analytic phase subtraction generates the literal signal [PROVED LOCAL]
+
+Initialize Z=Z_x0, clock K_0=z, phase-signal R_0=1 and count s_0=0. Let b_j be generated by GA-35 on Z_(x_j). Set
+
+    K_(j+1)=K_j²,       K_j=z^(2^j),
+    R_(j+1)=R_j^(3^b_j) K_j^b_j,
+    s_(j+1)=s_j+b_j.
+
+An induction on j gives R_m=z^P_w(3) with the same w as the actual state. Another induction, using Z_(x_(j+1))²=z^b_j Z_(x_j)^(3^b_j), gives the exact marked coupling
+
+    Z_(x_m)^(2^m)=Z_(x_0)^(3^s_m) R_m,
+    R_m=Z_(x_m)^(2^m) conjugate(Z_(x_0)^(3^s_m)) on S^1.
+
+The oriented angular derivative -i dR_m/dtheta at theta=0 recovers P_w(3) directly; in real pair notation it is the second component at X=1. Thus 2^m x_m=3^s_m x_0+P_w(3). The streaming signal is the chronological FUCC readout in this declared representation, the actual Chebyshev iteration supplies SUCC, and the equality with the marked initial and current states is CUCC. These are coupled deterministic computations, not independent witnesses. The seed and clock marks cannot be discarded.
+
+For an integer evaluation parameter a>=1 the same signal phase recurrence with power a^b instead of 3^b compiles P_w(a). For a=1 this gives the pure binary journal phase, with exponent Q(w); the full signal is not obtained by blindly removing powers from a realized integer. An additional curvature register generates the GA-33 polynomial *during* the trajectory:
+
+    B_0(X)=X, B_1(X)=X², B_(j+2)=B_j(T_2(X)),
+    G_(0,a)=1,
+    G_(j+1,a)=G_(j,a)^(a^b_j) B_j(X)^b_j.
+
+Then B_j(1)=1, B_j'(1)=2^j, so G_(m,a)'(1)=P_w(a) by the product and chain rules, and its factorization agrees with GA-33. This exposes the difference between the oriented pure signal character's phase derivative and the curvature register's Chebyshev derivative; taking the derivative of T_(P_w(3)) instead would give the *square* of the signal.
+
+For example seed 3 has shortened trajectory 3,5,8,4,2,1. The first five analytic parity evaluations are 1,1,0,0,0; R's exponent starts 0, then 1,5,5,5,5. At m=5, s=2 the relative identity is z^32=z^27 z^5, or 32=9*3+5. No precomputed word needed for forward GA-35/36.
+
+## GA-37 — the full Chebyshev factor code is a reversible word journal [PROVED LOCAL]
+
+The GA-33 product G_(w,3) has grouped factors T_(2^k), k=0..ceil(m/2)-1, with nonnegative integer multiplicities e_k. These polynomials are pairwise coprime: if T_(2^k)(x)=0, T_(2^(k+1))(x)=-1 by composition with T_2, and T_(2^l)(x)=1 for l>=k+2. This holds for complex roots too by the polynomial identity. Consequently e_k can be recovered by repeated exact division by the known factors; no general factorization oracle is required.
+
+Pad an odd-length word with one final zero without changing the factors. Decode k in descending order. If S counts the already decoded ones at positions >2k+1, the exact multiplicity satisfies
+
+    e_k / 3^S = b_(2k) 3^b_(2k+1) + 2 b_(2k+1)
+              ∈ {0,1,2,5}.
+
+The corresponding bit pairs in chronological order are (0,0),(1,0),(0,1),(1,1), respectively. Update S by the pair's ones. This proves injectivity of the full normalized Chebyshev product on words of a retained length m, without knowing s. At a=1 the same factor multiplicity is simply the two-bit base-four digit b_(2k)+2 b_(2k+1). If length is not retained, appending zeros aliases the product. A single curvature jet can alias even for fixed length when s is not retained: chronological words 11100 and 10001 both have P_w(3)=19, with s=3 and 2 respectively.
+
+If m and s are retained, even the scalar c=P_w(3) determines the entire word. Its low bit is b_0 since 3 is odd. For the tail,
+
+    s_tail=s-b_0,
+    c_tail=(c-b_0 3^s_tail)/2.
+
+Repeat m times with legal final (c,s)=(0,0). More strongly, for fixed m,s the values c modulo 2^m are distinct: congruent values have the same low bit and their tails (with equal remaining counts) are congruent modulo 2^(m-1), so induction gives identical words. This is a constructive word recovery law and an analytic explanation for unit coefficients in GA-38. It is not a statement of a uniform distribution of c on the ternary place.
+
+## GA-38 — analytic signal-bank recursion and exact inverse Fourier basin [PROVED LOCAL]
+
+For m>=0 and integer s define
+
+    S_(m,s)(z)=sum_(|w|=m, sum b=s) z^P_w(3),
+    S_(0,0)=1, S_(m,s)=0 for s<0 or s>m.
+
+The append recurrence of CN-01, or GA-36's spectral signal rule, gives
+
+    S_(m+1,s)(z)=S_(m,s)(z)+z^(2^m) S_(m,s-1)(z³).
+
+It constructs the entire finite bank without iterating individual seeds. GA-37 implies coefficients are 0 or 1 for fixed m,s, indeed no two supports agree modulo 2^m. Total coefficients at z=1 equal binomial(m,s). The powers of z are actual literal additive signal candidates; no ensemble assumption is made. For a word with ones at i_0<...<i_(s-1), c=sum 2^i_k 3^(s-1-k); hence
+
+    3^s-2^s <= c <= 2^(m-s)(3^s-2^s).
+
+These extrema come from placing the ones as early or as late as possible. They are range bounds, not a selected-word estimate.
+
+For each positive integer endpoint y, set A=2^m, B=3^s, and let Pi_B be the root-of-unity projector
+
+    Pi_B f(z)=(1/B) sum_(j=0..B-1) f(exp(2pi i j/B) z).
+
+It preserves precisely monomials with exponent divisible by B, by the finite geometric sum, including negative Laurent frequencies. Define
+
+    I_(m,s,y)(z)=D_B Pi_B [z^(A y) S_(m,s)(z^-1)].
+
+This is exactly the polynomial sum of z^x over positive integer x whose shortened trajectory reaches y after m ticks, with exactly s odd branches. Proof:
+1. Each bank word gives one candidate x=(Ay-c)/B; projection and decimation retain it iff x is integral, with the exact exponent x.
+2. For a word w and any integers x,y satisfying Ay=Bx+c, parity and legality follow by induction on m. For m>0 write c=b_0 3^(s-b_0)+2 c_tail; reduce modulo 2 to get x mod2=b_0. Then x'=(3^b_0 x+b_0)/2 is integral and 2^(m-1)y=3^(s-b_0)x'+c_tail. Iterate. This proves the actual endpoint even for a possibly nonpositive x. The shortened map preserves nonpositive integers, so y>0 forces x>0. In particular the ternary integrality projector **alone** enforces positivity for a positive endpoint; no additional truncation can remove a legal word or is required to reject negative candidates.
+3. Conversely actual trajectories satisfy the relation and are retained. A given seed has a unique actual word, even across different s; coefficients stay 0 or 1 after summing s.
+
+Equivalently one can filter backwards: each odd inverse branch requires 3|(2y-1), with positive odd inverse if integral. The congruence of the whole word is exactly the compiled version of all such local conditions. The root-of-unity operator here is an exact deterministic congruence filter, not random spectral sampling and not an analytic estimate on how many exponents pass.
+
+Let I_(m,y)=sum_s I_(m,s,y). For y=1, I_(m,1) enumerates the exact depth-m preimage set. It includes earlier hits with compatible even extra time because the shortened cycle is 1↔2. The polynomial of first hits at m>=2 is I_(m,1)-I_(m-2,1), with nonnegative coefficients; depths 0 and 1 are z and z². In particular all finite literal terminating arithmetic forms can be generated analytically without forward-searching integers. This is a spectral construction of the already classical inverse tree, not a proof that every positive integer is in its union. The still-open coverage statement is: for each x>0 some m has coefficient [z^x] I_(m,1)=1. No probability, uniform depth bound or universal termination follows from construction of finite levels.
+
+A source-relevant side bound: any actual positive predecessor satisfies 2^m y=3^s x+c>=2*3^s-2^s, by x>=1 and the support lower bound. This rules out some high-odd-count banks for small y but does not guarantee coverage. For x=3, y=1, m=5, s=2, the signal term z^5 from word 11000 is kept because 32-5=27 is divisible by 9, then D_9 sends z^27 to z³. A wrong candidate is not admitted simply by producing a plausible Chebyshev jet; it must pass the same marked ternary congruence.
+
+## GA-39 — the exact information price of a finite circle aperture [PROVED LOCAL]
+
+A full character retains its integer exponent; a finite root-of-unity sample of order M only retains exponent mod M. On a fixed word w with A=2^m, B=3^s, c=P_w(3), the congruence x≡-B^-1 c mod A is necessary and sufficient for legality of the word, by the same induction as GA-38. Choose a representative x0, with actual endpoint y0. All lifts satisfy
+
+    x=x0+A t, y=y0+B t
+
+for integers t with positive source. Two such lifts have equal endpoint mod M iff M|B(t-t'), equivalently t=t' mod M/gcd(M,B). This is the sharp period on the free lift index. Thus a sufficient canonical marked input conductor, divisible by A, is A M/gcd(M,B); it is the smallest such multiple of A determining the endpoint mod M for every lift of this word.
+
+Without a supplied word, x mod A M determines the entire m-bit parity word (same residue mod A, unique word by deterministic induction on the m bits) and the terminal phase modulo M. This conductor is sharp as a global integer period: preservation of every word forces any such period to be a multiple of A, since the all-even word is the cylinder x=0 mod A; on that cylinder the endpoint is x/A, so a global period must be divisible by A M. The single-circle alias x=2 and x=6 at M=4 has the same phase and parity but different next phases 1 and 3; at odd M=5, x=1 and x=6 alias even the parity. Therefore neither a pointwise square root nor a coarse cosine can serve as the exact analytic successor for the entire carrier. The full polynomial/marked lift or paid refinement is indispensable. This is consistent with earlier GA-34 and the CUCC source-conditioned aperture: the analytical circle is not automatically a complete integer history.
+
+## Verification and provenance
+
+[verify_analytic_collatz.js](verify_analytic_collatz.js), [verify_inverse_fourier.js](verify_inverse_fourier.js): exact BigInt standalone checks executed in the tool JavaScript runtime, same function bodies stored as executable Node scripts. First output: 68 prescribed seeds; 948 exact real-polynomial successor steps against independent three-term Chebyshev recurrence and integer iteration; 56 sixteen-tick runs completed, 12 stopped at the declared polynomial degree resource cap (not an arithmetic conclusion); 948 affine/signal clock comparisons; 21 full polynomial relative-signal comparisons; 8191 generated words (lengths 0..12) checked against the actual residue-cylinder orbit, word decoder and target-1 filter; 177 depth-summed target-1 preimage occurrences with per-depth counts 1,1,2,2,4,5,8,10,14,18,26,36,50; 2047 Chebyshev grouped-multiplicity decodes through length 10 (the verifier checks exponent arrays, not general polynomial factorization); 1143 finite-conductor tests; two alias controls and two illegal decimation rejections. The two sparse signal accumulators in the first code use the same recurrence and are NOT independent; the independent relative-phase full polynomial comparisons and direct integer affine checks supply the distinct comparisons.
+
+Second output: endpoints 1,2,3,5,7,9,16 and every depth 0..12; 57,337 signal/target pairs; 825 accepted positive monomials, each literal word/endpoint replayed; 91 exact set matches with an independent backward graph generator; counts at depth 12 respectively 50,67,1,40,28,1,28. The root-of-unity projection is implemented by exact integer exponent divisibility, not approximate roots. Positive-source admissibility was checked for every accepted candidate without a positivity prefilter in this second run. These finite receipts support implementation calibration, not the universal coverage conclusion or independent proof of classical identities. The proofs above carry quantifiers. No full repository checkout or AGENTS-required provenance, unittest, foundations and ordinal validation commands or hosted CI run. No mainline merge.
+
+## Verdict and next discriminating probe
+
+GA-35–39 PROVED LOCAL / DISCLOSED under the declared exact state and word contracts. The author's proposal SURVIVES in two distinct senses: a forward Chebyshev engine internally produces parity and state, while the analytic signal bank plus ternary Fourier projector produces the actual literal inverse forms without a supplied seed. The stronger suggestion that the analytic encoding itself proves termination or a computational speedup FAILS as an inference: it is an exact representation of the existing rule and inverse tree. Full-state size may grow, and fixed finite circle aliases lose the needed information.
+
+Next target: attack the **coefficient coverage** of I_(m,1) using the explicit bank recursion, rather than equating generation of every legal finite word with coverage of every positive integer. To improve on enumeration, seek a source-bound bound on the joint binary support and ternary congruence as m,s grow, with the positive target and literal exponent fixed. For an attempted uniform bound test the known large-height/all-odd prefixes and periodic/negative controls, and require a genuinely selected coefficient lower bound, not an average over arbitrary residues. The two observer rails are exact but dependent. Collatz, pi normality, the selected BBP CUCC resonance and physical identifications remain OPEN.

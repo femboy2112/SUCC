@@ -1,0 +1,256 @@
+{
+  "scope": "Exact source cells, floating channel smoke checks; no interval eigensolves.",
+  "grid_cases": 216,
+  "independent_matrix_cases": 20,
+  "exact_green_controls": 75,
+  "bbp": [
+    {
+      "B": 512,
+      "raw_cells": 512,
+      "completed_cells": 512,
+      "digits": 10,
+      "abs_W1": 0.042397156279167236,
+      "green_partial": 0.0002788835034661814,
+      "truncation_upper_smoke": 0.0018620269983637373,
+      "exact_cell_green": "33491832232578103988174917/118842243771396506390315925504",
+      "exact_raw_cell_green": "133967327064735894018786877/475368975085586025561263702016",
+      "cell_green_decimal": 0.0002818175689866861,
+      "budgets": [
+        {
+          "E": 1.0,
+          "two_mode_lower": 0.021198578136726355,
+          "certified_channel_upper": "1402043826371502259/18790481920000000000",
+          "channel_upper_decimal": 0.07461457520571682,
+          "uniform_probe_witnesses": [
+            {
+              "H": 1,
+              "uniform_probe_distance": 0.027802745984350175
+            }
+          ]
+        },
+        {
+          "E": 4.0,
+          "two_mode_lower": 0.021198578136726355,
+          "certified_channel_upper": "1402043826371502259/9395240960000000000",
+          "channel_upper_decimal": 0.14922915041143364,
+          "uniform_probe_witnesses": [
+            {
+              "H": 1,
+              "uniform_probe_distance": 0.027802745984350175
+            },
+            {
+              "H": 2,
+              "uniform_probe_distance": 0.030453169418435393
+            }
+          ]
+        },
+        {
+          "E": 16.0,
+          "two_mode_lower": 0.0330350867885212,
+          "certified_channel_upper": "1402043826371502259/4697620480000000000",
+          "channel_upper_decimal": 0.2984583008228673,
+          "uniform_probe_witnesses": [
+            {
+              "H": 1,
+              "uniform_probe_distance": 0.027802745984350175
+            },
+            {
+              "H": 2,
+              "uniform_probe_distance": 0.030453169418435393
+            },
+            {
+              "H": 4,
+              "uniform_probe_distance": 0.04620672358741673
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 2048,
+      "raw_cells": 2048,
+      "completed_cells": 2048,
+      "digits": 10,
+      "abs_W1": 0.019317908784081367,
+      "green_partial": 5.996780309232451e-05,
+      "truncation_upper_smoke": 0.0016431112977292291,
+      "exact_cell_green": "7204201624036360966835149/118842243771396506390315925504",
+      "exact_raw_cell_green": "461068904731309383251638741/7605903601369376408980219232256",
+      "cell_green_decimal": 6.0619872155008075e-05,
+      "budgets": [
+        {
+          "E": 1.0,
+          "two_mode_lower": 0.009658954389183422,
+          "certified_channel_upper": "16256426098795098491/469762048000000000000",
+          "channel_upper_decimal": 0.034605660819145394,
+          "uniform_probe_witnesses": [
+            {
+              "H": 1,
+              "uniform_probe_distance": 0.009776495860324811
+            }
+          ]
+        },
+        {
+          "E": 4.0,
+          "two_mode_lower": 0.014528656959995478,
+          "certified_channel_upper": "2322346585436700141/33554432000000000000",
+          "channel_upper_decimal": 0.06921132163514793,
+          "uniform_probe_witnesses": [
+            {
+              "H": 1,
+              "uniform_probe_distance": 0.009776495860324811
+            },
+            {
+              "H": 2,
+              "uniform_probe_distance": 0.017223401932158447
+            }
+          ]
+        },
+        {
+          "E": 16.0,
+          "two_mode_lower": 0.01677624801363424,
+          "certified_channel_upper": "3251285219537560447/23488102400000000000",
+          "channel_upper_decimal": 0.138422643267153,
+          "uniform_probe_witnesses": [
+            {
+              "H": 1,
+              "uniform_probe_distance": 0.009776495860324811
+            },
+            {
+              "H": 2,
+              "uniform_probe_distance": 0.017223401932158447
+            },
+            {
+              "H": 4,
+              "uniform_probe_distance": 0.022794842914143548
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 8192,
+      "raw_cells": 8192,
+      "completed_cells": 8192,
+      "digits": 10,
+      "abs_W1": 0.006800663050857865,
+      "green_partial": 8.327382216398844e-06,
+      "truncation_upper_smoke": 0.001591470876711912,
+      "exact_cell_green": "1034584691851220267963889613/121694457621910022543683507716096",
+      "exact_raw_cell_green": "1034584691925733510277207941/121694457621910022543683507716096",
+      "cell_green_decimal": 8.501493922307866e-06,
+      "budgets": [
+        {
+          "E": 1.0,
+          "two_mode_lower": 0.0034003315225716708,
+          "certified_channel_upper": "1217573496989918079/93952409600000000000",
+          "channel_upper_decimal": 0.012959470674288253,
+          "uniform_probe_witnesses": [
+            {
+              "H": 1,
+              "uniform_probe_distance": 0.004147868966562175
+            }
+          ]
+        },
+        {
+          "E": 4.0,
+          "two_mode_lower": 0.004168868277803947,
+          "certified_channel_upper": "6087867484211392891/234881024000000000000",
+          "channel_upper_decimal": 0.025918941345433648,
+          "uniform_probe_witnesses": [
+            {
+              "H": 1,
+              "uniform_probe_distance": 0.004147868966562175
+            },
+            {
+              "H": 2,
+              "uniform_probe_distance": 0.005380899572770459
+            }
+          ]
+        },
+        {
+          "E": 16.0,
+          "two_mode_lower": 0.005372126138077985,
+          "certified_channel_upper": "6087867483842294139/117440512000000000000",
+          "channel_upper_decimal": 0.051837882687724435,
+          "uniform_probe_witnesses": [
+            {
+              "H": 1,
+              "uniform_probe_distance": 0.004147868966562175
+            },
+            {
+              "H": 2,
+              "uniform_probe_distance": 0.005380899572770459
+            },
+            {
+              "H": 4,
+              "uniform_probe_distance": 0.008170057618710709
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 16384,
+      "raw_cells": 16384,
+      "completed_cells": 16384,
+      "digits": 10,
+      "abs_W1": 0.0012672150183811058,
+      "green_partial": 5.356271907596396e-06,
+      "truncation_upper_smoke": 0.001588499766386481,
+      "exact_cell_green": "40474519378073719457233/7427640235712281649394745344",
+      "exact_raw_cell_green": "2652538101762079286143936453/486777830487640090174734030864384",
+      "cell_green_decimal": 5.449176063141994e-06,
+      "budgets": [
+        {
+          "E": 1.0,
+          "two_mode_lower": 0.005195240785577998,
+          "certified_channel_upper": "696281644470615533/67108864000000000000",
+          "channel_upper_decimal": 0.010375405020573967,
+          "uniform_probe_witnesses": [
+            {
+              "H": 1,
+              "uniform_probe_distance": 0.00406611379099554
+            }
+          ]
+        },
+        {
+          "E": 4.0,
+          "two_mode_lower": 0.0059989473321167604,
+          "certified_channel_upper": "4873971510556111227/234881024000000000000",
+          "channel_upper_decimal": 0.020750810038005076,
+          "uniform_probe_witnesses": [
+            {
+              "H": 1,
+              "uniform_probe_distance": 0.00406611379099554
+            },
+            {
+              "H": 2,
+              "uniform_probe_distance": 0.00603820049341882
+            }
+          ]
+        },
+        {
+          "E": 16.0,
+          "two_mode_lower": 0.006945816680643213,
+          "certified_channel_upper": "194958860407480499/4697620480000000000",
+          "channel_upper_decimal": 0.0415016200728673,
+          "uniform_probe_witnesses": [
+            {
+              "H": 1,
+              "uniform_probe_distance": 0.00406611379099554
+            },
+            {
+              "H": 2,
+              "uniform_probe_distance": 0.00603820049341882
+            },
+            {
+              "H": 4,
+              "uniform_probe_distance": 0.008950496229801406
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

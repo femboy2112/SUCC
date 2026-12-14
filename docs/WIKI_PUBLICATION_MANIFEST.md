@@ -1,6 +1,38 @@
 # Wiki publication and coverage
 
-## Main XXIX · staged edition
+## Main XXX · edition
+
+[Read the encyclopedia](wiki/Home.md) · [Bookset](wiki/The-Complete-PRINCIPIA-Bookset.md) · [Manuscript crosswalk](wiki/Bookset-Origin-Crosswalk.md) · [Research sources](principia/REGISTRY.md) · [Dossier](integration/main_xxx/README.md)
+
+The Main XXX edition descends from the public wiki commit `72256e15ae3dacafd9c2e2de3ea4bc8b62b8b0d2`, through the unpublished Main XXIX edition `57f3a9b83cf072b7a5bcf67bf737f3bc47e19089`. It therefore also carries the Main XXIX pages. Its links into the repository point at `main`, so the edition is published only after the Main XXX merge.
+
+| Object | Verified value |
+|---|---|
+| Native revision in the [bundle](integration/main_xxx/wiki.bundle) | `f68d4d27b14939c81cfa93c0ebee566dd7bd610f` |
+| Native tree | `e3b675c484f7e1695b2196e5e9f11167995b9167` |
+| Bundle range | `72256e15..f68d4d27`, 11 commits (10 from Main XXIX, 1 from Main XXX) |
+| Structure | 57 Markdown files including the sidebar and footer. No page was added or removed. Thirteen pages were updated for Main XXX |
+| Navigation | 1,026 links between pages. All pages reachable from the home page and shared navigation |
+| Provenance | 288 registered entries, all present on the crosswalk, including origins 912, 914–926 and REDITUS. 388 historical references resolve against pinned commits |
+| Checks | SMPTeX `math_guard.py --strict-portable` reports 0 issues on every changed page. An adversarial review found four overclaims or wrong facts, all corrected before the commit |
+
+The [renderer](integration/main_xxx/wiki.py) is the Main XXIX renderer with the revision updated. It converts wiki links for repository browsing and checks connectivity, historical references and crosswalk completeness. To check or publish from a full SUCC clone:
+
+```sh
+set -eu
+wiki=../SUCC-wiki-xxx-check
+git clone https://github.com/femboy2112/SUCC.wiki.git "$wiki"
+bundle="$PWD/docs/integration/main_xxx/wiki.bundle"
+git -C "$wiki" bundle verify "$bundle"
+git -C "$wiki" fetch "$bundle" refs/heads/master
+test "$(git -C "$wiki" rev-parse FETCH_HEAD)" = f68d4d27b14939c81cfa93c0ebee566dd7bd610f
+git -C "$wiki" merge --ff-only FETCH_HEAD
+python docs/integration/main_xxx/wiki.py "$wiki"
+```
+
+Publication is a fast-forward push of that revision to `master`. Compare `git -C "$wiki" ls-remote origin refs/heads/master` with the revision above before recording it as live.
+
+## Main XXIX · staged edition (contained in the Main XXX edition)
 
 [Read the encyclopedia](wiki/Home.md) · [Bookset](wiki/The-Complete-PRINCIPIA-Bookset.md) · [Manuscript crosswalk](wiki/Bookset-Origin-Crosswalk.md) · [Research sources](principia/REGISTRY.md)
 

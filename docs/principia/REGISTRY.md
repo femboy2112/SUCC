@@ -2,6 +2,32 @@
 
 Use the [packet directory](PACKETS.md) to open the relevant manuscript and its validation record. Use [the ingredients table](INGREDIENTS.md) for an argument's hypotheses, dependencies, control and next use. The [machine index](SOURCE_INDEX.jsonl) searches the written source at the indicated Git blob and line, including ledger rows with their original status and hostile controls. In packets with informal titles, the title and line locate the statement.
 
+## Finding a source in Main XXX
+
+The [frozen source table](SOURCES.tsv) now distinguishes **280 origins**, and the [packet register](PACKETS.md) gives **288 reading entries**. Main XXX adds fifteen origins: the fourteen donor PRs #912 and #914–#926, and the non-numeric origin `REDITUS`. There is no #913 origin. REDITUS is the Main XXX research packet [PRINCIPIA REDITUS](../../research/2026-12-14/principia_reditus/README.md). It has no PR of its own, so it is pinned at commit `a0ad78a7d157619e39aeeb5acc958c8731f10d96` with comparison commit `90b2332165ba4523c4b8779b39e9da8308f81330`. Look it up with `--origin REDITUS`. The donor heads, comparison commits and containment are listed in the [Main XXX donor inventory](../integration/main_xxx/DONORS.tsv). Read donor results together with the [Main XXX claim audit](../integration/main_xxx/CLAIM_AUDIT.md), which is authoritative for their status and wording.
+
+| Source question | Lookup from the repository root |
+|---|---|
+| Where is the criterion equivalent to positive Collatz? | `python docs/principia/registry.py --origin REDITUS XC-03` |
+| Where is RO-24's winding sieve and its original response bound? | `python docs/principia/registry.py --pr 923 RO-24` |
+| Where does the EHHS chain begin with the Haar momentum seam? | `python docs/principia/registry.py --pr 915 PH-02` |
+| Where is the Wigner-delay asymptotic that REDITUS holds as XP-C1? | `python docs/principia/registry.py --pr 926 NS-03` |
+| Which GANDALF result imports Bourgain–Chang? | `python docs/principia/registry.py --pr 921 GA-19` |
+
+**Main XXX identifier collisions.** Main XXX renumbers no identifier. Cite a reused prefix with its packet path, for example `principia_gandalf GA-19` or `principia_unitatis_cucc NS-03`, and search within the origin.
+
+| Prefix | Main XXX source | Earlier or parallel sources |
+|---|---|---|
+| GA | [GANDALF](../../research/2026-12-13/principia_gandalf/README.md) (#921), GA-01–61 | abiogenesis GA-01–08 in the canonical ledger (#693); golden_aperture_fejer GA-01–03, whose GA-03 is a π-normality equivalence |
+| AC | [ACTIONIS](../../research/2026-12-12/principia_actionis/README.md) (#912) | INTERFERENTIA ACTIO; selected_orbit_final_pin |
+| CV | [CURVATURAE](../../research/2026-12-12/principia_curvaturae/README.md) (#914) | the earlier CURVATURAE (#872); virtualis_causal_solenoid (#768) |
+| NS | [UNITATIS native return spectrum](../../research/2026-12-14/principia_unitatis_cucc/NATIVE_RETURN_SPECTRUM.md) (#926) | #657, in its `causal_clock_scrambling` manuscript |
+| FW | [UNITATIS flywheel](../../research/2026-12-14/principia_unitatis_cucc/GRAVITATIONAL_FLYWHEEL.md) (#926) | INTERFERENTIA (#740) |
+| RE | [UNITATIS relational phase tests](../../research/2026-12-14/principia_unitatis_cucc/RELATIONAL_ER_EPR.md) (#926) | REVERBERATIONIS (#801); RECONSTRUCTIONIS (#873) |
+| UZ | [UNITATIS BBP and signed Weil](../../research/2026-12-14/principia_unitatis_cucc/BBP_AND_WEIL.md) (#926) | the universal successor carrier (#417) |
+
+For example, `python docs/principia/registry.py --pr 926 NS-03` returns the UNITATIS Wigner delay, while `python docs/principia/registry.py --pr 657 NS-03` returns an unrelated phase-null example. REDITUS uses the previously unused prefixes XC, XP and XB. The collisions are recorded in the [claim audit](../integration/main_xxx/CLAIM_AUDIT.md#identifier-collisions) and the [namespace contract](../CLAIM_NAMESPACE_REGISTRY.json).
+
 ## Finding a source in Main XXIX
 
 The [frozen source table](SOURCES.tsv) distinguishes **265 origins**. Each row pins an authored head and its comparison commit. The [packet register](PACKETS.md) gives **273 reading entries** because the nine manuscripts in [#888](https://github.com/femboy2112/SUCC/pull/888) have separate starting texts, local ledgers and evidence. Open [SOCIETATIS](../../research/2026-12-11/principia_societatis/README.md) for the fellowship and [NORMAE CYCLI](../../research/2026-12-12/principia_normae_cycli/README.md) for the Collatz normalization. Their shared origin does not make the claims interchangeable.
@@ -48,7 +74,7 @@ The base index works without a Git history. Full-text search and rebuilding need
 
 ## Coverage and reproducibility
 
-Each row in SOURCES.tsv gives an origin, immutable head, ancestral comparison commit and title. The 93 PR packets from #657 through #749 use their actual comparison merge bases. Main XXVIII added #751–854. Main XXIX adds #857–905, DIS and ML. Integration PRs are tracked in the [integration dossier](../integration/main_xxix/README.md). Earlier origins index the historical bridge (#263), the founding note (#618), the Astra and Fable forges (#619, #620), and the new Tenacious D material above the two-parent join (#622). Additional pins cover #306/#309/#310 (base, named Oily–Macaroni source and two-loop grammar), #417 (the successor carrier), #499/#504 (tap actions and null charts) and #646 (the binary clock). The PR-less FQR research commit is measured against its immediate parent, and its later cross-audit also has a pointer in #664. Other historical work can be searched in [the project-wide claim catalog](../math_memory/CLAIM_CATALOG.json) and [registered supplements](../CLAIM_NAMESPACE_REGISTRY.json).
+Each row in SOURCES.tsv gives an origin, immutable head, ancestral comparison commit and title. The 93 PR packets from #657 through #749 use their actual comparison merge bases. Main XXVIII added #751–854. Main XXIX adds #857–905, DIS and ML. Integration PRs are tracked in the [integration dossier](../integration/main_xxix/README.md). Main XXX adds #912, #914–926 and REDITUS. Their heads and comparison commits are in the [Main XXX donor inventory](../integration/main_xxx/DONORS.tsv). #916 and #921–926 are compared against the Main XXIX base `4f36fefe`, #915 against its own pinned main `c856e376` and #912 against DAEMONIS `c93b1ae9`. #914 and #917–920 are compared against their immediate predecessors in their chains. REDITUS, like DIS and ML, has no PR; it is pinned at `a0ad78a7` against `90b23321`. Earlier origins index the historical bridge (#263), the founding note (#618), the Astra and Fable forges (#619, #620), and the new Tenacious D material above the two-parent join (#622). Additional pins cover #306/#309/#310 (base, named Oily–Macaroni source and two-loop grammar), #417 (the successor carrier), #499/#504 (tap actions and null charts) and #646 (the binary clock). The PR-less FQR research commit is measured against its immediate parent, and its later cross-audit also has a pointer in #664. Other historical work can be searched in [the project-wide claim catalog](../math_memory/CLAIM_CATALOG.json) and [registered supplements](../CLAIM_NAMESPACE_REGISTRY.json).
 
 `registry.py --rebuild` reads each changed, resulting Git object, stores every added/modified path and its blob ID, and indexes Markdown headings and labeled ledger/claim entries in research and Principia manuscripts. It also locates named Lean theorem/lemma/axiom lines. Shared project-wide documents get file pointers. `--text` includes the underlying prose and code for unmarked statements, mathematical expressions and inline dependencies. The default lookup searches filenames and exact source locators. Several origins can carry the same path and blob. A repeated row indicates inherited content or a second presentation and supplies one source of evidence. The complete ref and deleted-path archaeology belongs to the integration manifest.
 

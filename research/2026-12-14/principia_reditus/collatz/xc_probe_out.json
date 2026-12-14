@@ -1,0 +1,3263 @@
+{
+ "A": {
+  "nonminimal_gate_failure_examples": {
+   "11": [
+    {
+     "K_j": 1,
+     "j": 1,
+     "x": 7
+    },
+    {
+     "K_j": 2,
+     "j": 1,
+     "x": 9
+    },
+    {
+     "K_j": 4,
+     "j": 1,
+     "x": 37
+    }
+   ],
+   "3": [],
+   "5": [],
+   "7": [],
+   "9": [
+    {
+     "K_j": 1,
+     "j": 1,
+     "x": 7
+    },
+    {
+     "K_j": 2,
+     "j": 1,
+     "x": 9
+    },
+    {
+     "K_j": 4,
+     "j": 1,
+     "x": 37
+    }
+   ]
+  },
+  "nonminimal_gate_failures": {
+   "11": 8,
+   "3": 0,
+   "5": 0,
+   "7": 0,
+   "9": 8
+  },
+  "nonminimal_pairs": 458753,
+  "pairs_checked": 1179649,
+  "seed_range": "odd x < 2^17",
+  "violations": {
+   "endpoint_shift": 0,
+   "min_vs_endpoint": 0,
+   "monotone": 0,
+   "next_le_3pow": 0,
+   "r_formula": 0,
+   "tau_bound": 0
+  },
+  "word_violations": 0,
+  "words_checked": 27131
+ },
+ "B": {
+  "aperture_counterexample": {
+   "P_4_2_of_1_lower": "0.14412757500",
+   "Pi_3_4_fails": true,
+   "orbit_3": [
+    1,
+    4,
+    2,
+    2
+   ],
+   "own_term_x1": 0.1001129150390625,
+   "states_3": [
+    3,
+    5,
+    1,
+    1,
+    1
+   ],
+   "threshold_x3_j4_upper": "0.02982143169"
+  },
+  "negative_cycle_controls": [
+   {
+    "partial_Omega_2_j60": 2.4334565252185483e+21,
+    "period_j_K": [
+     1,
+     1
+    ],
+    "theta": 1.5,
+    "x": -1
+   },
+   {
+    "partial_Omega_2_j60": 15506.522654652803,
+    "period_j_K": [
+     2,
+     3
+    ],
+    "theta": 1.0606601717798212,
+    "x": -5
+   },
+   {
+    "partial_Omega_2_j60": 1040.4027843118536,
+    "period_j_K": [
+     7,
+     11
+    ],
+    "theta": 1.009425144474267,
+    "x": -17
+   }
+  ],
+  "seeds": [
+   {
+    "Omega_2": 1.2857142857142858,
+    "Omega_2_den_bits": 3,
+    "Omega_2_exact": "9/7",
+    "Pi_holds_at_j": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "rows": [
+     {
+      "P_j2": [
+       "0.59999999998",
+       "0.60000000002"
+      ],
+      "Pi": false,
+      "j": 1,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.5625,
+      "repetition_by_j": false,
+      "threshold": 0.513417119032592,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.42197802196",
+       "0.42197802199"
+      ],
+      "Pi": false,
+      "j": 2,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.31640625,
+      "repetition_by_j": true,
+      "threshold": 0.3559835479258695,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.24130345880",
+       "0.24130345883"
+      ],
+      "Pi": true,
+      "j": 3,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.177978515625,
+      "repetition_by_j": true,
+      "threshold": 0.3002481526306891,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.14412757500",
+       "0.14412757503"
+      ],
+      "Pi": true,
+      "j": 4,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.1001129150390625,
+      "repetition_by_j": true,
+      "threshold": 0.2683928850427868,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.09989192771",
+       "0.09989192774"
+      ],
+      "Pi": true,
+      "j": 5,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.056313514709472656,
+      "repetition_by_j": true,
+      "threshold": 0.24682520643774114,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.06694476888",
+       "0.06694476891"
+      ],
+      "Pi": true,
+      "j": 6,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.03167635202407837,
+      "repetition_by_j": true,
+      "threshold": 0.230855087781457,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.03956215550",
+       "0.03956215553"
+      ],
+      "Pi": true,
+      "j": 7,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.017817948013544083,
+      "repetition_by_j": true,
+      "threshold": 0.2183513566629971,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.02335079916",
+       "0.02335079919"
+      ],
+      "Pi": true,
+      "j": 8,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.010022595757618546,
+      "repetition_by_j": true,
+      "threshold": 0.20818044172943848,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.01378104041",
+       "0.01378104044"
+      ],
+      "Pi": true,
+      "j": 9,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.005637710113660432,
+      "repetition_by_j": true,
+      "threshold": 0.19967362613954692,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00830948726",
+       "0.00830948729"
+      ],
+      "Pi": true,
+      "j": 10,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0031712119389339932,
+      "repetition_by_j": true,
+      "threshold": 0.19240623662427198,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00533824290",
+       "0.00533824294"
+      ],
+      "Pi": true,
+      "j": 11,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0017838067156503712,
+      "repetition_by_j": true,
+      "threshold": 0.18609323279991005,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00315497635",
+       "0.00315497638"
+      ],
+      "Pi": true,
+      "j": 12,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0010033912775533338,
+      "repetition_by_j": true,
+      "threshold": 0.1805348571751375,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00191838331",
+       "0.00191838336"
+      ],
+      "Pi": true,
+      "j": 13,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0005644075936237503,
+      "repetition_by_j": true,
+      "threshold": 0.1755861848315558,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       0.001189768842524398,
+       0.001189768842524398
+      ],
+      "Pi": true,
+      "j": 14,
+      "kind": "NUMERICAL",
+      "own_term": 0.0003174792714133595,
+      "repetition_by_j": true,
+      "threshold": 0.17113903967753066,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       0.0008228082805364272,
+       0.0008228082805364272
+      ],
+      "Pi": true,
+      "j": 15,
+      "kind": "NUMERICAL",
+      "own_term": 0.00017858209017001473,
+      "repetition_by_j": true,
+      "threshold": 0.1671107337434119,
+      "y_j": 1
+     }
+    ],
+    "sum_P_j2_lower_j_le_Jexact": "1.66966083742",
+    "t_used": 2,
+    "x": 1
+   },
+   {
+    "Omega_2": 2.4308035714285716,
+    "Omega_2_den_bits": 9,
+    "Omega_2_exact": "1089/448",
+    "Pi_holds_at_j": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "rows": [
+     {
+      "P_j2": [
+       "2.39999999998",
+       "2.40000000002"
+      ],
+      "Pi": false,
+      "j": 1,
+      "kind": "PROVED-FINITE",
+      "own_term": 2.25,
+      "repetition_by_j": false,
+      "threshold": 1.4261586639794224,
+      "y_j": 5
+     },
+     {
+      "P_j2": [
+       "0.42197802196",
+       "0.42197802199"
+      ],
+      "Pi": false,
+      "j": 2,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0791015625,
+      "repetition_by_j": false,
+      "threshold": 0.03955372754731883,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.24130345880",
+       "0.24130345883"
+      ],
+      "Pi": false,
+      "j": 3,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.04449462890625,
+      "repetition_by_j": false,
+      "threshold": 0.033360905847854345,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.14412757500",
+       "0.14412757503"
+      ],
+      "Pi": false,
+      "j": 4,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.025028228759765625,
+      "repetition_by_j": true,
+      "threshold": 0.029821431671420755,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.09989192771",
+       "0.09989192774"
+      ],
+      "Pi": false,
+      "j": 5,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.014078378677368164,
+      "repetition_by_j": true,
+      "threshold": 0.027425022937526793,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.06694476888",
+       "0.06694476891"
+      ],
+      "Pi": false,
+      "j": 6,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.007919088006019592,
+      "repetition_by_j": true,
+      "threshold": 0.025650565309050778,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.03956215550",
+       "0.03956215553"
+      ],
+      "Pi": false,
+      "j": 7,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.004454487003386021,
+      "repetition_by_j": true,
+      "threshold": 0.024261261851444123,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.02335079916",
+       "0.02335079919"
+      ],
+      "Pi": false,
+      "j": 8,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0025056489394046366,
+      "repetition_by_j": true,
+      "threshold": 0.02313116019215983,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.01378104041",
+       "0.01378104044"
+      ],
+      "Pi": true,
+      "j": 9,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.001409427528415108,
+      "repetition_by_j": true,
+      "threshold": 0.02218595845994966,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00830948726",
+       "0.00830948729"
+      ],
+      "Pi": true,
+      "j": 10,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0007928029847334983,
+      "repetition_by_j": true,
+      "threshold": 0.02137847073603022,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00533824290",
+       "0.00533824294"
+      ],
+      "Pi": true,
+      "j": 11,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0004459516789125928,
+      "repetition_by_j": true,
+      "threshold": 0.020677025866656675,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00315497635",
+       "0.00315497638"
+      ],
+      "Pi": true,
+      "j": 12,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.00025084781938833345,
+      "repetition_by_j": true,
+      "threshold": 0.02005942857501528,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00191838331",
+       "0.00191838336"
+      ],
+      "Pi": true,
+      "j": 13,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.00014110189840593756,
+      "repetition_by_j": true,
+      "threshold": 0.01950957609239509,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       0.001189768842524398,
+       0.001189768842524398
+      ],
+      "Pi": true,
+      "j": 14,
+      "kind": "NUMERICAL",
+      "own_term": 7.936981785333988e-05,
+      "repetition_by_j": true,
+      "threshold": 0.019015448853058965,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       0.0008228082805364272,
+       0.0008228082805364272
+      ],
+      "Pi": true,
+      "j": 15,
+      "kind": "NUMERICAL",
+      "own_term": 4.464552254250368e-05,
+      "repetition_by_j": true,
+      "threshold": 0.018567859304823544,
+      "y_j": 1
+     }
+    ],
+    "sum_P_j2_lower_j_le_Jexact": "3.46966083742",
+    "t_used": 2,
+    "x": 3
+   },
+   {
+    "Omega_2": 10.592787061418806,
+    "Omega_2_den_bits": 21,
+    "Omega_2_exact": "19437849/1835008",
+    "Pi_holds_at_j": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "rows": [
+     {
+      "P_j2": [
+       "2.39999999998",
+       "2.40000000002"
+      ],
+      "Pi": false,
+      "j": 1,
+      "kind": "PROVED-FINITE",
+      "own_term": 2.25,
+      "repetition_by_j": false,
+      "threshold": 1.2678259469988498,
+      "y_j": 11
+     },
+     {
+      "P_j2": [
+       "5.40659340658",
+       "5.40659340661"
+      ],
+      "Pi": false,
+      "j": 2,
+      "kind": "PROVED-FINITE",
+      "own_term": 5.0625,
+      "repetition_by_j": false,
+      "threshold": 2.0995764357260467,
+      "y_j": 17
+     },
+     {
+      "P_j2": [
+       "3.04149877063",
+       "3.04149877066"
+      ],
+      "Pi": false,
+      "j": 3,
+      "kind": "PROVED-FINITE",
+      "own_term": 2.84765625,
+      "repetition_by_j": false,
+      "threshold": 1.0355497509099278,
+      "y_j": 13
+     },
+     {
+      "P_j2": [
+       "0.53464113289",
+       "0.53464113292"
+      ],
+      "Pi": false,
+      "j": 4,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.40045166015625,
+      "repetition_by_j": false,
+      "threshold": 0.13693514542999327,
+      "y_j": 5
+     },
+     {
+      "P_j2": [
+       "0.09989192771",
+       "0.09989192774"
+      ],
+      "Pi": false,
+      "j": 5,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.014078378677368164,
+      "repetition_by_j": false,
+      "threshold": 0.0050372491109743085,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.06694476888",
+       "0.06694476891"
+      ],
+      "Pi": false,
+      "j": 6,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.007919088006019592,
+      "repetition_by_j": false,
+      "threshold": 0.004711328322070551,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.03956215550",
+       "0.03956215553"
+      ],
+      "Pi": false,
+      "j": 7,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.004454487003386021,
+      "repetition_by_j": true,
+      "threshold": 0.004456150135979533,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.02335079916",
+       "0.02335079919"
+      ],
+      "Pi": false,
+      "j": 8,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0025056489394046366,
+      "repetition_by_j": true,
+      "threshold": 0.004248580443457928,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.01378104041",
+       "0.01378104044"
+      ],
+      "Pi": false,
+      "j": 9,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.001409427528415108,
+      "repetition_by_j": true,
+      "threshold": 0.00407497196203157,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00830948726",
+       "0.00830948729"
+      ],
+      "Pi": false,
+      "j": 10,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0007928029847334983,
+      "repetition_by_j": true,
+      "threshold": 0.003926657890291265,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00533824290",
+       "0.00533824294"
+      ],
+      "Pi": false,
+      "j": 11,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0004459516789125928,
+      "repetition_by_j": true,
+      "threshold": 0.003797821077549185,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00315497635",
+       "0.00315497638"
+      ],
+      "Pi": true,
+      "j": 12,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.00025084781938833345,
+      "repetition_by_j": true,
+      "threshold": 0.0036843848403089285,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00191838331",
+       "0.00191838336"
+      ],
+      "Pi": true,
+      "j": 13,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.00014110189840593756,
+      "repetition_by_j": true,
+      "threshold": 0.0035833915271746082,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       0.001189768842524398,
+       0.001189768842524398
+      ],
+      "Pi": true,
+      "j": 14,
+      "kind": "NUMERICAL",
+      "own_term": 7.936981785333988e-05,
+      "repetition_by_j": true,
+      "threshold": 0.0034926334628067484,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       0.0008228082805364272,
+       0.0008228082805364272
+      ],
+      "Pi": true,
+      "j": 15,
+      "kind": "NUMERICAL",
+      "own_term": 4.464552254250368e-05,
+      "repetition_by_j": true,
+      "threshold": 0.0034104231376206507,
+      "y_j": 1
+     }
+    ],
+    "sum_P_j2_lower_j_le_Jexact": "11.64498509176",
+    "t_used": 5,
+    "x": 7
+   },
+   {
+    "Omega_2": 6.520942722048078,
+    "Omega_2_den_bits": 25,
+    "Omega_2_exact": "191455713/29360128",
+    "Pi_holds_at_j": [
+     13,
+     14,
+     15
+    ],
+    "rows": [
+     {
+      "P_j2": [
+       "0.59999999998",
+       "0.60000000002"
+      ],
+      "Pi": false,
+      "j": 1,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.5625,
+      "repetition_by_j": false,
+      "threshold": 0.31058566459996306,
+      "y_j": 7
+     },
+     {
+      "P_j2": [
+       "1.68791208790",
+       "1.68791208793"
+      ],
+      "Pi": false,
+      "j": 2,
+      "kind": "PROVED-FINITE",
+      "own_term": 1.265625,
+      "repetition_by_j": false,
+      "threshold": 0.5317778925806199,
+      "y_j": 11
+     },
+     {
+      "P_j2": [
+       "3.80157256433",
+       "3.80157256436"
+      ],
+      "Pi": false,
+      "j": 3,
+      "kind": "PROVED-FINITE",
+      "own_term": 2.84765625,
+      "repetition_by_j": false,
+      "threshold": 1.0712557544477674,
+      "y_j": 17
+     },
+     {
+      "P_j2": [
+       "2.13855076972",
+       "2.13855076975"
+      ],
+      "Pi": false,
+      "j": 4,
+      "kind": "PROVED-FINITE",
+      "own_term": 1.601806640625,
+      "repetition_by_j": false,
+      "threshold": 0.5599802169411231,
+      "y_j": 13
+     },
+     {
+      "P_j2": [
+       "0.30574497652",
+       "0.30574497655"
+      ],
+      "Pi": false,
+      "j": 5,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.22525405883789062,
+      "repetition_by_j": false,
+      "threshold": 0.07618061927090776,
+      "y_j": 5
+     },
+     {
+      "P_j2": [
+       "0.06694476888",
+       "0.06694476891"
+      ],
+      "Pi": false,
+      "j": 6,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.007919088006019592,
+      "repetition_by_j": false,
+      "threshold": 0.002850062812116753,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.03956215550",
+       "0.03956215553"
+      ],
+      "Pi": false,
+      "j": 7,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.004454487003386021,
+      "repetition_by_j": false,
+      "threshold": 0.0026956957612715693,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.02335079916",
+       "0.02335079919"
+      ],
+      "Pi": false,
+      "j": 8,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0025056489394046366,
+      "repetition_by_j": true,
+      "threshold": 0.002570128910239981,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.01378104041",
+       "0.01378104044"
+      ],
+      "Pi": false,
+      "j": 9,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.001409427528415108,
+      "repetition_by_j": true,
+      "threshold": 0.002465106495549962,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00830948726",
+       "0.00830948729"
+      ],
+      "Pi": false,
+      "j": 10,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0007928029847334983,
+      "repetition_by_j": true,
+      "threshold": 0.002375385637336691,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00533824290",
+       "0.00533824294"
+      ],
+      "Pi": false,
+      "j": 11,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0004459516789125928,
+      "repetition_by_j": true,
+      "threshold": 0.0022974473185174084,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00315497635",
+       "0.00315497638"
+      ],
+      "Pi": false,
+      "j": 12,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.00025084781938833345,
+      "repetition_by_j": true,
+      "threshold": 0.00222882539722392,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00191838331",
+       "0.00191838336"
+      ],
+      "Pi": true,
+      "j": 13,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.00014110189840593756,
+      "repetition_by_j": true,
+      "threshold": 0.0021677306769327877,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       0.001189768842524398,
+       0.001189768842524398
+      ],
+      "Pi": true,
+      "j": 14,
+      "kind": "NUMERICAL",
+      "own_term": 7.936981785333988e-05,
+      "repetition_by_j": true,
+      "threshold": 0.002112827650339885,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       0.0008228082805364272,
+       0.0008228082805364272
+      ],
+      "Pi": true,
+      "j": 15,
+      "kind": "NUMERICAL",
+      "own_term": 4.464552254250368e-05,
+      "repetition_by_j": true,
+      "threshold": 0.002063095478313727,
+      "y_j": 1
+     }
+    ],
+    "sum_P_j2_lower_j_le_Jexact": "8.69614025241",
+    "t_used": 6,
+    "x": 9
+   },
+   {
+    "Omega_2": 3.7079053606305803,
+    "Omega_2_den_bits": 19,
+    "Omega_2_exact": "1701009/458752",
+    "Pi_holds_at_j": [
+     14,
+     15
+    ],
+    "rows": [
+     {
+      "P_j2": [
+       "2.39999999998",
+       "2.40000000002"
+      ],
+      "Pi": false,
+      "j": 1,
+      "kind": "PROVED-FINITE",
+      "own_term": 2.25,
+      "repetition_by_j": false,
+      "threshold": 1.2262607223175133,
+      "y_j": 17
+     },
+     {
+      "P_j2": [
+       "1.35164835163",
+       "1.35164835166"
+      ],
+      "Pi": false,
+      "j": 2,
+      "kind": "PROVED-FINITE",
+      "own_term": 1.265625,
+      "repetition_by_j": false,
+      "threshold": 0.497200161979107,
+      "y_j": 13
+     },
+     {
+      "P_j2": [
+       "0.23759896773",
+       "0.23759896776"
+      ],
+      "Pi": false,
+      "j": 3,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.177978515625,
+      "repetition_by_j": false,
+      "threshold": 0.062034742279068,
+      "y_j": 5
+     },
+     {
+      "P_j2": [
+       "0.14412757500",
+       "0.14412757503"
+      ],
+      "Pi": false,
+      "j": 4,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.006257057189941406,
+      "repetition_by_j": false,
+      "threshold": 0.0022181230168825355,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.09989192771",
+       "0.09989192774"
+      ],
+      "Pi": false,
+      "j": 5,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.003519594669342041,
+      "repetition_by_j": false,
+      "threshold": 0.0020398777391548856,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.06694476888",
+       "0.06694476891"
+      ],
+      "Pi": false,
+      "j": 6,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.001979772001504898,
+      "repetition_by_j": true,
+      "threshold": 0.0019078932874500578,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.03956215550",
+       "0.03956215553"
+      ],
+      "Pi": false,
+      "j": 7,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0011136217508465052,
+      "repetition_by_j": true,
+      "threshold": 0.0018045566666363396,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.02335079916",
+       "0.02335079919"
+      ],
+      "Pi": false,
+      "j": 8,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0006264122348511592,
+      "repetition_by_j": true,
+      "threshold": 0.0017204995184251113,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.01378104041",
+       "0.01378104044"
+      ],
+      "Pi": false,
+      "j": 9,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.000352356882103777,
+      "repetition_by_j": true,
+      "threshold": 0.0016501952573516276,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00830948726",
+       "0.00830948729"
+      ],
+      "Pi": false,
+      "j": 10,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.00019820074618337458,
+      "repetition_by_j": true,
+      "threshold": 0.0015901341869774546,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00533824290",
+       "0.00533824294"
+      ],
+      "Pi": false,
+      "j": 11,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.0001114879197281482,
+      "repetition_by_j": true,
+      "threshold": 0.0015379606016521492,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00315497635",
+       "0.00315497638"
+      ],
+      "Pi": false,
+      "j": 12,
+      "kind": "PROVED-FINITE",
+      "own_term": 6.271195484708336e-05,
+      "repetition_by_j": true,
+      "threshold": 0.0014920236130176654,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       "0.00191838331",
+       "0.00191838336"
+      ],
+      "Pi": false,
+      "j": 13,
+      "kind": "PROVED-FINITE",
+      "own_term": 3.527547460148439e-05,
+      "repetition_by_j": true,
+      "threshold": 0.0014511254944756678,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       0.001189768842524398,
+       0.001189768842524398
+      ],
+      "Pi": true,
+      "j": 14,
+      "kind": "NUMERICAL",
+      "own_term": 1.984245446333497e-05,
+      "repetition_by_j": true,
+      "threshold": 0.001414372228739923,
+      "y_j": 1
+     },
+     {
+      "P_j2": [
+       0.0008228082805364272,
+       0.0008228082805364272
+      ],
+      "Pi": true,
+      "j": 15,
+      "kind": "NUMERICAL",
+      "own_term": 1.116138063562592e-05,
+      "repetition_by_j": true,
+      "threshold": 0.001381080444160429,
+      "y_j": 1
+     }
+    ],
+    "sum_P_j2_lower_j_le_Jexact": "4.39562667602",
+    "t_used": 4,
+    "x": 11
+   },
+   {
+    "Omega_2": 34075.77133226543,
+    "Omega_2_den_bits": 139,
+    "Omega_2_exact": null,
+    "Pi_holds_at_j": [],
+    "rows": [
+     {
+      "P_j2": [
+       "2.39999999998",
+       "2.40000000002"
+      ],
+      "Pi": false,
+      "j": 1,
+      "kind": "PROVED-FINITE",
+      "own_term": 2.25,
+      "repetition_by_j": false,
+      "threshold": 1.1838877600737823,
+      "y_j": 41
+     },
+     {
+      "P_j2": [
+       "1.35164835163",
+       "1.35164835166"
+      ],
+      "Pi": false,
+      "j": 2,
+      "kind": "PROVED-FINITE",
+      "own_term": 1.265625,
+      "repetition_by_j": false,
+      "threshold": 0.46927323670337534,
+      "y_j": 31
+     },
+     {
+      "P_j2": [
+       "3.80158348386",
+       "3.80158348389"
+      ],
+      "Pi": false,
+      "j": 3,
+      "kind": "PROVED-FINITE",
+      "own_term": 2.84765625,
+      "repetition_by_j": false,
+      "threshold": 0.9098054446655587,
+      "y_j": 47
+     },
+     {
+      "P_j2": [
+       "8.55581483205",
+       "8.55581483208"
+      ],
+      "Pi": false,
+      "j": 4,
+      "kind": "PROVED-FINITE",
+      "own_term": 6.4072265625,
+      "repetition_by_j": false,
+      "threshold": 1.855923914267062,
+      "y_j": 71
+     },
+     {
+      "P_j2": [
+       "19.25097234497",
+       "19.25097234500"
+      ],
+      "Pi": false,
+      "j": 5,
+      "kind": "PROVED-FINITE",
+      "own_term": 14.416259765625,
+      "repetition_by_j": false,
+      "threshold": 3.8764084890338797,
+      "y_j": 107
+     },
+     {
+      "P_j2": [
+       "43.31492061912",
+       "43.31492061915"
+      ],
+      "Pi": false,
+      "j": 6,
+      "kind": "PROVED-FINITE",
+      "own_term": 32.43658447265625,
+      "repetition_by_j": false,
+      "threshold": 8.20849757254204,
+      "y_j": 161
+     },
+     {
+      "P_j2": [
+       "24.36468149345",
+       "24.36468149348"
+      ],
+      "Pi": false,
+      "j": 7,
+      "kind": "PROVED-FINITE",
+      "own_term": 18.24557876586914,
+      "repetition_by_j": false,
+      "threshold": 4.385297960086338,
+      "y_j": 121
+     },
+     {
+      "P_j2": [
+       "13.77376820266",
+       "13.77376820269"
+      ],
+      "Pi": false,
+      "j": 8,
+      "kind": "PROVED-FINITE",
+      "own_term": 10.263138055801392,
+      "repetition_by_j": false,
+      "threshold": 2.3648041672996984,
+      "y_j": 91
+     },
+     {
+      "P_j2": [
+       "30.99350441033",
+       "30.99350441036"
+      ],
+      "Pi": false,
+      "j": 9,
+      "kind": "PROVED-FINITE",
+      "own_term": 23.09206062555313,
+      "repetition_by_j": false,
+      "threshold": 5.140842646108582,
+      "y_j": 137
+     },
+     {
+      "P_j2": [
+       "17.43494374576",
+       "17.43494374579"
+      ],
+      "Pi": false,
+      "j": 10,
+      "kind": "PROVED-FINITE",
+      "own_term": 12.989284101873636,
+      "repetition_by_j": false,
+      "threshold": 2.8000518029449952,
+      "y_j": 103
+     },
+     {
+      "P_j2": [
+       "39.23194022337",
+       "39.23194022340"
+      ],
+      "Pi": false,
+      "j": 11,
+      "kind": "PROVED-FINITE",
+      "own_term": 29.22588922921568,
+      "repetition_by_j": false,
+      "threshold": 6.1329079808200815,
+      "y_j": 155
+     },
+     {
+      "P_j2": [
+       "88.27189566646",
+       "88.27189566649"
+      ],
+      "Pi": false,
+      "j": 12,
+      "kind": "PROVED-FINITE",
+      "own_term": 65.75825076573528,
+      "repetition_by_j": false,
+      "threshold": 13.444522443321043,
+      "y_j": 233
+     },
+     {
+      "P_j2": [
+       "49.65294414813",
+       "49.65294414818"
+      ],
+      "Pi": false,
+      "j": 13,
+      "kind": "PROVED-FINITE",
+      "own_term": 36.9890160557261,
+      "repetition_by_j": false,
+      "threshold": 7.376305775674069,
+      "y_j": 175
+     },
+     {
+      "P_j2": [
+       111.72221622662903,
+       111.72221622662903
+      ],
+      "Pi": false,
+      "j": 14,
+      "kind": "NUMERICAL",
+      "own_term": 83.22528612538372,
+      "repetition_by_j": false,
+      "threshold": 16.23801952737328,
+      "y_j": 263
+     },
+     {
+      "P_j2": [
+       251.3750079963233,
+       251.3750079963233
+      ],
+      "Pi": false,
+      "j": 15,
+      "kind": "NUMERICAL",
+      "own_term": 187.25689378211337,
+      "repetition_by_j": false,
+      "threshold": 35.766052444877694,
+      "y_j": 395
+     }
+    ],
+    "sum_P_j2_lower_j_le_Jexact": "342.39861752195",
+    "t_used": 41,
+    "x": 27
+   },
+   {
+    "Omega_2": 2698.361291297363,
+    "Omega_2_den_bits": 149,
+    "Omega_2_exact": null,
+    "Pi_holds_at_j": [],
+    "rows": [
+     {
+      "P_j2": [
+       "0.59999999998",
+       "0.60000000002"
+      ],
+      "Pi": false,
+      "j": 1,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.5625,
+      "repetition_by_j": false,
+      "threshold": 0.2907853998644577,
+      "y_j": 73
+     },
+     {
+      "P_j2": [
+       "0.42197802196",
+       "0.42197802199"
+      ],
+      "Pi": false,
+      "j": 2,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.31640625,
+      "repetition_by_j": false,
+      "threshold": 0.11444895658154483,
+      "y_j": 55
+     },
+     {
+      "P_j2": [
+       "0.96521383524",
+       "0.96521383527"
+      ],
+      "Pi": false,
+      "j": 3,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.7119140625,
+      "repetition_by_j": false,
+      "threshold": 0.21983308783853941,
+      "y_j": 83
+     },
+     {
+      "P_j2": [
+       "2.18012551398",
+       "2.18012551401"
+      ],
+      "Pi": false,
+      "j": 4,
+      "kind": "PROVED-FINITE",
+      "own_term": 1.601806640625,
+      "repetition_by_j": false,
+      "threshold": 0.44570505141816813,
+      "y_j": 125
+     },
+     {
+      "P_j2": [
+       "0.40175086463",
+       "0.40175086466"
+      ],
+      "Pi": false,
+      "j": 5,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.22525405883789062,
+      "repetition_by_j": false,
+      "threshold": 0.057948440963010966,
+      "y_j": 47
+     },
+     {
+      "P_j2": [
+       "0.90668300229",
+       "0.90668300232"
+      ],
+      "Pi": false,
+      "j": 6,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.5068216323852539,
+      "repetition_by_j": false,
+      "threshold": 0.12368375996453658,
+      "y_j": 71
+     },
+     {
+      "P_j2": [
+       "2.04044797719",
+       "2.04044797722"
+      ],
+      "Pi": false,
+      "j": 7,
+      "kind": "PROVED-FINITE",
+      "own_term": 1.1403486728668213,
+      "repetition_by_j": false,
+      "threshold": 0.26569291980387433,
+      "y_j": 107
+     },
+     {
+      "P_j2": [
+       "4.59191670510",
+       "4.59191670513"
+      ],
+      "Pi": false,
+      "j": 8,
+      "kind": "PROVED-FINITE",
+      "own_term": 2.565784513950348,
+      "repetition_by_j": false,
+      "threshold": 0.5735195270558799,
+      "y_j": 161
+     },
+     {
+      "P_j2": [
+       "2.58296670843",
+       "2.58296670846"
+      ],
+      "Pi": false,
+      "j": 9,
+      "kind": "PROVED-FINITE",
+      "own_term": 1.4432537890970707,
+      "repetition_by_j": false,
+      "threshold": 0.3107048103208743,
+      "y_j": 121
+     },
+     {
+      "P_j2": [
+       "1.72606707434",
+       "1.72606707437"
+      ],
+      "Pi": false,
+      "j": 10,
+      "kind": "PROVED-FINITE",
+      "own_term": 0.8118302563671023,
+      "repetition_by_j": false,
+      "threshold": 0.16933957333251104,
+      "y_j": 91
+     },
+     {
+      "P_j2": [
+       "3.88691861891",
+       "3.88691861894"
+      ],
+      "Pi": false,
+      "j": 11,
+      "kind": "PROVED-FINITE",
+      "own_term": 1.82661807682598,
+      "repetition_by_j": false,
+      "threshold": 0.3712173330238614,
+      "y_j": 137
+     },
+     {
+      "P_j2": [
+       "2.18678913264",
+       "2.18678913268"
+      ],
+      "Pi": false,
+      "j": 12,
+      "kind": "PROVED-FINITE",
+      "own_term": 1.0274726682146138,
+      "repetition_by_j": false,
+      "threshold": 0.2035598150463422,
+      "y_j": 103
+     },
+     {
+      "P_j2": [
+       "4.92100197721",
+       "4.92100197726"
+      ],
+      "Pi": false,
+      "j": 13,
+      "kind": "PROVED-FINITE",
+      "own_term": 2.311813503482881,
+      "repetition_by_j": false,
+      "threshold": 0.4483428728428237,
+      "y_j": 155
+     },
+     {
+      "P_j2": [
+       11.07236621780171,
+       11.07236621780171
+      ],
+      "Pi": false,
+      "j": 14,
+      "kind": "NUMERICAL",
+      "own_term": 5.201580382836482,
+      "repetition_by_j": false,
+      "threshold": 0.9874553432940231,
+      "y_j": 233
+     },
+     {
+      "P_j2": [
+       6.22821040689319,
+       6.22821040689319
+      ],
+      "Pi": false,
+      "j": 15,
+      "kind": "NUMERICAL",
+      "own_term": 2.9258889653455213,
+      "repetition_by_j": false,
+      "threshold": 0.543922438185991,
+      "y_j": 175
+     }
+    ],
+    "sum_P_j2_lower_j_le_Jexact": "27.41185943208",
+    "t_used": 43,
+    "x": 97
+   },
+   {
+    "Omega_2": 13394.943988487987,
+    "Omega_2_den_bits": 225,
+    "Omega_2_exact": null,
+    "Pi_holds_at_j": [],
+    "rows": [
+     {
+      "P_j2": [
+       "2.39999999998",
+       "2.40000000002"
+      ],
+      "Pi": false,
+      "j": 1,
+      "kind": "PROVED-FINITE",
+      "own_term": 2.25,
+      "repetition_by_j": false,
+      "threshold": 1.1560728726371319,
+      "y_j": 1307
+     },
+     {
+      "P_j2": [
+       "5.40659340658",
+       "5.40659340661"
+      ],
+      "Pi": false,
+      "j": 2,
+      "kind": "PROVED-FINITE",
+      "own_term": 5.0625,
+      "repetition_by_j": false,
+      "threshold": 1.8044664198262916,
+      "y_j": 1961
+     },
+     {
+      "P_j2": [
+       "3.04149877063",
+       "3.04149877066"
+      ],
+      "Pi": false,
+      "j": 3,
+      "kind": "PROVED-FINITE",
+      "own_term": 2.84765625,
+      "repetition_by_j": false,
+      "threshold": 0.8563856459597398,
+      "y_j": 1471
+     },
+     {
+      "P_j2": [
+       "8.55425812641",
+       "8.55425812644"
+      ],
+      "Pi": false,
+      "j": 4,
+      "kind": "PROVED-FINITE",
+      "own_term": 6.4072265625,
+      "repetition_by_j": false,
+      "threshold": 1.7232145582927538,
+      "y_j": 2207
+     },
+     {
+      "P_j2": [
+       "19.24864159582",
+       "19.24864159585"
+      ],
+      "Pi": false,
+      "j": 5,
+      "kind": "PROVED-FINITE",
+      "own_term": 14.416259765625,
+      "repetition_by_j": false,
+      "threshold": 3.566740887909248,
+      "y_j": 3311
+     },
+     {
+      "P_j2": [
+       "43.30978251747",
+       "43.30978251750"
+      ],
+      "Pi": false,
+      "j": 6,
+      "kind": "PROVED-FINITE",
+      "own_term": 32.43658447265625,
+      "repetition_by_j": false,
+      "threshold": 7.507432918546636,
+      "y_j": 4967
+     },
+     {
+      "P_j2": [
+       "97.44707912834",
+       "97.44707912837"
+      ],
+      "Pi": false,
+      "j": 7,
+      "kind": "PROVED-FINITE",
+      "own_term": 72.98231506347656,
+      "repetition_by_j": false,
+      "threshold": 15.978967425638256,
+      "y_j": 7451
+     },
+     {
+      "P_j2": [
+       "219.25619936268",
+       "219.25619936271"
+      ],
+      "Pi": false,
+      "j": 8,
+      "kind": "PROVED-FINITE",
+      "own_term": 164.21020889282227,
+      "repetition_by_j": false,
+      "threshold": 34.28105015997742,
+      "y_j": 11177
+     },
+     {
+      "P_j2": [
+       "123.33162144933",
+       "123.33162144936"
+      ],
+      "Pi": false,
+      "j": 9,
+      "kind": "PROVED-FINITE",
+      "own_term": 92.36824250221252,
+      "repetition_by_j": false,
+      "threshold": 18.496234686049043,
+      "y_j": 8383
+     },
+     {
+      "P_j2": [
+       "277.85873184271",
+       "277.85873184274"
+      ],
+      "Pi": false,
+      "j": 10,
+      "kind": "PROVED-FINITE",
+      "own_term": 207.82854562997818,
+      "repetition_by_j": false,
+      "threshold": 40.10502787391404,
+      "y_j": 12575
+     },
+     {
+      "P_j2": [
+       "625.18218889804",
+       "625.18218889807"
+      ],
+      "Pi": false,
+      "j": 11,
+      "kind": "PROVED-FINITE",
+      "own_term": 467.6142276674509,
+      "repetition_by_j": false,
+      "threshold": 87.28021350638527,
+      "y_j": 18863
+     },
+     {
+      "P_j2": [
+       "1406.65995330933",
+       "1406.65995330937"
+      ],
+      "Pi": false,
+      "j": 12,
+      "kind": "PROVED-FINITE",
+      "own_term": 1052.1320122517645,
+      "repetition_by_j": false,
+      "threshold": 190.52157069257626,
+      "y_j": 28295
+     },
+     {
+      "P_j2": [
+       "3164.98491636791",
+       "3164.98491636796"
+      ],
+      "Pi": false,
+      "j": 13,
+      "kind": "PROVED-FINITE",
+      "own_term": 2367.29702756647,
+      "repetition_by_j": false,
+      "threshold": 416.93291262402545,
+      "y_j": 42443
+     },
+     {
+      "P_j2": [
+       7121.216080158896,
+       7121.216080158896
+      ],
+      "Pi": false,
+      "j": 14,
+      "kind": "NUMERICAL",
+      "own_term": 5326.418312024558,
+      "repetition_by_j": false,
+      "threshold": 914.3537860154156,
+      "y_j": 63665
+     },
+     {
+      "P_j2": [
+       4005.684050199923,
+       4005.684050199923
+      ],
+      "Pi": false,
+      "j": 15,
+      "kind": "NUMERICAL",
+      "own_term": 2996.110300513814,
+      "repetition_by_j": false,
+      "threshold": 502.2229993473544,
+      "y_j": 47749
+     }
+    ],
+    "sum_P_j2_lower_j_le_Jexact": "5996.68146477544",
+    "t_used": 65,
+    "x": 871
+   }
+  ]
+ },
+ "C1": {
+  "AMAX": 30,
+  "NT": 64,
+  "RO20_trivial_bounds_3jAj": [
+   "0.04356365533",
+   "0.11111111113"
+  ],
+  "bins": 4096,
+  "limit_2_over_3pi2": [
+   "0.067547455760",
+   "0.067547455763"
+  ],
+  "rows": [
+   {
+    "E_pi_interval": [
+     "0.83953453003",
+     "1.02528565766"
+    ],
+    "E_pi_width": 0.18575112760017023,
+    "P_y_equiv_3_mod_4": 0.0,
+    "P_z_odd": 0.2,
+    "j": 1,
+    "mass_deficit": 8.673617379884035e-19,
+    "nested_in_trivial": true,
+    "three_j_A_j_interval": [
+     "0.05670842151",
+     "0.09802499442"
+    ]
+   },
+   {
+    "E_pi_interval": [
+     "0.76594313660",
+     "0.83975223365"
+    ],
+    "E_pi_width": 0.07380909702522004,
+    "P_y_equiv_3_mod_4": 0.19047619047619047,
+    "P_z_odd": 0.061538461538461535,
+    "j": 2,
+    "mass_deficit": 1.734723475976807e-18,
+    "nested_in_trivial": true,
+    "three_j_A_j_interval": [
+     "0.05173751012",
+     "0.06783089078"
+    ]
+   },
+   {
+    "E_pi_interval": [
+     "0.82950124887",
+     "0.87515740415"
+    ],
+    "E_pi_width": 0.045656155248320854,
+    "P_y_equiv_3_mod_4": 0.1696689915867998,
+    "P_z_odd": 0.28634915790879095,
+    "j": 3,
+    "mass_deficit": 2.6020852139652106e-18,
+    "nested_in_trivial": true,
+    "three_j_A_j_interval": [
+     "0.05603069890",
+     "0.06366103764"
+    ]
+   },
+   {
+    "E_pi_interval": [
+     "0.80927367949",
+     "0.83048837972"
+    ],
+    "E_pi_width": 0.0212147001978158,
+    "P_y_equiv_3_mod_4": 0.30982123216103613,
+    "P_z_odd": 0.18954538369690152,
+    "j": 4,
+    "mass_deficit": 3.469446951953614e-18,
+    "nested_in_trivial": true,
+    "three_j_A_j_interval": [
+     "0.05466437805",
+     "0.05800554996"
+    ]
+   },
+   {
+    "E_pi_interval": [
+     "0.88119471246",
+     "0.89384026635"
+    ],
+    "E_pi_width": 0.012645553855617709,
+    "P_y_equiv_3_mod_4": 0.3558154676286589,
+    "P_z_odd": 0.37971713667066664,
+    "j": 5,
+    "mass_deficit": 4.336808689942018e-18,
+    "nested_in_trivial": true,
+    "three_j_A_j_interval": [
+     "0.05952246084",
+     "0.06118659876"
+    ]
+   },
+   {
+    "E_pi_interval": [
+     "0.91912090569",
+     "0.92610977405"
+    ],
+    "E_pi_width": 0.006988868328733543,
+    "P_y_equiv_3_mod_4": 0.44539783139316497,
+    "P_z_odd": 0.397395709207292,
+    "j": 6,
+    "mass_deficit": 5.204170427930421e-18,
+    "nested_in_trivial": true,
+    "three_j_A_j_interval": [
+     "0.06208427870",
+     "0.06290194239"
+    ]
+   },
+   {
+    "E_pi_interval": [
+     "0.95691705452",
+     "0.96075625504"
+    ],
+    "E_pi_width": 0.003839200481100853,
+    "P_y_equiv_3_mod_4": 0.42123162050865876,
+    "P_z_odd": 0.48567844716070274,
+    "j": 7,
+    "mass_deficit": 6.071532165918825e-18,
+    "nested_in_trivial": true,
+    "three_j_A_j_interval": [
+     "0.06463731239",
+     "0.06504444115"
+    ]
+   },
+   {
+    "E_pi_interval": [
+     "0.95767529437",
+     "0.95971404248"
+    ],
+    "E_pi_width": 0.002038748079336748,
+    "P_y_equiv_3_mod_4": 0.4139842731941424,
+    "P_z_odd": 0.4275939376533075,
+    "j": 8,
+    "mass_deficit": 6.938893903907228e-18,
+    "nested_in_trivial": true,
+    "three_j_A_j_interval": [
+     "0.06468852957",
+     "0.06488952378"
+    ]
+   },
+   {
+    "E_pi_interval": [
+     "0.96450116545",
+     "0.96565050276"
+    ],
+    "E_pi_width": 0.001149337279861319,
+    "P_y_equiv_3_mod_4": 0.4305646381851479,
+    "P_z_odd": 0.4408270458785654,
+    "j": 9,
+    "mass_deficit": 7.806255641895632e-18,
+    "nested_in_trivial": true,
+    "three_j_A_j_interval": [
+     "0.06514959979",
+     "0.06525434325"
+    ]
+   },
+   {
+    "E_pi_interval": [
+     "0.96260044598",
+     "0.96328525492"
+    ],
+    "E_pi_width": 0.0006848089084007374,
+    "P_y_equiv_3_mod_4": 0.47742451355289267,
+    "P_z_odd": 0.44090018207997816,
+    "j": 10,
+    "mass_deficit": 8.673617379884035e-18,
+    "nested_in_trivial": true,
+    "three_j_A_j_interval": [
+     "0.06502121103",
+     "0.06507908370"
+    ]
+   },
+   {
+    "E_pi_interval": [
+     "0.97835612881",
+     "0.97882658301"
+    ],
+    "E_pi_width": 0.0004704541726796407,
+    "P_y_equiv_3_mod_4": 0.4459707535934078,
+    "P_z_odd": 0.4821487308744921,
+    "j": 11,
+    "mass_deficit": 9.540979117872439e-18,
+    "nested_in_trivial": true,
+    "three_j_A_j_interval": [
+     "0.06608546732",
+     "0.06612222293"
+    ]
+   },
+   {
+    "E_pi_interval": [
+     "0.97301718712",
+     "0.97338385408"
+    ],
+    "E_pi_width": 0.00036666692883637693,
+    "P_y_equiv_3_mod_4": 0.47820797481067184,
+    "P_z_odd": 0.45264634690885697,
+    "j": 12,
+    "mass_deficit": 1.0408340855860843e-17,
+    "nested_in_trivial": true,
+    "three_j_A_j_interval": [
+     "0.06572483539",
+     "0.06575173600"
+    ]
+   },
+   {
+    "E_pi_interval": [
+     "0.98352410979",
+     "0.98384332661"
+    ],
+    "E_pi_width": 0.0003192167915669576,
+    "P_y_equiv_3_mod_4": 0.47481145046724915,
+    "P_z_odd": 0.4849954258848463,
+    "j": 13,
+    "mass_deficit": 1.1275702593849246e-17,
+    "nested_in_trivial": true,
+    "three_j_A_j_interval": [
+     "0.06643455128",
+     "0.06645702779"
+    ]
+   }
+  ],
+  "status": "PROVED-FINITE (exact integer nu, interval g, monotone binning)"
+ },
+ "C2": {
+  "calibration_max_abs_diff_vs_exact": [
+   0.0,
+   0.0,
+   2.7755575615628914e-17,
+   5.551115123125783e-17,
+   5.551115123125783e-17,
+   2.7755575615628914e-17,
+   5.551115123125783e-17,
+   1.3877787807814457e-17,
+   1.3877787807814457e-17,
+   1.0408340855860843e-17,
+   8.673617379884035e-18,
+   8.673617379884035e-18,
+   8.673617379884035e-18
+  ],
+  "rows": [
+   {
+    "E_hi": 1.025238302027355,
+    "E_lo": 0.8396262280761523,
+    "P_y_equiv_3_mod_4": 0.0,
+    "abs_E_e_V": 0.721110255092798,
+    "abs_nuhat_1": 0.7211102550927979,
+    "abs_nuhat_inv2": 0.7211102550927979,
+    "collision": 0.6800000000000002,
+    "j": 1,
+    "max_abs_nuhat_units": 0.7211102550927979,
+    "max_atom": 0.8,
+    "three_j_A_j_approx": 0.05671461549721814,
+    "weyl_identity_err": 2.9893669801409083e-16
+   },
+   {
+    "E_hi": 0.8397041112032904,
+    "E_lo": 0.7660352851784817,
+    "P_y_equiv_3_mod_4": 0.19047619047619047,
+    "abs_E_e_V": 0.6215780558068315,
+    "abs_nuhat_1": 0.39780291269133844,
+    "abs_nuhat_inv2": 0.6215780558068313,
+    "collision": 0.4209523809523809,
+    "j": 2,
+    "max_abs_nuhat_units": 0.6215780558068312,
+    "max_atom": 0.6007326007326007,
+    "three_j_A_j_approx": 0.05174373453738636,
+    "weyl_identity_err": 3.510833468576701e-16
+   },
+   {
+    "E_hi": 0.8751071483680034,
+    "E_lo": 0.8296247288800123,
+    "P_y_equiv_3_mod_4": 0.16966899158679982,
+    "abs_E_e_V": 0.4872311511406262,
+    "abs_nuhat_1": 0.38602528680860837,
+    "abs_nuhat_inv2": 0.48723115114062643,
+    "collision": 0.259517134751348,
+    "j": 3,
+    "max_abs_nuhat_units": 0.5783295928903418,
+    "max_atom": 0.4505924104662058,
+    "three_j_A_j_approx": 0.05603903967271761,
+    "weyl_identity_err": 2.396682302503803e-16
+   },
+   {
+    "E_hi": 0.830402937932904,
+    "E_lo": 0.809352693448278,
+    "P_y_equiv_3_mod_4": 0.3098212321610362,
+    "abs_E_e_V": 0.310743876295099,
+    "abs_nuhat_1": 0.3391209127004952,
+    "abs_nuhat_inv2": 0.31074387629509875,
+    "collision": 0.1596079807604437,
+    "j": 4,
+    "max_abs_nuhat_units": 0.5480216962849515,
+    "max_atom": 0.3379527688837758,
+    "three_j_A_j_approx": 0.05466971525619579,
+    "weyl_identity_err": 2.7894008272968645e-16
+   },
+   {
+    "E_hi": 0.8937151388110055,
+    "E_lo": 0.8812661152733116,
+    "P_y_equiv_3_mod_4": 0.3558154676286589,
+    "abs_E_e_V": 0.3156325690010734,
+    "abs_nuhat_1": 0.22232271255298322,
+    "abs_nuhat_inv2": 0.3156325690010734,
+    "collision": 0.09795697117004327,
+    "j": 5,
+    "max_abs_nuhat_units": 0.5188358741654833,
+    "max_atom": 0.2534670380590304,
+    "three_j_A_j_approx": 0.05952728393558454,
+    "weyl_identity_err": 1.0007415106216802e-16
+   },
+   {
+    "E_hi": 0.9259972933294521,
+    "E_lo": 0.9192212023653892,
+    "P_y_equiv_3_mod_4": 0.44539783139316497,
+    "abs_E_e_V": 0.20717020677051604,
+    "abs_nuhat_1": 0.1901785957296415,
+    "abs_nuhat_inv2": 0.20717020677051617,
+    "collision": 0.06000643242177724,
+    "j": 6,
+    "max_abs_nuhat_units": 0.4890015264375094,
+    "max_atom": 0.1901006002886712,
+    "three_j_A_j_approx": 0.06209105350186275,
+    "weyl_identity_err": 1.4224732503009818e-16
+   },
+   {
+    "E_hi": 0.9606551714946694,
+    "E_lo": 0.9570425552472902,
+    "P_y_equiv_3_mod_4": 0.4212316205086588,
+    "abs_E_e_V": 0.08405483085594362,
+    "abs_nuhat_1": 0.14955695031032235,
+    "abs_nuhat_inv2": 0.0840548308559436,
+    "collision": 0.03669692592648509,
+    "j": 7,
+    "max_abs_nuhat_units": 0.45925704540500806,
+    "max_atom": 0.14257552174941612,
+    "three_j_A_j_approx": 0.06464578966249526,
+    "weyl_identity_err": 1.3092278833360675e-16
+   },
+   {
+    "E_hi": 0.9596087116346566,
+    "E_lo": 0.9577972863664803,
+    "P_y_equiv_3_mod_4": 0.4139842731941423,
+    "abs_E_e_V": 0.09487153141890887,
+    "abs_nuhat_1": 0.07103267342652556,
+    "abs_nuhat_inv2": 0.09487153141890885,
+    "collision": 0.022408088338839633,
+    "j": 8,
+    "max_abs_nuhat_units": 0.4305125498222759,
+    "max_atom": 0.106931678348835,
+    "three_j_A_j_approx": 0.06469676982938062,
+    "weyl_identity_err": 6.397344083151129e-17
+   },
+   {
+    "E_hi": 0.9655549575523596,
+    "E_lo": 0.9646361959775612,
+    "P_y_equiv_3_mod_4": 0.4305646381851479,
+    "abs_E_e_V": 0.11182289416302818,
+    "abs_nuhat_1": 0.047250554584366694,
+    "abs_nuhat_inv2": 0.11182289416302829,
+    "collision": 0.013664245295561376,
+    "j": 9,
+    "max_abs_nuhat_units": 0.40331933252196367,
+    "max_atom": 0.08019878451013172,
+    "three_j_A_j_approx": 0.06515872077379241,
+    "weyl_identity_err": 1.714131521035004e-16
+   },
+   {
+    "E_hi": 0.9632027014948142,
+    "E_lo": 0.9627467554811258,
+    "P_y_equiv_3_mod_4": 0.47742451355289267,
+    "abs_E_e_V": 0.052226140130499435,
+    "abs_nuhat_1": 0.07119952237465925,
+    "abs_nuhat_inv2": 0.05222614013049952,
+    "collision": 0.008321983975315184,
+    "j": 10,
+    "max_abs_nuhat_units": 0.37788837698719174,
+    "max_atom": 0.06014909103459565,
+    "three_j_A_j_approx": 0.06503109387544534,
+    "weyl_identity_err": 1.1631705747361534e-16
+   },
+   {
+    "E_hi": 0.9787426194110448,
+    "E_lo": 0.9785078441711705,
+    "P_y_equiv_3_mod_4": 0.44597075359340776,
+    "abs_E_e_V": 0.049632757567169145,
+    "abs_nuhat_1": 0.031320391178271074,
+    "abs_nuhat_inv2": 0.049632757567169214,
+    "collision": 0.005062640717823799,
+    "j": 11,
+    "max_abs_nuhat_units": 0.3542190735441098,
+    "max_atom": 0.04511182000310903,
+    "three_j_A_j_approx": 0.06609571531649014,
+    "weyl_identity_err": 8.833473575160799e-17
+   },
+   {
+    "E_hi": 0.9732749922409658,
+    "E_lo": 0.9731587876856599,
+    "P_y_equiv_3_mod_4": 0.4782079748106718,
+    "abs_E_e_V": 0.05742419412387267,
+    "abs_nuhat_1": 0.04036976027291955,
+    "abs_nuhat_inv2": 0.05742419412387268,
+    "collision": 0.0030766597657792493,
+    "j": 12,
+    "max_abs_nuhat_units": 0.3431407675911675,
+    "max_atom": 0.033833865812115865,
+    "three_j_A_j_approx": 0.06573440016016903,
+    "weyl_identity_err": 7.664258822861523e-17
+   },
+   {
+    "E_hi": 0.9837197442450171,
+    "E_lo": 0.9836605098322445,
+    "P_y_equiv_3_mod_4": 0.4748114504672491,
+    "abs_E_e_V": 0.032033561876600954,
+    "abs_nuhat_1": 0.04225934613020696,
+    "abs_nuhat_inv2": 0.03203356187660097,
+    "collision": 0.0018679810263924406,
+    "j": 13,
+    "max_atom": 0.025375399498558625,
+    "three_j_A_j_approx": 0.06644376477228563,
+    "weyl_identity_err": 5.645352321998501e-17
+   },
+   {
+    "E_hi": 0.9851539956307171,
+    "E_lo": 0.9851243069720957,
+    "P_y_equiv_3_mod_4": 0.4936441197445567,
+    "abs_E_e_V": 0.01746122302482752,
+    "abs_nuhat_1": 0.02254987553988362,
+    "abs_nuhat_inv2": 0.017461223024827607,
+    "collision": 0.001133158266062253,
+    "j": 14,
+    "max_atom": 0.01903154963453725,
+    "three_j_A_j_approx": 0.06654264054483362,
+    "weyl_identity_err": 9.91224090804547e-17
+   },
+   {
+    "E_hi": 0.9910145478581154,
+    "E_lo": 0.9909995469013392,
+    "P_y_equiv_3_mod_4": 0.5004836384010798,
+    "abs_E_e_V": 0.006963333843186153,
+    "abs_nuhat_1": 0.012322265970792117,
+    "abs_nuhat_inv2": 0.00696333384318624,
+    "collision": 0.0006868545669233036,
+    "j": 15,
+    "max_atom": 0.01427366222840679,
+    "three_j_A_j_approx": 0.06693949805404274,
+    "weyl_identity_err": 1.3784519476325992e-16
+   }
+  ],
+  "status": "NUMERICAL (float64; truncation a<=45 with periodic-class weights)"
+ },
+ "C3": {
+  "rows": [
+   {
+    "P_y_equiv_3_mod_4": 0.476175,
+    "abs_E_e_u": 0.05584805445144054,
+    "j": 10,
+    "mean_g": 0.9634524300294502,
+    "n": 40000,
+    "stderr": 0.0013627661843969771
+   },
+   {
+    "P_y_equiv_3_mod_4": 0.49765,
+    "abs_E_e_u": 0.01499402773402907,
+    "j": 14,
+    "mean_g": 0.985319719396591,
+    "n": 40000,
+    "stderr": 0.0013591416646765763
+   },
+   {
+    "P_y_equiv_3_mod_4": 0.497025,
+    "abs_E_e_u": 0.009664049415248892,
+    "j": 20,
+    "mean_g": 0.999065741499666,
+    "n": 40000,
+    "stderr": 0.001383049845080424
+   },
+   {
+    "P_y_equiv_3_mod_4": 0.49885,
+    "abs_E_e_u": 0.005629971916751795,
+    "j": 30,
+    "mean_g": 1.0012282854354437,
+    "n": 40000,
+    "stderr": 0.0013803957928754157
+   },
+   {
+    "P_y_equiv_3_mod_4": 0.50035,
+    "abs_E_e_u": 0.00027320345225816567,
+    "j": 50,
+    "mean_g": 0.9989091449074727,
+    "n": 40000,
+    "stderr": 0.0013706345336737121
+   },
+   {
+    "P_y_equiv_3_mod_4": 0.50265,
+    "abs_E_e_u": 0.003881091748186012,
+    "j": 80,
+    "mean_g": 1.0002103760119707,
+    "n": 40000,
+    "stderr": 0.001376445738540349
+   }
+  ],
+  "status": "NUMERICAL (Monte Carlo, seed 20261214, gap law P(a)=3*4^-a)"
+ },
+ "C5": {
+  "cases": 180,
+  "failures": 0,
+  "status": "PROVED-FINITE check of an exact lemma"
+ },
+ "D": {
+  "F_q": {
+   "3": {
+    "argmin": "1.438032659",
+    "dlogF_at_1": "-0.2876820725",
+    "min_value": "0.9465045768",
+    "roots": [
+     "1",
+     "2.0"
+    ]
+   },
+   "5": {
+    "argmin": "0.8126795909",
+    "dlogF_at_1": "0.2231435513",
+    "min_value": "0.977859559",
+    "roots": [
+     "0.650918639898",
+     "1"
+    ]
+   },
+   "7": {
+    "argmin": "0.6353316238",
+    "dlogF_at_1": "0.5596157879",
+    "min_value": "0.8889204884",
+    "roots": [
+     "0.373501034431",
+     "1"
+    ]
+   }
+  },
+  "all_odd_prefix_examples": [
+   {
+    "k": 5,
+    "shadow_gate_equality_x_plus_1_eq_2^k": true,
+    "tau": 4,
+    "winding_at_tau": "(3/2)^4",
+    "y_tau": "2*3^(k-1)-1"
+   },
+   {
+    "k": 10,
+    "shadow_gate_equality_x_plus_1_eq_2^k": true,
+    "tau": 9,
+    "winding_at_tau": "(3/2)^9",
+    "y_tau": "2*3^(k-1)-1"
+   },
+   {
+    "k": 20,
+    "shadow_gate_equality_x_plus_1_eq_2^k": true,
+    "tau": 19,
+    "winding_at_tau": "(3/2)^19",
+    "y_tau": "2*3^(k-1)-1"
+   },
+   {
+    "k": 40,
+    "shadow_gate_equality_x_plus_1_eq_2^k": true,
+    "tau": 39,
+    "winding_at_tau": "(3/2)^39",
+    "y_tau": "2*3^(k-1)-1"
+   },
+   {
+    "k": 64,
+    "shadow_gate_equality_x_plus_1_eq_2^k": true,
+    "tau": 63,
+    "winding_at_tau": "(3/2)^63",
+    "y_tau": "2*3^(k-1)-1"
+   }
+  ],
+  "all_odd_prefix_family_ok": true,
+  "aperture_vacuity": [
+   {
+    "F3_s": 0.9601773536339638,
+    "min_set_size_j20": 91889.11105872806,
+    "min_set_size_j60": 775875700434306.5,
+    "s": 1.2,
+    "single_cylinder_ratio": 0.5647247183519378
+   },
+   {
+    "F3_s": 0.9465045827353763,
+    "min_set_size_j20": 9995.178165624764,
+    "min_set_size_j60": 998554147077.9237,
+    "s": 1.4382,
+    "single_cylinder_ratio": 0.6309725601913531
+   },
+   {
+    "F3_s": 1.0,
+    "min_set_size_j20": 315.3368552012169,
+    "min_set_size_j60": 31356255.640743803,
+    "s": 2.0,
+    "single_cylinder_ratio": 0.75
+   },
+   {
+    "F3_s": 1.2857142857142858,
+    "min_set_size_j20": 14.449038210127263,
+    "min_set_size_j60": 3016.593692709878,
+    "s": 3.0,
+    "single_cylinder_ratio": 0.875
+   },
+   {
+    "F3_s": 3.857142857142857,
+    "min_set_size_j20": 1.3702142841026947,
+    "min_set_size_j60": 2.5725597582285333,
+    "s": 6.0,
+    "single_cylinder_ratio": 0.984375
+   }
+  ],
+  "census": {
+   "K_max_rule": "ceil(j log2 3)+6",
+   "j_max": 10,
+   "negative_anchors": 5958,
+   "negative_integral_values": [
+    -91,
+    -61,
+    -55,
+    -41,
+    -37,
+    -25,
+    -17,
+    -7,
+    -5,
+    -1
+   ],
+   "positive_anchors": 1052967,
+   "positive_integral_all_trivial": true,
+   "positive_integral_count": 10,
+   "positive_nonintegral_examples": [
+    {
+     "w": [
+      3,
+      1
+     ],
+     "x": "11/7"
+    },
+    {
+     "w": [
+      1,
+      1,
+      3
+     ],
+     "x": "19/5"
+    },
+    {
+     "w": [
+      1,
+      2,
+      2
+     ],
+     "x": "23/5"
+    },
+    {
+     "w": [
+      1,
+      3,
+      1
+     ],
+     "x": "31/5"
+    },
+    {
+     "w": [
+      2,
+      1,
+      2
+     ],
+     "x": "29/5"
+    },
+    {
+     "w": [
+      2,
+      2,
+      1
+     ],
+     "x": "37/5"
+    }
+   ],
+   "words": 1058925
+  },
+  "controls": [
+   {
+    "2^K-q^j": 1,
+    "C_w": 1,
+    "K": 2,
+    "anchor": "1",
+    "anchor_matches": true,
+    "control": "3x+1 trivial cycle {1}",
+    "drift_subcritical": true,
+    "integral": true,
+    "j": 1,
+    "kind": "positive integral cycle",
+    "q": 3,
+    "r_min_bits_last": 1,
+    "r_min_stabilises": true,
+    "sign_positive": true,
+    "sustained_pressure": false,
+    "theta_winding": 0.75,
+    "word": [
+     2
+    ]
+   },
+   {
+    "2^K-q^j": -1,
+    "C_w": 1,
+    "K": 1,
+    "anchor": "-1",
+    "anchor_matches": true,
+    "control": "3x+1 negative cycle {-1}",
+    "drift_subcritical": true,
+    "integral": true,
+    "j": 1,
+    "kind": "negative integral cycle",
+    "q": 3,
+    "r_min_bits_last": 7,
+    "r_min_stabilises": false,
+    "sign_positive": false,
+    "sustained_pressure": true,
+    "theta_winding": 1.5,
+    "word": [
+     1
+    ]
+   },
+   {
+    "2^K-q^j": -1,
+    "C_w": 5,
+    "K": 3,
+    "anchor": "-5",
+    "anchor_matches": true,
+    "control": "3x+1 negative cycle {-5,-7}",
+    "drift_subcritical": true,
+    "integral": true,
+    "j": 2,
+    "kind": "negative integral cycle",
+    "q": 3,
+    "r_min_bits_last": 19,
+    "r_min_stabilises": false,
+    "sign_positive": false,
+    "sustained_pressure": true,
+    "theta_winding": 1.0606601717798212,
+    "word": [
+     1,
+     2
+    ]
+   },
+   {
+    "2^K-q^j": -139,
+    "C_w": 2363,
+    "K": 11,
+    "anchor": "-17",
+    "anchor_matches": true,
+    "control": "3x+1 negative cycle {-17,...}",
+    "drift_subcritical": true,
+    "integral": true,
+    "j": 7,
+    "kind": "negative integral cycle",
+    "q": 3,
+    "r_min_bits_last": 67,
+    "r_min_stabilises": false,
+    "sign_positive": false,
+    "sustained_pressure": true,
+    "theta_winding": 1.009425144474267,
+    "word": [
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     4
+    ]
+   },
+   {
+    "2^K-q^j": 7,
+    "C_w": 7,
+    "K": 5,
+    "anchor": "1",
+    "anchor_matches": true,
+    "control": "5x+1 cycle {1,3}",
+    "drift_subcritical": false,
+    "integral": true,
+    "j": 2,
+    "kind": "positive integral cycle (other multiplier)",
+    "q": 5,
+    "r_min_bits_last": 1,
+    "r_min_stabilises": true,
+    "sign_positive": true,
+    "sustained_pressure": false,
+    "theta_winding": 0.8838834764831844,
+    "word": [
+     1,
+     4
+    ]
+   },
+   {
+    "2^K-q^j": 3,
+    "C_w": 39,
+    "K": 7,
+    "anchor": "13",
+    "anchor_matches": true,
+    "control": "5x+1 cycle {13,33,83}",
+    "drift_subcritical": false,
+    "integral": true,
+    "j": 3,
+    "kind": "positive integral cycle (other multiplier)",
+    "q": 5,
+    "r_min_bits_last": 4,
+    "r_min_stabilises": true,
+    "sign_positive": true,
+    "sustained_pressure": false,
+    "theta_winding": 0.9921256574801247,
+    "word": [
+     1,
+     1,
+     5
+    ]
+   },
+   {
+    "2^K-q^j": 3,
+    "C_w": 51,
+    "K": 7,
+    "anchor": "17",
+    "anchor_matches": true,
+    "control": "5x+1 cycle {17,43,27}",
+    "drift_subcritical": false,
+    "integral": true,
+    "j": 3,
+    "kind": "positive integral cycle (other multiplier)",
+    "q": 5,
+    "r_min_bits_last": 5,
+    "r_min_stabilises": true,
+    "sign_positive": true,
+    "sustained_pressure": false,
+    "theta_winding": 0.9921256574801247,
+    "word": [
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "2^K-q^j": 5,
+    "C_w": 19,
+    "K": 5,
+    "anchor": "19/5",
+    "anchor_matches": true,
+    "control": "fractional anchor 19/5 (word 113)",
+    "drift_subcritical": true,
+    "integral": false,
+    "j": 3,
+    "kind": "positive non-integral cycle",
+    "q": 3,
+    "r_min_stabilises": false,
+    "sign_positive": true,
+    "states": [
+     "19/5",
+     "31/5",
+     "49/5",
+     "19/5"
+    ],
+    "sustained_pressure": false,
+    "theta_winding": 0.9449407874211548,
+    "word": [
+     1,
+     1,
+     3
+    ]
+   }
+  ],
+  "fivex_orbit_7": {
+   "log2_5": 2.321928094887362,
+   "log2_final": 6186,
+   "log2_max": 6189,
+   "mean_gap": 2.0128,
+   "odd_steps": 20000,
+   "repetition_found": false,
+   "status": "finite evidence only; divergence NOT proved"
+  },
+  "lamp_transients": [
+   {
+    "first_gate_failure_i": 58,
+    "odd_step_reaching_1": 41,
+    "x": 27
+   },
+   {
+    "first_gate_failure_i": 55,
+    "odd_step_reaching_1": 39,
+    "x": 31
+   },
+   {
+    "first_gate_failure_i": 57,
+    "odd_step_reaching_1": 40,
+    "x": 41
+   },
+   {
+    "first_gate_failure_i": 54,
+    "odd_step_reaching_1": 38,
+    "x": 47
+   },
+   {
+    "first_gate_failure_i": 91,
+    "odd_step_reaching_1": 62,
+    "x": 703
+   }
+  ],
+  "quadratic_ledger": [
+   {
+    "D_m_positive": true,
+    "first_m_with_D_m_lt_2x2_over_9": 5,
+    "source": "-1",
+    "work_identity_exact": true
+   },
+   {
+    "D_m_positive": true,
+    "first_m_with_D_m_lt_2x2_over_9": 23,
+    "source": "-5",
+    "work_identity_exact": true
+   },
+   {
+    "D_m_positive": true,
+    "first_m_with_D_m_lt_2x2_over_9": 125,
+    "source": "-17",
+    "work_identity_exact": true
+   },
+   {
+    "D_m_positive": true,
+    "first_m_with_D_m_lt_2x2_over_9": null,
+    "source": "19/5",
+    "work_identity_exact": true
+   },
+   {
+    "D_m_positive": true,
+    "first_m_with_D_m_lt_2x2_over_9": null,
+    "source": "27",
+    "work_identity_exact": true
+   },
+   {
+    "D_m_positive": true,
+    "first_m_with_D_m_lt_2x2_over_9": null,
+    "source": "2^10-1",
+    "work_identity_exact": true
+   }
+  ]
+ },
+ "E": {
+  "anchor_sweep": {
+   "K_max_rule": "ceil(j log2 3)+6",
+   "counts": {
+    "all_odd_states_ge_3_nonintegral": 125,
+    "defect_gap_fails_within_period": 10609,
+    "defect_gap_holds_and_all_T_states_ge_3_nonintegral": 125,
+    "integral": 6,
+    "positive_anchors": 10815,
+    "some_T_state_lt_3": 10690,
+    "some_odd_state_lt_3": 10690
+   },
+   "examples": {
+    "both_hold": [
+     {
+      "w": [
+       1,
+       1,
+       3
+      ],
+      "x": "19/5"
+     },
+     {
+      "w": [
+       1,
+       2,
+       2
+      ],
+      "x": "23/5"
+     },
+     {
+      "w": [
+       1,
+       3,
+       1
+      ],
+      "x": "31/5"
+     },
+     {
+      "w": [
+       2,
+       1,
+       2
+      ],
+      "x": "29/5"
+     }
+    ],
+    "defect_gap_failures": [
+     {
+      "first_m": 1,
+      "w": [
+       1,
+       3
+      ],
+      "x": "5/7"
+     },
+     {
+      "first_m": 0,
+      "w": [
+       3,
+       1
+      ],
+      "x": "11/7"
+     },
+     {
+      "first_m": 2,
+      "w": [
+       1,
+       4
+      ],
+      "x": "5/23"
+     },
+     {
+      "first_m": 1,
+      "w": [
+       2,
+       3
+      ],
+      "x": "7/23"
+     }
+    ],
+    "odd_state_lt_3": [
+     {
+      "min_odd_state": "1/5",
+      "w": [
+       3
+      ],
+      "x": "1/5"
+     },
+     {
+      "min_odd_state": "1/13",
+      "w": [
+       4
+      ],
+      "x": "1/13"
+     },
+     {
+      "min_odd_state": "1/29",
+      "w": [
+       5
+      ],
+      "x": "1/29"
+     },
+     {
+      "min_odd_state": "1/61",
+      "w": [
+       6
+      ],
+      "x": "1/61"
+     }
+    ]
+   },
+   "j_max": 6,
+   "status": "PROVED-FINITE (exact rationals)",
+   "witnesses": {
+    "113": {
+     "D_at_failure": null,
+     "defect_gap_first_failure_m": null,
+     "two_ninths_x2": 3.2088888888888887,
+     "x": "19/5"
+    },
+    "13": {
+     "D_at_failure": -0.10884353741496598,
+     "defect_gap_first_failure_m": 1,
+     "two_ninths_x2": 0.11337868480725624,
+     "x": "5/7"
+    },
+    "3": {
+     "D_at_failure": null,
+     "defect_gap_first_failure_m": null,
+     "two_ninths_x2": 0.008888888888888889,
+     "x": "1/5"
+    },
+    "31": {
+     "D_at_failure": -0.24489795918367346,
+     "defect_gap_first_failure_m": 0,
+     "two_ninths_x2": 0.5487528344671202,
+     "x": "11/7"
+    }
+   }
+  },
+  "entropy": {
+   "geom2_nats": "1.38629436111989",
+   "log2_3": "1.58496250072116",
+   "log3": "1.09861228866811",
+   "mean_gap_radix_four": "4/3",
+   "radix_four_nats": "0.749780192825078",
+   "theta_star_1_minus_H_over_log3": "0.31752065714278"
+  },
+  "entropy_ratio_radix_four": [
+   {
+    "H_nu_over_n_log3": 0.5738025510610324,
+    "n": 6
+   },
+   {
+    "H_nu_over_n_log3": 0.5975518837982667,
+    "n": 9
+   },
+   {
+    "H_nu_over_n_log3": 0.6134500567533782,
+    "n": 12
+   },
+   {
+    "H_nu_over_n_log3": 0.6247351790437444,
+    "n": 15
+   }
+  ],
+  "mc_power_of_two_family": {
+   "rows": [
+    {
+     "argmax_k": 22,
+     "k_over_n": 1.1,
+     "max_k_abs_nuhat_2k": 0.2573742706857662,
+     "n": 20,
+     "noise_scale": 0.005,
+     "samples": 40000,
+     "sqrt_n_times_max": 1.1510127298256092
+    },
+    {
+     "argmax_k": 35,
+     "k_over_n": 1.1666666666666667,
+     "max_k_abs_nuhat_2k": 0.2109871169025418,
+     "n": 30,
+     "noise_scale": 0.005,
+     "samples": 40000,
+     "sqrt_n_times_max": 1.1556240327050165
+    },
+    {
+     "argmax_k": 60,
+     "k_over_n": 1.2,
+     "max_k_abs_nuhat_2k": 0.15341526937243088,
+     "n": 50,
+     "noise_scale": 0.005,
+     "samples": 40000,
+     "sqrt_n_times_max": 1.0848097731080673
+    },
+    {
+     "argmax_k": 126,
+     "k_over_n": 1.26,
+     "max_k_abs_nuhat_2k": 0.11120535951565999,
+     "n": 100,
+     "noise_scale": 0.005,
+     "samples": 40000,
+     "sqrt_n_times_max": 1.1120535951566
+    }
+   ],
+   "status": "NUMERICAL (Monte Carlo, numpy seed 20261214)"
+  },
+  "osc_exact_radix_four": {
+   "rows": [
+    {
+     "Osc_interval": [
+      "1.501952166",
+      "1.501952169"
+     ],
+     "m": 1,
+     "n": 6
+    },
+    {
+     "Osc_interval": [
+      "1.418199840",
+      "1.418199843"
+     ],
+     "m": 2,
+     "n": 6
+    },
+    {
+     "Osc_interval": [
+      "1.267122346",
+      "1.267122349"
+     ],
+     "m": 3,
+     "n": 6
+    },
+    {
+     "Osc_interval": [
+      "1.070334137",
+      "1.070334140"
+     ],
+     "m": 4,
+     "n": 6
+    },
+    {
+     "Osc_interval": [
+      "1.653534348",
+      "1.653534351"
+     ],
+     "m": 1,
+     "n": 9
+    },
+    {
+     "Osc_interval": [
+      "1.596073533",
+      "1.596073536"
+     ],
+     "m": 2,
+     "n": 9
+    },
+    {
+     "Osc_interval": [
+      "1.523545961",
+      "1.523545964"
+     ],
+     "m": 3,
+     "n": 9
+    },
+    {
+     "Osc_interval": [
+      "1.414809010",
+      "1.414809013"
+     ],
+     "m": 4,
+     "n": 9
+    },
+    {
+     "Osc_interval": [
+      "1.754613047",
+      "1.754613050"
+     ],
+     "m": 1,
+     "n": 12
+    },
+    {
+     "Osc_interval": [
+      "1.701080311",
+      "1.701080314"
+     ],
+     "m": 2,
+     "n": 12
+    },
+    {
+     "Osc_interval": [
+      "1.662471504",
+      "1.662471507"
+     ],
+     "m": 3,
+     "n": 12
+    },
+    {
+     "Osc_interval": [
+      "1.599416419",
+      "1.599416422"
+     ],
+     "m": 4,
+     "n": 12
+    },
+    {
+     "Osc_interval": [
+      "1.777054050",
+      "1.777054053"
+     ],
+     "m": 1,
+     "n": 13
+    },
+    {
+     "Osc_interval": [
+      "1.738175019",
+      "1.738175022"
+     ],
+     "m": 2,
+     "n": 13
+    },
+    {
+     "Osc_interval": [
+      "1.685159860",
+      "1.685159863"
+     ],
+     "m": 3,
+     "n": 13
+    },
+    {
+     "Osc_interval": [
+      "1.647581636",
+      "1.647581639"
+     ],
+     "m": 4,
+     "n": 13
+    }
+   ],
+   "status": "PROVED-FINITE (exact integer nu, deficit charged as 2*delta)"
+  },
+  "osc_float": {
+   "geom2_tao_law_control": [
+    {
+     "H_nu_over_n_log3": 0.8581466536384146,
+     "Osc_m1_to_4": [
+      0.7536470365987945,
+      0.6106275657537275,
+      0.48854351856032263,
+      0.379722665571417
+     ],
+     "mass": 0.9999999999999998,
+     "n": 6
+    },
+    {
+     "H_nu_over_n_log3": 0.8951102634028009,
+     "Osc_m1_to_4": [
+      0.8026856493304203,
+      0.6738734552501193,
+      0.570679988665722,
+      0.48607907258908994
+     ],
+     "mass": 0.9999999999999997,
+     "n": 9
+    },
+    {
+     "H_nu_over_n_log3": 0.9164991694630087,
+     "Osc_m1_to_4": [
+      0.8288992454229664,
+      0.7071607938011815,
+      0.612198213188851,
+      0.5359597582703456
+     ],
+     "mass": 0.9999999999999997,
+     "n": 12
+    }
+   ],
+   "radix_four": [
+    {
+     "Osc_m1_to_4": [
+      1.50195216761088,
+      1.4181998412225345,
+      1.2671223476264304,
+      1.0703341384857659
+     ],
+     "n": 6
+    },
+    {
+     "Osc_m1_to_4": [
+      1.6535343492316814,
+      1.5960735346841552,
+      1.5235459620957705,
+      1.4148090115089147
+     ],
+     "n": 9
+    },
+    {
+     "Osc_m1_to_4": [
+      1.7546130488735854,
+      1.701080312705158,
+      1.6624715059532629,
+      1.5994164203696932
+     ],
+     "n": 12
+    },
+    {
+     "Osc_m1_to_4": [
+      1.8170103802898132,
+      1.7807480774867164,
+      1.7455018732426044,
+      1.712616963329236
+     ],
+     "n": 15
+    }
+   ],
+   "status": "NUMERICAL (float64)"
+  },
+  "unit_fourier_max": {
+   "rows": [
+    {
+     "argmax_is_pm_power_of_2_exponent": 4,
+     "argmax_xi": 16,
+     "max_unit_abs_nuhat": 0.5480216962849515,
+     "n": 4
+    },
+    {
+     "argmax_is_pm_power_of_2_exponent": 5,
+     "argmax_xi": 32,
+     "max_unit_abs_nuhat": 0.5188358741654833,
+     "n": 5
+    },
+    {
+     "argmax_is_pm_power_of_2_exponent": 6,
+     "argmax_xi": 665,
+     "max_unit_abs_nuhat": 0.4890015264375094,
+     "n": 6
+    },
+    {
+     "argmax_is_pm_power_of_2_exponent": 7,
+     "argmax_xi": 2059,
+     "max_unit_abs_nuhat": 0.45925704540500806,
+     "n": 7
+    },
+    {
+     "argmax_is_pm_power_of_2_exponent": 8,
+     "argmax_xi": 6305,
+     "max_unit_abs_nuhat": 0.4305125498222759,
+     "n": 8
+    },
+    {
+     "argmax_is_pm_power_of_2_exponent": 9,
+     "argmax_xi": 512,
+     "max_unit_abs_nuhat": 0.40331933252196367,
+     "n": 9
+    },
+    {
+     "argmax_is_pm_power_of_2_exponent": 10,
+     "argmax_xi": 1024,
+     "max_unit_abs_nuhat": 0.37788837698719174,
+     "n": 10
+    },
+    {
+     "argmax_is_pm_power_of_2_exponent": 11,
+     "argmax_xi": 2048,
+     "max_unit_abs_nuhat": 0.3542190735441098,
+     "n": 11
+    },
+    {
+     "argmax_is_pm_power_of_2_exponent": 13,
+     "argmax_xi": 523249,
+     "max_unit_abs_nuhat": 0.3431407675911675,
+     "n": 12
+    },
+    {
+     "argmax_is_pm_power_of_2_exponent": 14,
+     "argmax_xi": 16384,
+     "max_unit_abs_nuhat": 0.3315264964006283,
+     "n": 13
+    },
+    {
+     "argmax_is_pm_power_of_2_exponent": 15,
+     "argmax_xi": 32768,
+     "max_unit_abs_nuhat": 0.31874629127516346,
+     "n": 14
+    },
+    {
+     "argmax_is_pm_power_of_2_exponent": 16,
+     "argmax_xi": 65536,
+     "max_unit_abs_nuhat": 0.3053126434116815,
+     "n": 15
+    }
+   ],
+   "status": "NUMERICAL (float64 FFT)"
+  }
+ },
+ "_meta": {
+  "fast": false,
+  "mpmath": "1.4.1",
+  "numpy": "2.5.0",
+  "python": "3.12.3",
+  "scipy": "1.18.0",
+  "script": "xc_probe.py",
+  "seconds": 109.1
+ },
+ "verdicts": {
+  "C1_intervals_nested_in_trivial": true,
+  "XC01_finite": true,
+  "XC02_M3_M5_no_failures": true,
+  "XC02_M7_no_failures": true,
+  "XC02_M9_has_failures": true,
+  "XC04_Pi_implies_repetition": true,
+  "XC09_lemma": true,
+  "XC13_witness_19_5_holds_defect_gap_one_period": true,
+  "XC13_witness_5_7_fails_defect_gap": true,
+  "XC14_osc_increasing_in_n_m1": true,
+  "all_odd_prefix_family": true,
+  "census_positive_integral_trivial_only": true
+ }
+}

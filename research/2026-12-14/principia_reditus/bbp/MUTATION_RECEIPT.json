@@ -1,0 +1,81 @@
+{
+ "schema": "XB-mutation-v1",
+ "generated_by": "xb_mutation.py",
+ "script_sha256": "e5c208fc9c47b64084ac96353a0e6026e03524249fbb9de791a624ff0b7400fa",
+ "probe_sha256": "c44811e2a41d52b5fc0a158266017935b597e45143145af0cd58bec97a2c4324",
+ "M1_lock_bound_n_lt_2^16": {
+  "1": {
+   "true_bound_violations": 0,
+   "bound_minus_1_violations": 4141,
+   "violations_below_n0": 1
+  },
+  "2": {
+   "true_bound_violations": 0,
+   "bound_minus_1_violations": 4141,
+   "violations_below_n0": 0
+  },
+  "3": {
+   "true_bound_violations": 0,
+   "bound_minus_1_violations": 4143,
+   "violations_below_n0": 3
+  },
+  "4": {
+   "true_bound_violations": 0,
+   "bound_minus_1_violations": 4147,
+   "violations_below_n0": 3
+  },
+  "5": {
+   "true_bound_violations": 0,
+   "bound_minus_1_violations": 4163,
+   "violations_below_n0": 9
+  },
+  "6": {
+   "true_bound_violations": 0,
+   "bound_minus_1_violations": 4219,
+   "violations_below_n0": 11
+  },
+  "7": {
+   "true_bound_violations": 0,
+   "bound_minus_1_violations": 4422,
+   "violations_below_n0": 34
+  },
+  "8": {
+   "true_bound_violations": 0,
+   "bound_minus_1_violations": 5146,
+   "violations_below_n0": 63
+  }
+ },
+ "M2_false_lemma_strengthening": {
+  "literal_1024": {
+   "t16_0_lo": "7.6723423610e-02",
+   "false_bound": "1.1901855469e-02",
+   "falsified": true
+  },
+  "literal_4096": {
+   "t16_0_lo": "6.4802224735e-02",
+   "false_bound": "6.6804885864e-03",
+   "falsified": true
+  },
+  "shallit_y_1024": {
+   "t16_0_lo": "9.9895833333e-01",
+   "false_bound": "9.9798177083e-01",
+   "falsified": true
+  },
+  "shallit_y_4096": {
+   "t16_0_lo": "9.9973958333e-01",
+   "false_bound": "9.9949544271e-01",
+   "falsified": true
+  },
+  "W1_zsc05_1024": {
+   "t16_0_lo": "9.7291666667e-01",
+   "false_bound": "9.4752604167e-01",
+   "falsified": true
+  },
+  "W1_zsc05_4096": {
+   "t16_0_lo": "9.8645833333e-01",
+   "false_bound": "9.7376302083e-01",
+   "falsified": true
+  }
+ },
+ "all_mutants_killed": true
+}

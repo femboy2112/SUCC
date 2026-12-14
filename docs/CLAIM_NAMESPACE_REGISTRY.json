@@ -72,8 +72,34 @@
         "origin": "905",
         "path": "research/2026-12-12/principia_completionis/README.md",
         "label": "CP-03"
+      },
+      {
+        "origin": "693",
+        "path": "research/2026-11-26/grokking_abiogenesis/RESEARCH_NOTE.md",
+        "label": "GA-01"
+      },
+      {
+        "origin": "921",
+        "path": "research/2026-12-13/principia_gandalf/README.md",
+        "label": "GA-01"
+      },
+      {
+        "origin": "872",
+        "path": "research/2026-12-11/principia_curvaturae/README.md",
+        "label": "CV-01"
+      },
+      {
+        "origin": "914",
+        "path": "research/2026-12-12/principia_curvaturae/README.md",
+        "label": "CV-01"
+      },
+      {
+        "origin": "REDITUS",
+        "path": "research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md",
+        "label": "XC-01"
       }
-    ]
+    ],
+    "main_xxx_collisions": "Main XXX found reused bare prefixes with different meanings: GA (GANDALF #921 GA-01..61; grokking abiogenesis #693 GA-01..08; research/2026-11-07/golden_aperture_fejer GA-01..03, whose GA-03 is a pi-normality equivalence), AC (ACTIONIS #912; research/2026-12-06/interferentia_actio; research/2026-11-05/selected_orbit_final_pin) and CV (CURVATURAE #914 in research/2026-12-12/principia_curvaturae; the earlier CURVATURAE #872 in research/2026-12-11/principia_curvaturae; #768 virtualis_causal_solenoid, whose headings read '1. Source and exact binary completion (CV-01)' and so carry no leading-label locator). UNITATIS #926 reuses NS (also #657 causal_clock_scrambling), FW (also #740 interferentia_firewall), RE (also #801 principia_reverberationis and #873 principia_reconstructionis) and UZ (also #417 universal_nz_carrier); its UC, UA, UR, UL, UT, QI and UK prefixes are new. None is renumbered. Cite with path, e.g. 'principia_gandalf GA-19'. New Main XXX research uses the previously unused prefixes XC, XP and XB in research/2026-12-14/principia_reditus. See docs/integration/main_xxx/CLAIM_AUDIT.md."
   },
   "namespaces": [
     {

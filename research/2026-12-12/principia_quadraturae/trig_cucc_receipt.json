@@ -1,0 +1,79 @@
+{
+  "cyclicCases": 60,
+  "layerCases": 160,
+  "sourceReductions": 24060,
+  "energyCases": 60,
+  "generalLayerCases": 76,
+  "triadCases": 84,
+  "filterCases": 7,
+  "tapeTerms": 37092,
+  "ladderChecks": 12,
+  "centerChecks": 3156,
+  "mutationChecks": 7,
+  "gammaChecks": 156,
+  "weightChecks": 12,
+  "spectralChecks": 2032,
+  "receipt": [
+    {
+      "Q": [
+        2
+      ],
+      "tapeTerms": 1780,
+      "safeCenter": 2048,
+      "centralMultiplier": "3"
+    },
+    {
+      "Q": [
+        3
+      ],
+      "tapeTerms": 1795,
+      "safeCenter": 1365,
+      "centralMultiplier": "4"
+    },
+    {
+      "Q": [
+        5
+      ],
+      "tapeTerms": 1801,
+      "safeCenter": 819,
+      "centralMultiplier": "6"
+    },
+    {
+      "Q": [
+        2,
+        3
+      ],
+      "tapeTerms": 5289,
+      "safeCenter": 682,
+      "centralMultiplier": "12"
+    },
+    {
+      "Q": [
+        2,
+        5
+      ],
+      "tapeTerms": 5307,
+      "safeCenter": 409,
+      "centralMultiplier": "18"
+    },
+    {
+      "Q": [
+        3,
+        5
+      ],
+      "tapeTerms": 5352,
+      "safeCenter": 273,
+      "centralMultiplier": "24"
+    },
+    {
+      "Q": [
+        2,
+        3,
+        5
+      ],
+      "tapeTerms": 15768,
+      "safeCenter": 136,
+      "centralMultiplier": "72"
+    }
+  ]
+}

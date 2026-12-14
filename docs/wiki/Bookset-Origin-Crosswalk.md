@@ -2,9 +2,57 @@
 
 *Part 10 of 10 · ← [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md) · [Contents](The-Complete-PRINCIPIA-Bookset.md) · [Home](Home.md)*
 
-Find a PR number or title with your browser's search. Each numbered row opens its source at the recorded commit. DIS, ML and FQR are recovered or research references without a numbered PR. The [registry](../../docs/principia/SOURCES.tsv) records the comparison base. The [packet register](../../docs/principia/PACKETS.md) points to receipts. A chapter can discuss more than one origin and a single origin can contain several manuscripts.
+Find a PR number or title with your browser's search. Each numbered row opens its source at the recorded commit. DIS, ML and FQR are recovered or research references without a numbered PR. REDITUS is the Main XXX research packet, also without a numbered PR. The [registry](../../docs/principia/SOURCES.tsv) records the comparison base. The [packet register](../../docs/principia/PACKETS.md) points to receipts. A chapter can discuss more than one origin and a single origin can contain several manuscripts.
 
-**Coverage** · 262 numbered origins plus three references give 265 origins. Nine manuscripts share #888. This yields 273 manuscript entries. Questions are reading prompts. “Per claim” means that the source supplies the scope for each result separately. Status labels apply to the indicated result or model. For conditions and corrections see [Theorem status](Theorem-Status-and-Open-Problems.md).
+**Coverage** · 276 numbered origins plus four references (DIS, ML, FQR and REDITUS) give 280 origins. Nine manuscripts share #888. This yields 288 manuscript entries. Main XXX added fourteen numbered origins (#912 and #914–#926) and REDITUS. Before Main XXX the counts were 265 origins and 273 manuscript entries. Questions are reading prompts. “Per claim” means that the source supplies the scope for each result separately. Status labels apply to the indicated result or model. For conditions and corrections see [Theorem status](Theorem-Status-and-Open-Problems.md).
+
+## Main XXX · The returning carrier
+
+Main XXX integrated fourteen draft PRs and added one research packet. Every donor file is preserved byte for byte. Where a donor heading or label overstates its content, the operative reading is the one in the [Main XXX claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md). Read each donor *with* that correction. The [dossier](../../docs/integration/main_xxx) gives the merge order. Several bare prefixes are reused by other families: GA, AC, CV, NS, FW, RE and UZ. Cite these with their path, for example `principia_gandalf GA-19` or `principia_unitatis_cucc NS-03`. CURVATURAE #914 and #872 share the directory name, so cite #914 by its dated path `2026-12-12/principia_curvaturae`.
+
+### [CUCC and the fellowship](Bookset-Vol-IV-CUCC-and-the-Fellowship.md)
+
+| Origin | Pinned source | Status guide |
+|---|---|---|
+| 915 | [QUADRATURAE — arithmetic squares, Oily completion and anchored CUCC](https://github.com/femboy2112/SUCC/blob/903a9425eebd82c6adbd8cab4df8c757f9949598/research/2026-12-12/principia_quadraturae/README.md) | Per claim. Squares and CUCC sound as audited. The ND and ZR rails include RH-equivalent criteria and finite certificates. EHHS/PONTIS conclusions are conditional on $`W_E f(c)>0`$. |
+| 921 | [GANDALF — circle–line aperture, Green operator and arithmetic places](https://github.com/femboy2112/SUCC/blob/4045a42531935e2a241469dacc722cfac2da7f68/research/2026-12-13/principia_gandalf/README.md) | GA-01–61 per claim. GA-19–22 conditional on Bourgain–Chang. The Hurwitz detector is an exact relabeling. Collatz criteria open. |
+| 926 | [UNITATIS CUCC · native delayed return, constrained EHHS and joint observation](https://github.com/femboy2112/SUCC/blob/3ee66a92004376afe1f8f34f164a6632ba316140/research/2026-12-14/principia_unitatis_cucc/README.md) | DISCLOSED, one same-model audit per family. UL-05 has a gap. RE is matter-mode tomography, not ER=EPR. UC-J4 is PROVED-FINITE only. |
+
+### [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md)
+
+| Origin | Pinned source | Status guide |
+|---|---|---|
+| 912 | [ACTIONIS — cross-radix information bridges and least-action calculus](https://github.com/femboy2112/SUCC/blob/2b4c3c8f533449f3816327ef8654efa971f0da4f/research/2026-12-12/principia_actionis/README.md) | AC-01–05 PROVED LOCAL in finite or formal models. AC-04 decides only within the formal register model. No physical ER=EPR. |
+| 914 | [CURVATURAE — affine curvature, quantized action and retrieval frontier](https://github.com/femboy2112/SUCC/blob/bef045fda892a0ee01c443cf7ab093942cd71867/research/2026-12-12/principia_curvaturae/README.md) | CV-01–05 PROVED LOCAL, exact finite variational models. No physical Einstein equation. |
+| 925 | [PONTIS DYNAMICA — nonlinear Haar backreaction and HHI fluctuation gate](https://github.com/femboy2112/SUCC/blob/ae37afec6973b83a1ea911f36b86667e0f7a262e/research/2026-12-13/principia_pontis_dynamica/README.md) | Sound with caveats. Every nonzero physical conclusion is conditional on $`W_E f(c)>0`$ and vacuous under Collatz. |
+
+### [Collatz and coverage](Bookset-Vol-VI-Collatz-and-Coverage.md)
+
+| Origin | Pinned source | Status guide |
+|---|---|---|
+| 922 | [NEGATIVORUM — negative Collatz shadows, activation zeta and signed periodic spectrum](https://github.com/femboy2112/SUCC/blob/b2399a22413275bf34ce52d4c78df7d7f55ba4f1/research/2026-12-13/principia_negativorum/README.md) | Identities PROVED LOCAL. The strong moonshot verdict is NOT SUPPORTED. Rational periodic-word counts are not integer cycles. |
+| 923 | [ROTATIONIS COLLATZ — continuum Fourier signal, analytic type gap and positive-source trigamma certificate](https://github.com/femboy2112/SUCC/blob/ec8a50cd03ac6363c2a5f7f6d405eed163b000bd/research/2026-12-13/principia_rotationis_collatz/README.md) | RO-01–24 PROVED LOCAL, several as criteria. Read RO-23 and RO-24 with the audit corrections. Universal Collatz open. |
+| 924 | [MODULATIONIS — positive phase current, winding balance and source closure](https://github.com/femboy2112/SUCC/blob/75666b5b387e74ad40cff807497a024f7afaae4b/research/2026-12-13/principia_modulationis/README.md) | PROVED LOCAL as labelled, with NEXUUM, RADICIS and CALORIS. The RD-03 and NX-05 headings have no physical reading. |
+
+### [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md)
+
+| Origin | Pinned source | Status guide |
+|---|---|---|
+| 916 | [FIBONACCII RECURSIVA — golden natural tree, harmonic entropy and cyclotomic whitening](https://github.com/femboy2112/SUCC/blob/65e66262f6e496cab727d37e60b60adb78efdd51/research/2026-12-12/principia_fibonacci_recursiva/README.md) | PROVED LOCAL with classical ingredients. No selected BBP or Collatz result. |
+| 917 | [VACUI — epistemic normalization, sharp zeta horizon and cross-radix information coupling](https://github.com/femboy2112/SUCC/blob/84d729ca72460899bccf0680da9e198f5a826c5b/research/2026-12-12/principia_vacui/README.md) | PROVED LOCAL on the zeta reference ensemble. Not a BBP or Collatz branch law. |
+| 918 | [HOLOGRAPHIAE BBP — native redundant screens, coherence horizons and phase complexity](https://github.com/femboy2112/SUCC/blob/309df323dabecf00ed4643fda62546359dd4a704/research/2026-12-12/principia_holographiae_bbp/README.md) | PROVED LOCAL. HB-06 is a sufficient target, a criterion. Decay open. |
+| 919 | [TRANSDUCTIONIS BBP — source-preserving window, momentum echo and operational vacuum criterion](https://github.com/femboy2112/SUCC/blob/855162e4abd69ce94cb12f7254c7fe6dd643e243/research/2026-12-12/principia_transductionis_bbp/README.md) | TD-04 is a criterion. Selected limit open. Receipt value E16 is too small by a factor of 100 (erratum). |
+| 920 | [BIFURCATIONIS BBP — signed half-clocks, radix masking and complementary unit transport](https://github.com/femboy2112/SUCC/blob/eafa75be03a352ba46570e948f130fc0d3fc2f5c/research/2026-12-12/principia_bifurcationis_bbp/README.md) | PROVED LOCAL. BF-05 is a criterion. Decay open. |
+
+### Main XXX research packet
+
+REDITUS has three tracks. They are read in [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md) (XP), [Collatz and coverage](Bookset-Vol-VI-Collatz-and-Coverage.md) (XC) and [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md) (XB). Its fellowship reading is in [CUCC and the fellowship](Bookset-Vol-IV-CUCC-and-the-Fellowship.md).
+
+| Origin | Pinned source | Status guide |
+|---|---|---|
+| REDITUS | [PRINCIPIA REDITUS — Main XXX research: Collatz minimal sources, PONTIS flywheel and BBP zero seed](https://github.com/femboy2112/SUCC/blob/a0ad78a7d157619e39aeeb5acc958c8731f10d96/research/2026-12-14/principia_reditus/README.md) | Per claim. XC-03 and XC-04 are criteria. XC-C1 and XP-C1 are CONJECTURES. XB-03 is CONDITIONAL. Collatz and π normality open. |
+
+---
 
 ## Main XXIX · Volumes IV–VII
 

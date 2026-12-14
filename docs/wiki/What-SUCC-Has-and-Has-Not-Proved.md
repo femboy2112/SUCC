@@ -10,7 +10,52 @@
 
 ---
 
+## What changed with Main XXX (2026-12-14)?
+
+**In plain terms.** Main XXX brought fourteen research packets into the repository and added one new packet, PRINCIPIA REDITUS. It proved several exact statements. Most of them say *where* a hard problem sits rather than solving it. Universal Collatz, π normality, TARGET PS, physical gravity and quantum gravity are as open as before. SUCC still has no proof of RH. Externally, RH now has a machine-checked proof, which SUCC did not replay.
+
+**How the packets were checked.** The [Main XXX claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md) re-ran the donor probes and tried to refute the most load-bearing proofs. No audited donor proof was found wrong. The defects were labels, receipts and identifier collisions. One receipt value is false: the TRANSDUCTIONIS E16 certificate is too small by a factor of 100, and the [rerun](../../docs/integration/main_xxx/errata/transductionis_channel_probe_rerun.json) gives the correct value. Every auditor was a same-model agent, so their agreement is a consistency check, not independent human review. Donor files are never edited. Cite a donor result together with its correction in the claim audit.
+
+### What Main XXX proved (with its boundary)
+
+| Result | Label | Boundary |
+|---|---|---|
+| XC-01, XC-02: minimal-source characterization; $`U_j(M)=V_j(M)+A_j`$ exactly for $`M\in\{3,5,7\}`$ | PROVED | Fails for $`M=9`$ |
+| XC-03: $`V_j(3)\to0`$ iff $`W_{\rm bad}=0`$ iff every positive odd seed reaches 1 | PROVED; BOUNDARY | A criterion equivalent to positive Collatz, not a reduction. ROTATIONIS RO-24's "genuine unsolved part" is the conjecture itself |
+| XC-04: for one fixed positive seed, summable pressure iff the seed is eventually periodic | PROVED (criterion) | Cycle-blind. False for negative sources. RO-23's pressure gate is redundant with the winding gate |
+| XC-14: the radix-four analogue of Tao's Prop. 1.14 is false | PROVED (route REFUTED) | The radix-four law $`\nu_\infty`$ is singular |
+| RO-24 certificate; UNITATIS UC-J4 bound $`W_{\rm bad}<0.000013121757`$ | PROVED-FINITE | Calibrations with no long-time Collatz content |
+| XP flywheel verdict | PROVED / REFUTED, by reading | Ledger retention PROVED (lossless). Noise cancellation REFUTED. Same-channel SNR gain REFUTED. Single-observable variance reduction survives only at a stated cost (XP-13 interference nodes, XP-12 lossy export). Delay and dispersion survive |
+| UNITATIS NS-03: Wigner delay $`\delta'(k)=2\log(2k/B)+o(1)`$ | Proved in UNITATIS NS-03; disclosed proof, one same-model audit: sound with caveats | The same formula is REDITUS XP-C1, which stays labelled CONJECTURE in REDITUS |
+| XB-01: forcing-level arguments are seed-blind | BOUNDARY (PROVED) | Finite observational data cannot certify normality |
+| XB-02: fixed rational mutations are harmless | PROVED / PROVED-FINITE | No linear transfer exists for the masking family |
+| XB-03: lock depth $`k_n^{(P)}<41n+42P-41`$ at the literal seed | CONDITIONAL on Mahler 1953 and Zeilberger–Zudilin 2020 | Linear in $`n`$. Normality needs density control |
+| XB-05: the wall is a density statement such as (CH) | BOUNDARY (PROVED given named imports) | Every slowly growing lock bound is compatible with collapse |
+| UNITATIS UC/UA: terminal joint quotient and objective algebra | DISCLOSED | Local mathematics in declared models |
+
+The objective observer of CUCC is the formally completed CUCC relative to the lawful observation family. It is not omniscience, tractability, universal arithmetic convergence or physical spacetime ([CUCC contract](../../docs/CUCC.md)).
+
+### What Main XXX did not prove
+
+- **Universal Collatz — OPEN.** So are exclusion of nontrivial positive cycles and of divergent positive orbits. The alias-tail limit XC-C1, $`3^jA_j\to2/(3\pi^2)`$, is a CONJECTURE. Rigorous enclosures exist only for $`j\le13`$, and the limit is CONDITIONAL on the Fourier-decay hypothesis FSM_4 (XC-08). The coercive estimate REDITUS was asked for FAILED: what separates positive integers from the controls is sign, integrality, drift and stabilisation. Rational periodic-word counts are not integer cycles.
+- **π base-16 normality and TARGET PS — OPEN.** The authentic prime-complement CUCC diagonal must still cancel on the actual zero-seeded chronology. UNITATIS UK-1 holds for every seed, so it is not source-specific. UK-3's rational seeds are shell-dependent near-coherent locks.
+- **Physics from the EHHS/PONTIS chain — conditional or not claimed.** $`W_E>0`$ holds exactly when a Collatz counterexample exists. Every nonzero PD/PV/RP physical conclusion is conditional on $`W_Ef(c)>0`$ and vacuous under Collatz. No self-consistent semiclassical solution, mass calibration, physical ER=EPR, traversability or quantum gravity is claimed. UNITATIS RE is matter-mode state tomography, not ER=EPR.
+- **RH — no SUCC proof.** `RH_PROVED` stays NO, meaning "not proved by a SUCC artifact". Externally, Levent Alpöge released a Lean proof on 2026-11-20. On 2026-11-21 the Lean FRO and the Mathlib Initiative certified the statement and proof of Mathlib's `RiemannHypothesis`. The community repository's Comparator check is public and its CI passes. It has not been refereed in human form, and SUCC did not replay it ([external RH status](../../docs/integration/main_xxx/CLAIM_AUDIT.md#external-rh-status)). Older "RH OPEN" lines describe the SUCC route at their time.
+
+### Claims the audit relabeled downward
+
+- NEGATIVORUM's "moonshot SURVIVES" is **NOT SUPPORTED** in its strong form. Its identities remain PROVED LOCAL.
+- The "Hurwitz detector" of `principia_gandalf` GA-58/GA-61 and NV-07 is an exact relabeling of whether $`c/(A-B)`$ is an integer. It adds no discriminating power.
+- `principia_gandalf` GA-19–22 are PROVED LOCAL *conditional on* the imported Bourgain–Chang theorem, not "unconditional".
+- QUADRATURAE ND-04 is an RH-equivalent reformulation (criterion, not progress).
+
+The full list is in the [claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md#corrections-of-status-and-wording).
+
+---
+
 ## What changed with CUCC?
+
+*Main XXIX summary, retained as written. Its RH sentence describes the SUCC route at that time; the current RH status is in the Main XXX section above.*
 
 The observer can check whether different reports could arise from one source. [Volume IV](Bookset-Vol-IV-CUCC-and-the-Fellowship.md) gives the finite compatibility theorem and the definition of an objective observer relative to a complete family of observations. A particular implementation can still lack a separating instrument.
 
@@ -104,14 +149,14 @@ exactly as the corpus fences it:
 
 ## What SUCC does not have (open — do not believe otherwise)
 
-**In plain terms.** Collatz, π normality, RH and the proposed physical identifications remain open.
+**In plain terms.** Collatz, π normality, a SUCC route to RH and the proposed physical identifications remain open.
 
 - **Collatz — OPEN.** Terminating seeds at every finite mixed aperture need not equal the prescribed integer.
 - **Base-16 (and base-3) normality of $`\pi`$ — OPEN.** For base 16 the project gives one sharp,
   necessary-and-sufficient obligation, **TARGET PS**, an inequality on distant-block pairs of the BBP history. That reduction
   is a **paper theorem**; the inequality itself is **unproven**, and its weaker rungs R0/R1 are
   open too. The sharp sub-result SP3 is **sharp but insufficient** — a changed seed attains it.
-- **The Riemann Hypothesis — OPEN. Proved: NO.** The project describes the zeros and builds
+- **The Riemann Hypothesis — SUCC route OPEN. Proved by SUCC: NO.** (For the external machine-checked proof, which SUCC did not replay, see the Main XXX section above.) The project describes the zeros and builds
   machinery around them, but the operator that would *prove* RH (the Connes-style "rabbit") is
   exactly the thing nobody has. It needs a source-derived completed Weil positivity form with
   mandatory fake-composite and non-Euler controls and no zero positions as inputs. Treat every
@@ -137,7 +182,7 @@ exactly as the corpus fences it:
 | Finite-observer calculus, carrier transport, Yoneda language (PROVED-LOCAL / CLASSICAL) | base-16 (and base-3) normality of $`\pi`$ (**OPEN**) |
 | Thousands of exact BBP-source identities; carry decoders; winding/entropy identities (PROVED-LOCAL) | **TARGET PS** inequality for the zero seed (**OPEN**; only the equivalence is proved) |
 | The Gamma operator algebra $`S,V_p,G`$ with braid $`V_pS=S^pV_p`$ (PROVED-LOCAL) | R0 / R1 and the (CH) ladder rungs (**OPEN** for $`\pi`$) |
-| Weyl criterion: normality $`\iff \sum e(hx_t)=o(N)`$ (CLASSICAL equivalence) | The Riemann Hypothesis (**OPEN** — "PROVED: NO") |
+| Weyl criterion: normality $`\iff \sum e(hx_t)=o(N)`$ (CLASSICAL equivalence) | A SUCC proof of the Riemann Hypothesis (SUCC route **OPEN** — "PROVED: NO"; external status in the Main XXX section) |
 | TARGET PS $`\iff`$ normality — the equivalence only (CONDITIONAL theorem) | A general physical ER=EPR identification (**OPEN**) |
 | SP3 deficit $`\ge 12-16\log2`$ — sharp but **insufficient** (PROVED-LOCAL) | Quantum gravity / a quantized metric (**NOT CLAIMED**) |
 | Gamma mirror; entanglement-geometry; native matter; factorial unfolding — each **within its fence** (PROVED-LOCAL) | A general "diagrammatic mathematics" compiler (**OPEN**) |

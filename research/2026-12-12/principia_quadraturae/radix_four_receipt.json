@@ -1,0 +1,122 @@
+{
+  "base": "3bec78a91b2e152d976dee522c6a62dbeb0c2d67",
+  "scope": "Executed exact finite checks and floating diagnostics; no asymptotic inference from numerics.",
+  "js": {
+    "tests": 14,
+    "levels": [
+      {
+        "n": 1,
+        "detailTV": 0.3333333333333333,
+        "energy": 1.6666666666666667
+      },
+      {
+        "n": 2,
+        "detailTV": 0.23809523809523808,
+        "energy": 2.142857142857143
+      },
+      {
+        "n": 3,
+        "detailTV": 0.20287018917155902,
+        "energy": 2.6044318231979164
+      },
+      {
+        "n": 4,
+        "detailTV": 0.17125640520367696,
+        "energy": 3.068646231616254
+      },
+      {
+        "n": 5,
+        "detailTV": 0.14860717277028845,
+        "energy": 3.5341611513678095
+      },
+      {
+        "n": 6,
+        "detailTV": 0.13133891048255592,
+        "energy": 4.000329912369243
+      },
+      {
+        "n": 7,
+        "detailTV": 0.11742593068140827,
+        "energy": 4.465821342205525
+      }
+    ],
+    "words": 8191,
+    "compositionChecks": 8191,
+    "groups": 91
+  },
+  "python": {
+    "executedBlob": "01198efcbd87d3b9738ae7cdbf3c140cfcde7db1",
+    "exact": {
+      "cases": 10,
+      "rows": [
+        {
+          "n": 1,
+          "energy": 1.6666666666666667,
+          "detail_tv": 0.3333333333333333
+        },
+        {
+          "n": 2,
+          "energy": 2.142857142857143,
+          "detail_tv": 0.23809523809523808
+        },
+        {
+          "n": 3,
+          "energy": 2.6044318231979164,
+          "detail_tv": 0.20287018917155902
+        },
+        {
+          "n": 4,
+          "energy": 3.0686462316162646,
+          "detail_tv": 0.17125640520367674
+        },
+        {
+          "n": 5,
+          "energy": 3.5341611513678,
+          "detail_tv": 0.1486071727702883
+        }
+      ]
+    },
+    "conditional": {
+      "checks": 55,
+      "histories": 1023,
+      "cells": 516
+    },
+    "packets": [
+      {
+        "m": 4,
+        "J": 3,
+        "L1_ratio": 0.9414552880093009,
+        "L2_energy_ratio": 1.141679114748227,
+        "first_modulation_error": 1.1549900177137913
+      },
+      {
+        "m": 6,
+        "J": 4,
+        "L1_ratio": 0.9512403217713766,
+        "L2_energy_ratio": 1.1682287012667731,
+        "first_modulation_error": 1.0206320987573279
+      },
+      {
+        "m": 8,
+        "J": 6,
+        "L1_ratio": 0.9638324106337913,
+        "L2_energy_ratio": 1.1925716430950553,
+        "first_modulation_error": 0.8539136210588854
+      },
+      {
+        "m": 10,
+        "J": 7,
+        "L1_ratio": 0.9671953308009459,
+        "L2_energy_ratio": 1.2046056665557756,
+        "first_modulation_error": 0.7943251497942925
+      },
+      {
+        "m": 11,
+        "J": 8,
+        "L1_ratio": 0.9719824785273002,
+        "L2_energy_ratio": 1.214832700204169,
+        "first_modulation_error": 0.7438988101135112
+      }
+    ]
+  }
+}

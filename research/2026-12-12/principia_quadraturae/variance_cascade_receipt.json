@@ -1,0 +1,49 @@
+{
+  "variance": 13,
+  "cumulants": 104,
+  "rail": 12,
+  "words": 5460,
+  "mixed": 203,
+  "parity": 6,
+  "green": 8191,
+  "energy": 864,
+  "finiteMin": 144,
+  "rows": [
+    {
+      "n": 1,
+      "sources": 4,
+      "firstDistinguishingOrder": 2,
+      "mixedMomentDifference": "2"
+    },
+    {
+      "n": 2,
+      "sources": 16,
+      "firstDistinguishingOrder": 4,
+      "mixedMomentDifference": "32"
+    },
+    {
+      "n": 3,
+      "sources": 64,
+      "firstDistinguishingOrder": 6,
+      "mixedMomentDifference": "4608"
+    },
+    {
+      "n": 4,
+      "sources": 256,
+      "firstDistinguishingOrder": 8,
+      "mixedMomentDifference": "4718592"
+    },
+    {
+      "n": 5,
+      "sources": 1024,
+      "firstDistinguishingOrder": 10,
+      "mixedMomentDifference": "30198988800"
+    },
+    {
+      "n": 6,
+      "sources": 4096,
+      "firstDistinguishingOrder": 12,
+      "mixedMomentDifference": "1113255523123200"
+    }
+  ]
+}

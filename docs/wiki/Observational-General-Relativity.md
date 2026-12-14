@@ -2,7 +2,7 @@
 
 *Continue into Main XXIX · [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md)*
 
-> *Status line: everything on this page is **CLASSICAL** geometry or **PROVED-LOCAL** within stated hypotheses. The matter in every exact solution is **inverse-designed**, not derived from the arithmetic source. The raw gravitational contrast is **numerically UNRESOLVED**. There is **no quantized metric and no quantum gravity** here; see the closing section. π base-16 normality and the Riemann Hypothesis are untouched and remain **OPEN**.*
+> *Status line: everything on this page is **CLASSICAL** geometry or **PROVED-LOCAL** within stated hypotheses. The matter in every exact solution is **inverse-designed**, not derived from the arithmetic source. The raw gravitational contrast is **numerically UNRESOLVED**. There is **no quantized metric and no quantum gravity** here; see the closing section. π base-16 normality is untouched and remains **OPEN**; no SUCC result proves RH (`RH_PROVED` = NO; external status on [The Riemann Connection](The-Riemann-Connection.md)). The Main XXX EHHS/PONTIS results are in their own section below: every nonzero physical conclusion there is conditional on $`W_Ef(c)>0`$, which holds only if a Collatz counterexample exists.*
 
 Observational General Relativity (OGR) is the strand of Observational SUCC that asks a disciplined question: **when a theory of finite observers reaches for the language of spacetime geometry, exactly how much of general relativity does it actually earn, and at which step must each piece be declared by hand?** The honest headline of the program is a negative one — *agreement between observers is not curvature* — and everything positive is a classical reconstruction lemma stacked on top of explicit extra declarations.
 
@@ -103,6 +103,66 @@ The lesson is in the *bookkeeping of what did the work*: drop the clock and ever
 
 Everything above lives on a **fixed classical background**. There is no quantized metric, no self-consistent backreaction, and no renormalized quantum stress fed into Einstein's equations. The free quantum field state built on the native bridge (the Hartle–Hawking–Israel state of PO-08) is a field on a *frozen* solution, and even there a sign-twist Hadamard-gluing obstruction shows that identical thermal marginals do not imply admissible smooth quantum gluing through the throat. Native quantum backreaction, and the general physical ER=EPR identification of the finite fidelity-graph Laplacian with the native metric, are **OPEN** (PO-09, EX-11). For the quantum side proper, built entirely on this fixed background, see [Observer Relative Quantum Mechanics](Observer-Relative-Quantum-Mechanics.md) and [The Gamma Operator and ER EPR](The-Gamma-Operator-and-ER-EPR.md).
 
+## Main XXX: the EHHS/PONTIS returning carrier (2026-12-14)
+
+**In plain terms.** Main XXX assembled a long chain of constructions, from a marked arithmetic history to a small change in geometry. Each link is a separate model under stated hypotheses; none of them says that arithmetic *is* gravity. The chain carries one number from the arithmetic to the physics, $`W_E`$. That number is positive only if some positive Collatz history never repeats. So if the Collatz conjecture is true, every physical effect that the arithmetic contributes to the chain vanishes. Main XXX also tested a "gravitational flywheel" idea: can the delayed return of the field cancel noise? It cannot. The return keeps the full ledger and delays and spreads the signal, but it cannot cancel excess noise or raise the signal-to-noise ratio on the same channel.
+
+The canonical account is the [EHHS/PONTIS frontier](../../docs/EHHS_PONTIS_FRONTIER.md). Donor results are read through the [Main XXX claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md). The packets are QUADRATURAE #915 (PH, EP, RP, PC, HM, BR), PONTIS DYNAMICA/VOLANI #925 (PD, PV), UNITATIS #926 (NS, UR, FW, UL, UT, QI, RE) and the new REDITUS track XP. NS, FW and RE are reused prefixes; here they always mean `principia_unitatis_cucc`. All audits are same-model consistency checks, not independent human review.
+
+### The preserved chain
+
+Each arrow is a construction under stated hypotheses, not an identification of a classical metric with a quantum state or of arithmetic with a physical choice of units.
+
+1. **Original marked arithmetic history.** NEXUUM weights $`w_n=8/(\pi^2(2n-1)^2)`$ on accelerated odd Collatz edges.
+2. **Haar residual.** A contiguous nested residue chart with cofinal limit $`W_EF(c)`$ (PH-05, HM-05; the aperture factor is written $`f(c)`$ in the claim audit). The spatial hierarchy is a declared model choice.
+3. **Local covariant matter.** An $`H^1`$ field transporting the Haar energy, with explicit Einstein–scalar equations (HM-02/03, PH-02). Arithmetic does not choose the chart, couplings or matter content.
+4. **HHI quantum preparation.** Coherent displacements of the fixed-background Hartle–Hawking–Israel state (PH-03, PH-06), a finite quantum phase code (PC-01–03) and wedge modular energy (EP-06).
+5. **Mean stress.** Regulated local excess stress (PH-04/05), horizon trace and half flux (EP-03/04), all-time return of the Killing energy (RP-02/03).
+6. **Nonlinear Einstein evolution.** A classical initial-constraint response (PH-07/08) and a dynamical double-null Einstein–scalar–Maxwell system with a cofinal $`C^1`$ limit (PD-01–04). No global event horizon.
+7. **Quantum noise.** The quantum/classical variance split (PC-07/08), fixed-probe divergence (PD-05/06, PV-01–03) and a metric detector (QI-01–06).
+8. **Constrained geometric response.** Linear constrained response of the bridge (UR-01–17), the flywheel criterion (PV-04), characteristic replay (FW-01–07), cut entropy and inverse geometry (UL, UT). First variations only, with no nonlinear remainder control.
+
+PH-09's "Einstein–Hilbert–Heisenberg–Schrödinger model" reads as a fixed-background QFT model with a separate classical Einstein initial-constraint response. It is not a semiclassical solution.
+
+### The $`W_E`$ vacuity rule
+
+$`W_E=\sum_{n\in E}w_n`$, where $`E`$ is the set of positive seeds whose accelerated odd Collatz history never repeats. Every weight is positive, and a nonrepeating positive-integer history is unbounded. Hence **$`W_E>0`$ holds exactly when a Collatz counterexample exists**, and under the Collatz conjecture $`W_E=0`$. No witness for $`W_E>0`$ exists.
+
+- Every nonzero PD, PV or RP physical conclusion is conditional on $`W_Ef(c)>0`$ and vacuous under Collatz. This covers PD-03's null dust, PD-04's trapping, PD-06's divergence, PV-03's fixed-probe divergence, RP-04's delayed separation and RP-07's divergence, plus UNITATIS NS-04/05's limiting packets, the "REFUTED" readings of UR-08 and UR-16, FW-07's cofinal trial and QI-02/06.
+- The headings "actual" (PD-06) and "authentic" (PV-03) read as "conditional on $`W_Ef(c)>0`$".
+- What does not depend on $`W_E`$: the scattering calculations, response operators, smooth pulse experiments, finite phase codes and hostile models (for example RP-01–03, XP-01–08, XP-11–14, NS-01–03, UR-01–05, PC-01–08).
+- There is no physics instrument for Collatz here. RP-07's remark that bounded variance "would force $`W_E=0`$" is an equivalent conditional reformulation, not an independent test.
+
+Source: [EHHS/PONTIS frontier §2](../../docs/EHHS_PONTIS_FRONTIER.md).
+
+### The flywheel verdict (REDITUS XP)
+
+Hypothesis: a lawful coupled flywheel can stabilize the observable geometric sector while retaining the total information, stress and fluctuation ledger. Scope: the fixed native exterior, one massive species, the HHI/KMS reference and linear time-invariant passive couplings ([XP manuscript](../../research/2026-12-14/principia_reditus/pontis/MANUSCRIPT.md)).
+
+| Reading | Verdict |
+|---|---|
+| Ledger retention | **PROVED** for the lossless return |
+| Cancellation of excess noise | **REFUTED** within scope. A lossless return conserves the excess; lossy coupling only moves it to the bath (XP-12) |
+| Same-channel SNR gain | **REFUTED** |
+| Single-observable variance reduction | **SURVIVES only at a stated cost**: natively at interference nodes (XP-13), with spatial redistribution and blindness at DC, since $`R(0)=-1`$; non-natively by lossy export to a bath (XP-12), with no SNR gain |
+| Delay and dispersion | **SURVIVE**. The return lags by at least $`2\log(\omega/\lambda)-1-o(1)`$ (XP-05) |
+
+In short, the native delayed reservoir is a lossless delay line with logarithmic dispersion.
+
+### UNITATIS results, as corrected
+
+- **NS-03, Wigner delay** $`\delta'(k)=2\log(2k/B)+o(1)`$: proved in UNITATIS NS-03; disclosed proof, one same-model audit: sound with caveats. This is REDITUS XP-C1, which stays labelled CONJECTURE in REDITUS ([reconciliation](../../research/2026-12-14/principia_reditus/RECONCILIATION.md)).
+- **UR-13–17, "half then full charge"**: a first-variation statement with no nonlinear remainder control over Killing time of order $`2\log N_i`$. It is nontrivial only if $`W_Ef(c)>0`$ ([TWO_WINDOW_RESPONSE.md](../../research/2026-12-14/principia_unitatis_cucc/TWO_WINDOW_RESPONSE.md)).
+- **UL-05 has a gap.** The RP-02 transfer for each angular mode is asserted, not written, so UL-05 is CONDITIONAL on it ([GENERALIZED_ENTROPY_LEDGER.md](../../research/2026-12-14/principia_unitatis_cucc/GENERALIZED_ENTROPY_LEDGER.md)).
+- **RE is matter-mode state tomography, not ER=EPR.** It reconstructs a one-quantum-per-wing state from $`\kappa^2`$-rescaled stress covariances in fixed-background linear response. It witnesses matter-mode entanglement, not gravitational entanglement, and gives no geometric connection, traversability or topology ([RELATIONAL_ER_EPR.md](../../research/2026-12-14/principia_unitatis_cucc/RELATIONAL_ER_EPR.md)).
+- **RP-04** closes the whole-wedge coherent-displacement energy and relative-entropy ledger, not "the full Hawking modular ledger". The cut-algebra modular flow stays OPEN (RP-05, EP-08).
+
+### Open obligations and non-claims
+
+The open obligations, in dependency order, are: the second variation with the permanent mass shift absorbed into a new reference; identification of the Killing generator over the delay $`2\log N`$; a time-uniform nonlinear remainder bound; the UL-05 transfer; and a witness for $`W_E>0`$, which is equivalent to producing a Collatz counterexample and is not a physics task ([EHHS/PONTIS frontier §7](../../docs/EHHS_PONTIS_FRONTIER.md)).
+
+**Not claimed anywhere in the family:** a self-consistent semiclassical solution, a gravitational mass calibration, physical ER=EPR, traversability, quantum gravity, a global event horizon, or any arithmetic result. Universal Collatz and π base-16 normality remain OPEN.
+
 ## Related concepts and Principia chapters
 
 Related articles: [The Extruded Triangle and Information Geometry](The-Extruded-Triangle-and-Information-Geometry.md) · [Observer Relative Quantum Mechanics](Observer-Relative-Quantum-Mechanics.md) · [The Gamma Operator and ER EPR](The-Gamma-Operator-and-ER-EPR.md) · [Causality Horizons and Causal Proximity](Causality-Horizons-and-Causal-Proximity.md) · [The Oily Macaroni Principle](The-Oily-Macaroni-Principle.md) · [The Finite Observer](The-Finite-Observer.md) · [The Talisman and the Epistemic Loop](The-Talisman-and-the-Epistemic-Loop.md) · [Authenticated BBP and Selected Winding](Authenticated-BBP-and-Selected-Winding.md).
@@ -121,3 +181,4 @@ Scoreboard: [What SUCC Has and Has Not Proved](What-SUCC-Has-and-Has-Not-Proved.
 - Reciprocal stress, Ward identity, open backreaction: `research/2026-12-09/principia_differentialis/GRAVITY.md` (DF-08).
 - Covariant focusing, Fisher-signature obstruction, open emergence: `research/2026-12-10/principia_expansionis/OBSERVATIONAL_GR.md` (EX-07, EX-09) and `research/2026-12-10/principia_expansionis/README.md` (EX-11 OPEN).
 - Observation-pinned p-adic geometry (source-map nonuniqueness controls): `docs/CLAIM_SUPPLEMENT_OBSERVATION_PINNED_GEOMETRY.md` (OPIG-01..N5).
+- Main XXX EHHS/PONTIS chain, $`W_E`$ vacuity rule, flywheel verdict and proof obligations: `docs/EHHS_PONTIS_FRONTIER.md`; REDITUS XP: `research/2026-12-14/principia_reditus/pontis/MANUSCRIPT.md`; operative corrections: `docs/integration/main_xxx/CLAIM_AUDIT.md`.

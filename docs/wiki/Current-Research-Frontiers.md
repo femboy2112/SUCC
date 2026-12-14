@@ -1,6 +1,38 @@
 # Current Research Frontiers
 
+## Main XXX: the returning carrier (2026-12-14)
+
+Main XXX merged fourteen draft donor PRs (#912, #914–#926) into main without editing any donor file, and added one new research packet, [PRINCIPIA REDITUS](../../research/2026-12-14/principia_reditus/README.md), with three tracks: Collatz minimal sources (XC), the PONTIS flywheel (XP) and the BBP zero seed (XB). The [Main XXX claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md) is authoritative for the status and wording of every donor claim. The audit found no donor proof wrong. The defects it found are labels, receipts and identifier collisions, including one false receipt value. All auditors were same-model agents, so their agreement is a consistency check, not independent human review. The integration record is the [Main XXX dossier](../../docs/integration/main_xxx/README.md).
+
+Some bare identifier prefixes now mean different things in different packets (GA, AC, CV, NS, FW, RE, UZ). They are cited with their packet, for example `principia_gandalf GA-19` or `principia_unitatis_cucc NS-03`, and are never renumbered.
+
+### The next campaign, in priority order
+
+Each item is an open obligation stated in a canonical frontier document. The order is this page's reading of those documents: obligations that could change a headline status come first, and proof-hygiene items come last. Nothing in this list is partially discharged.
+
+1. **π: a density statement on the literal zero-seeded source.** After Main XXX the open π problem localizes to one statement: the authentic prime-complement CUCC diagonal must cancel on the actual zero-seeded chronology. That target is *equivalent* to selected equidistribution, so it is a restatement and not progress. REDITUS XB-05 shows that pointwise inputs cannot supply it, and that the minimal missing input is a **density** statement such as the digit-change density (CH). A candidate inequality must use the exact datum $`U_0=0`$ and must be false for the same-forcing controls of XB-05. Status: OPEN. Sources: [π frontier, Main XXX](../../docs/PI_NORMALITY_FRONTIER.md), [XB manuscript](../../research/2026-12-14/principia_reditus/bbp/MANUSCRIPT.md), [The Pi Normality Program](The-Pi-Normality-Program.md).
+2. **EHHS: the second variation with the mass shift absorbed.** UNITATIS UR-13–17's "half then full charge" is a first-variation statement with no nonlinear remainder. The next test solves the quadratic response with the permanent mass shift absorbed into a new reference, tracks the identification of the Killing generator over the delay $`2\log N`$, and then bounds the nonlinear remainder over that time. Status: OPEN. This does not remove the $`W_E`$ vacuity below. Source: [EHHS/PONTIS frontier §7](../../docs/EHHS_PONTIS_FRONTIER.md), [Observational General Relativity](Observational-General-Relativity.md).
+3. **Collatz: the Fourier-decay hypothesis FSM_4.** Proving unit-frequency Fourier decay of the singular radix-four law $`\nu_\infty`$ (FSM_4) would prove the alias-tail limit XC-C1 through XC-08. Refuting FSM_4 would not refute XC-C1, which needs only the frequencies $`h\cdot 2^{-1}`$. Neither outcome moves universal Collatz, because the minimal-source mass $`V_j(3)`$ tends to zero exactly when the conjecture holds (XC-03, a criterion). Status: OPEN. Source: [Collatz frontier, Main XXX](../../docs/COLLATZ_FRONTIER.md), [XC manuscript](../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md), [Collatz and coverage](Bookset-Vol-VI-Collatz-and-Coverage.md).
+4. **Proof hygiene on disclosed results.** Write out the RP-02 transfer for each angular mode under UNITATIS UL-05, which is CONDITIONAL until then. Give an independent proof of the Wigner-delay asymptotic XP-C1, or a second audit of UNITATIS NS-03. Give a finite-band estimator with an error bound for NS-10. Replace the unreplayed SV-1 (4) estimate under UC-J1–J3. Sources: [EHHS/PONTIS frontier §7](../../docs/EHHS_PONTIS_FRONTIER.md), [claim audit, UNITATIS section](../../docs/integration/main_xxx/CLAIM_AUDIT.md#principia-unitatis-926).
+5. **RH: no SUCC test changes the external status.** RH has an external machine-checked proof that SUCC did not replay (see the status table below). SUCC's own route, a source-derived completed Weil form, is still unproved. A positive auxiliary Green form is never read as completed Weil positivity. Source: [RH handoff, external status](../../docs/RH_HANDOFF.md), [The Riemann Connection](The-Riemann-Connection.md).
+
+### Frontier status after Main XXX
+
+| Frontier | Status | What Main XXX added | Source |
+|---|---|---|---|
+| Universal Collatz | OPEN | XC-03: $`V_j(3)\to0`$ iff $`W_{\rm bad}=0`$ iff every positive odd seed reaches 1. PROVED, but a criterion (BOUNDARY), not a reduction. The coercive estimate requested of REDITUS failed | [XC](../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md) |
+| Alias-tail limit $`3^jA_j\to 2/(3\pi^2)`$ (XC-C1) | CONJECTURE | CONDITIONAL on FSM_4 via XC-08. Rigorous enclosures of $`3^jA_j`$ only for $`j\le13`$ (XC-10) | [XC](../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md) |
+| Radix-four analogue of Tao's Prop. 1.14 | REFUTED (XC-14) | The law $`\nu_\infty`$ is singular, so that route to FSM_4 is closed | [XC](../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md) |
+| π base-16 normality; TARGET PS; R0, R1, (CH) | OPEN | XB-01 seed-blindness and XB-05 density wall (BOUNDARY); XB-03 anti-locking (CONDITIONAL on Mahler 1953 and Zeilberger–Zudilin 2020) | [XB](../../research/2026-12-14/principia_reditus/bbp/MANUSCRIPT.md) |
+| Prime-complement CUCC diagonal on the zero-seeded chronology | OPEN | Equivalent to selected equidistribution (`principia_gandalf` GA-22). A restatement, not progress | [π frontier](../../docs/PI_NORMALITY_FRONTIER.md) |
+| PONTIS flywheel hypothesis | Split verdict | Ledger retention PROVED; noise cancellation REFUTED; same-channel SNR gain REFUTED; single-observable variance reduction survives only at a stated cost; delay and dispersion survive | [XP](../../research/2026-12-14/principia_reditus/pontis/MANUSCRIPT.md) |
+| Nonzero PD/PV/RP physical conclusions | CONDITIONAL on $`W_Ef(c)>0`$ | $`W_E>0`$ holds iff a Collatz counterexample exists. Under the Collatz conjecture these conclusions are vacuous | [EHHS/PONTIS frontier §2](../../docs/EHHS_PONTIS_FRONTIER.md) |
+| Self-consistent semiclassical solution, mass calibration, physical ER=EPR, traversability, quantum gravity | NOT CLAIMED | UNITATIS RE is matter-mode state tomography, not ER=EPR | [EHHS/PONTIS frontier §8](../../docs/EHHS_PONTIS_FRONTIER.md) |
+| RH | SUCC: `RH_PROVED` = NO. External: machine-checked proof, not replayed by SUCC | Lean proof released by Alpöge on 2026-11-20, certified by the Lean FRO and the Mathlib Initiative on 2026-11-21, Comparator check public and CI passing, not yet refereed in human form | [claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md#external-rh-status) |
+
 ## Which test could change the result?
+
+*Main XXIX list, retained as written. The Main XXX campaign above supersedes its ordering.*
 
 - [CUCC and the fellowship](Bookset-Vol-IV-CUCC-and-the-Fellowship.md) · Find an independently calibrated probe that splits a coherent wrong-source alias before the repair deadline.
 - [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md) · Test the same source in two frames. Compare raw and transported readings, retain the boundary defect, and derive the stress law before inferring physical curvature.
@@ -21,7 +53,7 @@ See [the full status guide](Theorem-Status-and-Open-Problems.md) for hypotheses 
 | SP3 deficit ≥12−16log2 | PROVED-LOCAL | sharp but INSUFFICIENT (order B⁻² saving) | SELECTED_PAIR_ESTIMATE §3 |
 | R0 / R1 | OPEN | weakest rungs; R1⇒R0 | PROOF_SPINE line 114 |
 | log moat (coeff 1/14) | PROVED-LOCAL | normalizes to 1 NOT 0 — not o(N) | Pi-Normality |
-| RH | OPEN | separate program; "PROVED: NO"; needs source-derived Weil form | RH_HANDOFF |
+| RH | SUCC route OPEN; `RH_PROVED` = NO | separate program; needs source-derived Weil form. External machine-checked proof reported, not replayed by SUCC (see Main XXX above) | RH_HANDOFF |
 | Gamma mirror identity | PROVED-LOCAL | exact on declared state/operator domain only | DM-05/AC-01 |
 | entanglement-derived geometry | PROVED-LOCAL | exact in specified families; NOT universal Einstein | AC-04/05, EX-09 |
 | native coupled matter | PROVED-LOCAL (classical) | inverse-designed, not derived from BBP source | DM-06/07 |
@@ -57,7 +89,7 @@ The largest single front is the base-16 normality of π: does every finite block
 
 ## The Riemann frontier: a separate, fenced-off program
 
-- **[The Riemann Connection](The-Riemann-Connection.md)** — *RH: **OPEN**; a separate program; "RH PROVED: NO"; it needs a source-derived completed Weil form.* The article shows the genuine bridge — the author's relational-second-derivative intuition lands, through Suzuki's even screw kernel, on an object whose global positive-definiteness is *equivalent* to RH — and then the firewall. Positive curvature is not positive correlation; cheap positivity (which fake arithmetic sources reproduce) is not the completed Weil form; and the identification of any positive covariance with that form is an independent missing theorem. No arrow in the π program has RH as a hypothesis or a conclusion, and no nontrivial zero of $`\zeta`$ is ever used as a construction input.
+- **[The Riemann Connection](The-Riemann-Connection.md)** — *SUCC's RH route: **OPEN**; a separate program; "RH PROVED: NO" (no SUCC artifact proves RH); it needs a source-derived completed Weil form.* Since Main XXX the article also records the external status: a machine-checked Lean proof of RH, certified by the Lean FRO and the Mathlib Initiative, not yet refereed in human form and **not replayed by SUCC**. The article shows the genuine bridge — the author's relational-second-derivative intuition lands, through Suzuki's even screw kernel, on an object whose global positive-definiteness is *equivalent* to RH — and then the firewall. Positive curvature is not positive correlation; cheap positivity (which fake arithmetic sources reproduce) is not the completed Weil form; and the identification of any positive covariance with that form is an independent missing theorem. No arrow in the π program has RH as a hypothesis or a conclusion, and no nontrivial zero of $`\zeta`$ is ever used as a construction input.
 
 ---
 
@@ -67,7 +99,7 @@ The theory also carries a layer of physically-motivated constructions. These are
 
 - **[Observer Relative Quantum Mechanics](Observer-Relative-Quantum-Mechanics.md)** — quantum structure read relative to a finite observer and its declared instruments. The individual algebraic identities (such as the Gamma mirror identity) are *PROVED-LOCAL, exact only on their declared state and operator domain*. A *general physical ER=EPR identification is **OPEN*** and model-level only, with the multipartite pairwise version REFUTED; every "quantum" piece sits on a fixed classical background, so *quantum gravity / backreaction is **OPEN*** as well. ER=EPR-shaped constructions here are arithmetic or information-geometry analogies, not spacetime dynamics.
 
-- **[Observational General Relativity](Observational-General-Relativity.md)** — geometry and gravitation read through the same observer lens. *Entanglement-derived geometry is PROVED-LOCAL — exact in specified finite families, and explicitly information geometry, NOT a universal Einstein/spacetime identification.* The native coupled-matter model is *PROVED-LOCAL classical field theory, inverse-designed rather than derived from the BBP source*. The *raw gravitational contrast is UNRESOLVED* numerically — a selected-versus-dark metric difference around $`10^{-13}`$ sits under a stencil floor around $`2 \times 10^{-6}`$ — so it must not be reported as a measured effect; and the Demonis focusing criterion is *CONDITIONAL* on its stated hypotheses.
+- **[Observational General Relativity](Observational-General-Relativity.md)** — geometry and gravitation read through the same observer lens. *Entanglement-derived geometry is PROVED-LOCAL — exact in specified finite families, and explicitly information geometry, NOT a universal Einstein/spacetime identification.* The native coupled-matter model is *PROVED-LOCAL classical field theory, inverse-designed rather than derived from the BBP source*. The *raw gravitational contrast is UNRESOLVED* numerically — a selected-versus-dark metric difference around $`10^{-13}`$ sits under a stencil floor around $`2 \times 10^{-6}`$ — so it must not be reported as a measured effect; and the Demonis focusing criterion is *CONDITIONAL* on its stated hypotheses. Main XXX adds the EHHS/PONTIS chain from marked arithmetic history to a constrained geometric response. Every nonzero physical conclusion in that chain is conditional on $`W_Ef(c)>0`$, which holds only if a Collatz counterexample exists. The flywheel verdict is split, and no semiclassical solution, physical ER=EPR or quantum gravity is claimed.
 
 ---
 
