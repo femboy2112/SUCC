@@ -1,0 +1,63 @@
+{
+  "cutoff": 1025,
+  "exact_terminating_odd_seeds": 512,
+  "exact_odd_steps": 11373,
+  "max_odd_steps": 65,
+  "inverse_bank_words": 14892,
+  "inverse_bank_labels": 378,
+  "cycle_checks": [
+    {
+      "a": 3,
+      "states": [
+        1
+      ],
+      "winding": 2
+    },
+    {
+      "a": 3,
+      "states": [
+        -1
+      ],
+      "winding": 1
+    },
+    {
+      "a": 3,
+      "states": [
+        -5,
+        -7
+      ],
+      "winding": 3
+    },
+    {
+      "a": 5,
+      "states": [
+        1,
+        3
+      ],
+      "winding": 5
+    },
+    {
+      "a": 5,
+      "states": [
+        13,
+        33,
+        83
+      ],
+      "winding": 7
+    }
+  ],
+  "high_prefix_steps": 256,
+  "phase_smoke_cases": 72,
+  "max_local_error": 1.6372915880757356e-14,
+  "max_flux_error": 1.3608726004012153e-15,
+  "max_abel_error": 1.1157603309187458e-15,
+  "source_smoke_real": 0.8992979284618317,
+  "source_smoke_imag": 0.003221486731918169,
+  "source_truncation_tail_bound": 0.01886727787655481,
+  "current_enclosure_scaled_1e12": [
+    937678746017,
+    959607529903
+  ],
+  "exception_mass_upper_scaled_1e12": 62402427872,
+  "sha256": "020557b73df4b29add1e6d0c1be215a726dd1acdf3fdbb95402c792ab6145670"
+}
