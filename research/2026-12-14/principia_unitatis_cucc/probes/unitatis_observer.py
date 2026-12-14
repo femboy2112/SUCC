@@ -235,4 +235,3 @@ if __name__ == "__main__":
         raise RuntimeError("Assertions are required for this probe")
     print(json.dumps({"UC": observation(), "orientation": orientations(),
                       "memory": holonomy(), "arithmetic": graph_probe()}, sort_keys=True, indent=2))
-
