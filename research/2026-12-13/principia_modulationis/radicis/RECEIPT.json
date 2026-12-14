@@ -1,0 +1,41 @@
+{
+  "harmonic_log_bracket_checks": 384,
+  "root_polynomial_checks": 903,
+  "root_runs": 8191,
+  "positive_length_runs": 2047,
+  "collapsed_steps": 2724,
+  "kick1": 5461,
+  "kick_ge3": 2730,
+  "longest_run": 6,
+  "binary_ternary_shadow_states": 1446,
+  "shadow_max_seed_bits": 330,
+  "inverse_bank_entries": 2379,
+  "inverse_bank_labels": 155,
+  "source_calibration": {
+    "H": 511,
+    "J": 64,
+    "rho": "9/10",
+    "nonroot_evaluations": 8872,
+    "root_probability_scaled_1e12": [
+      980127808833,
+      980914130034
+    ],
+    "Q_scaled_1e12": {
+      "2": [
+        981932521291,
+        983780675767
+      ],
+      "8": [
+        980340365903,
+        982187888124
+      ],
+      "32": [
+        979084191234,
+        980931214620
+      ]
+    }
+  },
+  "initial_tail_term_checks": 9984,
+  "residual_controls": 12,
+  "sha256": "bafc98ca5abf901256542917576e4d058d345c5dd7375b6cc7402cd726822a65"
+}
