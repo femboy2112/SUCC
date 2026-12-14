@@ -1,0 +1,393 @@
+
+====================================================================================================
+S1 symbolic
+====================================================================================================
+PASS S1a radial reduction F(Box-mu^2)(psi/R)Y = (1/R)(-psi_tt+psi_ss-V psi)  {"name": "S1a radial reduction F(Box-mu^2)(psi/R)Y = (1/R)(-psi_tt+psi_ss-V psi)", "pass": true}
+PASS S1b native V_l(y) = 2(y-h)[mu^2+L/(beta y)] + (y-h)^2/D + 2y(y-h)(hy-C)/D^2  {"name": "S1b native V_l(y) = 2(y-h)[mu^2+L/(beta y)] + (y-h)^2/D + 2y(y-h)(hy-C)/D^2", "pass": true}
+PASS S1c dVb/dy numerator has only positive coefficients in (w=y-h, t=h-3/2)  {"name": "S1c dVb/dy numerator has only positive coefficients in (w=y-h, t=h-3/2)", "pass": true, "numerator": "8*(32*h**2*w**3 + 12*h*w**2 + h - 4*w**3 + 3*w)", "denominator": "(8*h*w + 4*w**2 + 1)**3", "n_coeffs": 8}
+PASS S1c dVa/dy = 2 mu^2 + 2 L h/(beta y^2) >= 0  {"name": "S1c dVa/dy = 2 mu^2 + 2 L h/(beta y^2) >= 0", "pass": true, "dVa": "2*L*h/(beta*y**2) + 2*mu**2"}
+PASS S1d horizon slope dV/dy(h) = 2mu^2 + 2L/(beta h) + 8h  {"name": "S1d horizon slope dV/dy(h) = 2mu^2 + 2L/(beta h) + 8h", "pass": true, "series_at_horizon": "2*L*w/(beta*h) - 2*L*w**2/(beta*h**2) - 96*h**2*w**2 + 8*h*w + 2*mu**2*w + 12*w**2"}
+PASS S1d massless l=0 part Vb = 1 - (h^2+C)/y^2 + O(y^-3)  {"name": "S1d massless l=0 part Vb = 1 - (h^2+C)/y^2 + O(y^-3)", "pass": true, "series_at_infinity": "4*epsilon**3*h**3 - epsilon**3*h - 2*epsilon**2*h**2 + epsilon**2/4 + 1"}
+PASS S1e 4h^2 D - y^2 = (4h^2-1)(y^2-h^2)  [gives ds/dy >= 1/(4h(y-h)), y - h <= 2h e^{4hs}]  {"name": "S1e 4h^2 D - y^2 = (4h^2-1)(y^2-h^2)  [gives ds/dy >= 1/(4h(y-h)), y - h <= 2h e^{4hs}]", "pass": true}
+PASS S1e bounds used for J0: D-2hw=w^2+1/4, 4hD-(h+w) has positive coefficients (h>=3/2), D-(1/4+hw)=hw+w^2  {"name": "S1e bounds used for J0: D-2hw=w^2+1/4, 4hD-(h+w) has positive coefficients (h>=3/2), D-(1/4+hw)=hw+w^2", "pass": true}
+PASS S1f Pruefer: theta' = k - (V/k) sin^2 theta  {"name": "S1f Pruefer: theta' = k - (V/k) sin^2 theta", "pass": true, "rho_prime": "V*rho*sin(2*theta)/(2*k)"}
+PASS S1f W(psi, d_E psi) = -rho^2 eta/(2k^2) + rho^2 sin(2 theta)/(4k^3)  [dwell identity]  {"name": "S1f W(psi, d_E psi) = -rho^2 eta/(2k^2) + rho^2 sin(2 theta)/(4k^3)  [dwell identity]", "pass": true}
+PASS S1g reservoir delay tau = 2a + (4 w^2 m_E - 2m)/(w^2+m^2)  {"name": "S1g reservoir delay tau = 2a + (4 w^2 m_E - 2m)/(w^2+m^2)", "pass": true, "derived": "2*(a*(mm**2 + omega**2) + 2*m_E*omega**2 - mm)/(mm**2 + omega**2)"}
+
+====================================================================================================
+S2 method A calibration on the exponential wall V = lam^2 e^{2s}
+====================================================================================================
+k=  0.05 delta=3.153285847173 exact(principal)=-3.129899460007 winding=1.000000000000 tau=0.237860385669 exact=0.237860385669
+k=  0.30 delta=3.231839617590 exact(principal)=-3.051345689590 winding=1.000000000000 tau=0.432784574345 exact=0.432784574345
+k=  1.00 delta=3.924606373774 exact(principal)=-2.358578933405 winding=1.000000000000 tau=1.575595002364 exact=1.575595002365
+k=  3.00 delta=9.407177279087 exact(principal)=3.123991971907 winding=1.000000000000 tau=3.602255782541 exact=3.602255782540
+k= 10.00 delta=44.610362213248 exact(principal)=38.327176906069 winding=1.000000000000 tau=5.993132888405 exact=5.993132888463
+k= 30.00 delta=190.367506952326 exact(principal)=184.084321645149 winding=1.000000000000 tau=8.188874330250 exact=8.188874330216
+PASS S2 method A exp-wall: delta = exact + 2pi (branch delta(0+)=pi), |tau err| small  {"name": "S2 method A exp-wall: delta = exact + 2pi (branch delta(0+)=pi), |tau err| small", "pass": true, "max_winding_dev": 4.0600856010541975e-13, "max_tau_err": 5.731060070957028e-11}
+
+====================================================================================================
+S3 native grid (method A)
+====================================================================================================
+d=2 mu=0.3 l=0 a+=0.7173026282 lam=0.3593250243 cinf=1.0 s*=0.4090559573
+   k=  0.010 delta=    3.1497741759 tau=  0.8182328754 geo=1.7e-12
+   k=  0.050 delta=    3.1825486722 tau=  0.8211382528 geo=1.5e-12
+   k=  0.200 delta=    3.3084654526 tau=  0.8671189740 geo=1.3e-12
+   k=  0.500 delta=    3.6035734766 tau=  1.1462173652 geo=1.1e-12
+   k=  1.000 delta=    4.4535692926 tau=  2.5013407409 geo=1.6e-12
+   k=  2.000 delta=    8.9818740208 tau=  5.1235202238 geo=5.2e-13
+   k=  5.000 delta=   27.2478386275 tau=  6.7635927700 geo=-1.7e-14
+   k= 10.000 delta=   64.6668851332 tau=  8.0717193726 geo=4.0e-14
+   k= 20.000 delta=  152.9589065209 tau=  9.4348127425 geo=3.3e-14
+   k= 40.000 delta=  357.0145741033 tau= 10.8140393661 geo=-2.4e-14
+d=2 mu=0.3 l=1 a+=0.7173026282 lam=0.3593250243 cinf=301.0 s*=-0.6478300341
+   k=  0.010 delta=    3.1286360878 tau= -1.2956495864 geo=4.7e-13
+   k=  0.050 delta=    3.0768140171 tau= -1.2953980755 geo=9.9e-13
+   k=  0.200 delta=    2.8827396133 tau= -1.2914808726 geo=5.6e-13
+   k=  0.500 delta=    2.4980779495 tau= -1.2699725419 geo=6.7e-13
+   k=  1.000 delta=    1.8792938926 tau= -1.1985088985 geo=2.9e-13
+   k=  2.000 delta=    0.7879965680 tau= -0.9714195727 geo=-1.3e-13
+   k=  5.000 delta=   -0.9004048587 tau= -0.1417318077 geo=1.9e-14
+   k= 10.000 delta=    2.3275234895 tau=  1.5278478012 geo=-3.1e-14
+   k= 20.000 delta=   77.7041975624 tau= 14.1629399539 geo=-2.4e-15
+   k= 40.000 delta=  318.8750828010 tau= 11.6435044802 geo=-1.7e-14
+d=2 mu=1.0 l=0 a+=0.7173026282 lam=1.1977500809 cinf=1.0 s*=0.1588176329
+   k=  0.010 delta=    3.1447691736 tau=  0.3176854610 geo=3.9e-13
+   k=  0.050 delta=    3.1574953332 tau=  0.3188903193 geo=4.4e-13
+   k=  0.200 delta=    3.2064601156 tau=  0.3377601935 geo=3.5e-13
+   k=  0.500 delta=    3.3215073779 tau=  0.4449418312 geo=2.4e-13
+   k=  1.000 delta=    3.6321377174 tau=  0.8466166268 geo=3.0e-13
+   k=  2.000 delta=    5.1975849774 tau=  2.3530567796 geo=2.3e-13
+   k=  5.000 delta=   15.6020922889 tau=  4.2686421588 geo=-9.5e-15
+   k= 10.000 delta=   40.7781931533 tau=  5.6441891859 geo=-2.4e-15
+   k= 20.000 delta=  104.8943543891 tau=  7.0221099086 geo=-2.4e-15
+   k= 40.000 delta=  260.7437704402 tau=  8.4049152616 geo=-2.4e-15
+d=2 mu=1.0 l=1 a+=0.7173026282 lam=1.1977500809 cinf=301.0 s*=-0.6494587019
+   k=  0.010 delta=    3.1286035144 tau= -1.2989069366 geo=4.9e-13
+   k=  0.050 delta=    3.0766511443 tau= -1.2986557730 geo=5.5e-13
+   k=  0.200 delta=    2.8820877601 tau= -1.2947439999 geo=5.4e-13
+   k=  0.500 delta=    2.4964432422 tau= -1.2732661508 geo=6.1e-13
+   k=  1.000 delta=    1.8759880252 tau= -1.2019124026 geo=4.0e-13
+   k=  2.000 delta=    0.7810868310 tau= -0.9752784947 geo=-9.5e-14
+   k=  5.000 delta=   -0.9235376239 tau= -0.1493867561 geo=-3.8e-14
+   k= 10.000 delta=    2.2213305282 tau=  1.4954537833 geo=2.6e-14
+   k= 20.000 delta=   54.2699350161 tau=  9.1761815882 geo=-1.7e-14
+   k= 40.000 delta=  232.1329508456 tau=  8.9684783765 geo=-5.2e-14
+d=3 mu=0.3 l=0 a+=0.7740912277 lam=0.3732779407 cinf=1.0 s*=0.6116189879
+   k=  0.010 delta=    3.1538253411 tau=  1.2233302977 geo=5.1e-13
+   k=  0.050 delta=    3.2027930364 tau=  1.2255477254 geo=4.4e-13
+   k=  0.200 delta=    3.3887203586 tau=  1.2606234405 geo=2.9e-13
+   k=  0.500 delta=    3.7935197640 tau=  1.4727288772 geo=3.4e-13
+   k=  1.000 delta=    4.7375601940 tau=  2.4846788197 geo=4.7e-13
+   k=  2.000 delta=    9.0290520272 tau=  5.0094144690 geo=4.5e-13
+   k=  5.000 delta=   26.9271010275 tau=  6.6571258259 geo=5.1e-13
+   k= 10.000 delta=   63.9355797303 tau=  7.9920073765 geo=-7.5e-14
+   k= 20.000 delta=  151.4502897375 tau=  9.3578583207 geo=2.4e-14
+   k= 40.000 delta=  353.9745003531 tau= 10.7376572581 geo=6.0e-14
+d=3 mu=0.3 l=1 a+=0.7740912277 lam=0.3732779407 cinf=2413.0 s*=-0.4921677657
+   k=  0.010 delta=    3.1317493057 tau= -0.9843332937 geo=6.1e-13
+   k=  0.050 delta=    3.0923768093 tau= -0.9842795961 geo=4.8e-13
+   k=  0.200 delta=    2.9447851736 tau= -0.9834415596 geo=6.4e-13
+   k=  0.500 delta=    2.6503531017 tau= -0.9787825677 geo=5.4e-13
+   k=  1.000 delta=    2.1645868970 tau= -0.9625968743 geo=6.4e-13
+   k=  2.000 delta=    1.2287741949 tau= -0.9039983347 geo=1.5e-13
+   k=  5.000 delta=   -1.0971065654 tau= -0.6362304735 geo=-1.4e-13
+   k= 10.000 delta=   -3.0780471786 tau= -0.1540987718 geo=-2.6e-14
+   k= 20.000 delta=    0.4168429720 tau=  0.8751764616 geo=-2.6e-14
+   k= 40.000 delta=   46.8919552948 tau=  4.4501450656 geo=-5.4e-14
+d=3 mu=1.0 l=0 a+=0.7740912277 lam=1.2442598022 cinf=1.0 s*=0.3432809551
+   k=  0.010 delta=    3.1484583745 tau=  0.6865924577 geo=1.9e-13
+   k=  0.050 delta=    3.1759334786 tau=  0.6873257372 geo=1.7e-13
+   k=  0.200 delta=    3.2797211348 tau=  0.6988184693 geo=1.7e-13
+   k=  0.500 delta=    3.4977486275 tau=  0.7643989210 geo=1.5e-13
+   k=  1.000 delta=    3.9346256011 tau=  1.0150320381 geo=2.4e-13
+   k=  2.000 delta=    5.4465120263 tau=  2.1319976089 geo=7.0e-13
+   k=  5.000 delta=   15.4051630412 tau=  4.1569826763 geo=7.8e-13
+   k= 10.000 delta=   40.1058671592 tau=  5.5582304951 geo=-4.3e-15
+   k= 20.000 delta=  103.4142382285 tau=  6.9436839176 geo=2.4e-14
+   k= 40.000 delta=  257.7177502802 tau=  8.3281778668 geo=6.7e-14
+d=3 mu=1.0 l=1 a+=0.7740912277 lam=1.2442598022 cinf=2413.0 s*=-0.4923737895
+   k=  0.010 delta=    3.1317451853 tau= -0.9847453419 geo=6.4e-13
+   k=  0.050 delta=    3.0923562067 tau= -0.9846916571 geo=4.9e-13
+   k=  0.200 delta=    2.9447027498 tau= -0.9838538209 geo=5.0e-13
+   k=  0.500 delta=    2.6501468553 tau= -0.9791959513 geo=8.3e-13
+   k=  1.000 delta=    2.1641730667 tau= -0.9630142746 geo=5.3e-13
+   k=  2.000 delta=    1.2279357816 tau= -0.9044319346 geo=2.4e-13
+   k=  5.000 delta=   -1.0993961045 tau= -0.6367824652 geo=-1.0e-13
+   k= 10.000 delta=   -3.0840812622 tau= -0.1550915269 geo=1.0e-14
+   k= 20.000 delta=    0.3934212197 tau=  0.8724312131 geo=-4.3e-15
+   k= 40.000 delta=   46.5999459139 tau=  4.3972597415 geo=-3.3e-14
+d=5 mu=0.3 l=0 a+=0.9664277219 lam=0.4170815148 cinf=1.0 s*=0.7560385524
+   k=  0.010 delta=    3.1567136592 tau=  1.5121474811 geo=1.9e-13
+   k=  0.050 delta=    3.2172258427 tau=  1.5138375880 geo=9.5e-15
+   k=  0.200 delta=    3.4458962479 tau=  1.5405154206 geo=-8.3e-14
+   k=  0.500 delta=    3.9281052172 tau=  1.6996501346 geo=1.9e-13
+   k=  1.000 delta=    4.9277295514 tau=  2.4188325030 geo=-8.3e-13
+   k=  2.000 delta=    8.8154256292 tau=  4.8684183199 geo=-5.9e-13
+   k=  5.000 delta=   25.9068859059 tau=  6.4415354433 geo=-1.3e-12
+   k= 10.000 delta=   61.7563998011 tau=  7.7619812790 geo=1.3e-12
+   k= 20.000 delta=  147.0318270984 tau=  9.1349673640 geo=1.2e-13
+   k= 40.000 delta=  345.1077447338 tau= 10.5154923433 geo=-2.6e-14
+d=5 mu=0.3 l=1 a+=0.9664277219 lam=0.4170815148 cinf=25933.0 s*=-0.3395372856
+   k=  0.010 delta=    3.1348019091 tau= -0.6790741897 geo=1.0e-12
+   k=  0.050 delta=    3.1076390840 tau= -0.6790650333 geo=1.0e-12
+   k=  0.200 delta=    3.0057879112 tau= -0.6789220160 geo=6.3e-13
+   k=  0.500 delta=    2.8022141195 tau= -0.6781229343 geo=4.8e-13
+   k=  1.000 delta=    2.4637828937 tau= -0.6752939184 geo=6.4e-13
+   k=  2.000 delta=    1.7934007226 tau= -0.6643484819 geo=6.0e-13
+   k=  5.000 delta=   -0.1129098103 tau= -0.6005581810 geo=-1.1e-13
+   k= 10.000 delta=   -2.7655510950 tau= -0.4585099050 geo=-1.0e-13
+   k= 20.000 delta=   -5.9016377477 tau= -0.1685549415 geo=-1.2e-14
+   k= 40.000 delta=   -3.4709112271 tau=  0.4142982060 geo=-1.2e-14
+d=5 mu=1.0 l=0 a+=0.9664277219 lam=1.3902717158 cinf=1.0 s*=0.4628079408
+   k=  0.010 delta=    3.1508488751 tau=  0.9256346910 geo=-1.2e-12
+   k=  0.050 delta=    3.1878812856 tau=  0.9260861909 geo=-8.4e-13
+   k=  0.200 delta=    3.3272181959 tau=  0.9331592162 geo=-6.9e-14
+   k=  0.500 delta=    3.6123144342 tau=  0.9734054784 geo=-1.8e-13
+   k=  1.000 delta=    4.1323524417 tau=  1.1259043993 geo=-5.6e-13
+   k=  2.000 delta=    5.5660130991 tau=  1.8405776539 geo=-4.5e-13
+   k=  5.000 delta=   14.6148035829 tau=  3.8502415378 geo=-4.3e-13
+   k= 10.000 delta=   38.0407709565 tau=  5.3197361148 geo=3.0e-13
+   k= 20.000 delta=   99.0507492599 tau=  6.7178442259 geo=3.8e-14
+   k= 40.000 delta=  248.8779504346 tau=  8.1053276281 geo=-1.2e-14
+d=5 mu=1.0 l=1 a+=0.9664277219 lam=1.3902717158 cinf=25933.0 s*=-0.3395565433
+   k=  0.010 delta=    3.1348015240 tau= -0.6791127052 geo=1.0e-12
+   k=  0.050 delta=    3.1076371582 tau= -0.6791035490 geo=9.8e-13
+   k=  0.200 delta=    3.0057802077 tau= -0.6789605370 geo=6.3e-13
+   k=  0.500 delta=    2.8021948560 tau= -0.6781614846 geo=4.8e-13
+   k=  1.000 delta=    2.4637443318 tau= -0.6753325734 geo=6.1e-13
+   k=  2.000 delta=    1.7933233193 tau= -0.6643875564 geo=6.1e-13
+   k=  5.000 delta=   -0.1131082449 tau= -0.6006002287 geo=-1.0e-13
+   k= 10.000 delta=   -2.7659839935 tau= -0.4585629306 geo=-1.1e-13
+   k= 20.000 delta=   -5.9027915816 tau= -0.1686490941 geo=-1.2e-14
+   k= 40.000 delta=   -3.4750056016 tau=  0.4140911778 geo=-1.9e-14
+PASS S3 tortoise closed form vs integrated geometry ODE (relative mismatch at s_L)  {"name": "S3 tortoise closed form vs integrated geometry ODE (relative mismatch at s_L)", "pass": true, "max_rel": 1.6602597575420817e-12}
+PASS S3 low-frequency law tau(0+)=2s_*, (delta-pi-2s_*k)/k^3 ~ const  {"name": "S3 low-frequency law tau(0+)=2s_*, (delta-pi-2s_*k)/k^3 ~ const", "pass": true, "rows": [{"d": 2, "mu": 0.3, "l": 0, "tau(0.01)-2s*": 0.0001209607829544268, "c3(k=0.01)": 0.40319746018313557, "c3(k=0.05)": 0.40338291117192326}, {"d": 2, "mu": 0.3, "l": 1, "tau(0.01)-2s*": 1.0481744585177921e-05, "c3(k=0.01)": 0.03493925827824373, "c3(k=0.05)": 0.03493518604857914}, {"d": 2, "mu": 1.0, "l
+
+====================================================================================================
+S4 turning-point bounds, band averages, pointwise lower bound, WKB delay
+====================================================================================================
+PASS S4 XP-05a turning-point bounds pi+2ks_t-2I_t/k < delta < 2pi+2ks_t on the whole native grid  {"name": "S4 XP-05a turning-point bounds pi+2ks_t-2I_t/k < delta < 2pi+2ks_t on the whole native grid", "pass": true, "n": 120, "min_margin_low": 0.01662364032024355, "min_margin_up": 1.9481844450097325}
+hf mu=0.3 l=0 k=5 delta=27.2478386275 tau=6.7635927700 tau-2log(2k/lam)=+1.114e-01 (0.1s)
+hf mu=0.3 l=0 k=10 delta=64.6668851332 tau=8.0717193726 tau-2log(2k/lam)=+3.320e-02 (0.1s)
+hf mu=0.3 l=0 k=20 delta=152.9589065209 tau=9.4348127425 tau-2log(2k/lam)=+9.998e-03 (0.2s)
+hf mu=0.3 l=0 k=40 delta=357.0145741033 tau=10.8140393661 tau-2log(2k/lam)=+2.930e-03 (0.3s)
+hf mu=0.3 l=0 k=80 delta=820.4249206483 tau=12.1982441766 tau-2log(2k/lam)=+8.407e-04 (0.5s)
+hf mu=0.3 l=0 k=160 delta=1858.0598425000 tau=13.5839350981 tau-2log(2k/lam)=+2.372e-04 (1.0s)
+hf mu=0.3 l=0 k=320 delta=4155.0856345093 tau=14.9700583078 tau-2log(2k/lam)=+6.608e-05 (2.0s)
+hf mu=0.3 l=0 k=640 delta=9192.7225915283 tau=16.3563048052 tau-2log(2k/lam)=+1.821e-05 (4.1s)
+hf mu=0.3 l=0 k=1280 delta=20155.2088610293 tau=17.7425859313 tau-2log(2k/lam)=+4.976e-06 (8.1s)
+hf mu=0.3 l=1 k=5 delta=-0.9004048587 tau=-0.1417318077 tau-2log(2k/lam)=-6.794e+00 (0.1s)
+hf mu=0.3 l=1 k=10 delta=2.3275234895 tau=1.5278478012 tau-2log(2k/lam)=-6.511e+00 (0.1s)
+hf mu=0.3 l=1 k=20 delta=77.7041975624 tau=14.1629399539 tau-2log(2k/lam)=+4.738e+00 (0.2s)
+hf mu=0.3 l=1 k=40 delta=318.8750828010 tau=11.6435044802 tau-2log(2k/lam)=+8.324e-01 (0.4s)
+hf mu=0.3 l=1 k=80 delta=799.2388814728 tau=12.4204505546 tau-2log(2k/lam)=+2.230e-01 (0.7s)
+hf mu=0.3 l=1 k=160 delta=1846.2345207505 tau=13.6464303816 tau-2log(2k/lam)=+6.273e-02 (1.3s)
+hf mu=0.3 l=1 k=320 delta=4148.5328435234 tau=14.9876280447 tau-2log(2k/lam)=+1.764e-02 (2.4s)
+hf mu=0.3 l=1 k=640 delta=9189.1226687683 tau=16.3611988171 tau-2log(2k/lam)=+4.912e-03 (4.7s)
+hf mu=0.3 l=1 k=1280 delta=20153.2466386709 tau=17.7439359203 tau-2log(2k/lam)=+1.355e-03 (9.3s)
+hf mu=1.0 l=0 k=5 delta=15.6020922889 tau=4.2686421588 tau-2log(2k/lam)=+2.436e-02 (0.1s)
+hf mu=1.0 l=0 k=10 delta=40.7781931533 tau=5.6441891859 tau-2log(2k/lam)=+1.361e-02 (0.1s)
+hf mu=1.0 l=0 k=20 delta=104.8943543891 tau=7.0221099086 tau-2log(2k/lam)=+5.241e-03 (0.1s)
+hf mu=1.0 l=0 k=40 delta=260.7437704402 tau=8.4049152616 tau-2log(2k/lam)=+1.752e-03 (0.2s)
+hf mu=1.0 l=0 k=80 delta=627.8127584098 tau=9.7900047677 tau-2log(2k/lam)=+5.469e-04 (0.5s)
+hf mu=1.0 l=0 k=160 delta=1472.8002848563 tau=11.1759161021 tau-2log(2k/lam)=+1.638e-04 (1.0s)
+hf mu=1.0 l=0 k=320 delta=3384.5489091123 tau=12.5620943559 tau-2log(2k/lam)=+4.773e-05 (1.9s)
+hf mu=1.0 l=0 k=640 delta=7651.6403366069 tau=13.9483546099 tau-2log(2k/lam)=+1.362e-05 (3.8s)
+hf mu=1.0 l=0 k=1280 delta=17073.0399492520 tau=15.3346391746 tau-2log(2k/lam)=+3.828e-06 (7.7s)
+hf mu=1.0 l=1 k=5 delta=-0.9235376239 tau=-0.1493867561 tau-2log(2k/lam)=-4.394e+00 (0.1s)
+hf mu=1.0 l=1 k=10 delta=2.2213305282 tau=1.4954537833 tau-2log(2k/lam)=-4.135e+00 (0.1s)
+hf mu=1.0 l=1 k=20 delta=54.2699350161 tau=9.1761815882 tau-2log(2k/lam)=+2.159e+00 (0.2s)
+hf mu=1.0 l=1 k=40 delta=232.1329508456 tau=8.9684783765 tau-2log(2k/lam)=+5.653e-01 (0.3s)
+hf mu=1.0 l=1 k=80 delta=611.1995860492 tau=9.9535733467 tau-2log(2k/lam)=+1.641e-01 (0.6s)
+hf mu=1.0 l=1 k=160 delta=1463.2395879750 tau=11.2241678277 tau-2log(2k/lam)=+4.842e-02 (1.1s)
+hf mu=1.0 l=1 k=320 delta=3379.1257439321 tau=12.5761284109 tau-2log(2k/lam)=+1.408e-02 (2.2s)
+hf mu=1.0 l=1 k=640 delta=7648.6048897061 tau=13.9523662783 tau-2log(2k/lam)=+4.025e-03 (4.2s)
+hf mu=1.0 l=1 k=1280 delta=17071.3599223515 tau=15.3357686768 tau-2log(2k/lam)=+1.133e-03 (8.4s)
+PASS S4 band-averaged delay inside the exact XP-05a interval for K=5..640  {"name": "S4 band-averaged delay inside the exact XP-05a interval for K=5..640", "pass": true, "thetas": [[0.3, 0, 5, -0.554711], [0.3, 0, 10, -0.595613], [0.3, 0, 20, -0.608326], [0.3, 0, 40, -0.612145], [0.3, 0, 80, -0.613261], [0.3, 0, 160, -0.613581], [0.3, 0, 320, -0.613671], [0.3, 0, 640, -0.613696], [0.3, 1, 5, -7.392935], [0.3, 1, 10, -1.887147], [0.3, 1, 20, 1.247435], [0.3, 1, 40, -0.188
+PASS S4 asymptotic band constant theta = <tau>_[K,2K] - 2log(K/lam) - 4log2 in (-2,1) for K>=80  {"name": "S4 asymptotic band constant theta = <tau>_[K,2K] - 2log(K/lam) - 4log2 in (-2,1) for K>=80", "pass": true, "thetas": [-0.6132613484265192, -0.6135810326344409, -0.61367110312856, -0.6136961588372571, -0.4962523806019039, -0.5806277153620201, -0.6044433899225439, -0.6111372519596756, -0.6134081823402546, -0.6136177224405959, -0.6136802742402736, -0.6136984515228097, -0.5252522388485676, -
+PASS S4 XP-05b pointwise lower bound tau >= 2b - (2/k^2)int V - 1/sqrt(k^2-V(b)) >= explicit-constant form  {"name": "S4 XP-05b pointwise lower bound tau >= 2b - (2/k^2)int V - 1/sqrt(k^2-V(b)) >= explicit-constant form", "pass": true, "n": 90, "min_gap": 2.414257174508137}
+PASS S4 proof ingredients: int_{-inf}^0 (V-2mu^2(y-h)) ds <= J0, 2s >= log((y-h)/a+), y-h <= 2h e^{4hs}  {"name": "S4 proof ingredients: int_{-inf}^0 (V-2mu^2(y-h)) ds <= J0, 2s >= log((y-h)/a+), y-h <= 2h e^{4hs}", "pass": true, "rows": [{"geo": [2, 0.3, 0], "int_{-inf}^0 (V - mass term) ds": 0.4009299756443506, "J0_bound": 6.166666666666667, "ok": true}, {"geo": [2, 0.3, 1], "int_{-inf}^0 (V - mass term) ds": 26.546728182897205, "J0_bound": 106.16666666666667, "ok": true}, {"geo": [2, 1.0, 0], "int
+WKB mu=0.3 l=0 k=40 tau=10.81403937 tau_wkb=10.81393510
+WKB mu=0.3 l=0 k=160 tau=13.58393510 tau_wkb=13.58392859
+WKB mu=0.3 l=0 k=640 tau=16.35630481 tau_wkb=16.35630440
+WKB mu=0.3 l=1 k=40 tau=11.64350448 tau_wkb=11.64335784
+WKB mu=0.3 l=1 k=160 tau=13.64643038 tau_wkb=13.64642375
+WKB mu=0.3 l=1 k=640 tau=16.36119882 tau_wkb=16.36119841
+WKB mu=1.0 l=0 k=40 tau=8.40491526 tau_wkb=8.40481099
+WKB mu=1.0 l=0 k=160 tau=11.17591610 tau_wkb=11.17590959
+WKB mu=1.0 l=0 k=640 tau=13.94835461 tau_wkb=13.94835420
+WKB mu=1.0 l=1 k=40 tau=8.96847838 tau_wkb=8.96832996
+WKB mu=1.0 l=1 k=160 tau=11.22416783 tau_wkb=11.22416120
+WKB mu=1.0 l=1 k=640 tau=13.95236628 tau_wkb=13.95236587
+
+====================================================================================================
+S5 high-frequency conjecture table and tolerance convergence
+====================================================================================================
+d=2 mu=0.3 l=0 k=    5 tau=6.7635927700 tau-2log(2k/lam)=+1.1137e-01
+d=2 mu=0.3 l=0 k=   10 tau=8.0717193726 tau-2log(2k/lam)=+3.3199e-02
+d=2 mu=0.3 l=0 k=   20 tau=9.4348127425 tau-2log(2k/lam)=+9.9980e-03
+d=2 mu=0.3 l=0 k=   40 tau=10.8140393661 tau-2log(2k/lam)=+2.9302e-03
+d=2 mu=0.3 l=0 k=   80 tau=12.1982441766 tau-2log(2k/lam)=+8.4067e-04
+d=2 mu=0.3 l=0 k=  160 tau=13.5839350981 tau-2log(2k/lam)=+2.3723e-04
+d=2 mu=0.3 l=0 k=  320 tau=14.9700583078 tau-2log(2k/lam)=+6.6075e-05
+d=2 mu=0.3 l=0 k=  640 tau=16.3563048052 tau-2log(2k/lam)=+1.8211e-05
+d=2 mu=0.3 l=0 k= 1280 tau=17.7425859313 tau-2log(2k/lam)=+4.9763e-06
+d=2 mu=0.3 l=1 k=    5 tau=-0.1417318077 tau-2log(2k/lam)=-6.7940e+00
+d=2 mu=0.3 l=1 k=   10 tau=1.5278478012 tau-2log(2k/lam)=-6.5107e+00
+d=2 mu=0.3 l=1 k=   20 tau=14.1629399539 tau-2log(2k/lam)=+4.7381e+00
+d=2 mu=0.3 l=1 k=   40 tau=11.6435044802 tau-2log(2k/lam)=+8.3240e-01
+d=2 mu=0.3 l=1 k=   80 tau=12.4204505546 tau-2log(2k/lam)=+2.2305e-01
+d=2 mu=0.3 l=1 k=  160 tau=13.6464303816 tau-2log(2k/lam)=+6.2733e-02
+d=2 mu=0.3 l=1 k=  320 tau=14.9876280447 tau-2log(2k/lam)=+1.7636e-02
+d=2 mu=0.3 l=1 k=  640 tau=16.3611988171 tau-2log(2k/lam)=+4.9122e-03
+d=2 mu=0.3 l=1 k= 1280 tau=17.7439359203 tau-2log(2k/lam)=+1.3550e-03
+d=2 mu=1.0 l=0 k=    5 tau=4.2686421588 tau-2log(2k/lam)=+2.4362e-02
+d=2 mu=1.0 l=0 k=   10 tau=5.6441891859 tau-2log(2k/lam)=+1.3614e-02
+d=2 mu=1.0 l=0 k=   20 tau=7.0221099086 tau-2log(2k/lam)=+5.2407e-03
+d=2 mu=1.0 l=0 k=   40 tau=8.4049152616 tau-2log(2k/lam)=+1.7517e-03
+d=2 mu=1.0 l=0 k=   80 tau=9.7900047677 tau-2log(2k/lam)=+5.4687e-04
+d=2 mu=1.0 l=0 k=  160 tau=11.1759161021 tau-2log(2k/lam)=+1.6384e-04
+d=2 mu=1.0 l=0 k=  320 tau=12.5620943559 tau-2log(2k/lam)=+4.7732e-05
+d=2 mu=1.0 l=0 k=  640 tau=13.9483546099 tau-2log(2k/lam)=+1.3625e-05
+d=2 mu=1.0 l=0 k= 1280 tau=15.3346391746 tau-2log(2k/lam)=+3.8283e-06
+d=2 mu=1.0 l=1 k=    5 tau=-0.1493867561 tau-2log(2k/lam)=-4.3937e+00
+d=2 mu=1.0 l=1 k=   10 tau=1.4954537833 tau-2log(2k/lam)=-4.1351e+00
+d=2 mu=1.0 l=1 k=   20 tau=9.1761815882 tau-2log(2k/lam)=+2.1593e+00
+d=2 mu=1.0 l=1 k=   40 tau=8.9684783765 tau-2log(2k/lam)=+5.6531e-01
+d=2 mu=1.0 l=1 k=   80 tau=9.9535733467 tau-2log(2k/lam)=+1.6412e-01
+d=2 mu=1.0 l=1 k=  160 tau=11.2241678277 tau-2log(2k/lam)=+4.8416e-02
+d=2 mu=1.0 l=1 k=  320 tau=12.5761284109 tau-2log(2k/lam)=+1.4082e-02
+d=2 mu=1.0 l=1 k=  640 tau=13.9523662783 tau-2log(2k/lam)=+4.0253e-03
+d=2 mu=1.0 l=1 k= 1280 tau=15.3357686768 tau-2log(2k/lam)=+1.1333e-03
+d=3 mu=0.3 l=0 k=   40 tau=10.7376572581 tau-2log(2k/lam)=+2.7400e-03
+d=3 mu=0.3 l=0 k=  160 tau=13.5077313200 tau-2log(2k/lam)=+2.2535e-04
+d=3 mu=1.0 l=0 k=   40 tau=8.3281778668 tau-2log(2k/lam)=+1.2062e-03
+d=3 mu=1.0 l=0 k=  160 tau=11.0996904738 tau-2log(2k/lam)=+1.3012e-04
+d=5 mu=0.3 l=0 k=   40 tau=10.5154923433 tau-2log(2k/lam)=+2.4919e-03
+d=5 mu=0.3 l=0 k=  160 tau=13.2857990540 tau-2log(2k/lam)=+2.0987e-04
+d=5 mu=1.0 l=0 k=   40 tau=8.1053276281 tau-2log(2k/lam)=+2.7277e-04
+d=5 mu=1.0 l=0 k=  160 tau=10.8777164141 tau-2log(2k/lam)=+7.2837e-05
+PASS S5 conjecture XP-C1 evidence: |tau-2log(2k/lam)| decreasing, <2e-3 at k=1280 (all four d=2 configs)  {"name": "S5 conjecture XP-C1 evidence: |tau-2log(2k/lam)| decreasing, <2e-3 at k=1280 (all four d=2 configs)", "pass": true, "rows": [{"mu": 0.3, "l": 0, "resid_320": 6.607505887146203e-05, "resid_1280": 4.976319797123097e-06, "decay_exponent": 1.8654773493400227}, {"mu": 0.3, "l": 1, "resid_320": 0.017635811972027682, "resid_1280": 0.0013549653769402425, "decay_exponent": 1.8510900540881914}, {"
+PASS S5 rtol 1e-10 vs 1e-12 agreement at k=640,1280  {"name": "S5 rtol 1e-10 vs 1e-12 agreement at k=640,1280", "pass": true, "rows": [{"mu": 0.3, "l": 0, "k": 640, "d_delta": 1.5352270565927029e-09, "d_tau": -2.661525400071696e-08}, {"mu": 0.3, "l": 0, "k": 1280, "d_delta": 5.486072041094303e-08, "d_tau": -3.169780242728848e-07}, {"mu": 0.3, "l": 1, "k": 640, "d_delta": -4.874891601502895e-09, "d_tau": 1.74974950084561e-07}, {"mu": 0.3, "l": 1, "k"
+
+====================================================================================================
+S6 massless threshold control
+====================================================================================================
+d=2 l=0 w_th=1.000000 lim tau*kappa=3.11515917 lim (1-|R|^2)/nu=6.23031826 ratio=1.99999998 predicted 2/w_th=2.00000000
+   nu2=1e-02 tau*kappa=3.02157451 |R|_above=0.7320591152 leak/nu=4.64089452 flux-1=1.1e-13
+   nu2=1e-03 tau*kappa=3.09100002 |R|_above=0.9061758461 leak/nu=5.65558610 flux-1=4.3e-14
+   nu2=1e-04 tau*kappa=3.10808910 |R|_above=0.9693282546 leak/nu=6.04027349 flux-1=1.6e-14
+   nu2=1e-05 tau*kappa=3.11298118 |R|_above=0.9901973521 leak/nu=6.16935195 flux-1=5.8e-15
+   nu2=1e-06 tau*kappa=3.11447623 |R|_above=0.9968896875 leak/nu=6.21095089 flux-1=1.8e-15
+   nu2=1e-07 tau*kappa=3.11494378 |R|_above=0.9990153852 leak/nu=6.22418495 flux-1=8.9e-16
+d=2 l=1 w_th=17.349352 lim tau*kappa=54.50468301 lim (1-|R|^2)/nu=6.28318524 ratio=0.11527790 predicted 2/w_th=0.11527808
+   nu2=1e-02 tau*kappa=54.49663480 |R|_above=0.7304026911 leak/nu=4.66511909 flux-1=1.3e-12
+   nu2=1e-03 tau*kappa=54.50227460 |R|_above=0.9054294815 leak/nu=5.69834383 flux-1=5.5e-13
+   nu2=1e-04 tau*kappa=54.50388118 |R|_above=0.9690724263 leak/nu=6.08986326 flux-1=2.0e-13
+   nu2=1e-05 tau*kappa=54.50437204 |R|_above=0.9901145967 leak/nu=6.22117582 flux-1=7.2e-14
+   nu2=1e-06 tau*kappa=54.50452954 |R|_above=0.9968633370 leak/nu=6.26348737 flux-1=2.5e-14
+   nu2=1e-07 tau*kappa=54.50462896 |R|_above=0.9990070345 leak/nu=6.27694735 flux-1=9.3e-15
+d=3 l=0 w_th=1.000000 lim tau*kappa=3.14430782 lim (1-|R|^2)/nu=6.28861556 ratio=1.99999998 predicted 2/w_th=2.00000000
+   nu2=1e-02 tau*kappa=3.07229554 |R|_above=0.7298889248 leak/nu=4.67262157 flux-1=4.9e-14
+   nu2=1e-03 tau*kappa=3.12719092 |R|_above=0.9053394114 leak/nu=5.70350139 flux-1=2.0e-14
+   nu2=1e-04 tau*kappa=3.13949777 |R|_above=0.9690456975 leak/nu=6.09504362 flux-1=9.5e-15
+   nu2=1e-05 tau*kappa=3.14284816 |R|_above=0.9901060821 leak/nu=6.22650771 flux-1=3.6e-15
+   nu2=1e-06 tau*kappa=3.14385241 |R|_above=0.9968606299 leak/nu=6.26888453 flux-1=1.8e-15
+   nu2=1e-07 tau*kappa=3.14416442 |R|_above=0.9990061767 leak/nu=6.28236698 flux-1=2.2e-16
+PASS S6 XP-03b threshold reciprocity lim (1-|R|^2)/nu = (2/w_th) lim tau*kappa (d=2 l=0,1; d=3 l=0)  {"name": "S6 XP-03b threshold reciprocity lim (1-|R|^2)/nu = (2/w_th) lim tau*kappa (d=2 l=0,1; d=3 l=0)", "pass": true, "rows": [[2, 0, 1.9999999768659684, 2.0], [2, 1, 0.11527789714440013, 0.115278083540847], [3, 0, 1.9999999757444573, 2.0]]}
+PASS S6 flux identity |R|^2 + (nu/k)|T|^2 = 1 above threshold  {"name": "S6 flux identity |R|^2 + (nu/k)|T|^2 = 1 above threshold", "pass": true}
+
+====================================================================================================
+S7 method C: FDTD packet return on the native potential (d=2, mu=1, l=0)
+====================================================================================================
+FDTD dx=0.01 centroid=73.82300606 var=4.51463718 energy=2.6591711732 pre_gate_max=2.5e-05 (0.6s)
+FDTD dx=0.005 centroid=73.81511688 var=4.51352879 energy=2.6588033045 pre_gate_max=6.3e-06 (1.8s)
+FDTD dx=0.0025 centroid=73.81314495 var=4.51325216 energy=2.6587114008 pre_gate_max=1.6e-06 (6.0s)
+centroid FDTD(extrap)=73.81248768 predicted u0+<tau>_w-s_c=73.81248768 diff=4.55e-11
+variance FDTD(extrap)=4.51316000 predicted Var_F+Var_w(tau)=4.51316001 diff=-9.69e-09
+energy FDTD(extrap)=2.6586807719 incident=2.6586807764
+PASS S7 XP-04 mean-delay law: FDTD centroid = u0 + <tau>_w - s_c  {"name": "S7 XP-04 mean-delay law: FDTD centroid = u0 + <tau>_w - s_c", "pass": true, "fdtd": 73.81248767913249, "predicted": 73.812487679087, "diff": 4.5488945943361614e-11, "mean_tau": 3.812487679086994}
+PASS S7 XP-04 dispersion identity: FDTD variance = Var_F + Var_w(tau)  {"name": "S7 XP-04 dispersion identity: FDTD variance = Var_F + Var_w(tau)", "pass": true, "fdtd": 4.513159997988887, "predicted": 4.513160007675428, "diff": -9.686541346809463e-09, "var_tau": 0.013160007675427462}
+PASS S7 energy return (|R|=1): returned L2 energy = incident  {"name": "S7 energy return (|R|=1): returned L2 energy = incident", "pass": true, "ratio": 0.9999999983139496}
+
+====================================================================================================
+S8 KMS / FDR floors
+====================================================================================================
+PASS S8 0 <= coth(y)-1/y <= min(1,y/3) on a log grid (proved analytically; numerical spot check)  {"name": "S8 0 <= coth(y)-1/y <= min(1,y/3) on a log grid (proved analytically; numerical spot check)", "pass": true}
+PASS S8 int dw/|k-Mw^2-i g w|^2 = pi/(g k), int w^2 dw/|.|^2 = pi/(g M)  {"name": "S8 int dw/|k-Mw^2-i g w|^2 = pi/(g k), int w^2 dw/|.|^2 = pi/(g M)", "pass": true, "rows": [{"M": 1.0, "gamma": 1.0, "k": 1.0, "I0*gamma*k/pi-1": 0.0, "I2*gamma*M/pi-1": 0.0}, {"M": 0.42857142857142855, "gamma": 0.4, "k": 1.6666666666666667, "I0*gamma*k/pi-1": 0.0, "I2*gamma*M/pi-1": 1.9721522630525295e-31}, {"M": 10.0, "gamma": 0.5, "k": 2.0, "I0*gamma*k/pi-1": 0.0, "I2*gamma*M/pi-1": 1
+M=    0.01 Var(h)=2.2810974226 floor=0.4774648293 upper=17.9307573492
+M=    0.10 Var(h)=1.1962345194 floor=0.4774648293 upper=2.2227940813
+M=    1.00 Var(h)=0.6247612893 floor=0.4774648293 upper=0.6519977545
+M=   10.00 Var(h)=0.4945863257 floor=0.4774648293 upper=0.4949181218
+M=  100.00 Var(h)=0.4792067654 floor=0.4774648293 upper=0.4792101585
+M= 1000.00 Var(h)=0.4776393282 floor=0.4774648293 upper=0.4776393622
+PASS S8 XP-08c oscillator flywheel: T/k <= Var(h) <= T/k + beta hbar^2/(12M) for all M  {"name": "S8 XP-08c oscillator flywheel: T/k <= Var(h) <= T/k + beta hbar^2/(12M) for all M", "pass": true, "rows": [{"M": 0.01, "Var_h": 2.28109742257224, "floor_T/k": 0.477464829275686, "upper_T/k+beta/(12M)": 17.93075734921898, "ok": true, "excess_over_bound": 0.10334053538812822}, {"M": 0.1, "Var_h": 1.196234519393142, "floor_T/k": 0.477464829275686, "upper_T/k+beta/(12M)": 2.222794081270015, 
+
+====================================================================================================
+S9 exact controls
+====================================================================================================
+PASS S9-C1 echo all-pass: impulse autocorrelation = delta exactly, |R|^2=1, transient window variance 1-(1-r^2)r^{2N}  {"name": "S9-C1 echo all-pass: impulse autocorrelation = delta exactly, |R|^2=1, transient window variance 1-(1-r^2)r^{2N}", "pass": true, "autocorr": ["1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"], "window": ["1/9", "73/81", "721/729", "6553/6561", "59041/59049", "531433/531441"]}
+PASS S9-C2 DC SNR (H(0)m)^2/(H(0)^2 v_q) = m^2/v_q = 12 for every filter with H(0)!=0; high-pass kills both  {"name": "S9-C2 DC SNR (H(0)m)^2/(H(0)^2 v_q) = m^2/v_q = 12 for every filter with H(0)!=0; high-pass kills both", "pass": true, "rows": [{"filter": "lowpass(1/4,1/2,1/4)", "H(0)": "1", "mean": "2", "dc_var": "1/3", "white_var": "3/8", "snr_dc": "12"}, {"filter": "average8", "H(0)": "1", "mean": "2", "dc_var": "1/3", "white_var": "1/8", "snr_dc": "12"}, {"filter": "delay3", "H(0)": "1", "mean": "2
+PASS S9-C3 time-average of q + OU noise: Var = v_q + 2 v_n (T-1+e^{-T})/T^2 -> v_q  {"name": "S9-C3 time-average of q + OU noise: Var = v_q + 2 v_n (T-1+e^{-T})/T^2 -> v_q", "pass": true, "var": "v_q + 2*v_n/T - 2*v_n/T**2 + 2*v_n*exp(-T)/T**2", "limit": "v_q"}
+PASS S9-C4 beat: field noise only at |w| in [10,11] gives stress noise (1/pi)*2 at Omega=0, support |Omega|<=1 and [20,22]  {"name": "S9-C4 beat: field noise only at |w| in [10,11] gives stress noise (1/pi)*2 at Omega=0, support |Omega|<=1 and [20,22]", "pass": true, "SS_conv": {"0": "2", "1/2": "1", "1": "0", "3/2": "0", "19": "0", "20": "0", "21": "1", "22": "0", "23": "0"}}
+PASS S9-C5 rectification: two-ray mean focusing d<0 exact; all-pass keeps Var=1, lossy low-pass gives 1/(1+T)  {"name": "S9-C5 rectification: two-ray mean focusing d<0 exact; all-pass keeps Var=1, lossy low-pass gives 1/(1+T)", "pass": true, "rows": [{"lambda": "1/2", "E_Theta": "-52/35", "theta_det": "-4/3", "d": "-16/105", "neg": true}, {"lambda": "1", "E_Theta": "-10/3", "theta_det": "-2", "d": "-4/3", "neg": true}, {"lambda": "5/4", "E_Theta": "-136/11", "theta_det": "-8/3", "d": "-320/33", "neg": true
+PASS S9-C6 displaced thermal mode: Var(N) formula (Fock, cutoff 160) and excess Var(H) >= 2 T E  {"name": "S9-C6 displaced thermal mode: Var(N) formula (Fock, cutoff 160) and excess Var(H) >= 2 T E", "pass": true, "var_fock": 1.8740000000000006, "var_formula": 1.874, "excess": 1.314, "floor_2TE": 1.1654239762159748}
+whitening Omega=1 N=1 S_rel=1.283e+00 D<=8.010e-01 S_rel/taylor2=2.6973e-01 max c/nbar=7.121e+00 dVar(H)=3.280878 floors 2TE=0.9549 E*Omega=1
+whitening Omega=1 N=10 S_rel=4.182e-01 D<=4.573e-01 S_rel/taylor2=6.5877e-01 max c/nbar=3.247e+00 dVar(H)=1.850001 floors 2TE=0.9549 E*Omega=1
+whitening Omega=1 N=100 S_rel=5.930e-02 D<=1.722e-01 S_rel/taylor2=9.4312e-01 max c/nbar=3.247e-01 dVar(H)=1.667585 floors 2TE=0.9549 E*Omega=1
+whitening Omega=1 N=1000 S_rel=6.244e-03 D<=5.587e-02 S_rel/taylor2=9.9383e-01 max c/nbar=3.247e-02 dVar(H)=1.649367 floors 2TE=0.9549 E*Omega=1
+whitening Omega=10 N=1 S_rel=1.780e+00 D<=9.433e-01 S_rel/taylor2=2.8546e-07 max c/nbar=1.247e+08 dVar(H)=12.000000 floors 2TE=0.9549 E*Omega=10
+whitening Omega=10 N=10 S_rel=1.681e+00 D<=9.169e-01 S_rel/taylor2=7.7033e-14 max c/nbar=7.774e+15 dVar(H)=15.200000 floors 2TE=0.9549 E*Omega=10
+whitening Omega=10 N=100 S_rel=1.522e+00 D<=8.724e-01 S_rel/taylor2=1.4273e-12 max c/nbar=7.774e+14 dVar(H)=15.020000 floors 2TE=0.9549 E*Omega=10
+whitening Omega=10 N=1000 S_rel=1.363e+00 D<=8.254e-01 S_rel/taylor2=1.3840e-11 max c/nbar=7.774e+13 dVar(H)=15.002000 floors 2TE=0.9549 E*Omega=10
+PASS S9-C7 thermal-reference whitening: S_rel(mix||thermal) strictly decreasing in N; where max c/nbar < 0.05 (reached by N=1000 only for Omega=1) S_rel agrees with the 2nd-order 1/N formula to 2%; excess energy variance >= max(2TE, E Omega) for every row  {"name": "S9-C7 thermal-reference whitening: S_rel(mix||thermal) strictly decreasing in N; where max c/nbar < 0.05 (reached by N=1000 only for Omega=1) S_rel agrees with the 2nd-order 1/N formula to 2%; excess energy variance >= max(2TE, E Omega) for every row", "pass": true, "rows": [{"Omega": 1, "N": 1, "S_rel(mix||thermal)": 1.2830880617136915, "trace_dist_pinsker_bound": 0.8009644379476817, "t
+
+====================================================================================================
+S10 preserved failed attempt F2 (start point too close to the turning point)
+====================================================================================================
+F2 k=320 start V=k^2+2500: tau-2log(2k/lam)=+3.1591e-02; retained start V=4k^2+2500: +6.6075e-05
+F2 k=640 start V=k^2+2500: tau-2log(2k/lam)=+1.1326e-01; retained start V=4k^2+2500: +1.8211e-05
+PASS S10 failed attempt F2 reproduced: start at V=k^2+2500 leaves an O(1e-2..1e-1) residual drift; retained start does not  {"name": "S10 failed attempt F2 reproduced: start at V=k^2+2500 leaves an O(1e-2..1e-1) residual drift; retained start does not", "pass": true, "rows": [{"d": 2, "mu": 0.3, "l": 0, "k": 320, "tau_start_k2+2500": 15.001583351288215, "tau_start_4k2+2500": 14.970058307751703, "resid_old_start": 0.031591118595382994, "resid_retained": 6.607505887146203e-05}, {"d": 2, "mu": 0.3, "l": 0, "k": 640, "tau_
+
+====================================================================================================
+S11 incident-return interference at a free-region point probe (XP-13; audit-2 countermodel reproduced)
+====================================================================================================
+{"d": 2, "mu": 0.3, "l": 0, "sigma": 0.05, "s_c": -3.0, "sstar": 0.40905595732281874, "nodes": 48, "om_max": 0.4, "Var_no_return": 1.0, "Var_with_R": 0.11299825185640855, "Var_with_minus_R": 3.8870017481435912, "Var_mirror_closed_form": 0.1129045124163468, "ratio_no_return_over_with_R": 8.849694429527462, "ratio_minus_R_over_R": 34.39877771810985, "spatial_mean_profile_om0.05": 2.0, "min_profile_om0.05": 1.3297341450169142e-08}
+PASS S11 interference: native point-probe Var with R below no-return value 1, R vs -R differ, mirror closed form 2(1-exp(-2 sig^2 (s_*-s_c)^2)) within 1e-3 (symbolic half-Gaussian identity exact)  {"name": "S11 interference: native point-probe Var with R below no-return value 1, R vs -R differ, mirror closed form 2(1-exp(-2 sig^2 (s_*-s_c)^2)) within 1e-3 (symbolic half-Gaussian identity exact)", "pass": true, "d": 2, "mu": 0.3, "l": 0, "sigma": 0.05, "s_c": -3.0, "sstar": 0.40905595732281874, "nodes": 48, "om_max": 0.4, "Var_no_return": 1.0, "Var_with_R": 0.11299825185640855, "Var_with_min
+PASS S11 single-channel per-frequency SNR invariant under any common scalar transfer F != 0 (symbolic); spatial mean of |1+R e^{-2i om s_c}|^2 over a period = 2 (redistribution, not reduction)  {"name": "S11 single-channel per-frequency SNR invariant under any common scalar transfer F != 0 (symbolic); spatial mean of |1+R e^{-2i om s_c}|^2 over a period = 2 (redistribution, not reduction)", "pass": true, "spatial_mean": 2.0, "node_min": 1.3297341450169142e-08}
+
+====================================================================================================
+S12 lossy passive coupling at the reference temperature (XP-12), exact rational arithmetic
+====================================================================================================
+{'omega': '1/2', 'T': '1', '|H|^2': '4/5', '|K|^2': '1/5', 'unitary': True, 'thermal_invariant': True, 'excess_out_port1': '8/5', 'excess_out_bath': '2/5', 'excess_in': '2', 'SNR_in': '2/7', 'SNR_out': '8/31', 'ok': True}
+{'omega': '1', 'T': '1', '|H|^2': '1/2', '|K|^2': '1/2', 'unitary': True, 'thermal_invariant': True, 'excess_out_port1': '1', 'excess_out_bath': '1', 'excess_in': '2', 'SNR_in': '2/7', 'SNR_out': '1/5', 'ok': True}
+{'omega': '3', 'T': '1/3', '|H|^2': '1/2', '|K|^2': '1/2', 'unitary': True, 'thermal_invariant': True, 'excess_out_port1': '1/6', 'excess_out_bath': '1/6', 'excess_in': '1/3', 'SNR_in': '21/16', 'SNR_out': '21/31', 'ok': True}
+{'omega': '2', 'T': '5', '|H|^2': '1/101', '|K|^2': '100/101', 'unitary': True, 'thermal_invariant': True, 'excess_out_port1': '4/101', 'excess_out_bath': '400/101', 'excess_in': '4', 'SNR_in': '10/41', 'SNR_out': '10/141', 'ok': True}
+{'omega': '0', 'T': '3', '|H|^2': '1', '|K|^2': '0', 'unitary': True, 'thermal_invariant': True, 'excess_out_port1': '1', 'excess_out_bath': '0', 'excess_in': '1', 'SNR_in': '1/3', 'SNR_out': '1/3', 'ok': True}
+{'symplectic_orthogonal': True, 'thermal_invariant': True, 'mode_a_excess': 'Matrix([[39/175, 9/125], [9/125, 9/50]])', 'mode_b_excess': 'Matrix([[208/525, 16/125], [16/125, 8/25]])', 'cross': 'Matrix([[-52/175, -12/125], [-12/125, -6/25]])', 'trace_in': '47/42', 'trace_out': '47/42'}
+PASS S12 XP-12 lossy two-port at the reference temperature: thermal part invariant, excess contracted by |H|^2 and exported (1-|H|^2) to the bath (total conserved), single-channel SNR_out <= SNR_in with equality iff |H|=1; two-mode Gaussian version  {"name": "S12 XP-12 lossy two-port at the reference temperature: thermal part invariant, excess contracted by |H|^2 and exported (1-|H|^2) to the bath (total conserved), single-channel SNR_out <= SNR_in with equality iff |H|=1; two-mode Gaussian version", "pass": true, "rows": [{"omega": "1/2", "T": "1", "|H|^2": "4/5", "|K|^2": "1/5", "unitary": true, "thermal_invariant": true, "excess_out_port1"
+
+====================================================================================================
+S13 XP-08(iii) asymptotic sharpness of the inertia bound with explicit rate (proved in MANUSCRIPT)
+====================================================================================================
+{'M': 10.0, '1-ratio': mpf('0.019010514952526697806525728411157'), 'rate_bound': 0.29006182446281953, 'ok': True}
+{'M': 100.0, '1-ratio': mpf('0.00194410734375882557805420027065595'), 'rate_bound': 0.06249192568766372, 'ok': True}
+{'M': 1000.0, '1-ratio': mpf('0.000194852762195432445709663919258098'), 'rate_bound': 0.01346347725483973, 'ok': True}
+{'M': 10000.0, '1-ratio': mpf('0.0000194897054149303859114083880174162'), 'rate_bound': 0.0029006182446281955, 'ok': True}
+{'M': 100000.0, '1-ratio': mpf('0.00000194898617409125103564375033774272'), 'rate_bound': 0.0006249192568766374, 'ok': True}
+PASS S13 oscillator: 0 <= 1 - (Var h - T/k)/(beta/(12M)) <= (beta^2/60 + 8 gamma/pi) M^{-2/3} for M >= 8k^3 (M=10..1e5)  {"name": "S13 oscillator: 0 <= 1 - (Var h - T/k)/(beta/(12M)) <= (beta^2/60 + 8 gamma/pi) M^{-2/3} for M >= 8k^3 (M=10..1e5)", "pass": true, "rows": [{"M": 10.0, "1-ratio": 0.0190105149525267, "rate_bound": 0.29006182446281953, "ok": true}, {"M": 100.0, "1-ratio": 0.0019441073437588255, "rate_bound": 0.06249192568766372, "ok": true}, {"M": 1000.0, "1-ratio": 0.00019485276219543244, "rate_bound": 0
+
+====================================================================================================
+S14 spectral separation (audit-1 B1): an LTI low-pass with H(0)=1 raises total-record SNR against non-DC excess; every all-pass leaves it unchanged (exact rationals)
+====================================================================================================
+{'filter': 'identity', 'H(0)': '1', 'H(pi)': '1', 'sum_h^2': '1', 'Var_out': '7/3', 'total_SNR': '12/7', 'DC_SNR': '12'}
+{'filter': 'lowpass(1/4,1/2,1/4)', 'H(0)': '1', 'H(pi)': '0', 'sum_h^2': '3/8', 'Var_out': '17/24', 'total_SNR': '96/17', 'DC_SNR': '12'}
+{'filter': 'sign_flip(R(0)=-1, all-pass)', 'H(0)': '-1', 'H(pi)': '-1', 'sum_h^2': '1', 'Var_out': '7/3', 'total_SNR': '12/7', 'DC_SNR': '12'}
+{'filter': 'Gires-Tournois all-pass r=1/3', 'H(0)': '1', 'H(pi)': '-1', 'sum_h^2': '1', 'Var_out': '7/3', 'total_SNR': '12/7', 'DC_SNR': '12'}
+PASS S14 spectral separation: low-pass H(0)=1 raises total SNR (12/7 -> 96/17) against non-DC excess; all-pass filters (sign flip, Gires-Tournois) leave it exactly 12/7; DC SNR = 12 for all  {"name": "S14 spectral separation: low-pass H(0)=1 raises total SNR (12/7 -> 96/17) against non-DC excess; all-pass filters (sign flip, Gires-Tournois) leave it exactly 12/7; DC SNR = 12 for all", "pass": true, "rows": [{"filter": "identity", "H(0)": "1", "H(pi)": "1", "sum_h^2": "1", "Var_out": "7/3", "total_SNR": "12/7", "DC_SNR": "12"}, {"filter": "lowpass(1/4,1/2,1/4)", "H(0)": "1", "H(pi)": "
+
+====================================================================================================
+receipt
+====================================================================================================
+checks: 42/42 pass; seconds=205.9; sha256=af0985452317ab9b2161f5e2d83db394c92c785eddf85d55f4590de2421d718f
+EXIT=0

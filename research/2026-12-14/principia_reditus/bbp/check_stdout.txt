@@ -1,0 +1,14 @@
+PASS N1 Machin-certified digits cover the BBP-certified range {"N_machin":33095,"N_bbp_probe":33095}
+PASS N2 Machin digits == BBP-clock digits (alpha_hex_digits.txt) on all common positions
+PASS N3 sha256 of first N_cert Machin digits == receipt sha256
+PASS N4 BBP digit extraction (16 hex digits at 5 positions) == Machin digits {"0":{"bbp":"3243f6a8885a308d","machin":"3243f6a8885a308d"},"1000":{"bbp":"349f1c09b075372c","machin":"349f1c09b075372c"},"11804":{"bbp":"282828bda0388548","machin":"282828bda0388548"},"20000":{"bbp":"ae937c2354a69ff6","machin":"ae937c2354a69ff6"},"32000":{"bbp":"61f2e9e73c80e8f8","machin":"61f2e9e73c80e8f8"}}
+PASS N5 naive pair-sum Green energies == sorted-formula values (literal, mutated, AP energies; exact) {"1024":{"J_literal_matches":true,"J_mut_q17_matches":true,"J_mut_q7_matches":true,"J_mut_q257_matches":true,"E_2_invariant_and_matches":true,"E_3_invariant_and_matches":true,"E_4_invariant_and_matches":true},"4096":{"J_literal_matches":true}}
+PASS N6 naive forward-scan lock depths: k-array sha256 and max excess match probe (P=1..8) {"1":{"max_excess":3,"hash_matches":true},"2":{"max_excess":4,"hash_matches":true},"3":{"max_excess":3,"hash_matches":true},"4":{"max_excess":3,"hash_matches":true},"5":{"max_excess":4,"hash_matches":true},"6":{"max_excess":3,"hash_matches":true},"7":{"max_excess":3,"hash_matches":true},"8":{"max_excess":3,"hash_matches":true}}
+PASS N7 XB-03 effective bound holds on Machin-certified digits (P=1..8)
+PASS N8 Shallit Thm 8 counts for B(16,v), v=2..10 by BigInt Euclid
+PASS N9 D=2 masking constant J(pooled)/eps^4 = 1/96 by direct 16-term sum {"value":"1/96"}
+PASS N10 K1: Machin enclosure gives pi > 47/15 = U_1(0), so U_1(-alpha) < 0
+PASS N11 K2: literal orbit fully 1/256-locked on [100,4300) to a period-4302 target (Machin enclosure)
+PASS N12 K3 log2 control: lock bound by forward scan (P=1..8, n<2^20) and t_{B,16}(0) lower enclosures match probe {"violations_by_P":{"1":0,"2":0,"3":0,"4":0,"5":0,"6":0,"7":0,"8":0},"tent_match":{"1024":true,"8192":true,"65536":true,"524288":true}}
+PASS N13 XB-05(b') lemma right-hand sides recomputed independently (literal via Machin digits; 4 strings x 3 shells) {"literal_1024":true,"literal_4096":true,"literal_16384":true,"shallit_y_1024":true,"shallit_y_4096":true,"shallit_y_16384":true,"W1_zsc05_1024":true,"W1_zsc05_4096":true,"W1_zsc05_16384":true,"thue_morse_12_1024":true,"thue_morse_12_4096":true,"thue_morse_12_16384":true}
+ALL_PASS 13 checks 14.843 s (elapsed; not in receipts)

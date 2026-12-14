@@ -1,0 +1,20 @@
+XC-01 big-seed pairs tested 404496 violations 0
+XC-02 adversarial nonminimal checks 15496 gate failures by M {3: 0, 5: 0, 7: 0, 9: 60}
+Omega2 1 9/7 True
+Omega2 3 1089/448 True
+Omega2 7 19437849/1835008 True
+Omega2 9 191455713/29360128 True
+Omega2 11 1701009/458752 True
+Omega2 27 34075.77133226543
+Omega2 97 2698.361291297363
+Omega2 871 13394.943988487987
+P_{4,2}(1) >= 0.14412757501879644 threshold x=3 j=4: 0.02982143167142076 claim 0.1441275 / 0.0298215
+census words 1058925 positive anchors 1052967 pos integral [1] 10 neg integral values [-91, -61, -55, -41, -37, -25, -17, -7, -5, -1]
+q 3 roots [1.0, 2.0] argmin 1.4380326592822024 min 0.9465045768325842
+q 5 roots [0.65091864, 1.0] argmin 0.8126795908811308 min 0.9778595590446394
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/915948716912/scratchpad/xxx/research/collatz/refute/checks.py", line 113, in <module>
+    print("q",q,"roots",sorted(set(round(float(r),9) for r in roots)),"argmin",float(mn),"min",float(mp.mpf(q)**(mn-1)/(2**mn-1)))
+                                                                               ^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'mpc'
+rc=1
