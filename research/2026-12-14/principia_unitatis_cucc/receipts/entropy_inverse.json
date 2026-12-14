@@ -1,0 +1,53 @@
+{
+  "exact": 72,
+  "volterra": [
+    {
+      "Y0": 1.62,
+      "beta": 0.01,
+      "grade": 2,
+      "mu": 1.0,
+      "na": 601,
+      "recovered_Y": 1.6200036080174893,
+      "recovered_beta": 0.010000629164739561,
+      "relative_beta_error": 6.291647395606503e-05,
+      "step": 0.001,
+      "width": 1e-05
+    },
+    {
+      "Y0": 1.62,
+      "beta": 0.01,
+      "grade": 2,
+      "mu": 1.0,
+      "na": 1201,
+      "recovered_Y": 1.6200060805944316,
+      "recovered_beta": 0.010000556718487045,
+      "relative_beta_error": 5.5671848704363924e-05,
+      "step": 0.0005,
+      "width": 2.5e-06
+    },
+    {
+      "Y0": 2.54,
+      "beta": 0.0015,
+      "grade": 3,
+      "mu": 0.55,
+      "na": 601,
+      "recovered_Y": 2.5400012154870635,
+      "recovered_beta": 0.0015001160967463125,
+      "relative_beta_error": 7.73978308750145e-05,
+      "step": 0.001,
+      "width": 1e-05
+    },
+    {
+      "Y0": 2.54,
+      "beta": 0.0015,
+      "grade": 3,
+      "mu": 0.55,
+      "na": 1201,
+      "recovered_Y": 2.540000566453855,
+      "recovered_beta": 0.0015000385409462838,
+      "relative_beta_error": 2.5693964189166252e-05,
+      "step": 0.0005,
+      "width": 2.5e-06
+    }
+  ]
+}

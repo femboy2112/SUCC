@@ -1,0 +1,36 @@
+{
+  "bias": {
+    "equal_charge_ensembles": 144,
+    "strict_bias_enclosures": 120,
+    "zero_noise_controls": 24
+  },
+  "compression": {
+    "derivative_comparisons": 775,
+    "dropped_force_mismatches": 300,
+    "kernel_atom_weight": "1/2",
+    "square_completions": 175
+  },
+  "covariance": {
+    "gaussian_fourth_moment": "119/20000",
+    "operator_times_HS_upper": "21/2500",
+    "trace_prediction": "119/20000"
+  },
+  "retarded": {
+    "focusing_bounds": 35,
+    "sharp_at_last_shell": 5
+  },
+  "shells": {
+    "ordered_vs_affine": 243,
+    "same_mass_radii": [
+      "4/5",
+      "121/150"
+    ],
+    "separated_product_errors": [
+      "40414/10436181",
+      "20207/52180905",
+      "20207/521809050",
+      "20207/5218090500"
+    ],
+    "two_time_vs_direct": 243
+  }
+}

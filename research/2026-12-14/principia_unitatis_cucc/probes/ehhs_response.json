@@ -1,0 +1,31 @@
+{
+  "exact_residuals_or_controls": {
+    "Grr_minus_Gtt": "0",
+    "Grt_mixed": "0",
+    "Gtt_mixed": "0",
+    "V_polynomial": "0",
+    "dwell": "0",
+    "frozen_metric_error": "7283209/1825346",
+    "homogeneous_affine_mode": "0",
+    "horizon_flux": "0",
+    "mass_charge": "0",
+    "master_constraint_elimination": "0",
+    "metric_only_compensation": "0",
+    "mutation_delta_V": "32*kappa*(-c + y**2)*(-h + y)/(beta**4*y**4*(c + y**2))",
+    "mutation_formula": "0",
+    "mutation_gradient": "0",
+    "mutation_value": "0",
+    "native_lapse": "0",
+    "native_tortoise": "0",
+    "negative_well": "-341314825493461/251706239999064",
+    "omitted_ramp_term": "(pressure*A(t, r) + rho*A(t, r) + 2*B(r)*b(r)*Derivative(p(r), r))*H(r)/(2*B(r)*b(r))",
+    "positive_deformation": "991175/4965042",
+    "rescaling": "0",
+    "right_threshold": "0",
+    "square_completion": "0",
+    "static_scalar": "0",
+    "surface_gravity": "0",
+    "virial": "0"
+  },
+  "sympy": "1.14.0"
+}
