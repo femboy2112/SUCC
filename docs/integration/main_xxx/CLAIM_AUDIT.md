@@ -1,6 +1,6 @@
 # Main XXX claim audit
 
-This audit covers the thirteen donor packets (#912, #914–#925) and the new Main XXX research packet. Every donor file is preserved byte for byte. [verify.py](verify.py) checks this against the integration commit. Where the audit found a defect, the correction is recorded here and in the [errata directory](errata/). The original manuscript and receipt are not edited.
+This audit covers the fourteen donor packets (#912, #914–#926) and the new Main XXX research packet. Every donor file is preserved byte for byte. [verify.py](verify.py) checks this against the integration commit. Where the audit found a defect, the correction is recorded here and in the [errata directory](errata/). The original manuscript and receipt are not edited.
 
 **Method.** Each of eleven donor families was mapped by one reader. The reader read every manuscript in full and re-ran every probe. A second, independent auditor then tried to refute the six to ten most load-bearing proofs and re-ran two probes. Neither agent edited the tree. Both are same-model agents. Their agreement is a consistency check, not blind human review. The raw maps and audits were preserved locally during integration. This file records only verified conclusions.
 
@@ -29,7 +29,7 @@ These are the operative readings in Main XXX. The donor text is unchanged. Cite 
 | Location | As written | Operative reading |
 |---|---|---|
 | ROTATIONIS RO-23, WINDING_PRESSURE.md, the W_E bound | Escape "requires repeated selection of exponentially sparse high-pressure cells". The bound adds the indicator of S_j(H) | For x ≤ H the pressure indicator is implied by the winding indicator 1[2^K_j ≤ 3^j x(j+1)], so it filters nothing. The pressure lower bound is the actual word's own reference mass. Every distinct finite prefix of every orbit satisfies it. RO-23 is a **necessary signature equivalent to the winding ledger**. The FM band factor is the only non-winding filter. The Haar sparsity bound 3^b_j(H)/6^j is above 1 until j = 292 (H = 63) and j = 455 (H = 8191) |
-| ROTATIONIS RO-24, next lamp | "V_j remains the genuine unsolved part" | V_j(3) → 0 ⟺ W_bad = 0 ⟺ every positive odd seed reaches 1, since U_j − V_j = O(3^−j), U_j → W_bad and ω > 0. This is a **criterion equivalent to positive Collatz**, not a reduction. Proved in [XC-02](../../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md) |
+| ROTATIONIS RO-24, next lamp | "V_j remains the genuine unsolved part" | V_j(3) → 0 ⟺ W_bad = 0 ⟺ every positive odd seed reaches 1, since U_j(M) = V_j(M) + A_j exactly for M ∈ {3,5,7} (and fails for M = 9), U_j → W_bad and ω > 0. This is a **criterion equivalent to positive Collatz**, not a reduction. Proved as principia_reditus XC-02 and XC-03 (BOUNDARY) in [collatz/MANUSCRIPT.md](../../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md) |
 | ROTATIONIS RO-24, finite certificate | rigorous bound on the original response | Correct, and tail-dominated. The n > H tail contributes 2.4742e-5 of the 2.4788e-5 bound. Every odd x ≤ 8191 reaches 1 within 96 odd events. **PROVED-FINITE calibration** with no content beyond direct verification |
 | ROTATIONIS RO-22 | TV lower bound | Correct asymptotically. The bound is negative for j ≤ 17 (reference) and j ≤ 69 (conditional source). The executed rows (j ≤ 6) do not exercise it |
 | PONTIS PD-06, PV-03 headings, FLYWHEEL_NOISE.md line 80, RP-04 | "actual"/"authentic" divergence; "proves … the delayed-separation picture without presuming W_E > 0" | W_E > 0 holds exactly when some positive Collatz history never repeats, which is a Collatz counterexample. Under the Collatz conjecture W_E = 0, so PD-03/04/06, PV-03, RP-04's separation and RP-07 are **vacuous**. Read each as "conditional on W_E f(c) > 0" |
@@ -50,6 +50,37 @@ These are the operative readings in Main XXX. The donor text is unchanged. Cite 
 | FIBONACCII FR-04 heading | "exact golden phase whitening" | exponentially fast whitening. Exact only in the limit |
 | FIBONACCII FR-10, FR-15 | golden tree carries a Gamma "determinant" | a signed weighted Gamma product. The tree enumeration is a rearrangement with no load-bearing role |
 | ACTIONIS AC-04 | "decisive" EPR discriminator | decisive only within the formal register model, for M ≥ 2 or at full recovery |
+
+## PRINCIPIA UNITATIS (#926)
+
+UNITATIS arrived after the other thirteen donors were merged. It was audited separately, in four families, each by one proof auditor and one refuter. Its fourteen probes were replayed with the packet's stated library versions (NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0) on Python 3.12.3. Twelve reproduce byte for byte. `native_delay.py` and `phase_coefficient.py` differ only in floating values, by at most 2.86e-11 and 8.47e-9; the packet's own cutoff sensitivities are 2.26e-4 and 4.47e-4 ([receipt](receipts/unitatis_tolerant_replay.out), [comparator](receipts/unitatis_tolerant_replay.py)). With the default Main XXX environment (SymPy 1.12) `ehhs_response.py` differs only in its recorded SymPy version string.
+
+| Family | Verdicts (sound / with caveat / other) | Refuter |
+|---|---|---|
+| NS-01–10 return spectrum | 5 / 5 / 1 not checked (NS-04, imported layer) | Core SURVIVED. One sentence partially killed (NS-10, below) |
+| UR-01–17 retarded response | 6 / 12 / 0 | SURVIVED |
+| FW, UL, UT, QI, RE | 8 / 12 / 2 conditional-unlabeled (FW-06, QI-06), 1 gap (UL-05), 1 overclaim (probe fields) | SURVIVED for the mathematics. Probe overclaim partially confirmed |
+| UC, UA, UC-J, UK, UZ | 10 / 6 / 1 not checked | SURVIVED |
+
+No UNITATIS claim contradicts the blind REDITUS tracks. See the [reconciliation](../../../research/2026-12-14/principia_reditus/RECONCILIATION.md). NS-03 proves the Wigner-delay asymptotic that REDITUS holds only as CONJECTURE XP-C1. Main XXX records this as a disclosed proof found sound with caveats by one same-model audit. No status is promoted beyond that.
+
+| Location | As written | Operative reading |
+|---|---|---|
+| REFLECTION_INVERSE.md:77, ledger NS-08–10 | "calibrated radial reflection alone identifies the native grade" | The $k \to \infty$ limit of the calibrated delay, with $\mu$ and the frequency scale known, determines $h$. No finite-band estimator or error bound is given. The refuter reproduced misidentification at finite $k$ ($d = 60$, $\mu = 0.1$: wrong grade at $k = 40$ and $k = 160$, correct at $k = 400$) |
+| NATIVE_RETURN_SPECTRUM.md:30–33, REFLECTION_INVERSE.md:12 | phase constant $-\pi/2$ | Branch-relative: continuous log-gamma branch. It is $+3\pi/2$ in the Prüfer branch $\delta(0^+) = \pi$. Derivatives are unaffected |
+| NS-01 | turning point "unique at high $k$" | Unique for every $k$, because the potential is strictly increasing (REDITUS XP-01) |
+| Ledger NS-04–05 row | DISCLOSED | CONDITIONAL on the unaudited PH, EP, NX, HM and RP imports. Vacuous if $W_E = 0$ |
+| EHHS_RETARDED_RESPONSE.md:3 and :293 (UR-08), TWO_WINDOW_RESPONSE.md:101 (UR-16) | "inherits the fixed quantum variance obstruction"; "REFUTED"; "refutes uniform full relaxation" | Conditional on PV-03's hypotheses including $W_E f(c) > 0$, which has no witness |
+| Handoff line 39, ledger UR-13–17 | "a fixed sphere sees half and then full charge" | The first variation shows half then full charge. This is nontrivial only if $W_E f(c) > 0$, and there is no nonlinear remainder control over Killing time $\sim 2\log N_i$. UR-06's dwell constant inherits NS-03. `two_windows.py` tests discrete toy identities only |
+| Ledger FW-03–07, QI rows; handoff item 4 | DISCLOSED | FW-06 is conditional on the NS-05 measure limits. FW-07's cofinal trial needs $W_E > 0$. QI-02/06 are CONDITIONAL on $W_E > 0$, PV-03 and $\epsilon_i \to 0$; QI-06's $\log^2$ growth comes from sharpening the smoothing $\epsilon_i \to 0$ |
+| GRAVITATIONAL_FLYWHEEL.md:57 | "persistent mode on the native continuum" | A persistent atom of the compressed-bath memory kernel. No observable of the closed system persists |
+| GENERALIZED_ENTROPY_LEDGER.md:119 (UL-05) | RP-02 "applies verbatim" for every $l$ | **Gap.** The $l$-dependent limit-point, Jost, incident-coefficient and Stone-kernel steps are asserted, not written. UL-05 is CONDITIONAL on that transfer |
+| RELATIONAL_ER_EPR.md, ledger RE row | relational ER=EPR | Finite one-quantum-per-wing state tomography from $\kappa^2$-rescaled stress covariances in fixed-background linear response. It witnesses matter-mode entanglement, not gravitational entanglement. There is no geometric connection, traversability or topology. Joint records presuppose access to both causally disjoint exteriors |
+| COLLATZ.md:181, ledger UC-J row | "an infinite continuation estimate at one fixed floor and source is still needed" | That estimate is **equivalent** to universal positive Collatz (REDITUS XC-03). UC-J1–J3 rest on the donor ballot estimate SV-1(4) |
+| Handoff line 42, UC-J4 | $W_{\rm bad} < 0.000013121757$ | PROVED-FINITE rational bound for the RO-20 weights, using $\pi > 3$, the head certificate (all odd $x < 8192$ reach 1) and 7-step winding counts on 36 shells. It carries no long-time Collatz content |
+| Ledger UK rows, handoff line 44 | "a wrong rational seed can preserve the good-prime bank" | Shell-dependent seeds (denominator $3^m \ge 16^{2B-1}B^4$). These are near-coherent locks that violate the anti-lock bound REDITUS XB-03 for $B \ge 22$. UK-1 is conditional on the imported Bourgain–Chang theorem and holds for every seed, so it is not source-specific. The TD-04 consequence in UK-3 is an import |
+| Ledger line 54 | "external RH verification record" | External RH report: a third-party machine-check claim, not replayed here. SUCC `RH_PROVED` remains NO |
+| flywheel_exact.py:31–32, verify_quantum_response.py:63–66, cut_ledger.py:40–41 | counted checks | `kms_line_ratios` and `dc_commutator_alias` are tautological asserts. `kernel_atom_weight` (1/2, which is correct) and `zero_cut_agreements` are not computed. They are not evidence |
 
 ## Receipt integrity
 
@@ -81,7 +112,7 @@ The underlying theorems rest on their paper proofs, which the audits re-derived.
 
 ## Identifier collisions
 
-Principia identifiers are local to their manuscript. The [registry](../../principia/README.md) resolves them by origin, original path and line. Main XXX found three reused bare prefixes with different meanings: GA (GANDALF #921 GA-01–61; abiogenesis GA-01–08 in the canonical ledger; golden_aperture_fejer GA-01–03, whose GA-03 is a π-normality equivalence), AC (ACTIONIS #912; INTERFERENTIA ACTIO; selected_orbit_final_pin) and CV (CURVATURAE #914; #872). None is renumbered. Cite these identifiers with their path, e.g. `principia_gandalf GA-19`. The examples in [CLAIM_NAMESPACE_REGISTRY.json](../../CLAIM_NAMESPACE_REGISTRY.json) record the collisions. The new Main XXX results use the previously unused prefixes XC, XP and XB.
+Principia identifiers are local to their manuscript. The [registry](../../principia/README.md) resolves them by origin, original path and line. Main XXX found reused bare prefixes with different meanings: GA (GANDALF #921 GA-01–61; abiogenesis GA-01–08 in the canonical ledger; golden_aperture_fejer GA-01–03, whose GA-03 is a π-normality equivalence), AC (ACTIONIS #912; INTERFERENTIA ACTIO; selected_orbit_final_pin) and CV (CURVATURAE #914; the earlier CURVATURAE #872; virtualis_causal_solenoid #768). UNITATIS (#926) adds four more reused prefixes: NS (#657), FW (#740), RE (#801, #873) and UZ (#417). None is renumbered. Cite these identifiers with their path, e.g. `principia_gandalf GA-19`. The examples in [CLAIM_NAMESPACE_REGISTRY.json](../../CLAIM_NAMESPACE_REGISTRY.json) record the collisions. The new Main XXX results use the previously unused prefixes XC, XP and XB.
 
 ## External RH status
 
@@ -93,7 +124,7 @@ On 2026-11-20 Levent Alpöge released a Lean formalization proving Mathlib's `Ri
 
 The [joint statement of the Lean FRO and the Mathlib Initiative](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) of 2026-11-21 reads: "We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct". No refereed human-readable account had been published by 2026-12-14. **Main XXX did not replay the Lean proof.** The status of each label is:
 
-- **External status:** RH has a publicly checkable machine-verified proof, certified by the Lean FRO and Mathlib Initiative and replayed by several independent parties, not yet refereed in human form.
+- **External status:** RH has a publicly checkable machine-verified proof. It is certified by the Lean FRO and the Mathlib Initiative, its Comparator check is public and its CI passes. It has not yet been refereed in human form.
 - **SUCC status:** no SUCC result proves RH or contributes to that proof. Every `RH_PROVED` field in this repository means "proved by this SUCC artifact" and correctly remains `NO`/`False`.
 - Older "RH OPEN" lines in historical documents describe the open status of the SUCC route at their time. They are not current external judgments. The SUCC-internal programs (source-faithful Weil band, passive-response criterion, Cayley hierarchy) remain unproved routes. Their RH-equivalent criteria are criteria, not progress.
 - **Off-line branches:** results conditional on an off-line zero (ND-02 energy reservoir, HM-06/07, BR) now have externally false hypotheses, if the formal proof stands. They are retained as conditional mathematics.
