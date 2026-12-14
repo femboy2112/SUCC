@@ -1,0 +1,94 @@
+{
+  "scope": "Actual executed local Python and tool-isolate JavaScript results. Rational phase cells, Bernoulli energies and rational channel upper bounds are exact certificates. Character/eigenvalue readings are floating smoke checks, not optimized or interval-certified channel norms.",
+  "python_blob": "e45d248ecbb50abc33f11dc39bd6b82676a30191",
+  "digits": 10,
+  "raw_cells": 27136,
+  "completed_cells": 27136,
+  "python_controls": {
+    "grid_cases": 216,
+    "independent_matrix_cases": 20,
+    "exact_green_controls": 75
+  },
+  "echo_controls": {
+    "echoes": 3955,
+    "openKicks": 3955,
+    "anchorControls": 113,
+    "graphChecks": 113,
+    "greenCases": 2900,
+    "greenPairs": 416150,
+    "rankCases": 3200
+  },
+  "gap_controls": {
+    "cases": 1496,
+    "weightedPairs": 38779,
+    "quantileChecks": 374,
+    "minimizers": 164
+  },
+  "shells": [
+    {
+      "B": 512,
+      "exact_completed_cell_green": "33491832232578103988174917/118842243771396506390315925504",
+      "exact_raw_cell_green": "133967327064735894018786877/475368975085586025561263702016",
+      "abs_W1_smoke": 0.042397156279167236,
+      "certified_upper": {
+        "E1": "1402043826371502259/18790481920000000000",
+        "E4": "1402043826371502259/9395240960000000000",
+        "E16": "1402043826371502259/4697620480000000000"
+      },
+      "two_mode_lower_smoke": [
+        0.021198578136726355,
+        0.021198578136726355,
+        0.0330350867885212
+      ]
+    },
+    {
+      "B": 2048,
+      "exact_completed_cell_green": "7204201624036360966835149/118842243771396506390315925504",
+      "exact_raw_cell_green": "461068904731309383251638741/7605903601369376408980219232256",
+      "abs_W1_smoke": 0.019317908784081367,
+      "certified_upper": {
+        "E1": "16256426098795098491/469762048000000000000",
+        "E4": "2322346585436700141/33554432000000000000",
+        "E16": "3251285219537560447/23488102400000000000"
+      },
+      "two_mode_lower_smoke": [
+        0.009658954389183422,
+        0.014528656959995478,
+        0.01677624801363424
+      ]
+    },
+    {
+      "B": 8192,
+      "exact_completed_cell_green": "1034584691851220267963889613/121694457621910022543683507716096",
+      "exact_raw_cell_green": "1034584691925733510277207941/121694457621910022543683507716096",
+      "abs_W1_smoke": 0.006800663050857865,
+      "certified_upper": {
+        "E1": "1217573496989918079/93952409600000000000",
+        "E4": "6087867484211392891/234881024000000000000",
+        "E16": "6087867483842294139/117440512000000000000"
+      },
+      "two_mode_lower_smoke": [
+        0.0034003315225716708,
+        0.004168868277803947,
+        0.005372126138077985
+      ]
+    },
+    {
+      "B": 16384,
+      "exact_completed_cell_green": "40474519378073719457233/7427640235712281649394745344",
+      "exact_raw_cell_green": "2652538101762079286143936453/486777830487640090174734030864384",
+      "abs_W1_smoke": 0.0012672150183811058,
+      "certified_upper": {
+        "E1": "696281644470615533/67108864000000000000",
+        "E4": "4873971510556111227/234881024000000000000",
+        "E16": "194958860407480499/469762048000000000000"
+      },
+      "two_mode_lower_smoke": [
+        0.005195240785577998,
+        0.0059989473321167604,
+        0.006945816680643213
+      ]
+    }
+  ],
+  "limitations": "Four actual shells; no asymptotic inference, physical interpretation, full root suite, or hosted CI certification."
+}
