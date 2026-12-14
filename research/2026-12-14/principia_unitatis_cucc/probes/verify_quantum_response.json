@@ -1,0 +1,48 @@
+{
+  "QI01": {
+    "b_at_grade2_Y2": "84/5",
+    "shifted_coefficients": [
+      "h*(-c**2 + h**4)",
+      "(-c + h**2)*(2*c + 5*h**2)",
+      "-6*c*h + 10*h**3",
+      "-3*c + 10*h**2",
+      "5*h",
+      "1"
+    ],
+    "wrong_derivative_b": "63/142"
+  },
+  "QI02_QI03_QI04": {
+    "contact_mutation_squared_error": 108747,
+    "dc_commutator_alias": true,
+    "kms_line_ratios": 28,
+    "two_mode_kinetic_identity": true
+  },
+  "RE02": {
+    "even_conjugation_alias": true,
+    "norm_squared": "16/27",
+    "oriented_Z01": "4*I/9",
+    "rank_controls": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "tested_cross_products": 81,
+    "zero_mass_or_equal_scale_odd_jet_vanishes": true
+  },
+  "RE03_RE04": {
+    "U1": "2/15",
+    "classical_squared_amplitude_covariances": [
+      "1",
+      "0",
+      "-1"
+    ],
+    "difference": "106/819",
+    "seed_1_240_projective_alias_clocks": 64,
+    "seed_1_7_edge_shift": "2/7",
+    "sine_lower": "424/819"
+  }
+}
