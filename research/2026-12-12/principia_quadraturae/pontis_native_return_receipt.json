@@ -1,0 +1,79 @@
+{
+  "executed_script_blob": "4e9e7f324eb63174158654e6086c0cf2f7544782",
+  "local_full_stdout_blob": "5a75ff50daec81a1cf67a635cc92ebd980bec42c",
+  "symbolic": {
+    "identities": 7
+  },
+  "reflection": {
+    "profiles": 18,
+    "wall_cutoffs_per_profile": 2,
+    "grades": [
+      2,
+      3,
+      5
+    ],
+    "masses": [
+      0.3,
+      1
+    ],
+    "frequencies": [
+      0.5,
+      1,
+      3
+    ],
+    "max_difference_between_wall_cutoffs": 0.005880978467508928,
+    "selected_cases": [
+      {
+        "grade": 2,
+        "mass": 0.3,
+        "k": 0.5,
+        "turn_log_offset": -3.450352970782451,
+        "reflection_real": -0.9754305924931763,
+        "reflection_imag": -0.2203069659098668,
+        "wall_cutoff_difference": 0.0002796799478863363
+      },
+      {
+        "grade": 5,
+        "mass": 1,
+        "k": 0.5,
+        "turn_log_offset": -4.60724446403777,
+        "reflection_real": -0.978437374764822,
+        "reflection_imag": -0.20654370884469833,
+        "wall_cutoff_difference": 0.005880978467508928
+      },
+      {
+        "grade": 5,
+        "mass": 1,
+        "k": 3,
+        "turn_log_offset": 1.4152384678622782,
+        "reflection_real": 0.9997801052020201,
+        "reflection_imag": 0.02097000816017191,
+        "wall_cutoff_difference": 0.000004011452432044892
+      }
+    ]
+  },
+  "uncertainty": {
+    "checks": 72,
+    "selected_cases": [
+      {
+        "n": 2,
+        "field_var": 0.14583333333333334,
+        "momentum_var": 1.75,
+        "uncertainty_bound": 1.7142857142857142
+      },
+      {
+        "n": 32,
+        "field_var": 0.010709307941707014,
+        "momentum_var": 24.25,
+        "uncertainty_bound": 23.344178854581628
+      },
+      {
+        "n": 256,
+        "field_var": 0.0013518976010399272,
+        "momentum_var": 192.25,
+        "uncertainty_bound": 184.92524863398765
+      }
+    ]
+  },
+  "scope": "Compact transcription of actual local stdout. The full local raw receipt hash is given for provenance; this compact receipt is not byte-identical to that full stdout. Symbolic and Fraction controls exact. Reflection shooting uses a real finite-wall boundary condition; unit modulus by itself is not an independent proof of the exact reflection phase or all-time scattering. Numerical phase changes between wall cutoffs explicitly retained. No numerical HHI covariance evaluated."
+}
