@@ -1,0 +1,32 @@
+{
+  "profiles": 90,
+  "cells": 2790,
+  "haar": 450,
+  "energy": 90,
+  "collision": 450,
+  "gram": 15120,
+  "mixture": 192888,
+  "signs": 81,
+  "pulse": 810,
+  "rows": [
+    {
+      "rho": "1/2",
+      "J": 18,
+      "finiteEnergyTwice": "524284/786429",
+      "clockPurity": "262145/786429"
+    },
+    {
+      "rho": "3/4",
+      "J": 18,
+      "finiteEnergyTwice": "409217496504/478324393729",
+      "clockPurity": "69106897225/478324393729"
+    },
+    {
+      "rho": "9/10",
+      "J": 18,
+      "finiteEnergyTwice": "14998107294060017580/16148201929357016701",
+      "clockPurity": "1150094635296999121/16148201929357016701"
+    }
+  ],
+  "scope": "Exact finite normalized clocks and real covariance. Positive seeds use the actual accelerated odd 3x+1 map; negative fixture labels denote synthetic distinct and period-three histories, not negative Collatz or actual escapes. Mixture is an exact finite label/sign quadrature, not a simulation of HHI or quantum gravity."
+}
