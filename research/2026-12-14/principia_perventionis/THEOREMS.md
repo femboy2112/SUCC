@@ -43,7 +43,7 @@ Let P_N project onto the first N functions; e_n=(I-P_(n-1))rho_n / ||(I-P_(n-1))
 
 No indefinite norm is used, no zeta zeros are assumed. This differs from the earlier signed pinbed: positivity is already paid; total reachability is not. An upper bound tending to zero suffices; an asymptotic rate is stronger than necessary.
 
-Burnol, [A lower bound in an approximation problem involving the zeros of the Riemann zeta function](https://arxiv.org/abs/math/0103058), theorem 1.3, proves a liminf lower bound for the squared continuous-parameter distance times log(1/lambda), at least the sum of m_rho²/|rho|² over distinct nontrivial zeros (if RH fails, the lower bound is automatic because the distance does not tend to zero). Since the discrete span is contained in the continuous span with lambda=1/N, this applies to liminf d_N² log N as well. If all zeros are on the line and simple, this sum is 2+gamma-log(4pi) (the completed xi logarithmic derivative identity). Do not promote the lower bound to an asymptotic equality; no simplicity assumption here.
+Burnol, [A lower bound in an approximation problem involving the zeros of the Riemann zeta function](https://arxiv.org/abs/math/0103058), theorem 1.3, proves a liminf lower bound for the squared continuous-parameter distance times log(1/lambda), at least the sum of m_rho²/|rho|² over distinct nontrivial zeros (if RH fails, the lower bound is automatic because the distance does not tend to zero). Since the discrete span is contained in the continuous span with lambda=1/N, this applies to liminf d_N² log N as well. If all zeros are on the line and simple, this sum is 2+gamma-log(4pi) (the completed xi logarithmic derivative identity). Do not promote the lower bound to an asymptotic equality; no simplicity assumption here. Bettin–Conrey–Farmer, [An optimal choice of Dirichlet polynomials for the Nyman–Beurling criterion](https://arxiv.org/abs/1211.5191), prove the sharp conjectured constant assuming RH and a quantitative bound sum_(|Im rho|<=T) |zeta'(rho)|^-2 << T^(3/2-delta) for some delta>0; their mollifier is the log-tapered Möbius polynomial. This is a classical shoulder and a precise example of an extra unpaid arithmetic condition, not an unconditional proof.
 
 ## PV-04 — exact folding into the weighted circle (proved)
 
@@ -84,6 +84,14 @@ For b: substitute t=1/x then y=t/n; integrate {y}/y² from 1/n to infinity. The 
              + sum_(j=1)^(k-1) {hj/k} psi(j/k).
 
 Proof: integrate piecewise by parts twice, using psi_1=psi' and psi=(log Gamma)'. The piecewise product p(u)={hu}{ku} has p''=2hk between breakpoints, p(1-)=1, p'(1-)=h+k, p(0+)=p'(0+)=0. Interior breakpoint i/h has left-minus-right jump {ki/h} in p and jump k in p'; j/k similarly with h. Since psi(1)=-gamma, log Gamma(1)=0, Raabe's integral is log(2pi)/2, and Gauss multiplication gives sum_(i=1)^(h-1) log Gamma(i/h)=(h-1)log(2pi)/2-log(h)/2, the formula follows. When h=k=1 the sums vanish, as required. The Gram and target generate all finite distances without any zeros or quadrature approximation.
+
+This reduces to the classical Vasyunin Gram formula (see Bettin–Conrey, [A reciprocity formula for a cotangent sum](https://aimath.org/~kaur/publications/77.pdf)). Indeed r_i={ki/h} has r_(h-i)=1-r_i; digamma reflection psi(1-u)-psi(u)=pi cot(pi u), and the multiplication formula gives sum_(i=1)^(h-1) psi(i/h)=-(h-1)gamma-h log h. Therefore with V(k/h)=sum_(i=1)^(h-1) r_i cot(pi i/h),
+
+    sum r_i psi(i/h)= [-(h-1)gamma-h log h-pi V(k/h)]/2.
+    L G_mn=(h+k)(log(2pi)-gamma)/2
+        + (k-h)log(h/k)/2 - (pi/2)(V(k/h)+V(h/k)).
+
+The digamma expression is an alternate derivation and rational-enclosure route, not a priority claim for the known Gram.
 
 ## PV-06 — coercivity and rigorous numerical enclosure (proved)
 

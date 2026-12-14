@@ -6,7 +6,7 @@ import json, math, sys
 import numpy as np
 from scipy.linalg import cholesky, solve_triangular
 from scipy.integrate import quad
-from scipy.special import polygamma
+from scipy.special import polygamma, digamma
 from certified_distances import gram, target, S, CS, dot_int, ceildiv, fstr
 from circle_bank import mobius
 
@@ -77,6 +77,17 @@ def run(N=200):
         q=sum(quad(lambda u:(h*u%1)*(k*u%1)*polygamma(1,u)/P,a,b,epsabs=1e-12)[0] for a,b in zip(breaks,breaks[1:]))
         qerr=abs(q-G[m-1,n-1]);assert qerr<1e-11
         checks.append(dict(m=m,n=n,quadrature=q,gram=G[m-1,n-1],absolute_difference=qerr))
+    # Classical Vasyunin cotangent formula, alternate evaluation of digamma Gram.
+    cot_max=0.0; cot_checks=0
+    def V(h,k):
+        return sum(((k*i)%h)/h/math.tan(math.pi*i/h) for i in range(1,h))
+    gamma=-digamma(1)
+    for m in range(1,min(N,25)+1):
+        for n in range(1,min(N,25)+1):
+            P=math.lcm(m,n);h=P//m;k=P//n
+            v=((h+k)*(math.log(2*math.pi)-gamma)/2+(k-h)*math.log(h/k)/2-math.pi*(V(h,k)+V(k,h))/2)/P
+            cot_max=max(cot_max,abs(v-G[m-1,n-1]));cot_checks+=1
+    assert cot_max<1e-12
     gain_stats={}
     for key,select in [("squarefree",mu!=0),("squareful",mu==0)]:
         vals=[float(D(g["lower"])) for i,g in enumerate(gains) if select[i]]
@@ -90,5 +101,5 @@ def run(N=200):
                 coefficient_rmse=float(np.sqrt(np.mean((c-model)**2))),
                 squareful_max_absolute_coefficient=float(max(abs(c[mu==0]))),
                 squarefree_sign_matches=int(np.sum((np.sign(c)==-np.sign(mu))&(mu!=0))),
-                gains=gains,gain_stats=gain_stats,coefficients=coef,quadrature_controls=checks)
+                gains=gains,gain_stats=gain_stats,coefficients=coef,quadrature_controls=checks,cotangent_controls=cot_checks,cotangent_max_abs_error=cot_max)
 if __name__=="__main__":print(json.dumps(run(int(sys.argv[1]) if len(sys.argv)>1 else 200),indent=2))
