@@ -1,0 +1,397 @@
+{
+  "scope": "Recorded executed exact local Python output and replayed committed JS output. Reference decimal L2/TV renderings are not exact rational strings; all reference arithmetic checks exact. Large head/clock calibration uses direct oracle, not enormous compiled bank. No asymptotic inference.",
+  "python_blob": "8ac2797a23694cd2163b39385ee5bfaaefe17074",
+  "js_blob": "7646b18aac254923acb9254f1d3eb3cae68fd28d",
+  "python": {
+    "bank_cases": 18,
+    "word_entries": 50220,
+    "selected_labels": 1200,
+    "guard_checks": 1200,
+    "nonminimal_labels": 515,
+    "reference_refinements": 1092,
+    "pressure_checks": 768,
+    "rows": [
+      {
+        "t": 2,
+        "j": 1,
+        "conductor": 3,
+        "normalized_L2_squared": 1.6666666666666667,
+        "TV": 0.3333333333333333
+      },
+      {
+        "t": 2,
+        "j": 2,
+        "conductor": 9,
+        "normalized_L2_squared": 2.142857142857143,
+        "TV": 0.4603174603174603
+      },
+      {
+        "t": 2,
+        "j": 3,
+        "conductor": 27,
+        "normalized_L2_squared": 2.6044318231979164,
+        "TV": 0.4903125393392156
+      },
+      {
+        "t": 2,
+        "j": 4,
+        "conductor": 81,
+        "normalized_L2_squared": 3.0686462316162646,
+        "TV": 0.5060599170792061
+      },
+      {
+        "t": 2,
+        "j": 5,
+        "conductor": 243,
+        "normalized_L2_squared": 3.5341611513678,
+        "TV": 0.5129878121314628
+      },
+      {
+        "t": 2,
+        "j": 6,
+        "conductor": 729,
+        "normalized_L2_squared": 4.000329912369247,
+        "TV": 0.5214936860827559
+      },
+      {
+        "t": 3,
+        "j": 1,
+        "conductor": 3,
+        "normalized_L2_squared": 1.875,
+        "TV": 0.4166666666666667
+      },
+      {
+        "t": 3,
+        "j": 2,
+        "conductor": 9,
+        "normalized_L2_squared": 3.0288461538461537,
+        "TV": 0.5595238095238095
+      },
+      {
+        "t": 3,
+        "j": 3,
+        "conductor": 27,
+        "normalized_L2_squared": 4.8209839267701575,
+        "TV": 0.6367827951815993
+      },
+      {
+        "t": 3,
+        "j": 4,
+        "conductor": 81,
+        "normalized_L2_squared": 7.605987123856458,
+        "TV": 0.6685760021255396
+      },
+      {
+        "t": 3,
+        "j": 5,
+        "conductor": 243,
+        "normalized_L2_squared": 11.913537525890018,
+        "TV": 0.7029175897300651
+      },
+      {
+        "t": 3,
+        "j": 6,
+        "conductor": 729,
+        "normalized_L2_squared": 18.546919969570045,
+        "TV": 0.7235673314123258
+      },
+      {
+        "t": 4,
+        "j": 1,
+        "conductor": 3,
+        "normalized_L2_squared": 2.04,
+        "TV": 0.4666666666666667
+      },
+      {
+        "t": 4,
+        "j": 2,
+        "conductor": 9,
+        "normalized_L2_squared": 3.7885714285714287,
+        "TV": 0.6051282051282051
+      },
+      {
+        "t": 4,
+        "j": 3,
+        "conductor": 27,
+        "normalized_L2_squared": 7.006962638286397,
+        "TV": 0.6966907370907821
+      },
+      {
+        "t": 4,
+        "j": 4,
+        "conductor": 81,
+        "normalized_L2_squared": 12.928246441595935,
+        "TV": 0.7629769870014023
+      },
+      {
+        "t": 4,
+        "j": 5,
+        "conductor": 243,
+        "normalized_L2_squared": 23.803543994320513,
+        "TV": 0.789775423918213
+      },
+      {
+        "t": 4,
+        "j": 6,
+        "conductor": 729,
+        "normalized_L2_squared": 43.7446892354756,
+        "TV": 0.8168312139552116
+      }
+    ],
+    "tail_term_checks": 2000,
+    "source_calibration": {
+      "H": 8191,
+      "oracle_transition_count": 1048448,
+      "wind_filter_enclosures": [
+        {
+          "j": 1,
+          "lower": "24025350231002850438491/372794839471191339018286",
+          "upper": "24034573603039838588401/372785616099154350065707",
+          "upper_decimal": 0.06447291034063683
+        },
+        {
+          "j": 2,
+          "lower": "8001545075114883263387/372794839471191339018286",
+          "upper": "8010768447151870250246/372785616099154350065707",
+          "upper_decimal": 0.021488941904403168
+        },
+        {
+          "j": 4,
+          "lower": "3163318057997944200148/186397419735595669509143",
+          "upper": "6335859488032871947145/372785616099154350065707",
+          "upper_decimal": 0.016995987008113656
+        },
+        {
+          "j": 8,
+          "lower": "1118635313115100051973/372794839471191339018286",
+          "upper": "1127858685152070690594/372785616099154350065707",
+          "upper_decimal": 0.003025488743246146
+        },
+        {
+          "j": 16,
+          "lower": "388848471860161713760/186397419735595669509143",
+          "upper": "786920315757270510263/372785616099154350065707",
+          "upper_decimal": 0.0021109192033524266
+        },
+        {
+          "j": 32,
+          "lower": "348090416352482999441/186397419735595669509143",
+          "upper": "705404204741883415634/372785616099154350065707",
+          "upper_decimal": 0.0018922516703387463
+        },
+        {
+          "j": 64,
+          "lower": "32324519142742909521/372794839471191339018286",
+          "upper": "41547891179627744464/372785616099154350065707",
+          "upper_decimal": 0.00011145250617335177
+        },
+        {
+          "j": 128,
+          "lower": "8574996526319592/186397419735595669509143",
+          "upper": "9240522029907546040/372785616099154350065707",
+          "upper_decimal": 0.000024787764416987945
+        }
+      ]
+    }
+  },
+  "js": {
+    "checks": 448,
+    "bankEntries": 72326,
+    "weightedCases": 24,
+    "hostile": 248,
+    "outputs": [
+      {
+        "H": 31,
+        "J": 1,
+        "M": 3,
+        "passed": 22,
+        "upperNumerator": "181077804143022141350",
+        "upperDenominator": "2758298871355883149746"
+      },
+      {
+        "H": 31,
+        "J": 1,
+        "M": 5,
+        "passed": 18,
+        "upperNumerator": "67185449963131257102",
+        "upperDenominator": "2758298871355883149746"
+      },
+      {
+        "H": 31,
+        "J": 3,
+        "M": 3,
+        "passed": 15,
+        "upperNumerator": "60652822926068095586",
+        "upperDenominator": "2758298871355883149746"
+      },
+      {
+        "H": 31,
+        "J": 3,
+        "M": 5,
+        "passed": 15,
+        "upperNumerator": "60652822926068095586",
+        "upperDenominator": "2758298871355883149746"
+      },
+      {
+        "H": 31,
+        "J": 5,
+        "M": 3,
+        "passed": 6,
+        "upperNumerator": "32058304730352855440",
+        "upperDenominator": "2758298871355883149746"
+      },
+      {
+        "H": 31,
+        "J": 5,
+        "M": 5,
+        "passed": 6,
+        "upperNumerator": "32058304730352855440",
+        "upperDenominator": "2758298871355883149746"
+      },
+      {
+        "H": 31,
+        "J": 6,
+        "M": 3,
+        "passed": 3,
+        "upperNumerator": "20790050079575879926",
+        "upperDenominator": "2758298871355883149746"
+      },
+      {
+        "H": 31,
+        "J": 6,
+        "M": 5,
+        "passed": 3,
+        "upperNumerator": "20790050079575879926",
+        "upperDenominator": "2758298871355883149746"
+      },
+      {
+        "H": 63,
+        "J": 1,
+        "M": 3,
+        "passed": 51,
+        "upperNumerator": "368024660592195045866",
+        "upperDenominator": "5671139620847240881750"
+      },
+      {
+        "H": 63,
+        "J": 1,
+        "M": 5,
+        "passed": 46,
+        "upperNumerator": "134127698771544803866",
+        "upperDenominator": "5671139620847240881750"
+      },
+      {
+        "H": 63,
+        "J": 3,
+        "M": 3,
+        "passed": 39,
+        "upperNumerator": "117892210331637681616",
+        "upperDenominator": "5671139620847240881750"
+      },
+      {
+        "H": 63,
+        "J": 3,
+        "M": 5,
+        "passed": 39,
+        "upperNumerator": "117892210331637681616",
+        "upperDenominator": "5671139620847240881750"
+      },
+      {
+        "H": 63,
+        "J": 5,
+        "M": 3,
+        "passed": 23,
+        "upperNumerator": "56184840490632601116",
+        "upperDenominator": "5671139620847240881750"
+      },
+      {
+        "H": 63,
+        "J": 5,
+        "M": 5,
+        "passed": 23,
+        "upperNumerator": "56184840490632601116",
+        "upperDenominator": "5671139620847240881750"
+      },
+      {
+        "H": 63,
+        "J": 6,
+        "M": 3,
+        "passed": 17,
+        "upperNumerator": "30494069625228628366",
+        "upperDenominator": "5671139620847240881750"
+      },
+      {
+        "H": 63,
+        "J": 6,
+        "M": 5,
+        "passed": 17,
+        "upperNumerator": "30494069625228628366",
+        "upperDenominator": "5671139620847240881750"
+      },
+      {
+        "H": 127,
+        "J": 1,
+        "M": 3,
+        "passed": 111,
+        "upperNumerator": "743048114696780778066",
+        "upperDenominator": "11497051681684078933962"
+      },
+      {
+        "H": 127,
+        "J": 1,
+        "M": 5,
+        "passed": 105,
+        "upperNumerator": "269384803318258275950",
+        "upperDenominator": "11497051681684078933962"
+      },
+      {
+        "H": 127,
+        "J": 3,
+        "M": 3,
+        "passed": 91,
+        "upperNumerator": "233999300783322388044",
+        "upperDenominator": "11497051681684078933962"
+      },
+      {
+        "H": 127,
+        "J": 3,
+        "M": 5,
+        "passed": 91,
+        "upperNumerator": "233999300783322388044",
+        "upperDenominator": "11497051681684078933962"
+      },
+      {
+        "H": 127,
+        "J": 5,
+        "M": 3,
+        "passed": 66,
+        "upperNumerator": "107100001636180566216",
+        "upperDenominator": "11497051681684078933962"
+      },
+      {
+        "H": 127,
+        "J": 5,
+        "M": 5,
+        "passed": 66,
+        "upperNumerator": "107100001636180566216",
+        "upperDenominator": "11497051681684078933962"
+      },
+      {
+        "H": 127,
+        "J": 6,
+        "M": 3,
+        "passed": 55,
+        "upperNumerator": "53045269876473422960",
+        "upperDenominator": "11497051681684078933962"
+      },
+      {
+        "H": 127,
+        "J": 6,
+        "M": 5,
+        "passed": 55,
+        "upperNumerator": "53045269876473422960",
+        "upperDenominator": "11497051681684078933962"
+      }
+    ]
+  }
+}
