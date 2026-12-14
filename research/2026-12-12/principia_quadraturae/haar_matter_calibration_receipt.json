@@ -1,0 +1,66 @@
+{
+  "profiles": 50,
+  "products": 1375,
+  "energy": 250,
+  "charge": 50,
+  "coarse": 1100,
+  "flux": 225,
+  "wordChecks": 5115,
+  "primitive": 1375,
+  "bbpCases": 10,
+  "bbpPairs": 10912,
+  "bbpIntervals": 258,
+  "bbpRows": [
+    {
+      "B": 4,
+      "start": 1,
+      "Japprox": 0.06869302088656
+    },
+    {
+      "B": 4,
+      "start": 5,
+      "Japprox": 0.09040520493904
+    },
+    {
+      "B": 8,
+      "start": 1,
+      "Japprox": 0.0157413395476
+    },
+    {
+      "B": 8,
+      "start": 9,
+      "Japprox": 0.00901087045189
+    },
+    {
+      "B": 16,
+      "start": 1,
+      "Japprox": 0.00931352493283
+    },
+    {
+      "B": 16,
+      "start": 17,
+      "Japprox": 0.01579927885674
+    },
+    {
+      "B": 32,
+      "start": 1,
+      "Japprox": 0.00942162574406
+    },
+    {
+      "B": 32,
+      "start": 33,
+      "Japprox": 0.00375929067644
+    },
+    {
+      "B": 64,
+      "start": 1,
+      "Japprox": 0.00380068419701
+    },
+    {
+      "B": 64,
+      "start": 65,
+      "Japprox": 0.00139758451149
+    }
+  ],
+  "scope": "Exact BigInt rational synthetic signed sheets and original zero-seeded rational BBP phases through clock128; no selected asymptotic, no zero locations, no physical experiment."
+}

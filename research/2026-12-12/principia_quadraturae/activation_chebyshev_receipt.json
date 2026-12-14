@@ -1,0 +1,75 @@
+{
+  "slots": 6605,
+  "primePowerAddresses": 6635,
+  "decoded": 65536,
+  "finiteDepth": 72985,
+  "fullAddress": 4096,
+  "binomial": 171983,
+  "laws": 10,
+  "subsets": 5759,
+  "fronts": [
+    {
+      "H": 1,
+      "activatedSlots": 0,
+      "support": 1,
+      "normalizer": "1/1"
+    },
+    {
+      "H": 2,
+      "activatedSlots": 1,
+      "support": 2,
+      "normalizer": "5/4"
+    },
+    {
+      "H": 3,
+      "activatedSlots": 2,
+      "support": 4,
+      "normalizer": "25/18"
+    },
+    {
+      "H": 4,
+      "activatedSlots": 3,
+      "support": 8,
+      "normalizer": "425/288"
+    },
+    {
+      "H": 5,
+      "activatedSlots": 4,
+      "support": 16,
+      "normalizer": "221/144"
+    },
+    {
+      "H": 8,
+      "activatedSlots": 5,
+      "support": 32,
+      "normalizer": "5525/3528"
+    },
+    {
+      "H": 9,
+      "activatedSlots": 6,
+      "support": 64,
+      "normalizer": "226525/142884"
+    },
+    {
+      "H": 16,
+      "activatedSlots": 9,
+      "support": 512,
+      "normalizer": "23219596625/14384418048"
+    },
+    {
+      "H": 17,
+      "activatedSlots": 10,
+      "support": 1024,
+      "normalizer": "11649970625/7192209024"
+    },
+    {
+      "H": 23,
+      "activatedSlots": 12,
+      "support": 4096,
+      "normalizer": "558790841028125/343372241276064"
+    }
+  ],
+  "jetChecks": 931,
+  "localSign": 45,
+  "tiltChecks": 171
+}

@@ -1,0 +1,135 @@
+{
+  "executed_blob": "8feff672d248983d5c77921c3da4efcdbb775f2b",
+  "tape_cutoff": 1048576,
+  "prime_power_addresses": 82267,
+  "cauchy_radius": "0.72",
+  "cauchy_samples": 192,
+  "precision_dps": 36,
+  "reported_coefficients": 30,
+  "tilts": [
+    "-0.05",
+    "0.0",
+    "0.05"
+  ],
+  "partial_diagnostics": [
+    {
+      "n": 1,
+      "partial_mass": 0.31611025436336426,
+      "pole_mass": 0.5625,
+      "partial_to_pole": 0.5619737855348698,
+      "conditional_log_address_mean": 2.008452156320113
+    },
+    {
+      "n": 2,
+      "partial_mass": 0.4198880829067512,
+      "pole_mass": 0.6328125,
+      "partial_to_pole": 0.6635268470625204,
+      "conditional_log_address_mean": 2.465988107825029
+    },
+    {
+      "n": 4,
+      "partial_mass": 0.6241608550846669,
+      "pole_mass": 0.8009033203125,
+      "partial_to_pole": 0.779321098133454,
+      "conditional_log_address_mean": 3.35880082986931
+    },
+    {
+      "n": 8,
+      "partial_mass": 1.1319580635407485,
+      "pole_mass": 1.282892256975174,
+      "partial_to_pole": 0.8823485038484051,
+      "conditional_log_address_mean": 5.0561269505451065
+    },
+    {
+      "n": 12,
+      "partial_mass": 1.8453893585266523,
+      "pole_mass": 2.0549453364292276,
+      "partial_to_pole": 0.8980235755240527,
+      "conditional_log_address_mean": 6.534035986017679
+    },
+    {
+      "n": 16,
+      "partial_mass": 2.776069367686533,
+      "pole_mass": 3.2916250860137115,
+      "partial_to_pole": 0.84337349945539,
+      "conditional_log_address_mean": 7.691021550754862
+    },
+    {
+      "n": 24,
+      "partial_mass": 5.078501846945261,
+      "pole_mass": 8.445600671424463,
+      "partial_to_pole": 0.6013192009099222,
+      "conditional_log_address_mean": 9.160292367189127
+    },
+    {
+      "n": 32,
+      "partial_mass": 7.521285737552751,
+      "pole_mass": 21.669591413749547,
+      "partial_to_pole": 0.34708941179114383,
+      "conditional_log_address_mean": 9.95044908671273
+    }
+  ],
+  "untilted_coefficient_diagnostics": [
+    {
+      "n": 0,
+      "coefficient": "0.189986997698177603",
+      "pole_prediction": "0.5",
+      "ratio": "0.379973995396355207"
+    },
+    {
+      "n": 1,
+      "coefficient": "0.316113957339969774",
+      "pole_prediction": "0.5625",
+      "ratio": "0.561980368604390709"
+    },
+    {
+      "n": 2,
+      "coefficient": "0.41991070231808889",
+      "pole_prediction": "0.6328125",
+      "ratio": "0.663562591317473801"
+    },
+    {
+      "n": 4,
+      "coefficient": "0.624485156905774611",
+      "pole_prediction": "0.8009033203125",
+      "ratio": "0.779726018194193814"
+    },
+    {
+      "n": 8,
+      "coefficient": "1.14192016185784654",
+      "pole_prediction": "1.28289225697517395",
+      "ratio": "0.890113846777971903"
+    },
+    {
+      "n": 12,
+      "coefficient": "1.9331947108441916",
+      "pole_prediction": "2.05494533642922761",
+      "ratio": "0.940752377483385625"
+    },
+    {
+      "n": 16,
+      "coefficient": "3.18260111430123648",
+      "pole_prediction": "3.29162508601371151",
+      "ratio": "0.966878375008222037"
+    },
+    {
+      "n": 24,
+      "coefficient": "8.35306064607554159",
+      "pole_prediction": "8.44560067142446289",
+      "ratio": "0.98904281306337052"
+    },
+    {
+      "n": 32,
+      "coefficient": "21.5876517557305046",
+      "pole_prediction": "21.6695914137495474",
+      "ratio": "0.996218680063941981"
+    },
+    {
+      "n": 48,
+      "coefficient": "142.587763493227279",
+      "pole_prediction": "142.656341402330677",
+      "ratio": "0.999519278929844496"
+    }
+  ],
+  "scope": "Selected output copied from executed local JSON. Numerical diagnostics only, not interval-certified. Finite source ratios compare to the pole prediction, not the exact full source. No nontrivial zero inputs. Full 30-coefficient diagnostic reproducible from committed script."
+}

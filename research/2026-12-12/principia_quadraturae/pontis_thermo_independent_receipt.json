@@ -1,0 +1,78 @@
+{
+  "executed_script_blob": "cd0033d75eb747141b3d58ef04b49cf5bbaa71be",
+  "local_full_stdout_blob": "7184b830b5ec03b1a7b132175b3681c429a4cc88",
+  "exact": {
+    "cut_identities": 10620
+  },
+  "geometry_cases": 15,
+  "selected_geometry_diagnostics": [
+    {
+      "d": 2,
+      "Y": 1.500001,
+      "proper_radius": 0.00047140535884166937,
+      "volume": 0.00011691820589236908,
+      "flux_per_energy": 0.0003702406150852449,
+      "thin_collar_ratio": 0.9999992222233826
+    },
+    {
+      "d": 2,
+      "Y": 1.75,
+      "proper_radius": 0.3087108422870053,
+      "volume": 0.08151590833052443,
+      "flux_per_energy": 0.2095953542947638,
+      "thin_collar_ratio": 0.8644500190011742
+    },
+    {
+      "d": 3,
+      "Y": 2.500001,
+      "proper_radius": 0.00028284361756836647,
+      "volume": 0.00001471158194611096,
+      "flux_per_energy": 0.0002221445171455073,
+      "thin_collar_ratio": 0.9999984666699855
+    },
+    {
+      "d": 5,
+      "Y": 4.500001,
+      "proper_radius": 0.00015713577142794884,
+      "volume": 0.0000013704224538290662,
+      "flux_per_energy": 0.0001234137851842341,
+      "thin_collar_ratio": 0.9999970740848677
+    }
+  ],
+  "entropy": {
+    "commuting_thermal_ensemble_cases": 39
+  },
+  "compact_covariance": [
+    {
+      "rank": 16,
+      "occupation_sum": 0.4164996630148402,
+      "entropy_upper": 1.9043451828117082
+    },
+    {
+      "rank": 64,
+      "occupation_sum": 0.22815725175349577,
+      "entropy_upper": 1.4801495705601821
+    },
+    {
+      "rank": 256,
+      "occupation_sum": 0.1194175207760706,
+      "entropy_upper": 1.0112289526799605
+    },
+    {
+      "rank": 1024,
+      "occupation_sum": 0.06108913009728978,
+      "entropy_upper": 0.6406070216099385
+    },
+    {
+      "rank": 4096,
+      "occupation_sum": 0.030895375447325363,
+      "entropy_upper": 0.3870780164520864
+    },
+    {
+      "rank": 16384,
+      "occupation_sum": 0.015536105451740858,
+      "entropy_upper": 0.22660827161589903
+    }
+  ],
+  "scope": "Selected values from actual local Python stdout, not a byte-identical raw receipt. Exact Fraction pulse tests; native geometry quadratures, finite commuting KMS and compact diagonal covariance controls are numerical diagnostics, not interval certificates. Complete stdout reproducible by the byte-identical committed script. No numerical HHI covariance or field simulation."
+}
