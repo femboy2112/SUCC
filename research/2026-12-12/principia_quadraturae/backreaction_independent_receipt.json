@@ -1,0 +1,87 @@
+{
+  "exact": {
+    "matrices": 360,
+    "detailed_balance_entries": 27877,
+    "quadratic_forms": 1080,
+    "nested_sign_variances": 312,
+    "gram_blocks": 1816
+  },
+  "field": {
+    "direct_matrix_cases": 4,
+    "ring_diagnostics": [
+      {
+        "N": 8,
+        "C1": 0.5350593998417934,
+        "energy_per_cut": 8.560950397468694,
+        "ratio_to_leading": 1.6167212649019493,
+        "direct_potential_energy_change": 17.12190079493744
+      },
+      {
+        "N": 16,
+        "C1": 0.6418525782319324,
+        "energy_per_cut": 20.539282503421838,
+        "ratio_to_leading": 1.4545535212537155,
+        "direct_potential_energy_change": 41.07856500684085
+      },
+      {
+        "N": 32,
+        "C1": 0.7512302795056551,
+        "energy_per_cut": 48.07873788836193,
+        "ratio_to_leading": 1.3619384704660533,
+        "direct_potential_energy_change": 96.15747577673407
+      },
+      {
+        "N": 64,
+        "C1": 0.8612980037832735,
+        "energy_per_cut": 110.246144484259,
+        "ratio_to_leading": 1.3012375808608787,
+        "direct_potential_energy_change": 220.4922889684574
+      },
+      {
+        "N": 128,
+        "C1": 0.9715495033429101,
+        "energy_per_cut": 248.716672855785,
+        "ratio_to_leading": 1.2581177842181177
+      },
+      {
+        "N": 256,
+        "C1": 1.0818497817761328,
+        "energy_per_cut": 553.90708826938,
+        "ratio_to_leading": 1.2258332075916478
+      },
+      {
+        "N": 1024,
+        "C1": 1.3024795513681982,
+        "energy_per_cut": 2667.47812120207,
+        "ratio_to_leading": 1.180661280833237
+      },
+      {
+        "N": 4096,
+        "C1": 1.5231147501242686,
+        "energy_per_cut": 12477.356033018008,
+        "ratio_to_leading": 1.15055076414872
+      },
+      {
+        "N": 16384,
+        "C1": 1.743750322877866,
+        "energy_per_cut": 57139.21058006191,
+        "ratio_to_leading": 1.1290434943871341
+      },
+      {
+        "N": 65536,
+        "C1": 1.9643859211735326,
+        "energy_per_cut": 257475.99146005727,
+        "ratio_to_leading": 1.112913056536677
+      },
+      {
+        "N": 262144,
+        "C1": 2.1850215212003326,
+        "energy_per_cut": 1145580.56330708,
+        "ratio_to_leading": 1.1003671613025567
+      }
+    ]
+  },
+  "executed_blob": "d17401b31256c4568753f3bc2c03eddb2f6ce53d",
+  "local_output_blob": "288c8d0e8dbda0accbe0d55533feecdb4e1b3af7",
+  "scope": "Actual independent Python Fraction/NumPy execution. Exact rational thinning checks; field seam calculations are floating-point diagnostics only, not interval certificates. The analytic asymptotic is separately proved."
+}
