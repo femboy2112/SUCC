@@ -163,3 +163,7 @@ Next decisive test: compute a **fixed local spacetime-smeared** noise kernel of 
 | self-consistent semiclassical metric/state, covariant local noise, native quantum code and ER=EPR | OPEN | no status promotion |
 | Collatz, pi normality and actual W_E>0 | OPEN | no new source estimate |
 
+
+## Continuation — PRINCIPIA PONTIS VOLANI
+
+[The gravitational flywheel, fixed local noise and nonlinear rectification (PV-01–06)](FLYWHEEL_NOISE.md) incorporates the concurrent #915 PC-07 noise decomposition and classical concentration, proves a fixed compact exterior Killing-charge detector with excess variance bounded below by C/eta for the original cofinal Haar preparation if the retained escape weight is positive, and gives the response-weighted flywheel criterion plus the exact nonlinear mean Raychaudhuri correction. [Executed symbolic and exact-rational controls](verify_pontis_flywheel.py) calibrate the charge continuity, Haar covariance, high-frequency versus DC forcing, and mean focusing. The quantum local-probe obstruction is conditional, not a nonzero escape claim. A self-consistent semiclassical/stochastic response, absolute HHI stress and ER=EPR remain open.
