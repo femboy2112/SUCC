@@ -1,0 +1,13 @@
+# PRINCIPIA NUMMI — the marked arithmetic coin and reciprocal interferometer
+
+**Date:** 2026-12-14. **Parent:** 4830c1eecf1cbe99955fafebd6b47a60b9930053, Main XXX (#927). **Scope:** additive research only; independent SUCC RH proof: NO. No changes to the core, old dossiers, historical ledger, license or source pins. AGENTS.md, METHOD.md and Main XXX claim audit read. No nontrivial zero coordinates used as construction data. No claim of physical energy or quantum-gravity identification.
+
+The maintainer's cue: an observer does not just press buttons on the arithmetic soda machine. It must insert a marked quarter, specifying time, address, phase and preparation. The carrier processes the intervention and returns a signal. Part of the response may enter hidden computational rails; part may change the observer's measurement geometry. Apparent outward loss can be frame-relative. FUCC is an interferometer on the same information SUCC sees, not a second source.
+
+Read [THEOREMS.md](THEOREMS.md) for the source/port model, exact completed theta interferometer, geometric response rail, Chebyshev transport, optical obstruction and RH proof boundary. Read [CLAIMS.md](CLAIMS.md) for the scoped ledger and controls.
+
+Prior donors: [CIRCUITUS CI-07](../../2026-12-11/principia_circuitus/WEIL.md), [QUADRATURAE ND-01–04/09](../../2026-12-12/principia_quadraturae/NORMALIZATION_DEBT_HORIZON.md), [CS-05–07](../../2026-12-12/principia_quadraturae/SPECTRAL_CURVATURE_PASSIVITY.md), [RR-09](../../2026-12-12/principia_quadraturae/RECURSIVE_CAUSAL_RECTANGLE.md), [original theta](../../2026-10-14/THETA_COMPLEX_CONTOUR_AND_WEIL_SHADOW.md), [UNITATIS UZ-1–2](../principia_unitatis_cucc/BBP_AND_WEIL.md). No inherited physical positivity or Collatz escape mass hypothesis used.
+
+Reproduce: node probes/exact_nummi.mjs. The exact arithmetic receipt is committed. Also run python probes/theta_diagnostic.py (mpmath 1.3.0). Nine finite theta-vs-direct-xi comparisons, tangent residuals and doubling slacks passed at 40-digit working precision. The byte-verified raw receipt is numerical, not an interval certificate.
+
+**Main result:** the completed xi amplitude has a positive theta-state realization at every real tilt, independently of RH. Its return, observer-tilt tangent and higher hidden rails satisfy an exact optical ledger. The logarithmic derivative is a conditional ratio, not the raw passive return. A matched artificial-conductor non-Euler control satisfies the same ledger but has added off-line zeros. To prove RH independently, one must prove passivity of the authentic signed logarithmic response, not passivity of the amplitude.
