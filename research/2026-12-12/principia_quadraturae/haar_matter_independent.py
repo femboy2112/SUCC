@@ -134,6 +134,5 @@ def numerical():
       rows.append(dict(rho=rho,J=J,grid=N,exact_truncation_tail=rho**J,primitive_L2_squared=norm(ph),initial_gradient_energy_twice=init,low_fourier_energy=low,expected_full_initial=1-float(np.sum(w*w)),evolution=[evolve(t) for t in [1.13,1.37,1.82]]))
     return rows
 
-
 if __name__=='__main__':
     print(json.dumps(dict(exact=exact(),symbolic=ricci_check(),diagnostics=numerical()),indent=2))
