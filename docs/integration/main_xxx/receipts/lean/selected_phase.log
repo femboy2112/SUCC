@@ -1,0 +1,9 @@
+finite-kernel: exit 0
+axiom-export: exit 0
+backward-forcing-sign-positive: exit 0
+backward-forcing-sign-mutant: exit 1
+overcounted-block-loss-positive: exit 0
+overcounted-block-loss-mutant: exit 1
+strict-integer-gap-positive: exit 0
+strict-integer-gap-mutant: exit 1
+KERNEL_CHECKED 8 theorems; 3 paired controls

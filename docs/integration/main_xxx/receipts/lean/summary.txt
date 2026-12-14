@@ -1,0 +1,8 @@
+scripts/check_principia_lean.py rc=0 secs=3
+scripts/check_observatoris_lean.py rc=0 secs=8
+scripts/verify_institute_lean.py rc=0 secs=1
+scripts/verify_round2_operators_lean.py rc=0 secs=0
+scripts/round2/verify_causal_lean.py rc=0 secs=1
+scripts/check_source_faithful_carry_lean.py rc=1 secs=2
+carry rerun (LEAN_BIN=v4.14.0) rc=0 secs=13
+selected-phase rc=0 secs=22
