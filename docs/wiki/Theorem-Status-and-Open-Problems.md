@@ -7,6 +7,33 @@ If this page ever disagrees with the
 [repository claim ledger](../../docs/CLAIM_LEDGER.md),
 the repository wins.
 
+## Main XXX (2026-12-14)
+
+Main XXX integrated fourteen donor PRs (#912, #914–#926) and the new packet [PRINCIPIA REDITUS](../../research/2026-12-14/principia_reditus/README.md) (prefixes XC, XP, XB). Donor results are read through the [Main XXX claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md), which is authoritative for their status and wording. No audited donor proof was found wrong. The defects were labels, receipts and identifier collisions. One receipt value is false: TRANSDUCTIONIS E16 is too small by a factor of 100 ([rerun](../../docs/integration/main_xxx/errata/transductionis_channel_probe_rerun.json)). All audits are same-model consistency checks, not independent human review. Reused prefixes are cited with their packet, for example `principia_gandalf GA-19` and `principia_unitatis_cucc NS-03`.
+
+| Result | Status and boundary | Proof or counterexample |
+|---|---|---|
+| RO-24's lamp $`V_j(3)\to0`$ | XC-03: equivalent to $`W_{\rm bad}=0`$ and to every positive odd seed reaching 1. PROVED, but a criterion (BOUNDARY), not a reduction | [XC manuscript](../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md), [claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md#corrections-of-status-and-wording) |
+| Fixed-source pressure exclusion | XC-04: equivalent to that seed being eventually periodic. PROVED (criterion). RO-23's pressure gate is redundant with the winding gate | [XC manuscript](../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md) |
+| Alias-tail limit $`3^jA_j\to2/(3\pi^2)`$ (XC-C1) | CONJECTURE. Rigorous enclosures for $`j\le13`$ only (XC-10). CONDITIONAL on FSM_4 (XC-08) | [XC manuscript](../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md) |
+| Radix-four analogue of Tao's Prop. 1.14 | REFUTED (XC-14). $`\nu_\infty`$ is singular | [XC manuscript](../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md) |
+| Coercive estimate for positive Collatz | FAILED. The separating ingredients are sign, integrality, drift and stabilisation | [XC manuscript §4](../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md) |
+| RO-24 certificate; UNITATIS UC-J4 $`W_{\rm bad}<0.000013121757`$ | PROVED-FINITE calibrations with no long-time content. UC-J's "fixed-floor estimate" is equivalent to Collatz | [claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md#principia-unitatis-926) |
+| NEGATIVORUM strong verdict; Hurwitz detector | NOT SUPPORTED; exact relabeling of integrality. Identities PROVED LOCAL | [claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md#corrections-of-status-and-wording) |
+| PONTIS flywheel hypothesis | Ledger retention PROVED. Noise cancellation REFUTED. Same-channel SNR gain REFUTED. Single-observable variance reduction only at a stated cost (XP-13, XP-12). Delay and dispersion survive | [XP manuscript](../../research/2026-12-14/principia_reditus/pontis/MANUSCRIPT.md), [EHHS/PONTIS frontier §4](../../docs/EHHS_PONTIS_FRONTIER.md) |
+| Wigner delay $`\delta'(k)=2\log(2k/B)+o(1)`$ | Proved in UNITATIS NS-03; disclosed proof, one same-model audit: sound with caveats. REDITUS XP-C1 stays CONJECTURE | [RECONCILIATION.md](../../research/2026-12-14/principia_reditus/RECONCILIATION.md) |
+| Nonzero PD/PV/RP physical conclusions | CONDITIONAL on $`W_Ef(c)>0`$. $`W_E>0`$ iff a Collatz counterexample exists, so they are vacuous under Collatz | [EHHS/PONTIS frontier §2](../../docs/EHHS_PONTIS_FRONTIER.md) |
+| UNITATIS UR-13–17 half-then-full charge; UL-05; RE | First variation only, no nonlinear remainder, nontrivial only if $`W_Ef(c)>0`$. UL-05 has a gap (RP-02 transfer asserted). RE is matter-mode state tomography, not ER=EPR | [claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md#principia-unitatis-926) |
+| Forcing-level arguments on the BBP source | XB-01: seed-blind. BOUNDARY (PROVED) | [XB manuscript](../../research/2026-12-14/principia_reditus/bbp/MANUSCRIPT.md) |
+| Fixed rational mutations | XB-02: harmless. PROVED / PROVED-FINITE | [XB manuscript](../../research/2026-12-14/principia_reditus/bbp/MANUSCRIPT.md) |
+| Anti-locking $`k_n^{(P)}<41n+42P-41`$ | XB-03: CONDITIONAL on Mahler 1953 and Zeilberger–Zudilin 2020 ($`\mu(\pi)\le7.103205334137`$). Linear in $`n`$ | [XB manuscript](../../research/2026-12-14/principia_reditus/bbp/MANUSCRIPT.md) |
+| The wall for the resonant diagonal | XB-05: a density statement such as (CH) is needed. BOUNDARY | [XB manuscript](../../research/2026-12-14/principia_reditus/bbp/MANUSCRIPT.md) |
+| Prime-complement CUCC diagonal on the zero-seeded chronology | OPEN. Equivalent to selected equidistribution. UNITATIS UK-1 is not source-specific; UK-3's seeds are shell-dependent near-coherent locks | [π frontier](../../docs/PI_NORMALITY_FRONTIER.md) |
+| Terminal joint quotient and objective algebra (UNITATIS UC/UA) | DISCLOSED. The objective observer is the formally completed CUCC relative to the lawful observation family, not omniscience or physical spacetime | [CUCC.md](../../docs/CUCC.md) |
+| RH | SUCC: `RH_PROVED` = NO. External: machine-checked Lean proof (Alpöge, 2026-11-20), certified by the Lean FRO and the Mathlib Initiative (2026-11-21), Comparator check public, CI passing, not refereed in human form, not replayed by SUCC | [claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md#external-rh-status), [RH handoff](../../docs/RH_HANDOFF.md) |
+
+Still OPEN after Main XXX: universal Collatz, nontrivial positive cycle exclusion, π base-16 normality, TARGET PS, R0, R1, (CH), SUCC-derived completed Weil positivity, a self-consistent semiclassical solution, physical ER=EPR and quantum gravity. Off-line-zero branches (ND-02, HM-06/07, BR) have externally false hypotheses if the formal RH proof stands; they are retained as conditional mathematics.
+
 ## Main XXIX
 
 | Result | Status and boundary | Proof or counterexample |
@@ -34,9 +61,10 @@ the repository wins.
 The golden rule: a **criterion equivalent** to a hard problem is still **OPEN**. Restating
 "$`\pi`$ is normal" as "this other quantity vanishes" is progress in understanding, never a proof.
 
-The four headline targets stay **OPEN everywhere, no exceptions**: base-16 (and base-3)
-normality of $`\pi`$, the Riemann Hypothesis, a general physical ER=EPR identification, and
-quantum gravity.
+The four headline targets stay **OPEN everywhere in SUCC, no exceptions**: base-16 (and base-3)
+normality of $`\pi`$, a SUCC proof of the Riemann Hypothesis (`RH_PROVED` = NO), a general
+physical ER=EPR identification, and quantum gravity. RH itself has an external machine-checked
+proof that SUCC did not replay; see the Main XXX section above.
 
 ---
 
@@ -138,7 +166,7 @@ quantum gravity.
 | R0 (binary digit-change density) | OPEN | $`\limsup_B \mathrm{Re}\,W_B(1) \lt 1`$ — binary digit changes of $`\pi`$ have positive lower shell density; the **smallest** open rung, implied by R1. Its necessary restricted Diophantine exponent $`\lt 1`$ is itself open. | docs/PI_NORMALITY_FRONTIER.md 84–89, 396–405 |
 | (CH) / (CH$`_k`$) ladder steps | OPEN | Intermediate rungs in $`\text{normality}\Rightarrow(\mathrm{CH}_k)\Rightarrow(\mathrm{CH})\Rightarrow R_1\Rightarrow R_0`$, every implication strict. All OPEN for $`\pi`$. | docs/PI_NORMALITY_FRONTIER.md 396–405 |
 | Selected sublinear entropy transport (DM-02) | OPEN | An entropy-transport criterion for selected signed cancellation. The criterion and high-depth concentration are PROVED-LOCAL, but the **sublinear transport cost itself is OPEN**. DM-03 is proved equivalent to normality, not an independent decay. | research/2026-12-10/principia_demonis/README.md DM-02/03 |
-| Riemann Hypothesis | OPEN | Requires a source-derived **completed** prime-Archimedean Weil form (genuine prime powers, Gamma/pole terms, valid test domain, mandatory fake-composite and non-Euler controls, **no** nontrivial zero positions as inputs). Universal completed Weil positivity is unproved; no $`\pi`$-DAG arrow has RH as hypothesis or conclusion. Ordinary Hilbert positivity $`\neq`$ the signed Weil form. | docs/RH_HANDOFF.md |
+| Riemann Hypothesis via a SUCC route | OPEN (SUCC route); `RH_PROVED` = NO | External status: machine-checked proof, not replayed by SUCC (Main XXX section). The SUCC route requires a source-derived **completed** prime-Archimedean Weil form (genuine prime powers, Gamma/pole terms, valid test domain, mandatory fake-composite and non-Euler controls, **no** nontrivial zero positions as inputs). Universal completed Weil positivity is unproved; no $`\pi`$-DAG arrow has RH as hypothesis or conclusion. Ordinary Hilbert positivity $`\neq`$ the signed Weil form. | docs/RH_HANDOFF.md |
 
 ---
 

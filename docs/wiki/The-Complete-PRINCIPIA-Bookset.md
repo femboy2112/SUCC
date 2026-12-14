@@ -56,6 +56,13 @@ The bookset has a clear chronological spine. Each stage inherits a problem from 
 
 **The coupled observer.** A third view tests the relationship between chronological and reciprocal observations. The fellowship adds correction and intervention. The geometry volume asks how to tell a frame effect from a changed source. Two arithmetic volumes apply that distinction to Collatz and π.
 
+**Main XXX · The returning carrier.** Main XXX integrates fourteen packets (#912, #914–#926) and adds one research packet, PRINCIPIA REDITUS. Every donor file is kept byte for byte. The [claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md) found no audited proof wrong. It corrects status labels, one false receipt value and reused identifier prefixes, and each chapter cites donors *with* those corrections. The [dossier](../../docs/integration/main_xxx) records the merge order. Each of Parts 6–9 gains a Main XXX chapter.
+
+- **[CUCC and the fellowship](Bookset-Vol-IV-CUCC-and-the-Fellowship.md).** GANDALF writes SUCC and FUCC as an adjoint pair of marked operators. They close into a rotation only when the word is kept. UNITATIS makes the objective observer a terminal quotient relative to the lawful observation family. It is not omniscience, tractability, universal arithmetic convergence or physical spacetime (DISCLOSED).
+- **[Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md).** ACTIONIS and CURVATURAE price finite retrieval and affine curvature. The EHHS chain on the PONTIS bridge gets its own [frontier](../../docs/EHHS_PONTIS_FRONTIER.md). Every nonzero physical conclusion there is conditional on $`W_E f(c)>0`$, which requires a Collatz counterexample. REDITUS XP proves ledger retention and refutes noise cancellation and same-channel SNR gain.
+- **[Collatz and coverage](Bookset-Vol-VI-Collatz-and-Coverage.md).** REDITUS XC-03 shows that the winding sieve's minimal-source part tends to zero iff positive Collatz holds. That is a criterion, not a reduction. The alias-tail limit $`2/(3\pi^2)`$ is a CONJECTURE, and the radix-four analogue of Tao's Proposition 1.14 is REFUTED.
+- **[Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md).** Forcing-level arguments are seed-blind (XB-01). A source-specific anti-locking bound holds CONDITIONAL on Mahler and Zeilberger–Zudilin (XB-03). The remaining wall is a density statement such as (CH).
+
 ## The reading path, in order
 
 Read the parts top to bottom; each page carries **← Previous / Next →** links, so you can move through the whole Principia without returning here. **▶ Begin: [Part 1 · The Ancestral Root](Bookset-Vol-0-The-Ancestral-Root.md).**
@@ -67,11 +74,11 @@ Read the parts top to bottom; each page carries **← Previous / Next →** link
 | 3 | [Genesis to the Proof Spine](Bookset-Vol-II-Genesis-to-Proof-Spine.md) | Genesis (#690), Intermedia (#691–692), Reflexiva + Abiogenesis (#693–694), Curvatura I–IV (#696–701), Interferentia (#702–744), the Talisman quintet (#745–749) → PROOF_SPINE, ending at the OPEN TARGET PS. |
 | 4 | [The Gamma-Coupled Program](Bookset-Vol-III-The-Gamma-Coupled-Program.md) | Operatoris, Virtualis, Sufficientia/Quanta/Selector, the six sibling-variant families, the Coniunctionis → Luminis Gamma-coupled arc, and the diagrammatic/compression strand. |
 | 5 | [Physics-Metaphor Bodies — supplement](Bookset-Supplement-Physics-Metaphor-Bodies.md) | The ~40 December-9 single-packet physical-metaphor dossiers (Casimir, holography, Noether/Ward, Lorentz, thermal/KMS), each a labelled supplement — every one a **MODEL/analogy**, not a physics result. |
-| 6 | [CUCC and the fellowship](Bookset-Vol-IV-CUCC-and-the-Fellowship.md) | Marked reciprocal construction, relative objective completion, repair and programmable arithmetic. |
-| 7 | [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md) | A static carrier, evolving frames, uncertainty, relative curvature, hidden feedback and horizon access. |
-| 8 | [Collatz and coverage](Bookset-Vol-VI-Collatz-and-Coverage.md) | Directed paths, fixed clocks, return denominators and the missing height bound for a selected integer. |
-| 9 | [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md) | Fair-bit and Gaussian generation, marked BBP transport, prime projections and the remaining signed correlation. |
-| 10 | [Origin Crosswalk](Bookset-Origin-Crosswalk.md) | One route for each of the 265 registry origins, with links to the manuscripts. |
+| 6 | [CUCC and the fellowship](Bookset-Vol-IV-CUCC-and-the-Fellowship.md) | Marked reciprocal construction, relative objective completion, repair and programmable arithmetic. Main XXX: adjoint SUCC/FUCC operators and the terminal quotient. |
+| 7 | [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md) | A static carrier, evolving frames, uncertainty, relative curvature, hidden feedback and horizon access. Main XXX: retrieval cost, the EHHS chain and the flywheel verdict. |
+| 8 | [Collatz and coverage](Bookset-Vol-VI-Collatz-and-Coverage.md) | Directed paths, fixed clocks, return denominators and the missing height bound for a selected integer. Main XXX: winding, minimal sources and rational anchors. |
+| 9 | [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md) | Fair-bit and Gaussian generation, marked BBP transport, prime projections and the remaining signed correlation. Main XXX: seed-blindness, anti-locking and the density wall. |
+| 10 | [Origin Crosswalk](Bookset-Origin-Crosswalk.md) | One route for each of the 280 registry origins, with links to the manuscripts. |
 
 ---
 
@@ -93,13 +100,13 @@ The bookset develops Observational SUCC as a freestanding mathematical and physi
 
 These remain **OPEN**, with no exception anywhere in the bookset:
 
-- **Collatz convergence** — a reduction to multiples of three and finite certificates still leave universal coverage open.
+- **Collatz convergence** — a reduction to multiples of three and finite certificates still leave universal coverage open. Main XXX's minimal-source criterion XC-03 is equivalent to it, not a step toward it.
 - **base-16 normality of π** — not proved in any form.
 - **TARGET PS** — the selected carry inequality on every large integer shell. PROOF_SPINE Step 6 proves TARGET PS $`\iff`$ base-16 normality — a **CONDITIONAL** paper theorem that reduces normality to an unproved inequality; it does **not** establish normality. The inequality itself (Step 5) is OPEN.
 - **SP3 deficit** $`\liminf_B(15\,\lvert S_B\rvert - B^2 L_B(1)) \ge 12 - 16\log 2 \approx 0.909`$ — **PROVED-LOCAL**, sharp, but **INSUFFICIENT**: the locked seed attains equality and it gives only an order-$`B^{-2}`$ saving from the maximum. Not π progress.
 - **R0 and R1** — the weakest open rungs of the signed ladder; R1 $`\Rightarrow`$ R0; both OPEN.
-- **the Riemann Hypothesis** — a separate program; it needs a source-derived positive Weil form that has not been supplied. No arrow in the proof spine has RH as a hypothesis or conclusion.
-- **general physical ER=EPR** and **quantum gravity / backreaction** — model-level only; every "quantum" piece sits on a fixed classical background.
+- **a SUCC proof of the Riemann Hypothesis** — a separate program; the SUCC route needs a source-derived positive Weil form that has not been supplied, and `RH_PROVED` stays NO. No arrow in the proof spine has RH as a hypothesis or conclusion. Externally, Alpöge's Lean proof (2026-11-20) is certified by the Lean FRO and the Mathlib Initiative. It has not been refereed in human form, and SUCC did not replay it ([status](../../docs/RH_HANDOFF.md#external-rh-status-checked-2026-12-14)).
+- **general physical ER=EPR** and **quantum gravity / backreaction** — model-level only; every "quantum" piece sits on a fixed classical background. Main XXX adds a **self-consistent semiclassical solution**, a mass calibration and traversability to the list of things not claimed. UNITATIS RE is matter-mode state tomography, not ER=EPR.
 
 The **log moat** that appears in the π discussion normalizes to **1**, not to 0 — it is not an $`o(N)`$ result. See [The Pi Normality Program](The-Pi-Normality-Program.md).
 

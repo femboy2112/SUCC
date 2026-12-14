@@ -122,6 +122,88 @@ The two Oily–Macaroni investigations must be read separately. [Selected intege
 
 [DIAGONALIS](https://github.com/femboy2112/SUCC/blob/62f8db8f6e34b450c79d7ed360342475f4ab01e7/research/2026-12-12/principia_diagonalis/README.md) connects the programs by treating the binary digits of $`\pi/16`$ as a shortened parity journal. Compatible prefixes specify a unique **2-adic** seed. Four parity shifts move the completed real reading one hexadecimal place. No proof identifies this seed with a positive ordinary integer or makes its digit frequencies uniform.
 
+## Main XXX · When the remaining part is the whole problem
+
+**Universal Collatz remains open.** Main XXX merged six donors with Collatz content: [GANDALF #921](https://github.com/femboy2112/SUCC/blob/4045a42531935e2a241469dacc722cfac2da7f68/research/2026-12-13/principia_gandalf/README.md), [NEGATIVORUM #922](https://github.com/femboy2112/SUCC/blob/b2399a22413275bf34ce52d4c78df7d7f55ba4f1/research/2026-12-13/principia_negativorum/README.md), [ROTATIONIS COLLATZ #923](https://github.com/femboy2112/SUCC/blob/ec8a50cd03ac6363c2a5f7f6d405eed163b000bd/research/2026-12-13/principia_rotationis_collatz/README.md), [MODULATIONIS #924](https://github.com/femboy2112/SUCC/blob/75666b5b387e74ad40cff807497a024f7afaae4b/research/2026-12-13/principia_modulationis/README.md), parts of QUADRATURAE #915 and the Collatz section of [UNITATIS #926](../../research/2026-12-14/principia_unitatis_cucc/COLLATZ.md). It also adds the new research track [REDITUS XC](../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md). The full statements, proofs and corrections are in the [Main XXX section of the Collatz frontier](../../docs/COLLATZ_FRONTIER.md#main-xxx-the-returning-carrier). Several results below are **criteria**: they are equivalent to the conjecture, or to part of it, and are labelled that way rather than as progress.
+
+### Winding: the binary clock against the ternary carrier
+
+[ROTATIONIS RO-13](../../research/2026-12-13/principia_rotationis_collatz/CHEBYSHEV_FM.md) writes one odd step in logarithmic form. With $`\alpha=\log_2 3`$ and $`a_j`$ halvings,
+
+```math
+\log_2 y_{j+1}-\log_2 y_j=\alpha-a_j+\log_2\left(1+\frac1{3y_j}\right).
+```
+
+Multiplication by 3 is a carrier tone, halving is integer winding, and the $`+1`$ is a small positive modulation. **PROVED LOCAL.** A seed escapes only if the halvings keep falling behind the carrier. [RO-19–24](../../research/2026-12-13/principia_rotationis_collatz/WINDING_PRESSURE.md) turn this into a monotone sieve. Weight the positive odd seeds by $`w_n=8/(\pi^2(2n-1)^2)`$. The mass $`U_j(M)`$ that still passes the winding gate after $`j`$ odd steps decreases to $`W_{\mathrm{bad}}`$, the weight of seeds that never reach 1.
+
+The donor called the minimal-source part $`V_j`$ of this sieve "the genuine unsolved part". REDITUS shows it is the whole problem. XC-02 proves $`U_j(M)=V_j(M)+A_j`$ exactly for $`M\in\{3,5,7\}`$, where $`A_j`$ is the alias mass, and that the identity fails at $`M=9`$. Then
+
+```math
+V_j(3)\to0\iff W_{\mathrm{bad}}=0\iff\text{every positive odd seed reaches }1 .
+```
+
+This is [XC-03](../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md), **PROVED; BOUNDARY**. It is a criterion equivalent to positive Collatz, not a reduction. Two related corrections come from the [claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md):
+
+- **RO-23.** For $`x\le H`$ the pressure gate is implied by the winding gate, so it filters nothing. RO-23 is a necessary signature equivalent to the winding ledger. Its pressure gate is redundant.
+- **RO-24 certificate.** The bound $`Q_{8191,128}<0.000024787765`$ is correct, but every odd $`x\le8191`$ reaches 1 within 96 odd events. It is a **PROVED-FINITE calibration** with no content beyond direct verification.
+
+**Pressure on one seed.** [XC-04](../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md) asks what happens if you follow a single positive odd seed and sum its pressure. The sum is finite exactly when the orbit is eventually periodic. **PROVED (criterion).** Excluding pressure for a fixed seed is exactly excluding divergence of that seed. It is blind to cycles, and it fails for negative sources.
+
+### The alias tail and a refuted route
+
+The alias mass satisfies $`A_j=\Theta(3^{-j})`$ (RO-20). REDITUS reduces $`3^jA_j`$ to Fourier coefficients of a 3-adic law $`\nu_j`$ (XC-05–XC-09) and certifies it in rigorous intervals for $`j\le13`$ (XC-10, PROVED-FINITE).
+
+- **XC-C1, CONJECTURE.** $`\lim_j 3^jA_j=2/(3\pi^2)\approx0.0675`$. It is certified only to $`j\le13`$, and XC-08 proves it CONDITIONAL on FSM_4, a unit-frequency Fourier decay of the radix-four law. FSM_4 is OPEN.
+- **XC-14, PROVED (route REFUTED).** The radix-four analogue of Tao's Proposition 1.14 is **false**. The gap entropy is $`(4/3)\log4-\log3\approx0.7498<\log3`$, and the limiting law $`\nu_\infty`$ is singular. The route "fine-scale mixing gives Fourier decay" is closed for this law. XC-14 does not refute FSM_4 itself.
+
+A proof of FSM_4 would prove XC-C1 through XC-08. A refutation of FSM_4 would leave XC-C1 open. Neither moves universal Collatz, because $`V_j(3)`$ is the conjecture itself. It does not move universal Collatz, because $`V_j(3)`$ is the conjecture itself.
+
+### Why a coercive estimate failed
+
+REDITUS tried to combine the winding, pressure and alias results into one coercive estimate. **It FAILED.** Every link was an identity, a height-monotone constraint that the growth itself replenishes, or an average over sources. The [separation table](../../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md) shows what actually separates the positive integers from look-alike controls.
+
+| Control | What it shares with positive integers | What separates it |
+|---|---|---|
+| Negative cycles through $`-1`$, $`-5`$, $`-17`$ | Binary cylinder, ternary gate, drift | **Sign** |
+| Positive rational anchors such as $`19/5`$ | All of the above, and positivity | **Integrality** and stabilisation |
+| $`5x+1`$ cycles such as $`\{13,33,83\}`$ | Positivity, integrality, stabilisation | **Drift** |
+| Prefixes $`2^k-1`$ | Genuine finite windows of maximal pressure | They terminate. None is a fixed escaping seed |
+
+Any future closing estimate has to fail on at least one row. (UNITATIS UC-J2–J3 meet the $`2^k-1`$ row too: $`x=2^{m+1}-1`$ refutes a pressure bound uniform over all minimal prefixes.)
+
+### A rational cycle is not an integer cycle
+
+Try the word 100: odd, even, even. Start at $`1/5`$. One odd shortened step gives $`(3/5+1)/2=4/5`$, then $`2/5`$, then $`1/5`$ again. The word closes. Start instead at the integer 5 with the same word: $`5\to8\to4\to2`$. It does not close.
+
+[NEGATIVORUM NV-01–10](../../research/2026-12-13/principia_negativorum/PERIODIC_PARTITION.md) and [`principia_gandalf` GA-56–61](../../research/2026-12-13/principia_gandalf/NEGATIVE_ACTIVATION.md) study these rational anchors exactly. Every nonzero word has an anchor $`c/(A-B)`$, which is an integer iff $`A-B`$ divides $`c`$. The map $`T^L`$ has exactly $`2^L`$ rational periodic points in the 2-adic rationals, split by sign with an explicit generating function. The identities are **PROVED LOCAL**. They count **rational periodic words**. They are not counts of integer cycles, and no selection theorem transfers them.
+
+The audit corrects two readings.
+
+- **NEGATIVORUM verdict.** "Moonshot SURVIVES" is **NOT SUPPORTED** in its strong form. Its four items are sign-blind: fractional negative anchors give the same shadows, the positive target 1 alone saturates finite support, the decoder inverts any periodic word, and the $`q^2`$ seam tests integrality in either sign.
+- **Hurwitz detector.** GA-58, GA-61 and NV-07 are an exact **relabeling** of whether $`c/(A-B)`$ is an integer, since the input already contains the denominator. They add no discriminating power. The "negative boundary" and $`\zeta(-1)=-1/12`$ statements of GA-57, GA-59 and GA-61 are lattice-regularization identities. They hold for every integral anchor of either sign, including the positive cycle through 1 and 2.
+
+### Finite numbers and equivalent obstructions
+
+- **UNITATIS UC-J4.** $`W_{\mathrm{bad}}<0.000013121757`$ is a **PROVED-FINITE** rational bound. It carries no long-time content: it only says a bad seed would exceed 143.5, which direct verification already covers. UC-J's "fixed-floor estimate" is **equivalent** to universal positive Collatz by XC-03.
+- **UNITATIS UA-05.** Every parity quotient is connected, both for $`3x+1`$ and for $`5x+1`$. So finite connectivity alone gives a false positive on the $`5x+1`$ cycle through 13. The Green-cost bound rejects that cycle once the aperture is at least 13. The resulting dichotomy is an equivalent obstruction. **DISCLOSED** ([OBJECTIVE_ALGEBRA.md](../../research/2026-12-14/principia_unitatis_cucc/OBJECTIVE_ALGEBRA.md)).
+- **GANDALF GA-44.** Collatz is equivalent to strong convergence of the forward descent projectors. The admitted density tends to one as the depth grows. Density one does not cover every source. **PROVED LOCAL** criterion, coverage OPEN.
+- **MODULATIONIS** with NEXUUM, RADICIS and CALORIS is PROVED LOCAL as labelled. The RD-03 and NX-05 headings have no physical reading, and it is OPEN whether universal termination implies the CRL-05 log-moment condition.
+
+### Status after Main XXX
+
+| Result | Status |
+|---|---|
+| XC-03, $`V_j(3)\to0`$ iff Collatz | PROVED; BOUNDARY (criterion) |
+| XC-04, fixed-seed pressure iff eventual periodicity | PROVED (criterion) |
+| RO-23 | Necessary signature equivalent to the winding ledger |
+| RO-24 certificate; UC-J4 bound | PROVED-FINITE calibration |
+| XC-C1 | CONJECTURE; certified to $`j\le13`$; CONDITIONAL on FSM_4 via XC-08 |
+| FSM_4 | OPEN |
+| XC-14 | PROVED (route REFUTED) |
+| Coercive estimate | FAILED |
+| NEGATIVORUM identities; strong verdict | PROVED LOCAL; NOT SUPPORTED |
+| Universal Collatz, nontrivial positive cycles, divergent orbits | **OPEN** |
+
 [Proof obligations and corrections](../../docs/COLLATZ_FRONTIER.md) · [How finite reachability works](Bookset-Vol-0-The-Ancestral-Root.md)
 
 ---

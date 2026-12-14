@@ -4,7 +4,9 @@
 
 This page controls interpretation of the [initial proposal](PRINCIPIA_CUCC.md). The architecture is a definition and research program. The finite quotient, linear algebra, arithmetic and compiler results below have the displayed mathematical hypotheses. Physical realization and the ability of any finite implementation to observe every distinction remain open.
 
-[Foundations](FOUNDATIONS.md) · [Architecture](ARCHITECTURE.md) · [Geometry](GEOMETRY_FRONTIER.md) · [Collatz](COLLATZ_FRONTIER.md) · [π](PI_NORMALITY_FRONTIER.md) · [Weil](RH_HANDOFF.md) · [Book registry](principia/REGISTRY.md)
+[Foundations](FOUNDATIONS.md) · [Architecture](ARCHITECTURE.md) · [Geometry](GEOMETRY_FRONTIER.md) · [Collatz](COLLATZ_FRONTIER.md) · [π](PI_NORMALITY_FRONTIER.md) · [Weil](RH_HANDOFF.md) · [Book registry](principia/REGISTRY.md) · [Main XXX dossier](integration/main_xxx/README.md) · [Main XXX claim audit](integration/main_xxx/CLAIM_AUDIT.md)
+
+**Main XXX status.** The sections below through [What reciprocal construction guarantees](#what-reciprocal-construction-guarantees) and from [Relational degrees](#relational-degrees-and-the-three-wavefronts) onward are the Main XXIX contract. Main XXX adds to them only a clarification of the objective-observer row in the next table, a [role-assignment table](#the-fellowship-as-a-typed-protocol) in the fellowship section and a fourth [next check](#next-discriminating-checks). [Main XXX: marked operators, the terminal quotient and the objective algebra](#main-xxx-marked-operators-the-terminal-quotient-and-the-objective-algebra) adds the GANDALF (#921) operator algebra and the UNITATIS (#926) UC-01–05 and UA-01–06 results. Donor statuses are read through the [Main XXX claim audit](integration/main_xxx/CLAIM_AUDIT.md), which is authoritative where it corrects a donor label. Bare prefixes GA, NS, FW, RE and UZ collide with older families, so Main XXX results are cited with their packet path, for example `principia_gandalf GA-46` or `principia_unitatis_cucc UC-03`.
 
 ## One event and three reports
 
@@ -16,16 +18,16 @@ Take a specified set $R$ of marked carrier states or histories. Record source, v
 | FUCC | Marked presentation to a converse relation, decoder, adjoint or effect pullback | Specify which operation, its domain and exactly what it recovers |
 | Finite CUCC | Common mark $r$ to $c(r)=(s(r),f(r))$ | Realized support, admissible joint effects and common coordinates |
 | Anchored CUCC | Same mark to $(s(r),f(r),t(r))$ | Talisman $t$ with history, reliability, calibration and acquisition costs |
-| Objective observer | All lawful reports in a declared family to the class of indistinguishable source states | Completeness relative to that family and its contexts |
+| Objective observer | All lawful reports in a declared family to the class of indistinguishable source states | Completeness relative to that family and its contexts. It is the formally completed CUCC, not omniscience, tractability, universal arithmetic convergence or physical spacetime ([Main XXX](#the-objective-observer-is-a-completion-not-an-oracle)) |
 
-**Common refinement.** [CONIUNCTIONIS CNJ-01](../research/2026-12-11/principia_coniunctionis/CORE.md) gives $C=\operatorname{im}(s,f)$. Even pairs that agree on a common base can fail to occur. If $s$ and $f$ factor through $q$, equality of $q$ implies equality of $c$, so $q(R)\to C$ is well-defined and unique. The symbol $\sim$ records this compatibility construction. Neither independent sampling nor categorical equivalence follows.
+**Common refinement.** [CONIUNCTIONIS CNJ-01](../research/2026-12-11/principia_coniunctionis/CORE.md) gives $C=\mathrm{im}(s,f)$. Even pairs that agree on a common base can fail to occur. If $s$ and $f$ factor through $q$, equality of $q$ implies equality of $c$, so $q(R)\to C$ is well-defined and unique. The symbol $\sim$ records this compatibility construction. Neither independent sampling nor categorical equivalence follows.
 
 **Objective completion.** [COMPLETIONIS CP-03](../research/2026-12-12/principia_completionis/README.md) takes a specified complete family $\mathcal A$ of admissible reports, including operational contexts, admissible transitions and joint effects. Define
 
-$$
+```math
 r\equiv r' \quad\Longleftrightarrow\quad O(r)=O(r')\ \text{for all }O\in\mathcal A,
 \qquad C_{\rm obj}=R/{\equiv}.
-$$
+```
 
 The same factorization proof gives the least informative common refinement. It recovers $R$ iff the family separates states. For finite $J\subset\mathcal A$ take the realized image $C_J$. Coordinate restrictions form an inverse system. Singleton restrictions show $C_{\rm obj}\hookrightarrow\varprojlim_J C_J$ is injective. Its image consists precisely of families jointly realized by a single $r$. On eventually zero binary sequences the all-ones family passes every finite test and lies outside the image. Keep such formal boundary points separate. Incompatible sharp observables require context-indexed statistics.
 
@@ -41,18 +43,101 @@ A deterministic $T$ descends iff equal reports have equal next reports, includin
 4. **Tractability.** The compilation gives no equal time, memory, precision or query cost. Compare equal budgets and record the journal.
 5. **Usefulness.** For finite laws recoverability of a deterministic code means injectivity on support. A recoding $F=g(S)$ gives $I(Y;F\mid S)=0$ even if it simplifies computation. With two independent fair source bits $S=A,F=B$, the gain is one bit for $Y=B$ and zero for $Y=A$. The second reading requires fresh source contact.
 
+## Main XXX: marked operators, the terminal quotient and the objective algebra
+
+Main XXX integrates fourteen donor packets. Two of them extend this contract directly. GANDALF (#921) writes SUCC and FUCC as an exact pair of adjoint operators on one marked carrier. UNITATIS (#926) gives the terminal joint quotient, the reverse-inference and inverse-action calculus, and the objective algebra with edge memory. Labels below are the donor labels as read through the [claim audit](integration/main_xxx/CLAIM_AUDIT.md). The donor files are unchanged. Every result is local mathematics in a declared model. None asserts a physical implementation, a speedup or a universal arithmetic theorem.
+
+### SUCC and FUCC as adjoint marked operators
+
+[principia_gandalf GA-40–42](../research/2026-12-13/principia_gandalf/SUCC_FUCC_ROTATION.md), PROVED LOCAL / DISCLOSED. Work on the positive Fourier subspace $H=\ell^2(\mathbb N_{>0})$ with counting inner product. Let $E_d|n\rangle=|dn\rangle$, the isometry $E_df(z)=f(z^d)$, and let $M_c|n\rangle=|n+c\rangle$, unitary on the ambient Fourier space with $M_c^{*}=M_{-c}$. Take the shortened map $C(x)=(3^bx+b)/2$ with $b=x\bmod2$, and a chronological parity word $w=(b_0,\ldots,b_{m-1})$ with $s$ ones. Put $A=2^m$, $B=3^s$ and $c=\sum_{j<m}b_j2^j3^{\sum_{l>j}b_l}$. Then
+
+```math
+\mathrm{SUCC}_w=E_A^{*}M_cE_B,\qquad
+\mathrm{FUCC}_w=E_B^{*}M_{-c}E_A=\mathrm{SUCC}_w^{*}.
+```
+
+Here $\mathrm{SUCC}_w|x\rangle=|(Bx+c)/A\rangle$ when $A$ divides $Bx+c$, and $0$ otherwise. Likewise $\mathrm{FUCC}_w|y\rangle=|(Ay-c)/B\rangle$ when $B$ divides $Ay-c$, and $0$ otherwise. GANDALF names them $F_w$ and $R_w$. The adjoint is written $^{*}$ here and $^{\dagger}$ in some notes. The forward aperture enforces binary integrality, the reverse aperture enforces ternary integrality, and conjugation reverses the additive signal. By [GA-38](../research/2026-12-13/principia_gandalf/ANALYTIC_COLLATZ_ENGINE.md), $Ay=Bx+c$ holds exactly when $w$ is the actual length-$m$ word of $x$ with endpoint $y$. Each operator is a bounded partial isometry. Together they are the transpose of one marked incidence relation. Neither inverts the many-to-one unmarked map, and the adjoint is not a second, independent trajectory.
+
+Summing the bank (GA-41) gives $P_m=\sum_s E_{2^m}^{*}M_{S_{m,s}}E_{3^s}$ with $P_m|x\rangle=|C^m(x)\rangle$, while $P_m^{*}$ sums the positive predecessors. At one step $\|P\|=\sqrt2$ and $P(|3\rangle-|10\rangle)=0$, since both seeds reach 5. This is an exact compiler of finite chronology. Its bank is exponential in $m$, so it is no speedup over integer replay.
+
+GA-42 isolates the mark. Let $Q_w^{\rm in}$ and $Q_w^{\rm out}$ project onto the input and output residue classes of $w$. Then
+
+```math
+F_w^{*}F_w=Q_w^{\rm in},\qquad F_wF_w^{*}=Q_w^{\rm out},\qquad
+\sum_w Q_w^{\rm in}=I,\qquad \sum_w Q_w^{\rm out}=N_m ,
+```
+
+where $N_m$ multiplies by the depth-$m$ predecessor count. The marked lift $V_mf=(F_wf)_w$ is an isometry. With $Q=\bigoplus_wQ_w^{\rm out}$, the generator $J_m=\begin{pmatrix}0&-V_m^{*}\\V_m&0\end{pmatrix}$ satisfies $J_m^2=-I$ on $H\oplus QK$. Its quarter-turn takes $(f,0)$ to $(0,V_mf)$, and four quarter-turns restore the marked state. Substituting the unmarked $P_m$ gives the square $\mathrm{diag}(-P_m^{*}P_m,-P_mP_m^{*})\ne-I$, with the merge $3,10\to5$ as countermodel. This is the CUCC source-mark requirement in operator form. SUCC and FUCC close into a rotation only on the marked, realized sector.
+
+GA-43's branchwise boost $(q,p)\mapsto(e^{\eta}q,e^{-\eta}p)$ with $\eta=s\log3-m\log2$ is a flat Lorentz-form transformation on an auxiliary dual pair. The audit likewise reads GA-07 as a flat Lorentz-form congruence carrier on $\mathrm{Herm}(n)$, with no curvature. Negative rapidity does not imply descent. The seed $x=7$ with word 11101001 has slope $243/256<1$ and endpoint 8. GA-44 shows that Collatz is equivalent to the strong convergence $L_{\le T}\to I-|1\rangle\langle1|$ of the forward descent projectors. This is a criterion, and it remains OPEN.
+
+### The objective observer is a completion, not an oracle
+
+The objective observer is the formally completed CUCC relative to the lawful observation family. That is the quotient of [CP-03](#one-event-and-three-reports), refined by UC-01 below. It is not omniscience, not tractability, not universal arithmetic convergence and not physical spacetime. [principia_gandalf GA-45–49](../research/2026-12-13/principia_gandalf/OBJECTIVE_CUCC_LIMIT.md) (PROVED LOCAL) show each distinction on the Collatz carrier.
+
+* **Complete marks separate, parity alone does not (GA-45).** The full marked report $(x_m,w_m(x))$ separates every source, and the inverse limit of complete reports is $\mathbb N_{>0}$ itself. The parity-only completion is $\mathbb Z_2$. There the all-ones word is the nonpositive boundary point $-1$.
+* **Objective algebra (GA-46).** With $Q_0$ the even projection, $\mathcal A_C=W^*(P,Q_0)$ equals $\prod_\Gamma B(\ell^2\Gamma)$ over the weak components $\Gamma$ of the graph joining $x$ and $C(x)$. Collatz is equivalent to $\mathcal A_C=B(H)$, to a scalar center, and to the central support of $E_1$ being $I$. The decomposition is a theorem. Scalarity of the center is OPEN. Adding an unrestricted successor $x\mapsto x+1$ would trivialize the criterion, so the legal arrow family is load-bearing.
+* **Weighted zero mode (GA-47).** With $\omega(x)=1/[x(x+1)]$, the kernel of the form $\sum_x\omega(x)\lvert f(x)-f(C(x))\rvert^2$ is the component-constant functions. A one-dimensional kernel is equivalent to Collatz, and it is OPEN. No gap estimate is asserted.
+* **Density and completion do not cover (GA-48).** The terminating basin is dense in $\mathbb Z_2$ unconditionally, so a profinite completion cannot prove coverage. The projection $D_T$ onto seeds not yet certified to descend within $T$ ticks has $\|D_T\|=1$ for every finite $T$, witnessed by $2^{T+1}-1$.
+* **Places (GA-49).** The counterfactual completions $\xi_m(t)=(At-c)/B$ converge 2-adically for every source. Real and ternary agreement for every positive source is a reformulation of Collatz.
+
+An actual objective observer can represent the whole history. No finite observer obtains a general decision by recoding or by taking a formal limit.
+
+### UNITATIS UC-01–05: terminal quotient, reversal and inverse action
+
+[principia_unitatis_cucc UC-01–05](../research/2026-12-14/principia_unitatis_cucc/CUCC_FOUNDATIONS.md), DISCLOSED in the stated models. The proofs specialize classical category, conditional-expectation, least-norm and Fourier methods. No priority is claimed.
+
+* **UC-01, terminal realized quotient.** Take a small category of lawful deterministic continuations $u:X\to Y$. Totalize partial actions by an absorbing failure value, and list the allowed reports $a$ at each object. Put $c_X(x)=(a(ux))_{u,a}$ and $C_X=c_X(X)$. This is terminal among surjective quotients that carry all current reports and a descended action. Equivalently, it is the coarsest dynamically stable refinement. It is faithful on points iff the tests after continuations separate points. It is faithful on arrows iff distinct parallel continuations differ on some downstream test. UC-01 extends [CP-03](#one-event-and-three-reports) and the [DAEMONIS refinement](#safe-forgetting-under-a-declared-family-of-future-tests) from one dynamics to a category of continuations. The Yoneda argument cannot create missing experiments. Eventually-zero tapes still admit a formal all-ones point that no source realizes.
+* **UC-02, Bayesian reversal and the loss ledger.** On finite spaces with null outcomes omitted, $K^\flat_{xy}=p_xK_{yx}/q_y$ satisfies $(LK)^\flat=K^\flat L^\flat$ and $(K^\flat)^\flat=K$. This is the finite form of Markov-category reversal. For one trial with $Z-X-(A,B)$ Markov, $I(Z;X)=I(Z;A)+I(Z;B\mid A)+I(Z;X\mid A,B)$. The middle term is retrievable by contacting $B$. The last term is lost relative to that model boundary. For contractions, $I-(ST)^{*}ST=D_T^2+T^{*}D_S^2T$ with $D_T=(I-T^{*}T)^{1/2}$ gives a compositional amplitude ledger. This constructs a retained record. Observing $Th$ is no evidence that anyone stored $D_Th$.
+* **UC-03, inverse-action lift.** Fix a positive semidefinite test-price matrix $H$ and the action $J_H(\sigma)=\langle\sigma,H^{+}\sigma\rangle$ on $\mathrm{ran}\,H$, infinite outside. For a linear report $C$ put $H_C=CHC^{*}$ and $L_C=HC^{*}H_C^{+}$. Then $J_H(\sigma)=J_{H_C}(C\sigma)+J_H(\sigma-L_CC\sigma)$ and $L_{DC}=L_CL_D$. The hidden residuals of a chain therefore telescope and are orthogonal in the Green metric. This is how Gandalf chooses a minimum-action reciprocal lift without pretending it is the source. It is not Bayesian reversal. A symmetric binary flip of probability $1/4$ at the fair prior halves differences, its Bayesian reverse halves them again, and the minimum-action lift doubles them. The acquisition contrast $bJ_{H_C}(C\sigma)$ at test budget $b$ assumes unrestricted linear tests.
+* **UC-04, circle and line.** Under $g=\cot(\pi x)$ the circle operator $H=P^2/2$ becomes $-\tfrac{\pi^2}{2}(1+g^2)\partial_g((1+g^2)\partial_g)$ on the transported periodic Sobolev domain. Its inverse on mean-zero functions transports exactly, with trace $1/6$. Free line momentum loses the seam and the spectral gap $2\pi^2$. A fixed positive Euclidean price is preserved only by orthogonal maps, so neither a boost nor a nontrivial shear transports it. In GA-43 the affine offset, input congruence and legal output must still be paid.
+* **UC-05, orientation of a clock bank.** Suppose only $\cos(2\pi n/m_i)$ is known for moduli $m_i$. On the moduli with $2n\not\equiv0\pmod{m_i}$, join $i$ and $j$ when $\gcd(m_i,m_j)\nmid2n$. The candidates modulo $\mathrm{lcm}_i\,m_i$ number exactly $2^c$, where $c$ counts components. One authenticated sine sign per component is necessary and sufficient. The Hurwitz value $\zeta(-1,\alpha)$ is symmetric under $\alpha\mapsto1-\alpha$, while $\zeta(0,\alpha)=1/2-\alpha$ needs a marked half-ray. An activation value does not authenticate a zero seed.
+
+### UNITATIS UA-01–06: objective algebra, edge memory and Green cost
+
+[principia_unitatis_cucc UA-01–06](../research/2026-12-14/principia_unitatis_cucc/OBJECTIVE_ALGEBRA.md), DISCLOSED locally under the stated hypotheses. No universal connectivity is asserted.
+
+* **UA-01, when the scalar argument works.** Take bounded scalar diagonal reports and bounded transports on $\ell^2(X)$. The generated von Neumann algebra equals $\prod_\Gamma B(\ell^2\Gamma)$ over the weak components iff it contains every one-point projection $E_x$. Then its commutant and center are the bounded functions constant on components. This recovers GA-46. A cyclic permutation of three points has a connected support graph and a commutative algebra. One diagonal beacon repairs it. The block product forgets direction and edge weights, so keep the marked generators.
+* **UA-02, memory on the same arrows.** Give each vertex a memory $K_x$ and each edge a unitary $U_e$. In tree coordinates $\mathcal A\simeq\prod_\Gamma B(\ell^2\Gamma)\,\overline{\otimes}\,\mathcal B_\Gamma$, where $\mathcal B_\Gamma$ is generated by the root holonomies and transported local tests. A scalar center is weaker than a scalar commutant. Suppose there is one unitary per edge of a total function and no local test. Then each component has at most one independent cycle. Hence $\mathcal B_\Gamma$ is abelian, and full matrix access is impossible at memory rank above one. On the $1\leftrightarrow2$ basin a rank-two control splits into two sectors until one swap test is added. No such memory was part of GA-46.
+* **UA-03, the commutant energy.** The weighted Hilbert–Schmidt energy $\sum_ea_e\|B_y-U_eB_xU_e^{*}\|_{\rm HS}^2$ has nullspace the weighted completion of the UA-02 commutant. At rank one it is GA-47. A scalar loop $-I$ fixes no vector yet fixes every memory operator. The adjoint action detects the commutant, and the vector Laplacian does not.
+* **UA-04, two boundaries.** For a measure-preserving map with all bounded multipliers, commutant and center are the invariant functions. An irrational rotation acts irreducibly although every orbit is countable, so orbit counting fails. For a unital channel the fixed operators equal $\{K_i,K_i^{*}\}'$ when there is a faithful invariant state. A three-state absorbing chain shows the failure without one.
+* **UA-05, Green cost on connected observers.** Let $T_a$ be the $an+1$ map for odd $a$, with $a=3$ the source and $a=5$ a mutation. Use the weight $\omega_n=1/[n(n+1)]$ and residues modulo $M=2^m$. Every parity quotient graph is strongly connected. Let $R_m(x)$ be the quotient dipole cost, $\kappa(x)$ the true clipped capacity and $h=\lfloor(2M-1)/a\rfloor$. Then $0\le R_m(x)^{-1}-\kappa(x)\le1/(h+1)$, and $R_m(x)<h+1$ certifies that $x$ and 1 are connected inside $[1,M]$. For each source the cost is either bounded or at least $h+1$ at every aperture containing it. For $a=3$ the bounded case is exactly capture. UC-03 lifts split $R_k(x)$ into nonnegative refinement costs. The dichotomy is an equivalent obstruction, not progress. The $5x+1$ cycle $13,33,83,208,104,52,26$ has connected parity quotients at every aperture, so finite connectivity alone gives a false positive. The cost bound rejects that mutation for $M\ge13$.
+* **UA-06, finite evaluation.** Truncating to $2MK$ inputs gives rational brackets $R_{m,K}/(1+\eta)\le R_m\le R_{m,K}$. After capture the explicit path energy $S_x$ bounds $R_{m,K}$. That bound uses a known path, so it cannot serve as the missing prior estimate.
+
+**Audit caveats.** The [claim audit](integration/main_xxx/CLAIM_AUDIT.md#principia-unitatis-926) records one proof audit and one refutation attempt for the UC, UA, UC-J, UK and UZ family. Both are same-model agents, so their agreement is a consistency check and not blind human review. The family tally is 10 sound, 6 sound with caveat and 1 not checked, the external RH note in UZ. The auditor re-derived UC-01–05 and UA-01–06 and found them sound. The refuter's UA-05/06 and UC-05 stress runs found no violation. UC-01, UC-02, UA-02 and UA-04 were checked by hand only. These statuses therefore stay DISCLOSED. The adjacent arithmetic results carry the audit's corrections.
+
+* The UC-J "fixed-floor estimate" is equivalent to universal positive Collatz, by [principia_reditus XC-03](../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md). It is a criterion, not a remaining lemma.
+* UC-J4's $W_{\rm bad}<0.000013121757$ is a PROVED-FINITE rational bound with no long-time Collatz content.
+* UC-J1–3 rest on the donor ballot estimate SV-1 (4).
+* UK-1 is conditional on the imported Bourgain–Chang theorem. It holds for every seed, so it is not source-specific.
+* UK-3's rational seeds are shell-dependent near-coherent locks.
+
+See [UNITATIS COLLATZ.md](../research/2026-12-14/principia_unitatis_cucc/COLLATZ.md), [BBP_AND_WEIL.md](../research/2026-12-14/principia_unitatis_cucc/BBP_AND_WEIL.md) and the [REDITUS reconciliation](../research/2026-12-14/principia_reditus/RECONCILIATION.md).
+
+### Structures carried through Main XXX
+
+| Structure | Main XXX source | Operative reading |
+|---|---|---|
+| Circle–line correspondence | [principia_gandalf GA-01–06](../research/2026-12-13/principia_gandalf/README.md), UC-04 | The Cayley chart $G=\cot(\alpha/2)$ is projective. The seam pole is retained, and $G$ is not an additive successor coordinate |
+| Arithmetic square | [principia_quadraturae QD-01–09](../research/2026-12-12/principia_quadraturae/README.md) | The quadratic decoder $H=M^{\rm T}M$ and its discriminant pairing are exact. Determinant and self-energy do not identify the integer source |
+| Binary–ternary transport | GA-40–42 above, [principia_actionis AC-01](../research/2026-12-12/principia_actionis/README.md) | Binary aperture forward and ternary aperture backward, on a marked word |
+| Chebyshev dynamics | [principia_gandalf GA-31–34](../research/2026-12-13/principia_gandalf/CHEBYSHEV_COLLATZ.md), [principia_rotationis_collatz RO-13–18](../research/2026-12-13/principia_rotationis_collatz/CHEBYSHEV_FM.md) | The matched-observer variance is binary Chebyshev curvature $(4^j-1)/3$. That scalar loses every orientation (UC-05) |
+| Negative-zeta activation | [principia_gandalf GA-56–61](../research/2026-12-13/principia_gandalf/NEGATIVE_ACTIVATION.md), [principia_negativorum NV-01–07](../research/2026-12-13/principia_negativorum/README.md) | Identities PROVED LOCAL. Per the audit they are sign-blind lattice-regularization identities. The strong moonshot is NOT SUPPORTED, and the Hurwitz detector is an exact relabeling |
+| Oily-Macaroni action | [principia_gandalf GA-08–13](../research/2026-12-13/principia_gandalf/OILY_MACARONI_ACTION.md) | The signed-flow action $J=\langle\sigma,H^{+}\sigma\rangle$. UC-03 transports it through an observer |
+| EHHS | [principia_quadraturae HM-01](../research/2026-12-12/principia_quadraturae/HAAR_COVARIANT_MATTER.md), [PH](../research/2026-12-12/principia_quadraturae/PONTIS_HAAR_QUANTUM_SEAM.md), [principia_pontis_dynamica PD/PV](../research/2026-12-13/principia_pontis_dynamica/README.md), [principia_reditus XP](../research/2026-12-14/principia_reditus/pontis/MANUSCRIPT.md) | Marked arithmetic history, Haar residual, local covariant matter, HHI preparation, mean stress, nonlinear Einstein evolution, quantum noise, constrained geometric response. $W_E>0$ holds iff a Collatz counterexample exists. Every nonzero PD, PV and RP physical conclusion is conditional on $W_Ef(c)>0$ and vacuous under Collatz |
+
 ## Relational degrees and the three wavefronts
 
 For finite realized edges $E=C$ orient the bipartite incidence matrix $B$ from $S$ to $F$. On signed arrays with counting inner product, two edge laws agree marginally iff their difference lies in $W=\ker B$. The kernel of $B^*$ consists of constants on each connected component, giving
 
-$$
+```math
 \dim W=|E|-|S|-|F|+\#\text{components},\qquad
 P_W=I-B^*(BB^*)^+B.
-$$
+```
 
 SVD gives this projector and $B^*B P_W=0$. A forest has no such contrast. A nonzero real contrast permits small opposite perturbations of a strictly positive law. A particular boundary law may be unique. An accessible effect $z$ sees a contrast $d$ iff $\langle z,d\rangle\ne0$. A signed vector needs a baseline to become a probability perturbation. A change of inner product changes the projector. See [CNJ-02–04](../research/2026-12-11/principia_coniunctionis/CORE.md).
 
-For triples take the actual three pair-sum maps stacked as $M$. The pure three-way sector is $\ker M$, of dimension $|E|-\operatorname{rank}M$. On complete support only, it is the tensor product of three zero-sum spaces. The even and odd parity laws on a binary cube agree on every pair. Removing one vertex kills this contrast. [SOCIETATIS SO-01 and SO-04](../research/2026-12-11/principia_societatis/COLLATZ.md) realize all eight cells with positive odd seeds, two-step valuation sum, endpoint modulo 3 and seed modulo 5 restricted to 0 or 1. They compare ensembles of seeds. No orbit sampling law is inferred.
+For triples take the actual three pair-sum maps stacked as $M$. The pure three-way sector is $\ker M$, of dimension $|E|-\mathrm{rank}\,M$. On complete support only, it is the tensor product of three zero-sum spaces. The even and odd parity laws on a binary cube agree on every pair. Removing one vertex kills this contrast. [SOCIETATIS SO-01 and SO-04](../research/2026-12-11/principia_societatis/COLLATZ.md) realize all eight cells with positive odd seeds, two-step valuation sum, endpoint modulo 3 and seed modulo 5 restricted to 0 or 1. They compare ensembles of seeds. No orbit sampling law is inferred.
 
 ### Three orders of activation
 
@@ -60,7 +145,7 @@ For triples take the actual three pair-sum maps stacked as $M$. The pure three-w
 
 * **SUCC** exposes positive addresses through $N$. **FUCC** opens divisor channels $2\le d\le D$, each with local address $q\ge1$. Joint events are $(n,d,q)$ with $n=dq\le N$. The sets increase in both cutoffs and generate nested record filtrations. Their count is $\sum_{2\le d\le D}\lfloor N/d\rfloor$. Taking the mixed first difference gives $1_{D\mid N}$. Composite $d$ denotes a labeled product. Keep the successor channel separate.
 * **Transport.** Uniform steps in $q$ arrive at $d,2d,\ldots$ on SUCC. Two channels first coincide at their lcm. For odd Collatz endpoint $y$ coprime to 3, a different reciprocal clock $t$ produces $x_t=(2^{k_0}4^t y-1)/3$, with $k_0=2$ for $y\equiv1\bmod3$ and 1 otherwise. Retain $x_t\le H$ and $k_0+2t\le K$. For $t>u$, factoring the difference gives binary depth $k_0+2u$ and ternary depth $v_3(t-u)$ by lifting $4^{t-u}-1$. The projection of this front is exponentially spaced.
-* **CUCC** tracks simultaneous availability and the rank of new joint contrasts. On $N$ consecutive source indices $h$ observed modulo $A,B$, for $0\le N\le\operatorname{lcm}(A,B)$, the rank equals $\max(0,N-A-B+\gcd(A,B))$. For coprime $A\le B$ the first $B$ edges form a forest. The next $A-1$ edges connect the $A$ classes by the cycle of adding $B$ modulo $A$ with one link removed. Further edges contribute one mode each. For gcd $g>1$, split into $g$ congruence classes, each reaching its coprime tree threshold by $N=A+B-g$. Beyond one period declare whether parallel marks are retained. On a full $2^a\times3^b$ period the mixed characters of exact conductors $2^i,3^j$ have dimension $2^i3^{j-1}$ for $1\le i\le a,1\le j\le b$. Partial support need not resolve those characters.
+* **CUCC** tracks simultaneous availability and the rank of new joint contrasts. On $N$ consecutive source indices $h$ observed modulo $A,B$, for $0\le N\le\mathrm{lcm}(A,B)$, the rank equals $\max(0,N-A-B+\gcd(A,B))$. For coprime $A\le B$ the first $B$ edges form a forest. The next $A-1$ edges connect the $A$ classes by the cycle of adding $B$ modulo $A$ with one link removed. Further edges contribute one mode each. For gcd $g>1$, split into $g$ congruence classes, each reaching its coprime tree threshold by $N=A+B-g$. Beyond one period declare whether parallel marks are retained. On a full $2^a\times3^b$ period the mixed characters of exact conductors $2^i,3^j$ have dimension $2^i3^{j-1}$ for $1\le i\le a,1\le j\le b$. Partial support need not resolve those characters.
 
 In a **shortened** Collatz parity word of length $m$ with $s$ odd steps, put $P=2^m,G=3^s$. The least residue $v\in[0,P)$ has endpoint $z\in[0,G)$. To see the upper bound inductively, appending a bit chooses a lift with endpoint $z$ or $z+G$ before the next step. Each is below $2G$, so the even update gives a value below $G$ and the odd update at most $3G-1$. The shared report runs through $(v+Ph,z+Gh)$ for $h\ge0$, excluding source zero. Cut it at both height bounds before applying the rank law to the two normalized quotients. These are alternative lifts of one word.
 
@@ -76,12 +161,12 @@ For $u=L-R,v=L+R$, the difference $(0,-2,2,0,2,-2)=2R$ recovers twice the second
 
 Let $p_0,\ldots,p_5$ be arbitrary real weights in row-major order. Measure the initial top row mass $r$, initial column masses $C_i=p_i+p_{i+3}$ and final column masses $D_i=(Up)_i+(Up)_{i+3}$ for $0\le i<3$. Since $U|a\rangle=|\pi(a)\rangle$ with the permutation above, $D=(p_0+p_1,p_2+p_3,p_4+p_5)$. The reconstruction is triangular.
 
-$$
+```math
 \begin{aligned}
 p_2&=r-D_0,& p_3&=D_1-p_2,& p_0&=C_0-p_3,\\
 p_1&=D_0-p_0,& p_4&=C_1-p_1,& p_5&=C_2-p_2 .
 \end{aligned}
-$$
+```
 
 Check total masses, the remaining reported entries and nonnegativity before accepting a probability law. If every measured scalar differs from its true value by at most $\epsilon$, successive triangle inequalities in that order give coordinate errors at most $(2,3,4,5,6,3)\epsilon$. This is a sufficient stability bound.
 
@@ -97,7 +182,7 @@ At width one these data determine the law by the preceding inverse. **At every w
 
 Let $M=2^k$, with input address $0\le x<M$ and trit $c\in\{0,1,2\}$. Store a signed difference of laws in the order $j=3x+c$. The invisible direction consists of the following four rows repeated $M/4$ times, each row indexed by the initial trit.
 
-$$
+```math
 \begin{array}{c|rrr}
 x\bmod4 & 0 & 1 & 2\\\hline
 0 & -1 & 1 & 0\\
@@ -105,30 +190,30 @@ x\bmod4 & 0 & 1 & 2\\\hline
 2 & 1 & -1 & 0\\
 3 & 0 & -1 & 1
 \end{array}
-$$
+```
 
 **Proof by the arithmetic of the partially written register.** After $t$ steps put $w=2^t$ and $a=3(x\bmod w)+c$. The binary and trit labels then equal
 
-$$
+```math
 Y_t=w\lfloor x/w\rfloor+(a\bmod w),\qquad C_t=\lfloor a/w\rfloor .
-$$
+```
 
 Indeed each step replaces the next bit $q$ and incoming trit $d$ by $r,d'$ with $3q+d=2d'+r$. Summing these identities at their binary place values proves the formula, including the untouched high bits. Therefore within each consecutive aligned block of $3w$ weights, the binary marginal sums the three consecutive length-$w$ chunks coordinatewise. The trit marginal sums each chunk across all blocks.
 
 First impose only the binary constraints, meaning that all these coordinatewise sums vanish. At width two, stage zero imposes zero row sums. At stage one the even and odd sums in each pair of rows vanish, forcing equal middle entries in the pair. At stage two the four sums at stride four then give the following general form, with free $d,e,b_0,b_1$ and $i=0,1$,
 
-$$
+```math
 p_{2i,\bullet}=(d-b_i,b_i,-d),\qquad
 p_{2i+1,\bullet}=(e,b_i,-e-b_i).
-$$
+```
 
 In detail, had the parameters $d,e$ varied between the two pairs, the sums at residues 0 and 1 modulo 4 would give $d_0-d_1=0$ and $e_1-e_0=0$. The other two sums give the same conditions. The middle chunk of the full vector is $(b_0,-e-b_0,d-b_1,b_1)$ and hence determines the entire vector. Now impose the trit constraints. At stage zero they give $b_0+b_1=0$ and $d+e=0$. At stage one the first trit sum is $2d$, so $d=e=0$. The last trit sums vanish by substitution, leaving the displayed table times $b_0$.
 
 For induction, suppose at width $k\ge2$ the binary constraints alone leave a four-dimensional kernel determined by its middle chunk. At width $k+1$, the first $k+1$ sets of binary constraints, stages $0$ through $k$, act separately on the two halves $A,B$ indexed by the high bit. Write each in three length-$M$ chunks, with $A_0+A_1+A_2=B_0+B_1+B_2=0$. At the last stage the two halves of the binary sum are
 
-$$
+```math
 A_0+A_2+B_1=B_1-A_1,\qquad A_1+B_0+B_2=A_1-B_1 .
-$$
+```
 
 Thus $A_1=B_1$, forcing $A=B$. Conversely every such repeated vector qualifies. Its new middle chunk $(A_2,A_0)$ determines $A_1=-A_0-A_2$, proving the induction for the binary kernel. Each earlier trit sum is twice the old one. The final trit sums are pairwise sums of the three old final trit sums. Hence the full invisible space repeats exactly the width-two direction. This proof uses real signed weights.
 
@@ -199,22 +284,32 @@ print("Widths 1 through 7 passed")
 | Ring | Record exactly which blind fiber or recurring signature survives the chosen test | A zero syndrome can hide a wrong state. Periodicity is a separate dynamical claim |
 | Gandalf | Audit viability, supply a missing lawful transport or schedule intervention | No hidden-world deadline or unrestricted halting oracle |
 
+**Main XXX role assignments.** The roles above are unchanged. The Main XXX packets assign them by function as follows. Sources: the [UC-02 role table](../research/2026-12-14/principia_unitatis_cucc/CUCC_FOUNDATIONS.md#uc-02-reverse-inference-aliases-and-real-loss), the [REDITUS fellowship](../research/2026-12-14/principia_reditus/README.md#fellowship) and the [GANDALF packet](../research/2026-12-13/principia_gandalf/README.md).
+
+| Role | Main XXX function | Operators and results | Control |
+|---|---|---|---|
+| Frodo | Literal source and chronology | $\mathrm{SUCC}_w$ on the actual source. The original Collatz weights, the zero-seeded BBP clock, and the native exterior with its HHI state | A marginal endpoint can alias inputs |
+| Sam | Identity, history and ledgers | The marked lift $V_m$, the defect ledger $D_T$, the $\nu_j$ and oscillation tables, receipts and anchor census | Storage and access are priced separately. A deterministic copy adds no contact |
+| Sméagol | Reciprocal and alternative routes | $\mathrm{FUCC}_w$, the Bayesian reverse $K^\flat$ and the UC-03 lift. Conditional routes such as FSM_4, the scattering correspondence, and Mahler with Zeilberger–Zudilin | Check each candidate by forward replay. Conditional routes keep their labels |
+| Gandalf | Inverse Hamiltonian, Green action, brachistochrone, circle–line aperture, verification and exact closure | GA-03 inverse Green operator $\widehat\chi_m=2\Delta_m^{+}$, GA-08 signed-flow action, GA-02 cycloidal clock, GA-01 Cayley chart, the GA-42 quarter-turn closure and the UA-05 certificate. In REDITUS, certified intervals and two audits per track | Price formulas assume the declared test class. No hidden-world deadline |
+| Gollum | Adversarial substitutes and false closure | The $3,10\to5$ merge, the all-ones point $-1$, the $5x+1$ cycle, shell-dependent rational seeds, sign-blind negative anchors, and all-pass return read as noise cancellation | An explicit rival refutes a decoder. Lack of a witness proves nothing |
+
 **Intervention rule.** Maintain an information state containing the surviving worlds, controller, transcript, budget and time. An authenticated deterministic answer intersects the candidate set with its answer fiber. Empty means conflict. A singleton identifies the candidate under the source contract. Otherwise seek a lawful separating probe or return ambiguity. If the true state is retained, at most $|V|-1$ strict reductions are possible from a finite set $V$. Lack of a splitting probe can stop progress earlier.
 
 For finite deadlines with safe sets $S_t$, terminal objective $V_T=S_T$ and complete nonempty successor sets $F_t(v,a)$ for each available action, compute
 
-$$
+```math
 V_t=\{v\in S_t:\exists a,\ F_t(v,a)\subseteq V_{t+1}\}.
-$$
+```
 
 Backward induction gives the winning states. Wait while waiting is available and every outcome remains viable, then take a witnessing intervention. This gives the latest safe first intervention on the waiting history. Two indistinguishable worlds with incompatible exact deadlines refute a stronger guarantee. A model that omits the losing successor can return a false certificate. [TEMPESTIVITATIS TE-01–03](../research/2026-12-11/principia_tempestivitatis/INTERVENTION.md) also gives the sharp modular resolution test. On $N$ consecutive candidates $x_0+Dj$ straddling a monotone cut, a fixed residue modulo $q$ resolves the predicate for all outcomes iff $q/\gcd(q,D)\ge N$. Any shorter period admits two indices one period apart across the cut.
 
 **Projection repair.** For fixed finite orthogonal compatibility and anchor projectors $P,Q$, intersection projector $R_0$ and $c=\|QP-R_0\|$, [SO-02](../research/2026-12-11/principia_societatis/CORE.md) and TE-02 give
 
-$$
+```math
 H_G=2I-P-Q\ \ge (1-c)(I-R_0),\qquad
 \|(QP)^k-R_0\|=c^{2k-1}\quad(k\ge1).
-$$
+```
 
 On the complement the angle between ranges bounds $\|P+Q\|$ there by $1+c$. Equality in both projection contractions would force a common vector, hence $c<1$ in finite dimension. Squaring the sweep norm reduces it to the norm of the $(2k-1)$st power of $(Q-R_0)(P-R_0)(Q-R_0)$. For calibrated sweeps and tolerance $\eta$ take the first $k$ meeting the inequality $c^{2k-1}\le\eta$. Reject annihilation. The bound gives neither a uniform gap over growing apertures nor source identity. This dissipative repair, the incidence Green operator and relative unitary dynamics have different generators.
 
@@ -226,9 +321,9 @@ For a fixed legal word, all positive odd pairs differ by $(2Aq,2Bq)$ because $A,
 
 [FIDELITATIS FD-01–03](../research/2026-12-11/principia_fidelitatis/FAULTS.md) treats unknown errors. Pull every observed affine residue back to $q$ only when its multiplier is a unit. Suppose $q$ lies in a certified interval of $W\ge2$ consecutive integers, with $k$ pairwise coprime moduli $M_{(i)}$ in increasing order, at most $t$ bad and $e$ erased. Worst-case unique correction holds exactly when
 
-$$
+```math
 k>2t+e,\qquad \prod_{i=1}^{k-2t-e} M_{(i)}\ge W .
-$$
+```
 
 A pair of different coordinates agreeing on a given subset exists iff the product of its moduli is less than $W$. Thus the maximum agreement count gives minimum Hamming distance $d$, and $d>2t+e$ is necessary and sufficient by splitting disagreements between two candidate transcripts. The mismatch-energy gap is at least $d-2t-e$ under the contract. For width 4, banks 3, 5, 7 and one arbitrary fault, coordinates 0 and 3 are already confusable. A false interval can return a confident wrong answer.
 
@@ -268,11 +363,11 @@ Indeed the microscopic supports for different histories are disjoint by exact de
 
 [CIRCUITUS CI-01–02](../research/2026-12-11/principia_circuitus/RAILS.md) realizes two counters on the Fourier modes $r2^a3^b$ with fixed $r>0$ coprime to 6. On finite Fourier sums $U_p^*HU_p=p^2H$ for $H=-\tfrac12\partial_x^2$. Norm preservation does not conserve this energy. For a finite acyclic proof computation, include a failure leaf for rejected mass. If $d_v=f_v-\sum_{e:v\to w}K_e^*f_w$, cancellation of incoming and outgoing terms yields
 
-$$
+```math
 \langle\mu_{\rm root},f_{\rm root}\rangle
 =\sum_{\rm leaves}\langle\mu_l,f_l\rangle
 +\sum_{\rm internal}\langle\mu_v,d_v\rangle .
-$$
+```
 
 Charge all residuals and unprocessed mass before passing to any limit. For [CI-07](../research/2026-12-11/principia_circuitus/WEIL.md), the signed completed Weil form on real smooth compact tests with both pole moments zero splits as $\|Af\|^2-\|Bf\|^2$. Positivity would give the well-defined contraction $Af\mapsto Bf$ by the norm inequality. Constructing it on every required support remains open. Adding a fake positive weight at 6 changes the form by $-2w\|u\|^2$ on its two-bump test.
 
@@ -318,19 +413,19 @@ Constant and growing-gap outputs refute normality from programmability. Even wit
 
 Use the [source passport](principia/SOURCE_PASSPORT.md) and [proof spine](principia/PROOF_SPINE.md). With $b=16$ and $n\ge1$,
 
-$$
+```math
 r_n=\frac4{8n-7}-\frac2{8n-4}-\frac1{8n-3}-\frac1{8n-2},\qquad
 U_0=0,\quad U_n=16U_{n-1}+r_n,\quad
 z_n=\{16^n\pi/16\}=\{U_n+T_n\}.
-$$
+```
 
 Keep the full rational state, history and carry. The genuine tail satisfies $0<T_n\le(8n+1)^{-2}$. [VG-01–03](../research/2026-12-11/principia_vacui_generationis/GENERATION.md) accept a Haar input in the disjoint intervals $[16^{-n},(1+r_n)16^{-n})$. Their total length is $\pi/16$ by BBP. The $k+1$ unresolved hexadecimal cells after $k$ digits comprise one threshold per past force and the zero cell. [CONFLUENTIAE CF-01–04](../research/2026-12-11/principia_confluentiae/README.md) also uses a separate auxiliary bank. Conditioning on the clock alone and conditioning on every consumed bit have different costs. [VG-04](../research/2026-12-11/principia_vacui_generationis/NOISE.md) approximates independent replicas at favorable clocks. Lattice phase survives that approximation.
 
 For $n$ uniform on $[B,2B)$ and independent Haar $u$, let $v=\{u+U_n\}$. Both marginals are Haar for **any** tape, even a constant one. The lawful relative character is
 
-$$
+```math
 \mathbb E\exp(2\pi i h(v-u))=B^{-1}\sum_{n=B}^{2B-1}\exp(2\pi i hU_n).
-$$
+```
 
 [VG-06](../research/2026-12-11/principia_vacui_generationis/COUPLING.md) identifies the Pearson divergence of $(u,\lfloor bv\rfloor)$ from its product law with the primitive tent statistic. For $m\ge b$ equal bins of $u$ the divergence loss is at most $b^2/(2m)$. The primitive statistic misses divisible frequencies on arbitrary snapshots. For the **completed** orbit multiplication by $b^j$ shifts the window and costs at most $2j/B$ on a Fourier mean. The corresponding raw-to-completed cost at fixed $h$ is at most $2\pi|h|/(8B+1)^2$. [IN-08](../research/2026-12-11/principia_instructionis/ABEL_BBP.md) gives the Abel version and chronological transfer. [SO-07–09](../research/2026-12-11/principia_societatis/NORMALITY.md) retain the fractions edited and erased. The three-digit sum-zero control defeats merely pairwise checks.
 
@@ -341,5 +436,6 @@ $$
 1. Compare complete radix reports, residue erasure and a fresh lawful source query on the same marks. Demand exact round trips for the complete code, documented alias fibers after erasure and target-specific information gain only with new contact. A copied source label must fail external calibration.
 2. Carry the two signed birth rectangles through neighboring gates on literal shortened words, retaining trit append, terminal carry, width and seed. Compare the full gate with repeated compression, translated endpoint aliases and long growth prefixes. Require a well-founded terminal certificate on each selected source before claiming coverage.
 3. Test an arithmetic estimate of the selected real complement against the omitted-7 shadow and the conjugate-character lock. Charge discarded mass and calibration errors. An upper bound that ignores both controls cannot establish TARGET PS.
+4. **Main XXX.** Declare a positive restricted effect family and price the first successful joint observation that UC-05 leaves to the laboratory. Recompute the UC-03 acquisition threshold on that family. For the objective algebra, seek a source-specific estimate on the literal Collatz carrier that keeps the restricted legal arrows: a uniform cheap UA-05 flow, or a contradiction with the GA-49 ternary denominator debt. Reject any argument that adds successor edges, replaces the carrier by its parity completion or counts induced-graph eigenvalues.
 
 Record contact, source adequacy, probe access, tool-relative discrimination, commitment, shared provenance and phase calibration separately. Report missing access or indistinguishability at a declared aperture explicitly. None of these diagnostics is a truth probability.

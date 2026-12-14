@@ -4,6 +4,8 @@
 
 **Main XXIX · Einstein–Hilbert–Heisenberg–Schrödinger.** A finite constructive result connects all four ingredients. One can encode a chosen arithmetic clock permutation in a Schrödinger trajectory, follow its observables in the Heisenberg picture and put that trajectory in a classical field solving Einstein's equations. The very same metric and total stress also admit a locked tape. The discriminating measurement is the *marked transition*, and its cost depends on which clocks must be linked. Deriving the interaction, a geometry with independently calibrated units and a cofinal resource bound from the arithmetic carrier remains **OPEN**.
 
+**Main XXX · the returning carrier.** The EHHS/PONTIS results of QUADRATURAE #915, PONTIS DYNAMICA #925, UNITATIS #926 and PRINCIPIA REDITUS (XP) now have their own canonical frontier, [EHHS_PONTIS_FRONTIER.md](EHHS_PONTIS_FRONTIER.md). §7 below gives the routing. Every nonzero physical conclusion that depends on the arithmetic source is conditional on $W_E f(c)>0$, which holds only if some positive Collatz history never repeats. Under the Collatz conjecture those conclusions are vacuous ([claim audit](integration/main_xxx/CLAIM_AUDIT.md#corrections-of-status-and-wording)).
+
 The statements below are paper deductions in the specified models. The two transport estimates in §2 combine earlier results under explicit hypotheses. The other sections reconcile the cited arguments and their limits. Experiments have finite scope. Nothing here promotes a donor's formal or physical status.
 
 ## 1. What moves on a static carrier?
@@ -43,8 +45,8 @@ Both parts matter. For a fixed full space and $W=I$, any $H$ preserves the suppo
 $$
 \Lambda_T=\int_0^T\left\|\dot N_H+(i/\hbar)[H,N_H]\right\|_{\rm op}dt.
 \qquad
-\boxed{\sqrt{s(V(T))}\le\varepsilon+
- \sqrt{M_B(L,r)/B+\Lambda_T^2/r^2}.}
+\sqrt{s(V(T))}\le\varepsilon+
+ \sqrt{M_B(L,r)/B+\Lambda_T^2/r^2}.
 $$
 
 To prove it compress to $A=W(T)^*U(T)W(0)$. The error estimate and the normalized Hilbert–Schmidt triangle inequality give $\sqrt{s(V(T))}\le\varepsilon+\sqrt{s(A)}$. Each row and each column of the contraction $A$ has squared norm at most one. For any set of input columns, the short good mass from them is at most the number of neighboring rows. Hall deficiency therefore bounds the total short good mass by $M_B(L,r)$. Now $[N,A]$ is the endpoint compression of $N_H(T)U(T)-U(T)N_H(0)$. Differentiating $U^*N_HU$ bounds its operator norm by $\Lambda_T$. Thus $B^{-1}\|[N,A]\|_{\rm HS}^2\le\Lambda_T^2$, which pays for long jumps and proves the bound.
@@ -81,7 +83,7 @@ $$
 
 The [reflection formula](../research/2026-12-08/basel_two_three/SPECTRAL_SEAM.md) gives $1/6=-2\zeta(-1)$ for a point. That value calibrates the kernel. The selected histories require a separate estimate. [GEMINORUM #868, GE-01–03](../research/2026-12-11/principia_geminorum/PACKETS.md) decomposes the primitive part $16\nmid k$ by the four valuations $v_2(k)=0,1,2,3$. Each grade needs a translated step function, including its phase for reconstruction. On the centered space the circular Hilbert transform squares to $-I$, and its product with parity squares to $I$. The [GE-04/05 comparisons](../research/2026-12-11/principia_geminorum/PAIR.md) distinguish the inverse clock from a reflected inverse. Removing the known BBP kick gives the joint marks $15x,17x$, with $8(17x)-9(15x)=x$. This identity needs paired measurements. Finite $\Gamma$ purification instead uses a weighted transpose $D K^T D^{-1}$, which reverses product order and can have norm amplification $N!$. Neither operation supplies a physical reversal of time.
 
-**Affine generators.** On $L^2(\mathbb R,dz)$ take $P=-i\partial_z$ and $K=-i(z\partial_z+1/2)$, with common test domain smooth compact momentum support away from zero. [DYADIS #869](../research/2026-12-11/principia_dyadis/FRAME.md) and [INCERTITUDINIS #870, IN-01](../research/2026-12-11/principia_incertitudinis/AFFINE.md) yield $[K,P]=iP$, $[K,\log(|P|/p_*)]=iI$ for $p_*>0$. Gram positivity gives $\operatorname{Var}K\operatorname{Var}P-\operatorname{Cov}_{\rm sym}(K,P)^2\ge\langle P\rangle^2/4$. Reflection can kill that mean. Use the absolute or logarithmic generator with its own domain. The logarithmic bound $\Delta K\,\Delta\log(|P|/p_*)\ge1/2$ uses dimensionless natural logs. A finite cyclic Weyl phase and a dimensionful action scale are separate calibrations.
+**Affine generators.** On $L^2(\mathbb R,dz)$ take $P=-i\partial_z$ and $K=-i(z\partial_z+1/2)$, with common test domain smooth compact momentum support away from zero. [DYADIS #869](../research/2026-12-11/principia_dyadis/FRAME.md) and [INCERTITUDINIS #870, IN-01](../research/2026-12-11/principia_incertitudinis/AFFINE.md) yield $[K,P]=iP$, $[K,\log(|P|/p_*)]=iI$ for $p_*>0$. Gram positivity gives $\mathrm{Var}K\,\mathrm{Var}P-\mathrm{Cov}_{\rm sym}(K,P)^2\ge\langle P\rangle^2/4$. Reflection can kill that mean. Use the absolute or logarithmic generator with its own domain. The logarithmic bound $\Delta K\,\Delta\log(|P|/p_*)\ge1/2$ uses dimensionless natural logs. A finite cyclic Weyl phase and a dimensionful action scale are separate calibrations.
 
 **From rays to an action.** In [IN-03–04](../research/2026-12-11/principia_incertitudinis/GEOMETRY.md) retain opposite chiral labels. For $\lambda=\log a$, $\omega_S=a\,d(c/a)$, $\omega_F=d\lambda$ and positive-branch mean $\beta$, the relative form is $\eta=d\theta+\beta\omega_S$. The balanced pair can have zero total Berry curvature and nonzero $d\eta$. Its positive target metric is $h=V_S\omega_S^2+V_F\omega_F^2+\eta^2$ with $V_SV_F\ge\beta^2/4$. This differs from the declared flat null metric on the affine group. For the classical action
 
@@ -136,7 +138,7 @@ $$
 
 Here $K_j$ is the amplitude for entry into the hidden space, $j$ more steps inside it, and a return. It is a term of a memory kernel. Once a contribution returns, this calculation removes it from subsequent steps. Coherent evolution without that intervention also contains other paths and cross terms. The weights below are squared norms for this specified path family.
 
-**Local sum rules.** Set $W=\operatorname{span}_{j\ge0}D^j\operatorname{ran} C$ and $d=\dim W$. Then
+**Local sum rules.** Set $W=\mathrm{span}_{j\ge0}D^j\mathrm{ran}\, C$ and $d=\dim W$. Then
 
 $$
 \sum_{j\ge0}K_j^*K_j=C^*C=I-A^*A,\qquad
@@ -249,3 +251,45 @@ for B in range(2, 7):
                     count += 1
 assert count == 3348
 ~~~
+
+## 7. Main XXX: routing the returning carrier
+
+Main XXX adds the all-time return of the hidden half and its constrained gravitational response on the native PONTIS bridge of §3 (PO-07, with the fixed-background HHI state of PO-08). The canonical inventory, statuses, flywheel verdict, adversarial tests, proof obligations and non-claims are in [EHHS_PONTIS_FRONTIER.md](EHHS_PONTIS_FRONTIER.md). The operative status corrections are in the [Main XXX claim audit](integration/main_xxx/CLAIM_AUDIT.md). The NS, FW and RE prefixes collide with earlier packets. In this section they mean `principia_unitatis_cucc` and are distinct from RECONSTRUCTIONIS RE-01–06 (#873) in §4 and §5.
+
+**Route 1: return and response, RP → NS → UR → QI/RE.**
+
+1. **RP.** [QUADRATURAE RP-01–03](../research/2026-12-12/principia_quadraturae/PONTIS_RETURN_AND_UNCERTAINTY.md) establish that the massive radial field has a confining outer end, one open channel, unit reflection and all-time return of the right Killing energy. RP-04 closes the whole-wedge coherent-displacement energy and relative-entropy ledger (operative heading). PROVED LOCAL. Uniform Jost asymptotics are asserted rather than written.
+2. **NS, with XP.** [UNITATIS NS-01–05](../research/2026-12-14/principia_unitatis_cucc/NATIVE_RETURN_SPECTRUM.md) time the return.
+   * NS-03 proves $\delta'(k)=2\log(2k/B)+o(1)$: a disclosed proof, sound with caveats in one same-model audit. REDITUS keeps the same formula as CONJECTURE XP-C1.
+   * NS-05 places the limiting return at Killing time $2\log N$ plus a source-distributed offset. It is CONDITIONAL on the PH, EP, NX, HM and RP imports and vacuous if $W_E=0$.
+   * The blind [REDITUS XP track](../research/2026-12-14/principia_reditus/pontis/MANUSCRIPT.md) proves the reservoir is a lossless causal flywheel bank with a Herglotz memory kernel (XP-06), and gives the flywheel verdict.
+3. **UR.** [UNITATIS UR-01–17](../research/2026-12-14/principia_unitatis_cucc/EHHS_RETARDED_RESPONSE.md) solve the constrained linear response, with the material-corrected mass $Q$ and the native master field. [UR-13–17](../research/2026-12-14/principia_unitatis_cucc/TWO_WINDOW_RESPONSE.md) give half and then full charge at a fixed sphere. This is a first-variation statement with no nonlinear remainder control over Killing time of order $2\log N_i$. It is nontrivial only if $W_E f(c)>0$.
+4. **QI or RE.** Two readouts follow.
+   * [QI-01–06](../research/2026-12-14/principia_unitatis_cucc/QUANTUM_NOISE_INFLUENCE.md) build a compact pure-metric curvature detector. Its divergent excess quantum variance (QI-02/06) is CONDITIONAL on $W_E>0$, PV-03 and $\epsilon_i\to0$.
+   * `principia_unitatis_cucc` [RE-01–04](../research/2026-12-14/principia_unitatis_cucc/RELATIONAL_ER_EPR.md) do finite one-quantum-per-wing state tomography from $\kappa^2$-rescaled stress covariances in fixed-background linear response. This is matter-mode tomography, not ER=EPR.
+
+**Route 2: thermal ledger and cut entropy, EP → UL → UT.**
+
+1. **EP.** [QUADRATURAE EP-01–08](../research/2026-12-12/principia_quadraturae/PONTIS_THERMODYNAMIC_ENTROPY.md) supply the native Hawking-normalized thermodynamics, the horizon trace and half flux, rank-uniform whitening (EP-07) and the conditional GSL mechanism (EP-08). The cut-algebra modular flow stays OPEN.
+2. **UL.** [UNITATIS UL-01–05](../research/2026-12-14/principia_unitatis_cucc/GENERALIZED_ENTROPY_LEDGER.md) build the symplectic KMS radiation map, the round-cut bulk algebra and the cut relative entropy, with first-order area accounting for a fixed massive free field. UL-05 has a gap: the RP-02 transfer to each angular mode is asserted, not written. UL-05 is CONDITIONAL on that transfer.
+3. **UT.** [UNITATIS UT-01–04](../research/2026-12-14/principia_unitatis_cucc/ENTROPY_TOMOGRAPHY.md) recover the native metric from cut-dependent coherent entropy in two calibrated harmonics, inside the declared native family. The resolution of the area scale needs the calibrated dipole.
+
+**FW boundary conditions.** [UNITATIS FW-03–07](../research/2026-12-14/principia_unitatis_cucc/GRAVITATIONAL_FLYWHEEL.md) solve prescribed characteristic replays. They are not a backreacted Cauchy development, and their conclusions depend on which end is normalized.
+
+* **FW-03, FW-04 and FW-06 are future-normalized.** The affine $V$ is normalized to the recorded horizon coordinate, $x=\log V=\kappa_H v$. The native scalar is frozen at its horizon value on the ray, and $u(V)$ is prescribed as the recorded radiation. Terminal data $r(\infty)=R_H$ and $r'(\infty)=0$ are imposed with load $m\le m_0<1/3$. Under these conditions the replay has a unique solution, the classical rectification obeys a two-sided bound, and radius fractions of widely separated packets multiply (FW-06, under the two-window measure limits of NS-05).
+* **FW-07 is past-normalized.** A marginal sphere $r(V_1)=R_H$, $r'(V_1)=0$ evolved forward with prompt load $p>0$ reaches zero radius by $V_2(1+1/p)$, before the delayed half returns. The cofinal (source-driven) version needs $W_E>0$, which holds only if a Collatz counterexample exists. It also needs $V_1,V_2$ to be non-atoms of the prompt measure, a hypothesis the audit noted as unstated.
+
+The future-normalized stability and product law therefore do not transfer to the retarded marginal ray. No global event horizon or matching to a backreacted Cauchy development is proved.
+
+**What to carry forward.**
+
+* **The vacuity rule.** Read each "actual" or "authentic" divergence heading in PD-06 and PV-03 as conditional on $W_E f(c)>0$.
+* **The flywheel verdict.** Ledger retention is PROVED. Noise cancellation and same-channel SNR gain are REFUTED within scope. Single-observable variance reduction survives only at a stated cost. Delay and dispersion survive.
+* **The proof obligations.**
+  * The second variation with the mass shift absorbed.
+  * Generator identification over $2\log N$.
+  * The nonlinear remainder.
+  * The UL-05 RP-02 transfer.
+  * A $W_E$ witness, which would be a Collatz counterexample.
+
+The physical targets of §5 are unchanged: a source-driven local coupling and conserved, calibrated stress on a common geometry. No self-consistent semiclassical solution, mass calibration, physical ER=EPR, traversability or quantum gravity is claimed.

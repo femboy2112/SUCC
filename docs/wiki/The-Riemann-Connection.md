@@ -1,6 +1,6 @@
 # The Riemann Connection
 
-*Status: RH is OPEN. RH PROVED: NO. No construction in this repository yields Weil positivity or a proof of the Riemann Hypothesis. This page explains where SUCC touches RH, and — just as importantly — the firewall that keeps the two apart.*
+*Status (Main XXX, 2026-12-14): RH PROVED: NO. No SUCC result proves RH or contributes to a proof of it, and no construction in this repository yields Weil positivity. SUCC's own route to RH remains unproved. Externally, RH has a machine-checked Lean proof, certified by the Lean FRO and the Mathlib Initiative and not yet refereed in human form; SUCC has not replayed it (§8). This page explains where SUCC touches RH, and — just as importantly — the firewall that keeps the two apart.*
 
 The Riemann Hypothesis (RH) is the most demanding place the Observational SUCC program reaches toward. It is a **downstream application**, not the reason the theory exists — the mission ([What Is SUCC](What-Is-SUCC.md)) is how a finite, embodied observer builds mathematical knowledge from causal interactions, and RH is one brutally hard test case that keeps the whole framework honest.
 
@@ -243,11 +243,42 @@ Keep the two gates apart: proving $`S_N(h)=o(N)`$ would be a statement about $`\
 
 ### The precise statement
 
+*This section records the status of the SUCC route. The external status of RH is recorded in §8.*
+
 - **RH:** OPEN. **RH PROVED: NO.** No SUCC construction in this repository yields Weil positivity or an RH proof; the "RH PROVED: NO" line appears throughout the [claim index](../../docs/CLAIM_INDEX.md). The original signed low-block Schur sign (the concrete finite shadow of the positivity question) remains OPEN across the recorded claim families.
 - **$`\pi`$ base-$`16`$ normality and $`\pi`$ base-$`3`$ normality:** OPEN. The gate $`S_N(h)=o(N)`$ is UNPROVEN; the only proven bound is an absolute-modulus bound that does **not** give $`o(N)`$.
 - **Identification of any positive covariance with the completed signed Weil form:** an independent MISSING theorem (UNVERIFIED); refuted *shortcuts* to it are logged as REFUTED in the claim index.
 
 **Boundary.** A colimit or $`\omega`$-limit anywhere in the program is an *ideal* limit, not a completed infinite computation; finite numerical agreement is never a proof certificate; and no nontrivial zero positions of $`\zeta`$ are used as construction inputs. The honest one-line summary of the Riemann connection is: SUCC gives a genuine, classically-backed *reason* to care about Suzuki's kernel, and a disciplined set of walls against mistaking that reason for the missing proof. The missing proof is still missing.
+
+---
+
+## 8. External RH status (Main XXX, checked 2026-12-14)
+
+### In plain terms
+
+Someone outside this project has produced a computer-checked proof of the Riemann Hypothesis. The organizations that maintain the Lean proof assistant and its mathematics library have certified it. SUCC did not produce that proof, did not contribute to it and has not re-run it. Nothing on this page changes because of it: SUCC's own route to RH is still unproved, and the firewall above still applies to every SUCC construction.
+
+### The record
+
+This section follows the [Main XXX claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md#external-rh-status) and the [RH handoff](../../docs/RH_HANDOFF.md). Main XXX checked the primary sources on 2026-12-14.
+
+- On 2026-11-20 Levent Alpöge released a Lean formalization proving Mathlib's `RiemannHypothesis` and GRH for Dirichlet L-functions.
+- The community repository [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) states five theorems in `src/Statements.lean`. Its `RiemannZetaZerosOnLine` says that every zero $`s\neq1`$ of `riemannZeta` that is not a trivial zero $`-2(n+1)`$ has real part $`1/2`$.
+- Its Comparator setup checks the statements against a separate challenge file, restricts axioms to `propext`, `Quot.sound` and `Classical.choice`, and requires acceptance by both the Lean kernel and nanoda. The check is public, and the repository's main-branch workflow run at e25557aaf9 completed successfully.
+- The [joint statement of the Lean FRO and the Mathlib Initiative](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) of 2026-11-21 reads: "We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct".
+- No refereed human-readable account had been published by 2026-12-14.
+
+### How to read SUCC's labels
+
+- **External status.** RH has a publicly checkable machine-verified proof. It is certified by the Lean FRO and the Mathlib Initiative, its Comparator check is public and its CI passes. It has not yet been refereed in human form.
+- **SUCC status.** `RH_PROVED` stays **NO**. Every `RH_PROVED` field in the repository means "proved by this SUCC artifact". No SUCC result proves RH or contributes to the external proof. **Main XXX did not replay the Lean proof**, the Comparator check or the CI run.
+- **Historical "RH OPEN" lines.** Older "RH OPEN" lines, including §7 of this page and the dated dossiers, describe the open status of the SUCC route at their time. They are not current external judgments, and they are not mass-relabeled. The SUCC-internal programs (source-faithful Weil band, passive-response criterion, Cayley hierarchy) remain unproved routes. Their RH-equivalent criteria are criteria, not progress.
+- **Off-line-zero branches.** Results conditional on an off-line zero — the ND-02 energy reservoir in [NORMALIZATION_DEBT_HORIZON.md](../../research/2026-12-12/principia_quadraturae/NORMALIZATION_DEBT_HORIZON.md), HM-06/07 in [HAAR_COVARIANT_MATTER.md](../../research/2026-12-12/principia_quadraturae/HAAR_COVARIANT_MATTER.md) and the BR results in [BACKREACTION_BRIDGE.md](../../research/2026-12-12/principia_quadraturae/BACKREACTION_BRIDGE.md) — now have hypotheses that are externally reported false, if the formal proof stands. They are retained as conditional mathematics.
+- **No inference from a positive auxiliary form.** A positive inverse Green operator, a positive auxiliary kernel or a positive projected norm is a different object from the signed completed Weil form. Completed Weil positivity is never inferred from one. UNITATIS UZ-1 records why: the compensating differential filter inverts to convolution with $`e^{-\lvert x\rvert/2}`$, so inverting it on arbitrary compact data creates exponential tails that may leave the test class ([`principia_unitatis_cucc` BBP_AND_WEIL.md](../../research/2026-12-14/principia_unitatis_cucc/BBP_AND_WEIL.md)). The external proof does not supply a SUCC-derived Weil positivity either; that stays OPEN.
+- **Donor wording corrected.** The QUADRATURAE frontier index calls the external proof "verified". The operative reading is the external status above, with no SUCC replay. QUADRATURAE ND-04 is an RH-equivalent trace-class reformulation, and RF-07 is a prime-free, small-lag, one-sided band-contrast bound, not "genuine local Weil positivity" ([claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md#corrections-of-status-and-wording)).
+
+The firewall of §§1–6 is unchanged. In particular, the handoff protocol still requires the explicit line "RH PROVED: no" on every outbound SUCC handoff, and no nontrivial zero position is ever a construction input.
 
 ---
 

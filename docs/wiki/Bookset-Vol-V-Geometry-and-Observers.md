@@ -103,6 +103,79 @@ Three quantities need different experiments. How much uncertainty did the observ
 
 This is where the ER=EPR analogy earns its keep as a question. Can one specify a causal path, a joint state, and a rule transporting the **same** information through both descriptions? Entangled records alone provide no traversable connection. A solution of one designed classical model supplies no general quantum-gravity identification.
 
+## Main XXX · The returning carrier
+
+Main XXX adds two finite action packets and a full model program on the PONTIS bridge. The canonical account of the bridge is the new [EHHS/PONTIS frontier](../../docs/EHHS_PONTIS_FRONTIER.md). Statuses below follow the [Main XXX claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md), which corrects several donor headings without editing the donors.
+
+### How many bits does it cost to come back?
+
+[ACTIONIS · AC-01–02](https://github.com/femboy2112/SUCC/blob/2b4c3c8f533449f3816327ef8654efa971f0da4f/research/2026-12-12/principia_actionis/README.md) follows a family of positive seeds that share a binary prefix and differ by a hidden tag $`h`$ with $`0\le h<3^k`$. A ternary snapshot recovers part of the tag. The remaining $`d`$ candidates must be separated by later parity bits. The exact minimum worst-case number of bits is $`m=\lceil\log_2 d\rceil`$. The chronological stopping rule achieves the expected cost
+
+```math
+A_{\mathrm{avg}}(d)=m-\frac{2^m-d}{d},
+```
+
+which no binary decision tree with unit query cost can beat when the $`d`$ candidates are equally likely. **PROVED LOCAL.** For the all-odd word, $`t\le k`$ odd steps need exactly $`\lceil t\log_2 3\rceil`$ further bits. This is the exact price of switching from a ternary to a binary reading. AC-04 builds a coherent version of the channel. Its interference test is decisive only inside that formal register model, for $`M\ge2`$ or at full recovery. It is not a physical ER=EPR experiment.
+
+### A curvature you can count
+
+[CURVATURAE · CV-01–05](https://github.com/femboy2112/SUCC/blob/bef045fda892a0ee01c443cf7ab093942cd71867/research/2026-12-12/principia_curvaturae/README.md) asks whether two arithmetic gates commute. Take $`f(x)=2x`$ and $`g(x)=3x+1`$. Their slopes commute, but $`f(g(x))-g(f(x))=1`$. CV-02 calls this unit the curvature $`\kappa`$ of the square. Spread the mismatch over the four edges with unit weights and the least residual action is $`1/30`$. Insist on integer vertices and the action is at least $`1/2`$, achieved by a single top-edge residual of $`-1`$. The ratio is 15. **PROVED LOCAL.** It is an integrality gap under a chosen norm, not a measured quantum of energy. CURVATURAE #914 shares its directory name with #872 above, so cite it as `2026-12-12/principia_curvaturae CV-02`.
+
+### The EHHS chain
+
+The Einstein–Hilbert–Heisenberg–Schrödinger (EHHS) program runs on the native PONTIS bridge. Four packets supply it: [QUADRATURAE #915](https://github.com/femboy2112/SUCC/blob/903a9425eebd82c6adbd8cab4df8c757f9949598/research/2026-12-12/principia_quadraturae/README.md) (PH, EP, RP, PC, HM, BR), [PONTIS DYNAMICA #925](https://github.com/femboy2112/SUCC/blob/ae37afec6973b83a1ea911f36b86667e0f7a262e/research/2026-12-13/principia_pontis_dynamica/README.md) (PD, PV), [UNITATIS #926](https://github.com/femboy2112/SUCC/blob/3ee66a92004376afe1f8f34f164a6632ba316140/research/2026-12-14/principia_unitatis_cucc/README.md) (NS, UR, FW, UL, UT, QI, RE) and REDITUS XP. Each arrow below is a separate construction under stated hypotheses:
+
+1. original marked arithmetic history;
+2. Haar residual;
+3. local covariant matter;
+4. HHI quantum preparation on a fixed background;
+5. mean stress;
+6. nonlinear Einstein evolution;
+7. quantum noise;
+8. constrained geometric response.
+
+No arrow identifies a classical metric with a quantum state, an information quantity with a gravitational one, or the arithmetic with a choice of physical units. The [chain table](../../docs/EHHS_PONTIS_FRONTIER.md) lists, for each arrow, where it is built and what it does not supply.
+
+### The one number every physical conclusion needs
+
+The arithmetic enters the physics through one scalar, $`W_E f(c)`$. Here $`W_E`$ is the source weight of positive seeds whose accelerated odd Collatz history never repeats. Every weight is positive, so $`W_E>0`$ holds exactly when such a history exists. That would be a Collatz counterexample. Under the Collatz conjecture $`W_E=0`$.
+
+**Rule.** Every nonzero PD, PV or RP physical conclusion is conditional on $`W_E f(c)>0`$, and is vacuous under Collatz. This covers PD-03's dust, PD-04's trapping, PD-06's and PV-03's divergences, and RP-04's and RP-07's separations. The audit reads the words "actual" and "authentic" in the PD-06 and PV-03 headings as "conditional on $`W_E f(c)>0`$". The scattering calculations, response operators and finite phase codes do not depend on $`W_E`$ and stay meaningful. No finite experiment with invented labels can supply a witness. A bounded-variance remark such as RP-07's is an equivalent reformulation, not a physics test of Collatz.
+
+### Can a flywheel cancel noise?
+
+The intuition is that the bridge's returning wave stores fluctuations and hands them back averaged. [REDITUS XP](../../research/2026-12-14/principia_reditus/pontis/MANUSCRIPT.md) tests it on the fixed native exterior with one massive species, the HHI thermal reference and linear time-invariant passive couplings. The reservoir is a lossless all-pass delay line with a Herglotz memory kernel (XP-06, PROVED).
+
+| Reading of the hypothesis | Verdict | Where |
+|---|---|---|
+| The ledger is retained | **PROVED** for the lossless return | XP-02, XP-06, XP-07 |
+| Excess noise is cancelled | **REFUTED** within scope | XP-07, XP-12 |
+| Same-channel signal-to-noise rises | **REFUTED** | XP-10, XP-12, XP-13 |
+| One observable's variance drops | **Survives only at a stated cost** | XP-13 interference nodes, XP-12 lossy export |
+| Delay and dispersion | **Survive** | XP-04, XP-05 |
+
+The cost in the fourth row is concrete. Natively, an observable placed at a node of its own standing wave sees less variance: 0.113 against 1 in the numerical example. It pays with spatial redistribution, unchanged period mean, no signal-to-noise gain and exact blindness at zero frequency, since $`R(0)=-1`$. Non-natively, a lossy coupling exports the excess to a bath and gains no signal-to-noise either. The adversarial controls are in §4 of the [XP manuscript](../../research/2026-12-14/principia_reditus/pontis/MANUSCRIPT.md), the lossy and interference routes in §4b and the scoped verdict in §5. Withdrawn claims stay visible there.
+
+### When does the wave come back?
+
+[`principia_unitatis_cucc` NS-03](../../research/2026-12-14/principia_unitatis_cucc/NATIVE_RETURN_SPECTRUM.md) proves the Wigner-delay asymptotic
+
+```math
+\delta'(k)=2\log(2k/B)+o(1).
+```
+
+REDITUS derived the same statement blind, as XP-C1, and could not close it. The status is recorded exactly: **proved in UNITATIS NS-03; disclosed proof, one same-model audit: sound with caveats.** XP-C1 stays labelled CONJECTURE in REDITUS. The [reconciliation](../../research/2026-12-14/principia_reditus/RECONCILIATION.md) found no contradiction between the two packets.
+
+The other UNITATIS families carry these readings.
+
+- [UR-13–17](../../research/2026-12-14/principia_unitatis_cucc/TWO_WINDOW_RESPONSE.md): a fixed sphere sees half and then the full charge. This is a first-variation statement with no nonlinear remainder control, and it is nontrivial only if $`W_E f(c)>0`$.
+- [UL-05](../../research/2026-12-14/principia_unitatis_cucc/GENERALIZED_ENTROPY_LEDGER.md) has a **gap**. The transfer of RP-02 to every angular mode is asserted, not written, so UL-05 is CONDITIONAL on it.
+- [RE-01–04](../../research/2026-12-14/principia_unitatis_cucc/RELATIONAL_ER_EPR.md) reconstruct a one-quantum-per-wing state from paired curvature covariances. This is matter-mode state tomography in fixed-background linear response. It is **not** ER=EPR: there is no geometric connection, traversability or topology.
+
+### What is not claimed
+
+No packet in this family claims a self-consistent semiclassical solution, a gravitational mass calibration, physical ER=EPR, traversability or quantum gravity. Gravity is not quantized anywhere. Curvature covariances are rescaled matter covariances in linear response. The open proof obligations, starting with the second variation and the nonlinear remainder over Killing time of order $`2\log N`$, are listed in §7 of the [frontier](../../docs/EHHS_PONTIS_FRONTIER.md).
+
 [Geometry and proof boundaries](../../docs/GEOMETRY_FRONTIER.md) · [Observational General Relativity](Observational-General-Relativity.md) · [The Gamma operator](The-Gamma-Operator-and-ER-EPR.md)
 
 ---

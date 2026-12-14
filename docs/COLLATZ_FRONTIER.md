@@ -1,8 +1,10 @@
 # Collatz at one authenticated integer
 
-**Main XXIX · Universal termination OPEN.** The exact arithmetic can enumerate every address and can emit a terminating representative in every finite binary and ternary residue class. The missing quantifier is about **the same positive integer**. This page reconciles the manuscripts and gives two further obstructions to a proposed induction. It makes no claim of priority.
+**Main XXX · Universal termination OPEN.** The exact arithmetic can enumerate every address and can emit a terminating representative in every finite binary and ternary residue class. The missing quantifier is about **the same positive integer**. This page reconciles the manuscripts and gives two further obstructions to a proposed induction. It makes no claim of priority.
 
-[Source and claim ledger](CLAIM_LEDGER.md) · [PR and revision index](integration/main_xxix/PR_DISPOSITIONS.tsv) · [Prior parity interface](../research/2026-12-09/principia_machinae/COLLATZ_APERTURE.md) · [Earlier dual radix construction](../research/2026-11-20/dual_radix_collatz_seam/THEOREMS.md)
+The sections from "What a certificate must prove" through "Next discriminating checks" are the Main XXIX reconciliation and are kept as written. The closing section, [Main XXX: the returning carrier](#main-xxx-the-returning-carrier), adds the integrated ROTATIONIS, GANDALF, NEGATIVORUM, MODULATIONIS, QUADRATURAE and UNITATIS Collatz results and the new REDITUS XC track. It reads every donor result through the [Main XXX claim audit](integration/main_xxx/CLAIM_AUDIT.md). Rational periodic-word counts are never integer-cycle counts on this page.
+
+[Source and claim ledger](CLAIM_LEDGER.md) · [PR and revision index](integration/main_xxix/PR_DISPOSITIONS.tsv) · [Main XXX dossier](integration/main_xxx/README.md) · [Main XXX claim audit](integration/main_xxx/CLAIM_AUDIT.md) · [Prior parity interface](../research/2026-12-09/principia_machinae/COLLATZ_APERTURE.md) · [Earlier dual radix construction](../research/2026-11-20/dual_radix_collatz_seam/THEOREMS.md)
 
 ## What a certificate must prove
 
@@ -258,7 +260,7 @@ This identification uses an **integer** guard. The following refinement uses the
 Let $I_m$ be the count of integral roots. Then $I_1=I_2=1$. An integral parent gives one even child and another integral child precisely at $y\equiv2\bmod3$. At most one child of any integral parent can branch at the next generation, since a branching parent has $2y\equiv1\bmod3$. A fractional parent stays fractional under inversion, with reduced denominator exponent increasing by exactly the inverse bit. Thus $I_m-I_{m-1}\le I_{m-2}$ for $m\ge3$. Define $a_1=1$ and $a_t=2I_{t-1}-I_t$ for $t\ge2$, the numbers first becoming fractional at each inverse depth. For $d\ge1$ the exact count at debt $d$ is
 
 $$
-\#\{x:\operatorname{den}(x)=3^d\}=\sum_{t=1}^{m+1-d}a_t\binom{m-t}{d-1}.
+\#\{x:\mathrm{den}(x)=3^d\}=\sum_{t=1}^{m+1-d}a_t\binom{m-t}{d-1}.
 $$
 
 After the first failure the remaining inverse bits are free, with precisely $d-1$ ones required. For a uniform word with $s$ ones, $s-d$ counts the odd inversions preserving integrality. Consequently
@@ -369,7 +371,7 @@ For two distinct signals with difference coprime to $C$, normalize them to 0 and
 
 The new [partition probe](../research/2026-12-12/principia_diagonalis/oily_charge_probe.py) and [integer replay](../research/2026-12-12/principia_diagonalis/oily_charge_independent.mjs) expose a distinction between a boundary difference and an absolute state. The following local results specify exactly what an observer of **denominators of differences** can recover. Assume a chronological rational cycle for the shortened multiplier-three map, with parity read on the numerator in lowest terms. Include every tick and retain the phase. Write $x_i=a_i/q$ with $\gcd(a_i,q)=1$. The reduced denominator $q$ is constant and prime to six by the cyclic formula and the one-step recurrence. The all-zero word has $q=1$.
 
-**Aperture.** If a window from $i$ has length $L$ and weight $k_i$, write $R_i(L)=\operatorname{den}(x_{i+L}-x_i)$. Block composition gives
+**Aperture.** If a window from $i$ has length $L$ and weight $k_i$, write $R_i(L)=\mathrm{den}(x_{i+L}-x_i)$. Block composition gives
 $2^L a_{i+L}=3^{k_i}a_i+qB_i$. Hence
 
 $$
@@ -399,7 +401,7 @@ The prime-weighted readout on the left also factors through $Q_1$. The primitive
 **Two translated windows suffice at any nonperiod.** Let $e_i$ be the chronological bits, with indices modulo the word length. For any stride $L$ which is not a period, choose $i$ where $e_i\ne e_{i+L}$. Then
 
 $$
-\operatorname{lcm}(R_i(L),R_{i+1}(L))=q.
+\mathrm{lcm}(R_i(L),R_{i+1}(L))=q.
 $$
 
 Indeed $k_{i+1}-k_i=e_{i+L}-e_i=\pm1$. The two window defects are odd and prime to 3. Their difference is twice a power of 3, so their gcd is one. Apply the aperture formula. At a period every sampled difference is zero and every denominator is one. Thus all translated windows of a fixed nonperiod recover the entire charge. Finding the two positions adaptively requires access to the mark mismatch. If only one aligned phase is available, the counterexample above applies.
@@ -490,4 +492,199 @@ for R in range(1, 5):
         for j in range(R):
             assert advance(n, j) % 4 == 3
         assert 3*advance(n, R)+1 == 2**(e+1)
+~~~
+
+## Main XXX: the returning carrier
+
+**Main XXX (2026-12-14) · Universal Collatz OPEN.** Main XXX merged six donor packets with Collatz content. These are [GANDALF #921](../research/2026-12-13/principia_gandalf/README.md), [NEGATIVORUM #922](../research/2026-12-13/principia_negativorum/README.md), [ROTATIONIS COLLATZ #923](../research/2026-12-13/principia_rotationis_collatz/README.md), [MODULATIONIS #924](../research/2026-12-13/principia_modulationis/README.md), parts of [QUADRATURAE #915](../research/2026-12-12/principia_quadraturae/CUCC_DESCENT.md) and the Collatz section of [UNITATIS #926](../research/2026-12-14/principia_unitatis_cucc/COLLATZ.md). It also adds the new research track [PRINCIPIA REDITUS XC](../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md). Donor files are preserved byte for byte. Where the [claim audit](integration/main_xxx/CLAIM_AUDIT.md) corrects a donor's status or wording, this section uses the corrected reading and says so. The audits are same-model consistency checks, not blind human review.
+
+GANDALF reuses the bare prefix GA, which collides with two other families. GANDALF results are therefore cited as `principia_gandalf GA-nn`. The identifiers RO, NV, MD, RD, NX, CRL, CD, R4, UC-J, UA and XC are cited as in their manuscripts.
+
+Nothing below proves universal termination, excludes a nontrivial positive cycle or excludes a divergent positive orbit. Several results are **criteria**: they are equivalent to the conjecture or to part of it, and they are labelled that way, not as progress. A count of rational periodic words, or a statement about their anchors, is never a count of integer cycles.
+
+Notation follows the Main XXIX sections. $T$ is the shortened map. A chronological word $w$ has length $m$ and $s$ ones, with $A=2^m$, $B=3^s$ and $c=P_w(3)$. The accelerated odd map is written $A(y)=(3y+1)/2^{v_2(3y+1)}$ only inside the REDITUS and RO-19–24 notation, where $K_j$ is the gap sum.
+
+### The marked affine signal and its compilers
+
+**Affine signal · PROVED LOCAL (classical conjugacy).** On the actual parity cylinder of $w$,
+
+```math
+2^m y=3^s x+P_w(3).
+```
+
+This is the CN-01 signal in the table above. [`principia_gandalf` GA-38](../research/2026-12-13/principia_gandalf/ANALYTIC_COLLATZ_ENGINE.md) and [GA-56](../research/2026-12-13/principia_gandalf/NEGATIVE_ACTIVATION.md) show that the relation is necessary and sufficient for $w$ to be the actual word of an integer $x$ of either sign. [RO-01](../research/2026-12-13/principia_rotationis_collatz/README.md) gives the source residue $r_w=-3^{-s}P_w(3)\bmod 2^m$, a bijection between words and residues. This is the classical Bernstein–Lagarias conjugacy, with no priority claim.
+
+**Chebyshev compiler · PROVED LOCAL.** [`principia_gandalf` GA-31–34](../research/2026-12-13/principia_gandalf/CHEBYSHEV_COLLATZ.md) put the signal on the circle.
+
+* $F_n=\prod_{j<n}T_{2^j}=U_{2^n-1}/2^n$ has $F_n'(1)=V_n=(4^n-1)/3$.
+* $G_n=\prod_{j<n}T_{2^j}^{3^{n-1-j}}$ has degree $3^n-2^n$ and $G_n'(1)=4^n-3^n$.
+* For every word and integer $a\ge1$ the jet compiler $G_{w,a}$ satisfies $G_{w,a}(1)=1$ and $G_{w,a}'(1)=P_w(a)$. It uses only integer harmonics.
+* Centered at the affine anchor $x_*=c/(A-B)$, the circle reports satisfy $v^A=u^B$ with one common parameter, and $T_A(V)=T_B(U)$ in cosine coordinates.
+
+These are exact representations. The jet is a single number and does not identify the word. Alternating words with lift $t\ge1$ keep a positive height defect while the normalized slope tends to zero. Reading the derivative gap as proof of capture therefore FAILS (GA-34 crucible).
+
+**The $\mathrm{FUCC}_w$/$\mathrm{SUCC}_w$ algebra · PROVED LOCAL.** [`principia_gandalf` GA-40–41](../research/2026-12-13/principia_gandalf/SUCC_FUCC_ROTATION.md) use the expansion isometry $E_d f(z)=f(z^d)$ and the shift $M_c$ on $L^2$ of the circle:
+
+```math
+F_w=E_A^{*}M_cE_B,\qquad R_w=E_B^{*}M_{-c}E_A=F_w^{*}.
+```
+
+$F_w$ is the forward (SUCC) pushforward, gated by binary integrality. $R_w$ is the reciprocal (FUCC) predecessor operator, gated by ternary integrality. Summing over the seed-free bank gives $P_m$ with $P_m\lvert x\rangle=\lvert T^m x\rangle$ and $P_m=P_1^m$. On one step $\lVert P\rVert=\sqrt2$, and $P(\lvert3\rangle-\lvert10\rangle)=0$ because both states reach 5. This is an exact compiler of finite chronology. The bank has exponentially many words, so it is not a speedup over direct replay.
+
+**Quarter-turn and boost · PROVED LOCAL.** GA-42 builds the marked lift $V_m=(F_w)_w$, an isometry onto the admitted output sector. Its generator $J_m$ satisfies $J_m^2=-I$ there, so $\exp((\pi/2)J_m)$ is an exact quarter-turn, and four quarter-turns return the marked state. The unmarked $P_m$ cannot replace $V_m$: the merge of 3 and 10 at 5 is the countermodel. GA-43 writes the selected slope as $e^{\eta}$ with rapidity $\eta=s\log3-m\log2$. It boosts an **auxiliary** dual pair by $(q,p)\mapsto(e^{\eta}q,e^{-\eta}p)$, which preserves $qp$. GA-43 itself states that this is 1+1 Lorentz-form algebra on that auxiliary pair, not a physical Lorentz spacetime. In the same spirit the claim audit relabels GA-07's "general relativistic carrier" as a flat Lorentz-form congruence carrier with no curvature. Negative rapidity is **not** integer descent:
+
+```math
+\log(y/x)=\eta+\log\left(1+\frac{c}{Bx}\right).
+```
+
+The checked counterexample is $x=7$ with word 11101001, $m=8$, $s=5$, $c=347$: the slope is $243/256<1$ and the endpoint is $y=8>7$. The selected descent condition is exactly $A>B$ and $x>x_*$.
+
+**Forward descent projectors · PROVED LOCAL; coverage OPEN.** GA-44's projections $L_m$ select the sources with $T^m(x)<x$. Collatz is **equivalent** to the strong limit $L_{\le T}\to I-\lvert1\rangle\langle1\rvert$ (a criterion). At fixed $m$ the admitted set has natural density $2^{-m}\sum_{s:3^s<2^m}\binom ms$, which tends to one. This is the classical density-one stopping-time mechanism. Density one does not cover every source.
+
+### Fourier rotation, Borel defect and the trigamma observable (RO-01–12)
+
+All results in this subsection are PROVED LOCAL in [the ROTATIONIS README](../research/2026-12-13/principia_rotationis_collatz/README.md) and [CYCLOTOMIC_CLOSURE.md](../research/2026-12-13/principia_rotationis_collatz/CYCLOTOMIC_CLOSURE.md). Universal decay is OPEN.
+
+* **Fourier rotation (RO-01).** The state $\lvert S_m(x)\rangle=V_mF_M\lvert\Phi_M(x)\rangle$ is exactly the marked word ket at every integer. It is an exact **representation**. The inverse bank grows exponentially in $m$, so it is not an efficient algorithm or evidence of a quantum speedup.
+* **Least-bandwidth readout (RO-02).** The normalized Fejér kernel is the unique nonnegative cardinal kernel of minimal degree $M-1$. Its projective family is the mixture $\sum_n\mathrm{sinc}^2(x-n)$ over all signed integers, so at a noninteger $x$ every signed integer, including negative ones, has positive weight.
+* **Borel defect classification (RO-03).** Let $d_j=1_{b_j=b_{j+1}}$, $D(n,z)=\sum d_jz^j$ and $B(n,z)=\sum d_jz^j/j!$. For $n>0$ exactly one case holds. If $n$ hits the trivial cycle, $D$ and $B$ are polynomials. If it enters another cycle, $D$ is rational and nonpolynomial, and $B$ has exact type 1. If it escapes, $D$ has the unit circle as natural boundary (Pólya–Carlson), and $B$ has exact type 1. This is a criterion for termination, not a growth bound.
+* **Survivor gap (RO-04).** A positive seed of bit length $L$ that avoids $\{1,2\}$ through $N+1$ ticks has $\sum_{j<N}d_j\ge(N-8L-6)/7$. Hence $A_n(\rho)=(1-\rho)D(n,\rho)\ge[1-(8L+6)(1-\rho)]/7$. A finite Abel certificate below $1/14$ proves termination of that seed. It is complete only in the semidecision sense.
+* **Trigamma Abel observable (RO-05).** The signed continuum is contaminated by $B(-1,t)=e^t$. The repair conditions the sinc² mixture on positive labels, with weights $w_n=8/[\pi^2(2n-1)^2]$, and folds them by $W_{M,r}=2\psi_1((r-1/2)/M)/(\pi^2M^2)$. Collatz **is equivalent to** $\liminf_{\rho\uparrow1}A_+(\rho)=0$ (a criterion). A finite height certificate exists. Its required upper bound is not supplied.
+* **Cyclotomic closure (RO-07–12).** In the full-state temporal spectrum the limit is $\nu_*=W_E\,m+\sum_pB_p^1\sigma_p$. Here $m$ is Haar measure, $W_E$ is the escape mass and $B_p^1$ are the cycle-basin masses. Collatz is equivalent to "no nontrivial cycle mass and $W_E=0$". The integer gate is separate from root-of-unity closure: word 100 closes at the rational $1/5$, while the integer 5 with the same word does not close. The exact fixed-point bank at lengths 1–13 contains only $\{1,2\}$. This is a finite calibration only.
+
+### FM carrier and the two critical exponents (RO-13–18, RO-21–22)
+
+[CHEBYSHEV_FM.md](../research/2026-12-13/principia_rotationis_collatz/CHEBYSHEV_FM.md) and [WINDING_PRESSURE.md](../research/2026-12-13/principia_rotationis_collatz/WINDING_PRESSURE.md), PROVED LOCAL within their stated domains.
+
+* **FM carrier (RO-13).** On odd states, with $\alpha=\log_23$,
+
+  ```math
+  \log_2y_{j+1}-\log_2y_j=\alpha-a_j+\varepsilon_j,\qquad \varepsilon_j=\log_2\left(1+\frac1{3y_j}\right)>0.
+  ```
+
+  Halving is integer winding, multiplication by 3 is the carrier and the $+1$ is positive frequency modulation. Harmonic doubling satisfies $u_{j,2h}=u_{j,h}^2$, so real parts obey $T_2$. The tone $e^{2\pi ih\alpha}$ is never a root of unity.
+* **Bandwidth and the two spectral views (RO-14–18).** On distinct states the modulation cost satisfies $\sum_j\lvert e_{j,h}\rvert^2\le16\lvert h\rvert$. Along a *hypothetical* nonrepeating orbit, $\log_2y_j\bmod1$ is equidistributed (a conditional Benford law). In the scalar phase spectrum an escape concentrates on one irrational atom, while in the full-state spectrum it is Haar. Coherence in one instrument is therefore not termination. RO-17 gives $W_E=\eta_{\infty,h}(\{\lambda_h\})$ and a moving-band upper certificate. RO-18 records that an escape has mean gap at most $\alpha$.
+* **Critical exponents (RO-21).** The tilted ternary inverse pressure has mean $F(s)^j$ with
+
+  ```math
+  F(s)=\frac{3^{s-1}}{2^s-1},\qquad F(1)=F(2)=1,\qquad F(s)<1\ \text{for}\ 1<s<2 .
+  ```
+
+  The minimum is at $s_*=\log_2(\alpha/(\alpha-1))\approx1.438$. This is an arithmetic two-exponent law (harmonic and inverse-square). It is a reference contraction over the whole conductor, not a source-selected contraction. For the multiplier analogue $F_q(s)=q^{s-1}/(2^s-1)$, the subcritical interval lies to the right of $s=1$ only for $q<4$ (XC-13).
+* **No interchange of the two kernels (RO-22).** The $t=2$ harmonic reference and the $t=4$ inverse-square reference differ. The inverse-square law has total-variation distance to ternary Haar tending to one. Per the claim audit this TV bound is asymptotic only: it is negative for $j\le17$ (reference) and $j\le69$ (conditional source), so the executed rows ($j\le6$) do not exercise it.
+
+### Survivor sieve and minimal sources (RO-19–24 with corrections; REDITUS XC)
+
+* **RO-19–20 · PROVED LOCAL.** Each gap word is one residue class modulo $2^{K+1}$, with minimal source $r_w$. Under the half-cell weights the nonminimal (alias) mass is $A_j=\Theta(3^{-j})$, with explicit two-sided constants.
+* **RO-23, corrected.** The claim audit reads RO-23 as a **necessary signature equivalent to the winding ledger**. For $x\le H$ the pressure indicator $1[y_j\in S_j(H)]$ is implied by the winding indicator $1[2^{K_j}\le3^jx(j+1)]$, so the pressure gate filters nothing. The FM band factor is the only non-winding filter. The Haar sparsity bound $3^{b_j(H)}/6^j$ is not below 1 until $j=292$ ($H=63$) and $j=455$ ($H=8191$).
+* **RO-24 monotone winding sieve · PROVED LOCAL.** Take odd $M\ge3$ with every positive odd state below $M$ certified to reach 1 (unconditional for $M=3$). The gate $B_j(M)$ requires $M^{i+1}2^{K_i}\le(3M+1)^ix$ for all $i\le j$. Its mass $U_j(M)$ decreases to $W_{\rm bad}$, the source mass of seeds that never reach 1. [XC-02](../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md) proves $U_j(M)=V_j(M)+A_j$ exactly for $M\in\{3,5,7\}$; the identity fails for $M=9$. Here $V_j$ is the minimal-source part.
+* **Minimal-source reduction, corrected (XC-03 · PROVED; BOUNDARY).** The audit corrects RO-24's "genuine unsolved part" sentence. In fact
+
+  ```math
+  V_j(3)\to0\iff W_{\rm bad}=0\iff\text{every positive odd seed reaches }1 .
+  ```
+
+  This is a **criterion equivalent to positive Collatz**, not a reduction to a smaller problem. A bad seed of bit length $b$ would give $V_j(3)>c\,4^{-b}$ for all $j\ge\max(1,b-1)$, with $c=8/(3\pi^2)$. XC-01 proves that $x$ is its own minimal source at depth $j$ iff $x<2^{K_j+1}$ iff $A^j(x)<2\cdot3^j$, and that minimality is monotone in $j$.
+* **RO-24 finite certificate, corrected.** The bound $Q_{8191,128}<0.000024787765$ is correct. Per the claim audit it is a **PROVED-FINITE calibration**, dominated by the source tail: the tail $n>H$ contributes $2.4742\cdot10^{-5}$ of the $2.4788\cdot10^{-5}$ total. Every odd $x\le8191$ reaches 1 within 96 odd events, so the certificate has no content beyond direct verification.
+* **Fixed-source pressure (XC-04 · PROVED, criterion).** For a positive odd seed and $s>1$, summable pressure along its orbit holds iff the orbit is eventually periodic. Fixed-source pressure exclusion is therefore exactly exclusion of divergence for that seed. It is cycle-blind, and positivity is necessary: negative cycles have infinite winding sums. One-directionality is shown by a preserved counterexample ($H=3$, $j=4$).
+* **Alias tail.** XC-05–XC-07 and XC-09 (PROVED; XC-07 and XC-09 are criteria) reduce $3^jA_j$ to the 3-adic law $\nu_j$. They then reduce it to the Fourier coefficients of $\nu_j$ at the frequencies $h\,2^{-1}$ (XC-07) and to low-bit uniformity (XC-09). XC-10 certifies $3^jA_j$ in rigorous intervals for $j\le13$ (PROVED-FINITE), with float values to $j=15$ and Monte Carlo to $j=80$ (NUMERICAL). For $3\le j\le13$ every certified interval lies strictly below $2/(3\pi^2)$.
+* **XC-C1 · CONJECTURE.** $\lim_j3^jA_j=2/(3\pi^2)\approx0.0675474557$. It is certified only to $j\le13$. It is CONDITIONAL on FSM_4 through XC-08, which also gives an Erdős–Turán/Koksma rate.
+* **FSM_4 · OPEN.** This is unit-frequency Fourier decay of the radix-four law, $\max_{\xi\ \mathrm{unit}}\lvert\hat\nu_n(\xi)\rvert\to0$. Equivalently, $\nu_\infty$ on $\mathbb Z_3$ is a Rajchman measure. The REDITUS revision, answering its internal audit, re-cites FSM_4 as the analogue of Tao's Proposition 1.17, **not** of Proposition 1.14 ([XC manuscript](../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md)).
+* **XC-14 · PROVED (route REFUTED).** The radix-four analogue of Tao's Proposition 1.14 is false. The gap entropy is $(4/3)\log4-\log3\approx0.7498<\log3$, so $\mathrm{Osc}_{m,n}(\nu_n)\to2$ uniformly for $m\le\theta n$ with $\theta<0.3175$, and $\nu_\infty$ is singular. The route "fine-scale mixing implies Fourier decay" is closed for this law. XC-14 does not refute FSM_4.
+* **XC-C2 · CONJECTURE (NUMERICAL support only).** The maxima $\eta_n$ decay no faster than about $n^{-1/2}$.
+* **XC-11–XC-12 · PROVED; BOUNDARY.** XC-11 is an elementary Markov-type remark: the averaged pressure moment cannot see a set of fewer than $(2^s/(2^s-1))^j$ cylinders. A closed condition admitting every positive-integer word admits every word, including $1^\infty$, the word of $-1$. Adding a height bound reduces such a condition to direct verification.
+* **The coercive estimate FAILED (XC §4.1).** Every link in the attempted chain is an identity, a height-monotone constraint replenished by the growth it must forbid, or an average over sources. The ingredient-separation table and the controls below show which properties actually separate positive integers: sign, integrality, multiplier drift and stabilisation. On periodic words stabilisation is equivalent to sign and integrality together. One universal sentence about rational anchors was WITHDRAWN after audit. That drift is necessary for divergence exclusion remains CONJECTURAL.
+
+### Negative and rational anchors, the Hurwitz layer and the sign-resolved partition
+
+* **Anchors · PROVED LOCAL** ([`principia_gandalf` GA-56](../research/2026-12-13/principia_gandalf/NEGATIVE_ACTIVATION.md), [NV-01](../research/2026-12-13/principia_negativorum/README.md)). Every nonzero word has the rational periodic anchor $a=c/(A-B)=p/q$ in $\mathbb Z_{(2)}$. It is integral iff $q=1$, that is iff $(A-B)\mid c$. Its sign is negative iff $s/m>\log2/\log3$. Positive integer cycles need $1/2\le s/L<\log2/\log3$, and negative integer cycles need $\log2/\log3<s/L\le1$. The known negative cycles through $-1$, $-5$ and $-17$ are directly replayed and are not claimed exhaustive. Positive rational anchors such as $1/5$ and $19/5$ are periodic in $\mathbb Z_{(2)}$ but are not integers.
+* **Negative shadows · PROVED LOCAL** (NV-02–04, GA-60). A positive start $x=c+2^{kL}h$ follows a negative cycle for $k$ periods to $c+3^{ks}h$. This is finite growing-height support, not an escaping orbit. On each shared prefix the real, binary and ternary ratios $3^{s_j}/2^j$, $2^j$, $3^{-s_j}$ multiply to one. The four basins of $1,-1,-5,-17$ meet every finite binary/ternary report class. The positive target 1 alone already saturates finite support.
+* **Complement reflection · PROVED LOCAL** (NV-05). The bit-complement of a nonconstant negative integer cycle word has a positive rational anchor with reduced denominator $q\ge5$. It is never a positive integer cycle.
+* **Hurwitz hierarchy, relabelled.** GA-57/58 and NV-06/07 prove the Hurwitz identities $\zeta(-r,\alpha)-\zeta(-r,\alpha+1)=\alpha^r$ and $D_k=\zeta(-1,a_k)-\zeta(-1)=a_k(1-a_k)/2$. The algebra is PROVED LOCAL. The **squared-denominator obstruction** says that a fractional anchor has $\mathrm{den}(D_k)=q^2$ and an integral one has $D_k=0$. Per the claim audit this "Hurwitz detector" is an **exact relabeling** of whether $c/(A-B)$ is an integer. Its input $\alpha_k=j_k/q$ already contains $q$, so it adds no discriminating power. The claim audit also reads GA-57, GA-59 and GA-61's "negative boundary is load-bearing" and "source-derived $\zeta(-1)=-1/12$" as lattice-regularization and normalization identities. They are valid for every $q=1$ anchor of either sign, including the positive $1\leftrightarrow2$ cycle. NV-06's chronological decoder $b_j=-12\,\mathrm{mean}(F)-(\Delta F)_j$, with $F_j=Z_j(-1)$, and its negative-index ladder are exact algebra on any periodic word.
+* **Sign-resolved partition · PROVED LOCAL on the rational carrier** ([NV-08–10](../research/2026-12-13/principia_negativorum/PERIODIC_PARTITION.md)). There are exactly $2^L$ rational periodic points of $T^L$ in $\mathbb Z_{(2)}$, split as $N_L^++N_L^-=2^L-1$ plus zero. The counts satisfy
+
+  ```math
+  Z_+(z)\,Z_-(z)=\frac{1-z}{1-2z},\qquad \frac{N_L^-}{2^L}\le\left(\frac{97}{100}\right)^L .
+  ```
+
+  Consequently $C_+=1/(2Z_-(1/2))\in[0.14315769675226,\ 0.14315769827449]$ (exact rational enclosure) and $R_-\approx0.51764841881$. These are counts of **rational** periodic words. They are not counts of integer cycles, and their normalization cannot be transferred to the integer partition without the missing integer-selection theorem. "Negative-sector contribution" in NV-08 means the exact complement identity.
+* **NEGATIVORUM verdict, corrected.** The README's "moonshot SURVIVES" is **NOT SUPPORTED** in its strong form. The four listed items are sign-blind. Fractional negative anchors give the same shadows. The positive target 1 alone saturates finite support. The decoder inverts any periodic word. The $q^2$ seam tests integrality in either sign. The identities themselves remain PROVED LOCAL. The proposed route to positive-cycle exclusion reduces to the classical cycle equation $(A-B)\mid c$.
+* **Mixed-moment ledger · PROVED LOCAL** ([`principia_gandalf` GA-50–55](../research/2026-12-13/principia_gandalf/TOTAL_CUCC_CENTER.md)). The transported rails $U_m=(A/B)x_m$ and $V_m=c_m/B$ satisfy $U_m-V_m=x$ exactly. For any source law, $\Phi_m(k,-k)=\mathbb E\,e^{ikX}$. Mixed moments must not be factorized: a shuffled-rail control keeps both marginals and the mean but changes the variance from $1/4$ to $25/36$.
+* **Cycle quadratic.** $D_m=r_m^2(y-1)(y-2)$ is at least $(2/9)x^2$ on noncycle prefixes. Its binary norm satisfies $\lvert D_m\rvert_2\le2^{-2m-1}$, and its ternary denominator exceeds $6^{s_m}/(x+1)$.
+* **All-place product formula.** For nonzero $D_m$,
+
+  ```math
+  \lvert D_m\rvert_\infty\prod_p\lvert D_m\rvert_p=1 .
+  ```
+
+  The real, binary and ternary factors alone give the prime-to-6 part of $(y-1)(y-2)$. The product formula is a conserved logarithmic sum on one rational. It cannot close Collatz by itself.
+* **GA-49 and GA-54 · PROVED LOCAL equivalences; decay OPEN.** Simultaneous real/ternary agreement for every source, and strong decay of the bounded defect $Q_m$, are each **equivalent** to Collatz.
+
+### UNITATIS UC-J1–4 and UA-05/06 (DISCLOSED; corrections from the claim audit)
+
+[COLLATZ.md](../research/2026-12-14/principia_unitatis_cucc/COLLATZ.md) and [OBJECTIVE_ALGEBRA.md](../research/2026-12-14/principia_unitatis_cucc/OBJECTIVE_ALGEBRA.md). One proof auditor and one refuter found the mathematics sound with the caveats below. Their conclusions agree with the blind REDITUS track ([reconciliation](../research/2026-12-14/principia_reditus/RECONCILIATION.md)).
+
+* **UC-J1 · DISCLOSED, conditional input.** Take a floor $H$ and depth $m=\lceil\log_3H\rceil+L$ for a fixed large $L$. The minimal-representative survivor mass and the unrestricted one are both of order $H^{h-2}(1+\log H)^{-3/2}$, with $h=H_2(1/\log_23)\approx0.950$. Every upper bound rests on the donor ballot estimate SV-1 (4) in [SURVIVORS.md](../research/2026-12-11/oily_macaroni_collatz/SURVIVORS.md), which is sketched and not replayed. The constants depend on $L$, and no onset of $L$ is validated. This is a moving-floor statement only.
+* **UC-J2–J3 · DISCLOSED, same input.** Under the conditional law the terminal address keeps all but $O(1)$ bits of the word, on average. The full inverse pressure at the selected endpoint grows at rate $-\log_2F(s)$ up to $O(\sqrt{m\log m})$, in conditional probability only. A pressure bound uniform over all minimal prefixes is REFUTED by $x=2^{m+1}-1$. This is the same family as XC-13's $2^k-1$ row.
+* **UC-J4, corrected.** $W_{\rm bad}<0.000013121757$ is a **PROVED-FINITE** rational bound for the RO-20 weights. It uses $\pi>3$, the head certificate (all odd $x<8192$ reach 1) and 7-step winding counts on 36 shells. It carries no long-time content: it implies only that a bad seed exceeds 143.5, which the head certificate already covers. UC-J's "infinite continuation estimate at one fixed floor" (a fixed-floor estimate $\Pr(B_j^0(3))\to0$) is **equivalent** to universal positive Collatz by XC-03. It is a criterion, not a next reduction.
+* **UA-05 · DISCLOSED.** Every parity quotient is strongly connected, for multiplier 3 and for the $5x+1$ mutation. A source disconnected from 1 forces dipole cost at least $\lfloor(2M-1)/a\rfloor+1$ at every aperture $M=2^m$, and a strict subthreshold value certifies a finite path. The resulting dichotomy is an equivalent obstruction, as UNITATIS itself states. The $5x+1$ cycle through 13 is connected at every quotient, so finite connectivity alone gives a false positive. The cost bound rejects it for $M\ge13$.
+* **UA-06 · DISCLOSED.** Truncation gives rational brackets $R_{m,K}/(1+\eta)\le R_m\le R_{m,K}$. The certificate is one-sided, and a failed certificate at finite height is ambiguous. It is not a faster iteration algorithm.
+
+### Other Main XXX Collatz donors
+
+* **MODULATIONIS #924** ([MD-01–04](../research/2026-12-13/principia_modulationis/README.md), [RADICIS RD-01–09](../research/2026-12-13/principia_modulationis/radicis/README.md), [NEXUUM NX-01–07](../research/2026-12-13/principia_modulationis/nexuum/README.md), [CALORIS CRL-01–09](../research/2026-12-13/principia_modulationis/caloris_relationalis/README.md)) · PROVED LOCAL as labelled, with corrections from the claim audit. The RD-03 and NX-05 headings ("negative odd zeta apertures", "causal horizon", "energy") have no physical reading: the $\zeta$ factor cancels identically, and the horizon is an Abel-discount cutoff. For CRL-05 it is OPEN whether universal termination implies the log-moment condition.
+* **QUADRATURAE #915.** [CD-01–07](../research/2026-12-12/principia_quadraturae/CUCC_DESCENT.md) shows that the uniform cross-grade rule density tends to one while no bounded grammar closes. It refutes the step from density one to pointwise coverage, using the Main XXIX valuation bound above. [R4-05/07/08](../research/2026-12-12/principia_quadraturae/RADIX_FOUR_KERNEL.md) are derived from Tao's Proposition 1.14 for the harmonic ($t=2$) geometric-gap law. RO-22 and XC-14 show that this input does not transfer to the inverse-square ($t=4$) law.
+
+### Separation from controls
+
+Any proposed closing estimate must fail on at least one control. The figures come from XC-13 and its census (PROVED-FINITE). $\theta$ is the per-step winding over one period.
+
+| Control | Shares with the positive source | Separated by |
+|---|---|---|
+| Negative cycles through $-1$, $-5$, $-17$ ($\theta=1.5$, $1.0607$, $1.0094$) | Binary cylinder, ternary gate, work identity, positive cylinder weight, drift | Sign. Negative-shadow consumption is violated, stabilisation fails, and the defect gap fails first at $m=5$, $23$, $125$ respectively |
+| Positive rational anchors such as $19/5$ (word 113, $\theta=0.9449$) | All of the above, positivity and the defect gap | Integrality and stabilisation. Within the census ($j\le10$) the only positive integral anchor is 1 |
+| $5x+1$ cycles $\{1,3\}$, $\{13,33,83\}$, $\{17,43,27\}$ | Positivity, integrality, stabilisation | Drift ($\log q<2\log2$ fails). Their subcritical interval of $F_q$ lies left of $s=1$ |
+| Prefixes $2^k-1$ | Genuine finite windows of maximal pressure $(3/2)^j$ over $k-1$ odd steps | The seed changes with the window length. No single fixed seed with sustained pressure is exhibited |
+| Signed continuum at noninteger $x$ | Same bank and kernel | Contains $-1$ with $B(-1,t)=e^t$ (RO-05) |
+| Tao's Geom(2) gap law | Same 3-adic construction | Entropy $\log4>\log3$, while the radix-four law has $0.7498<\log3$ (XC-14) |
+
+### Status ledger (Main XXX)
+
+| Result | Status | Source |
+|---|---|---|
+| Affine signal, Chebyshev compiler, $\mathrm{FUCC}_w$/$\mathrm{SUCC}_w$ algebra, quarter-turn, boost | PROVED LOCAL. Representations, not speedups or descent | [`principia_gandalf` GA-31–43](../research/2026-12-13/principia_gandalf/SUCC_FUCC_ROTATION.md) |
+| Forward descent projectors, objective limit, bounded defect | PROVED LOCAL equivalences; coverage and decay OPEN | `principia_gandalf` GA-44, GA-49, GA-54 |
+| Fourier rotation, Borel trichotomy, survivor gap, trigamma criterion | PROVED LOCAL criteria; decay OPEN | [RO-01–05](../research/2026-12-13/principia_rotationis_collatz/README.md) |
+| FM carrier, critical exponents 1 and 2 | PROVED LOCAL | [RO-13–18, RO-21](../research/2026-12-13/principia_rotationis_collatz/CHEBYSHEV_FM.md) |
+| RO-22 TV bound | PROVED, asymptotic; numerically unexercised | [CLAIM_AUDIT](integration/main_xxx/CLAIM_AUDIT.md) |
+| RO-23 | Necessary signature equivalent to the winding ledger | CLAIM_AUDIT |
+| RO-24 sieve; XC-02 | PROVED LOCAL; PROVED | [WINDING_PRESSURE.md](../research/2026-12-13/principia_rotationis_collatz/WINDING_PRESSURE.md), [XC](../research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md) |
+| XC-03 ($V_j(3)\to0$ iff Collatz) | PROVED; BOUNDARY (criterion) | XC |
+| XC-04 (pressure iff eventual periodicity) | PROVED (criterion) | XC |
+| RO-24 certificate, UC-J4 bound | PROVED-FINITE calibration | CLAIM_AUDIT |
+| XC-14 | PROVED (route REFUTED) | XC |
+| XC-C1, XC-C2 | CONJECTURE (XC-C1 CONDITIONAL on FSM_4 via XC-08; certified to $j\le13$) | XC |
+| FSM_4 | OPEN | XC |
+| Coercive estimate | FAILED | XC §4 |
+| NV-01–10, `principia_gandalf` GA-56–60 identities | PROVED LOCAL | [NEGATIVORUM](../research/2026-12-13/principia_negativorum/README.md) |
+| Hurwitz detector | Exact relabeling of integrality | CLAIM_AUDIT |
+| NEGATIVORUM strong verdict | NOT SUPPORTED | CLAIM_AUDIT |
+| UC-J1–J3 | DISCLOSED, resting on SV-1 (4) | [UNITATIS](../research/2026-12-14/principia_unitatis_cucc/COLLATZ.md) |
+| UA-05/06 | DISCLOSED equivalent obstruction and finite certificate | [UNITATIS](../research/2026-12-14/principia_unitatis_cucc/OBJECTIVE_ALGEBRA.md) |
+| Universal Collatz, nontrivial positive cycle exclusion, divergence exclusion | OPEN | — |
+
+### Next obstruction and checks
+
+1. **FSM_4 is the next obstruction on the alias-tail route.** Prove or refute unit-frequency Fourier decay of $\nu_\infty$, for example a lower bound $\lvert\hat\nu_n(2^{k_n})\rvert\ge c\,n^{-1/2}$ along the maximizing family. Settling FSM_4 would decide XC-C1 only. It does not move universal Collatz, because the minimal-source mass $V_j(3)$ is the conjecture itself (XC-03).
+2. Extend the rigorous enclosures of $3^jA_j$ past $j=13$, and compute $\mathrm{Osc}_{m,n}$ exactly for $n\ge14$ to test the threshold $0.3175$ in XC-14.
+3. Formalize the XC-13 ingredient classes, or exhibit an ingredient that is sign-sensitive, multiplier-specific and non-closed at the level of one source without factoring through stabilisation.
+4. Replace the unreplayed SV-1 (4) estimate under UC-J1–J3 by a cited theorem with explicit uniformity or a replayed proof.
+5. Any new closing estimate must be tested against every row of the control table before its status is raised.
+
+The finite receipts can be regenerated with the following commands. They were not run in this documentation pass. The Main XXX rerun of the REDITUS Collatz track exited 0 in 225 s ([REDITUS README](../research/2026-12-14/principia_reditus/README.md)).
+
+~~~sh
+PY=python bash research/2026-12-14/principia_reditus/collatz/run_all.sh
+(cd research/2026-12-13/principia_rotationis_collatz && python winding_pressure_probe.py && node winding_gate.mjs)
+python research/2026-12-14/principia_unitatis_cucc/probes/collatz_pressure.py
 ~~~

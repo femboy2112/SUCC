@@ -2,7 +2,7 @@
 
 *Continue into Main XXIX · [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md)*
 
-*Status: π base-16 normality is **OPEN**. π base-3 normality is **OPEN**. RH PROVED: **NO** — RH is **OPEN** and is a separate frontier. This page explains the program and exactly where it stands; it is not a proof, and nothing on it should be read as claiming π is normal, probably normal, or nearly normal in any base.*
+*Status (Main XXX, 2026-12-14): π base-16 normality is **OPEN**. π base-3 normality is **OPEN**. TARGET PS is **OPEN**. RH PROVED: **NO** — no SUCC artifact proves RH, and the SUCC route to RH is a separate frontier (for the external status of RH see [The Riemann Connection](The-Riemann-Connection.md)). Main XXX adds the zero-seed results of §14 and no cancellation estimate on the selected source (XB-03 is a conditional, linear-in-$`n`$ anti-locking bound, not a cancellation estimate). This page explains the program and exactly where it stands; it is not a proof, and nothing on it should be read as claiming π is normal, probably normal, or nearly normal in any base.*
 
 This is the centerpiece of the Observational SUCC research program: the working moonshot that everything else is, in one way or another, instrumentation for. The question is old and famous, and it is still unanswered. What is new here is not an answer — it is a very sharp, very honest map of *what the answer would have to look like*, built by treating the digits of π as something a finite observer reads off a single concrete source, step by step.
 
@@ -262,10 +262,45 @@ A general lesson threads through all six: **finite numerical agreement is never 
 - **PROVED and solid:** the reduction (§5), the carry-packing and logarithmic *modulus* moat (§7), the Diophantine input (§8), the exact trace/Plancherel identity (§9), the `is_cartesian` firewall (§12). These are real results in their stated domains.
 - **The moat is a modulus bound** ($`N-O(\log N)`$, normalizing to $`1`$) — **not** a cancellation / $`o(N)`$ result.
 - **Lean authority is narrow.** [`formal/SelectedPhase.lean`](../../formal/SelectedPhase.lean) kernel-checks only a handful of finite scalar declarations; the complex inverse argument, the Diophantine theorem, and normality itself are **not** in Lean. A finite certificate is a finite certificate.
-- **RH PROVED: NO.** RH is OPEN and is a separate frontier (Route F is explicitly fenced off from π). No construction in this repository yields Weil positivity or an RH proof, and positive physical/semantic/Gram covariance does not equal completed-Weil positivity.
+- **RH PROVED: NO.** The SUCC route to RH is OPEN and is a separate frontier; the external status of RH is recorded on [The Riemann Connection](The-Riemann-Connection.md) (Route F is explicitly fenced off from π). No construction in this repository yields Weil positivity or an RH proof, and positive physical/semantic/Gram covariance does not equal completed-Weil positivity.
 - **No nontrivial zero of ζ is used as a construction input anywhere in this program.**
+- **Main XXX (§14):** forcing-level arguments are seed-blind, fixed rational mutations are harmless, a source-specific anti-locking bound holds conditionally, and the remaining wall is a density statement such as (CH). None of these is a cancellation estimate.
 
 The gears are built and they mesh. The one force that must cross the real-circle boundary is a single sublinear estimate on the selected signed sum. Until it is proved — unconditionally and faithfully to the actual source — π's normality is not proved. It is not proved here, and this page does not claim it is.
+
+---
+
+## 14. Main XXX: the zero-seed discriminator (2026-12-14)
+
+**In plain terms.** Main XXX asked a sharp question: which arguments can tell the real π source, started at exactly zero, apart from impostors that obey the same recurrence from a different starting value? The answer is mostly negative and therefore useful. Any argument that uses only the recurrence and its forcing works equally well for every starting value, so it cannot prove anything special about π. Adding a fixed fraction to the start changes nothing that matters. One genuinely π-specific fact does exist: π's digits cannot repeat a short pattern for too long, by a published bound on how well π can be approximated by fractions. But that fact controls lock lengths only up to a linear rate, and normality needs much finer control. What is still missing is a statement about how *often* the digits change, a density statement.
+
+**The localized obstruction.** After Main XXX the open problem sits in one place: **the authentic prime-complement CUCC diagonal must cancel on the actual zero-seeded chronology.** In `principia_gandalf` GA-19–21 the transverse directions are settled, conditional on the imported Bourgain–Chang theorem. What remains is the common resonant diagonal of GA-17 and GA-22, the convergence $`\lVert t_{B,q}-u_q\rVert_1\to0`$ for each fixed $`q`$ on the literal source. This target is equivalent to selected equidistribution, so it is a restatement, not progress. Three same-forcing wrong-origin controls keep the prime rails and still lock this diagonal (GA-24, HB-06, TD-07). Any proof must therefore use the zero origin itself. Status: **OPEN** ([π frontier, Main XXX](../../docs/PI_NORMALITY_FRONTIER.md)).
+
+**The REDITUS XB results.** Notation as in §3: $`\alpha=\pi/16`$, $`U_0=0`$, $`U_n=16U_{n-1}+r(n)`$. Each result was checked by one proof auditor and one refuter, both same-model agents ([XB manuscript](../../research/2026-12-14/principia_reditus/bbp/MANUSCRIPT.md), [packet README](../../research/2026-12-14/principia_reditus/README.md)).
+
+- **XB-01, seed-blindness — BOUNDARY (PROVED).** A statement that survives $`U_n\mapsto U_n+16^nc`$ holds at every seed. This covers the recurrence, the completion identity, tail bounds, and digit or carry extraction from the completed orbit. The same-forcing seeds realize every real orbit. Finitely many digits, finite words or registers to finite precision cannot certify normality, because non-normal seeds are comeager in the consistency interval. The exact datum $`U_0=0`$ is not finite observational data in this sense: it pins the seed.
+- **XB-02, rational mutations — PROVED / PROVED-FINITE.** A fixed rational mutation acts on the Green energy as exact transport. The arithmetic-progression energy $`E_P`$ is exactly invariant. A base-16 masking family ($`P=2`$, $`c=1/17`$) shows that no linear transfer exists. So the tent law cancels for $`\alpha+c`$ at every fixed $`q`$ iff it cancels for $`\alpha`$: fixed rational mutations are harmless.
+- **XB-03, source-specific anti-locking — CONDITIONAL on Mahler 1953 and Zeilberger–Zudilin 2020.** Every $`P`$-periodic stretch of hexadecimal digits of $`\pi/16`$ that starts after position $`n\ge1`$ has length $`k_n^{(P)}<41n+42P-41`$. Asymptotically $`\kappa_P(\alpha)\le\mu(\pi)-1\le6.103205334137`$, using $`\mu(\pi)\le7.103205334137`$ (the same published input as §8). The audit's reading is accepted: XB-03 is Mahler's theorem restricted to denominators $`16^{n-1}(16^P-1)`$, and it uses the BBP chronology only through $`16\alpha=\pi`$. The bound fails for the coherent seed $`-\alpha`$ and for the GA-24-type and HB-06 locks. The unrefereed claim $`\mu(\pi)=2`$ is not used.
+- **XB-04, Diophantine ceiling — PROVED (imports named).** Normality implies lock depth $`o(n)`$, and $`o(n)`$ is sharp. A bound $`O(\log n)`$ is neither necessary nor sufficient. No bound on $`\mu`$ can give $`\kappa_1(\alpha)<1`$: Shallit's number has $`\mu=2`$ and $`\kappa_1=1`$ (compare Control C in §11).
+- **XB-05, the density wall — BOUNDARY (PROVED given the named imports).** For every $`N`$ there is a fixed same-forcing control whose resonant line collapses. It matches the forcing, the first $`N`$ digits of $`\alpha`$, Mahler's inequality, $`\mu=2`$, transcendence and XB-03 all at once. Uniformly bounded lock depth excludes collapse, and so does (CH), with the margin
+  $`t_{B,q}(0)\le1-\min(1,q/256)\cdot(\text{digit-change density on the shell})`$.
+  Every lock bound $`g(n)\to\infty`$, however slow, is compatible with collapse. The minimal missing input is a **density** statement such as (CH), which is OPEN (see [The Frontier Ladder R0 R1 and TARGET PS](The-Frontier-Ladder-R0-R1-and-TARGET-PS.md)). XB-05 does not cover arguments that use the exact datum $`U_0=0`$ beyond the listed consequences.
+
+Any proposed source-specific diagonal inequality must be *false* for the XB-05 controls, scripted in [xb_probe.py](../../research/2026-12-14/principia_reditus/bbp/xb_probe.py). Its proof must use a property of π that these controls lack.
+
+**UNITATIS UK-1–3, as corrected.** The packet labels these DISCLOSED ([BBP_AND_WEIL.md](../../research/2026-12-14/principia_unitatis_cucc/BBP_AND_WEIL.md)). Main XXX reads them through the [claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md#principia-unitatis-926) and the [REDITUS reconciliation](../../research/2026-12-14/principia_reditus/RECONCILIATION.md). UK-1, an adaptive polynomial obstruction, is conditional on the imported Bourgain–Chang theorem and holds for every seed, including $`-\alpha`$, so it is **not source-specific**. UK-2 gives an exact lower bound on the loss from complete lock, but the bound tends to zero, so it gives no uniform escape from lock. UK-3's rational seeds are shell-dependent near-coherent locks that violate the XB-03 bound for $`B\ge22`$; they are not fixed rational mutations. UK-2/UK-3 and XB-05 agree on the next test: use the exact zero anchor to bound a *density* of departures from a locked phase.
+
+**Donor criteria (#916–#920).** TRANSDUCTIONIS TD-04 makes normality equivalent to $`J(\bar\mu_B-m)\to0`$ over all integer shells, a resource-calibrated criterion. HOLOGRAPHIAE HB-06 gives a sufficient coherent-energy target. BIFURCATIONIS BF-05 gives an inverse polyphase transport criterion. All are criteria or sufficient targets; none is progress on the gate. **Receipt erratum:** the stored TRANSDUCTIONIS value `certified_upper.E16` at $`B=16384`$ is too small by a factor of 100 and is a false certificate as stored. The rerun gives $`194958860407480499/4697620480000000000\approx0.0415016`$ ([rerun](../../docs/integration/main_xxx/errata/transductionis_channel_probe_rerun.json)). TD-04 is unaffected.
+
+| Statement after Main XXX | Status |
+|---|---|
+| π base-16 normality; TARGET PS; R1; R0; (CH) | **OPEN** |
+| Cancellation of the prime-complement CUCC diagonal on the zero-seeded chronology | **OPEN**; equivalent to selected equidistribution |
+| XB-01, XB-05 | BOUNDARY (proved limits of method) |
+| XB-02 | PROVED / PROVED-FINITE |
+| XB-03 | CONDITIONAL on Mahler 1953 and Zeilberger–Zudilin 2020; linear in $`n`$ |
+| UK-1 | DISCLOSED; conditional on Bourgain–Chang; not source-specific |
+| TD-04, HB-06, BF-05 | Criteria or sufficient targets, not progress |
 
 ---
 
