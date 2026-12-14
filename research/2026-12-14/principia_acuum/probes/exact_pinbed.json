@@ -1,0 +1,19 @@
+{
+  "status": "exact controls passed",
+  "prime_power_addresses": 35,
+  "polarized_shift_cells": 1260,
+  "beyond_support_cutoff_cells": 1116,
+  "local_squared_deficit_cells": 210,
+  "off_axis_innovation": "-9/8",
+  "off_axis_determinant": "-9/4",
+  "negative_eigenvalue": "-1/2",
+  "redundant_pin_innovation": "0",
+  "mutations": [
+    "forgot counterterm",
+    "fake independent six",
+    "wrong half-density at 4",
+    "nullspace correlation",
+    "diagonal-only spectral pin"
+  ],
+  "scope": "Exact algebraic controls on log interval pins and isolated synthetic pair, not a certificate for completed archimedean positivity."
+}
