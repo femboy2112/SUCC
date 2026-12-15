@@ -1,0 +1,67 @@
+{
+  "parity_map": {
+    "0": "EEE",
+    "1": "OEE",
+    "2": "EOE",
+    "3": "OEO",
+    "4": "EEO",
+    "5": "OEE",
+    "6": "EOE",
+    "7": "OEO"
+  },
+  "cylinder_sizes": {
+    "EEE": 1,
+    "OEE": 2,
+    "EOE": 2,
+    "OEO": 2,
+    "EEO": 1
+  },
+  "start_residue": [
+    4
+  ],
+  "parity_checks": 9992,
+  "tangent_checks": 456,
+  "local_crt_checks": 376,
+  "positive_differential_checks": 76,
+  "affine_checks": 4000,
+  "unit_checks": 8000,
+  "defect_checks": 1000,
+  "conditional_cells": [
+    {
+      "N": 1000,
+      "S": 225,
+      "cells": 1000,
+      "within_cell_checks": 0,
+      "middle_nonconstant_checks": 0,
+      "witness": null
+    },
+    {
+      "N": 5000,
+      "S": 225,
+      "cells": 3154,
+      "within_cell_checks": 1846,
+      "middle_nonconstant_checks": 1846,
+      "witness": {
+        "first_n": 5194,
+        "n": 5419,
+        "projection": "3,0",
+        "first_middle": "15795,72125",
+        "middle": "32319,19875"
+      }
+    },
+    {
+      "N": 20000,
+      "S": 675,
+      "cells": 19192,
+      "within_cell_checks": 808,
+      "middle_nonconstant_checks": 808,
+      "witness": {
+        "first_n": 27343,
+        "n": 28018,
+        "projection": "3,4",
+        "first_middle": "49572,44250",
+        "middle": "69741,73750"
+      }
+    }
+  ]
+}
