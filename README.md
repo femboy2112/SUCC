@@ -2,7 +2,7 @@
 
 **How can a finite observer tell what happened, what can be reconstructed and what remains unknown?** Start with one arithmetic event. Seven successors from zero and two groups of three with one left over describe the same integer. Erase the remainder and the second report fits 6, 7 and 8. The original calculation still exists. What the observer can certify has changed.
 
-## Main XXIX · SUCC × FUCC ∼ CUCC
+## Main XXXI · SUCC × FUCC ∼ CUCC
 
 **SUCC** records the realized history. **FUCC** constructs a declared reciprocal view, retaining the labels needed for reconstruction. **CUCC** checks which pairs and transitions actually occur together on the marked source. Both presentations can be compiled from complete marked data under [explicit hypotheses](docs/CUCC.md). A finite report can still be lossy. The **objective observer** is complete CUCC relative to the full declared family of lawful observations.
 
@@ -15,8 +15,8 @@ The **fellowship** turns this into a protocol. Frodo executes a legal step. Sam 
 | How do carrier geometry, uncertainty, curvature and transport fit together? | [Einstein–Hilbert–Heisenberg–Schrödinger program](docs/GEOMETRY_FRONTIER.md) |
 | Can every positive multiple of three be certified? | [Collatz coverage and two obstructions](docs/COLLATZ_FRONTIER.md) |
 | What would prove normality of π? | [Literal source](docs/principia/SOURCE_PASSPORT.md) · [Proof spine](docs/principia/PROOF_SPINE.md) · [Selected phase](docs/PI_NORMALITY_FRONTIER.md) |
-| Where are the proofs, counterexamples and receipts? | [PRINCIPIA library](docs/principia/README.md) · [Claim ledger](docs/CLAIM_LEDGER.md) · [Integration dossier](docs/integration/main_xxix/README.md) |
-| What should we test next? | [Roadmap](docs/ROADMAP.md) · [Research handoff](docs/integration/main_xxix/NEXT.md) · [Independent Weil program](docs/RH_HANDOFF.md) |
+| Where are the proofs, counterexamples and receipts? | [PRINCIPIA library](docs/principia/README.md) · [Claim ledger](docs/CLAIM_LEDGER.md) · [Integration dossier](docs/integration/main_xxxi/README.md) |
+| What should we test next? | [Roadmap](docs/ROADMAP.md) · [Research frontier](docs/integration/main_xxxi/FRONTIER.md) · [Independent Weil program](docs/RH_HANDOFF.md) |
 
 The [bookset](docs/wiki/The-Complete-PRINCIPIA-Bookset.md) here tracks this edition. Check the [publication record](docs/WIKI_PUBLICATION_MANIFEST.md) before using the separately hosted [GitHub wiki](https://github.com/femboy2112/SUCC/wiki).
 

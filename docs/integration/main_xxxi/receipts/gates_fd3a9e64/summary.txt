@@ -1,0 +1,10 @@
+scripts/verify_provenance.py rc=0
+scripts/observer_foundations_probe.py rc=0
+scripts/ordinal_succ_report_probe.py rc=0
+unittest rc=0 secs=2601
+    "source_documents_found": 1
+  },
+  "warning_count": 0,
+  "warnings": []
+}
+DONE

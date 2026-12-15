@@ -261,3 +261,7 @@ Main XXX adds three ingredients to the observer story of §§1–9. Each is DISC
 **Main XXX research.** [PRINCIPIA REDITUS](../research/2026-12-14/principia_reditus/README.md) tests three frontiers, with verdicts in its theorem tables. Two of them bear on this page. A criterion such as XC-03 ($V_j(3)\to0$ iff positive Collatz) is a BOUNDARY, not progress. Every nonzero physical conclusion of the PONTIS flywheel analysis is conditional on $W_Ef(c)>0$, which holds iff a Collatz counterexample exists. The carrier/model separation of §1 applies to it unchanged.
 
 **What stays open.** Universal Collatz, π base-16 normality, TARGET PS, SUCC-derived Weil positivity, a self-consistent semiclassical solution, physical ER=EPR and quantum gravity remain OPEN. RH has an external machine-checked Lean proof that SUCC has not replayed. No SUCC artifact proves RH, and `RH_PROVED` stays NO ([external status](integration/main_xxx/CLAIM_AUDIT.md#external-rh-status)). The "RH remains open" lines above record the SUCC route at the time they were written.
+
+## Main XXXI pointer
+
+Main XXXI leaves the foundations unchanged. Its donors are additive research applications of the same observer architecture — the exact-transport Collatz source-below gate and cycle capacity, the source-faithful BBP normality criteria, the positive Báez-Duarte RH reachability form, and the PONTIS EX CUCC resource bridge — each with its headline problem OPEN. See the [Main XXXI frontier](integration/main_xxxi/FRONTIER.md).

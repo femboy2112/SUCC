@@ -1,0 +1,53 @@
+{
+  "blob": "b0f9d2f119bc0d0ad681d6eeb10128611cd2d0be",
+  "counts": {
+    "words": 21848
+  },
+  "companion_classes": {
+    "negative_unit": 2861,
+    "fractional": 18446,
+    "negative_root": 541
+  },
+  "minimum27": [
+    27,
+    27,
+    27,
+    27,
+    27,
+    27,
+    27,
+    27,
+    27,
+    27,
+    27,
+    27,
+    27,
+    27,
+    27,
+    15,
+    3
+  ],
+  "witnesses": [
+    [
+      1,
+      30,
+      61
+    ],
+    [
+      2,
+      237,
+      475
+    ],
+    [
+      3,
+      561,
+      1122
+    ],
+    [
+      4,
+      10767,
+      21534
+    ]
+  ],
+  "initial_probe_failure": "Initial literal even-run guard 10000 was too short for h=4; raised to 100000 and reran all checks successfully."
+}

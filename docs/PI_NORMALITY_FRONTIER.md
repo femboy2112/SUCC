@@ -789,3 +789,7 @@ finite evidence only. The original three-count budget, selected carry
 density, R0, and pi normality remain **OPEN**. The next task is a
 source-specific exclusion of `pi/16` from E, or another genuine all-shell
 signed estimate; the dimension statement itself does not perform it.
+
+## Main XXXI — source-faithful BBP criteria
+
+Main XXXI adds the BBP strand of [PONTIS EX CUCC](../research/2026-12-14/principia_discriminis/THEOREMS.md) (#929, DI/DS/PU/LA/CJ). DI-05 derives the genuine four-pole BBP source orbit and proves it equidistribution-equivalent to the true pi base-16 digit orbit (no zero positions, no random digits); DI-04 gives the exact normality criterion as a cofinal `D_{N,L}/L -> 0`. The required Weil decay / source-matched entropy debt — the (CH) digit-change density input — remains **OPEN**, and the `a*Haar + (1-a)*delta_0` countermodel shows affinity does not imply normality. No normality is claimed from marginal mixing or reference entropy; base-16 normality implies base-2 only. See the [Main XXXI frontier](integration/main_xxxi/FRONTIER.md#b-pi-base-16-normality-929-didspulacj).

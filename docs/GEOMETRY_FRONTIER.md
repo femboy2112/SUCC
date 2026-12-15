@@ -293,3 +293,7 @@ The future-normalized stability and product law therefore do not transfer to the
   * A $W_E$ witness, which would be a Collatz counterexample.
 
 The physical targets of §5 are unchanged: a source-driven local coupling and conserved, calibrated stress on a common geometry. No self-consistent semiclassical solution, mass calibration, physical ER=EPR, traversability or quantum gravity is claimed.
+
+## Main XXXI — EHHS resource cuts and negative results
+
+Main XXXI adds [PONTIS EX CUCC](../research/2026-12-14/principia_pontis_ex_cucc/THEOREMS.md) (#929, PX/IF/VA). The arithmetic thermofield double is a literal prime-bit bond network with cut `A_info = log zeta(beta) - beta zeta'(beta)/zeta(beta)`; the same-marginal off-switch and a uniform double-scaling law are proved. The physics discipline is unchanged and reinforced by three negative results: a density alone cannot fix a directed bridge (identifiability obstruction), there is no universal fidelity/entropy exchange constant, and fixed-background throat area is not the resource cut times any constant. The solenoid is a topological flow, not a Riemannian manifold; the CHSH realization is not a loophole-free Bell test and not a wormhole signal. No physical ER=EPR, traversability, smooth-spacetime emergence, mass calibration or quantum gravity is claimed; the second-order native response and the missing intertwiner remain **OPEN**. See the [Main XXXI frontier](integration/main_xxxi/FRONTIER.md#d-ehhs-and-physical-erepr-929-pxifva) and [EHHS–PONTIS frontier](EHHS_PONTIS_FRONTIER.md).

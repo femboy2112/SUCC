@@ -665,3 +665,7 @@ with their author provenance intact. This is a formal apparatus, **not** a unive
 or a proof of π normality / RH, both of which remain OPEN. Full interface:
 [`OPERATIONAL_TRIANGLE.md`](OPERATIONAL_TRIANGLE.md); frontier dossiers in
 `research/2026-10-29/operational_triangle_frontier/`.
+
+## Main XXXI pointer
+
+Main XXXI adds no code and changes no implementation layer above; the donors (#928/#929/#930) and the integration research packet are additive under `research/`, and the `formal/` Lean tree is byte-identical to Main XXX. The required validation (provenance, the full unittest suite, the observer-foundations and ordinal probes) is unchanged and is recorded in the [Main XXXI validation receipts](integration/main_xxxi/VALIDATION.md). Donor statuses are read through the [Main XXXI claim audit](integration/main_xxxi/CLAIM_AUDIT.md).

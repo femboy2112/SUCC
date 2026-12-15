@@ -1,0 +1,1410 @@
+{
+  "status": "rational enclosures verified",
+  "scale": 1000000000000000000000000,
+  "coefficient_scale": 1000000000000000,
+  "output_scale": 100000000000000000,
+  "gram_max_width_ticks": 326,
+  "method": "Integer outward log, Machin pi, positive-real digamma remainder; candidate float only; analytic coercivity and exact residual enclosure.",
+  "distances": [
+    {
+      "N": 1,
+      "d_squared_lower": "0.85821205139551088",
+      "d_squared_upper": "0.85821205139551089",
+      "candidate_sha256": "e71190faab9bbc18f97fd96ccb6e6e44f6333da33d936267d848181ea2907639",
+      "certificate_max_residual_scaled": "237934032924849416596545"
+    },
+    {
+      "N": 2,
+      "d_squared_lower": "0.28996457374220273",
+      "d_squared_upper": "0.28996457374220274",
+      "candidate_sha256": "7050700ec2b1bce0578fa2ab5cf5eaf474ece78e18cec3de91a8c8ebcb833c00",
+      "certificate_max_residual_scaled": "1020936241469535821631574"
+    },
+    {
+      "N": 3,
+      "d_squared_lower": "0.09383722849698329",
+      "d_squared_upper": "0.09383722849698330",
+      "candidate_sha256": "1a7abd5b5635ae683abc2fa74d8bad929ab02b6b7a397e94423d37c5e270c3e2",
+      "certificate_max_residual_scaled": "227416912813821495532512"
+    },
+    {
+      "N": 4,
+      "d_squared_lower": "0.06512886865990024",
+      "d_squared_upper": "0.06512886865990025",
+      "candidate_sha256": "43be5a7ee63b061a057237aa30174d8a49289593ab6ffe59444605896f50607b",
+      "certificate_max_residual_scaled": "142071813860101021729660"
+    },
+    {
+      "N": 5,
+      "d_squared_lower": "0.03610159981860540",
+      "d_squared_upper": "0.03610159981860541",
+      "candidate_sha256": "f7d170da5ee2815f74a7cd6a040daa9e71ae36c4627a9fe6bb777b5763ecac76",
+      "certificate_max_residual_scaled": "336809428256429990692749"
+    },
+    {
+      "N": 6,
+      "d_squared_lower": "0.03598631735357441",
+      "d_squared_upper": "0.03598631735357442",
+      "candidate_sha256": "5331fc924fb38b40adf766bf774a274638cd2f34791e3922f049d58093675c8f",
+      "certificate_max_residual_scaled": "705591201334813948933124"
+    },
+    {
+      "N": 7,
+      "d_squared_lower": "0.02430210054347671",
+      "d_squared_upper": "0.02430210054347672",
+      "candidate_sha256": "1cf296325621d33dbc020b00535a10da2f0083e9e4a73938ecf58199f6ee0ae3",
+      "certificate_max_residual_scaled": "304864195727558621792581"
+    },
+    {
+      "N": 8,
+      "d_squared_lower": "0.02416142158589668",
+      "d_squared_upper": "0.02416142158589669",
+      "candidate_sha256": "a7d5d6a28c24d584f64f5d39dc87efbb6c7b592af0e65554a120adcc9e33dc16",
+      "certificate_max_residual_scaled": "968246768147279723380003"
+    },
+    {
+      "N": 9,
+      "d_squared_lower": "0.02401495078279004",
+      "d_squared_upper": "0.02401495078279005",
+      "candidate_sha256": "ac48ddc6344bf3d8533680259a661dc9ad5a45e2fabf5e4fb676c75a312513c5",
+      "certificate_max_residual_scaled": "1067589073849836641788024"
+    },
+    {
+      "N": 10,
+      "d_squared_lower": "0.02377186555603957",
+      "d_squared_upper": "0.02377186555603958",
+      "candidate_sha256": "c0c2344b6f0e47346f01f46fd4c0acc50134bd672c76cdb5d292a4950c2c8cfc",
+      "certificate_max_residual_scaled": "391622028313828982091693"
+    },
+    {
+      "N": 11,
+      "d_squared_lower": "0.02044444456484509",
+      "d_squared_upper": "0.02044444456484510",
+      "candidate_sha256": "c3bbe2dff64b397105201c2b2d977517d7b8e8f710478472f3bc713fa93ea821",
+      "certificate_max_residual_scaled": "737067263802648571432059"
+    },
+    {
+      "N": 12,
+      "d_squared_lower": "0.02044306320754249",
+      "d_squared_upper": "0.02044306320754250",
+      "candidate_sha256": "89e0d81b2d1e7b03310f47adc56e8c2a85f48e459dc2b053375f2943d5142658",
+      "certificate_max_residual_scaled": "354117617576863258771783"
+    },
+    {
+      "N": 13,
+      "d_squared_lower": "0.01982440645628308",
+      "d_squared_upper": "0.01982440645628309",
+      "candidate_sha256": "3d1d64f50368c0efbf9c7a4b26b0f68edded3b18683b6e47793a1e7658dbe1f0",
+      "certificate_max_residual_scaled": "705577715976591620646362"
+    },
+    {
+      "N": 14,
+      "d_squared_lower": "0.01848642561827221",
+      "d_squared_upper": "0.01848642561827222",
+      "candidate_sha256": "dd7b26a8ecb22e33b874d7d74c3efb304a045c01aff762ff3e7e424a44df824e",
+      "certificate_max_residual_scaled": "221678566479652852736201"
+    },
+    {
+      "N": 15,
+      "d_squared_lower": "0.01833503460075522",
+      "d_squared_upper": "0.01833503460075523",
+      "candidate_sha256": "35611f1db3d653711b3fde64872317f5049999f02876a0cdd8078629fdd2293f",
+      "certificate_max_residual_scaled": "635172446579780420651909"
+    },
+    {
+      "N": 16,
+      "d_squared_lower": "0.01789402347696943",
+      "d_squared_upper": "0.01789402347696944",
+      "candidate_sha256": "6a22952adee3e41997d8a72a135a10d5ebfd47b29629fdedd0a15fc846cc56ee",
+      "certificate_max_residual_scaled": "1053296114849474299574290"
+    },
+    {
+      "N": 17,
+      "d_squared_lower": "0.01706923844333575",
+      "d_squared_upper": "0.01706923844333576",
+      "candidate_sha256": "d3902adad7d9fc691c1a73eac7148c580db560d943aa98f1a2a552fed83ee84e",
+      "certificate_max_residual_scaled": "460768324931160386187707"
+    },
+    {
+      "N": 18,
+      "d_squared_lower": "0.01705923539565751",
+      "d_squared_upper": "0.01705923539565752",
+      "candidate_sha256": "ca7aa6f69c34af42ee78b71eed7d21e2dbbf13786711e8cd22c37fa4bb15506f",
+      "certificate_max_residual_scaled": "344266141038846252260280"
+    },
+    {
+      "N": 19,
+      "d_squared_lower": "0.01681731800069844",
+      "d_squared_upper": "0.01681731800069845",
+      "candidate_sha256": "45bd86867cc90e171ef28426912b363f66fee8e6ed61d862f09c895906abd6f0",
+      "certificate_max_residual_scaled": "138999295303218326653972"
+    },
+    {
+      "N": 20,
+      "d_squared_lower": "0.01650358307103018",
+      "d_squared_upper": "0.01650358307103019",
+      "candidate_sha256": "c0b05a4d1e6a6e152e6bb9acf0279206577f30e0cd7365061ccbae1ef5f3fad3",
+      "certificate_max_residual_scaled": "612304535633264450300519"
+    },
+    {
+      "N": 21,
+      "d_squared_lower": "0.01609075635431805",
+      "d_squared_upper": "0.01609075635431806",
+      "candidate_sha256": "4f5d43ed404119503db995b6892a009edfb593d94dce301b8a1649c3d07d6896",
+      "certificate_max_residual_scaled": "223636289380238263646036"
+    },
+    {
+      "N": 22,
+      "d_squared_lower": "0.01605738248915308",
+      "d_squared_upper": "0.01605738248915309",
+      "candidate_sha256": "b90076ac8d6d44332bd273ab14705425dca28e777f8e291a2bd3e83df3a42355",
+      "certificate_max_residual_scaled": "663665231416525795219502"
+    },
+    {
+      "N": 23,
+      "d_squared_lower": "0.01554729962882193",
+      "d_squared_upper": "0.01554729962882194",
+      "candidate_sha256": "5831bb1b23e80a651bfa6b7964b0588b4a1b380dfa0f47d1d12dcf55f66bcd2e",
+      "certificate_max_residual_scaled": "259965844579861996290283"
+    },
+    {
+      "N": 24,
+      "d_squared_lower": "0.01554691488841462",
+      "d_squared_upper": "0.01554691488841463",
+      "candidate_sha256": "831341e0016699669fa7f9d40afa3c7a63fda3b6aab074f226a6a3ea1c926377",
+      "certificate_max_residual_scaled": "564917655664269169712687"
+    },
+    {
+      "N": 25,
+      "d_squared_lower": "0.01552000930071485",
+      "d_squared_upper": "0.01552000930071486",
+      "candidate_sha256": "d9c4289dc8c68cf8f52b9235fc46c2ccc97807bc82c6ffb9c591cba9da46a9a3",
+      "certificate_max_residual_scaled": "330562265134395518174802"
+    },
+    {
+      "N": 26,
+      "d_squared_lower": "0.01542340901249896",
+      "d_squared_upper": "0.01542340901249897",
+      "candidate_sha256": "d5b7c932a01506a23ee393aebc16b685c4593542bf7c49e6e312f6b7de27bfa4",
+      "certificate_max_residual_scaled": "454786857905522090608317"
+    },
+    {
+      "N": 27,
+      "d_squared_lower": "0.01531396462752732",
+      "d_squared_upper": "0.01531396462752733",
+      "candidate_sha256": "6ed83f00feae99dce5a0b777c4aa9600d32a11bcdc66d96cec8b320b7d60ddbb",
+      "certificate_max_residual_scaled": "1445127297426073426773535"
+    },
+    {
+      "N": 28,
+      "d_squared_lower": "0.01521459097526316",
+      "d_squared_upper": "0.01521459097526317",
+      "candidate_sha256": "b28e6d28424a7e56662b2e6a815a1944984ce4b0c1501e3636a0c4e5ed24c4ae",
+      "certificate_max_residual_scaled": "390965626694574200474419"
+    },
+    {
+      "N": 29,
+      "d_squared_lower": "0.01470294702816850",
+      "d_squared_upper": "0.01470294702816851",
+      "candidate_sha256": "aacd087bd7e4e6551944eb7d32f6cea9dfe76061ef680d504a7be057251a53b5",
+      "certificate_max_residual_scaled": "488698390813382073685794"
+    },
+    {
+      "N": 30,
+      "d_squared_lower": "0.01453011047413725",
+      "d_squared_upper": "0.01453011047413726",
+      "candidate_sha256": "35e67232c7c6a08e3a9091ce410d9611d61f44a11959663b44e35149ff513923",
+      "certificate_max_residual_scaled": "1004187967688375831582795"
+    },
+    {
+      "N": 31,
+      "d_squared_lower": "0.01452951781085213",
+      "d_squared_upper": "0.01452951781085214",
+      "candidate_sha256": "84030145796465733172315a0818a53a117845af75675752810b4521fe91cd6f",
+      "certificate_max_residual_scaled": "641073338360031548860784"
+    },
+    {
+      "N": 32,
+      "d_squared_lower": "0.01405194369952985",
+      "d_squared_upper": "0.01405194369952986",
+      "candidate_sha256": "1619d7d03ddaf0ed1ef03078e86f6539aef75cdb63049b40ee15202169be0027",
+      "certificate_max_residual_scaled": "225224918013469297475308"
+    },
+    {
+      "N": 33,
+      "d_squared_lower": "0.01349881359853705",
+      "d_squared_upper": "0.01349881359853706",
+      "candidate_sha256": "ad7718fdff8727614476ac42c11f47e2f2ef9bf89526a898b502c6c99067aac0",
+      "certificate_max_residual_scaled": "523569033832405284496117"
+    },
+    {
+      "N": 34,
+      "d_squared_lower": "0.01327835530739751",
+      "d_squared_upper": "0.01327835530739752",
+      "candidate_sha256": "41c36dedf12edb92066efb45d3c356ef00eabbeaa7b7d0442c331a959d678fe8",
+      "certificate_max_residual_scaled": "516491394197705021817945"
+    },
+    {
+      "N": 35,
+      "d_squared_lower": "0.01325042261658546",
+      "d_squared_upper": "0.01325042261658547",
+      "candidate_sha256": "9ef38c7c871b6f0456ba92a5bc1f394684040f57f5c32ba5f2e15021a7bdeba7",
+      "certificate_max_residual_scaled": "427938819720123814856035"
+    },
+    {
+      "N": 36,
+      "d_squared_lower": "0.01315474090159134",
+      "d_squared_upper": "0.01315474090159135",
+      "candidate_sha256": "6ccd0d28f341102dd10bd7d859cb7803ffb9c3ef334d823fdf5a3993a3bd34e4",
+      "certificate_max_residual_scaled": "386001283017197103419268"
+    },
+    {
+      "N": 37,
+      "d_squared_lower": "0.01307078182144460",
+      "d_squared_upper": "0.01307078182144461",
+      "candidate_sha256": "cc736e4f874d3aa54ea3d197e772cda836709d7b17dd394ff48faa38c1e9ebbb",
+      "certificate_max_residual_scaled": "972202150147820344038822"
+    },
+    {
+      "N": 38,
+      "d_squared_lower": "0.01296384482154323",
+      "d_squared_upper": "0.01296384482154324",
+      "candidate_sha256": "5f1451073cba6b2240a35288e886600fb129d8300700902321f88e7b99bc057d",
+      "certificate_max_residual_scaled": "316323688729271635571075"
+    },
+    {
+      "N": 39,
+      "d_squared_lower": "0.01296375890512279",
+      "d_squared_upper": "0.01296375890512280",
+      "candidate_sha256": "b00bd687e175ddc6fe7035fd69e0c76f7b07079c539268628e1d533312b2b537",
+      "certificate_max_residual_scaled": "467985017947124858881029"
+    },
+    {
+      "N": 40,
+      "d_squared_lower": "0.01271519719533661",
+      "d_squared_upper": "0.01271519719533662",
+      "candidate_sha256": "7b98421214c78ce2e77f93bf96cc18988c315b6d12049fac35e20ab5063bc0cc",
+      "certificate_max_residual_scaled": "183114372225666168786370"
+    },
+    {
+      "N": 41,
+      "d_squared_lower": "0.01232649194869391",
+      "d_squared_upper": "0.01232649194869392",
+      "candidate_sha256": "674a2766468e8aff217243d74b28b65d88c9cabf9077283668fc552d59ca0d5e",
+      "certificate_max_residual_scaled": "701442106528671166682034"
+    },
+    {
+      "N": 42,
+      "d_squared_lower": "0.01213657776586681",
+      "d_squared_upper": "0.01213657776586682",
+      "candidate_sha256": "7b50c3a9a5968a36d5dbb8ceefa40a90743726a9535e10a016c0b63111f3d297",
+      "certificate_max_residual_scaled": "317613883310087974938086"
+    },
+    {
+      "N": 43,
+      "d_squared_lower": "0.01212994066850969",
+      "d_squared_upper": "0.01212994066850970",
+      "candidate_sha256": "9946d1abbac5e9c5eb534cd62ac72e2180b48b553d0a0e9783a84208b6cff1ca",
+      "certificate_max_residual_scaled": "709438162149839678202018"
+    },
+    {
+      "N": 44,
+      "d_squared_lower": "0.01206323138284704",
+      "d_squared_upper": "0.01206323138284705",
+      "candidate_sha256": "a32d0e1a0c2922e9ba9ed10877e23e4edb96bf1920aacdff81751aaaeeb47fd8",
+      "certificate_max_residual_scaled": "448172373270682173383452"
+    },
+    {
+      "N": 45,
+      "d_squared_lower": "0.01202264935494478",
+      "d_squared_upper": "0.01202264935494479",
+      "candidate_sha256": "98acefa33383a29ab077045d9f1f6e0af0ecaa7ad2e75e6ead2d70d3be0f01f8",
+      "certificate_max_residual_scaled": "258159232037918846111179"
+    },
+    {
+      "N": 46,
+      "d_squared_lower": "0.01192525340028864",
+      "d_squared_upper": "0.01192525340028865",
+      "candidate_sha256": "be721a5ee7991fa49acfcbfe0476f97d265882964fbd848f8f563a02f0d6895c",
+      "certificate_max_residual_scaled": "623725433631367974254895"
+    },
+    {
+      "N": 47,
+      "d_squared_lower": "0.01188520300827921",
+      "d_squared_upper": "0.01188520300827922",
+      "candidate_sha256": "c0895e41cef3cb78194ce21d85be1c8cf7eb9e3ec80dbdbb902758b020cfb564",
+      "certificate_max_residual_scaled": "478575313963025096938879"
+    },
+    {
+      "N": 48,
+      "d_squared_lower": "0.01187320714737898",
+      "d_squared_upper": "0.01187320714737899",
+      "candidate_sha256": "9707b3825499b4b7cc036a6af40da60507812fb37b296fe1ec40923683012903",
+      "certificate_max_residual_scaled": "664808225361670423535333"
+    },
+    {
+      "N": 49,
+      "d_squared_lower": "0.01187261466930430",
+      "d_squared_upper": "0.01187261466930431",
+      "candidate_sha256": "f96ceca207646633b552ece3a62474eea22ccb6af1a0af49b89225c04ea5047b",
+      "certificate_max_residual_scaled": "711891224004304783565146"
+    },
+    {
+      "N": 50,
+      "d_squared_lower": "0.01186904886609556",
+      "d_squared_upper": "0.01186904886609557",
+      "candidate_sha256": "a7202130817ab6865bf95a014906048de231a4df1db6d1d634b68f7dc3c35131",
+      "certificate_max_residual_scaled": "130569866421955796546060"
+    },
+    {
+      "N": 51,
+      "d_squared_lower": "0.01183233299307038",
+      "d_squared_upper": "0.01183233299307039",
+      "candidate_sha256": "2e6d954730aaa730577387152ee39f53d04dcd4032103161a57da1878ddded9e",
+      "certificate_max_residual_scaled": "293725185521774181996846"
+    },
+    {
+      "N": 52,
+      "d_squared_lower": "0.01182867531441986",
+      "d_squared_upper": "0.01182867531441987",
+      "candidate_sha256": "430757684e68455ea74c6d41c2acc24a659a9f49f2c6fb9443d9505f7e01702a",
+      "certificate_max_residual_scaled": "233477036830807434537563"
+    },
+    {
+      "N": 53,
+      "d_squared_lower": "0.01179995925499804",
+      "d_squared_upper": "0.01179995925499805",
+      "candidate_sha256": "acbe1ac4d26807c3e4631783fdaacc01ceb8997346ac3cb7f834235f32c818f3",
+      "certificate_max_residual_scaled": "675927770563702572216149"
+    },
+    {
+      "N": 54,
+      "d_squared_lower": "0.01173927695819986",
+      "d_squared_upper": "0.01173927695819987",
+      "candidate_sha256": "91f406f6b390a7c8111b5ea4a6ac549cf2973944fae693215337cee8c562e31e",
+      "certificate_max_residual_scaled": "211411476282582275200275"
+    },
+    {
+      "N": 55,
+      "d_squared_lower": "0.01162280793135768",
+      "d_squared_upper": "0.01162280793135769",
+      "candidate_sha256": "48b9b17d8b9945b1d8cf3cf908725e0e960d06f82cfa991be5f7dbb2070a139b",
+      "certificate_max_residual_scaled": "323487493563830921811129"
+    },
+    {
+      "N": 56,
+      "d_squared_lower": "0.01161172872317780",
+      "d_squared_upper": "0.01161172872317781",
+      "candidate_sha256": "8120ca77151b5badbb55b53eb58d4e4cd137192e5e62814193fa62d3f7311ce6",
+      "certificate_max_residual_scaled": "135507628569070652531569"
+    },
+    {
+      "N": 57,
+      "d_squared_lower": "0.01156493231818646",
+      "d_squared_upper": "0.01156493231818647",
+      "candidate_sha256": "3fd53a00cd2007a307c6bda2258f2a834bdefad0aca2a02759f182aca62ef84b",
+      "certificate_max_residual_scaled": "302872505774583889805157"
+    },
+    {
+      "N": 58,
+      "d_squared_lower": "0.01156477580820639",
+      "d_squared_upper": "0.01156477580820640",
+      "candidate_sha256": "15ace2f817c38e2bb72add8c00761856b00ba5ee585a3f7f6c0125ed807f4e3e",
+      "certificate_max_residual_scaled": "203345839311247801547956"
+    },
+    {
+      "N": 59,
+      "d_squared_lower": "0.01148352334144378",
+      "d_squared_upper": "0.01148352334144379",
+      "candidate_sha256": "968ca93ce5dfc169ca099e4093729f866a3cf98e88c69407b00a1e3573800560",
+      "certificate_max_residual_scaled": "344130103351731564138484"
+    },
+    {
+      "N": 60,
+      "d_squared_lower": "0.01147072644128204",
+      "d_squared_upper": "0.01147072644128205",
+      "candidate_sha256": "0ec61b232de8bc41bad12e588ab30ca635b88cedafc41a7fb8ef98492deac29a",
+      "certificate_max_residual_scaled": "1008254113052319792063646"
+    },
+    {
+      "N": 61,
+      "d_squared_lower": "0.01145218553151854",
+      "d_squared_upper": "0.01145218553151855",
+      "candidate_sha256": "62570cd3826f50b007ba977766bcb2c7abd79b0bf721b51b8b8b6346b5de24fe",
+      "certificate_max_residual_scaled": "275158828900748966832766"
+    },
+    {
+      "N": 62,
+      "d_squared_lower": "0.01143468543977145",
+      "d_squared_upper": "0.01143468543977146",
+      "candidate_sha256": "ac60beb21390deb8bfb04a891642a897a34c931888bc44ff70cea278c0190ab5",
+      "certificate_max_residual_scaled": "640218101425708929802076"
+    },
+    {
+      "N": 63,
+      "d_squared_lower": "0.01140936486586141",
+      "d_squared_upper": "0.01140936486586142",
+      "candidate_sha256": "35fe801bb1aa54a35f9c696f4749c857e86ebbc64c72297fa11bf618b1e93782",
+      "certificate_max_residual_scaled": "350685049551959263790329"
+    },
+    {
+      "N": 64,
+      "d_squared_lower": "0.01137604029967365",
+      "d_squared_upper": "0.01137604029967366",
+      "candidate_sha256": "977a900a12e9eb1958045fb95e224fd0178a99167beffdc6e9acb92d6b9f049d",
+      "certificate_max_residual_scaled": "1682539143599754288566792"
+    },
+    {
+      "N": 65,
+      "d_squared_lower": "0.01137436149391046",
+      "d_squared_upper": "0.01137436149391047",
+      "candidate_sha256": "c2300fb4b6fbbac65a6a09a527618aa3611ec9422e264c1fa5ccada870b169be",
+      "certificate_max_residual_scaled": "213372080642903094254386"
+    },
+    {
+      "N": 66,
+      "d_squared_lower": "0.01121979156898515",
+      "d_squared_upper": "0.01121979156898516",
+      "candidate_sha256": "9e8e927c193fb9e52b0aeccaa95424ccb840c0562f3165b069e33f1ccbcbf51d",
+      "certificate_max_residual_scaled": "387093105910326147480783"
+    },
+    {
+      "N": 67,
+      "d_squared_lower": "0.01119795153224869",
+      "d_squared_upper": "0.01119795153224870",
+      "candidate_sha256": "7ae60bf8e25bf363d861784d4c8a5ab8916303ebcfc922cf9d7da1047d836eca",
+      "certificate_max_residual_scaled": "615946578568763546393487"
+    },
+    {
+      "N": 68,
+      "d_squared_lower": "0.01119576024833987",
+      "d_squared_upper": "0.01119576024833988",
+      "candidate_sha256": "fa22cb41c72be65ba71fa47a9d1ad2bec5cf9d707e72721832c2043718652181",
+      "certificate_max_residual_scaled": "665468403317660002531384"
+    },
+    {
+      "N": 69,
+      "d_squared_lower": "0.01119538222408258",
+      "d_squared_upper": "0.01119538222408259",
+      "candidate_sha256": "e280c92ce73b4d4bf72bef8b2bc647abf4706bc74a9401ce1ea432d5184ecdf5",
+      "certificate_max_residual_scaled": "769656351474258665189523"
+    },
+    {
+      "N": 70,
+      "d_squared_lower": "0.01113894660648306",
+      "d_squared_upper": "0.01113894660648307",
+      "candidate_sha256": "1c216497f22cffa5149788e8f927bc11dd0ee9308e16a6384ddf3c5f2053cf1b",
+      "certificate_max_residual_scaled": "873041407145200148655834"
+    },
+    {
+      "N": 71,
+      "d_squared_lower": "0.01113721017150453",
+      "d_squared_upper": "0.01113721017150454",
+      "candidate_sha256": "6b137f3b9846eb853f8fcedac3dfe6d91592fa060a6b150c73eff480629e8ad1",
+      "certificate_max_residual_scaled": "166475403877599676748165"
+    },
+    {
+      "N": 72,
+      "d_squared_lower": "0.01111460727537638",
+      "d_squared_upper": "0.01111460727537639",
+      "candidate_sha256": "80ba642044b78e450799e44901784614243f0dfb9b00d91c5a3d7a266a4fa6cb",
+      "certificate_max_residual_scaled": "356502071505967938393123"
+    },
+    {
+      "N": 73,
+      "d_squared_lower": "0.01111318011731959",
+      "d_squared_upper": "0.01111318011731960",
+      "candidate_sha256": "0caf688925a70fe10ed3c4d7da9ea88f5fad997cd3cd3961ad9a9cd360e86887",
+      "certificate_max_residual_scaled": "170194108865098179727754"
+    },
+    {
+      "N": 74,
+      "d_squared_lower": "0.01106518823892136",
+      "d_squared_upper": "0.01106518823892137",
+      "candidate_sha256": "a17616e2b3dbc19f3a2b6f394649e5450f2e6e69f89c9edfbdc533759b5edbd2",
+      "certificate_max_residual_scaled": "201816955517373240699399"
+    },
+    {
+      "N": 75,
+      "d_squared_lower": "0.01106494678238463",
+      "d_squared_upper": "0.01106494678238464",
+      "candidate_sha256": "98461eedb2e5b4eb28dd766f7d6a26055498464f822fe23e7a7908be06defc4e",
+      "certificate_max_residual_scaled": "211810794852554660409645"
+    },
+    {
+      "N": 76,
+      "d_squared_lower": "0.01106494224066713",
+      "d_squared_upper": "0.01106494224066714",
+      "candidate_sha256": "593c606fd70d38060b44b6f166ddf4f036a9f7b6cf5fb561ff49952786930480",
+      "certificate_max_residual_scaled": "890691860423232378092190"
+    },
+    {
+      "N": 77,
+      "d_squared_lower": "0.01105936105602857",
+      "d_squared_upper": "0.01105936105602858",
+      "candidate_sha256": "bdf74c8d96b570d79f02d6f3f1c5db78ccbfe934ca3c3bbfe1f0cd207251b90c",
+      "certificate_max_residual_scaled": "1262401231819977180726492"
+    },
+    {
+      "N": 78,
+      "d_squared_lower": "0.01103434852713624",
+      "d_squared_upper": "0.01103434852713625",
+      "candidate_sha256": "fb512c21d99d3492384bbbae1d8c665d63faf4b49b4d262bab8f8ec00df362cd",
+      "certificate_max_residual_scaled": "424541659742387711800024"
+    },
+    {
+      "N": 79,
+      "d_squared_lower": "0.01103433477889959",
+      "d_squared_upper": "0.01103433477889960",
+      "candidate_sha256": "31a883a7df530023c33c692312f423bcb246a9ee32f653c36dfd27773a50173e",
+      "certificate_max_residual_scaled": "145209468477427249328564"
+    },
+    {
+      "N": 80,
+      "d_squared_lower": "0.01098348155253752",
+      "d_squared_upper": "0.01098348155253753",
+      "candidate_sha256": "868c00dccd6af43f876491e6a1966852799295c828e052fea67ecea946630b45",
+      "certificate_max_residual_scaled": "653039277666077378320208"
+    },
+    {
+      "N": 81,
+      "d_squared_lower": "0.01094852263860049",
+      "d_squared_upper": "0.01094852263860050",
+      "candidate_sha256": "c4b5cd57d6fd40461ce10b12567377b37fb0018a7fb9221ac8baf86cf33071d9",
+      "certificate_max_residual_scaled": "912810002414616264748636"
+    },
+    {
+      "N": 82,
+      "d_squared_lower": "0.01090018622430978",
+      "d_squared_upper": "0.01090018622430979",
+      "candidate_sha256": "283f097ba32fc50c7320a385fd4b8a4fe5db170d65b474eae9b6826556db32f8",
+      "certificate_max_residual_scaled": "921330467428118826652826"
+    },
+    {
+      "N": 83,
+      "d_squared_lower": "0.01089985513665187",
+      "d_squared_upper": "0.01089985513665188",
+      "candidate_sha256": "54053cc0ef1c0f79ce577d702e7f07811481d36a3409d20a3f922c8e6daa1dac",
+      "certificate_max_residual_scaled": "154949890387713186434576"
+    },
+    {
+      "N": 84,
+      "d_squared_lower": "0.01083227066207492",
+      "d_squared_upper": "0.01083227066207493",
+      "candidate_sha256": "c78ae6700206a6b3f23d2aa1f0b3750ad5eef14d8a11e2b90ab8d1e5c816a9a4",
+      "certificate_max_residual_scaled": "724709260120913394428329"
+    },
+    {
+      "N": 85,
+      "d_squared_lower": "0.01073469679731243",
+      "d_squared_upper": "0.01073469679731244",
+      "candidate_sha256": "e75143f3703e580cc733e1296c0f7f5fefb2d47d2766aa53cb0629917bc94646",
+      "certificate_max_residual_scaled": "434358560641863698714374"
+    },
+    {
+      "N": 86,
+      "d_squared_lower": "0.01069186519279346",
+      "d_squared_upper": "0.01069186519279347",
+      "candidate_sha256": "a6dc58f4266a8c435a970b6c57f6380992f13deb8648ddcc6d45936c9d5d15ba",
+      "certificate_max_residual_scaled": "405552935251557863951612"
+    },
+    {
+      "N": 87,
+      "d_squared_lower": "0.01068744904480715",
+      "d_squared_upper": "0.01068744904480716",
+      "candidate_sha256": "a831f4f2432d0a087f6a64edd82d48082594d6d0461ab301b353b43082fcceb4",
+      "certificate_max_residual_scaled": "352045580574016004445344"
+    },
+    {
+      "N": 88,
+      "d_squared_lower": "0.01068546859093017",
+      "d_squared_upper": "0.01068546859093018",
+      "candidate_sha256": "595c5d4dde882ce9eac1669c6ea37e3cd776cb40760387cddac456729398f3fa",
+      "certificate_max_residual_scaled": "314175890724542615647308"
+    },
+    {
+      "N": 89,
+      "d_squared_lower": "0.01067792763825364",
+      "d_squared_upper": "0.01067792763825365",
+      "candidate_sha256": "aeccb7e22c9f72ec2104ff981f09f467d1c9039105be9b7107c43a0fe6fec9fe",
+      "certificate_max_residual_scaled": "765247969215251095983462"
+    },
+    {
+      "N": 90,
+      "d_squared_lower": "0.01067435319858701",
+      "d_squared_upper": "0.01067435319858702",
+      "candidate_sha256": "0813d1d510b370cf1d7404c9da77c34827967123c9ca2e8954999bfcd8adea00",
+      "certificate_max_residual_scaled": "1103399295364376009071838"
+    },
+    {
+      "N": 91,
+      "d_squared_lower": "0.01064259094669739",
+      "d_squared_upper": "0.01064259094669740",
+      "candidate_sha256": "411cef9711616dd8fcca388bcbd1706cc8cccbe8f218d69aca9a1f8a2b89325e",
+      "certificate_max_residual_scaled": "556213110220786093679544"
+    },
+    {
+      "N": 92,
+      "d_squared_lower": "0.01063479275069334",
+      "d_squared_upper": "0.01063479275069335",
+      "candidate_sha256": "b7a9d464a4112fe2cec57256d6ededa92dc24b41d0123c9f5fa0723c292cb42c",
+      "certificate_max_residual_scaled": "1039432241883213412865064"
+    },
+    {
+      "N": 93,
+      "d_squared_lower": "0.01063095144248991",
+      "d_squared_upper": "0.01063095144248992",
+      "candidate_sha256": "0d6660665877e6b5fbf06fbbc36fc35aac97e4f93352dcc75cc26ec2de12550d",
+      "certificate_max_residual_scaled": "309042680961961889439390"
+    },
+    {
+      "N": 94,
+      "d_squared_lower": "0.01062397862964257",
+      "d_squared_upper": "0.01062397862964258",
+      "candidate_sha256": "6c2eb56be33b3161e0516d877c52a6742445731ef950a127529236daab0b8f8e",
+      "certificate_max_residual_scaled": "693332841659432213479477"
+    },
+    {
+      "N": 95,
+      "d_squared_lower": "0.01059368654389509",
+      "d_squared_upper": "0.01059368654389510",
+      "candidate_sha256": "90407db19413b9230492ee80e194223967a0a66ce6a6672ecb84062b9b1f8d3d",
+      "certificate_max_residual_scaled": "2164289594700659101552784"
+    },
+    {
+      "N": 96,
+      "d_squared_lower": "0.01040682057719918",
+      "d_squared_upper": "0.01040682057719919",
+      "candidate_sha256": "86285f59f1a59f6af97151dc42952a65c4c204a06442624faec1c2d206553b27",
+      "certificate_max_residual_scaled": "104048813666949781069334"
+    },
+    {
+      "N": 97,
+      "d_squared_lower": "0.01030359697260334",
+      "d_squared_upper": "0.01030359697260335",
+      "candidate_sha256": "64a176bc78825f837ae560196442c000d4f03e1a0ed2778ffbf08981b85c74fc",
+      "certificate_max_residual_scaled": "850964204329988470013259"
+    },
+    {
+      "N": 98,
+      "d_squared_lower": "0.01025011140588025",
+      "d_squared_upper": "0.01025011140588026",
+      "candidate_sha256": "a6d59cce8ce292bc85d6e43193370e00b1c6badfa54450d92e743628c0c393c9",
+      "certificate_max_residual_scaled": "318145149562312313926928"
+    },
+    {
+      "N": 99,
+      "d_squared_lower": "0.01022075908170913",
+      "d_squared_upper": "0.01022075908170914",
+      "candidate_sha256": "3fc928bb47ec80f86bc3ceaf3d7a2419fd6ae22a8bad5f3d23ffb97d6235b1ba",
+      "certificate_max_residual_scaled": "973924035853682573892990"
+    },
+    {
+      "N": 100,
+      "d_squared_lower": "0.01018876250147799",
+      "d_squared_upper": "0.01018876250147800",
+      "candidate_sha256": "696313e7085c87065d7fd80f79b53233d99324e35d76212fa34403862aa0d89c",
+      "certificate_max_residual_scaled": "970060833078423553880032"
+    },
+    {
+      "N": 101,
+      "d_squared_lower": "0.01013562235629014",
+      "d_squared_upper": "0.01013562235629015",
+      "candidate_sha256": "6f840bae24b9a029b416be1468f45b02038594986943af30bc255177334709dd",
+      "certificate_max_residual_scaled": "283305544427152960387764"
+    },
+    {
+      "N": 102,
+      "d_squared_lower": "0.01008631727940236",
+      "d_squared_upper": "0.01008631727940237",
+      "candidate_sha256": "75a625482a389b1cf91ebc2345ff357ba00128ab78b4a6f4f6c2a41e3aa7b297",
+      "certificate_max_residual_scaled": "571085447611679769100454"
+    },
+    {
+      "N": 103,
+      "d_squared_lower": "0.01006674060070420",
+      "d_squared_upper": "0.01006674060070421",
+      "candidate_sha256": "393a47a6821364a89f2a2fac1d4dc11d68a5e6afc4e920c151c76884224d1024",
+      "certificate_max_residual_scaled": "188801316384832967072850"
+    },
+    {
+      "N": 104,
+      "d_squared_lower": "0.01006662215294566",
+      "d_squared_upper": "0.01006662215294567",
+      "candidate_sha256": "39f832d40a435b42ed3756749b27e6e3e07d752f993628bdf895d45062a0cf38",
+      "certificate_max_residual_scaled": "620984258440507090962996"
+    },
+    {
+      "N": 105,
+      "d_squared_lower": "0.01006402583398486",
+      "d_squared_upper": "0.01006402583398487",
+      "candidate_sha256": "c6ec6b2b90b7a768579f0a3f794a1e20091b93f5754ed3ed1349e919c16088f5",
+      "certificate_max_residual_scaled": "348453861921965338336226"
+    },
+    {
+      "N": 106,
+      "d_squared_lower": "0.01004925317580921",
+      "d_squared_upper": "0.01004925317580922",
+      "candidate_sha256": "b637181981c1e58d3e292fe879af4e00af5b672befc535ee5a25a06a2281511e",
+      "certificate_max_residual_scaled": "360638335079104885914005"
+    },
+    {
+      "N": 107,
+      "d_squared_lower": "0.01004598246217020",
+      "d_squared_upper": "0.01004598246217021",
+      "candidate_sha256": "2e65cb81a797df04177711d30e4a0af1c01fd16b7ec91cb78c0c9a9ba4441937",
+      "certificate_max_residual_scaled": "357960894493679577044120"
+    },
+    {
+      "N": 108,
+      "d_squared_lower": "0.01004529248307684",
+      "d_squared_upper": "0.01004529248307685",
+      "candidate_sha256": "ad7556c30e8b5f934f3736a1db2667ba065a37669dcaaf3b71bbdf9877113c24",
+      "certificate_max_residual_scaled": "144770217955768288940856"
+    },
+    {
+      "N": 109,
+      "d_squared_lower": "0.01004239074475771",
+      "d_squared_upper": "0.01004239074475772",
+      "candidate_sha256": "50cb2c3acee3a82e56571b819433fb29f3de725d4bee7facfbccc191d6e58126",
+      "certificate_max_residual_scaled": "792909700103674446405931"
+    },
+    {
+      "N": 110,
+      "d_squared_lower": "0.01004139474806674",
+      "d_squared_upper": "0.01004139474806675",
+      "candidate_sha256": "04f9a1b820732b881295217575af12740aa2e649c0da1227c05bf41f3eec23a9",
+      "certificate_max_residual_scaled": "150804979151275594985114"
+    },
+    {
+      "N": 111,
+      "d_squared_lower": "0.01001424204386422",
+      "d_squared_upper": "0.01001424204386423",
+      "candidate_sha256": "cf87d2d4b769096781ce017502a9d5451e937d162236b430e2a57f65e9a9eefe",
+      "certificate_max_residual_scaled": "146137962199701720026081"
+    },
+    {
+      "N": 112,
+      "d_squared_lower": "0.01001423613536701",
+      "d_squared_upper": "0.01001423613536702",
+      "candidate_sha256": "502c15d79811b60d6ad79e6be909e9923ae984ecefbaae557ce9a3394c45a455",
+      "certificate_max_residual_scaled": "297573510506893237885740"
+    },
+    {
+      "N": 113,
+      "d_squared_lower": "0.01001049447502147",
+      "d_squared_upper": "0.01001049447502148",
+      "candidate_sha256": "e354fd8ea287bd8ebf173c3a574b7b8ae27479ab2c47d111c89ecf7c5ac48891",
+      "certificate_max_residual_scaled": "361617104397777648575722"
+    },
+    {
+      "N": 114,
+      "d_squared_lower": "0.01000427887350815",
+      "d_squared_upper": "0.01000427887350816",
+      "candidate_sha256": "ad0b53ec5c3dac516dba4e6c70133d9ac01bb94764a72914c2c7854caa1eac59",
+      "certificate_max_residual_scaled": "276787550451994495209763"
+    },
+    {
+      "N": 115,
+      "d_squared_lower": "0.00994988554738855",
+      "d_squared_upper": "0.00994988554738856",
+      "candidate_sha256": "d307495754e5b6e541ff1be2920f3e3122592e56b433becc04bca0f0b3468d38",
+      "certificate_max_residual_scaled": "373479265956155406094820"
+    },
+    {
+      "N": 116,
+      "d_squared_lower": "0.00990391511987444",
+      "d_squared_upper": "0.00990391511987445",
+      "candidate_sha256": "2b7951fc61da271f3790946abc9b51a0e4cc9d85b83349262aa070e9f6bde647",
+      "certificate_max_residual_scaled": "515965656840090272535563"
+    },
+    {
+      "N": 117,
+      "d_squared_lower": "0.00985298947554188",
+      "d_squared_upper": "0.00985298947554189",
+      "candidate_sha256": "66b8db6d5a650846e2f7286f3d8f07e93b13ca44f9d41def98fae26ec21def18",
+      "certificate_max_residual_scaled": "1126203360804747182389319"
+    },
+    {
+      "N": 118,
+      "d_squared_lower": "0.00975952627325114",
+      "d_squared_upper": "0.00975952627325115",
+      "candidate_sha256": "6a095f75404cc12b4f03d84d97b301f42e64dd53a1fe04fd8c595368d630f0a1",
+      "certificate_max_residual_scaled": "175645370916686225346079"
+    },
+    {
+      "N": 119,
+      "d_squared_lower": "0.00973016332700940",
+      "d_squared_upper": "0.00973016332700941",
+      "candidate_sha256": "d5c9c1b0e07b4e5e42b504e7e9b41b88a9adecc33e4f5c203a6e0ccfc88897a3",
+      "certificate_max_residual_scaled": "1770341487961492053159863"
+    },
+    {
+      "N": 120,
+      "d_squared_lower": "0.00972586556028124",
+      "d_squared_upper": "0.00972586556028125",
+      "candidate_sha256": "05387f61b26a05777833f9caeb63544056a0418c4e82796cf14ab34165f6e3f3",
+      "certificate_max_residual_scaled": "395919534875741220653595"
+    },
+    {
+      "N": 121,
+      "d_squared_lower": "0.00972099063398825",
+      "d_squared_upper": "0.00972099063398826",
+      "candidate_sha256": "357b19d82a339858bfcf9c03cbd41100c477bec13d31dd83620a121a5a144a29",
+      "certificate_max_residual_scaled": "607216780878758151940303"
+    },
+    {
+      "N": 122,
+      "d_squared_lower": "0.00970101818146940",
+      "d_squared_upper": "0.00970101818146941",
+      "candidate_sha256": "942672725369e7d668c317371127793c78c9c6c75e1870ee4cf949b1503be7ba",
+      "certificate_max_residual_scaled": "806537248877375340419388"
+    },
+    {
+      "N": 123,
+      "d_squared_lower": "0.00969787861363192",
+      "d_squared_upper": "0.00969787861363193",
+      "candidate_sha256": "1858ad0d5f2c7a4cec8e894cb0c8217a7b71d5eef8a378d3d9e51749ec2dcd72",
+      "certificate_max_residual_scaled": "166756180255337833053584"
+    },
+    {
+      "N": 124,
+      "d_squared_lower": "0.00969435746191128",
+      "d_squared_upper": "0.00969435746191129",
+      "candidate_sha256": "3e6fe66704c9ea3dc8e2bfb43252ec1d3761ad2a5dfedebf6f7333ac27452800",
+      "certificate_max_residual_scaled": "830822215923979419117580"
+    },
+    {
+      "N": 125,
+      "d_squared_lower": "0.00968960458977412",
+      "d_squared_upper": "0.00968960458977413",
+      "candidate_sha256": "001341672d026f4749f49ace31a1bcf23fb1c226627bf2544f1e77e77b683c6b",
+      "certificate_max_residual_scaled": "506639224923805943980807"
+    },
+    {
+      "N": 126,
+      "d_squared_lower": "0.00967739519445734",
+      "d_squared_upper": "0.00967739519445735",
+      "candidate_sha256": "738b2a063475ed02a9759553d1661a863102ca7963fbf850a5c13fb38153b72d",
+      "certificate_max_residual_scaled": "276938020575713643747337"
+    },
+    {
+      "N": 127,
+      "d_squared_lower": "0.00965915743802977",
+      "d_squared_upper": "0.00965915743802978",
+      "candidate_sha256": "80c1be709dd9db3dbff616c18526321777f8f94501aee74115dc85d36a74b29c",
+      "certificate_max_residual_scaled": "952026260169569288549085"
+    },
+    {
+      "N": 128,
+      "d_squared_lower": "0.00965854927811190",
+      "d_squared_upper": "0.00965854927811191",
+      "candidate_sha256": "d781ed2302a22c2952718e1c46495bfe675677d9830f142947922d5a94ebadd2",
+      "certificate_max_residual_scaled": "349804798757816999057115"
+    },
+    {
+      "N": 129,
+      "d_squared_lower": "0.00965660083183896",
+      "d_squared_upper": "0.00965660083183897",
+      "candidate_sha256": "38acfd1305c1fb7d764b8d4ee8988bef74a5f0113dd353ad91c12d77698edb17",
+      "certificate_max_residual_scaled": "611635858585454338136684"
+    },
+    {
+      "N": 130,
+      "d_squared_lower": "0.00964037662542879",
+      "d_squared_upper": "0.00964037662542880",
+      "candidate_sha256": "d36b479d4ed552416b0c9a39e0c318f5f1f5cf970dfa662c17d7931c0d812620",
+      "certificate_max_residual_scaled": "548004739416605765456489"
+    },
+    {
+      "N": 131,
+      "d_squared_lower": "0.00963923200641275",
+      "d_squared_upper": "0.00963923200641276",
+      "candidate_sha256": "1b9d64391c2a5c2f5e7994b6e00a2d99c81a9938ed5984b0e9b355b59c3e4320",
+      "certificate_max_residual_scaled": "670755645584616915881611"
+    },
+    {
+      "N": 132,
+      "d_squared_lower": "0.00963015953715056",
+      "d_squared_upper": "0.00963015953715057",
+      "candidate_sha256": "3757958b19dd224efe219dde410a7e468349d5d2de8a1f6ae591ae8fb59df6d1",
+      "certificate_max_residual_scaled": "731067845523926571711949"
+    },
+    {
+      "N": 133,
+      "d_squared_lower": "0.00961651978795529",
+      "d_squared_upper": "0.00961651978795530",
+      "candidate_sha256": "f250424fd9f1376d027aa6e046070ea3a0cd20459a7c49590c2728f262c8ec40",
+      "certificate_max_residual_scaled": "269319424122269971809631"
+    },
+    {
+      "N": 134,
+      "d_squared_lower": "0.00961632928067279",
+      "d_squared_upper": "0.00961632928067280",
+      "candidate_sha256": "a2d6bc58ccbd40a03d737c8e0f520c023061c9fe79184d416a863067e80776dc",
+      "certificate_max_residual_scaled": "617919286778859760989678"
+    },
+    {
+      "N": 135,
+      "d_squared_lower": "0.00960316691586767",
+      "d_squared_upper": "0.00960316691586768",
+      "candidate_sha256": "6ab7e918720b1b528b92b6fda82b35daa31ba9ba78ddb4f9e5a09d4d7e407318",
+      "certificate_max_residual_scaled": "376363363465058067898363"
+    },
+    {
+      "N": 136,
+      "d_squared_lower": "0.00957999987122709",
+      "d_squared_upper": "0.00957999987122710",
+      "candidate_sha256": "1c28c99e476dd77833622a86860fcc95ed1bd777b4b8602879e20573d8b9aeb4",
+      "certificate_max_residual_scaled": "259392020279485479759093"
+    },
+    {
+      "N": 137,
+      "d_squared_lower": "0.00956686683369955",
+      "d_squared_upper": "0.00956686683369956",
+      "candidate_sha256": "c6398b79f1559ed3b8625bf90e56089be006b3950e0873a6067981cd40b7f91a",
+      "certificate_max_residual_scaled": "178525120679172349595055"
+    },
+    {
+      "N": 138,
+      "d_squared_lower": "0.00956490440698396",
+      "d_squared_upper": "0.00956490440698397",
+      "candidate_sha256": "886cb6be238de2530c62c342e01bdb46973a756ff3b0921762b371a163e19298",
+      "certificate_max_residual_scaled": "636713662011284058938528"
+    },
+    {
+      "N": 139,
+      "d_squared_lower": "0.00956458184885856",
+      "d_squared_upper": "0.00956458184885857",
+      "candidate_sha256": "a990c817a2795c13c71ccbdf8b84357cdd7813af339e368b4f7583717c14c263",
+      "certificate_max_residual_scaled": "684125275121831390861640"
+    },
+    {
+      "N": 140,
+      "d_squared_lower": "0.00953067843405427",
+      "d_squared_upper": "0.00953067843405428",
+      "candidate_sha256": "aacb1bcbbbda2ae6948e8cf2ee974b6e1b52891ad9506e49683971bc5414f968",
+      "certificate_max_residual_scaled": "1054977554021852100249025"
+    },
+    {
+      "N": 141,
+      "d_squared_lower": "0.00948795840078630",
+      "d_squared_upper": "0.00948795840078631",
+      "candidate_sha256": "dd5d3e2792de3caebee3bbcc5e819e3a11f20d55c9556a023732f3e18feaff1e",
+      "certificate_max_residual_scaled": "1039922852789463006915928"
+    },
+    {
+      "N": 142,
+      "d_squared_lower": "0.00945208832074288",
+      "d_squared_upper": "0.00945208832074289",
+      "candidate_sha256": "6bcf055de4567daeb89bee80fef1b5247d6fa460f480b52ad2e1e6f9eaa4c118",
+      "certificate_max_residual_scaled": "593840175254133118795655"
+    },
+    {
+      "N": 143,
+      "d_squared_lower": "0.00943993776701488",
+      "d_squared_upper": "0.00943993776701489",
+      "candidate_sha256": "32061e6d6767257425e4d36855ad7583b9787899e6d16c8eeac3bc614eb6704a",
+      "certificate_max_residual_scaled": "235611857527172521897656"
+    },
+    {
+      "N": 144,
+      "d_squared_lower": "0.00943864650549164",
+      "d_squared_upper": "0.00943864650549165",
+      "candidate_sha256": "9f635263e88e97e038f88f521600058eb9be8a49c94131d85e25218513d6f0f9",
+      "certificate_max_residual_scaled": "790836448362640925152899"
+    },
+    {
+      "N": 145,
+      "d_squared_lower": "0.00942733040882151",
+      "d_squared_upper": "0.00942733040882152",
+      "candidate_sha256": "a30502dea80d6ec59a201bd4e33545959468d690da5dbafadc52a9b65357292e",
+      "certificate_max_residual_scaled": "622386634142518117108910"
+    },
+    {
+      "N": 146,
+      "d_squared_lower": "0.00942732553593684",
+      "d_squared_upper": "0.00942732553593685",
+      "candidate_sha256": "d6e0746eb6ec75e9952b8b02e52c07a96517d053f669d8b4e1f369ed9701e041",
+      "certificate_max_residual_scaled": "391092448226256596507872"
+    },
+    {
+      "N": 147,
+      "d_squared_lower": "0.00941842524575281",
+      "d_squared_upper": "0.00941842524575282",
+      "candidate_sha256": "5e8f31b2a0f32ecad089160b67d0d2e3b21f0c0c362aff175d791efe0cc992f6",
+      "certificate_max_residual_scaled": "599639947498002512156627"
+    },
+    {
+      "N": 148,
+      "d_squared_lower": "0.00940700242996953",
+      "d_squared_upper": "0.00940700242996954",
+      "candidate_sha256": "1af9523f3c95c9508405dd2965e0ef182c4e05135923ce65cf22f7e1000ab92c",
+      "certificate_max_residual_scaled": "172960897899197672141625"
+    },
+    {
+      "N": 149,
+      "d_squared_lower": "0.00939042731295515",
+      "d_squared_upper": "0.00939042731295516",
+      "candidate_sha256": "fa3189faf57242d1786c53769e5daae8608e2e5d2ea9ca04d31cfb8f7bc48d85",
+      "certificate_max_residual_scaled": "315916289699322117495038"
+    },
+    {
+      "N": 150,
+      "d_squared_lower": "0.00938664235983891",
+      "d_squared_upper": "0.00938664235983892",
+      "candidate_sha256": "94aead78ca338628e000ddbe12514b736a9724483e805aaea00b35a17b2838a8",
+      "certificate_max_residual_scaled": "163113985032024335440296"
+    },
+    {
+      "N": 151,
+      "d_squared_lower": "0.00937765371354052",
+      "d_squared_upper": "0.00937765371354053",
+      "candidate_sha256": "938f45c1aed5785ed3bed54348f4135c83af8f8129ece32018d3e9f841162354",
+      "certificate_max_residual_scaled": "467288402560854491363046"
+    },
+    {
+      "N": 152,
+      "d_squared_lower": "0.00937448526155145",
+      "d_squared_upper": "0.00937448526155146",
+      "candidate_sha256": "9498b5d8d46f93d5d4c33e9fe620e4be11ed2100e74b704e6f174427f542e9c1",
+      "certificate_max_residual_scaled": "404354431040338608512208"
+    },
+    {
+      "N": 153,
+      "d_squared_lower": "0.00937087545013082",
+      "d_squared_upper": "0.00937087545013083",
+      "candidate_sha256": "f10f9e90bd5d5fd317c0f3ec6d5706ca533545ab04bb1612b5aa92cabea927b1",
+      "certificate_max_residual_scaled": "332609680566397451833304"
+    },
+    {
+      "N": 154,
+      "d_squared_lower": "0.00936568660210537",
+      "d_squared_upper": "0.00936568660210538",
+      "candidate_sha256": "d765467f19b234f70dcf47d482fd8c4ff1bbe1d326b2c6b57842349811fc7a57",
+      "certificate_max_residual_scaled": "496587885524174840479215"
+    },
+    {
+      "N": 155,
+      "d_squared_lower": "0.00936252157491140",
+      "d_squared_upper": "0.00936252157491141",
+      "candidate_sha256": "08283d0a0a9c477f687227f8480d4b08b5257a2dc2c563714af7df32075c9166",
+      "certificate_max_residual_scaled": "1138446087945332699256550"
+    },
+    {
+      "N": 156,
+      "d_squared_lower": "0.00936227684869080",
+      "d_squared_upper": "0.00936227684869081",
+      "candidate_sha256": "f2f28df44daf76193e5d353c2188ff2a3840c22dec4d754402c6989ea19a22b2",
+      "certificate_max_residual_scaled": "284817312526788210842313"
+    },
+    {
+      "N": 157,
+      "d_squared_lower": "0.00936225111204958",
+      "d_squared_upper": "0.00936225111204959",
+      "candidate_sha256": "45ee2306247987237e9f76255fb7f3926f5e357bf29c4a0f4dc785290bc6843d",
+      "certificate_max_residual_scaled": "791367107812906399183250"
+    },
+    {
+      "N": 158,
+      "d_squared_lower": "0.00934848321982560",
+      "d_squared_upper": "0.00934848321982561",
+      "candidate_sha256": "d40201128d91c0b001be7bf9d7a914696d24e7326e7e5864d1e796feb5219fd0",
+      "certificate_max_residual_scaled": "956305867113337679164174"
+    },
+    {
+      "N": 159,
+      "d_squared_lower": "0.00934629170615926",
+      "d_squared_upper": "0.00934629170615927",
+      "candidate_sha256": "f074d58e2c9731b588a6a4a738ad382ceb1d5008a388527a0796e86f3a055d3b",
+      "certificate_max_residual_scaled": "537154460316311602630553"
+    },
+    {
+      "N": 160,
+      "d_squared_lower": "0.00934559100856424",
+      "d_squared_upper": "0.00934559100856425",
+      "candidate_sha256": "686c853d3297ef46cfab52739c64a35d8169de34a9512f579b70d6b0f5af9904",
+      "certificate_max_residual_scaled": "557165846591126054239809"
+    },
+    {
+      "N": 161,
+      "d_squared_lower": "0.00934336068657759",
+      "d_squared_upper": "0.00934336068657760",
+      "candidate_sha256": "3895dcd4296a03fe653cf28a4e560664d292e7c8afb993d6e6695d953bec7309",
+      "certificate_max_residual_scaled": "736081130725758668752483"
+    },
+    {
+      "N": 162,
+      "d_squared_lower": "0.00931252213022804",
+      "d_squared_upper": "0.00931252213022805",
+      "candidate_sha256": "c91ab235c7791683ae977ee22ced138b33fba231e8436bda8f5dd4cb7e4c4328",
+      "certificate_max_residual_scaled": "1160902358245638888533972"
+    },
+    {
+      "N": 163,
+      "d_squared_lower": "0.00928488694259701",
+      "d_squared_upper": "0.00928488694259702",
+      "candidate_sha256": "9d24d2a03cd8328363f9aa870a492c0587b849ceace62dda3744a54e8841c17d",
+      "certificate_max_residual_scaled": "836120689468647488881058"
+    },
+    {
+      "N": 164,
+      "d_squared_lower": "0.00926994870471019",
+      "d_squared_upper": "0.00926994870471020",
+      "candidate_sha256": "469d3d9afcb2c5b9fab906d1866b63142da9f61bba2bf5808091c8ed2d3c11be",
+      "certificate_max_residual_scaled": "338606664219625659590621"
+    },
+    {
+      "N": 165,
+      "d_squared_lower": "0.00924503997342244",
+      "d_squared_upper": "0.00924503997342245",
+      "candidate_sha256": "a7f63b65733d1718a99e7c8eaac704f2318ad52455812a9aa9bf159318a3ab0b",
+      "certificate_max_residual_scaled": "1033130096060029396837711"
+    },
+    {
+      "N": 166,
+      "d_squared_lower": "0.00924118717265154",
+      "d_squared_upper": "0.00924118717265155",
+      "candidate_sha256": "bb2834f51df66b4655ccbc179fc43fcd1094247bafc22fee5e7e4541a827ef74",
+      "certificate_max_residual_scaled": "1040276931176056670938836"
+    },
+    {
+      "N": 167,
+      "d_squared_lower": "0.00922441983466237",
+      "d_squared_upper": "0.00922441983466238",
+      "candidate_sha256": "012db11f01eed4c406408f22cf88b81c6ccd8a211aae75675b0f9e81e874805f",
+      "certificate_max_residual_scaled": "452828016533713815254889"
+    },
+    {
+      "N": 168,
+      "d_squared_lower": "0.00921565044728869",
+      "d_squared_upper": "0.00921565044728870",
+      "candidate_sha256": "46d44774a230316d43335d32dd1ffe6e5d852a8a30c7e0504c6503209fe1b567",
+      "certificate_max_residual_scaled": "447479118352494926843379"
+    },
+    {
+      "N": 169,
+      "d_squared_lower": "0.00920870809316589",
+      "d_squared_upper": "0.00920870809316590",
+      "candidate_sha256": "897dd20e9a3ffcc56cc3c5684acae7a166b1661e94f17360224c5b7eacc08597",
+      "certificate_max_residual_scaled": "801686601929824136046925"
+    },
+    {
+      "N": 170,
+      "d_squared_lower": "0.00919299417134665",
+      "d_squared_upper": "0.00919299417134666",
+      "candidate_sha256": "1f9fc9b864e10d08094b4e932d63163aeb1baec12cc6ecaad96b31daad34cf97",
+      "certificate_max_residual_scaled": "804682521307504395849014"
+    },
+    {
+      "N": 171,
+      "d_squared_lower": "0.00919193237607145",
+      "d_squared_upper": "0.00919193237607146",
+      "candidate_sha256": "3b2456e5a1b5cde5ce74b9436cd53d2a1f865d1dcfc62747a392bdcfd8fb2eab",
+      "certificate_max_residual_scaled": "865543340355629391753885"
+    },
+    {
+      "N": 172,
+      "d_squared_lower": "0.00918458779296889",
+      "d_squared_upper": "0.00918458779296890",
+      "candidate_sha256": "398c1c6a0c804898564b1c9701ae0a0067b87d1b38e7b3cb0f2c7a3b4c030246",
+      "certificate_max_residual_scaled": "283294587518323105070523"
+    },
+    {
+      "N": 173,
+      "d_squared_lower": "0.00916830376916270",
+      "d_squared_upper": "0.00916830376916271",
+      "candidate_sha256": "14de70420e421b656fa0fdd0e0cffc72f719ad138d6832e59e36609c24d180d1",
+      "certificate_max_residual_scaled": "506763983694187578248031"
+    },
+    {
+      "N": 174,
+      "d_squared_lower": "0.00916560634320097",
+      "d_squared_upper": "0.00916560634320099",
+      "candidate_sha256": "58c79aff55b0a6234e22cc925d4f51718ee1d79532cd64e51ea2ec286778cac4",
+      "certificate_max_residual_scaled": "389157481861998923362360"
+    },
+    {
+      "N": 175,
+      "d_squared_lower": "0.00916256883828441",
+      "d_squared_upper": "0.00916256883828442",
+      "candidate_sha256": "4711a534a78ace3bd1ddbc4745ffe7eb9baf271222800813e0d38486ecbdcb24",
+      "certificate_max_residual_scaled": "533224909651662489269141"
+    },
+    {
+      "N": 176,
+      "d_squared_lower": "0.00915670970560628",
+      "d_squared_upper": "0.00915670970560629",
+      "candidate_sha256": "992a4fc75139b439dec69df5ff4339a1fade358f7dcaf44f31db9fbce402a690",
+      "certificate_max_residual_scaled": "258375214328821996125362"
+    },
+    {
+      "N": 177,
+      "d_squared_lower": "0.00914995255642633",
+      "d_squared_upper": "0.00914995255642634",
+      "candidate_sha256": "d29db40886ea2d1bc41ec2fef92653882503eef41362f466bf619db8a8250aee",
+      "certificate_max_residual_scaled": "241318966402912869291390"
+    },
+    {
+      "N": 178,
+      "d_squared_lower": "0.00914621022151241",
+      "d_squared_upper": "0.00914621022151242",
+      "candidate_sha256": "242938a7b321f6f767ed22b34bd190e8ecb34dd00c0218a820dd71ffdde71988",
+      "certificate_max_residual_scaled": "600324183497423871143693"
+    },
+    {
+      "N": 179,
+      "d_squared_lower": "0.00913853464783526",
+      "d_squared_upper": "0.00913853464783527",
+      "candidate_sha256": "7d1432528958a9e6ea6803734ceddbe8467c036915b8c2ed9fa87b8e272a50f1",
+      "certificate_max_residual_scaled": "1388492650867221179274303"
+    },
+    {
+      "N": 180,
+      "d_squared_lower": "0.00913852574109758",
+      "d_squared_upper": "0.00913852574109759",
+      "candidate_sha256": "50230cd43eb4a6bbea1cd1eba3c510c15ce7a2aa465021d9404c2aaa4bc9ad86",
+      "certificate_max_residual_scaled": "1601931013614709683327649"
+    },
+    {
+      "N": 181,
+      "d_squared_lower": "0.00913668855805118",
+      "d_squared_upper": "0.00913668855805119",
+      "candidate_sha256": "6e593e32a42649f11554dfcb7c97608723b2d9d9d2659ead4e74a5d567284323",
+      "certificate_max_residual_scaled": "175929389176537789732220"
+    },
+    {
+      "N": 182,
+      "d_squared_lower": "0.00913629910161638",
+      "d_squared_upper": "0.00913629910161639",
+      "candidate_sha256": "b2febc5629f27d4d5f929beefde017e53f3876cd306c40bd0dd9cef26476e7fc",
+      "certificate_max_residual_scaled": "186092148862273743254455"
+    },
+    {
+      "N": 183,
+      "d_squared_lower": "0.00912017787531448",
+      "d_squared_upper": "0.00912017787531449",
+      "candidate_sha256": "743069064bce4c237eda160703bc30a4e0e5c070724108178e52268b715798a3",
+      "certificate_max_residual_scaled": "592671825089022972174825"
+    },
+    {
+      "N": 184,
+      "d_squared_lower": "0.00911732626032552",
+      "d_squared_upper": "0.00911732626032553",
+      "candidate_sha256": "c1f26a1f8b42db08448c96bce5791b4b5f3a3a4be42edba9acf6dde1d6eb9172",
+      "certificate_max_residual_scaled": "284691162283698882083167"
+    },
+    {
+      "N": 185,
+      "d_squared_lower": "0.00911385291810020",
+      "d_squared_upper": "0.00911385291810021",
+      "candidate_sha256": "5b18d2e0bcd5504822816a0e5bfdca7f877c70cff93320bdfab73b38bd19bc5b",
+      "certificate_max_residual_scaled": "142880444535440548761301"
+    },
+    {
+      "N": 186,
+      "d_squared_lower": "0.00911160316794500",
+      "d_squared_upper": "0.00911160316794501",
+      "candidate_sha256": "0b7021a4a39b1b29b0a4321e4c3c9b4d3a1d2b23aefe03342a08512b408d1003",
+      "certificate_max_residual_scaled": "358449305489648535614890"
+    },
+    {
+      "N": 187,
+      "d_squared_lower": "0.00910744005727558",
+      "d_squared_upper": "0.00910744005727559",
+      "candidate_sha256": "271951eac01a9373c3594e2bc8645c903f50d7c47333f154ee0d55ca720149b8",
+      "certificate_max_residual_scaled": "783659890282736911233830"
+    },
+    {
+      "N": 188,
+      "d_squared_lower": "0.00910743511331716",
+      "d_squared_upper": "0.00910743511331717",
+      "candidate_sha256": "ccf13735d2bd22a380e2ab1a681feb3be9223639debde90113f8317cbd4e6538",
+      "certificate_max_residual_scaled": "547320976815727258548162"
+    },
+    {
+      "N": 189,
+      "d_squared_lower": "0.00910706418741536",
+      "d_squared_upper": "0.00910706418741537",
+      "candidate_sha256": "625394fc1ba6a81af628aa03264577e1f5c1aebb37f6cff4f29574fd74bfa52e",
+      "certificate_max_residual_scaled": "861590833336226305599521"
+    },
+    {
+      "N": 190,
+      "d_squared_lower": "0.00910381027903455",
+      "d_squared_upper": "0.00910381027903456",
+      "candidate_sha256": "529b32fb478af70d7beae86bb1fe18a98774304fe140bbb24ba10aaa3b2c645f",
+      "certificate_max_residual_scaled": "404736469647208783017958"
+    },
+    {
+      "N": 191,
+      "d_squared_lower": "0.00910380545769406",
+      "d_squared_upper": "0.00910380545769407",
+      "candidate_sha256": "d8e4ae5aae7a25fa2f234773c65f62144a6bef151c7eb595243643908b2ad761",
+      "certificate_max_residual_scaled": "842075687440580989890454"
+    },
+    {
+      "N": 192,
+      "d_squared_lower": "0.00909402274154441",
+      "d_squared_upper": "0.00909402274154442",
+      "candidate_sha256": "4db3f3c40b4158ba5b7f259dc9f08df55540848199111f725bd355a6d6028536",
+      "certificate_max_residual_scaled": "138140295849684925420612"
+    },
+    {
+      "N": 193,
+      "d_squared_lower": "0.00909218085996195",
+      "d_squared_upper": "0.00909218085996196",
+      "candidate_sha256": "db4a04bee60e5c1e13d4d4698e3082152f3f345bfe74f906e25fdfc15b1bb605",
+      "certificate_max_residual_scaled": "311327135697737399970177"
+    },
+    {
+      "N": 194,
+      "d_squared_lower": "0.00905705553678439",
+      "d_squared_upper": "0.00905705553678440",
+      "candidate_sha256": "1264367402985aa4e6b3ccde847bb87a2e86de358d83aeeb7f85a239eb59d365",
+      "certificate_max_residual_scaled": "1015286375215674091312150"
+    },
+    {
+      "N": 195,
+      "d_squared_lower": "0.00905322269341425",
+      "d_squared_upper": "0.00905322269341426",
+      "candidate_sha256": "803d6bec2ca7fe4dfebed3d7a309a2bccf2f0e01efd77094674a30ac2b1c496f",
+      "certificate_max_residual_scaled": "501788007205937629459432"
+    },
+    {
+      "N": 196,
+      "d_squared_lower": "0.00903107476133802",
+      "d_squared_upper": "0.00903107476133803",
+      "candidate_sha256": "bcacda5b3ef4a4a4574e5f14db41eddd5ee6be9743294060b754d6e7ce073860",
+      "certificate_max_residual_scaled": "819716526842708332571622"
+    },
+    {
+      "N": 197,
+      "d_squared_lower": "0.00902555766743304",
+      "d_squared_upper": "0.00902555766743305",
+      "candidate_sha256": "18f976ba6215fa0347853da390d24a60b25e5e14b420a6c9439b103f863c8f62",
+      "certificate_max_residual_scaled": "182309217924379988215768"
+    },
+    {
+      "N": 198,
+      "d_squared_lower": "0.00899382246921698",
+      "d_squared_upper": "0.00899382246921699",
+      "candidate_sha256": "b11ebfcb16f0c44ff35996f2be67a7bfe5ebfad64e6abe815891b305fd0bdc9f",
+      "certificate_max_residual_scaled": "772591674707211933966303"
+    },
+    {
+      "N": 199,
+      "d_squared_lower": "0.00898407207854074",
+      "d_squared_upper": "0.00898407207854075",
+      "candidate_sha256": "f694c3ab32b58ccfa1f38bd85bd5547b7e7da8f1ce71ae22b9c5a3f46a7f6ad5",
+      "certificate_max_residual_scaled": "552433251380577883639191"
+    },
+    {
+      "N": 200,
+      "d_squared_lower": "0.00892072538346996",
+      "d_squared_upper": "0.00892072538346997",
+      "candidate_sha256": "bf1966a757b5c738d9f09a37dac15afc55cd9f18e5a630182deef2c91d0d742b",
+      "certificate_max_residual_scaled": "215072752094452370951920"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# PRINCIPIA MEMORIAE — the observer remembers in the carrier
+
+Continuation of [PRINCIPIA NUMMI](../principia_nummi/README.md), 2026-12-14, parent 57a8adab0b1fdb4817a40189e72e70bd9fa1e2f9. The user's Iroh cue: emergent observer and carrier share a phase; route transient information into stable arithmetic structure instead of treating outward heat as deletion. The work separates a conserved phase difference from a positive address cost, and an intrinsic count law from its signed logarithmic readout.
+
+Read [THEOREMS.md](THEOREMS.md) for MM-01–10 (proofs, exact constructions, countermodels and conditional RH bridges). [CLAIMS.md](CLAIMS.md) is the scoped claims/next-probe ledger. Relevant donors: NUMMI NM-01–08 (same branch), [QUADRATURAE ND-01–09](../../2026-12-12/principia_quadraturae/NORMALIZATION_DEBT_HORIZON.md), [RR-09](../../2026-12-12/principia_quadraturae/RECURSIVE_CAUSAL_RECTANGLE.md), and original theta [TC](../../2026-10-14/THETA_COMPLEX_CONTOUR_AND_WEIL_SHADOW.md). DLMF [25.4](https://dlmf.nist.gov/25.4) (reflection) and [4.36.2](https://dlmf.nist.gov/4.36.E2) (cosh factorization). Classical probability, compact convergence, Hurwitz and elementary trace-class arguments are used with hypotheses stated. No novelty or priority claim for the classical factorization/Jensen criteria.
+
+## Reproduction
+
+From this directory:
+- `python probes/exact_memoriae.py` (stdlib exact integer/Fraction).
+- `python probes/theta_memory.py` (mpmath 1.3.0, numerical only).
+- `python probes/activation_count.py` (exact finite-slot controls plus numerical actual source count).
+
+Raw JSON receipts are committed. Exact NUMMI ancestor JS was freshly replayed locally and passed (204 path Gram, 56 nonzero preparation, 81 Schur kernel, 17 tangent, 153 complex sheet, 6 prime, 40 reflection cases). The new exact Python probe checked 4,096 phase pairs, 24,576 paired prime writes, 8,190 prefix records, 1,300 sibling cells, 20 band calibrations and 20,480 reversible history steps; mutation and generalized cycle controls recorded. The theta probe used finite n<=6, u<=3, working 40 digits, not interval-certified. Shelf tests do not certify universal claims; full repository suite was not run locally because direct clone was inaccessible (TLS chain), and existing repo connector allowed exact file/head access. Full hosted workflow verdict must be inspected at the final head, not inferred from ancestor runs. AGENTS.md and METHOD.md read. Additive only; no main merge, archive/core modification or claim status promotion.
+
+## Main research result
+
+An infinite-dimensional exact stable arithmetic **address** code exists in a declared reciprocal pair, but finite positive log-address budget limits writable orthogonal records and continuous completed clock diagonal is nonnormalizable. Lifting the authentic theta integer marks into that code gives an exact returned **amplitude** and a finite equilibrium address distribution. Better: the completed theta expansion directly creates a probability law of an intrinsic activation count J. At each fixed carrier coordinate there is an explicit countable independent Bernoulli compiler for J, via cosh. The actual shared clock induces strict positive covariance between those local slots, so the global compilation requires a genuine source-specific recoupling. Weak approximation of the authentic J by finite independent-bit counts is sufficient for RH; finite scaled Jensen approximants automatically converge, but their required root property has not been established. The actual zero-input-free compiler remains OPEN. A second open route is additive signed readout repair across depth. Neither RH nor Collatz is independently proved. 

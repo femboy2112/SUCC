@@ -1,0 +1,139 @@
+{
+  "checks": {
+    "decimation": 1024,
+    "principal_root": 2,
+    "harmonic_twist": 3355,
+    "full_prefix_reconstruction": 32,
+    "twisted_character": 112,
+    "tree_bound": 30,
+    "prefix_consistency": 1412,
+    "one_nonzero_child": 1412,
+    "low_quartic_exact": 36,
+    "kick_period": 892,
+    "minimal_period_witness": 6,
+    "adaptive_order": 65,
+    "adaptive_grid": 65
+  },
+  "total": 8443,
+  "trees": [
+    {
+      "p": 5,
+      "K": 7,
+      "zeros": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "p": 5,
+      "K": 8,
+      "zeros": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "p": 7,
+      "K": 7,
+      "zeros": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "p": 7,
+      "K": 8,
+      "zeros": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "p": 11,
+      "K": 7,
+      "zeros": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "p": 11,
+      "K": 8,
+      "zeros": [
+        2,
+        6,
+        9
+      ]
+    },
+    {
+      "p": 13,
+      "K": 7,
+      "zeros": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "p": 13,
+      "K": 8,
+      "zeros": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "p": 17,
+      "K": 7,
+      "zeros": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "p": 17,
+      "K": 8,
+      "zeros": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "quartic_outside_cutoff_nonzero": 12,
+  "rails": [
+    {
+      "P": 7,
+      "primes": 3,
+      "periodBits": 38
+    },
+    {
+      "P": 13,
+      "primes": 5,
+      "periodBits": 85
+    },
+    {
+      "P": 31,
+      "primes": 10,
+      "periodBits": 229
+    },
+    {
+      "P": 61,
+      "primes": 17,
+      "periodBits": 467
+    },
+    {
+      "P": 127,
+      "primes": 30,
+      "periodBits": 975
+    }
+  ],
+  "scope": "Exact finite BigInt algebra. No asymptotic inference from check count."
+}

@@ -2,9 +2,24 @@
 
 Use the [packet directory](PACKETS.md) to open the relevant manuscript and its validation record. Use [the ingredients table](INGREDIENTS.md) for an argument's hypotheses, dependencies, control and next use. The [machine index](SOURCE_INDEX.jsonl) searches the written source at the indicated Git blob and line, including ledger rows with their original status and hostile controls. In packets with informal titles, the title and line locate the statement.
 
+## Finding a source in Main XXXI
+
+The [frozen source table](SOURCES.tsv) now distinguishes **284 origins**. Main XXXI adds four: the three donor PRs #928, #929 and #930, and the non-numeric origin `SYNTHESIS_XXXI`. SYNTHESIS_XXXI is the Main XXXI research round [PRINCIPIA SYNTHESIS XXXI](../../research/2026-12-14/principia_synthesis_xxxi/README.md); it has no PR, so it is pinned at commit `af1b2e90a3dfc84248dcc9fdcb0da464e1714eb8` with comparison commit `4830c1eecf1cbe99955fafebd6b47a60b9930053`. The donor heads, comparison commits and containment are in the [Main XXXI donor inventory](../integration/main_xxxi/DONORS.tsv). Read donor results together with the [Main XXXI claim audit](../integration/main_xxxi/CLAIM_AUDIT.md), authoritative for their status and wording.
+
+| Source question | Lookup from the repository root |
+|---|---|
+| Where is the exact-transport Collatz source-below gate? | `python docs/principia/registry.py --pr 930 RN-71` |
+| Where is the universal central-node exact-two cycle result? | `python docs/principia/registry.py --pr 929 OR-01` |
+| Where is the arithmetic thermofield resource cut? | `python docs/principia/registry.py --pr 929 PX-06` |
+| Where is the source-faithful BBP normality criterion? | `python docs/principia/registry.py --pr 929 DI-05` |
+| Where is the positive Nyman–Beurling reachability form? | `python docs/principia/registry.py --pr 928 PV-03` |
+| Where is the sharpened exact-transport gate (research round)? | `python docs/principia/registry.py --origin SYNTHESIS_XXXI SX-01` |
+
+**Main XXXI identifier collisions.** Main XXXI renumbers no identifier. Sixteen reused bare prefixes are cited by packet path: **PA, CH, MM, PV, FP** (#928) and **CJ, CY, DS, DI, GA, IF, LA, OR, PX, TA, VA** (#929). Six are collision-free: **NM, MI, PU, PY, RN, SX**. For example `python docs/principia/registry.py --pr 929 OR-01` returns the orbitarum central-descent theorem, not the unrelated `principia_originis` OR. The full table with earlier sources is in the [claim audit](../integration/main_xxxi/CLAIM_AUDIT.md#identifier-collisions) and [namespace contract](../CLAIM_NAMESPACE_REGISTRY.json).
+
 ## Finding a source in Main XXX
 
-The [frozen source table](SOURCES.tsv) now distinguishes **280 origins**, and the [packet register](PACKETS.md) gives **288 reading entries**. Main XXX adds fifteen origins: the fourteen donor PRs #912 and #914–#926, and the non-numeric origin `REDITUS`. There is no #913 origin. REDITUS is the Main XXX research packet [PRINCIPIA REDITUS](../../research/2026-12-14/principia_reditus/README.md). It has no PR of its own, so it is pinned at commit `a0ad78a7d157619e39aeeb5acc958c8731f10d96` with comparison commit `90b2332165ba4523c4b8779b39e9da8308f81330`. Look it up with `--origin REDITUS`. The donor heads, comparison commits and containment are listed in the [Main XXX donor inventory](../integration/main_xxx/DONORS.tsv). Read donor results together with the [Main XXX claim audit](../integration/main_xxx/CLAIM_AUDIT.md), which is authoritative for their status and wording.
+The [frozen source table](SOURCES.tsv) distinguished **280 origins** at Main XXX, and the [packet register](PACKETS.md) gave **288 reading entries**. Main XXX adds fifteen origins: the fourteen donor PRs #912 and #914–#926, and the non-numeric origin `REDITUS`. There is no #913 origin. REDITUS is the Main XXX research packet [PRINCIPIA REDITUS](../../research/2026-12-14/principia_reditus/README.md). It has no PR of its own, so it is pinned at commit `a0ad78a7d157619e39aeeb5acc958c8731f10d96` with comparison commit `90b2332165ba4523c4b8779b39e9da8308f81330`. Look it up with `--origin REDITUS`. The donor heads, comparison commits and containment are listed in the [Main XXX donor inventory](../integration/main_xxx/DONORS.tsv). Read donor results together with the [Main XXX claim audit](../integration/main_xxx/CLAIM_AUDIT.md), which is authoritative for their status and wording.
 
 | Source question | Lookup from the repository root |
 |---|---|

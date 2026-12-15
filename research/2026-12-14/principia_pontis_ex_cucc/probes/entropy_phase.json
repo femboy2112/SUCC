@@ -1,0 +1,355 @@
+{
+  "status": "numerical diagnostics passed; exact theorems separately in manuscript",
+  "finite_prime_banks": [
+    {
+      "primes": [
+        2,
+        3
+      ],
+      "beta": "1.3",
+      "schmidt_rank": 64,
+      "entropy": 1.8555584595964116,
+      "same_marginal_coherence_dial": [
+        {
+          "lambda_value": 0.0,
+          "capacity": 2.3804310699258617e-51,
+          "lower": 0.0,
+          "upper": 0.0,
+          "tangent": 0.0
+        },
+        {
+          "lambda_value": 0.01,
+          "capacity": 0.00013888169344632232,
+          "lower": 0.00010611251502729879,
+          "upper": 0.00018555584595964116,
+          "tangent": 0.00013887960671872461
+        },
+        {
+          "lambda_value": 0.3,
+          "capacity": 0.12674347996065613,
+          "lower": 0.0955012635245689,
+          "upper": 0.16700026136367704,
+          "tangent": 0.12499164604685216
+        },
+        {
+          "lambda_value": 0.7,
+          "capacity": 0.7436480465722392,
+          "lower": 0.5199513236337641,
+          "upper": 0.9092236452022417,
+          "tangent": 0.6805100729217507
+        },
+        {
+          "lambda_value": 1.0,
+          "capacity": 1.8555584595964116,
+          "lower": 1.061125150272988,
+          "upper": 1.8555584595964116,
+          "tangent": 1.3887960671872464
+        }
+      ],
+      "coherence_second_order": 1.3887960671872464,
+      "summed_bond_entropy": 1.8555584595964116,
+      "integrated_phase_susceptibility": 1.8555584595964116,
+      "weighted_susceptibility": 1.030238826229281,
+      "phase_finite_difference": 1.0302388262284634,
+      "entropy_error": 5.345529420184391e-51,
+      "variance_error": 5.345529420184391e-51
+    },
+    {
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "beta": "2.1",
+      "schmidt_rank": 512,
+      "entropy": 1.2220454285152285,
+      "same_marginal_coherence_dial": [
+        {
+          "lambda_value": 0.0,
+          "capacity": 8.999781488569415e-51,
+          "lower": 0.0,
+          "upper": 0.0,
+          "tangent": 0.0
+        },
+        {
+          "lambda_value": 0.01,
+          "capacity": 9.368836043257821e-05,
+          "lower": 8.169403549258827e-05,
+          "upper": 0.00012220454285152285,
+          "tangent": 9.36870575971052e-05
+        },
+        {
+          "lambda_value": 0.3,
+          "capacity": 0.08541117824713436,
+          "lower": 0.07352463194332945,
+          "upper": 0.10998408856637056,
+          "tangent": 0.08431835183739467
+        },
+        {
+          "lambda_value": 0.7,
+          "capacity": 0.4982667952149942,
+          "lower": 0.4003007739136826,
+          "upper": 0.598802259972462,
+          "tangent": 0.4590665822258154
+        },
+        {
+          "lambda_value": 1.0,
+          "capacity": 1.2220454285152285,
+          "lower": 0.8169403549258828,
+          "upper": 1.2220454285152285,
+          "tangent": 0.9368705759710519
+        }
+      ],
+      "coherence_second_order": 0.9368705759710519,
+      "summed_bond_entropy": 1.2220454285152285,
+      "integrated_phase_susceptibility": 1.2220454285152285,
+      "weighted_susceptibility": 0.433085871255001,
+      "phase_finite_difference": 0.43308587125483133,
+      "entropy_error": 8.018294130276587e-51,
+      "variance_error": 1.5368397083030125e-50
+    },
+    {
+      "primes": [
+        7,
+        11
+      ],
+      "beta": "1.05",
+      "schmidt_rank": 64,
+      "entropy": 0.7479877754223233,
+      "same_marginal_coherence_dial": [
+        {
+          "lambda_value": 0.0,
+          "capacity": -7.664622628111067e-51,
+          "lower": 0.0,
+          "upper": 0.0,
+          "tangent": 0.0
+        },
+        {
+          "lambda_value": 0.01,
+          "capacity": 5.778611853466944e-05,
+          "lower": 5.2509612392470144e-05,
+          "upper": 7.479877754223234e-05,
+          "tangent": 5.778533447851349e-05
+        },
+        {
+          "lambda_value": 0.3,
+          "capacity": 0.052664260006422985,
+          "lower": 0.04725865115322313,
+          "upper": 0.0673188997880091,
+          "tangent": 0.052006801030662145
+        },
+        {
+          "lambda_value": 0.7,
+          "capacity": 0.3066881367665873,
+          "lower": 0.2572971007231037,
+          "upper": 0.36651400995693845,
+          "tangent": 0.28314813894471613
+        },
+        {
+          "lambda_value": 1.0,
+          "capacity": 0.7479877754223233,
+          "lower": 0.5250961239247014,
+          "upper": 0.7479877754223233,
+          "tangent": 0.577853344785135
+        }
+      ],
+      "coherence_second_order": 0.577853344785135,
+      "summed_bond_entropy": 0.7479877754223233,
+      "integrated_phase_susceptibility": 0.7479877754223233,
+      "weighted_susceptibility": 1.1963801204368036,
+      "phase_finite_difference": 1.1963801204352607,
+      "entropy_error": 2.6727647100921956e-51,
+      "variance_error": 1.3363823550460978e-50
+    }
+  ],
+  "full_zeta_family": [
+    {
+      "beta": "1.01",
+      "S": 105.02983417222114,
+      "mean_log_n": 99.42465464327023,
+      "clock_susceptibility": 9999.813483132328,
+      "unweighted_bit_stiffness": 16.56623660312786,
+      "analytic_truncation_bound": 0.00015575063425966298,
+      "S_over_bit_stiffness": 6.339993607986411,
+      "pole_constant_rescaled": 1.0502983417222114
+    },
+    {
+      "beta": "1.05",
+      "S": 23.42799670827949,
+      "mean_log_n": 19.432034241284644,
+      "clock_susceptibility": 399.81751421081583,
+      "unweighted_bit_stiffness": 10.374098163085714,
+      "analytic_truncation_bound": 5.7495957457606835e-05,
+      "S_over_bit_stiffness": 2.258316466644169,
+      "pole_constant_rescaled": 1.1713998354139745
+    },
+    {
+      "beta": "1.1",
+      "S": 12.74452582170001,
+      "mean_log_n": 9.441036385284637,
+      "clock_susceptibility": 99.82236634556143,
+      "unweighted_bit_stiffness": 7.8829861959834755,
+      "analytic_truncation_bound": 1.666666666666663e-05,
+      "S_over_bit_stiffness": 1.616712944162401,
+      "pole_constant_rescaled": 1.274452582170001
+    },
+    {
+      "beta": "1.25",
+      "S": 5.858311193485964,
+      "mean_log_n": 3.4666544812447624,
+      "clock_susceptibility": 15.835789189977174,
+      "unweighted_bit_stiffness": 4.934877635434635,
+      "analytic_truncation_bound": 4.216370213557839e-07,
+      "S_over_bit_stiffness": 1.187123901800657,
+      "pole_constant_rescaled": 1.464577798371491
+    },
+    {
+      "beta": "1.5",
+      "S": 3.218112936413187,
+      "mean_log_n": 1.5052353557882678,
+      "clock_susceptibility": 3.8549629156760385,
+      "unweighted_bit_stiffness": 3.0860436083286036,
+      "analytic_truncation_bound": 1e-09,
+      "S_over_bit_stiffness": 1.042795677847246,
+      "pole_constant_rescaled": 1.6090564682065935
+    },
+    {
+      "beta": "2",
+      "S": 1.6376222886598109,
+      "mean_log_n": 0.5699609930945329,
+      "clock_susceptibility": 0.8844818339635239,
+      "unweighted_bit_stiffness": 1.6425959487970516,
+      "analytic_truncation_bound": 6.666666666666668e-15,
+      "S_over_bit_stiffness": 0.9969720732960025,
+      "pole_constant_rescaled": 1.6376222886598109
+    },
+    {
+      "beta": "3",
+      "S": 0.6785022218663231,
+      "mean_log_n": 0.16482268215827725,
+      "clock_susceptibility": 0.17228071150600033,
+      "unweighted_bit_stiffness": 0.6504797384355137,
+      "analytic_truncation_bound": 4.0000000000000006e-25,
+      "S_over_bit_stiffness": 1.0430797175915227,
+      "pole_constant_rescaled": 1.3570044437326463
+    },
+    {
+      "beta": "5",
+      "S": 0.17404322060688027,
+      "mean_log_n": 0.027556192191530472,
+      "clock_susceptibility": 0.022126864752022565,
+      "unweighted_bit_stiffness": 0.1393942097120903,
+      "analytic_truncation_bound": 2.2222222222222222e-45,
+      "S_over_bit_stiffness": 1.2485685091680296,
+      "pole_constant_rescaled": 0.6961728824275211
+    },
+    {
+      "beta": "10",
+      "S": 0.007957485318509264,
+      "mean_log_n": 0.0006963404452840204,
+      "clock_susceptibility": 0.0004908295366975954,
+      "unweighted_bit_stiffness": 0.003970609611008543,
+      "analytic_truncation_bound": 1.0526315789473684e-95,
+      "S_over_bit_stiffness": 2.0040966244697236,
+      "pole_constant_rescaled": 0.07161736786658339
+    }
+  ],
+  "double_scaling_numeric_theorem_bounds": [
+    {
+      "epsilon": "0.1",
+      "lambda_sq": 0.2,
+      "theory_lower": 2.0770280047626204,
+      "theory_upper": 2.548905164340002
+    },
+    {
+      "epsilon": "0.01",
+      "lambda_sq": 0.02,
+      "theory_lower": 2.0083780237940587,
+      "theory_upper": 2.1005966834444227
+    },
+    {
+      "epsilon": "0.001",
+      "lambda_sq": 0.002,
+      "theory_lower": 2.000844789602974,
+      "theory_upper": 2.0146614544047563
+    },
+    {
+      "epsilon": "0.0001",
+      "lambda_sq": 0.0002,
+      "theory_lower": 2.0000845490739025,
+      "theory_upper": 2.0019266286924235
+    }
+  ],
+  "mixed_and_balanced": {
+    "mixed_matrix": [
+      [
+        0.08666666666666668,
+        -0.09333333333333341,
+        0.05999999999999999,
+        0.14666666666666667
+      ],
+      [
+        -0.09333333333333341,
+        0.34666666666666673,
+        0.11999999999999998,
+        0.02666666666666656
+      ],
+      [
+        0.05999999999999999,
+        0.11999999999999998,
+        0.17999999999999997,
+        0.23999999999999996
+      ],
+      [
+        0.14666666666666667,
+        0.02666666666666656,
+        0.23999999999999996,
+        0.3866666666666666
+      ]
+    ],
+    "pinch_increments": [
+      0.27507242327481407,
+      0.3099080992563943
+    ],
+    "total": 0.5849805225312084,
+    "balanced_controls": [
+      {
+        "C": 0,
+        "phase_stiffness": 0,
+        "entropic_cut": 0.0,
+        "teleportation_avg_fidelity": 0.6666666666666666
+      },
+      {
+        "C": 0.1,
+        "phase_stiffness": 0.010000000000000002,
+        "entropic_cut": 0.005008366846356847,
+        "teleportation_avg_fidelity": 0.7000000000000001
+      },
+      {
+        "C": 0.25,
+        "phase_stiffness": 0.0625,
+        "entropic_cut": 0.03158394240196325,
+        "teleportation_avg_fidelity": 0.75
+      },
+      {
+        "C": 0.5,
+        "phase_stiffness": 0.25,
+        "entropic_cut": 0.13081203594113697,
+        "teleportation_avg_fidelity": 0.8333333333333334
+      },
+      {
+        "C": 0.75,
+        "phase_stiffness": 0.5625,
+        "entropic_cut": 0.31637701930350853,
+        "teleportation_avg_fidelity": 0.9166666666666666
+      },
+      {
+        "C": 1,
+        "phase_stiffness": 1,
+        "entropic_cut": 0.6931471805599453,
+        "teleportation_avg_fidelity": 1.0
+      }
+    ]
+  },
+  "disclaimer": "50-digit working precision and float prime-tail corrections; analytic truncation bound does not enclose machine rounding; no native metric response computed"
+}

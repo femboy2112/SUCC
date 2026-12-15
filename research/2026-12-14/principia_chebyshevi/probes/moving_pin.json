@@ -1,0 +1,433 @@
+{
+  "status": "source diagnostic passed",
+  "scipy": "1.17.0",
+  "R": 0.125,
+  "tilt": 1.0,
+  "finite_pair_ledger": {
+    "prime_count": 13,
+    "direct": 1.7400735839124573,
+    "main_squared": 32.13915914624204,
+    "cross": -56.513961732449296,
+    "pair": 26.11487617011973,
+    "diagonal_pair": 10.694523177474997,
+    "off_diagonal_pair": 15.420352992644732,
+    "expansion_residual": 1.199040866595169e-14
+  },
+  "scope": "Three finite convolution/grid approximations to the proved smooth pin; not an interval or asymptotic bound. No zero positions.",
+  "runs": [
+    {
+      "finite_convolution_factors": 4,
+      "grid_exponent": 12,
+      "B_quadrature": 1.0021635364701789,
+      "B_finite_product": 1.002163535692369,
+      "result": [
+        {
+          "X": 64,
+          "main": 8.017308291761431,
+          "first_prime": 7.747605987714419,
+          "prime_squares": 0.0,
+          "higher_prime_powers": 0.5629379418653218,
+          "first_prime_residual": 0.2697023040470121,
+          "completed_correlation": -0.2932665477220045,
+          "archimedean_tail": 0.1253013519624671
+        },
+        {
+          "X": 128,
+          "main": 11.338186119935287,
+          "first_prime": 8.55561938699401,
+          "prime_squares": 0.9554849773133779,
+          "higher_prime_powers": 1.268600537648932,
+          "first_prime_residual": 2.7825667329412767,
+          "completed_correlation": 0.5584757548533603,
+          "archimedean_tail": 0.08858504218760219
+        },
+        {
+          "X": 256,
+          "main": 16.034616583522862,
+          "first_prime": 16.486301279627707,
+          "prime_squares": 0.14754670758341426,
+          "higher_prime_powers": 0.6078079762454565,
+          "first_prime_residual": -0.4516846961048451,
+          "completed_correlation": -1.2070403456417185,
+          "archimedean_tail": 0.062636186737388
+        },
+        {
+          "X": 512,
+          "main": 22.676372239870574,
+          "first_prime": 19.44057717612111,
+          "prime_squares": 0.7738512669648966,
+          "higher_prime_powers": 0.1990827474567701,
+          "first_prime_residual": 3.235795063749464,
+          "completed_correlation": 2.262860878615132,
+          "archimedean_tail": 0.044289960243665
+        },
+        {
+          "X": 1024,
+          "main": 32.069233167045724,
+          "first_prime": 33.34772267658154,
+          "prime_squares": 0.4364288845719367,
+          "higher_prime_powers": 0.14073448546633044,
+          "first_prime_residual": -1.2784895095358166,
+          "completed_correlation": -1.8556529097520187,
+          "archimedean_tail": 0.031317640692625895
+        },
+        {
+          "X": 2048,
+          "main": 45.35274447974115,
+          "first_prime": 44.62121717752762,
+          "prime_squares": 0.40968928914507763,
+          "higher_prime_powers": 0.38602959072229237,
+          "first_prime_residual": 0.7315273022135287,
+          "completed_correlation": -0.06419158298859494,
+          "archimedean_tail": 0.02214490010024993
+        },
+        {
+          "X": 4096,
+          "main": 64.13846633409145,
+          "first_prime": 63.44060692976735,
+          "prime_squares": 0.2830610565304285,
+          "higher_prime_powers": 0.07086997690459025,
+          "first_prime_residual": 0.6978594043240989,
+          "completed_correlation": 0.34392836994601944,
+          "archimedean_tail": 0.015658806200406085
+        },
+        {
+          "X": 8192,
+          "main": 90.7054889594823,
+          "first_prime": 89.69757650973082,
+          "prime_squares": 0.30464742154188584,
+          "higher_prime_powers": 0.050482233011358235,
+          "first_prime_residual": 1.0079124497514726,
+          "completed_correlation": 0.6527827950315271,
+          "archimedean_tail": 0.011072447549460247
+        },
+        {
+          "X": 16384,
+          "main": 128.2769326681829,
+          "first_prime": 127.65261579745253,
+          "prime_squares": 0.44389738250558214,
+          "higher_prime_powers": 0.2124525452913536,
+          "first_prime_residual": 0.6243168707303681,
+          "completed_correlation": -0.03203305709602458,
+          "archimedean_tail": 0.007829402658143882
+        },
+        {
+          "X": 32768,
+          "main": 181.4109779189646,
+          "first_prime": 182.59660914209348,
+          "prime_squares": 0.494213974040318,
+          "higher_prime_powers": 0.0722521708439357,
+          "first_prime_residual": -1.185631223128894,
+          "completed_correlation": -1.7520973680183667,
+          "archimedean_tail": 0.00553622369658437
+        },
+        {
+          "X": 65536,
+          "main": 256.5538653363658,
+          "first_prime": 253.6114621209756,
+          "prime_squares": 0.44831441236299235,
+          "higher_prime_powers": 0.09195896587697319,
+          "first_prime_residual": 2.9424032153901862,
+          "completed_correlation": 2.4021298371492925,
+          "archimedean_tail": 0.003914701315257593
+        },
+        {
+          "X": 131072,
+          "main": 362.8219558379292,
+          "first_prime": 363.6715686682483,
+          "prime_squares": 0.5076716445588512,
+          "higher_prime_powers": 0.0803183849532242,
+          "first_prime_residual": -0.8496128303191313,
+          "completed_correlation": -1.4376028598313173,
+          "archimedean_tail": 0.0027681118458501297
+        },
+        {
+          "X": 262144,
+          "main": 513.1077306727316,
+          "first_prime": 512.218915468323,
+          "prime_squares": 0.4199952132845719,
+          "higher_prime_powers": 0.037286085699260785,
+          "first_prime_residual": 0.8888152044086155,
+          "completed_correlation": 0.4315339054248072,
+          "archimedean_tail": 0.001957350657197098
+        }
+      ]
+    },
+    {
+      "finite_convolution_factors": 6,
+      "grid_exponent": 13,
+      "B_quadrature": 1.0021715004888354,
+      "B_finite_product": 1.0021715001971647,
+      "result": [
+        {
+          "X": 64,
+          "main": 8.017372003910683,
+          "first_prime": 7.750245435416999,
+          "prime_squares": 0.0,
+          "higher_prime_powers": 0.5620210914637592,
+          "first_prime_residual": 0.2671265684936843,
+          "completed_correlation": -0.2949254342991655,
+          "archimedean_tail": 0.1253023488901959
+        },
+        {
+          "X": 128,
+          "main": 11.338276222520848,
+          "first_prime": 8.555383884201527,
+          "prime_squares": 0.9551356901608506,
+          "higher_prime_powers": 1.2668059271144363,
+          "first_prime_residual": 2.7828923383193214,
+          "completed_correlation": 0.5609452576665879,
+          "archimedean_tail": 0.08858574636589028
+        },
+        {
+          "X": 256,
+          "main": 16.034744007821367,
+          "first_prime": 16.487235796713676,
+          "prime_squares": 0.14842394666083553,
+          "higher_prime_powers": 0.607184787844073,
+          "first_prime_residual": -0.4524917888923099,
+          "completed_correlation": -1.2081014891497337,
+          "archimedean_tail": 0.06263668453306706
+        },
+        {
+          "X": 512,
+          "main": 22.676552445041697,
+          "first_prime": 19.44589181557947,
+          "prime_squares": 0.7730074757516463,
+          "higher_prime_powers": 0.19876991157301058,
+          "first_prime_residual": 3.2306606294622284,
+          "completed_correlation": 2.258883071417036,
+          "archimedean_tail": 0.04429031221475844
+        },
+        {
+          "X": 1024,
+          "main": 32.06948801564273,
+          "first_prime": 33.342398642768515,
+          "prime_squares": 0.43641069857579845,
+          "higher_prime_powers": 0.1405052728561268,
+          "first_prime_residual": -1.272910627125782,
+          "completed_correlation": -1.8498266287370293,
+          "archimedean_tail": 0.03131788956959988
+        },
+        {
+          "X": 2048,
+          "main": 45.353104890083394,
+          "first_prime": 44.62004771508461,
+          "prime_squares": 0.4101712059158463,
+          "higher_prime_powers": 0.3860140021065784,
+          "first_prime_residual": 0.733057174998784,
+          "completed_correlation": -0.06312803835864116,
+          "archimedean_tail": 0.022145076082108237
+        },
+        {
+          "X": 4096,
+          "main": 64.13897603128547,
+          "first_prime": 63.441795384527204,
+          "prime_squares": 0.2836716623457661,
+          "higher_prime_powers": 0.07079366376055939,
+          "first_prime_residual": 0.6971806467582624,
+          "completed_correlation": 0.3427153197088311,
+          "archimedean_tail": 0.015658930638241062
+        },
+        {
+          "X": 8192,
+          "main": 90.70620978016679,
+          "first_prime": 89.70066642678212,
+          "prime_squares": 0.30465905570101126,
+          "higher_prime_powers": 0.05044591786006834,
+          "first_prime_residual": 1.0055433533846667,
+          "completed_correlation": 0.6504383796568705,
+          "archimedean_tail": 0.011072535540274143
+        },
+        {
+          "X": 16384,
+          "main": 128.27795206257093,
+          "first_prime": 127.6545327993865,
+          "prime_squares": 0.44367765034242024,
+          "higher_prime_powers": 0.21234303523265946,
+          "first_prime_residual": 0.6234192631844309,
+          "completed_correlation": -0.032601422420129304,
+          "archimedean_tail": 0.007829464877040995
+        },
+        {
+          "X": 32768,
+          "main": 181.41241956033357,
+          "first_prime": 182.5929008901688,
+          "prime_squares": 0.4941809154868654,
+          "higher_prime_powers": 0.07235404085511984,
+          "first_prime_residual": -1.1804813298352315,
+          "completed_correlation": -1.747016286182454,
+          "archimedean_tail": 0.005536267691987715
+        },
+        {
+          "X": 65536,
+          "main": 256.55590412514186,
+          "first_prime": 253.61823443407263,
+          "prime_squares": 0.44845157789830037,
+          "higher_prime_powers": 0.09192484495855595,
+          "first_prime_residual": 2.9376696910692317,
+          "completed_correlation": 2.397293268211436,
+          "archimedean_tail": 0.003914732424705513
+        },
+        {
+          "X": 131072,
+          "main": 362.82483912066715,
+          "first_prime": 363.6740440040474,
+          "prime_squares": 0.5077020926053157,
+          "higher_prime_powers": 0.08029410752294942,
+          "first_prime_residual": -0.8492048833802528,
+          "completed_correlation": -1.4372010835086662,
+          "archimedean_tail": 0.0027681338435516897
+        },
+        {
+          "X": 262144,
+          "main": 513.1118082502837,
+          "first_prime": 512.2204142680825,
+          "prime_squares": 0.41995549432458823,
+          "higher_prime_powers": 0.037346497142178824,
+          "first_prime_residual": 0.8913939822011798,
+          "completed_correlation": 0.43409199073434634,
+          "archimedean_tail": 0.001957366211921038
+        }
+      ]
+    },
+    {
+      "finite_convolution_factors": 8,
+      "grid_exponent": 14,
+      "B_quadrature": 1.002171998078453,
+      "B_finite_product": 1.0021719979812296,
+      "result": [
+        {
+          "X": 64,
+          "main": 8.017375984627623,
+          "first_prime": 7.750409363349611,
+          "prime_squares": 0.0,
+          "higher_prime_powers": 0.5619640321832434,
+          "first_prime_residual": 0.2669666212780122,
+          "completed_correlation": -0.29502832232338333,
+          "archimedean_tail": 0.12530241117795865
+        },
+        {
+          "X": 128,
+          "main": 11.338281852104732,
+          "first_prime": 8.555370021287201,
+          "prime_squares": 0.9551137357000988,
+          "higher_prime_powers": 1.266694077189186,
+          "first_prime_residual": 2.7829118308175307,
+          "completed_correlation": 0.5610985545350662,
+          "archimedean_tail": 0.08858579036274955
+        },
+        {
+          "X": 256,
+          "main": 16.034751969255247,
+          "first_prime": 16.487293794465934,
+          "prime_squares": 0.14847854638118752,
+          "higher_prime_powers": 0.6071459273353378,
+          "first_prime_residual": -0.4525418252106874,
+          "completed_correlation": -1.2081672646825097,
+          "archimedean_tail": 0.06263671563519939
+        },
+        {
+          "X": 512,
+          "main": 22.676563704209464,
+          "first_prime": 19.446223822713684,
+          "prime_squares": 0.7729547749467608,
+          "higher_prime_powers": 0.19875047635499704,
+          "first_prime_residual": 3.23033988149578,
+          "completed_correlation": 2.258634459472995,
+          "archimedean_tail": 0.04429033420581213
+        },
+        {
+          "X": 1024,
+          "main": 32.06950393851049,
+          "first_prime": 33.34206721094344,
+          "prime_squares": 0.43640955239794044,
+          "higher_prime_powers": 0.1404910080317868,
+          "first_prime_residual": -1.2725632724329472,
+          "completed_correlation": -1.8494638630420857,
+          "archimedean_tail": 0.031317905119362346
+        },
+        {
+          "X": 2048,
+          "main": 45.35312740841893,
+          "first_prime": 44.61997504764395,
+          "prime_squares": 0.410201286317467,
+          "higher_prime_powers": 0.386013021994833,
+          "first_prime_residual": 0.7331523607749801,
+          "completed_correlation": -0.06306195287233023,
+          "archimedean_tail": 0.022145087077404632
+        },
+        {
+          "X": 4096,
+          "main": 64.13900787702099,
+          "first_prime": 63.44186949911159,
+          "prime_squares": 0.28370980962409065,
+          "higher_prime_powers": 0.0707889482606551,
+          "first_prime_residual": 0.6971383779093969,
+          "completed_correlation": 0.34263961908154883,
+          "archimedean_tail": 0.015658938413081552
+        },
+        {
+          "X": 8192,
+          "main": 90.70625481683786,
+          "first_prime": 89.70085934570488,
+          "prime_squares": 0.3046597702245871,
+          "higher_prime_powers": 0.05044368812542186,
+          "first_prime_residual": 1.005395471132971,
+          "completed_correlation": 0.6502920126162439,
+          "archimedean_tail": 0.011072541037915136
+        },
+        {
+          "X": 16384,
+          "main": 128.27801575404197,
+          "first_prime": 127.654652111493,
+          "prime_squares": 0.44366393834989604,
+          "higher_prime_powers": 0.21233619799581932,
+          "first_prime_residual": 0.6233636425489806,
+          "completed_correlation": -0.032636493826198064,
+          "archimedean_tail": 0.007829468764459967
+        },
+        {
+          "X": 32768,
+          "main": 181.4125096336757,
+          "first_prime": 182.5926697839579,
+          "prime_squares": 0.49417892827119897,
+          "higher_prime_powers": 0.07236039646720105,
+          "first_prime_residual": -1.1801601502821768,
+          "completed_correlation": -1.7466994750258005,
+          "archimedean_tail": 0.005536270440807987
+        },
+        {
+          "X": 65536,
+          "main": 256.55603150808395,
+          "first_prime": 253.6186572505259,
+          "prime_squares": 0.44846014014273894,
+          "higher_prime_powers": 0.09192272176191364,
+          "first_prime_residual": 2.937374257558048,
+          "completed_correlation": 2.3969913956524502,
+          "archimedean_tail": 0.003914734368414959
+        },
+        {
+          "X": 131072,
+          "main": 362.8250192673514,
+          "first_prime": 363.67419798182385,
+          "prime_squares": 0.5077039816067244,
+          "higher_prime_powers": 0.08029260017028185,
+          "first_prime_residual": -0.8491787144724299,
+          "completed_correlation": -1.4371752962495774,
+          "archimedean_tail": 0.002768135217961819
+        },
+        {
+          "X": 262144,
+          "main": 513.1120630161679,
+          "first_prime": 512.22050836469,
+          "prime_squares": 0.4199530123584506,
+          "higher_prime_powers": 0.03735025870969613,
+          "first_prime_residual": 0.891554651477918,
+          "completed_correlation": 0.4342513804097589,
+          "archimedean_tail": 0.00195736718377576
+        }
+      ]
+    }
+  ]
+}

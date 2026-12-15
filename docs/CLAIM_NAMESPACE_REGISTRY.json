@@ -97,6 +97,42 @@
         "origin": "REDITUS",
         "path": "research/2026-12-14/principia_reditus/collatz/MANUSCRIPT.md",
         "label": "XC-01"
+      },
+      {
+        "origin": "929",
+        "path": "research/2026-12-14/principia_orbitarum/CLAIMS.md",
+        "label": "OR-01",
+        "note": "Main XXXI orbitarum central-cycle capacity; collides with principia_originis OR (prehistory). Resolve by path."
+      },
+      {
+        "origin": "929",
+        "path": "research/2026-12-14/principia_pontis_ex_cucc/CLAIMS.md",
+        "label": "PX-06",
+        "note": "Main XXXI PONTIS EX CUCC arithmetic TFD; collides with principia_convolutionis PX. Resolve by path."
+      },
+      {
+        "origin": "929",
+        "path": "research/2026-12-14/principia_vacui/CLAIMS.md",
+        "label": "VA-01",
+        "note": "Main XXXI vacui (modular obstruction); collides with the earlier 2026-12-09 principia_vacui VA. Same packet name, different date/origin."
+      },
+      {
+        "origin": "929",
+        "path": "research/2026-12-14/principia_discriminis/CLAIMS.md",
+        "label": "DI-05",
+        "note": "Main XXXI discriminis BBP normality criterion; collides with principia_directionis DI. Resolve by path."
+      },
+      {
+        "origin": "928",
+        "path": "research/2026-12-14/principia_perventionis/CLAIMS.md",
+        "label": "PV-01",
+        "note": "Main XXXI perventionis RH reachability; collides with principia_pontis_dynamica (#925) PV. Resolve by path."
+      },
+      {
+        "origin": "SYNTHESIS_XXXI",
+        "path": "research/2026-12-14/principia_synthesis_xxxi/CLAIMS.md",
+        "label": "SX-01",
+        "note": "Main XXXI research round; prefix SX is collision-free."
       }
     ],
     "main_xxx_collisions": "Main XXX found reused bare prefixes with different meanings: GA (GANDALF #921 GA-01..61; grokking abiogenesis #693 GA-01..08; research/2026-11-07/golden_aperture_fejer GA-01..03, whose GA-03 is a pi-normality equivalence), AC (ACTIONIS #912; research/2026-12-06/interferentia_actio; research/2026-11-05/selected_orbit_final_pin) and CV (CURVATURAE #914 in research/2026-12-12/principia_curvaturae; the earlier CURVATURAE #872 in research/2026-12-11/principia_curvaturae; #768 virtualis_causal_solenoid, whose headings read '1. Source and exact binary completion (CV-01)' and so carry no leading-label locator). UNITATIS #926 reuses NS (also #657 causal_clock_scrambling), FW (also #740 interferentia_firewall), RE (also #801 principia_reverberationis and #873 principia_reconstructionis) and UZ (also #417 universal_nz_carrier); its UC, UA, UR, UL, UT, QI and UK prefixes are new. None is renumbered. Cite with path, e.g. 'principia_gandalf GA-19'. New Main XXX research uses the previously unused prefixes XC, XP and XB in research/2026-12-14/principia_reditus. See docs/integration/main_xxx/CLAIM_AUDIT.md."
@@ -217,7 +253,7 @@
         "docs/CLAIM_SUPPLEMENT_NATURAL_BBP_CARRIER.md"
       ],
       "id_count": 16,
-      "status": "RESEARCH (CLASSICAL/PROVED PAPER/VERIFIED FINITE/REFUTED/UNVERIFIED); \u03c0 normality OPEN; no Lean authority",
+      "status": "RESEARCH (CLASSICAL/PROVED PAPER/VERIFIED FINITE/REFUTED/UNVERIFIED); π normality OPEN; no Lean authority",
       "topic": "natural-number successor as arithmetic carrier, primitive-recursive BBP skew-product realization, exact orbit section, integral prime observables, rational digit certificates, analytic tail-coboundary and carry-frequency boundary",
       "code": [
         "observational_succ/bbp_natural_carrier.py",
@@ -431,7 +467,7 @@
       ],
       "id_count": 12,
       "status": "MIXED (CLASSICAL/PAPER_PROVED/EXACT_FINITE_TESTED/REFUTED/UNVERIFIED)",
-      "topic": "source orbit quotient universality, fresh clock splicing, LCM and M\u00f6bius prime-jet genesis, continuous topological factor no-go",
+      "topic": "source orbit quotient universality, fresh clock splicing, LCM and Möbius prime-jet genesis, continuous topological factor no-go",
       "code": [
         "observational_succ/orbit_clock_genesis.py",
         "observational_succ/clock_incidence_inversion.py",
@@ -934,7 +970,7 @@
         "docs/CLAIM_SUPPLEMENT_POISSON_MINIMUM.md"
       ],
       "id_count": 12,
-      "status": "RESEARCH (classical/PAPER PROVED/local exact tests; \u03c0 normality, RH, Weil positivity and novelty UNVERIFIED)",
+      "status": "RESEARCH (classical/PAPER PROVED/local exact tests; π normality, RH, Weil positivity and novelty UNVERIFIED)",
       "topic": "Single Poisson-chord minimum-energy criterion, deterministic geometric greedy selection, signed regret, source-typed pi finite witnesses, periodic counterfeit",
       "code": [
         "observational_succ/poisson_circle_minimal.py",
@@ -1094,7 +1130,7 @@
       ],
       "id_count": 12,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim ledger \u2014 Adelic solenoid and complete Schwartz\u2013Bruhat Poisson reconstructi",
+      "topic": "Claim ledger — Adelic solenoid and complete Schwartz–Bruhat Poisson reconstructi",
       "code": []
     },
     {
@@ -1106,7 +1142,7 @@
       ],
       "id_count": 19,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "SUCC all-places / source-model analytic interaction \u2014 scoped ledger",
+      "topic": "SUCC all-places / source-model analytic interaction — scoped ledger",
       "code": []
     },
     {
@@ -1118,7 +1154,7 @@
       ],
       "id_count": 4,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 APOLLO source-first Brownian and prime interference",
+      "topic": "Claim supplement — APOLLO source-first Brownian and prime interference",
       "code": []
     },
     {
@@ -1142,7 +1178,7 @@
       ],
       "id_count": 11,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Twisted-pair BBP observer claims \u2014 research only (2026-10-24)",
+      "topic": "Twisted-pair BBP observer claims — research only (2026-10-24)",
       "code": []
     },
     {
@@ -1154,7 +1190,7 @@
       ],
       "id_count": 12,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "BPGS-01..12 \u2014 boundary-port geometry selection claims (additive)",
+      "topic": "BPGS-01..12 — boundary-port geometry selection claims (additive)",
       "code": []
     },
     {
@@ -1166,7 +1202,7 @@
       ],
       "id_count": 6,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "ABR \u2014 source-pinned boundary response and mutually exclusive realization selecti",
+      "topic": "ABR — source-pinned boundary response and mutually exclusive realization selecti",
       "code": []
     },
     {
@@ -1190,7 +1226,7 @@
       ],
       "id_count": 14,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Carrier \u2192 Tate \u2192 Weil claim supplement",
+      "topic": "Carrier → Tate → Weil claim supplement",
       "code": []
     },
     {
@@ -1202,7 +1238,7 @@
       ],
       "id_count": 9,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim ledger supplement \u2014 Contour/Suzuki operator frontier (2026-10-14)",
+      "topic": "Claim ledger supplement — Contour/Suzuki operator frontier (2026-10-14)",
       "code": []
     },
     {
@@ -1214,7 +1250,7 @@
       ],
       "id_count": 12,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Circle Origin Gauge \u2014 source-relative claim supplement (research only)",
+      "topic": "Circle Origin Gauge — source-relative claim supplement (research only)",
       "code": []
     },
     {
@@ -1226,7 +1262,7 @@
       ],
       "id_count": 10,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 AEPB2: coherent source-to-two-ray code tower",
+      "topic": "Claim supplement — AEPB2: coherent source-to-two-ray code tower",
       "code": []
     },
     {
@@ -1238,7 +1274,7 @@
       ],
       "id_count": 10,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "CZR \u2014 Coherent zero relations and selected-source balance (2026-10-25)",
+      "topic": "CZR — Coherent zero relations and selected-source balance (2026-10-25)",
       "code": []
     },
     {
@@ -1262,7 +1298,7 @@
       ],
       "id_count": 20,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 completed prime/heat/Gamma \u2192 Weil/Suzuki identification",
+      "topic": "Claim supplement — completed prime/heat/Gamma → Weil/Suzuki identification",
       "code": []
     },
     {
@@ -1274,7 +1310,7 @@
       ],
       "id_count": 8,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "COT \u2014 Connes local scaling, orientation, and missing global trace",
+      "topic": "COT — Connes local scaling, orientation, and missing global trace",
       "code": []
     },
     {
@@ -1286,7 +1322,7 @@
       ],
       "id_count": 12,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "CBF \u2014 Conservative Boundary Flux (source-typed two-domain corrections)",
+      "topic": "CBF — Conservative Boundary Flux (source-typed two-domain corrections)",
       "code": []
     },
     {
@@ -1298,7 +1334,7 @@
       ],
       "id_count": 12,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "CZB \u2014 Contextual Zero Backbone: epistemic position and lawful navigation",
+      "topic": "CZB — Contextual Zero Backbone: epistemic position and lawful navigation",
       "code": []
     },
     {
@@ -1334,7 +1370,7 @@
       ],
       "id_count": 10,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "ERW \u2014 Observable redundancy and source-equivariant Koszul/Weil transport",
+      "topic": "ERW — Observable redundancy and source-equivariant Koszul/Weil transport",
       "code": []
     },
     {
@@ -1358,7 +1394,7 @@
       ],
       "id_count": 11,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 factorial/Gamma source reconstruction and FUCC\u00d7SUCC",
+      "topic": "Claim supplement — factorial/Gamma source reconstruction and FUCC×SUCC",
       "code": []
     },
     {
@@ -1370,7 +1406,7 @@
       ],
       "id_count": 9,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "CLAIM SUPPLEMENT \u2014 finite genuine Weil hierarchy and sign frontier",
+      "topic": "CLAIM SUPPLEMENT — finite genuine Weil hierarchy and sign frontier",
       "code": []
     },
     {
@@ -1382,7 +1418,7 @@
       ],
       "id_count": 6,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Source-clock Gamma/FUCC Fredholm claims \u2014 2026-10-17",
+      "topic": "Source-clock Gamma/FUCC Fredholm claims — 2026-10-17",
       "code": []
     },
     {
@@ -1394,7 +1430,7 @@
       ],
       "id_count": 9,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 source-compensated genuine prime-edge waves",
+      "topic": "Claim supplement — source-compensated genuine prime-edge waves",
       "code": []
     },
     {
@@ -1406,7 +1442,7 @@
       ],
       "id_count": 13,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "GZB \u2014 Zero/one Euler field \u00d7 BBP carrier moment geometry",
+      "topic": "GZB — Zero/one Euler field × BBP carrier moment geometry",
       "code": []
     },
     {
@@ -1418,7 +1454,7 @@
       ],
       "id_count": 15,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "EAB \u2014 generalized Euler boundary, prime cofinality, theta completion",
+      "topic": "EAB — generalized Euler boundary, prime cofinality, theta completion",
       "code": []
     },
     {
@@ -1430,7 +1466,7 @@
       ],
       "id_count": 9,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "GMS \u2014 global model sandwich claim ledger (2026-10-14)",
+      "topic": "GMS — global model sandwich claim ledger (2026-10-14)",
       "code": []
     },
     {
@@ -1442,7 +1478,7 @@
       ],
       "id_count": 8,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "SUCC hidden-memory Schur telescope \u2014 claim supplement (October 17, 2026)",
+      "topic": "SUCC hidden-memory Schur telescope — claim supplement (October 17, 2026)",
       "code": []
     },
     {
@@ -1454,7 +1490,7 @@
       ],
       "id_count": 11,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "CLAIM SUPPLEMENT \u2014 HILBERT-SUCC finite\u2192continuum and genuine Suzuki operator dat",
+      "topic": "CLAIM SUPPLEMENT — HILBERT-SUCC finite→continuum and genuine Suzuki operator dat",
       "code": []
     },
     {
@@ -1466,7 +1502,7 @@
       ],
       "id_count": 16,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 HILBERT\u2013SUCC source strata, 2026-10-14",
+      "topic": "Claim supplement — HILBERT–SUCC source strata, 2026-10-14",
       "code": []
     },
     {
@@ -1478,7 +1514,7 @@
       ],
       "id_count": 13,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "HW \u2014 Hilbert/Weil arithmetic atlas claim ledger",
+      "topic": "HW — Hilbert/Weil arithmetic atlas claim ledger",
       "code": []
     },
     {
@@ -1490,7 +1526,7 @@
       ],
       "id_count": 15,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Hilbert\u2013Zeno finite-to-global research supplement (2026-10-14)",
+      "topic": "Hilbert–Zeno finite-to-global research supplement (2026-10-14)",
       "code": []
     },
     {
@@ -1502,7 +1538,7 @@
       ],
       "id_count": 12,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "HISTORY-DTN claim ledger supplement (HDTN-01\u201312)",
+      "topic": "HISTORY-DTN claim ledger supplement (HDTN-01–12)",
       "code": []
     },
     {
@@ -1538,7 +1574,7 @@
       ],
       "id_count": 12,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "MII \u2014 Index at Infinity / Original SUCC-FUCC M\u00f6bius-Haar and Weighted Clock",
+      "topic": "MII — Index at Infinity / Original SUCC-FUCC Möbius-Haar and Weighted Clock",
       "code": []
     },
     {
@@ -1550,7 +1586,7 @@
       ],
       "id_count": 13,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "MOG \u2014 Multiplicative orientation Gram, log-prime filtration and cross-prime obst",
+      "topic": "MOG — Multiplicative orientation Gram, log-prime filtration and cross-prime obst",
       "code": []
     },
     {
@@ -1562,7 +1598,7 @@
       ],
       "id_count": 7,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 OPIG: observation-pinned intrinsic p-adic geometry",
+      "topic": "Claim supplement — OPIG: observation-pinned intrinsic p-adic geometry",
       "code": []
     },
     {
@@ -1574,7 +1610,7 @@
       ],
       "id_count": 6,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "CLAIM SUPPLEMENT \u2014 ONE OBJECT contact / relative-Neumann residual",
+      "topic": "CLAIM SUPPLEMENT — ONE OBJECT contact / relative-Neumann residual",
       "code": []
     },
     {
@@ -1586,7 +1622,7 @@
       ],
       "id_count": 10,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 ONE OBJECT II, 2026-10-15",
+      "topic": "Claim supplement — ONE OBJECT II, 2026-10-15",
       "code": []
     },
     {
@@ -1598,7 +1634,7 @@
       ],
       "id_count": 11,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "OM \u2014 Oriented M\u00f6bius counting, projective-to-Tate local transport and Connes tes",
+      "topic": "OM — Oriented Möbius counting, projective-to-Tate local transport and Connes tes",
       "code": []
     },
     {
@@ -1610,7 +1646,7 @@
       ],
       "id_count": 9,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Original Suzuki complete continuum K-residual \u2014 falsifiable claim ledger",
+      "topic": "Original Suzuki complete continuum K-residual — falsifiable claim ledger",
       "code": []
     },
     {
@@ -1622,7 +1658,7 @@
       ],
       "id_count": 8,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "PG \u2014 Pascal quarter-turn and fractional SUCC/Gamma proof ledger",
+      "topic": "PG — Pascal quarter-turn and fractional SUCC/Gamma proof ledger",
       "code": []
     },
     {
@@ -1646,7 +1682,7 @@
       ],
       "id_count": 13,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 finite SUCC Pontryagin duality, Tate character transport and ",
+      "topic": "Claim supplement — finite SUCC Pontryagin duality, Tate character transport and ",
       "code": []
     },
     {
@@ -1670,7 +1706,7 @@
       ],
       "id_count": 11,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 source-certified original signed Weil splines",
+      "topic": "Claim supplement — source-certified original signed Weil splines",
       "code": []
     },
     {
@@ -1682,7 +1718,7 @@
       ],
       "id_count": 7,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Prime Bridge One-Shot \u2014 source and claim supplement",
+      "topic": "Prime Bridge One-Shot — source and claim supplement",
       "code": []
     },
     {
@@ -1706,7 +1742,7 @@
       ],
       "id_count": 12,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "PS \u2014 source-indexed prime categorical sphere / chiral Gamma ledger",
+      "topic": "PS — source-indexed prime categorical sphere / chiral Gamma ledger",
       "code": []
     },
     {
@@ -1730,7 +1766,7 @@
       ],
       "id_count": 11,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 reciprocal SUCC/FUCC Pascal transport (RSFP)",
+      "topic": "Claim supplement — reciprocal SUCC/FUCC Pascal transport (RSFP)",
       "code": []
     },
     {
@@ -1754,7 +1790,7 @@
       ],
       "id_count": 10,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Secondary Circle Prime/Chord rigidity \u2014 research-only SCR claim supplement",
+      "topic": "Secondary Circle Prime/Chord rigidity — research-only SCR claim supplement",
       "code": []
     },
     {
@@ -1778,7 +1814,7 @@
       ],
       "id_count": 12,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "SGO \u2014 Signed Gamma/BBP moments, eight-sector origin and summable Green orbit",
+      "topic": "SGO — Signed Gamma/BBP moments, eight-sector origin and summable Green orbit",
       "code": []
     },
     {
@@ -1790,7 +1826,7 @@
       ],
       "id_count": 9,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "ST \u2014 authentic signed Weil H\u00b9 zero-side tail (scope-controlled claims)",
+      "topic": "ST — authentic signed Weil H¹ zero-side tail (scope-controlled claims)",
       "code": []
     },
     {
@@ -1814,7 +1850,7 @@
       ],
       "id_count": 9,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "SBH claim ledger supplement \u2014 source-faithful histories",
+      "topic": "SBH claim ledger supplement — source-faithful histories",
       "code": []
     },
     {
@@ -1826,7 +1862,7 @@
       ],
       "id_count": 12,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 SimpleField / IdealHard / FuckedField inverse-limit interface",
+      "topic": "Claim supplement — SimpleField / IdealHard / FuckedField inverse-limit interface",
       "code": []
     },
     {
@@ -1838,7 +1874,7 @@
       ],
       "id_count": 9,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Source-generated jump spectral polar Schur \u2014 claim supplement",
+      "topic": "Source-generated jump spectral polar Schur — claim supplement",
       "code": []
     },
     {
@@ -1850,7 +1886,7 @@
       ],
       "id_count": 16,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "SI \u2014 Source-indexed model interaction, all-place zeta and analytic gluing",
+      "topic": "SI — Source-indexed model interaction, all-place zeta and analytic gluing",
       "code": []
     },
     {
@@ -1862,7 +1898,7 @@
       ],
       "id_count": 7,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "SBK \u2014 source-conditioned spectral boundary/Krylov rigidity",
+      "topic": "SBK — source-conditioned spectral boundary/Krylov rigidity",
       "code": []
     },
     {
@@ -1874,7 +1910,7 @@
       ],
       "id_count": 10,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 Structural-Coupling Discovery, 2026-10-13",
+      "topic": "Claim supplement — Structural-Coupling Discovery, 2026-10-13",
       "code": []
     },
     {
@@ -1886,7 +1922,7 @@
       ],
       "id_count": 12,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "SUCC finite/global field gate ledger \u2014 October 15, 2026",
+      "topic": "SUCC finite/global field gate ledger — October 15, 2026",
       "code": []
     },
     {
@@ -1898,7 +1934,7 @@
       ],
       "id_count": 8,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "SG \u2014 Source-derived Gaussian global-curve constraints",
+      "topic": "SG — Source-derived Gaussian global-curve constraints",
       "code": []
     },
     {
@@ -1910,7 +1946,7 @@
       ],
       "id_count": 13,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "IMW \u2014 SUCC internal matrix walk, spectral source curvature, and rational BBP pro",
+      "topic": "IMW — SUCC internal matrix walk, spectral source curvature, and rational BBP pro",
       "code": []
     },
     {
@@ -1922,7 +1958,7 @@
       ],
       "id_count": 11,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "SW \u2014 Suzuki authentic source, wavefront and positivity ledger",
+      "topic": "SW — Suzuki authentic source, wavefront and positivity ledger",
       "code": []
     },
     {
@@ -1934,7 +1970,7 @@
       ],
       "id_count": 14,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement: DYSPON-SPHERE II \u2014 Tate/eta Bernoulli regulator and Euler sour",
+      "topic": "Claim supplement: DYSPON-SPHERE II — Tate/eta Bernoulli regulator and Euler sour",
       "code": []
     },
     {
@@ -1958,7 +1994,7 @@
       ],
       "id_count": 10,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 SUCC \u00d7 prime FUCC source-labelled Tate\u2013Mellin transport",
+      "topic": "Claim supplement — SUCC × prime FUCC source-labelled Tate–Mellin transport",
       "code": []
     },
     {
@@ -1970,7 +2006,7 @@
       ],
       "id_count": 7,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 Tate prime-clock / real Gamma UV transducers (2026-10-15)",
+      "topic": "Claim supplement — Tate prime-clock / real Gamma UV transducers (2026-10-15)",
       "code": []
     },
     {
@@ -1982,7 +2018,7 @@
       ],
       "id_count": 8,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 Tate reflection fixed point, original Brownian contact and pr",
+      "topic": "Claim supplement — Tate reflection fixed point, original Brownian contact and pr",
       "code": []
     },
     {
@@ -1994,7 +2030,7 @@
       ],
       "id_count": 5,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement: Tate Fourier high moments \u2192 authentic Suzuki zero-shift",
+      "topic": "Claim supplement: Tate Fourier high moments → authentic Suzuki zero-shift",
       "code": []
     },
     {
@@ -2006,7 +2042,7 @@
       ],
       "id_count": 6,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 True weighted Bessel-4 Weil positivity and source rank-four c",
+      "topic": "Claim supplement — True weighted Bessel-4 Weil positivity and source rank-four c",
       "code": []
     },
     {
@@ -2018,7 +2054,7 @@
       ],
       "id_count": 7,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 TESSAIGA \u00d7 GENERAL IROH",
+      "topic": "Claim supplement — TESSAIGA × GENERAL IROH",
       "code": []
     },
     {
@@ -2030,7 +2066,7 @@
       ],
       "id_count": 8,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "TC \u2014 source-certified complex contour and original Weil partial spectral operato",
+      "topic": "TC — source-certified complex contour and original Weil partial spectral operato",
       "code": []
     },
     {
@@ -2042,7 +2078,7 @@
       ],
       "id_count": 11,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "TJ \u2014 Source-certified theta Taylor jets and the Plato-cave observer",
+      "topic": "TJ — Source-certified theta Taylor jets and the Plato-cave observer",
       "code": []
     },
     {
@@ -2054,7 +2090,7 @@
       ],
       "id_count": 9,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement: unit\u2013prime weighted SUCC to genuine Tate Mellin",
+      "topic": "Claim supplement: unit–prime weighted SUCC to genuine Tate Mellin",
       "code": []
     },
     {
@@ -2066,7 +2102,7 @@
       ],
       "id_count": 13,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "VPB \u2014 Vacuum/parameter matrix elements and authentic BBP positive resolvent",
+      "topic": "VPB — Vacuum/parameter matrix elements and authentic BBP positive resolvent",
       "code": []
     },
     {
@@ -2090,7 +2126,7 @@
       ],
       "id_count": 10,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "LCW \u2014 source-certified Witt carry and learning-in-the-limit",
+      "topic": "LCW — source-certified Witt carry and learning-in-the-limit",
       "code": []
     },
     {
@@ -2102,7 +2138,7 @@
       ],
       "id_count": 16,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 ZENO\u2013AMBIENT SUCC, 2026-10-14",
+      "topic": "Claim supplement — ZENO–AMBIENT SUCC, 2026-10-14",
       "code": []
     },
     {
@@ -2114,7 +2150,7 @@
       ],
       "id_count": 14,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "ZENO PROOF DEBT \u2014 scoped claim ledger (2026-10-14)",
+      "topic": "ZENO PROOF DEBT — scoped claim ledger (2026-10-14)",
       "code": []
     },
     {
@@ -2126,7 +2162,7 @@
       ],
       "id_count": 6,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "CLAIM SUPPLEMENT \u2014 Zeno-SUCC shape interfaces and adelic proof transport",
+      "topic": "CLAIM SUPPLEMENT — Zeno-SUCC shape interfaces and adelic proof transport",
       "code": []
     },
     {
@@ -2162,7 +2198,7 @@
       ],
       "id_count": 1,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Observer\u2013Schur Round II claim supplement",
+      "topic": "Observer–Schur Round II claim supplement",
       "code": []
     },
     {
@@ -2174,7 +2210,7 @@
       ],
       "id_count": 8,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Observer\u2013Schur Round II claim supplement",
+      "topic": "Observer–Schur Round II claim supplement",
       "code": []
     },
     {
@@ -2186,7 +2222,7 @@
       ],
       "id_count": 1,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Periodic-tail enclosure \u2014 claim supplement (PTE series)",
+      "topic": "Periodic-tail enclosure — claim supplement (PTE series)",
       "code": []
     },
     {
@@ -2198,7 +2234,7 @@
       ],
       "id_count": 3,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Periodic-tail enclosure \u2014 claim supplement (PTE series)",
+      "topic": "Periodic-tail enclosure — claim supplement (PTE series)",
       "code": []
     },
     {
@@ -2234,7 +2270,7 @@
       ],
       "id_count": 7,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement: RH carrier geometry and Tate \u2192 Weil typed bridge",
+      "topic": "Claim supplement: RH carrier geometry and Tate → Weil typed bridge",
       "code": []
     },
     {
@@ -2246,7 +2282,7 @@
       ],
       "id_count": 11,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, per-row proof status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement: RH carrier geometry and Tate \u2192 Weil typed bridge",
+      "topic": "Claim supplement: RH carrier geometry and Tate → Weil typed bridge",
       "code": []
     },
     {
@@ -2282,7 +2318,7 @@
       ],
       "id_count": 10,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, alternate-scheme IDs not parsed by builder regex; per-row status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "CLRD \u2014 Carrier-locked affine rigidity and dual-observer shell claims",
+      "topic": "CLRD — Carrier-locked affine rigidity and dual-observer shell claims",
       "code": []
     },
     {
@@ -2330,7 +2366,7 @@
       ],
       "id_count": 15,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, alternate-scheme IDs not parsed by builder regex; per-row status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Claim supplement \u2014 SUCC field-limit trichotomy and contraction compactness",
+      "topic": "Claim supplement — SUCC field-limit trichotomy and contraction compactness",
       "code": []
     },
     {
@@ -2342,7 +2378,7 @@
       ],
       "id_count": 6,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, alternate-scheme IDs not parsed by builder regex; per-row status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Gamma packet \u2014 claim ledger",
+      "topic": "Gamma packet — claim ledger",
       "code": []
     },
     {
@@ -2378,7 +2414,7 @@
       ],
       "id_count": 6,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, alternate-scheme IDs not parsed by builder regex; per-row status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Maximal source novelty \u2014 claim ledger",
+      "topic": "Maximal source novelty — claim ledger",
       "code": []
     },
     {
@@ -2390,7 +2426,7 @@
       ],
       "id_count": 10,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, alternate-scheme IDs not parsed by builder regex; per-row status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "MC \u2014 verified miniature carrier and recursive E-tower ledger",
+      "topic": "MC — verified miniature carrier and recursive E-tower ledger",
       "code": []
     },
     {
@@ -2414,7 +2450,7 @@
       ],
       "id_count": 13,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, alternate-scheme IDs not parsed by builder regex; per-row status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "CLAIM SUPPLEMENT \u2014 Ordinal-ranked SUCC, Goodstein, stochastic martingales and re",
+      "topic": "CLAIM SUPPLEMENT — Ordinal-ranked SUCC, Goodstein, stochastic martingales and re",
       "code": []
     },
     {
@@ -2426,7 +2462,7 @@
       ],
       "id_count": 10,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, alternate-scheme IDs not parsed by builder regex; per-row status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "Prime Clock Spectral Crucible \u2014 source-first claim ledger",
+      "topic": "Prime Clock Spectral Crucible — source-first claim ledger",
       "code": []
     },
     {
@@ -2450,7 +2486,7 @@
       ],
       "id_count": 10,
       "status": "RESEARCH (Main XII catalog-reconciliation registration 2026-10-27; namespace pin only, alternate-scheme IDs not parsed by builder regex; per-row status UNCLASSIFIED_RAW -- see supplement); pi normality OPEN; no new proof authority",
-      "topic": "CG \u2014 source-preserving Carleman/Gamma/prime gluing",
+      "topic": "CG — source-preserving Carleman/Gamma/prime gluing",
       "code": []
     },
     {
@@ -2591,6 +2627,17 @@
       ],
       "resolution": "disambiguate by supplement file / fq_prefix (MP.GAUGE vs MP.BIRTHS); neither historical bare ID renamed. #261's intra-file duplicate MP-05 and its later IDs were renumbered +1 so each bare ID is unique within CLAIM_SUPPLEMENT_BBP_MINIMAL_PATH_BIRTHS.md; docs/CLAIM_SUPPLEMENT_BBP_MINIMAL_PATH.md holds the full crosswalk.",
       "integrity_note": "Genuine distinct-meaning collision: MP in BBP_MINIMAL_PATH_GAUGE (#260, parent #256 0683f8f1) is source-gauge/missing-prime/spectral-bulk; MP in BBP_MINIMAL_PATH_BIRTHS (#261, on #258 9aa55b3a) is odd-prime births/minimal recurrence/Galois selection. Same bare MP-0x denotes unrelated claims with different provenance and evidence; never merge their identities or assert shared evidence. Both are research-only draft families with no new Lean authority; pi normality and RH remain open."
+    },
+    {
+      "bare_prefix": "MAIN_XXXI_PRINCIPIA",
+      "namespaces": [
+        "principia (#928 NUMMI)",
+        "principia (#929 PONTIS EX CUCC)",
+        "principia (#930 RENORMALIZATIONIS)",
+        "principia (SYNTHESIS_XXXI)"
+      ],
+      "resolution": "Main XXXI renumbers no identifier. Sixteen new packet prefixes reuse an existing bare prefix: PA, CH, MM, PV, FP (donor #928); CJ, CY, DS, DI, GA, IF, LA, OR, PX, TA, VA (donor #929). Resolve each by packet path and origin via docs/principia/SOURCE_INDEX.jsonl (key: origin, original_path, one_based_line); search within the origin. Six new prefixes are collision-free: NM, MI, PU, PY (#928/#929), RN (#930) and SX (SYNTHESIS_XXXI). The full collision table with earlier sources is in docs/integration/main_xxxi/CLAIM_AUDIT.md#identifier-collisions.",
+      "integrity_note": "Genuine distinct-meaning Principia collisions, not renames. e.g. #929 orbitarum OR (integer Collatz cycle capacity) vs principia_originis OR (prehistory); #929 pontis_ex_cucc PX (arithmetic TFD) vs principia_convolutionis PX; #929 vacui VA (modular obstruction) vs the earlier 2026-12-09 principia_vacui VA. Shared bare IDs denote unrelated claims with different provenance and evidence; never merge identities or assert shared evidence. All four Main XXXI origins are research-only draft families; no headline status (Collatz, pi, RH, ER=EPR) is promoted."
     }
   ]
 }

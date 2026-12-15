@@ -1,0 +1,42 @@
+{
+  "blob": "025d38b451a265b248654975b132d94b99bf8ce1",
+  "counts": {
+    "edge_transport": 13650,
+    "ray_replay": 27300,
+    "valuation_refill_2": 9867,
+    "valuation_checks": 19734,
+    "composition": 10920,
+    "valuation_refill_3": 541,
+    "scalar_telescopes": 8190,
+    "gamma_product_recurrence": 10920,
+    "sources": 2730,
+    "green_split": 12,
+    "gram": 36,
+    "closed_action_control": 3,
+    "mark_gf": 336,
+    "conditional_clock": 112,
+    "gf_tail": 16
+  },
+  "example": {
+    "n": 27,
+    "m": 31,
+    "y": 121,
+    "anchors": [
+      "-5",
+      "-211/179"
+    ],
+    "scale": "3456",
+    "alpha": "1/96",
+    "beta": "5/537",
+    "binary": [
+      2,
+      2,
+      7
+    ],
+    "ternary": [
+      2,
+      2,
+      2
+    ]
+  }
+}

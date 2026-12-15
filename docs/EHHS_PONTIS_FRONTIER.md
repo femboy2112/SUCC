@@ -223,3 +223,7 @@ From [XP §9](../research/2026-12-14/principia_reditus/pontis/MANUSCRIPT.md), wi
   * "delay = reduction";
   * "an all-pass return drops out of every observable";
   * an unconditional reading of a result that is vacuous when $W_E=0$.
+
+## Main XXXI — PONTIS EX CUCC resource bridge
+
+Main XXXI adds [PONTIS EX CUCC](../research/2026-12-14/principia_pontis_ex_cucc/THEOREMS.md) (#929). It builds the exact relative-entropy-of-entanglement cut (Devetak–Winter), its multiscale ledger, the arithmetic thermofield double `A_info(beta) = log zeta(beta) - beta zeta'(beta)/zeta(beta)` with a product off-switch, and the same-marginal coherence off-switch with a uniform double-scaling law at the prime-source pole. PX-09 is a hard negative result: no perturbative pinch of the whole neck while a regular expansion holds; PX-10 keeps the causal solenoid topological. These pay the finite informational off-switch, not the geometric one; a self-consistent second-order native Einstein response, physical ER=EPR, traversability and an observation-preserving intertwiner remain **OPEN**. The `W_E=0` vacuity caveat still applies to every nonzero PONTIS physical conclusion under Collatz. See the [Main XXXI frontier](integration/main_xxxi/FRONTIER.md#d-ehhs-and-physical-erepr-929-pxifva).

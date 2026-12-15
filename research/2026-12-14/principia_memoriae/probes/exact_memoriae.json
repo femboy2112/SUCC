@@ -1,0 +1,52 @@
+{
+  "status": "all exact assertions passed",
+  "relative_phase_pairs": 4096,
+  "paired_prime_write_checks": 24576,
+  "ordered_records": 8190,
+  "uniform_band_controls": 20,
+  "sibling_cells": 1300,
+  "sheets": [
+    {
+      "model": "positive",
+      "depth": 24,
+      "C": "1",
+      "nonzero_write_cost_levels_0_to_24": 0
+    },
+    {
+      "model": "bounded_signed",
+      "depth": 24,
+      "C": "178645657896695581/59604644775390625",
+      "nonzero_write_cost_levels_0_to_24": 25
+    },
+    {
+      "model": "complex_old",
+      "depth": 24,
+      "C": "161096958499859416829701/1180591620717411303424",
+      "nonzero_write_cost_levels_0_to_24": 23
+    },
+    {
+      "model": "complex_holdout",
+      "depth": 24,
+      "C": "161096958499859416829701/1184595334580404224",
+      "nonzero_write_cost_levels_0_to_24": 24
+    }
+  ],
+  "reversible_history_steps": 20480,
+  "generalized_cycle": [
+    13,
+    33,
+    83,
+    208,
+    104,
+    52,
+    26,
+    13
+  ],
+  "mutations": [
+    "independent composite atom",
+    "mismatched phase",
+    "corrupted word child",
+    "invalid odd inverse"
+  ],
+  "gibbs_trace_upper_lt_2": true
+}
