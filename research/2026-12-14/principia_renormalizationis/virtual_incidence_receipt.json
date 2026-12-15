@@ -1,0 +1,72 @@
+{
+  "blob": "131e0b94a5f91e3824bc5d9847298a275204ec5c",
+  "mirror": 98,
+  "cutChecks": 87,
+  "connected": 76,
+  "disconnected": 11,
+  "kron": 174,
+  "schurSplit": 87,
+  "tailChecks": 128,
+  "activation": [
+    [
+      3,
+      3,
+      1
+    ],
+    [
+      7,
+      13,
+      3
+    ],
+    [
+      15,
+      15,
+      2
+    ],
+    [
+      27,
+      911,
+      17
+    ],
+    [
+      31,
+      911,
+      16
+    ],
+    [
+      39,
+      67,
+      6
+    ],
+    [
+      63,
+      911,
+      15
+    ],
+    [
+      97,
+      911,
+      19
+    ]
+  ],
+  "mutation": {
+    "word": [
+      1,
+      4
+    ],
+    "anchor": [
+      "1",
+      "27"
+    ],
+    "positiveSources": [
+      19,
+      83
+    ],
+    "endpoints": [
+      3,
+      13
+    ],
+    "trueConnected": false,
+    "phaseAliasConnected": true
+  }
+}
