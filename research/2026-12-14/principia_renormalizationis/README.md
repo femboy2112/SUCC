@@ -153,6 +153,10 @@ Frodo: literal source and chronological activations. Sam: peeled payload, carry 
 
 [PRINCIPIA TRANSITIONIS RN-11–16](PHASE_TRANSITION.md) constructs the cumulative forward patch and source ownership, proves the exact 27 mod1024 two-block resonance, and gives reciprocal prime-power and Mersenne families with arbitrarily large two-block amplification or ternary source depth. Same-prefix controls refute identification of the phase pattern with global patch novelty. Executed exact BigInt and disjoint Python holdout receipts are retained.
 
+## Continuation: the ternary root boundary
+
+[PRINCIPIA RADICUM RN-17–21](TERNARY_ROOTS.md) builds on the existing FOLIORUM and DIAGONALIS root grammar: finite exponent caps for exact inverse-depth minima, a ternary phase lower envelope, and an explicit terminating family defeating every fixed accelerated-clock asynchronous aperture. [Whole-block root compiler RN-22–23](BLOCK_ROOT_COMPILER.md) proves saturated ternary-factor root classification and exact variable-time block minima, including a finite incumbent construction on the sufficient lane. The two clocks are not interchangeable; universal certificate coverage remains OPEN. Executed BigInt and separate Python oracle receipts retained.
+
 ## Reproduction
 
 Standalone exact BigInt probe: node probe.mjs. Independent literal-clock oracle: python multiblock_probe.py. See [receipt](RECEIPT.md). Full checkout/provenance/Lean/root test suite and hosted CI are not established by this connector session. No edits to imported, archival, canonical or workflow files; draft integration only.
