@@ -1,4 +1,4 @@
-# PRINCIPIA GAMMATIS — arithmetic frame seams, reciprocal anchor triangles and Oily Green action (RN-30–36)
+# PRINCIPIA GAMMATIS — arithmetic frame seams, reciprocal anchor triangles and Oily Green action (RN-30–37)
 
 2026-12-14 local date. Additive continuation of [RN-24–29](SIGNED_PHASE_COUPLING.md), draft PR #930, preceding head a30a53650fa8af576740163b7d1432894d92d815, Main XXX base 4830c1eecf1cbe99955fafebd6b47a60b9930053. Author cue: the transitions between signed and fractional arithmetic reference frames should be the object of Gandalf's inverse Hamiltonian and least-action analysis; conjectured Gamma, Euler–Mascheroni and Oily-Macaroni coupling.
 
@@ -180,6 +180,33 @@ The exact local transition law and anchor triangle (RN-30–31) are disclosed wi
 The next lamp is a source-conditioned arithmetic price of a phase refill: at an actual seam with equal incoming p-adic valuations, bound the additional valuation attained through cancellation by a source-height/anchor-denominator certificate, while retaining the signed reference numerator and the other place's clock. RN-31 supplies exact congruences and a rational reconstruction threshold, but a global bound on the denominators/height of the reference family is still needed. Then seek a well-founded potential on the actual positive roots or a strictly smaller legal common-future lane certificate whose Green action is calibrated independently of the desired verdict. Pass: explicit arithmetic bound for all competing references in a declared source class, or a total well-founded witness construction. Fail: a legal family violating the bound, e.g. repeated -5 shadows or large fractional anchors. Ambiguous: reference averages, finite fits, a positive cost with no summable budget, or matching Gamma/Oily scalars.
 
 Frodo follows the native chronological blocks; Sam retains both anchors, word, actual integer, source-ray label and hidden response; Smeagol proposes a rational composite anchor or reciprocal witness; Gandalf enforces the two-place triangle, rational height guard and calibrated Green action; Gollum confuses frame re-centering or reference expectation with actual arithmetic descent. CUCC records all these as compatible reports, not independent evidence or a new truth score.
+
+## RN-37 — no free phase refill: arithmetic reference-height price [PROVED LOCAL]
+
+This resolves the local height-price part of RN-36's lamp, not the global budget. For a reduced rational anchor c=p/q, q>0 and coprime to 6, define its ordinary arithmetic height H(c)=max(|p|,q). For a positive integer x!=c let A=v2(x-c), B=v3(x-c). Both valuations are nonnegative since the denominator is prime to 6. The nonzero integer L=qx-p is divisible by 2^A 3^B. Hence
+
+    2^A 3^B <= |qx-p| <= H(c)(x+1).
+
+Equivalently A log 2+B log 3 <= log H(c)+log(x+1). This is an exact source-specific price in the real numerator-height ledger, not a physical energy. At a frame seam with new anchor d and nonzero outgoing displacement, it bounds the regained precision by the actual endpoint height and the new reference height. In particular the precision cannot be supplied for free by a bounded dictionary of bounded-height anchors at a bounded positive state. At x=d the pole is a separate exact-match report; the inequality does not apply.
+
+For the composite anchor triangle of RN-31 with c!=d, let e=c_uv, a=v2(d-c), b=v3(d-c). Cross multiplying the reduced rationals shows
+
+    H(e) >= 2^(K_u+a) 3^b / (2 H(c)),
+    H(e) >= 2^a 3^(R_v+b) / (2 H(d)).
+
+Proof: the corresponding nonzero cross products are divisible by the indicated powers of 2 and 3 by RN-31, while each has absolute value <=2 H(e)H(other). This supplies a necessary arithmetic height price for simultaneous preservation of prefix and suffix precision. It complements the uniqueness threshold of RN-31.
+
+More importantly, for a FIXED actual positive ternary root n and any nonempty prefix word w with endpoint y and cumulative K,R, RN-24/25 give v2(n-c_w)>=K+1, v3(n-c_w)=0, v3(y-c_w)=R, v2(y-c_w)>=1. Thus
+
+    H(c_w) >= max( 2^(K+1)/(n+1), 2*3^R/(y+1) ).
+
+There is no fixed finite bounded-height dictionary of cumulative periodic anchors for arbitrarily long actual prefixes of a fixed ternary root (even if its trajectory has already reached 1 and the word is extended with the trivial block). This is a stronger obstruction to forgetting chronology than a fixed-reference residence bound. It does NOT preclude a finite dictionary of LOCAL anchors, and does not exclude periodicity or escape: the cumulative anchor changes as one records a longer prefix from the original root. A proposed proof must explain which information can be compressed without silently treating the cumulative reference as a bounded state.
+
+Concrete seam family: u is h copies of (2,1), c_u=-5, and v=(5,1), c_v=-211/179. Then a=b=2 and the composite height obeys H(e)>=2^(3h+2)*9/10 for all h>=1. Two fixed local reference heights 5 and 211 generate unbounded cumulative reference height. This does not require a positive source to repeat indefinitely: finite positive lane realizations of the marked word exist by RN-32's CRT cylinder (and terminating realizations by FO-04). The result is about the legitimate rational anchor of the marked concatenation.
+
+At 27->31 the new anchor height is 211; the actual numerator displacement 5760 is exactly 2^7*3^2*5. The binary refill therefore has a real integer factor ledger. In this example 2^7*3²=1152<=5760<=211*32. Both the p-adic clock and the rational numerator/denominator costs must be retained. The open problem is to produce a summable global budget or an actual strict smaller-root witness, not just the local inequalities. No global bound or Collatz proof.
+
+Exact independent BigInt verification (phase_height_probe.mjs): 2,256 unequal ordered single-block pairs; 16,386 cumulative root prefixes (2,731 lane roots, six blocks each); 16,127 nonzero local reference price checks; twelve explicit -5-prefix/Mersenne suffix anchor heights. Executed in JS isolate, byte-matched remote Git blob a2743ed690d968838a43bd72c8602ea417df8868, raw phase_height_receipt.json. Counts are finite regression, not proof of any asymptotic trajectory law.
 
 ## Validation / exact scope
 
