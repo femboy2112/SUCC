@@ -169,6 +169,10 @@ Frodo: literal source and chronological activations. Sam: peeled payload, carry 
 
 [PRINCIPIA ACTIVATIONIS VIRTUALIS RN-38–45](VIRTUAL_ACTIVATION_FIELD.md) constructs exact residue-channel Green refinement and Gamma/Oily scale corrections, source-atom concentration, the marked Collatz Gamma incidence, exact visible/hidden Schur boundary action, and a sharp known-edge wavefront connectivity discriminator. The 5x+1 shared-anchor countercontrol and zero counting-space spectral gap separate arithmetic certificates from phase-only connectivity. Global source-conditioned coverage remains OPEN. Two exact JS banks and executed Python dense-oracle receipts retained.
 
+## Continuation: marked adelic arithmetic boundaries
+
+[PRINCIPIA LIMITIS ADELICI RN-46–54](ADELIC_BOUNDARY.md) proves the full normalized ternary unit image via a bounded binary gap compiler, exact prefix annuli, integral lifetime and terminal orientation, source-alias shells, a reference entropy ledger, simultaneous real/ternary boundary separation, the source-marked finite-connection equivalence, and the conditional whole-block root-grade compiler with binary accumulation poles. The global marked coverage assertion remains OPEN; unmarked source identification is REFUTED. Executed Python Fraction, direct modular census, literal replay and mutation receipts retained in [BOUNDARY_RECEIPT.md](BOUNDARY_RECEIPT.md).
+
 ## Reproduction
 
 Standalone exact BigInt probe: node probe.mjs. Independent literal-clock oracle: python multiblock_probe.py. See [receipt](RECEIPT.md). Full checkout/provenance/Lean/root test suite and hosted CI are not established by this connector session. No edits to imported, archival, canonical or workflow files; draft integration only.
