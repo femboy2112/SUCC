@@ -181,6 +181,10 @@ Frodo: literal source and chronological activations. Sam: peeled payload, carry 
 
 [PRINCIPIA CHEBYSHEVII LIMITIS RN-61–67](CHEBYSHEV_BOUNDARY_CAPTURE.md) gives the real primitive polynomial tower and cumulative first-hit factorization, single-bit orientation transport, uniform-condition Gram and minimal-degree cardinal decoder, exact dyadic-pole energy removal, a finite source/degree-dependent Chebyshev residual capture threshold, and a fixed-boundary counterfeit and inverse-square band-edge law. PROVED LOCAL; universal moving-threshold capture OPEN. [Executed exact receipt](CHEBYSHEV_CAPTURE_RECEIPT.md).
 
+## Continuation: Chebyshev shadow descent and Main XXXI handoff
+
+[PRINCIPIA DESCENSUS CHEBYSHEVII RN-68–74](CHEBYSHEV_SHADOW_DESCENT.md) proves the orientation-selected phase/2-adic proximity comparison, constant height-weighted spectral gap, exact near-miss shadow descent with compression exponent `1-log2(3)/2`, local r>=7 and original-source contraction criteria, and hostile root/Mersenne/27–31 controls. Universal selected-source growth/deep-agreement coverage remains OPEN; smaller-unit descent alone does not discharge root-only induction. [Exact execution receipt](CHEBYSHEV_SHADOW_RECEIPT.md). [Main XXXI integration handoff](HANDOFF_MAIN_XXXI.md) inventories the three outstanding draft donors and their qualified frontiers.
+
 ## Reproduction
 
 Standalone exact BigInt probe: node probe.mjs. Independent literal-clock oracle: python multiblock_probe.py. See [receipt](RECEIPT.md). Full checkout/provenance/Lean/root test suite and hosted CI are not established by this connector session. No edits to imported, archival, canonical or workflow files; draft integration only.
