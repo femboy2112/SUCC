@@ -157,6 +157,10 @@ Frodo: literal source and chronological activations. Sam: peeled payload, carry 
 
 [PRINCIPIA RADICUM RN-17–21](TERNARY_ROOTS.md) builds on the existing FOLIORUM and DIAGONALIS root grammar: finite exponent caps for exact inverse-depth minima, a ternary phase lower envelope, and an explicit terminating family defeating every fixed accelerated-clock asynchronous aperture. [Whole-block root compiler RN-22–23](BLOCK_ROOT_COMPILER.md) proves saturated ternary-factor root classification and exact variable-time block minima, including a finite incumbent construction on the sufficient lane. The two clocks are not interchangeable; universal certificate coverage remains OPEN. Executed BigInt and separate Python oracle receipts retained.
 
+## Continuation: signed and fractional phase coupling
+
+[PRINCIPIA PHASIUM RECIPROCARUM RN-24–29](SIGNED_PHASE_COUPLING.md) gives an injective periodic-anchor address for positive root inverse histories, an exact signed reciprocal denominator-debt classifier, the negative -5 block reference and its 27/31 phase exit, arbitrarily deep actual terminating whole-block witnesses, and the exact lane horizon for 27. Negative and fractional companions are legal phase transports, not positive convergence witnesses. The general uniform asynchronous block horizon remains OPEN. BigInt and disjoint Python Fraction receipts retained.
+
 ## Reproduction
 
 Standalone exact BigInt probe: node probe.mjs. Independent literal-clock oracle: python multiblock_probe.py. See [receipt](RECEIPT.md). Full checkout/provenance/Lean/root test suite and hosted CI are not established by this connector session. No edits to imported, archival, canonical or workflow files; draft integration only.
