@@ -63,7 +63,7 @@ python scripts/ordinal_succ_report_probe.py
 | `verify_provenance.py` | rc 0 (SOURCE_PROVENANCE_VERIFIED) |
 | `observer_foundations_probe.py` | rc 0 |
 | `ordinal_succ_report_probe.py` | rc 0 |
-| `unittest discover -s tests` | PENDING — authoritative full-suite run on this exact content head; see [receipts/gates summary](receipts/) |
+| `unittest discover -s tests` | rc 0 — `Ran 15162 tests in 2593.474s` → `OK` (0 failures, 0 errors), 2601 s wall; run on content head `fd3a9e64` (tested-equals-deployed; same 15162 count as the Main XXX base, as `tests/` is byte-identical to `4830c1ee`); see [gates summary](receipts/gates_fd3a9e64/summary.txt) and [unittest verdict](receipts/gates_fd3a9e64/unittest_verdict.txt) |
 
 The donors and documentation change no code under `observational_succ/`,
 `tests/` or `scripts/`; the only tests whose real inputs changed are the three

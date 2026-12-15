@@ -1,5 +1,11 @@
 # Wiki publication and coverage
 
+## Main XXXI · status
+
+The Main XXXI repository integration is complete at content head `fd3a9e64` on the integration branch `integration/succ-main-xxxi-principia-synthesis-2026-12-14`, validated and submitted to `main` through the Main XXXI integration PR. The separately hosted [GitHub wiki](https://github.com/femboy2112/SUCC/wiki) remains at the **Main XXX edition** `f68d4d27b14939c81cfa93c0ebee566dd7bd610f` described below; it has **not** been re-rendered or re-published for Main XXXI. The in-repo `docs/wiki/` pages are the Main XXX render and remain valid for that edition.
+
+Until a Main XXXI wiki edition is rendered and published, the authority for Main XXXI results is the repository: the [claim ledger](CLAIM_LEDGER.md), the [Main XXXI dossier](integration/main_xxxi/README.md) and its [claim audit](integration/main_xxxi/CLAIM_AUDIT.md) and [frontier](integration/main_xxxi/FRONTIER.md). Publishing a Main XXXI wiki edition (editing the wiki-repo source pages, extending the [origin crosswalk](wiki/Bookset-Origin-Crosswalk.md) to the four new origins #928/#929/#930 and SYNTHESIS_XXXI, bumping the coverage count from 280 to 284, re-rendering and bundling) is a separate, outward step that is prepared but not yet performed. This note will record the native revision, tree and checks once that edition is published and verified, matching the Main XXX block below.
+
 ## Main XXX · edition
 
 [Read the encyclopedia](wiki/Home.md) · [Bookset](wiki/The-Complete-PRINCIPIA-Bookset.md) · [Manuscript crosswalk](wiki/Bookset-Origin-Crosswalk.md) · [Research sources](principia/REGISTRY.md) · [Dossier](integration/main_xxx/README.md)
