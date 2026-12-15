@@ -35,3 +35,11 @@ No imported originals, core defaults, headline status or formal toolchain change
   [validation](EHHS_VALIDATION.md). These are typed arithmetic/model
   results; authentic source-derived stiffness, reservoir, geodesic
   and selected R1 remain open.
+- [OBJECTIVITATIS IV — MATERIALIS CUCC](MATERIAL.md): OB-23–31,
+  literal four-pole spring cell and fidelity geometry, Gamma/Oily finite
+  parts, actual rail Schur stiffness, preregistered stable-sector
+  crucible, clock normalization, logarithmic metric degeneration,
+  compliance contrast gate and arithmetic density of states.
+  [Probe](material_probe.py) · [receipt](MATERIAL_RECEIPT.json) ·
+  [validation](MATERIAL_VALIDATION.md). Authentic source-to-geometry
+  intertwiner and selected asymptotic stability remain open.
