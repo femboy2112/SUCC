@@ -59,3 +59,11 @@ No imported originals, core defaults, headline status or formal toolchain change
   [Probe](attractor_probe.py) · [receipt](ATTRACTOR_RECEIPT.json)
   · [validation](ATTRACTOR_VALIDATION.md). Authentic finite-stress
   phase-sector occupation remains OPEN.
+- [OBJECTIVITATIS VII — CONTACTUS CUCC](CONTACT.md): OB-50–58,
+  causal precision lifetime/transfer, exact rooted precision front,
+  phase-stress covariance and polynomial-height reference reservoir,
+  distributed small-action lock and hard source-contact entropy
+  firewall; weaker R1 comparand gate and exact cofactor carry-stress representation.
+  [Probe](contact_probe.py) · [receipt](CONTACT_RECEIPT.json)
+  · [validation](CONTACT_VALIDATION.md). Authentic carry interference
+  and selected reservoir remain OPEN.
