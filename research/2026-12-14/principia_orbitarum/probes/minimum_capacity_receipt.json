@@ -1,0 +1,129 @@
+{
+  "exact_check_invocations": 165083,
+  "nodes": [
+    {
+      "n": 5,
+      "k": 3,
+      "lower_min": 4,
+      "scalar_max": 5,
+      "packing_max": 1,
+      "candidates": 0,
+      "updates": 0,
+      "cycles": [],
+      "rejection_counts": {},
+      "details": []
+    },
+    {
+      "n": 8,
+      "k": 5,
+      "lower_min": 17,
+      "scalar_max": 31,
+      "packing_max": 25,
+      "candidates": 2,
+      "updates": 9,
+      "cycles": [],
+      "rejection_counts": {
+        "below_minimum": 2
+      },
+      "details": [
+        {
+          "seed": 19,
+          "steps": 4,
+          "reason": "below_minimum"
+        },
+        {
+          "seed": 23,
+          "steps": 5,
+          "reason": "below_minimum"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "k": 10,
+      "lower_min": 9,
+      "scalar_max": 31,
+      "packing_max": 19,
+      "candidates": 2,
+      "updates": 9,
+      "cycles": [],
+      "rejection_counts": {
+        "below_minimum": 2
+      },
+      "details": []
+    },
+    {
+      "n": 27,
+      "k": 17,
+      "lower_min": 26,
+      "scalar_max": 146,
+      "packing_max": 121,
+      "candidates": 16,
+      "updates": 194,
+      "cycles": [],
+      "rejection_counts": {
+        "no_return": 5,
+        "below_minimum": 11
+      },
+      "details": []
+    },
+    {
+      "n": 46,
+      "k": 29,
+      "lower_min": 40,
+      "scalar_max": 386,
+      "packing_max": 343,
+      "candidates": 51,
+      "updates": 610,
+      "cycles": [],
+      "rejection_counts": {
+        "below_minimum": 49,
+        "no_return": 2
+      },
+      "details": []
+    },
+    {
+      "n": 65,
+      "k": 41,
+      "lower_min": 87,
+      "scalar_max": 1192,
+      "packing_max": 1133,
+      "candidates": 174,
+      "updates": 1758,
+      "cycles": [],
+      "rejection_counts": {
+        "below_minimum": 172,
+        "no_return": 2
+      },
+      "details": []
+    },
+    {
+      "n": 485,
+      "k": 306,
+      "lower_min": 978,
+      "scalar_max": 99780,
+      "packing_max": 99323,
+      "candidates": 16392,
+      "updates": 162253,
+      "cycles": [],
+      "rejection_counts": {
+        "below_minimum": 16392
+      },
+      "details": []
+    }
+  ],
+  "rational_hostile_cycle": [
+    "19/5",
+    "31/5",
+    "49/5",
+    "76/5",
+    "38/5"
+  ],
+  "hostile_unit_residues": [
+    4,
+    1,
+    4,
+    1,
+    3
+  ]
+}

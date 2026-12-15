@@ -1,5 +1,7 @@
 # PRINCIPIA CYCLORUM — 31, odd-run resonances, and other-prime cycle interference
 
+> **Status update — PRINCIPIA ORBITARUM:** [OR-01](../principia_orbitarum/THEOREMS.md#or-01-universal-central-descent-and-the-trivial-cycle-discount-proved-local) now proves the central exact-two non-descent statement at every positive central depth, with sharp 5/6 contraction for all other positive integer starts. The finite-only and universal-central-open wording below records the earlier research state and is superseded on that point. Global cycle exclusion and all-seed convergence remain open; all earlier receipts are preserved.
+
 2026-12-14. Additive continuation of PYRAMIDIS at 35928966621d311db0b910ee8e75edaa7ccaa903, draft #929. User requested complete study of seed 31 and Fable's audit of rarity and the cycle modulus.
 
 - CY-01 corrects the research priority: the central failure fraction in PY-07b is indeed beaten by elementary exponential counting. The conditional spectral/lift theorem remains substantially stronger than that fraction statement alone. Threshold scan extends the exact central failure control through height 80.

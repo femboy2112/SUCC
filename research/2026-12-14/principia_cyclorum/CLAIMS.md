@@ -1,5 +1,7 @@
 # Claim ledger
 
+> **Status update — PRINCIPIA ORBITARUM:** [OR-01](../principia_orbitarum/THEOREMS.md#or-01-universal-central-descent-and-the-trivial-cycle-discount-proved-local) now proves the central exact-two non-descent statement at every positive central depth, with sharp 5/6 contraction for all other positive integer starts. The finite-only and universal-central-open wording below records the earlier research state and is superseded on that point. Global cycle exclusion and all-seed convergence remain open; all earlier receipts are preserved.
+
 | Claim | Status | Boundary / test |
 |---|---|---|
 | CY-01 central exponential rarity | Disclosed | Elementary threshold and injection; dominates prior corollary, does not refute prior Fourier theorem. |

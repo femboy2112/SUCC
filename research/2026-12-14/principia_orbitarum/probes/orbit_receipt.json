@@ -1,0 +1,178 @@
+{
+  "checks": {
+    "cokernel_functional": 508,
+    "commutation_only_countermodel": 1,
+    "denominator_sector_ranks": 99,
+    "endpoint_swap": 45,
+    "free_rotation_trace": 7285,
+    "gamma_rational_identity": 1240,
+    "in_orbit_swap": 658,
+    "matrix_determinant": 254,
+    "matrix_solution": 254,
+    "mechanical_integer_exception": 80,
+    "mechanical_reduced_denominator": 12720,
+    "mechanical_rotation_and_gcd": 31220,
+    "moment_identity": 291,
+    "origin_defect": 291,
+    "rotation_affine": 8190,
+    "rotation_denominator": 8190,
+    "smith_normal_form": 254,
+    "spectral_polynomial": 97
+  },
+  "mechanical_max_length": 160,
+  "partial_denominator_control": {
+    "D": 55,
+    "denominator": 11,
+    "gcd": 5,
+    "k": 2,
+    "n": 6,
+    "states": [
+      "1/11",
+      "7/11",
+      "16/11",
+      "8/11",
+      "4/11",
+      "2/11"
+    ],
+    "word": "110000"
+  },
+  "primitive_strata": [
+    {
+      "k": 1,
+      "n": 4,
+      "primitive_denominator_words": {
+        "13": 4
+      }
+    },
+    {
+      "k": 2,
+      "n": 4,
+      "primitive_denominator_words": {
+        "7": 4
+      }
+    },
+    {
+      "k": 3,
+      "n": 4,
+      "primitive_denominator_words": {
+        "11": 4
+      }
+    },
+    {
+      "k": 1,
+      "n": 5,
+      "primitive_denominator_words": {
+        "29": 5
+      }
+    },
+    {
+      "k": 2,
+      "n": 5,
+      "primitive_denominator_words": {
+        "23": 10
+      }
+    },
+    {
+      "k": 3,
+      "n": 5,
+      "primitive_denominator_words": {
+        "5": 10
+      }
+    },
+    {
+      "k": 4,
+      "n": 5,
+      "primitive_denominator_words": {
+        "49": 5
+      }
+    },
+    {
+      "k": 1,
+      "n": 6,
+      "primitive_denominator_words": {
+        "61": 6
+      }
+    },
+    {
+      "k": 2,
+      "n": 6,
+      "primitive_denominator_words": {
+        "11": 6,
+        "55": 6
+      }
+    },
+    {
+      "k": 3,
+      "n": 6,
+      "primitive_denominator_words": {
+        "37": 18
+      }
+    },
+    {
+      "k": 4,
+      "n": 6,
+      "primitive_denominator_words": {
+        "17": 12
+      }
+    },
+    {
+      "k": 5,
+      "n": 6,
+      "primitive_denominator_words": {
+        "179": 6
+      }
+    },
+    {
+      "k": 1,
+      "n": 8,
+      "primitive_denominator_words": {
+        "253": 8
+      }
+    },
+    {
+      "k": 2,
+      "n": 8,
+      "primitive_denominator_words": {
+        "247": 24
+      }
+    },
+    {
+      "k": 3,
+      "n": 8,
+      "primitive_denominator_words": {
+        "229": 56
+      }
+    },
+    {
+      "k": 4,
+      "n": 8,
+      "primitive_denominator_words": {
+        "25": 8,
+        "35": 16,
+        "175": 40
+      }
+    },
+    {
+      "k": 5,
+      "n": 8,
+      "primitive_denominator_words": {
+        "13": 56
+      }
+    },
+    {
+      "k": 6,
+      "n": 8,
+      "primitive_denominator_words": {
+        "473": 24
+      }
+    },
+    {
+      "k": 7,
+      "n": 8,
+      "primitive_denominator_words": {
+        "1931": 8
+      }
+    }
+  ],
+  "total_exact_checks": 71677
+}

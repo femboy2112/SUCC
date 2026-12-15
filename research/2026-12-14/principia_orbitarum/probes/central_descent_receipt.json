@@ -1,0 +1,29 @@
+{
+  "31_first_one": [
+    67,
+    39,
+    11
+  ],
+  "31_min_parity_surplus_through_200": 1,
+  "beta": 0.5757166424934449,
+  "checks": {
+    "31_no_central_prefix": 2,
+    "central_exact_exceptions": 16581,
+    "central_five_sixths": 16517,
+    "lower_half_descent": 129262,
+    "quantitative_discount": 262144,
+    "rational_control": 3,
+    "seed_sensitive_barrier": 14239,
+    "source_and_sharpness_controls": 3,
+    "universal_ratio": 262144,
+    "wider_cone": 183233
+  },
+  "rational_control": [
+    "5/7",
+    "11/7",
+    "20/7",
+    "10/7",
+    "5/7"
+  ],
+  "total": 884128
+}
