@@ -106,6 +106,12 @@ This is equivalent to selected equidistribution (GA-22). It is a restatement, no
 
 **RH.** The Riemann hypothesis is a separate program. An external Lean proof by Alpöge (2026-11-20) is certified by the Lean FRO and the Mathlib Initiative. It has not been refereed in human form, and SUCC did not replay it. SUCC's own `RH_PROVED` stays NO ([status](../../docs/RH_HANDOFF.md#external-rh-status-checked-2026-12-14)).
 
+## Main XXXI · The genuine BBP orbit, matched to π
+
+Main XXXI's π content is the BBP strand of [PONTIS EX CUCC #929](https://github.com/femboy2112/SUCC/blob/49251839c47315893104befffb5d7512a16be336/research/2026-12-14/principia_gammae/README.md) (prefixes DI, DS, PU, LA, CJ). Its central result, DI-05, derives the genuine four-pole BBP source orbit and proves it **equidistribution-equivalent** to the true π base-16 digit orbit — with no zero positions and no random digits used. DI-04 gives the exact normality criterion as a cofinal $`D_{N,L}/L\to0`$; PU, LA and DS give primary prime-rail mixing with high/low band cancellation and a middle-band wall. All **PROVED LOCAL**, and all **criteria**.
+
+The wall is unchanged. The required Weyl decay — the source-matched entropy debt (CH) for the literal BBP source (DI-07) — is **OPEN**, and the joint four-pole carry/complement cancellation across the poles, distinct from per-rail mixing (the PU/LA middle band), is **OPEN**. The caution is kept exactly: no normality is claimed, and none is inferred from marginal mixing, reference entropy or affinity (the $`a\,\mathrm{Haar}+(1-a)\delta_0`$ control kills "affinity implies normal"). Base-16 normality implies base-2 only. π base-16 normality stays **OPEN**.
+
 [The precise ladder](The-Frontier-Ladder-R0-R1-and-TARGET-PS.md) · [Carries and winding](Authenticated-BBP-and-Selected-Winding.md) · [The separate RH program](The-Riemann-Connection.md)
 
 ---

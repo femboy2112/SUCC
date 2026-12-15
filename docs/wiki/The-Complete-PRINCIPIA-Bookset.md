@@ -63,6 +63,8 @@ The bookset has a clear chronological spine. Each stage inherits a problem from 
 - **[Collatz and coverage](Bookset-Vol-VI-Collatz-and-Coverage.md).** REDITUS XC-03 shows that the winding sieve's minimal-source part tends to zero iff positive Collatz holds. That is a criterion, not a reduction. The alias-tail limit $`2/(3\pi^2)`$ is a CONJECTURE, and the radix-four analogue of Tao's Proposition 1.14 is REFUTED.
 - **[Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md).** Forcing-level arguments are seed-blind (XB-01). A source-specific anti-locking bound holds CONDITIONAL on Mahler and Zeilberger–Zudilin (XB-03). The remaining wall is a density statement such as (CH).
 
+**Main XXXI · PRINCIPIA SYNTHESIS CUCC.** Main XXXI brings three further packets — #928 NUMMI, #929 PONTIS EX CUCC and #930 RENORMALIZATIONIS — onto the Main XXX base and adds one research packet, PRINCIPIA SYNTHESIS XXXI. Every donor file is kept byte for byte, and a per-packet adversarial audit found no overclaim (its reviewers were same-model agents, so that is a consistency check, not independent human review). The headline result is SYNTHESIS XXXI's exact-transport source-below gate $`T^r(u)<n`$, which strictly dominates the RENORMALIZATIONIS integer gate and extends it to $`r=1`$ — a sharper **local** Collatz certificate, read in Part 8. The cycle strand of #929 proves the universal central-node exact-two descent and counts integer cycles through an integrality projector, keeping rational periodic-word counts distinct from integer cycles; #928's completed-Weil / Yoneda pinbed is equivalent to RH as a cofinal test, not a proof. Universal Collatz, π normality, RH and physical ER=EPR stay **OPEN**, and `RH_PROVED` stays NO. See the [Main XXXI dossier](../../docs/integration/main_xxxi).
+
 ## The reading path, in order
 
 Read the parts top to bottom; each page carries **← Previous / Next →** links, so you can move through the whole Principia without returning here. **▶ Begin: [Part 1 · The Ancestral Root](Bookset-Vol-0-The-Ancestral-Root.md).**
@@ -78,7 +80,7 @@ Read the parts top to bottom; each page carries **← Previous / Next →** link
 | 7 | [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md) | A static carrier, evolving frames, uncertainty, relative curvature, hidden feedback and horizon access. Main XXX: retrieval cost, the EHHS chain and the flywheel verdict. |
 | 8 | [Collatz and coverage](Bookset-Vol-VI-Collatz-and-Coverage.md) | Directed paths, fixed clocks, return denominators and the missing height bound for a selected integer. Main XXX: winding, minimal sources and rational anchors. |
 | 9 | [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md) | Fair-bit and Gaussian generation, marked BBP transport, prime projections and the remaining signed correlation. Main XXX: seed-blindness, anti-locking and the density wall. |
-| 10 | [Origin Crosswalk](Bookset-Origin-Crosswalk.md) | One route for each of the 280 registry origins, with links to the manuscripts. |
+| 10 | [Origin Crosswalk](Bookset-Origin-Crosswalk.md) | One route for each of the 284 registry origins, with links to the manuscripts. |
 
 ---
 

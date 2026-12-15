@@ -1,5 +1,21 @@
 # Current Research Frontiers
 
+## Main XXXI: PRINCIPIA SYNTHESIS CUCC (2026-12-15)
+
+Main XXXI merged three donors — #928 NUMMI (RH and completed zeta), #929 PONTIS EX CUCC (EHHS/ER=EPR, Collatz cycles and BBP/π) and #930 RENORMALIZATIONIS (Collatz boundary geometry) — onto the Main XXX base, and added the integration round's own packet, PRINCIPIA SYNTHESIS XXXI. The [Main XXXI claim audit](../../docs/integration/main_xxxi/CLAIM_AUDIT.md) is authoritative for every donor claim; a per-packet adversarial audit (one reviewer per packet) returned zero overclaim or caution flags, and no headline status moved. Sixteen reused identifier prefixes are cited by packet path, for example `principia_gammae OR-01`, and never renumbered.
+
+The sharpest new tool is **SYNTHESIS XXXI's exact-transport source-below gate** $`T^r(u)<n`$: computed from RENORMALIZATIONIS's closed form, it strictly dominates the integer gate $`(n-2)^2 4^r>9u^2 3^r`$ and extends it to $`r=1`$, a sharper *local* Collatz certificate with 0 dominance violations across 10,566,359 deep-shadow events. It is not a convergence proof — SX-04 refutes "source-below at the first deep near-miss for every $`n>2`$", and 2.21% of deep near-misses are local-only.
+
+### The next campaign, in priority order
+
+The [Main XXXI frontier](../../docs/integration/main_xxxi/FRONTIER.md) states the live obligations. In priority order:
+
+1. **Collatz: the selected-source growth / deep-agreement estimate.** Prove that for every integer source $`n>2`$ some actual prefix satisfies exact capture or the source-below gate $`T^r(u)<n`$ — bound the forward height against the attained shadow depth so the gate fires below $`n`$. A proof closes Collatz by strong induction, subject to the RN-20 root-only guard. SX-02 quantifies the current gap. Status: **OPEN**.
+2. **π: the digit-change density input (CH).** The authentic forced-orbit Weyl decay / source-matched entropy debt for the literal BBP source (DI-07), distinct from per-rail mixing. DI-05 proves the BBP orbit equidistribution-equivalent to the π digit orbit; the decay is the single missing estimate. Status: **OPEN**.
+3. **RH: signed source-complete reachability.** Pay the signed first-prime cancellation — bound the signed remainder rather than rename Weil positivity (PA-04, the CH signed-pair wall). `RH_PROVED` stays NO, independent of the external Lean claim; no nontrivial zero positions enter any construction. Status: **OPEN**.
+4. **EHHS: second-order native response and the missing intertwiner.** The regulated second-order Einstein / retarded-kernel response with conservation and contact terms (PX-09), and an observation- and causality-preserving map from the PONTIS continuum to the arithmetic solenoid (PX-10). No physical ER=EPR or spacetime emergence is claimed. Status: **OPEN**.
+5. **Collatz: the uniform cycle projector.** Prove $`\mathrm{Tr}(\Pi_0^{nt}E_l)<1`$ for every admissible $`(n,k)`$, surviving the denominator countermodels and the $`31`$ trajectory (OR-07). Status: **OPEN**.
+
 ## Main XXX: the returning carrier (2026-12-14)
 
 Main XXX merged fourteen draft donor PRs (#912, #914–#926) into main without editing any donor file, and added one new research packet, [PRINCIPIA REDITUS](../../research/2026-12-14/principia_reditus/README.md), with three tracks: Collatz minimal sources (XC), the PONTIS flywheel (XP) and the BBP zero seed (XB). The [Main XXX claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md) is authoritative for the status and wording of every donor claim. The audit found no donor proof wrong. The defects it found are labels, receipts and identifier collisions, including one false receipt value. All auditors were same-model agents, so their agreement is a consistency check, not independent human review. The integration record is the [Main XXX dossier](../../docs/integration/main_xxx/README.md).

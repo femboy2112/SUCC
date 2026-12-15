@@ -206,6 +206,40 @@ The audit corrects two readings.
 
 [Proof obligations and corrections](../../docs/COLLATZ_FRONTIER.md) · [How finite reachability works](Bookset-Vol-0-The-Ancestral-Root.md)
 
+## Main XXXI · The exact transport and the boundary it sharpens
+
+**Universal Collatz remains open.** Main XXXI merged the Collatz boundary geometry of [RENORMALIZATIONIS #930](https://github.com/femboy2112/SUCC/blob/0471cb4d51950b8d5555d2bf1195ee6fe053979d/research/2026-12-14/principia_renormalizationis/README.md) (prefix RN, RN-01–74) and the cycle strand of [PONTIS EX CUCC #929](https://github.com/femboy2112/SUCC/blob/49251839c47315893104befffb5d7512a16be336/research/2026-12-14/principia_gammae/README.md) (prefixes OR, CY), and added the integration round's own packet [SYNTHESIS XXXI](https://github.com/femboy2112/SUCC/blob/af1b2e90a3dfc84248dcc9fdcb0da464e1714eb8/research/2026-12-14/principia_synthesis_xxxi/README.md) (prefix SX). The authoritative reading of every claim is the [Main XXXI claim audit](../../docs/integration/main_xxxi/CLAIM_AUDIT.md). As in Main XXX, the strong results here are **local certificates**, labelled as such, not progress on the conjecture.
+
+### An exact transport, and a gate that fires in strictly more cases
+
+RENORMALIZATIONIS writes the shortened map through a whole-block convolution compiler and reciprocal peeling, and analyses one orientation-selected Chebyshev shadow. Its height-weighted gap is the constant $`u\cdot\lvert 2\,x_{\rm phase}(u)-1\rvert\ge 2/9`$ on odd layers, from which RN-68–74 derive the exact transport $`T^r(u)=t+3^{e}k`$ and the integer-only **source-below gate** $`(n-2)^2\,4^r > 9\,u^2\,3^r`$ for $`r\ge2`$, obtained by squaring $`3u(\sqrt3/2)^r < n-2`$. When it fires, a forward height $`u`$ reached after a shadow of depth $`r`$ is provably below the original source $`n`$. **PROVED LOCAL.** RN-06 **REFUTES** universal one-block descent: for odd $`r\ge3`$ the Mersenne source $`2^r-1`$ expands ($`31\to121`$), so no single block descends everywhere.
+
+SYNTHESIS XXXI replaces the squared bound with the exact-transport value itself. SX-01 computes $`T^r(u)`$ from RN-70's closed form and tests the direct gate $`T^r(u) < n`$. This gate **strictly dominates** the integer gate — every firing of $`(n-2)^2 4^r > 9u^2 3^r`$ is a firing of $`T^r(u)<n`$ — and it **extends to $`r=1`$**, where the squared bound does not apply. The closed form matches direct iteration on all $`u\le4000`$ (0 mismatches), and across **10,566,359** deep-shadow events on odd seeds $`3\ldots500000`$ there are **0 dominance violations**. The sharpening is strict: at $`n=3,\,u=8,\,r=2`$ the exact gate gives $`T^2(8)=2<3`$ while the squared gate asks the false $`16 > 5184`$. **PROVED LOCAL.**
+
+What the sharper gate does **not** do is close anything. It is a stronger *local* certificate, not a universal one. SX-02 (OBSERVED, range-bounded) measures that of the deep near-miss events, 89.22% give source-below descent, 2.21% are local-only — a genuine descent that is not below $`n`$ — and 8.57% give no descent, the odd small-$`r`$ gap in RN-70. SX-04 **REFUTES** the proposed rank "every $`n>2`$ is source-below-certified at its first deep near-miss"; the local-only and Mersenne witnesses are counterexamples. Local descent is not descent below the original source, and the smaller-root — not smaller-unit — induction guard of RN-20 is retained. A proof that the gate fires below $`n`$ for *every* source would close Collatz by strong induction. **OPEN.**
+
+The controls reproduce exactly: $`107`$ at $`r=6`$ grows to $`137`$, so the $`r\ge7`$ threshold cannot drop to $`r\ge6`$; $`27`$ and $`31`$ both reach $`u=2308`$ at $`r=8`$ with an eight-step shadow landing at $`244`$, a local descent that is **not** source-below ($`244>27,31`$); the Mersenne prefixes hold shadow depth $`2`$ and never fire.
+
+### Which integer cycles the projector can see
+
+The cycle strand of PONTIS EX CUCC sharpens the earlier finite central-node results to a universal statement. OR-01 proves that at every central Pascal node $`n=2k`$, exactly the two seeds $`1`$ and $`2`$ fail to descend and every other positive-integer lift descends, with sharp contraction $`x_{2k}\le(5/6)x_0`$ for $`x_0>2`$ — superseding the earlier "exact-two through height 80". OR-04 proves that $`\mathrm{Tr}(\Pi_0 E_l)`$ counts the **primitive positive integer** cycles at $`(n,k)`$ through the integrality projector $`\Pi_0 = 1_{D\,\mid\,c(w)}`$, and OR-05 recovers Knight's 2026 high-cycle exclusion. The caution is kept exactly: rational periodic-word counts are **not** identified with integer-cycle counts — the $`19/5`$ five-state control has residue collisions but no integral point. OR-07 leaves the uniform projector-vanishing, hence the absence of nontrivial cycles, OPEN; $`31`$ never reaches the central line, so central descent alone is not a convergence criterion. **PROVED LOCAL; universal Collatz OPEN.**
+
+### Status after Main XXXI
+
+| Result | Status |
+|---|---|
+| RN-01–05 block compiler; RN-71 integer gate $`(n-2)^2 4^r>9u^2 3^r`$ | PROVED LOCAL |
+| RN-06, universal one-block descent | REFUTED (Mersenne $`2^r-1`$) |
+| SX-01, exact-transport gate $`T^r(u)<n`$ dominates RN-71 and extends to $`r=1`$ | PROVED LOCAL (sharper local certificate) |
+| SX-02, deep near-miss split 89.22% / 2.21% / 8.57% | OBSERVED (range-bounded) |
+| SX-04, source-below at first deep near-miss for every $`n>2`$ | REFUTED (local-only, Mersenne) |
+| OR-01, central-node exact-two descent with $`5/6`$ contraction | PROVED LOCAL (universal at central nodes) |
+| OR-04/05, integer-cycle count via $`\Pi_0`$; Knight exclusion | PROVED LOCAL; rational-word counts $`\ne`$ integer cycles |
+| OR-07, uniform cycle-projector vanishing | OPEN |
+| Universal Collatz, nontrivial positive cycles, divergent orbits | **OPEN** |
+
+[Main XXXI claim audit](../../docs/integration/main_xxxi/CLAIM_AUDIT.md) · [Collatz frontier](../../docs/COLLATZ_FRONTIER.md) · [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md)
+
 ---
 
 *Part 8 of 10 · ← [Geometry and observers](Bookset-Vol-V-Geometry-and-Observers.md) · [Contents](The-Complete-PRINCIPIA-Bookset.md) · [Whiting out and π](Bookset-Vol-VII-Whiting-Out-and-Pi.md) →*
