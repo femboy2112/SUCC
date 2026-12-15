@@ -145,6 +145,10 @@ Next lamp: construct multiblock endpoint-minimal certificates while retaining to
 
 Frodo: literal source and chronological activations. Sam: peeled payload, carry field, r/s and history. Smeagol: minimum inverse-fiber proposal. Gandalf: legality and strict height certificate. Gollum: power-only aliases, Haar substitution and the expanding minimal family. CUCC: common realized block with both source and endpoint, not a new independent witness.
 
+## Continuation: asynchronous clocks
+
+[RECIPROCAL CLOCKS RN-09–10](RECIPROCAL_CLOCKS.md) proves the unequal-clock common-future filtration, upstream ternary descent criterion, and the 27/31 repair, with an independent 65,536-source twelve-block census. This supersedes equal-clock-only certificate search as the broader finite instrument, without settling universal closure.
+
 ## Reproduction
 
-Standalone exact BigInt probe: node probe.mjs. See [receipt](RECEIPT.md). Full checkout/provenance/Lean/root test suite and hosted CI are not established by this connector session. No edits to imported, archival, canonical or workflow files; draft integration only.
+Standalone exact BigInt probe: node probe.mjs. Independent literal-clock oracle: python multiblock_probe.py. See [receipt](RECEIPT.md). Full checkout/provenance/Lean/root test suite and hosted CI are not established by this connector session. No edits to imported, archival, canonical or workflow files; draft integration only.
