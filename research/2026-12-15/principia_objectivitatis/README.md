@@ -43,3 +43,11 @@ No imported originals, core defaults, headline status or formal toolchain change
   [Probe](material_probe.py) · [receipt](MATERIAL_RECEIPT.json) ·
   [validation](MATERIAL_VALIDATION.md). Authentic source-to-geometry
   intertwiner and selected asymptotic stability remain open.
+- [OBJECTIVITATIS V — RAMIFICATIONIS CUCC](RENORMALIZATION.md):
+  OB-32–39, exact literal pole prefix/Haar material, bounded shell
+  path distortion, Green innovation renormalization, all-depth
+  normalized rail cover, same-prime gauge no-go, absolute cut
+  compliance and a weaker reverse-KL metric gate.
+  [Probe](renormalization_probe.py) · [receipt](RENORMALIZATION_RECEIPT.json)
+  · [validation](RENORMALIZATION_VALIDATION.md). Selected-to-metric
+  transport and native scale remain OPEN.
