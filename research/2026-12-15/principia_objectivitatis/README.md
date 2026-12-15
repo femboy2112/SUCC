@@ -51,3 +51,11 @@ No imported originals, core defaults, headline status or formal toolchain change
   [Probe](renormalization_probe.py) · [receipt](RENORMALIZATION_RECEIPT.json)
   · [validation](RENORMALIZATION_VALIDATION.md). Selected-to-metric
   transport and native scale remain OPEN.
+- [OBJECTIVITATIS VI — RESIDUI CUCC](ATTRACTOR.md): OB-40–49,
+  rooted finite-frame inverse limit, reciprocal attractor and cycle,
+  exact material Hessian/Green kernel and boundary work, critical
+  renormalized phase stress, actual rational transport, exact
+  reference stress average, rooted soft-action countermodels and hard rational contact gap.
+  [Probe](attractor_probe.py) · [receipt](ATTRACTOR_RECEIPT.json)
+  · [validation](ATTRACTOR_VALIDATION.md). Authentic finite-stress
+  phase-sector occupation remains OPEN.
