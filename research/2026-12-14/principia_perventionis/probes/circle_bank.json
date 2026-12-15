@@ -1,0 +1,1008 @@
+{
+  "status": "exact circle bank passed",
+  "gcd_gram_cases": 40000,
+  "orthogonal_innovation_cases": 1024,
+  "convention": "Unit normalized Gram K_mn=gcd\u00b2/(mn); target sqrt(2)sin(2pi x). Constant target residual always 1.",
+  "distances": [
+    {
+      "N": 1,
+      "innovation_normalized": "1",
+      "sine_distance_exact": "1 - (6/pi^2)*(1)"
+    },
+    {
+      "N": 2,
+      "innovation_normalized": "3/4",
+      "sine_distance_exact": "1 - (6/pi^2)*(4/3)"
+    },
+    {
+      "N": 3,
+      "innovation_normalized": "8/9",
+      "sine_distance_exact": "1 - (6/pi^2)*(35/24)"
+    },
+    {
+      "N": 4,
+      "innovation_normalized": "3/4",
+      "sine_distance_exact": "1 - (6/pi^2)*(35/24)"
+    },
+    {
+      "N": 5,
+      "innovation_normalized": "24/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(3/2)"
+    },
+    {
+      "N": 6,
+      "innovation_normalized": "2/3",
+      "sine_distance_exact": "1 - (6/pi^2)*(37/24)"
+    },
+    {
+      "N": 7,
+      "innovation_normalized": "48/49",
+      "sine_distance_exact": "1 - (6/pi^2)*(25/16)"
+    },
+    {
+      "N": 8,
+      "innovation_normalized": "3/4",
+      "sine_distance_exact": "1 - (6/pi^2)*(25/16)"
+    },
+    {
+      "N": 9,
+      "innovation_normalized": "8/9",
+      "sine_distance_exact": "1 - (6/pi^2)*(25/16)"
+    },
+    {
+      "N": 10,
+      "innovation_normalized": "18/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(227/144)"
+    },
+    {
+      "N": 11,
+      "innovation_normalized": "120/121",
+      "sine_distance_exact": "1 - (6/pi^2)*(1141/720)"
+    },
+    {
+      "N": 12,
+      "innovation_normalized": "2/3",
+      "sine_distance_exact": "1 - (6/pi^2)*(1141/720)"
+    },
+    {
+      "N": 13,
+      "innovation_normalized": "168/169",
+      "sine_distance_exact": "1 - (6/pi^2)*(8017/5040)"
+    },
+    {
+      "N": 14,
+      "innovation_normalized": "36/49",
+      "sine_distance_exact": "1 - (6/pi^2)*(671/420)"
+    },
+    {
+      "N": 15,
+      "innovation_normalized": "64/75",
+      "sine_distance_exact": "1 - (6/pi^2)*(10771/6720)"
+    },
+    {
+      "N": 16,
+      "innovation_normalized": "3/4",
+      "sine_distance_exact": "1 - (6/pi^2)*(10771/6720)"
+    },
+    {
+      "N": 17,
+      "innovation_normalized": "288/289",
+      "sine_distance_exact": "1 - (6/pi^2)*(32383/20160)"
+    },
+    {
+      "N": 18,
+      "innovation_normalized": "2/3",
+      "sine_distance_exact": "1 - (6/pi^2)*(32383/20160)"
+    },
+    {
+      "N": 19,
+      "innovation_normalized": "360/361",
+      "sine_distance_exact": "1 - (6/pi^2)*(10813/6720)"
+    },
+    {
+      "N": 20,
+      "innovation_normalized": "18/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(10813/6720)"
+    },
+    {
+      "N": 21,
+      "innovation_normalized": "128/147",
+      "sine_distance_exact": "1 - (6/pi^2)*(21661/13440)"
+    },
+    {
+      "N": 22,
+      "innovation_normalized": "90/121",
+      "sine_distance_exact": "1 - (6/pi^2)*(13019/8064)"
+    },
+    {
+      "N": 23,
+      "innovation_normalized": "528/529",
+      "sine_distance_exact": "1 - (6/pi^2)*(143377/88704)"
+    },
+    {
+      "N": 24,
+      "innovation_normalized": "2/3",
+      "sine_distance_exact": "1 - (6/pi^2)*(143377/88704)"
+    },
+    {
+      "N": 25,
+      "innovation_normalized": "24/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(143377/88704)"
+    },
+    {
+      "N": 26,
+      "innovation_normalized": "126/169",
+      "sine_distance_exact": "1 - (6/pi^2)*(47851/29568)"
+    },
+    {
+      "N": 27,
+      "innovation_normalized": "8/9",
+      "sine_distance_exact": "1 - (6/pi^2)*(47851/29568)"
+    },
+    {
+      "N": 28,
+      "innovation_normalized": "36/49",
+      "sine_distance_exact": "1 - (6/pi^2)*(47851/29568)"
+    },
+    {
+      "N": 29,
+      "innovation_normalized": "840/841",
+      "sine_distance_exact": "1 - (6/pi^2)*(239431/147840)"
+    },
+    {
+      "N": 30,
+      "innovation_normalized": "16/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(719063/443520)"
+    },
+    {
+      "N": 31,
+      "innovation_normalized": "960/961",
+      "sine_distance_exact": "1 - (6/pi^2)*(143905/88704)"
+    },
+    {
+      "N": 32,
+      "innovation_normalized": "3/4",
+      "sine_distance_exact": "1 - (6/pi^2)*(143905/88704)"
+    },
+    {
+      "N": 33,
+      "innovation_normalized": "320/363",
+      "sine_distance_exact": "1 - (6/pi^2)*(719987/443520)"
+    },
+    {
+      "N": 34,
+      "innovation_normalized": "216/289",
+      "sine_distance_exact": "1 - (6/pi^2)*(2161501/1330560)"
+    },
+    {
+      "N": 35,
+      "innovation_normalized": "1152/1225",
+      "sine_distance_exact": "1 - (6/pi^2)*(67583/41580)"
+    },
+    {
+      "N": 36,
+      "innovation_normalized": "2/3",
+      "sine_distance_exact": "1 - (6/pi^2)*(67583/41580)"
+    },
+    {
+      "N": 37,
+      "innovation_normalized": "1368/1369",
+      "sine_distance_exact": "1 - (6/pi^2)*(2569309/1580040)"
+    },
+    {
+      "N": 38,
+      "innovation_normalized": "270/361",
+      "sine_distance_exact": "1 - (6/pi^2)*(214231/131670)"
+    },
+    {
+      "N": 39,
+      "innovation_normalized": "448/507",
+      "sine_distance_exact": "1 - (6/pi^2)*(6858527/4213440)"
+    },
+    {
+      "N": 40,
+      "innovation_normalized": "18/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(6858527/4213440)"
+    },
+    {
+      "N": 41,
+      "innovation_normalized": "1680/1681",
+      "sine_distance_exact": "1 - (6/pi^2)*(1372207/842688)"
+    },
+    {
+      "N": 42,
+      "innovation_normalized": "32/49",
+      "sine_distance_exact": "1 - (6/pi^2)*(2745877/1685376)"
+    },
+    {
+      "N": 43,
+      "innovation_normalized": "1848/1849",
+      "sine_distance_exact": "1 - (6/pi^2)*(2746789/1685376)"
+    },
+    {
+      "N": 44,
+      "innovation_normalized": "90/121",
+      "sine_distance_exact": "1 - (6/pi^2)*(2746789/1685376)"
+    },
+    {
+      "N": 45,
+      "innovation_normalized": "64/75",
+      "sine_distance_exact": "1 - (6/pi^2)*(2746789/1685376)"
+    },
+    {
+      "N": 46,
+      "innovation_normalized": "396/529",
+      "sine_distance_exact": "1 - (6/pi^2)*(305317/187264)"
+    },
+    {
+      "N": 47,
+      "innovation_normalized": "2208/2209",
+      "sine_distance_exact": "1 - (6/pi^2)*(21072725/12921216)"
+    },
+    {
+      "N": 48,
+      "innovation_normalized": "2/3",
+      "sine_distance_exact": "1 - (6/pi^2)*(21072725/12921216)"
+    },
+    {
+      "N": 49,
+      "innovation_normalized": "48/49",
+      "sine_distance_exact": "1 - (6/pi^2)*(21072725/12921216)"
+    },
+    {
+      "N": 50,
+      "innovation_normalized": "18/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(21072725/12921216)"
+    },
+    {
+      "N": 51,
+      "innovation_normalized": "256/289",
+      "sine_distance_exact": "1 - (6/pi^2)*(126469999/77527296)"
+    },
+    {
+      "N": 52,
+      "innovation_normalized": "126/169",
+      "sine_distance_exact": "1 - (6/pi^2)*(126469999/77527296)"
+    },
+    {
+      "N": 53,
+      "innovation_normalized": "2808/2809",
+      "sine_distance_exact": "1 - (6/pi^2)*(4933406729/3023564544)"
+    },
+    {
+      "N": 54,
+      "innovation_normalized": "2/3",
+      "sine_distance_exact": "1 - (6/pi^2)*(4933406729/3023564544)"
+    },
+    {
+      "N": 55,
+      "innovation_normalized": "576/605",
+      "sine_distance_exact": "1 - (6/pi^2)*(24672282889/15117822720)"
+    },
+    {
+      "N": 56,
+      "innovation_normalized": "36/49",
+      "sine_distance_exact": "1 - (6/pi^2)*(24672282889/15117822720)"
+    },
+    {
+      "N": 57,
+      "innovation_normalized": "320/361",
+      "sine_distance_exact": "1 - (6/pi^2)*(24677532133/15117822720)"
+    },
+    {
+      "N": 58,
+      "innovation_normalized": "630/841",
+      "sine_distance_exact": "1 - (6/pi^2)*(24683531269/15117822720)"
+    },
+    {
+      "N": 59,
+      "innovation_normalized": "3480/3481",
+      "sine_distance_exact": "1 - (6/pi^2)*(715948388657/438416858880)"
+    },
+    {
+      "N": 60,
+      "innovation_normalized": "16/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(715948388657/438416858880)"
+    },
+    {
+      "N": 61,
+      "innovation_normalized": "3720/3721",
+      "sine_distance_exact": "1 - (6/pi^2)*(22198053522191/13590922625280)"
+    },
+    {
+      "N": 62,
+      "innovation_normalized": "720/961",
+      "sine_distance_exact": "1 - (6/pi^2)*(22202772592547/13590922625280)"
+    },
+    {
+      "N": 63,
+      "innovation_normalized": "128/147",
+      "sine_distance_exact": "1 - (6/pi^2)*(22202772592547/13590922625280)"
+    },
+    {
+      "N": 64,
+      "innovation_normalized": "3/4",
+      "sine_distance_exact": "1 - (6/pi^2)*(22202772592547/13590922625280)"
+    },
+    {
+      "N": 65,
+      "innovation_normalized": "4032/4225",
+      "sine_distance_exact": "1 - (6/pi^2)*(22206143357087/13590922625280)"
+    },
+    {
+      "N": 66,
+      "innovation_normalized": "80/121",
+      "sine_distance_exact": "1 - (6/pi^2)*(22210862427443/13590922625280)"
+    },
+    {
+      "N": 67,
+      "innovation_normalized": "4488/4489",
+      "sine_distance_exact": "1 - (6/pi^2)*(377636142034051/231045684629760)"
+    },
+    {
+      "N": 68,
+      "innovation_normalized": "216/289",
+      "sine_distance_exact": "1 - (6/pi^2)*(377636142034051/231045684629760)"
+    },
+    {
+      "N": 69,
+      "innovation_normalized": "1408/1587",
+      "sine_distance_exact": "1 - (6/pi^2)*(377690840349541/231045684629760)"
+    },
+    {
+      "N": 70,
+      "innovation_normalized": "864/1225",
+      "sine_distance_exact": "1 - (6/pi^2)*(377757693846251/231045684629760)"
+    },
+    {
+      "N": 71,
+      "innovation_normalized": "5040/5041",
+      "sine_distance_exact": "1 - (6/pi^2)*(75560707248799/46209136925952)"
+    },
+    {
+      "N": 72,
+      "innovation_normalized": "2/3",
+      "sine_distance_exact": "1 - (6/pi^2)*(75560707248799/46209136925952)"
+    },
+    {
+      "N": 73,
+      "innovation_normalized": "5328/5329",
+      "sine_distance_exact": "1 - (6/pi^2)*(2796067064989771/1709738066260224)"
+    },
+    {
+      "N": 74,
+      "innovation_normalized": "1026/1369",
+      "sine_distance_exact": "1 - (6/pi^2)*(932161222610809/569912688753408)"
+    },
+    {
+      "N": 75,
+      "innovation_normalized": "64/75",
+      "sine_distance_exact": "1 - (6/pi^2)*(932161222610809/569912688753408)"
+    },
+    {
+      "N": 76,
+      "innovation_normalized": "270/361",
+      "sine_distance_exact": "1 - (6/pi^2)*(932161222610809/569912688753408)"
+    },
+    {
+      "N": 77,
+      "innovation_normalized": "5760/5929",
+      "sine_distance_exact": "1 - (6/pi^2)*(4661300828929699/2849563443767040)"
+    },
+    {
+      "N": 78,
+      "innovation_normalized": "112/169",
+      "sine_distance_exact": "1 - (6/pi^2)*(518000840654991/316618160418560)"
+    },
+    {
+      "N": 79,
+      "innovation_normalized": "6240/6241",
+      "sine_distance_exact": "1 - (6/pi^2)*(310830948446881/189970896251136)"
+    },
+    {
+      "N": 80,
+      "innovation_normalized": "18/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(310830948446881/189970896251136)"
+    },
+    {
+      "N": 81,
+      "innovation_normalized": "8/9",
+      "sine_distance_exact": "1 - (6/pi^2)*(310830948446881/189970896251136)"
+    },
+    {
+      "N": 82,
+      "innovation_normalized": "1260/1681",
+      "sine_distance_exact": "1 - (6/pi^2)*(4663029616275391/2849563443767040)"
+    },
+    {
+      "N": 83,
+      "innovation_normalized": "6888/6889",
+      "sine_distance_exact": "1 - (6/pi^2)*(27314453707779473/16690300170635520)"
+    },
+    {
+      "N": 84,
+      "innovation_normalized": "32/49",
+      "sine_distance_exact": "1 - (6/pi^2)*(27314453707779473/16690300170635520)"
+    },
+    {
+      "N": 85,
+      "innovation_normalized": "6912/7225",
+      "sine_distance_exact": "1 - (6/pi^2)*(20487651294307981/12517725127976640)"
+    },
+    {
+      "N": 86,
+      "innovation_normalized": "1386/1849",
+      "sine_distance_exact": "1 - (6/pi^2)*(143429364268650787/87624075895836480)"
+    },
+    {
+      "N": 87,
+      "innovation_normalized": "2240/2523",
+      "sine_distance_exact": "1 - (6/pi^2)*(17930300445707387/10953009486979560)"
+    },
+    {
+      "N": 88,
+      "innovation_normalized": "90/121",
+      "sine_distance_exact": "1 - (6/pi^2)*(17930300445707387/10953009486979560)"
+    },
+    {
+      "N": 89,
+      "innovation_normalized": "7920/7921",
+      "sine_distance_exact": "1 - (6/pi^2)*(652061214598207/398291254071984)"
+    },
+    {
+      "N": 90,
+      "innovation_normalized": "16/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(652061214598207/398291254071984)"
+    },
+    {
+      "N": 91,
+      "innovation_normalized": "1152/1183",
+      "sine_distance_exact": "1 - (6/pi^2)*(5216884846998029/3186330032575872)"
+    },
+    {
+      "N": 92,
+      "innovation_normalized": "396/529",
+      "sine_distance_exact": "1 - (6/pi^2)*(5216884846998029/3186330032575872)"
+    },
+    {
+      "N": 93,
+      "innovation_normalized": "2560/2883",
+      "sine_distance_exact": "1 - (6/pi^2)*(104345994674420413/63726600651517440)"
+    },
+    {
+      "N": 94,
+      "innovation_normalized": "1656/2209",
+      "sine_distance_exact": "1 - (6/pi^2)*(104355615236112973/63726600651517440)"
+    },
+    {
+      "N": 95,
+      "innovation_normalized": "1728/1805",
+      "sine_distance_exact": "1 - (6/pi^2)*(34787663666692423/21242200217172480)"
+    },
+    {
+      "N": 96,
+      "innovation_normalized": "2/3",
+      "sine_distance_exact": "1 - (6/pi^2)*(34787663666692423/21242200217172480)"
+    },
+    {
+      "N": 97,
+      "innovation_normalized": "9408/9409",
+      "sine_distance_exact": "1 - (6/pi^2)*(243529450875341881/148695401520207360)"
+    },
+    {
+      "N": 98,
+      "innovation_normalized": "36/49",
+      "sine_distance_exact": "1 - (6/pi^2)*(243529450875341881/148695401520207360)"
+    },
+    {
+      "N": 99,
+      "innovation_normalized": "320/363",
+      "sine_distance_exact": "1 - (6/pi^2)*(243529450875341881/148695401520207360)"
+    },
+    {
+      "N": 100,
+      "innovation_normalized": "18/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(243529450875341881/148695401520207360)"
+    },
+    {
+      "N": 101,
+      "innovation_normalized": "10200/10201",
+      "sine_distance_exact": "1 - (6/pi^2)*(1217720144279415389/743477007601036800)"
+    },
+    {
+      "N": 102,
+      "innovation_normalized": "192/289",
+      "sine_distance_exact": "1 - (6/pi^2)*(3653483122511684117/2230431022803110400)"
+    },
+    {
+      "N": 103,
+      "innovation_normalized": "10608/10609",
+      "sine_distance_exact": "1 - (6/pi^2)*(3653693381846412917/2230431022803110400)"
+    },
+    {
+      "N": 104,
+      "innovation_normalized": "126/169",
+      "sine_distance_exact": "1 - (6/pi^2)*(3653693381846412917/2230431022803110400)"
+    },
+    {
+      "N": 105,
+      "innovation_normalized": "1024/1225",
+      "sine_distance_exact": "1 - (6/pi^2)*(7307870798202982759/4460862045606220800)"
+    },
+    {
+      "N": 106,
+      "innovation_normalized": "2106/2809",
+      "sine_distance_exact": "1 - (6/pi^2)*(21925201020693565877/13382586136818662400)"
+    },
+    {
+      "N": 107,
+      "innovation_normalized": "11448/11449",
+      "sine_distance_exact": "1 - (6/pi^2)*(1162097610514059077881/709277065251389107200)"
+    },
+    {
+      "N": 108,
+      "innovation_normalized": "2/3",
+      "sine_distance_exact": "1 - (6/pi^2)*(1162097610514059077881/709277065251389107200)"
+    },
+    {
+      "N": 109,
+      "innovation_normalized": "11880/11881",
+      "sine_distance_exact": "1 - (6/pi^2)*(12783730453678030772531/7802047717765280179200)"
+    },
+    {
+      "N": 110,
+      "innovation_normalized": "432/605",
+      "sine_distance_exact": "1 - (6/pi^2)*(12784633468460179531811/7802047717765280179200)"
+    },
+    {
+      "N": 111,
+      "innovation_normalized": "1216/1369",
+      "sine_distance_exact": "1 - (6/pi^2)*(12785346374867139078611/7802047717765280179200)"
+    },
+    {
+      "N": 112,
+      "innovation_normalized": "36/49",
+      "sine_distance_exact": "1 - (6/pi^2)*(12785346374867139078611/7802047717765280179200)"
+    },
+    {
+      "N": 113,
+      "innovation_normalized": "12768/12769",
+      "sine_distance_exact": "1 - (6/pi^2)*(12785957437501675833011/7802047717765280179200)"
+    },
+    {
+      "N": 114,
+      "innovation_normalized": "240/361",
+      "sine_distance_exact": "1 - (6/pi^2)*(12786860452283824592291/7802047717765280179200)"
+    },
+    {
+      "N": 115,
+      "innovation_normalized": "12672/13225",
+      "sine_distance_exact": "1 - (6/pi^2)*(12787476144180744200891/7802047717765280179200)"
+    },
+    {
+      "N": 116,
+      "innovation_normalized": "630/841",
+      "sine_distance_exact": "1 - (6/pi^2)*(12787476144180744200891/7802047717765280179200)"
+    },
+    {
+      "N": 117,
+      "innovation_normalized": "448/507",
+      "sine_distance_exact": "1 - (6/pi^2)*(12787476144180744200891/7802047717765280179200)"
+    },
+    {
+      "N": 118,
+      "innovation_normalized": "2610/3481",
+      "sine_distance_exact": "1 - (6/pi^2)*(12788223466759074208571/7802047717765280179200)"
+    },
+    {
+      "N": 119,
+      "innovation_normalized": "13824/14161",
+      "sine_distance_exact": "1 - (6/pi^2)*(12788787850997917183121/7802047717765280179200)"
+    },
+    {
+      "N": 120,
+      "innovation_normalized": "16/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(12788787850997917183121/7802047717765280179200)"
+    },
+    {
+      "N": 121,
+      "innovation_normalized": "120/121",
+      "sine_distance_exact": "1 - (6/pi^2)*(12788787850997917183121/7802047717765280179200)"
+    },
+    {
+      "N": 122,
+      "innovation_normalized": "2790/3721",
+      "sine_distance_exact": "1 - (6/pi^2)*(12789486959216354932241/7802047717765280179200)"
+    },
+    {
+      "N": 123,
+      "innovation_normalized": "4480/5043",
+      "sine_distance_exact": "1 - (6/pi^2)*(12790067468719164848921/7802047717765280179200)"
+    },
+    {
+      "N": 124,
+      "innovation_normalized": "720/961",
+      "sine_distance_exact": "1 - (6/pi^2)*(12790067468719164848921/7802047717765280179200)"
+    },
+    {
+      "N": 125,
+      "innovation_normalized": "24/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(12790067468719164848921/7802047717765280179200)"
+    },
+    {
+      "N": 126,
+      "innovation_normalized": "32/49",
+      "sine_distance_exact": "1 - (6/pi^2)*(12790067468719164848921/7802047717765280179200)"
+    },
+    {
+      "N": 127,
+      "innovation_normalized": "16128/16129",
+      "sine_distance_exact": "1 - (6/pi^2)*(12790551226638173112821/7802047717765280179200)"
+    },
+    {
+      "N": 128,
+      "innovation_normalized": "3/4",
+      "sine_distance_exact": "1 - (6/pi^2)*(12790551226638173112821/7802047717765280179200)"
+    },
+    {
+      "N": 129,
+      "innovation_normalized": "4928/5547",
+      "sine_distance_exact": "1 - (6/pi^2)*(12791078962549818491621/7802047717765280179200)"
+    },
+    {
+      "N": 130,
+      "innovation_normalized": "3024/4225",
+      "sine_distance_exact": "1 - (6/pi^2)*(12791723973108496176821/7802047717765280179200)"
+    },
+    {
+      "N": 131,
+      "innovation_normalized": "17160/17161",
+      "sine_distance_exact": "1 - (6/pi^2)*(12792178637893913733941/7802047717765280179200)"
+    },
+    {
+      "N": 132,
+      "innovation_normalized": "80/121",
+      "sine_distance_exact": "1 - (6/pi^2)*(12792178637893913733941/7802047717765280179200)"
+    },
+    {
+      "N": 133,
+      "innovation_normalized": "17280/17689",
+      "sine_distance_exact": "1 - (6/pi^2)*(12792630145284988113581/7802047717765280179200)"
+    },
+    {
+      "N": 134,
+      "innovation_normalized": "3366/4489",
+      "sine_distance_exact": "1 - (6/pi^2)*(12793209620011500686381/7802047717765280179200)"
+    },
+    {
+      "N": 135,
+      "innovation_normalized": "64/75",
+      "sine_distance_exact": "1 - (6/pi^2)*(12793209620011500686381/7802047717765280179200)"
+    },
+    {
+      "N": 136,
+      "innovation_normalized": "216/289",
+      "sine_distance_exact": "1 - (6/pi^2)*(12793209620011500686381/7802047717765280179200)"
+    },
+    {
+      "N": 137,
+      "innovation_normalized": "18768/18769",
+      "sine_distance_exact": "1 - (6/pi^2)*(12793625330141390140781/7802047717765280179200)"
+    },
+    {
+      "N": 138,
+      "innovation_normalized": "352/529",
+      "sine_distance_exact": "1 - (6/pi^2)*(12794241022038309749381/7802047717765280179200)"
+    },
+    {
+      "N": 139,
+      "innovation_normalized": "19320/19321",
+      "sine_distance_exact": "1 - (6/pi^2)*(12794644854735916647941/7802047717765280179200)"
+    },
+    {
+      "N": 140,
+      "innovation_normalized": "864/1225",
+      "sine_distance_exact": "1 - (6/pi^2)*(12794644854735916647941/7802047717765280179200)"
+    },
+    {
+      "N": 141,
+      "innovation_normalized": "5888/6627",
+      "sine_distance_exact": "1 - (6/pi^2)*(12795086546748924193241/7802047717765280179200)"
+    },
+    {
+      "N": 142,
+      "innovation_normalized": "3780/5041",
+      "sine_distance_exact": "1 - (6/pi^2)*(12795602555195866341401/7802047717765280179200)"
+    },
+    {
+      "N": 143,
+      "innovation_normalized": "20160/20449",
+      "sine_distance_exact": "1 - (6/pi^2)*(12795989561531072952521/7802047717765280179200)"
+    },
+    {
+      "N": 144,
+      "innovation_normalized": "2/3",
+      "sine_distance_exact": "1 - (6/pi^2)*(12795989561531072952521/7802047717765280179200)"
+    },
+    {
+      "N": 145,
+      "innovation_normalized": "4032/4205",
+      "sine_distance_exact": "1 - (6/pi^2)*(12796376567866279563641/7802047717765280179200)"
+    },
+    {
+      "N": 146,
+      "innovation_normalized": "3996/5329",
+      "sine_distance_exact": "1 - (6/pi^2)*(12796864683964738352441/7802047717765280179200)"
+    },
+    {
+      "N": 147,
+      "innovation_normalized": "128/147",
+      "sine_distance_exact": "1 - (6/pi^2)*(12796864683964738352441/7802047717765280179200)"
+    },
+    {
+      "N": 148,
+      "innovation_normalized": "1026/1369",
+      "sine_distance_exact": "1 - (6/pi^2)*(12796864683964738352441/7802047717765280179200)"
+    },
+    {
+      "N": 149,
+      "innovation_normalized": "22200/22201",
+      "sine_distance_exact": "1 - (6/pi^2)*(12797216127555628680377/7802047717765280179200)"
+    },
+    {
+      "N": 150,
+      "innovation_normalized": "16/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(12797216127555628680377/7802047717765280179200)"
+    },
+    {
+      "N": 151,
+      "innovation_normalized": "22800/22801",
+      "sine_distance_exact": "1 - (6/pi^2)*(12797558322630969262841/7802047717765280179200)"
+    },
+    {
+      "N": 152,
+      "innovation_normalized": "270/361",
+      "sine_distance_exact": "1 - (6/pi^2)*(12797558322630969262841/7802047717765280179200)"
+    },
+    {
+      "N": 153,
+      "innovation_normalized": "256/289",
+      "sine_distance_exact": "1 - (6/pi^2)*(12797558322630969262841/7802047717765280179200)"
+    },
+    {
+      "N": 154,
+      "innovation_normalized": "4320/5929",
+      "sine_distance_exact": "1 - (6/pi^2)*(12798009830022043642481/7802047717765280179200)"
+    },
+    {
+      "N": 155,
+      "innovation_normalized": "4608/4805",
+      "sine_distance_exact": "1 - (6/pi^2)*(12798348460565349427211/7802047717765280179200)"
+    },
+    {
+      "N": 156,
+      "innovation_normalized": "112/169",
+      "sine_distance_exact": "1 - (6/pi^2)*(12798348460565349427211/7802047717765280179200)"
+    },
+    {
+      "N": 157,
+      "innovation_normalized": "24648/24649",
+      "sine_distance_exact": "1 - (6/pi^2)*(1011094534947860570391269/616361769703457134156800)"
+    },
+    {
+      "N": 158,
+      "innovation_normalized": "4680/6241",
+      "sine_distance_exact": "1 - (6/pi^2)*(77779035404313171165593/47412443823342856473600)"
+    },
+    {
+      "N": 159,
+      "innovation_normalized": "2496/2809",
+      "sine_distance_exact": "1 - (6/pi^2)*(1011154898012913437453909/616361769703457134156800)"
+    },
+    {
+      "N": 160,
+      "innovation_normalized": "18/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(1011154898012913437453909/616361769703457134156800)"
+    },
+    {
+      "N": 161,
+      "innovation_normalized": "25344/25921",
+      "sine_distance_exact": "1 - (6/pi^2)*(91925383440258341999419/56032888154859739468800)"
+    },
+    {
+      "N": 162,
+      "innovation_normalized": "2/3",
+      "sine_distance_exact": "1 - (6/pi^2)*(91925383440258341999419/56032888154859739468800)"
+    },
+    {
+      "N": 163,
+      "innovation_normalized": "26568/26569",
+      "sine_distance_exact": "1 - (6/pi^2)*(30642497492333364573673/18677629384953246489600)"
+    },
+    {
+      "N": 164,
+      "innovation_normalized": "1260/1681",
+      "sine_distance_exact": "1 - (6/pi^2)*(30642497492333364573673/18677629384953246489600)"
+    },
+    {
+      "N": 165,
+      "innovation_normalized": "512/605",
+      "sine_distance_exact": "1 - (6/pi^2)*(30643308153330975391663/18677629384953246489600)"
+    },
+    {
+      "N": 166,
+      "innovation_normalized": "5166/6889",
+      "sine_distance_exact": "1 - (6/pi^2)*(30644212026220297558063/18677629384953246489600)"
+    },
+    {
+      "N": 167,
+      "innovation_normalized": "27888/27889",
+      "sine_distance_exact": "1 - (6/pi^2)*(2543525186358978010552829/1550243238951119458636800)"
+    },
+    {
+      "N": 168,
+      "innovation_normalized": "32/49",
+      "sine_distance_exact": "1 - (6/pi^2)*(2543525186358978010552829/1550243238951119458636800)"
+    },
+    {
+      "N": 169,
+      "innovation_normalized": "168/169",
+      "sine_distance_exact": "1 - (6/pi^2)*(2543525186358978010552829/1550243238951119458636800)"
+    },
+    {
+      "N": 170,
+      "innovation_normalized": "5184/7225",
+      "sine_distance_exact": "1 - (6/pi^2)*(7630799841952939691302387/4650729716853358375910400)"
+    },
+    {
+      "N": 171,
+      "innovation_normalized": "320/361",
+      "sine_distance_exact": "1 - (6/pi^2)*(7630799841952939691302387/4650729716853358375910400)"
+    },
+    {
+      "N": 172,
+      "innovation_normalized": "1386/1849",
+      "sine_distance_exact": "1 - (6/pi^2)*(7630799841952939691302387/4650729716853358375910400)"
+    },
+    {
+      "N": 173,
+      "innovation_normalized": "29928/29929",
+      "sine_distance_exact": "1 - (6/pi^2)*(328131075286902920171945041/199981377824694410164147200)"
+    },
+    {
+      "N": 174,
+      "innovation_normalized": "560/841",
+      "sine_distance_exact": "1 - (6/pi^2)*(328140994998104541918480961/199981377824694410164147200)"
+    },
+    {
+      "N": 175,
+      "innovation_normalized": "1152/1225",
+      "sine_distance_exact": "1 - (6/pi^2)*(328140994998104541918480961/199981377824694410164147200)"
+    },
+    {
+      "N": 176,
+      "innovation_normalized": "90/121",
+      "sine_distance_exact": "1 - (6/pi^2)*(328140994998104541918480961/199981377824694410164147200)"
+    },
+    {
+      "N": 177,
+      "innovation_normalized": "9280/10443",
+      "sine_distance_exact": "1 - (6/pi^2)*(328148178237250543872869041/199981377824694410164147200)"
+    },
+    {
+      "N": 178,
+      "innovation_normalized": "5940/7921",
+      "sine_distance_exact": "1 - (6/pi^2)*(3609722544580971118902561371/2199795156071638511805619200)"
+    },
+    {
+      "N": 179,
+      "innovation_normalized": "32040/32041",
+      "sine_distance_exact": "1 - (6/pi^2)*(321271417009806628578194088739/195781768890375827550700108800)"
+    },
+    {
+      "N": 180,
+      "innovation_normalized": "16/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(321271417009806628578194088739/195781768890375827550700108800)"
+    },
+    {
+      "N": 181,
+      "innovation_normalized": "32760/32761",
+      "sine_distance_exact": "1 - (6/pi^2)*(321277393254278251771953267619/195781768890375827550700108800)"
+    },
+    {
+      "N": 182,
+      "innovation_normalized": "864/1183",
+      "sine_distance_exact": "1 - (6/pi^2)*(321285486085333574846835489019/195781768890375827550700108800)"
+    },
+    {
+      "N": 183,
+      "innovation_normalized": "9920/11163",
+      "sine_distance_exact": "1 - (6/pi^2)*(321292064773804353604481681899/195781768890375827550700108800)"
+    },
+    {
+      "N": 184,
+      "innovation_normalized": "396/529",
+      "sine_distance_exact": "1 - (6/pi^2)*(321292064773804353604481681899/195781768890375827550700108800)"
+    },
+    {
+      "N": 185,
+      "innovation_normalized": "32832/34225",
+      "sine_distance_exact": "1 - (6/pi^2)*(321298027912476696922815950299/195781768890375827550700108800)"
+    },
+    {
+      "N": 186,
+      "innovation_normalized": "640/961",
+      "sine_distance_exact": "1 - (6/pi^2)*(321306525385084786151442282769/195781768890375827550700108800)"
+    },
+    {
+      "N": 187,
+      "innovation_normalized": "34560/34969",
+      "sine_distance_exact": "1 - (6/pi^2)*(321312190366823512303859837749/195781768890375827550700108800)"
+    },
+    {
+      "N": 188,
+      "innovation_normalized": "1656/2209",
+      "sine_distance_exact": "1 - (6/pi^2)*(321312190366823512303859837749/195781768890375827550700108800)"
+    },
+    {
+      "N": 189,
+      "innovation_normalized": "128/147",
+      "sine_distance_exact": "1 - (6/pi^2)*(321312190366823512303859837749/195781768890375827550700108800)"
+    },
+    {
+      "N": 190,
+      "innovation_normalized": "1296/1805",
+      "sine_distance_exact": "1 - (6/pi^2)*(107106581225269493502361081463/65260589630125275850233369600)"
+    },
+    {
+      "N": 191,
+      "innovation_normalized": "36480/36481",
+      "sine_distance_exact": "1 - (6/pi^2)*(107108370166871196497861361983/65260589630125275850233369600)"
+    },
+    {
+      "N": 192,
+      "innovation_normalized": "2/3",
+      "sine_distance_exact": "1 - (6/pi^2)*(107108370166871196497861361983/65260589630125275850233369600)"
+    },
+    {
+      "N": 193,
+      "innovation_normalized": "37248/37249",
+      "sine_distance_exact": "1 - (6/pi^2)*(10389681855638667844865078761751/6330277194122151757472636851200)"
+    },
+    {
+      "N": 194,
+      "innovation_normalized": "7056/9409",
+      "sine_distance_exact": "1 - (6/pi^2)*(10389906142670772512940386040551/6330277194122151757472636851200)"
+    },
+    {
+      "N": 195,
+      "innovation_normalized": "3584/4225",
+      "sine_distance_exact": "1 - (6/pi^2)*(10390102393823864097506279909501/6330277194122151757472636851200)"
+    },
+    {
+      "N": 196,
+      "innovation_normalized": "36/49",
+      "sine_distance_exact": "1 - (6/pi^2)*(10390102393823864097506279909501/6330277194122151757472636851200)"
+    },
+    {
+      "N": 197,
+      "innovation_normalized": "38808/38809",
+      "sine_distance_exact": "1 - (6/pi^2)*(10390265511665394765197412475901/6330277194122151757472636851200)"
+    },
+    {
+      "N": 198,
+      "innovation_normalized": "80/121",
+      "sine_distance_exact": "1 - (6/pi^2)*(10390265511665394765197412475901/6330277194122151757472636851200)"
+    },
+    {
+      "N": 199,
+      "innovation_normalized": "39600/39601",
+      "sine_distance_exact": "1 - (6/pi^2)*(10390425367150094819534722390973/6330277194122151757472636851200)"
+    },
+    {
+      "N": 200,
+      "innovation_normalized": "18/25",
+      "sine_distance_exact": "1 - (6/pi^2)*(10390425367150094819534722390973/6330277194122151757472636851200)"
+    }
+  ]
+}

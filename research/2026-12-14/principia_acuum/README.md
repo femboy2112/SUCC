@@ -1,0 +1,15 @@
+# PRINCIPIA ACUUM — the arithmetic Yoneda pinbed
+
+2026-12-14, continuation of [MEMORIAE](../principia_memoriae/README.md) and [NUMMI](../principia_nummi/README.md), parent 1e565b70a15b13210e2d04998887092248390334. No independent RH proof.
+
+The user proposes making infinite memory itself a Yoneda pinbed: the fellowship advances through compatible finite prime-deficit banks and detects the completed spectrum through relations among the pins. [THEOREMS.md](THEOREMS.md) derives an exact exterior-to-Weil identification, finite prime support and cutoff cancellation, a literal presheaf/section, a dense countable chain, the Schur innovation test, and a conditional reconstruction of the MEMORIAE slot bank from the spectral form. The requirement is positivity of the entire coherent Gram section, not just diagonal positive energy. [CLAIMS.md](CLAIMS.md) records statuses, controls and the missing dependency.
+
+Prior work: [CI-07](../../2026-12-11/principia_circuitus/WEIL.md) already proves a signed prime Dirichlet-port identity on pole-suppressed real tests; [UZ-1–2](../principia_unitatis_cucc/BBP_AND_WEIL.md) already localize original prime vs fake-composite contacts; NM-03 and NM-07 give true Euler attenuation and matched artificial-conductor countermodels; [ND-01–04](../../2026-12-12/principia_quadraturae/NORMALIZATION_DEBT_HORIZON.md) and MM-09 give signed debt and probability compiler equivalences. The present extension gives the exterior spectral transport, exact finite cutoff restriction maps with full poles, ordered Gram innovation and a shared memory representation; no priority claim for classical Weil, Yoneda, Schur or Fredholm theorems.
+
+Primary source: E. Bombieri, Remarks on Weil's quadratic functional in the theory of prime numbers, I (2000), Rend. Mat. Acc. Lincei 11:183–233, [Sections 2–3, Theorems 1–2](https://www.bdim.eu/item?fmt=pdf&id=RLIN_2000_9_11_3_183_0), matched via the multiplicative-to-additive change of variable. Tested exact proof identities on declared domains; classical Weil equivalence is explicitly invoked, not derived from generic positivity.
+
+Reproduce from this directory:
+- `python probes/exact_pinbed.py` — stdlib exact symbolic log-rational overlap, 1,260 polarized shift cells, 1,116 beyond-support cancellation cases, 210 local squared deficits, redundant pin and synthetic off-axis/null-space controls.
+- `python probes/exterior_transport.py` — SciPy 1.17.0, finite numerical diagnostic of two exterior anchors versus the classical boundary formula for separated log-box pins over the genuine prime support 2,3,4,5. Final truncated mismatches at cutoff 512 are about 3.3e-6 and 7.4e-6. Neither quadrature nor tail is interval-certified; these are not PSD certificates. Off-diagonal sign does not establish indefiniteness of the completed form.
+
+Raw receipts and SHA256SUMS included. AGENTS.md and METHOD.md honored; additive continuation only. Direct local checkout of the full repo was inaccessible in the preceding round (TLS certificate failure); full root validation not replayed locally. Final hosted checks must be inspected at the new head.

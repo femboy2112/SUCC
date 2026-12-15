@@ -1,0 +1,19 @@
+{
+  "status": "exact controls passed",
+  "prime_addresses": 25,
+  "chebyshev_doublings": 2400,
+  "half_density_contractions": 2328,
+  "resummed_bank_tail_bounds": 200,
+  "small_support_lower_bound": "53399/53760",
+  "dyadic_binomial_controls": 13,
+  "moving_windows": 6,
+  "alias_holdout_half_step_abs": "70368744177663/16777216",
+  "mutations": [
+    "missing quadratic correction",
+    "literal negative-zeta Euler product",
+    "fake six",
+    "matched artificial b=6",
+    "sparse integer sampling"
+  ],
+  "scope": "Exact arithmetic toy phase calibration and actual prime address tests; not a completed Weil positivity certificate."
+}

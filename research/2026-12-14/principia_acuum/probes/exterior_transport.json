@@ -1,0 +1,81 @@
+{
+  "status": "finite numerical transport diagnostic passed",
+  "scipy": "1.17.0",
+  "L": 0.6931471805599453,
+  "b": 1.0986122886681098,
+  "prime_power_addresses": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "finite_prime_term": -0.8524053037365549,
+  "pole_term": 1.1207093281973985,
+  "cases": [
+    {
+      "cutoff": 64,
+      "boundary": -0.060886965510394075,
+      "exterior": [
+        {
+          "tau": 0.75,
+          "exterior": -0.06089673867085865,
+          "difference": -9.773160464576769e-06
+        },
+        {
+          "tau": 1.25,
+          "exterior": -0.06104176681291562,
+          "difference": -0.00015480130252154556
+        }
+      ]
+    },
+    {
+      "cutoff": 128,
+      "boundary": -0.06085527857518769,
+      "exterior": [
+        {
+          "tau": 0.75,
+          "exterior": -0.060812851035614846,
+          "difference": 4.24275395728424e-05
+        },
+        {
+          "tau": 1.25,
+          "exterior": -0.060733105490966666,
+          "difference": 0.00012217308422102224
+        }
+      ]
+    },
+    {
+      "cutoff": 256,
+      "boundary": -0.060812639563674775,
+      "exterior": [
+        {
+          "tau": 0.75,
+          "exterior": -0.060853008225077,
+          "difference": -4.0368661402223616e-05
+        },
+        {
+          "tau": 1.25,
+          "exterior": -0.06090716767239057,
+          "difference": -9.452810871579675e-05
+        }
+      ]
+    },
+    {
+      "cutoff": 512,
+      "boundary": -0.06078931720651504,
+      "exterior": [
+        {
+          "tau": 0.75,
+          "exterior": -0.06079263769821175,
+          "difference": -3.3204916967122244e-06
+        },
+        {
+          "tau": 1.25,
+          "exterior": -0.06079673290232601,
+          "difference": -7.415695810975009e-06
+        }
+      ]
+    }
+  ],
+  "scope": "Finite tail and floating arithmetic; diagnostic only; not a positivity certificate."
+}
