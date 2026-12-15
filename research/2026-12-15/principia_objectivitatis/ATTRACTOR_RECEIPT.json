@@ -1,0 +1,303 @@
+{
+  "ensemble_fixture": {
+    "B": 2,
+    "d": 2,
+    "grid": 4096,
+    "mean_primitive_exact": [
+      "85/1024",
+      "85/1024"
+    ]
+  },
+  "exact_orbits": [
+    {
+      "J0_display": 0.16666666666666666,
+      "N": 16,
+      "d": 16,
+      "density_display": 0.166015625,
+      "stress_display": 2.65625
+    },
+    {
+      "J0_display": 0.11476355247981546,
+      "N": 32,
+      "d": 32,
+      "density_display": 0.11431525735294118,
+      "stress_display": 3.6580882352941178
+    },
+    {
+      "J0_display": 0.060010682194806146,
+      "N": 41,
+      "d": 23,
+      "density_display": 0.058579578803750275,
+      "stress_display": 1.3473303124862563
+    }
+  ],
+  "height_controls": [
+    {
+      "D": 16,
+      "M": 4,
+      "comparisons": 127,
+      "work_floor_exact": "1/562949953421312"
+    },
+    {
+      "D": 32,
+      "M": 12,
+      "comparisons": 766,
+      "work_floor_exact": "1/14774058577588912128"
+    },
+    {
+      "D": 64,
+      "M": 23,
+      "comparisons": 2940,
+      "work_floor_exact": "1/10762979862381835845632"
+    }
+  ],
+  "hessians": [
+    {
+      "N": 3,
+      "minimum_unit_boundary_work_display": 127.50000759959266,
+      "root_compliance_display": 0.003921568393707275,
+      "weighted": false
+    },
+    {
+      "N": 3,
+      "minimum_unit_boundary_work_display": 361.968255118507,
+      "root_compliance_display": 0.001381336603223125,
+      "weighted": true
+    },
+    {
+      "N": 9,
+      "minimum_unit_boundary_work_display": 127.5,
+      "root_compliance_display": 0.00392156862745098,
+      "weighted": false
+    },
+    {
+      "N": 9,
+      "minimum_unit_boundary_work_display": 361.96820369237173,
+      "root_compliance_display": 0.0013813367994746253,
+      "weighted": true
+    },
+    {
+      "N": 13,
+      "minimum_unit_boundary_work_display": 127.5,
+      "root_compliance_display": 0.00392156862745098,
+      "weighted": false
+    },
+    {
+      "N": 13,
+      "minimum_unit_boundary_work_display": 361.96820369237173,
+      "root_compliance_display": 0.0013813367994746253,
+      "weighted": true
+    }
+  ],
+  "normality_proved": false,
+  "rooted_rational_tail_control": true,
+  "source_towers": [
+    {
+      "B": 8,
+      "J0_display": 0.01676347635512031,
+      "density_display": 0.018845503023054433,
+      "kind": "literal",
+      "per_band_error_bound_display": 0.0005029585798816568,
+      "stress_display": 0.15076402418443546
+    },
+    {
+      "B": 8,
+      "J0_display": 0.16661115363250673,
+      "density_display": 0.16598855979397276,
+      "dyadic_edit_denominator_bits": 89,
+      "dyadic_origin_display": 1.0881894619380208e-10,
+      "injected_clock": 4,
+      "kind": "rooted-dyadic-injection",
+      "mutated_tap_denominator_bits": 102,
+      "odd_primary_unchanged": true,
+      "per_band_error_bound_display": 0.0005029585798816568,
+      "stress_display": 1.327908478351782,
+      "work_display": 3.0292213435555355e-11
+    },
+    {
+      "B": 16,
+      "J0_display": 0.018168740807803306,
+      "density_display": 0.017635745378320647,
+      "kind": "literal",
+      "per_band_error_bound_display": 0.0001276966528453819,
+      "stress_display": 0.28217192605313035
+    },
+    {
+      "B": 16,
+      "J0_display": 0.16665272607194967,
+      "density_display": 0.16600931382734085,
+      "dyadic_edit_denominator_bits": 169,
+      "dyadic_origin_display": 4.3792929976124123e-20,
+      "injected_clock": 8,
+      "kind": "rooted-dyadic-injection",
+      "mutated_tap_denominator_bits": 186,
+      "odd_primary_unchanged": true,
+      "per_band_error_bound_display": 0.0001276966528453819,
+      "stress_display": 2.6561490212374537,
+      "work_display": 1.923039706810804e-20
+    },
+    {
+      "B": 32,
+      "J0_display": 0.0029485317776650763,
+      "density_display": 0.0031150354492484322,
+      "kind": "literal",
+      "per_band_error_bound_display": 3.217308361973686e-05,
+      "stress_display": 0.09968113437594983
+    },
+    {
+      "B": 32,
+      "J0_display": 0.1666631853658064,
+      "density_display": 0.1660140875889442,
+      "dyadic_edit_denominator_bits": 327,
+      "dyadic_origin_display": 2.08636184043799e-39,
+      "injected_clock": 16,
+      "kind": "rooted-dyadic-injection",
+      "mutated_tap_denominator_bits": 351,
+      "odd_primary_unchanged": true,
+      "per_band_error_bound_display": 3.217308361973686e-05,
+      "stress_display": 5.3124508028462145,
+      "work_display": 7.715158586964697e-40
+    },
+    {
+      "B": 64,
+      "J0_display": 0.0012016791932181212,
+      "density_display": 0.002752571631916915,
+      "kind": "literal",
+      "per_band_error_bound_display": 8.074659249379676e-06,
+      "stress_display": 0.17616458444268257
+    },
+    {
+      "B": 64,
+      "J0_display": 0.1666657975235903,
+      "density_display": 0.16601524445615606,
+      "dyadic_edit_denominator_bits": 647,
+      "dyadic_origin_display": 3.6325108769351274e-78,
+      "injected_clock": 32,
+      "kind": "rooted-dyadic-injection",
+      "mutated_tap_denominator_bits": 674,
+      "odd_primary_unchanged": true,
+      "per_band_error_bound_display": 8.074659249379676e-06,
+      "stress_display": 10.624975645193988,
+      "work_display": 7.79556633629861e-79
+    },
+    {
+      "B": 97,
+      "J0_display": 0.0037491550108257774,
+      "density_display": 0.002172406448054684,
+      "kind": "literal",
+      "per_band_error_bound_display": 3.5197911645788093e-06,
+      "stress_display": 0.21072342546130438
+    },
+    {
+      "B": 97,
+      "J0_display": 0.1666662885249657,
+      "density_display": 0.1660154605337978,
+      "dyadic_edit_denominator_bits": 979,
+      "dyadic_origin_display": 3.92386431522287e-118,
+      "injected_clock": 48,
+      "kind": "rooted-dyadic-injection",
+      "mutated_tap_denominator_bits": 1010,
+      "odd_primary_unchanged": true,
+      "per_band_error_bound_display": 3.5197911645788093e-06,
+      "stress_display": 16.103499671778387,
+      "work_display": 3.0743450618773728e-120
+    }
+  ],
+  "status": "EXACT_FINITE_MODEL_NOT_SELECTED_NORMALITY",
+  "tails": [
+    {
+      "four_halving_cycle_mid_display": [
+        0.1321491241033585,
+        0.06607456205167925,
+        0.033037281025839624,
+        0.016518640512919812,
+        0.008259320256459906
+      ],
+      "interval_width_display": 9.046018062009273e-27,
+      "n": 1,
+      "scaled_tail_mid_display": 0.008259320256459906
+    },
+    {
+      "four_halving_cycle_mid_display": [
+        0.1742716593426596,
+        0.0871358296713298,
+        0.0435679148356649,
+        0.02178395741783245,
+        0.010891978708916224
+      ],
+      "interval_width_display": 8.169369885944797e-27,
+      "n": 2,
+      "scaled_tail_mid_display": 0.010891978708916224
+    },
+    {
+      "four_halving_cycle_mid_display": [
+        0.22554653706780942,
+        0.11277326853390471,
+        0.056386634266952354,
+        0.028193317133476177,
+        0.014096658566738089
+      ],
+      "interval_width_display": 4.847833996785217e-27,
+      "n": 8,
+      "scaled_tail_mid_display": 0.014096658566738089
+    },
+    {
+      "four_halving_cycle_mid_display": [
+        0.24663340515011625,
+        0.12331670257505813,
+        0.06165835128752906,
+        0.03082917564376453,
+        0.015414587821882266
+      ],
+      "interval_width_display": 4.905796997411672e-28,
+      "n": 64,
+      "scaled_tail_mid_display": 0.015414587821882266
+    },
+    {
+      "four_halving_cycle_mid_display": [
+        0.24915206848141183,
+        0.12457603424070592,
+        0.06228801712035296,
+        0.03114400856017648,
+        0.01557200428008824
+      ],
+      "interval_width_display": 4.3711954649001e-29,
+      "n": 257,
+      "scaled_tail_mid_display": 0.01557200428008824
+    },
+    {
+      "four_halving_cycle_mid_display": [
+        0.24994660703974078,
+        0.12497330351987039,
+        0.062486651759935195,
+        0.031243325879967598,
+        0.015621662939983799
+      ],
+      "interval_width_display": 1.954813693645377e-31,
+      "n": 4096,
+      "scaled_tail_mid_display": 0.015621662939983799
+    },
+    {
+      "four_halving_cycle_mid_display": [
+        0.2499866493598596,
+        0.1249933246799298,
+        0.0624966623399649,
+        0.03124833116998245,
+        0.015624165584991224
+      ],
+      "interval_width_display": 1.2298725362574017e-32,
+      "n": 16384,
+      "scaled_tail_mid_display": 0.015624165584991224
+    }
+  ],
+  "uniform_finite_grid_primitive": [
+    "0",
+    "85/512",
+    "85/512",
+    "85/512",
+    "85/512",
+    "85/512",
+    "85/512",
+    "85/512"
+  ]
+}

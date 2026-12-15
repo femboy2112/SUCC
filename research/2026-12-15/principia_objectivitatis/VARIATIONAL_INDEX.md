@@ -1,0 +1,3 @@
+# OBJECTIVITATIS II — variational continuation
+
+See [VARIATIONAL.md](VARIATIONAL.md), [VARIATIONAL_VALIDATION.md](VARIATIONAL_VALIDATION.md), and [variational_probe.py](variational_probe.py) for OB-07–13, following OB-01–06 in THEOREMS.md. The new positive results are a sharp finite-action exponent window, uniform fixed-endpoint transport, rational-tail countermodel with an exact height/matching rigidity threshold, exact small-origin lock capacity, and a radix-word relative entropy action with exponential R1 ensemble concentration. The conditional selected transfer remains open. No changes to parent files or headline flags.

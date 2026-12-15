@@ -1,0 +1,210 @@
+{
+  "covers": [
+    {
+      "B": 8,
+      "N": 5,
+      "common_mode_exact": true,
+      "conjugate": true,
+      "diagonal_ratio_display": 1.4827601128012593,
+      "edges": 56,
+      "genuine_J_display": 0.04439630205001916,
+      "lifted_edges": 112,
+      "locked_J_display": 0.16658839419793445,
+      "q": 2
+    },
+    {
+      "B": 16,
+      "N": 5,
+      "common_mode_exact": true,
+      "conjugate": true,
+      "diagonal_ratio_display": 1.5865241776593055,
+      "edges": 98,
+      "genuine_J_display": 0.05589985268435598,
+      "lifted_edges": 392,
+      "locked_J_display": 0.16664907006267288,
+      "q": 4
+    },
+    {
+      "B": 64,
+      "N": 6,
+      "common_mode_exact": true,
+      "conjugate": true,
+      "diagonal_ratio_display": 1.6827705684071943,
+      "edges": 378,
+      "genuine_J_display": 0.03657605818748484,
+      "lifted_edges": 3024,
+      "locked_J_display": 0.16666334032800134,
+      "q": 8
+    },
+    {
+      "B": 257,
+      "N": 5,
+      "common_mode_exact": true,
+      "conjugate": true,
+      "diagonal_ratio_display": 1.6322545247138012,
+      "edges": 956,
+      "genuine_J_display": 0.017748927523171143,
+      "lifted_edges": 3824,
+      "locked_J_display": 0.16666644441721665,
+      "q": 4
+    }
+  ],
+  "flux_partition_cloud_sizes": [
+    12,
+    12,
+    4,
+    19,
+    37
+  ],
+  "green_innovations": [
+    {
+      "B": 8,
+      "epsilon_display": 0.031754692274116106,
+      "innovation_display": 5.603988484915888e-05,
+      "mode": "pole-root",
+      "q": 2
+    },
+    {
+      "B": 8,
+      "epsilon_display": 0.5317546922741161,
+      "innovation_display": 0.019002991002511075,
+      "mode": "pole-four",
+      "q": 4
+    },
+    {
+      "B": 8,
+      "epsilon_display": 1.5,
+      "innovation_display": 0.12401178068715805,
+      "mode": "deterministic",
+      "q": 4
+    },
+    {
+      "B": 257,
+      "epsilon_display": 0.0009141623590522987,
+      "innovation_display": 4.5683877656740555e-08,
+      "mode": "pole-root",
+      "q": 2
+    },
+    {
+      "B": 257,
+      "epsilon_display": 0.5009141623590523,
+      "innovation_display": 0.015003463889919313,
+      "mode": "pole-four",
+      "q": 4
+    },
+    {
+      "B": 257,
+      "epsilon_display": 1.5,
+      "innovation_display": 0.1040418539178212,
+      "mode": "deterministic",
+      "q": 4
+    }
+  ],
+  "haar_clocks": 1024,
+  "normality_proved": false,
+  "radial_compliance": [
+    "4095/4096",
+    "12",
+    "8190"
+  ],
+  "shells": [
+    {
+      "B": 2,
+      "bound_display": 3.0,
+      "contrast_display": 2.0130718954248366
+    },
+    {
+      "B": 4,
+      "bound_display": 2.3333333333333335,
+      "contrast_display": 1.708529797728404
+    },
+    {
+      "B": 8,
+      "bound_display": 2.142857142857143,
+      "contrast_display": 1.6145813308348276
+    },
+    {
+      "B": 16,
+      "bound_display": 2.066666666666667,
+      "contrast_display": 1.576180293704517
+    },
+    {
+      "B": 64,
+      "bound_display": 2.015873015873016,
+      "contrast_display": 1.5503293571122727
+    },
+    {
+      "B": 256,
+      "bound_display": 2.003921568627451,
+      "contrast_display": 1.5442183374984464
+    },
+    {
+      "B": 1024,
+      "bound_display": 2.0009775171065494,
+      "contrast_display": 1.5427113392535037
+    },
+    {
+      "B": 4096,
+      "bound_display": 2.0002442002442002,
+      "contrast_display": 1.54233586889146
+    }
+  ],
+  "status": "EXACT_FINITE_MODEL_NOT_SELECTED_PROOF",
+  "trees": [
+    {
+      "B": 2,
+      "R_display": 2.303308577872903,
+      "depth": 3,
+      "edge_count": 84
+    },
+    {
+      "B": 2,
+      "R_display": 6.992910395175458,
+      "depth": 3,
+      "edge_count": 84
+    },
+    {
+      "B": 2,
+      "R_display": 1.4594177050777086,
+      "depth": 3,
+      "edge_count": 84
+    },
+    {
+      "B": 33,
+      "R_display": 2.9434275273573727,
+      "depth": 3,
+      "edge_count": 84
+    },
+    {
+      "B": 33,
+      "R_display": 100.07270955909922,
+      "depth": 3,
+      "edge_count": 84
+    },
+    {
+      "B": 33,
+      "R_display": 0.08998409638037459,
+      "depth": 3,
+      "edge_count": 84
+    },
+    {
+      "B": 129,
+      "R_display": 2.985214806763815,
+      "depth": 3,
+      "edge_count": 84
+    },
+    {
+      "B": 129,
+      "R_display": 388.0767271754047,
+      "depth": 3,
+      "edge_count": 84
+    },
+    {
+      "B": 129,
+      "R_display": 0.023192138075841643,
+      "depth": 3,
+      "edge_count": 84
+    }
+  ],
+  "uniform_four_mutant_contrast_display": 6769642814.0605755
+}

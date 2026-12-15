@@ -1,0 +1,272 @@
+{
+  "carry_towers": [
+    {
+      "B": 8,
+      "carry_stress_display": 0.1507639856586796,
+      "cofactor_error_bound_display": 0.0003774003774003774,
+      "literal_raw_stress_display": 0.15076402418443546,
+      "overlap_weight": 512,
+      "primitive_ordinates": [
+        "85/512",
+        "55/512",
+        "29/512",
+        "7/512",
+        "-11/512",
+        "-25/512",
+        "-35/512",
+        "-41/512",
+        "-43/512",
+        "-41/512",
+        "-35/512",
+        "-25/512",
+        "-11/512",
+        "7/512",
+        "29/512",
+        "55/512"
+      ],
+      "tent_total_display": 17.454024163328747
+    },
+    {
+      "B": 16,
+      "carry_stress_display": 0.2821719260531182,
+      "cofactor_error_bound_display": 7.534440657437733e-12,
+      "literal_raw_stress_display": 0.28217192605313035,
+      "overlap_weight": 4096,
+      "primitive_ordinates": [
+        "85/512",
+        "55/512",
+        "29/512",
+        "7/512",
+        "-11/512",
+        "-25/512",
+        "-35/512",
+        "-41/512",
+        "-43/512",
+        "-41/512",
+        "-35/512",
+        "-25/512",
+        "-11/512",
+        "7/512",
+        "29/512",
+        "55/512"
+      ],
+      "tent_total_display": 18.82817838370511
+    },
+    {
+      "B": 31,
+      "carry_stress_display": 0.09607399756271433,
+      "cofactor_error_bound_display": 3.5660306963595306e-24,
+      "literal_raw_stress_display": 0.09607399756271433,
+      "overlap_weight": 29791,
+      "primitive_ordinates": [
+        "85/512",
+        "55/512",
+        "29/512",
+        "7/512",
+        "-11/512",
+        "-25/512",
+        "-35/512",
+        "-41/512",
+        "-43/512",
+        "-41/512",
+        "-35/512",
+        "-25/512",
+        "-11/512",
+        "7/512",
+        "29/512",
+        "55/512"
+      ],
+      "tent_total_display": 12.467353876694968
+    },
+    {
+      "B": 67,
+      "carry_stress_display": 0.21115374141934806,
+      "cofactor_error_bound_display": 1.0417631029713021e-53,
+      "literal_raw_stress_display": 0.21115374141934806,
+      "overlap_weight": 300763,
+      "primitive_ordinates": [
+        "85/512",
+        "55/512",
+        "29/512",
+        "7/512",
+        "-11/512",
+        "-25/512",
+        "-35/512",
+        "-41/512",
+        "-43/512",
+        "-41/512",
+        "-35/512",
+        "-25/512",
+        "-11/512",
+        "7/512",
+        "29/512",
+        "55/512"
+      ],
+      "tent_total_display": 15.975992609914622
+    }
+  ],
+  "covariance": {
+    "active_clocks": [
+      7,
+      8,
+      9
+    ],
+    "grid": 4096,
+    "overlap_covariance_exact": "85/2048",
+    "sigma_exact": "85/512",
+    "window_variance_exact": "85/1024"
+  },
+  "distributed": [
+    {
+      "B": 16,
+      "K": 5,
+      "L": 2,
+      "affected_clocks": 31,
+      "edits": 16,
+      "lock_density_display": 0.16600924722181992,
+      "lock_stress_display": 2.6561479555491188,
+      "max_tap_denominator_bits": 58,
+      "nonzero_edits": 16,
+      "phase_distance_mean_display": 2.0644520229132868e-05,
+      "precision_stages": 110,
+      "reference_digit_count": 32,
+      "reference_stress_exact": "85/512",
+      "source_stress_display": 0.28217192605313035,
+      "work_display": 1.7301606895546247e-12
+    },
+    {
+      "B": 32,
+      "K": 6,
+      "L": 2,
+      "affected_clocks": 63,
+      "edits": 32,
+      "lock_density_display": 0.1660078323693635,
+      "lock_stress_display": 5.312250635819632,
+      "max_tap_denominator_bits": 67,
+      "nonzero_edits": 31,
+      "phase_distance_mean_display": 5.767042222463581e-05,
+      "precision_stages": 246,
+      "reference_digit_count": 64,
+      "reference_stress_exact": "85/512",
+      "source_stress_display": 0.09968113437594983,
+      "work_display": 1.8518992359886437e-14
+    },
+    {
+      "B": 64,
+      "K": 7,
+      "L": 3,
+      "affected_clocks": 127,
+      "edits": 43,
+      "lock_density_display": 0.16565741077830104,
+      "lock_stress_display": 10.602074289811267,
+      "max_tap_denominator_bits": 79,
+      "nonzero_edits": 43,
+      "phase_distance_mean_display": 0.000527490472311514,
+      "precision_stages": 429,
+      "reference_digit_count": 129,
+      "reference_stress_exact": "85/512",
+      "source_stress_display": 0.17616458444268257,
+      "work_display": 1.1921209164438513e-16
+    },
+    {
+      "B": 97,
+      "K": 7,
+      "L": 3,
+      "affected_clocks": 193,
+      "edits": 65,
+      "lock_density_display": 0.16601542073338182,
+      "lock_stress_display": 16.10349581113804,
+      "max_tap_denominator_bits": 82,
+      "nonzero_edits": 65,
+      "phase_distance_mean_display": 1.5448613420943597e-06,
+      "precision_stages": 646,
+      "reference_digit_count": 195,
+      "reference_stress_exact": "85/512",
+      "source_stress_display": 0.21072342546130438,
+      "work_display": 1.7762681816315237e-16
+    },
+    {
+      "B": 128,
+      "K": 7,
+      "L": 3,
+      "affected_clocks": 255,
+      "edits": 85,
+      "lock_density_display": 0.1660150766214539,
+      "lock_stress_display": 21.2499298075461,
+      "max_tap_denominator_bits": 84,
+      "nonzero_edits": 85,
+      "phase_distance_mean_display": 1.5045752342933748e-05,
+      "precision_stages": 847,
+      "reference_digit_count": 255,
+      "reference_stress_exact": "85/512",
+      "source_stress_display": 0.17731507039684943,
+      "work_display": 1.5311788555709995e-16
+    },
+    {
+      "B": 257,
+      "K": 8,
+      "L": 4,
+      "affected_clocks": 513,
+      "edits": 129,
+      "lock_density_display": 0.16601560149508693,
+      "lock_stress_display": 42.666009584237344,
+      "max_tap_denominator_bits": 96,
+      "nonzero_edits": 129,
+      "phase_distance_mean_display": 9.804389636755431e-08,
+      "precision_stages": 1540,
+      "reference_digit_count": 516,
+      "reference_stress_exact": "85/512",
+      "source_stress_display": 0.1930178964464538,
+      "work_display": 1.081055341371036e-18
+    }
+  ],
+  "normality_proved": false,
+  "single_front": {
+    "K": 2,
+    "L": 3,
+    "cases": [
+      {
+        "active_clocks": 3,
+        "expected_stress_display": 0.1664526656309497,
+        "grid": 4096,
+        "ideal_stress_display": 0.166015625,
+        "q": 0
+      },
+      {
+        "active_clocks": 2,
+        "expected_stress_display": 0.16322964913672705,
+        "grid": 256,
+        "ideal_stress_display": 0.16219901863022154,
+        "q": 1
+      },
+      {
+        "active_clocks": 1,
+        "expected_stress_display": 0.2278876628081609,
+        "grid": 16,
+        "ideal_stress_display": 0.2359194135644262,
+        "q": 2
+      },
+      {
+        "active_clocks": 0,
+        "expected_stress_display": 0.35664959877875724,
+        "grid": 1,
+        "ideal_stress_display": 0.35664959877875724,
+        "q": 3
+      }
+    ],
+    "depth": 3,
+    "m": 4,
+    "window": 3
+  },
+  "status": "EXACT_ROOTED_REFERENCE_AND_PRECISION_CONTACT_NOT_SELECTED_PROOF",
+  "support": {
+    "actual": 9,
+    "budget": 13,
+    "edits": 4,
+    "integer_edit_phase_invisible_return_visible": true,
+    "odd_mutation_nonexpiring": true,
+    "return_actual": 18,
+    "return_union": 22,
+    "union": 11
+  }
+}
