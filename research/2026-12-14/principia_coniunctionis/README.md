@@ -1,0 +1,5 @@
+# PRINCIPIA CONIUNCTIONIS — simultaneous prime-power BBP mixing
+
+Continuation of [PORTUUM](../principia_portuum/THEOREMS.md), [DISCRIMINIS](../principia_discriminis/THEOREMS.md). Fable's requested entropy audit and joint prime programme. Actual 3/5 conductor bounds; two rigorous joint Haar statements (projected complete primary shadows, and unscaled high-plus-low bands), plus growing-dimensional joint mixing for selected genuine denominator contributions. Full fixed-frequency kicked 3/5 shadow equidistribution is OPEN: the intermediate kick levels are not controlled. Authentic BBP shadows are odd-denominator; an odd-only feedback control also preserves every fixed finite prime set eventually while producing a rational output. No pi normality claim.
+
+[Theorems](THEOREMS.md) · [Claim ledger](CLAIMS.md). Run `node probes/probe.js`. BigInt exact arithmetic, finite regressions and floating Fourier diagnostic of the full kicked 3/5/7 shadows at 200,000 steps; no asymptotic inference. 1,461,368 counted exact check invocations (many repeated modular identities). No root-suite replay or main merge.

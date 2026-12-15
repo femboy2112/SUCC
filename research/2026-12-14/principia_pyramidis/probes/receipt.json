@@ -1,0 +1,99 @@
+{
+  "center_nodes": {
+    "12": {
+      "count": 924,
+      "end_tv_d1": "1/22",
+      "end_tv_d2": "7/88",
+      "end_tv_d3": "1025/7392",
+      "max": "665/64",
+      "mean": "3128567/1892352",
+      "median_lower": "1361/1024",
+      "min": "665/4096",
+      "z3_mod3_counts": {
+        "1": 314,
+        "2": 610
+      }
+    },
+    "16": {
+      "count": 12870,
+      "end_tv_d1": "1/30",
+      "end_tv_d2": "29/520",
+      "end_tv_d3": "457/4576",
+      "max": "6305/256",
+      "mean": "1693677283/843448320",
+      "median_lower": "99239/65536",
+      "min": "6305/65536",
+      "z3_mod3_counts": {
+        "1": 4352,
+        "2": 8518
+      }
+    },
+    "4": {
+      "count": 6,
+      "end_tv_d1": "1/6",
+      "end_tv_d2": "5/8",
+      "max": "5/4",
+      "mean": "67/96",
+      "median_lower": "5/8",
+      "min": "5/16",
+      "z3_mod3_counts": {
+        "1": 2,
+        "2": 4
+      }
+    },
+    "8": {
+      "count": 70,
+      "end_tv_d1": "1/14",
+      "end_tv_d2": "39/280",
+      "end_tv_d3": "29/112",
+      "max": "65/16",
+      "mean": "22019/17920",
+      "median_lower": "133/128",
+      "min": "65/256",
+      "z3_mod3_counts": {
+        "1": 24,
+        "2": 46
+      }
+    }
+  },
+  "checks": {
+    "binary_transducer": 4096,
+    "descent_gate": 112908,
+    "direct_collatz": 131070,
+    "end_coupling_tv": 11,
+    "extrema_and_injection": 304,
+    "gap_composition": 2036,
+    "haar_child_orientation": 2046,
+    "hostile_controls": 4,
+    "kummer": 45904,
+    "moment_recurrence": 152,
+    "node_count": 152,
+    "offset_roundtrip": 262140,
+    "pair_2adic_isometry": 32587,
+    "paired_convolution": 585,
+    "residue_unique": 131070,
+    "row_residue_cover": 16,
+    "seed_phase_transport": 262108,
+    "suffix_histogram": 199,
+    "suffix_multiplicity": 3367,
+    "transported_ring": 1250,
+    "volume_and_point": 2
+  },
+  "contracting_slope_non_descent_witness": {
+    "c": 2,
+    "end": 2,
+    "k": 1,
+    "n": 2,
+    "word": "01",
+    "x": 2
+  },
+  "contracting_slope_strict_growth_witness": {
+    "c": 581,
+    "end": 26,
+    "k": 5,
+    "n": 8,
+    "word": "10110011",
+    "x": 25
+  },
+  "total": 992007
+}
