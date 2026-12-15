@@ -1,0 +1,145 @@
+{
+  "shells": [
+    {
+      "B": 32,
+      "bank": 9,
+      "minimum_distinguishing": 8,
+      "return_count": 30,
+      "middle_half": 15,
+      "dyadic_lock_bound": "131585/4328587264",
+      "half_fourth_moment_numerators": [
+        [
+          16,
+          496
+        ],
+        [
+          16,
+          496
+        ]
+      ]
+    },
+    {
+      "B": 64,
+      "bank": 19,
+      "minimum_distinguishing": 17,
+      "return_count": 62,
+      "middle_half": 33,
+      "dyadic_lock_bound": "328705/17247043584",
+      "half_fourth_moment_numerators": [
+        [
+          32,
+          2016
+        ],
+        [
+          32,
+          2016
+        ]
+      ]
+    },
+    {
+      "B": 128,
+      "bank": 37,
+      "minimum_distinguishing": 34,
+      "return_count": 126,
+      "middle_half": 65,
+      "dyadic_lock_bound": "1116161/68853760000",
+      "half_fourth_moment_numerators": [
+        [
+          64,
+          8128
+        ],
+        [
+          64,
+          8128
+        ]
+      ]
+    },
+    {
+      "B": 256,
+      "bank": 66,
+      "minimum_distinguishing": 63,
+      "return_count": 254,
+      "middle_half": 131,
+      "dyadic_lock_bound": "4263937/275146407936",
+      "half_fourth_moment_numerators": [
+        [
+          128,
+          32640
+        ],
+        [
+          128,
+          32640
+        ]
+      ]
+    },
+    {
+      "B": 512,
+      "bank": 125,
+      "minimum_distinguishing": 122,
+      "return_count": 510,
+      "middle_half": 258,
+      "dyadic_lock_bound": "16850945/1100048564224",
+      "half_fourth_moment_numerators": [
+        [
+          256,
+          130816
+        ],
+        [
+          256,
+          130816
+        ]
+      ]
+    }
+  ],
+  "collisions": [
+    {
+      "B": 32,
+      "k": 1,
+      "stride": 1,
+      "window": 12,
+      "multisets": 12
+    },
+    {
+      "B": 32,
+      "k": 2,
+      "stride": 1,
+      "window": 12,
+      "multisets": 78
+    },
+    {
+      "B": 32,
+      "k": 3,
+      "stride": 1,
+      "window": 12,
+      "multisets": 364
+    },
+    {
+      "B": 32,
+      "k": 4,
+      "stride": 1,
+      "window": 12,
+      "multisets": 1365
+    },
+    {
+      "B": 32,
+      "k": 15,
+      "stride": 1,
+      "window": 12,
+      "multisets": 7726160
+    },
+    {
+      "B": 32,
+      "k": 16,
+      "stride": 2,
+      "window": 6,
+      "multisets": 20349
+    },
+    {
+      "B": 32,
+      "k": 17,
+      "stride": 2,
+      "window": 6,
+      "multisets": 26334
+    }
+  ]
+}
