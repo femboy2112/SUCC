@@ -1,0 +1,21 @@
+=== SX-01(a) closed-form transport vs iteration ===
+closed-form mismatches on u in 5..4000: 0 (PASS)
+=== controls ===
+controls (source, prefix u, r, Tr_closed, gate6, sx):
+  n=27: first r>=6 event (j,u,r,Tr,gate6,sx) = (6, 107, 6, 137, False, False)
+  n=31: first r>=6 event (j,u,r,Tr,gate6,sx) = (3, 107, 6, 137, False, False)
+  n=107: first r>=6 event (j,u,r,Tr,gate6,sx) = (0, 107, 6, 137, False, False)
+  Mersenne 2^6-1=63: shadow depths on first 3 prefix states = [2, 2, 2]
+  Mersenne 2^8-1=255: shadow depths on first 5 prefix states = [2, 2, 2, 2, 2]
+  Mersenne 2^10-1=1023: shadow depths on first 7 prefix states = [2, 2, 2, 2, 2, 2, 2]
+=== SX-02/03 deep-shadow study, odd seeds 3..500000 ===
+seeds: 249999  cap-hits: 0
+SX dominance violations over gate(6): 0 (PASS)
+deep-shadow events (r>=2) across all orbits: 10566359
+  -> SOURCE-BELOW (SX gate fires): 9427448  (89.22%)
+  -> local-only descent (T^r(u)<u, not below source): 233703  (2.21%)
+  -> neither (deep near-miss, no descent at all): 905208  (8.57%)
+SX sharpening payoff: events where (6) silent but SX source-below (r>=2): 843179
+SX fires at r==1 (outside (6) domain): 9847937
+seeds with an SX source-below certificate strictly before their orbit peak: 86386
+VERDICT: SX-01 exact gate proven and dominates RN-71 (6) with zero violations; deep near-misses split between source-below and local-only exactly as RN-73 predicts; universal firing / Collatz remain OPEN.

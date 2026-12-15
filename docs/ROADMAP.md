@@ -1,6 +1,25 @@
-# Research roadmap · Main XXX
+# Research roadmap · Main XXXI
 
-## Current research frontier · Main XXX (2026-12-14)
+## Current research frontier · Main XXXI (2026-12-15)
+
+**State.** Main XXXI integrates the three outstanding draft donor PRs (#928 NUMMI, #929 PONTIS EX CUCC, #930 RENORMALIZATIONIS) on top of Main XXX `4830c1ee`. Three `--no-ff` merges were conflict-free and purely additive under `research/`, with every donor file byte-identical and all 52 donor probes reproducing at rc 0. A per-packet adversarial audit (21 independent reviewers) found every ledger consistent with its theorems and zero overclaim or caution flags. The integration round adds one new research packet, [PRINCIPIA SYNTHESIS XXXI](../research/2026-12-14/principia_synthesis_xxxi/MANUSCRIPT.md) (prefix SX). The [claim audit](integration/main_xxxi/CLAIM_AUDIT.md) is authoritative for donor status and wording; the [frontier](integration/main_xxxi/FRONTIER.md) owns each open obligation. The [registry](principia/REGISTRY.md) now has 284 origins; sixteen reused bare prefixes are cited by packet path and never renumbered.
+
+**What Main XXXI settles and what it does not.**
+- **Collatz.** RENORMALIZATIONIS RN-68–74 proves the height-weighted Chebyshev gap `u*|2 x_phase(u)-1| >= 2/9` and the integer source-below gate `(n-2)^2 4^r > 9 u^2 3^r`; SYNTHESIS SX-01 sharpens it to the exact-transport gate `T^r(u) < n` (strictly dominating, extended to `r=1`, 0 violations in 10.57M events). ORBITARUM OR-01 proves the universal central-node exact-two descent with sharp `5/6` contraction and the integer-cycle capacity via the integrality projector (rational-word counts not identified with integer cycles). Universal positive Collatz convergence **OPEN**.
+- **π/BBP.** DISCRIMINIS DI-05 proves the genuine BBP source orbit is equidistribution-equivalent to the true π digit orbit; DI-04 gives the cofinal normality criterion. The (CH) digit-change density input remains the wall. π base-16 normality **OPEN**.
+- **RH.** PERVENTIONIS PV gives the positive Báez-Duarte reachability form with rigorous outward-integer distance enclosures; ACUUM PA shows the prime-deficit form's global positivity is EQUIVALENT to RH (cofinal test, not a solution), with no completed-Weil positivity inferred and no zero positions used. SUCC `RH_PROVED` stays **NO**.
+- **EHHS/PONTIS.** PONTIS EX CUCC PX builds the exact relative-entropy cut, the arithmetic thermofield `A_info = log zeta - beta zeta'/zeta` and a same-marginal off-switch, with three negative results (identifiability obstruction, no universal exchange constant, throat area is not the cut times a constant). No physical ER=EPR, traversability, spacetime emergence or mass calibration; the `W_E=0` vacuity caveat still applies. **OPEN**.
+
+**Next campaign, in priority order.**
+1. The selected-source Collatz growth/deep-agreement estimate — bound the forward height against the attained shadow depth so the exact gate fires below the source for every seed (SYNTHESIS SX-02 quantifies the 2.21% local-only gap).
+2. The (CH) digit-change density input for BBP normality.
+3. The RH signed source-complete first-prime cancellation.
+4. The EHHS second-order native response and the missing intertwiner.
+5. The uniform cycle-projector bound.
+
+Full obligations with wall types are in the [Main XXXI proof-obligation map](integration/main_xxxi/FRONTIER.md).
+
+## Prior research frontier · Main XXX (2026-12-14)
 
 **State.** Main XXX integrates fourteen draft donor PRs (#912, #914–#926) on top of Main XXIX `4f36fefe`. Nine `--no-ff` merges were conflict-free and purely additive, and every donor file is byte-identical. It adds one new research packet, [PRINCIPIA REDITUS](../research/2026-12-14/principia_reditus/README.md), with three tracks: Collatz minimal sources (XC), the PONTIS flywheel (XP) and the BBP zero seed (XB). The [claim audit](integration/main_xxx/CLAIM_AUDIT.md) is authoritative for the status and wording of donor claims. It found no audited donor proof wrong. The defects are labels, receipts and namespaces, including one false receipt value (transductionis E16 at $B = 16384$, too small by a factor of 100; see the [erratum](integration/main_xxx/errata/transductionis_channel_probe_rerun.json)). The [registry](principia/REGISTRY.md) now has 280 packets. Colliding bare prefixes (GA, AC, CV, NS, FW, RE, UZ) are cited with their packet path and never renumbered. The [proof-obligation map](integration/main_xxx/FRONTIER.md) lists each open obligation with its wall type, owner files and blockers. The [dossier](integration/main_xxx/README.md) records merges, audits and reproduction.
 

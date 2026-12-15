@@ -1,0 +1,400 @@
+[
+ {
+  "packet": "principia_chebyshevi",
+  "donor_pr": 928,
+  "prefix": "CH",
+  "headline": "Constructs one explicit source-independent smooth compact \"pin\" and proves (within that construction) that its moving correlation's exponential growth rate equals the supremum of off-line centered zero real parts, reducing RH to an equivalent but OPEN subexponential estimate of the first-prime smoothed Chebyshev remainder R_1(a); explicitly NO independent RH proof.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "DLMF 25.2.11 (Euler product, valid only Re s>1)",
+   "DLMF 25.4.1 (reflection formula)",
+   "DLMF 25.6 (integer arguments of zeta)",
+   "DLMF 5.9.12 (digamma integral)",
+   "Bombieri, 'Remarks on Weil's quadratic functional I' (2000), Sections 2-3 and 12",
+   "Yoshida (small-support positivity, cited via Bombieri 2000 Sec. 12)",
+   "Classical Chebyshev theta estimate theta(y) <= 4 log2 * y (dyadic binomial divisibility of binom(2n,n))",
+   "Chebyshev polynomials of the first kind (translation-operator identity)",
+   "Davenport, Multiplicative Number Theory (von Mangoldt explicit formula, PNT error scale)"
+  ],
+  "claim_count": 12
+ },
+ {
+  "packet": "principia_phasis",
+  "donor_pr": 928,
+  "prefix": "FP",
+  "headline": "PRINCIPIA PHASIS builds an exact Haar wave-packet / almost-linear finite-mode Fourier norm on genuine first-prime windows and proves (PROVED LOCAL) that it is equivalent to RH (RH iff log(1+H_m)/m -> 0, equivalently FP-05's E_m/A_m criterion), with the low-mode (subexponential energy growth) bound left OPEN; no independent RH proof.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Dirichlet eta identity eta(s)=(1-2^{1-s})zeta(s) and Stirling/factorial asymptotics -- explicitly cited DLMF 25.2 and 5.11 (FP-11)",
+   "Classical zero-count / Riemann-von Mangoldt total count N(T)=O(T log(2+T)) (FP-05, used for the RH-direction converse; no author named)",
+   "Haar-measure uniqueness: translation-invariant probability on a compact group is normalized Haar (FP-01; classical, no author named)",
+   "Parseval / Bessel inequality and Fourier density of trigonometric polynomials (FP-01,04,09,10)",
+   "Walsh-Hadamard transform and Haar multiresolution wavelet system (FP-08)",
+   "Yoneda nested-projection ('Yoneda bank') category-theoretic framing (FP-09; named, not load-bearing to a proof)",
+   "Internal SUCC imports (not classical): CHEBYSHEVI CH-02..CH-08 at commit f664ca2d (half-density, Gamma/poles, exponential-growth and analytic-lift CH-07), PA-01..PA-06 pinbed/Fourier tests, NM-07 matched artificial-conductor b=2,6 controls, UZ-1 source-address audit, companion PERVENTIONIS"
+  ],
+  "claim_count": 11
+ },
+ {
+  "packet": "principia_memoriae",
+  "donor_pr": 928,
+  "prefix": "MM",
+  "headline": "MEMORIAE (MM) builds an exact arithmetic \"address/amplitude\" memory code in a declared reciprocal pair H⊗conj(H) and derives an intrinsic activation-count law J from the completed theta kernel, reducing RH to the OPEN existence of a zero-input source compiler (finite-independent-Bernoulli approximation of J in distribution, equivalently a cofinal all-negative-real-root Jensen-polynomial property); only local bridges are proved and RH and Collatz remain OPEN.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "DLMF 25.4 (Riemann zeta reflection formula)",
+   "DLMF 4.36.2 (cosh infinite-product factorization)",
+   "Riesz representation theorem (MM-06)",
+   "Hurwitz's theorem on limits of zero-free analytic functions (MM-09)",
+   "Chebyshev's inequality (MM-09 approximation theorem)",
+   "Bessel's inequality (MM-02 Gibbs bound)",
+   "Tonelli/Fubini theorem (MM-04, MM-08)",
+   "Jensen polynomials / Polya-Laguerre criterion, classical Jensen method, explicitly no novelty claimed (MM-10)",
+   "Unique factorization of integers (MM-01)",
+   "Pigeonhole / eventual periodicity under a bound (MM-07)"
+  ],
+  "claim_count": 13
+ },
+ {
+  "packet": "principia_nummi",
+  "donor_pr": 928,
+  "prefix": "NM",
+  "headline": "The completed xi amplitude has an unconditional positive theta-state (interferometer) realization at every real tilt with |a_tau|<=1 independent of RH, satisfying exact optical/tangent/doubling ledgers; but this amplitude passivity provably does NOT entail RH (SUCC RH proof stays NO), and an RH-equivalent signed-response criterion J>=0 is stated with its proof left OPEN.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Jacobi theta reflection / functional equation (classical) — NM-04",
+   "NIST DLMF 25.4 (zeta completion) — NM-04",
+   "Euler product factorization of zeta (classical) — NM-03",
+   "Unitary colligation / input-output scattering (Schur-function realization; unnamed classical) — NM-01",
+   "Original SUCC theta donor 'TC' THETA_COMPLEX_CONTOUR_AND_WEIL_SHADOW 2026-10-14 (internal prior donor, Xi contour integral)",
+   "Internal SUCC donors leaned on: CIRCUITUS CI-07, QUADRATURAE ND-01–04/CS-05–07/RR-09, UNITATIS UZ-1–2 (positive-real criterion CS-05, Cayley/Schur CS-06, exponential-C ND-02, matched artificial source RR-09)"
+  ],
+  "claim_count": 8
+ },
+ {
+  "packet": "principia_acuum",
+  "donor_pr": 928,
+  "prefix": "PA",
+  "headline": "The packet derives an exact source-only exterior-to-Guinand/Weil functional identification and realizes the finite prime-deficit \"pinbed\" as a literal Yoneda presheaf/section whose global PSD is proved EQUIVALENT to RH (Bombieri Thm 2), but the global cofinal positivity induction / independent RH proof is explicitly OPEN — no independent RH proof.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Bombieri 2000, Remarks on Weil's quadratic functional in the theory of prime numbers I, Rend. Mat. Acc. Lincei 11:183-233, Sections 2-3, Theorems 1-2 (Thm 2 supplies the RH positivity equivalence)",
+   "Guinand-Weil explicit formula / quadratic functional (recovered by deconvolution)",
+   "Hadamard even genus-zero product for Xi (von Mangoldt / classical zero count), via ND-01",
+   "Yoneda lemma (Nat(y(U),Herm) = Herm(U))",
+   "Schur complement PSD criterion with Moore-Penrose pseudoinverse",
+   "Fredholm determinant / genus-zero product (PA-06)",
+   "von Mangoldt Lambda and Euler product (PA-01/PA-02)",
+   "Tonelli-Fubini interchange and Fourier/Mellin inversion"
+  ],
+  "claim_count": 10
+ },
+ {
+  "packet": "principia_perventionis",
+  "donor_pr": 928,
+  "prefix": "PV",
+  "headline": "Reformulates RH as unconditional positive reachability in the Báez-Duarte/Nyman-Beurling half-line Hilbert space, proving (locally/algebraically) an exact trigamma-weighted circle fold, an exact finite digamma Gram, rigorous certified distance enclosures through N=200, and an off-line-zero necessity witness; RH itself is explicitly OPEN with no proof.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Báez-Duarte 2002 (arXiv:math/0202141), 'A strengthening of the Nyman-Beurling criterion', theorem 1.1 (RH iff lim d_N^2=0)",
+   "Burnol (arXiv:math/0103058), 'A lower bound in an approximation problem involving the zeros of the Riemann zeta function', theorem 1.3 (liminf lower bound)",
+   "Bettin-Conrey-Farmer (arXiv:1211.5191), 'An optimal choice of Dirichlet polynomials for the Nyman-Beurling criterion' (sharp constant, conditional on RH + zeta' quantitative bound)",
+   "Bettin-Conrey, 'A reciprocity formula for a cotangent sum' (aimath) — classical Vasyunin Gram formula",
+   "DLMF 5.11(ii) digamma asymptotic remainder (https://dlmf.nist.gov/5.11#ii)",
+   "Standard: Gauss multiplication formula, Raabe's integral (int log Gamma = log(2pi)/2), digamma reflection psi(1-u)-psi(u)=pi cot(pi u), Mobius inversion, Jordan totient J_2 / Euler totient phi"
+  ],
+  "claim_count": 13
+ },
+ {
+  "packet": "principia_coniunctionis",
+  "donor_pr": 929,
+  "prefix": "CJ",
+  "headline": "Several rigorous PROVED-LOCAL joint-Haar mixing theorems for the actual prime-power BBP shadows at p in {3,5} (projected complete shadows CJ-06, unscaled high+low bands at fixed frequency via classical Weyl CJ-07, and a growing-dimensional selected-rail bank CJ-08), while full fixed-frequency 3/5-primary (and 3-primary) equidistribution and any pi base-16 normality remain OPEN (CJ-10).",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Conrad, Gauss-Jacobi sums (kconrad blurb) — character extension / Gauss sum modulus <= sqrt p (CJ-02)",
+   "Erdos-Murty 1999, On the order of a (mod p), CRM Proc. Lecture Notes 19, Thm 1, as restated in Akbary-Yazdani Lemma 2.3 — d>=p^(1/2+eps(p)) for almost all primes (CJ-02)",
+   "Classical Weyl inequality (Vaughan, The Hardy-Littlewood Method, Lemma 2.4) — quartic exponential sum bound (CJ-07)",
+   "PNT in arithmetic progressions (PNT-AP) — eligible-prime density, imported in PU-05 (CJ-02, CJ-08, CJ-09)",
+   "Bourgain-Glibichuk-Konyagin (BGK) — uniform power cancellation on the a=1/4 good set, imported in PU-05 (CJ-02)",
+   "Lifting-the-exponent (LTE) — v_p(16^D-1) valuations (CJ-04, CJ-07, CJ-08)",
+   "Postnikov-style binomial expansion — prime-power phase polynomialization (CJ-07, THEOREMS header)"
+  ],
+  "claim_count": 11
+ },
+ {
+  "packet": "principia_cyclorum",
+  "donor_pr": 929,
+  "prefix": "CY",
+  "headline": "An additive Collatz study of seed 31 that proves-local an elementary exponential rarity bound on central-node descent failures, an exact odd-run/crest resonance ledger of 31's trajectory, the classical rational cycle-modulus with rotation/repetition formulas, an asymptotic Baker-Wustholz-conditional refutation of strong full-modulus equidistribution, and a conditional other-prime pair-phase whitening theorem for sub-exponential moduli coprime to 6 — while universal Collatz convergence, positive-cycle exclusion, and the full-modulus zero-residue gate all remain OPEN.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Bohm-Sontacchi-Lagarias rational parity-cycle formula and denominator strata (3x+1 dynamics on rationals with fixed denominator, cited with URL; 'independently recovered')",
+   "Baker-Wustholz, Logarithmic forms and group varieties, J. reine angew. Math. 442 (1993), 19-62 — fixed-logarithm power lower bound delta>=c n^-C used in CY-05",
+   "Tao Syracuse Fourier result (cited via PYRAMIDIS; used as a contrast, explicitly NOT relied on for the new elementary pair-bit bound)",
+   "Stirling's approximation (CY-01 fraction bound)",
+   "Lifting-the-Exponent (LTE) / elementary factoring (CY-02 u=1 valuation b formula)"
+  ],
+  "claim_count": 12
+ },
+ {
+  "packet": "principia_discriminis",
+  "donor_pr": 929,
+  "prefix": "DI",
+  "headline": "Exact local tangent-tail Hilbert/entropy separation ledger (Gamma-recurrence moments, affinity, KL, TV) plus a source-faithful normality CRITERION — bounded forward block KL at all fixed scales implies digit normality — with the actual source-to-observation coupling, the forced-orbit Weyl decay, and π base-16 normality all left OPEN; no RH or physical-geometry claim.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Bailey — BBP algorithm (davidhbailey.com bbp-alg.pdf)",
+   "Bailey-Crandall — On the random character of fundamental constant expansions (dynamical normality reduction, the classical shoulder for DI-05)",
+   "DLMF Gamma function (dlmf.nist.gov/5.11; Gamma recurrence)",
+   "Weyl equidistribution criterion",
+   "Riemann-Lebesgue lemma (DI-06 varying-blur caveat)",
+   "Stirling approximation (DI-01 A_m=1-1/(8m)+O(m^-2))"
+  ],
+  "claim_count": 8
+ },
+ {
+  "packet": "principia_descensionis",
+  "donor_pr": 929,
+  "prefix": "DS",
+  "headline": "A suite of PROVED LOCAL structural results on the BBP base-16 primary (p-adic) shadows — exact denominator decimation / twisted harmonic descent, density-one near-maximal conductor for all fixed odd p, joint binned-Haar mixing of COMPLETE PROJECTED shadows at MOVING frequencies, unscaled fixed-frequency high+low BAND cancellation for every fixed finite odd-prime set, improved selected-rail growth, and a window-sparse no-go — while full unscaled fixed-frequency shadow mixing (even for {3,5}) and π base-16 normality remain explicitly OPEN.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Bailey-Borwein-Plouffe (BBP) base-16 algorithm, davidhbailey.com bbp-alg",
+   "Wooley, ICM 2014, Theorem 7.1 (Weyl polynomial exponential-sum inequality)",
+   "Vaughan, Lemma 2.4 (Weyl differencing)",
+   "Prime Number Theorem (PNT)",
+   "PNT in fixed arithmetic progressions / PNT-AP (cited as in internal PORTUUM packet)",
+   "Lifting-the-Exponent (LTE) lemma and elementary cyclic unit-group structure"
+  ],
+  "claim_count": 10
+ },
+ {
+  "packet": "principia_gammae",
+  "donor_pr": 929,
+  "prefix": "GA",
+  "headline": "PRINCIPIA GAMMAE (continuation of VACUI) establishes, all PROVED LOCAL within stated algebraic/free-field domains, an exact native real-Haar embedding of integer cells into the VACUI standard half-line (GA-01/03), a strengthened transport obstruction REFUTING any exact positive-energy complex isometric embedding of successor+radix-dilation (GA-02), a signed Fourier-Mellin Gamma change-of-clock matrix and p-port Gamma energy ledger (GA-04/05), a free-chiral null-stress/null-energy ledger whose whole-line vacuum null energy is nonnegative (GA-07/08), plus the user's durable Oily-Macaroni candidate constant c_OM = 1/phi - gamma (~0.040818, PROVED LOCAL identity, interpretation HYPOTHESIS, universality REFUTED); the arithmetic Gibbs/CAR state map and physical gravitational metric remain OPEN (GA-09 HYPOTHESIS), with no RH/Collatz/ER=EPR claim.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "DLMF 5.5 (Gamma recurrence/reflection/Gauss multiplication)",
+   "DLMF 5.4 (Gamma special values)",
+   "DLMF 5.11 (Stirling asymptotics)",
+   "DLMF 25.2 (zeta Laurent expansion)",
+   "Gauss multiplication / Gauss digamma relation",
+   "Cassini identity (Fibonacci)",
+   "Tomita-Takesaki standard-subspace modular theorem K'=JK",
+   "Parseval / Fourier uniqueness for finite measures",
+   "Unruh modes, Crispino-Higuchi-Matsas review Appendix C (arXiv:gr-qc/0208019)",
+   "Modular operator for null-plane algebras (Comm. Math. Phys., doi:10.1007/s00220-022-04432-8)",
+   "Gao-Jafferis-Wall traversable wormhole (arXiv:1608.05687) — cited only as the boundary it does NOT claim"
+  ],
+  "claim_count": 13
+ },
+ {
+  "packet": "principia_interfaciei",
+  "donor_pr": 929,
+  "prefix": "IF",
+  "headline": "A finite arithmetic prime-bit Fermi–Dirac occupation network and the calibrated logical-curvature code produce the SAME order-λ² coherence Hessian for number-conserving Haar probes (PROVED LOCAL, conditional on donor RE-01–02 transport), together with an explicit generally covariant phase-selective interface action and its order-amplitude² distributional Einstein response; explicitly NOT a proof that the PONTIS scalar is a physical fermion field, NOT ER=EPR, NOT a traversable wormhole, and NOT an RH result.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Galley–Behunin–Hu oscillator-field model (arXiv:1204.2569) — oscillator-field interface physics shoulder for IF-02/IF-03",
+   "Hu–Verdaguer stochastic gravity review (arXiv:0802.0658) — noise-kernel / Einstein–Langevin context (explicitly NOT added to mean T)",
+   "DLMF 5.5 Gamma multiplication / Legendre duplication & Gauss multiplication theorem — basis of IF-09",
+   "Thin-shell junction and balance equations (Israel-type, gr-qc/9409045) — distributional thin-shell jump conditions in IF-02/IF-04",
+   "Jordan–Wigner / CAR fermionic Fock representation and thermofield-double (TFD) — standard, used in IF-06–08",
+   "Euler product / zeta simple pole at s=1 — cited in IF-10 for the beta/2=1 divergence (classical, no zeros used)"
+  ],
+  "claim_count": 11
+ },
+ {
+  "packet": "principia_laminarum",
+  "donor_pr": 929,
+  "prefix": "LA",
+  "headline": "The packet derives the four-pole BBP source (weights 4,-2,-1,-1 at poles 1,4,5,6) from the Collatz trivial-cycle parity geometry under explicitly declared observer rules, and proves a conditional \"paid-band\" 3/5 Haar-cancellation theorem — pi base-16 normality and Collatz convergence are left explicitly OPEN.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Bailey-Borwein-Plouffe (literal BBP series, davidhbailey.com bbp-alg.pdf)",
+   "Weyl polynomial inequality (Vaughan, The Hardy-Littlewood Method, Lemma 2.4; Narkiewicz, Rational Number Theory in the 20th Century, section 2.5)",
+   "Erdos-Turan-Koksma inequality (Saito-Yoshida, Lemma 5.3, arXiv:2006.13930)",
+   "Cauchy-Schwarz (unit-mass reciprocal-capacity bound)",
+   "Vandermonde determinant (residue fixing from Laurent coefficients)"
+  ],
+  "claim_count": 10
+ },
+ {
+  "packet": "principia_minimi",
+  "donor_pr": 929,
+  "prefix": "MI",
+  "headline": "The unique minimal primitive two-state binary incidence with a genuine forbidden repeat is the Fibonacci matrix F=[[1,1],[1,0]], and raw (unaccelerated) Collatz parity-prefix support realizes exactly the golden-mean (no-OO) language with count ratio 1/phi, while the actual Haar cylinder likelihood gives event odds 1/2 and information rate (2/3)log2 — all PROVED LOCAL finite/algebraic results; the universal Oily-Macaroni selection stays HYPOTHESIS and there is no Collatz-convergence or RH proof.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Bernstein-Lagarias, \"The 3x+1 conjugacy map\" (parity-cylinder / shortcut conjugacy; cited with URL)",
+   "Parry maximum-entropy (Parry) measure for subshifts of finite type (Q=[[r,r^2],[1,0]])",
+   "Perron-Frobenius root of the nonnegative transfer matrix (implicit)",
+   "Hurwitz zeta function zeta(beta,a/2^k) for the Gibbs pushforward (MI-04b)"
+  ],
+  "claim_count": 7
+ },
+ {
+  "packet": "principia_orbitarum",
+  "donor_pr": 929,
+  "prefix": "OR",
+  "headline": "The packet proves local arithmetic-capacity constraints on integer Collatz cycles (universal central non-descent, cyclic offset obstruction Z/(2^n-3^k), rotation-packet trace count, in-orbit denominator rigidity, and a finite canonical-minimum interval bound), excluding cycles in the central region, the mechanical/Christoffel family and seven selected nodes, while the global \"no nontrivial positive cycle\" and \"every positive integer converges\" statements are explicitly left OPEN.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Simons & de Weger 2005, Acta Arithmetica 117 (author version 1.44, 2010) — run-level cycle matrix and positive logarithmic correction; classical antecedent of OR-02/03/06 (their m counts local minima vs this packet's m = value of global minimum, flagged as not to be conflated)",
+   "Kevin Knight 2026, 'Collatz high cycles do not exist', Discrete Mathematics 349(3):114812 — high-cycle (upper Christoffel) exclusion recovered in OR-05; packet relies on publisher description/snippets, explicitly no full-text audit, no priority claim",
+   "Baker–Wüstholz fixed-logarithm lower bound (imported via CY-05) — used only in OR-06 to give delta >= c n^{-C}, yielding huge-constant O(n^{C+2}) bounds",
+   "Classical rational parity-cycle formula / c(w)/D periodic-point facts (recorded with sources in CY-04)"
+  ],
+  "claim_count": 18
+ },
+ {
+  "packet": "principia_portuum",
+  "donor_pr": 929,
+  "prefix": "PU",
+  "headline": "Proves (PROVED LOCAL) that individual genuine BBP prime rails each converge to Haar on authentic observation windows via imported BGK + PNT-AP, and reduces a sufficient proof of pi base-16 (hence base-2) normality to a sublinear cross-rail mutual-information bound that remains OPEN; no pi normality is claimed.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "BBP 1997 (Bailey-Borwein-Plouffe, polylogarithmic constants)",
+   "Bailey-Crandall 2001 (hex-digit random-walk / normality heuristic)",
+   "BGK 2006 = Bourgain-Glibichuk-Konyagin exponential-sum bound over multiplicative subgroups (doi:10.1112/S0024610706022721)",
+   "Kowalski Theorem 1.1 (arXiv:2401.04756) precise subgroup/Gauss-sum estimate",
+   "Prime Number Theorem in fixed arithmetic progressions (PNT-AP)",
+   "Erdos-Turan discrepancy inequality",
+   "Chebyshev polynomials T_p / Riemann-Lebesgue lemma (used in PU-01 orbit-invariance argument)"
+  ],
+  "claim_count": 9
+ },
+ {
+  "packet": "principia_pontis_ex_cucc",
+  "donor_pr": 929,
+  "prefix": "PX",
+  "headline": "Constructs a CUCC-native relational entanglement-resource \"bridge\" — an exact resource cut equal to relative-entropy/distillable entanglement on a maximally-correlated family, an arithmetic zeta thermofield-double factorizing into independent prime-bit bonds, an exact two-bit teleportation channel, and a b-adic solenoid causal clock — but every physical ER=EPR / wormhole / spacetime-metric identification is explicitly REFUTED or left OPEN; status is PROVED LOCAL / PROVED BOUNDARY throughout, with no physical bridge, no RH, no geometry claimed.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Peres PPT criterion (arXiv:quant-ph/9604005)",
+   "Devetak-Winter hashing inequality (arXiv:quant-ph/0306078)",
+   "Rains bounds on distillable entanglement / relative-entropy upper-bound antecedents (arXiv:quant-ph/9809082)",
+   "Bennett et al. entanglement concentration (arXiv:quant-ph/9511030)",
+   "Freedman-Headrick bit threads (arXiv:1604.00354)",
+   "Maldacena-Susskind ER=EPR (arXiv:1306.0533) — cited as motivation, not as a proof",
+   "Gao-Jafferis-Wall traversable wormhole / averaged null energy (arXiv:1608.05687) — cited as a holographic setup their construction does NOT realize",
+   "Klein inequality and operator monotonicity of log (standard)",
+   "Euler product / simple zeta pole-residue Laurent expansion (classical)",
+   "b-adic solenoid, odometer, Haar transverse measure (standard topology/dynamics)"
+  ],
+  "claim_count": 12
+ },
+ {
+  "packet": "principia_pyramidis",
+  "donor_pr": 929,
+  "prefix": "PY",
+  "headline": "An additive offset-Pascal / adelic treatment of the shortcut 3x+1 clock: exact finite-node algebraic identities (PROVED LOCAL) plus, conditional on Tao's nonnegative Syracuse Fourier bound (Prop 7.3) and Erdos-Turan, super-polynomial high-frequency ternary / real-seed-lift interference and a super-polynomially small FRACTION of strict-descent failures at central Pascal nodes; Collatz, RH and pi-normality remain OPEN and explicitly unpromoted.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Tao 2022, 'Almost all orbits of the Collatz map attain almost bounded values', Forum of Mathematics Pi — esp. (1.29), Lemma 7.2, Proposition 7.3 and the nonnegative white-point bound (7.10), eqs (7.4)-(7.10); explicitly IMPORTED, not re-proved",
+   "Bernstein-Lagarias, 'The 3x+1 conjugacy map' (parity conjugacy; also re-derived directly in PY-03/PY-05)",
+   "Granville, 'Arithmetic properties of binomial coefficients' (Kummer's theorem for v_p(C(n,k)))",
+   "Legendre's factorial formula (digit-sum valuation, basis of the Kummer ledger)",
+   "Erdos-Turan inequality (1-D case of Erdos-Turan-Koksma), via Saito-Yoshida Lemma 5.3, arXiv:2006.13930",
+   "Stirling's formula (log C(n,k) = n H(k/n) + O(log n))",
+   "Chernoff / Terras-type large-deviation bound for the density-one finite-stopping baseline (stated as not stronger than known results)"
+  ],
+  "claim_count": 11
+ },
+ {
+  "packet": "principia_tangentis",
+  "donor_pr": 929,
+  "prefix": "TA",
+  "headline": "The user's arithmetic-continuum \"tangent defect\" d_n = 1/n − log(1+1/n) is realized exactly as a directed Bregman/KL discrepancy between exponential mean frames p_n, with the forward reset-ledger summing to the Euler–Mascheroni constant γ, the two-direction Jeffreys ledger normalized to 1, a Gamma(2−s)/Gamma(1−s) likelihood-moment law and a surviving Hilbert overlap √π/2 — all PROVED LOCAL within a declared abelian/independent-record model, with the physical ER=EPR / Yoneda-spacetime identification explicitly left as HYPOTHESIS and its naive form REFUTED.",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "DLMF 5.9, 5.11, 5.15 (Gamma-function normalization/asymptotics, dlmf.nist.gov)",
+   "Euler–Mascheroni constant γ = lim(H_N − log N)",
+   "Wallis product (Π 4n(n+1)/(2n+1)² → π/4)",
+   "ζ(2) (Basel) as the log-likelihood fluctuation variance",
+   "Standard Gumbel / extreme-value law for exponentials",
+   "Maximal-entropy characterization of the exponential density at fixed mean",
+   "L² martingale convergence theorem (square-summable-variance / UI martingale)"
+  ],
+  "claim_count": 5
+ },
+ {
+  "packet": "principia_vacui",
+  "donor_pr": 929,
+  "prefix": "VA",
+  "headline": "Two modular no-go proofs (a faithful invariant state cannot stretch a proper successor to its pth power; a pure-point modular eigenbasis cannot carry nontrivial Borchers dilation covariance) plus a genuine continuous half-sided modular inclusion on a new real-place completion — establishing that the original pure-point Gibbs/thermofield clock cannot itself be a nontrivial affine horizon clock, with native state/algebra transport, stress and geometry left HYPOTHESIS/UNVERIFIED (no ER=EPR, no RH).",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Laca–Raeburn, arXiv:0907.3760 (Phase transitions on the Toeplitz/Hecke affine algebra), Theorem 7.1, §9, Remark 7.2 — KMS classification of the arithmetic affine Nica-Toeplitz algebra",
+   "Borchers/Wiesbrock half-sided modular inclusion theory, via 'Modular operator for null plane algebras' (doi:10.1007/s00220-022-04432-8), §2, Theorem 2.3",
+   "Correa da Silva–Lechner (doi:10.1007/s00220-023-04773-y) — standard real subspaces and ordinary (untwisted) CCR second quantization",
+   "Stone's theorem (uniqueness of the self-adjoint generator of a strongly continuous one-parameter unitary group), used in VA-03",
+   "Standard Tomita–Takesaki modular theory / standard-subspace characterization (L2 analytic-strip boundary values), used in VA-08"
+  ],
+  "claim_count": 9
+ },
+ {
+  "packet": "principia_renormalizationis (2026-12-14)",
+  "donor_pr": 930,
+  "prefix": "RN",
+  "headline": "An exact \"renormalization\" theory of the Collatz whole-block map (carry-valuation-unit convolution, reciprocal peeling, ternary-payload transfer and a complete inverse-fiber endpoint-minimum compiler) yielding strictly-smaller-SOURCE common-future certificates, all PROVED LOCAL; universal Collatz convergence stays OPEN and uniform one-block descent is explicitly REFUTED (expanding endpoint-minimal Mersenne family).",
+  "ledger_matches_theorems": true,
+  "overclaim_flags": [],
+  "caution_flags": [],
+  "classical_imports": [
+   "Bernstein-Lagarias binary parity conjugacy of the Collatz map (cited via CONVOLUTIONIS CN; no priority claim)",
+   "Elementary affine Collatz iteration T(n)=(3n+1)/2 and the inverse Collatz tree",
+   "Carry arithmetic on binary digit polynomials (D_n(2)=n)",
+   "Hensel-type lifting of units modulo powers of 3; multiplicative order ord_{3^r}(2)=2*3^{r-1}",
+   "Lifting-the-exponent (LTE) identity, e.g. v2(3^r-1)=2+v2(r) for even r (packet calls it 'elementary LTE')",
+   "Chinese Remainder Theorem (CRT)",
+   "Chebyshev polynomial composition; exact Chebyshev Gram matrix and minimal-degree cardinal decoder",
+   "Cyclotomic characters / finite character projectors (joined with DG-122-134)",
+   "Normalized Haar measure on the odd 2-adic integers Z_2 (reference measure only)",
+   "Inherited SUCC root grammar FO-02 / DG-93 (accelerated root grammar) and RD-05-08 boundary controls"
+  ],
+  "claim_count": 74
+ }
+]

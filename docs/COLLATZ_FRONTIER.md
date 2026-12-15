@@ -688,3 +688,13 @@ PY=python bash research/2026-12-14/principia_reditus/collatz/run_all.sh
 (cd research/2026-12-13/principia_rotationis_collatz && python winding_pressure_probe.py && node winding_gate.mjs)
 python research/2026-12-14/principia_unitatis_cucc/probes/collatz_pressure.py
 ~~~
+
+## Main XXXI — exact-transport source-below gate and cycle capacity
+
+Main XXXI adds the Collatz boundary-geometry donor [RENORMALIZATIONIS](../research/2026-12-14/principia_renormalizationis/README.md) (#930, RN-01–74), the integer-cycle strand of [PONTIS EX CUCC](../research/2026-12-14/principia_orbitarum/THEOREMS.md) (#929, OR/CY), and the integration round [SYNTHESIS XXXI](../research/2026-12-14/principia_synthesis_xxxi/MANUSCRIPT.md) (SX). All are PROVED LOCAL; universal positive Collatz convergence remains **OPEN**.
+
+- **Shadow descent (RN-68–74).** The orientation-selected Chebyshev residual is bi-comparable to the 2-adic distance to the capture reference, giving the height-weighted gap `u*|2 x_phase(u)-1| >= 2/9` (odd `u`) and the integer source-below gate `(n-2)^2 4^r > 9 u^2 3^r` (`r>=2`), with compression exponent `1-(log2 3)/2`. Controls `27/31 -> 2308 -> 244` (local, not source-below) and the Mersenne shadow-depth-2 prefixes are retained.
+- **Exact-transport gate (SX-01).** `T^r(u) < n` computed from RN-70's closed form strictly dominates the RN-71 gate and extends it to `r=1` (0 dominance violations in 10,566,359 deep events; strict witness `n=3, u=8, r=2`). SX-02 measures the deep near-miss split (89.22% source-below, 2.21% local-only, 8.57% no-descent), quantifying the RN-73 joint growth/deep-agreement wall.
+- **Cycle capacity (OR-01–07).** The universal central-node exact-two descent with sharp `5/6` contraction, and the integer-cycle count `Tr(Pi_0 E_l)` via the `D | c(w)` integrality projector (recovering Knight's 2026 high-cycle exclusion). Rational periodic-word counts are **not** identified with integer-cycle counts.
+
+The remaining obstacle is the selected-source growth/deep-agreement estimate: bound the forward height against the attained shadow depth so the gate fires below the source for every seed. See the [Main XXXI frontier](integration/main_xxxi/FRONTIER.md#a-collatz-and-arithmetic-boundary-geometry-930-rn-929-orcy-synthesis-sx) and [claim audit](integration/main_xxxi/CLAIM_AUDIT.md).
