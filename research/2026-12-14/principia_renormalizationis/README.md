@@ -177,6 +177,10 @@ Frodo: literal source and chronological activations. Sam: peeled payload, carry 
 
 [PRINCIPIA PHASIUM LIMITIS RN-55–60](CYCLOTOMIC_BOUNDARY_RESOLUTION.md) joins DG-122–134 to the RN-46–54 boundary: exact first-hit shell × marked phase image, same-conductor and same-growth-grade aliases, finite character projectors, a logarithmic conductor aperture, source-specific binary capture, and an exact reciprocal phase/height law on fixed-boundary root families accumulating at dyadic poles. Marked source discrimination is PROVED LOCAL; universal source coverage remains OPEN. [Executed exact receipt](SHELL_PHASE_RECEIPT.md).
 
+## Continuation: real Chebyshev capture
+
+[PRINCIPIA CHEBYSHEVII LIMITIS RN-61–67](CHEBYSHEV_BOUNDARY_CAPTURE.md) gives the real primitive polynomial tower and cumulative first-hit factorization, single-bit orientation transport, uniform-condition Gram and minimal-degree cardinal decoder, exact dyadic-pole energy removal, a finite source/degree-dependent Chebyshev residual capture threshold, and a fixed-boundary counterfeit and inverse-square band-edge law. PROVED LOCAL; universal moving-threshold capture OPEN. [Executed exact receipt](CHEBYSHEV_CAPTURE_RECEIPT.md).
+
 ## Reproduction
 
 Standalone exact BigInt probe: node probe.mjs. Independent literal-clock oracle: python multiblock_probe.py. See [receipt](RECEIPT.md). Full checkout/provenance/Lean/root test suite and hosted CI are not established by this connector session. No edits to imported, archival, canonical or workflow files; draft integration only.
