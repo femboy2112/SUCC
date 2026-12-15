@@ -149,6 +149,10 @@ Frodo: literal source and chronological activations. Sam: peeled payload, carry 
 
 [RECIPROCAL CLOCKS RN-09–10](RECIPROCAL_CLOCKS.md) proves the unequal-clock common-future filtration, upstream ternary descent criterion, and the 27/31 repair, with an independent 65,536-source twelve-block census. This supersedes equal-clock-only certificate search as the broader finite instrument, without settling universal closure.
 
+## Continuation: the 27/31 phase transition
+
+[PRINCIPIA TRANSITIONIS RN-11–16](PHASE_TRANSITION.md) constructs the cumulative forward patch and source ownership, proves the exact 27 mod1024 two-block resonance, and gives reciprocal prime-power and Mersenne families with arbitrarily large two-block amplification or ternary source depth. Same-prefix controls refute identification of the phase pattern with global patch novelty. Executed exact BigInt and disjoint Python holdout receipts are retained.
+
 ## Reproduction
 
 Standalone exact BigInt probe: node probe.mjs. Independent literal-clock oracle: python multiblock_probe.py. See [receipt](RECEIPT.md). Full checkout/provenance/Lean/root test suite and hosted CI are not established by this connector session. No edits to imported, archival, canonical or workflow files; draft integration only.
