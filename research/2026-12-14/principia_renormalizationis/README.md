@@ -173,6 +173,10 @@ Frodo: literal source and chronological activations. Sam: peeled payload, carry 
 
 [PRINCIPIA LIMITIS ADELICI RN-46–54](ADELIC_BOUNDARY.md) proves the full normalized ternary unit image via a bounded binary gap compiler, exact prefix annuli, integral lifetime and terminal orientation, source-alias shells, a reference entropy ledger, simultaneous real/ternary boundary separation, the source-marked finite-connection equivalence, and the conditional whole-block root-grade compiler with binary accumulation poles. The global marked coverage assertion remains OPEN; unmarked source identification is REFUTED. Executed Python Fraction, direct modular census, literal replay and mutation receipts retained in [BOUNDARY_RECEIPT.md](BOUNDARY_RECEIPT.md).
 
+## Continuation: cyclotomic boundary resolution
+
+[PRINCIPIA PHASIUM LIMITIS RN-55–60](CYCLOTOMIC_BOUNDARY_RESOLUTION.md) joins DG-122–134 to the RN-46–54 boundary: exact first-hit shell × marked phase image, same-conductor and same-growth-grade aliases, finite character projectors, a logarithmic conductor aperture, source-specific binary capture, and an exact reciprocal phase/height law on fixed-boundary root families accumulating at dyadic poles. Marked source discrimination is PROVED LOCAL; universal source coverage remains OPEN. [Executed exact receipt](SHELL_PHASE_RECEIPT.md).
+
 ## Reproduction
 
 Standalone exact BigInt probe: node probe.mjs. Independent literal-clock oracle: python multiblock_probe.py. See [receipt](RECEIPT.md). Full checkout/provenance/Lean/root test suite and hosted CI are not established by this connector session. No edits to imported, archival, canonical or workflow files; draft integration only.
