@@ -40,7 +40,7 @@ first-deep-near-miss rank (SX-04); central descent as a convergence criterion
    forward height `u = T^j(n)` against the attained shadow depth `r` so the gate
    fires below `n`. SX-02 quantifies the gap: 2.21% of deep near-misses are
    local-only. A proof of the gate for all `n` closes Collatz by strong
-   induction (subject to the RN-71 root-only guard). OPEN.
+   induction (subject to the RN-20 root-only guard). OPEN.
 2. **Smaller-root common future.** For a root-only induction, certify a smaller
    root (not merely a smaller unit) or use exact capture for every root (RN-20
    guard). OPEN.
