@@ -163,7 +163,7 @@ Frodo: literal source and chronological activations. Sam: peeled payload, carry 
 
 ## Continuation: Gamma, phase transitions and Oily seam action
 
-[PRINCIPIA GAMMATIS RN-30–36](GAMMA_SEAM_ACTION.md) derives the exact frame-change cocycle and asymmetric binary-prefix/ternary-suffix anchor triangle, Gamma products and signed discrete-continuum seam finite parts on actual legal integer rays, trigamma Green response and orthogonal retained-action ledger. A separately declared symmetric clock tilt recovers Gamma(2), Euler–Mascheroni and the canonical auxiliary Oily transform; the sign-split control shows that the limiting scalar does not distinguish expanding from contracting reference phases. Global selected-source transition bounds remain OPEN. Exact and numerical receipts retained.
+[PRINCIPIA GAMMATIS RN-30–37](GAMMA_SEAM_ACTION.md) derives the exact frame-change cocycle and asymmetric binary-prefix/ternary-suffix anchor triangle, Gamma products and signed discrete-continuum seam finite parts on actual legal integer rays, trigamma Green response and orthogonal retained-action ledger. A separately declared symmetric clock tilt recovers Gamma(2), Euler–Mascheroni and the canonical auxiliary Oily transform; the sign-split control shows that the limiting scalar does not distinguish expanding from contracting reference phases. RN-37 bounds phase precision by source and reduced anchor height, ruling out bounded cumulative anchor dictionaries for arbitrarily long prefixes of a fixed ternary root. Global selected-source transition bounds remain OPEN. Exact and numerical receipts retained.
 
 ## Reproduction
 
