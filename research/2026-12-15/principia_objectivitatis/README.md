@@ -22,3 +22,16 @@ Pinned parent donor files (unchanged):
 The full marked activation is a plausible presentation of objective CUCC relative to declared tests. The cofinal rational carrier and its Fourier dual already exist; their signed selected-state interface is essential. Reciprocal equal-branch transport contracts Green energy by 1/256. The literal good prime bank produces a character field in which fixed-harmonic large responses have exponentially small measure (OB-03). The genuine BBP readout is one specific character, not a draw from that field. An exactly specified dyadic wrong-origin control keeps every odd-prime component while nearly locking its real projection (OB-05). Thus even maximal clock/prime-field entanglement plus radix recursion is insufficient. The next lamp is a quantitative restriction estimate using the exact zero origin and four-pole complement jointly, first at the two-step R1 return.
 
 No imported originals, core defaults, headline status or formal toolchain changed. Classical Fourier/CRT, Bernoulli and moment methods specialized here; scholarly priority not audited.
+
+## Continuations
+
+- [OBJECTIVITATIS II](VARIATIONAL_INDEX.md): OB-07–13, least action,
+  rational-tail height rigidity, and type-entropy coordination.
+- [OBJECTIVITATIS III — EHHS](EHHS.md): OB-14–22, exact wavefront work,
+  primitive-band flux, all-mode finite-origin concentration and KL
+  transfer, coherent-state work, metric first/second response,
+  elastic stability threshold and conservative metric dynamics.
+  [Exact probe](ehhs_probe.py) · [receipt](EHHS_RECEIPT.json) ·
+  [validation](EHHS_VALIDATION.md). These are typed arithmetic/model
+  results; authentic source-derived stiffness, reservoir, geodesic
+  and selected R1 remain open.
