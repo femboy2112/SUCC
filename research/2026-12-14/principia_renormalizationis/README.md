@@ -165,6 +165,10 @@ Frodo: literal source and chronological activations. Sam: peeled payload, carry 
 
 [PRINCIPIA GAMMATIS RN-30–37](GAMMA_SEAM_ACTION.md) derives the exact frame-change cocycle and asymmetric binary-prefix/ternary-suffix anchor triangle, Gamma products and signed discrete-continuum seam finite parts on actual legal integer rays, trigamma Green response and orthogonal retained-action ledger. A separately declared symmetric clock tilt recovers Gamma(2), Euler–Mascheroni and the canonical auxiliary Oily transform; the sign-split control shows that the limiting scalar does not distinguish expanding from contracting reference phases. RN-37 bounds phase precision by source and reduced anchor height, ruling out bounded cumulative anchor dictionaries for arbitrarily long prefixes of a fixed ternary root. Global selected-source transition bounds remain OPEN. Exact and numerical receipts retained.
 
+## Continuation: activating virtual field
+
+[PRINCIPIA ACTIVATIONIS VIRTUALIS RN-38–45](VIRTUAL_ACTIVATION_FIELD.md) constructs exact residue-channel Green refinement and Gamma/Oily scale corrections, source-atom concentration, the marked Collatz Gamma incidence, exact visible/hidden Schur boundary action, and a sharp known-edge wavefront connectivity discriminator. The 5x+1 shared-anchor countercontrol and zero counting-space spectral gap separate arithmetic certificates from phase-only connectivity. Global source-conditioned coverage remains OPEN. Two exact JS banks and executed Python dense-oracle receipts retained.
+
 ## Reproduction
 
 Standalone exact BigInt probe: node probe.mjs. Independent literal-clock oracle: python multiblock_probe.py. See [receipt](RECEIPT.md). Full checkout/provenance/Lean/root test suite and hosted CI are not established by this connector session. No edits to imported, archival, canonical or workflow files; draft integration only.
