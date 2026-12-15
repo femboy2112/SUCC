@@ -1,10 +1,36 @@
 # Wiki publication and coverage
 
-## Main XXXI · status
+## Main XXXI · edition
 
-The Main XXXI repository integration is complete at content head `fd3a9e64` on the integration branch `integration/succ-main-xxxi-principia-synthesis-2026-12-14`, validated and submitted to `main` through the Main XXXI integration PR. The separately hosted [GitHub wiki](https://github.com/femboy2112/SUCC/wiki) remains at the **Main XXX edition** `f68d4d27b14939c81cfa93c0ebee566dd7bd610f` described below; it has **not** been re-rendered or re-published for Main XXXI. The in-repo `docs/wiki/` pages are the Main XXX render and remain valid for that edition.
+[Read the encyclopedia](wiki/Home.md) · [Bookset](wiki/The-Complete-PRINCIPIA-Bookset.md) · [Manuscript crosswalk](wiki/Bookset-Origin-Crosswalk.md) · [Research sources](principia/REGISTRY.md) · [Dossier](integration/main_xxxi/README.md)
 
-Until a Main XXXI wiki edition is rendered and published, the authority for Main XXXI results is the repository: the [claim ledger](CLAIM_LEDGER.md), the [Main XXXI dossier](integration/main_xxxi/README.md) and its [claim audit](integration/main_xxxi/CLAIM_AUDIT.md) and [frontier](integration/main_xxxi/FRONTIER.md). Publishing a Main XXXI wiki edition (editing the wiki-repo source pages, extending the [origin crosswalk](wiki/Bookset-Origin-Crosswalk.md) to the four new origins #928/#929/#930 and SYNTHESIS_XXXI, bumping the coverage count from 280 to 284, re-rendering and bundling) is a separate, outward step that is prepared but not yet performed. This note will record the native revision, tree and checks once that edition is published and verified, matching the Main XXX block below.
+The Main XXXI edition descends from the Main XXX edition `f68d4d27b14939c81cfa93c0ebee566dd7bd610f` by a single commit, so it also carries the Main XXX and Main XXIX pages. Its links into the repository point at `main`, now the Main XXXI merge `0a31450f`. It was published to the GitHub Wiki `master` on 2026-12-15 as a fast-forward over the Main XXX edition.
+
+| Object | Verified value |
+|---|---|
+| Native revision in the [bundle](integration/main_xxxi/wiki.bundle) | `a88e32c5a4e9e7140cefded2ae6fee932bfb9292` |
+| Native tree | `e5a83d20c89a1188151111fd6ecc7219901ed54a` |
+| Bundle range | `72256e15..a88e32c5`, 12 commits (10 from Main XXIX, 1 from Main XXX, 1 from Main XXXI) |
+| Structure | 57 Markdown files including the sidebar and footer. No page was added or removed. Eight pages were updated for Main XXXI |
+| Navigation | 1,033 links between pages. All pages reachable from the home page and shared navigation |
+| Provenance | 292 registered entries across 284 origins, all present on the crosswalk, including origins #928, #929, #930 and SYNTHESIS XXXI. 407 historical references resolve against pinned commits |
+| Checks | SMPTeX `math_guard.py --strict-portable` reports 0 issues on every changed page. Two independent adversarial reviews — one for status inflation, one for factual and numerical drift — returned clean; two low wording items (two crosswalk titles and one lay gloss) were corrected before publication, and the same-model audit caveat was carried onto the summary pages |
+
+The [renderer](integration/main_xxxi/wiki.py) is the Main XXX renderer with the revision updated. It converts wiki links for repository browsing and checks connectivity, historical references and crosswalk completeness. To check or publish from a full SUCC clone:
+
+```sh
+set -eu
+wiki=../SUCC-wiki-xxxi-check
+git clone https://github.com/femboy2112/SUCC.wiki.git "$wiki"
+bundle="$PWD/docs/integration/main_xxxi/wiki.bundle"
+git -C "$wiki" bundle verify "$bundle"
+git -C "$wiki" fetch "$bundle" refs/heads/master
+test "$(git -C "$wiki" rev-parse FETCH_HEAD)" = a88e32c5a4e9e7140cefded2ae6fee932bfb9292
+git -C "$wiki" merge --ff-only FETCH_HEAD
+python docs/integration/main_xxxi/wiki.py "$wiki" --write
+```
+
+Publication was a fast-forward push of `a88e32c5` to `master` over the Main XXX edition `f68d4d27`, verified live with `git ls-remote origin refs/heads/master`. The authoritative statements for Main XXXI results remain the repository's [claim ledger](CLAIM_LEDGER.md), the [Main XXXI dossier](integration/main_xxxi/README.md), its [claim audit](integration/main_xxxi/CLAIM_AUDIT.md) and its [frontier](integration/main_xxxi/FRONTIER.md).
 
 ## Main XXX · edition
 

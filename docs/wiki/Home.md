@@ -15,6 +15,10 @@ That's the question behind **SUCC × FUCC ∼ CUCC**. SUCC follows what happened
 
 Main XXX, *the returning carrier*, brings fourteen research packets (#912, #914–#926) and one new packet, PRINCIPIA REDITUS, into the repository. Each donor file is kept byte for byte. A [claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md) found no audited proof wrong. It corrects labels, receipts and identifier collisions, and the bookset reads each donor with those corrections. Start with the [integration dossier](../../docs/integration/main_xxx), or follow the four questions below.
 
+## What Main XXXI adds
+
+Main XXXI, *PRINCIPIA SYNTHESIS CUCC*, brings three more packets (#928 NUMMI, #929 PONTIS EX CUCC, #930 RENORMALIZATIONIS) onto the Main XXX base and adds one new packet, PRINCIPIA SYNTHESIS XXXI. Every donor file is kept byte for byte, and a per-packet adversarial audit (same-model reviewers, a consistency check rather than independent human review) found no overclaim. The new headline is an **exact-transport source-below gate** for Collatz — a strictly sharper local certificate that fires in more cases than the earlier integer gate, reaching down to shadow depth one — while universal Collatz stays **open**. The cycle strand settles which seeds descend at every central node and which integer cycles a projector can see; the zeta strand reduces RH to a cofinal positivity test without proving it. Nothing is promoted: Collatz, π normality, RH and physical ER=EPR remain open, and `RH_PROVED` stays NO. Start with the [Main XXXI dossier](../../docs/integration/main_xxxi).
+
 ## Four ways into the current research
 
 ### [When can the fellowship repair a wrong answer?](Bookset-Vol-IV-CUCC-and-the-Fellowship.md)
@@ -37,4 +41,4 @@ An exact lottery yields π/16. A second experiment shows how random-looking read
 
 ---
 
-This is the reader's guide to **Main XXX**. Follow [Current research frontiers](Current-Research-Frontiers.md) for the next tests. For authoritative statements use the [claim ledger](../../docs/CLAIM_LEDGER.md), the [Main XXX claim audit](../../docs/integration/main_xxx/CLAIM_AUDIT.md), the [source registry](../../docs/principia/REGISTRY.md), the [method](../../docs/METHOD.md) and the [integration dossier](../../docs/integration/main_xxx). The previous [Main XXIX dossier](../../docs/integration/main_xxix) is kept.
+This is the reader's guide to **Main XXXI**, built on the Main XXX base. Follow [Current research frontiers](Current-Research-Frontiers.md) for the next tests. For authoritative statements use the [claim ledger](../../docs/CLAIM_LEDGER.md), the [Main XXXI claim audit](../../docs/integration/main_xxxi/CLAIM_AUDIT.md), the [source registry](../../docs/principia/REGISTRY.md), the [method](../../docs/METHOD.md) and the [integration dossier](../../docs/integration/main_xxxi). The previous [Main XXX dossier](../../docs/integration/main_xxx) is kept.

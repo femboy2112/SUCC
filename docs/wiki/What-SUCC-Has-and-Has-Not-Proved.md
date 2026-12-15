@@ -10,6 +10,32 @@
 
 ---
 
+## What changed with Main XXXI (2026-12-15)?
+
+**In plain terms.** Main XXXI brought three more research packets (#928 NUMMI, #929 PONTIS EX CUCC, #930 RENORMALIZATIONIS) into the repository and added one new packet, PRINCIPIA SYNTHESIS XXXI. It proved several exact *local* statements. The sharpest is a new Collatz certificate that is strictly stronger than the previous one — it fires in more cases, including one the earlier gate could not reach — but it is still a *local* certificate, and universal Collatz, π normality, TARGET PS, physical ER=EPR and quantum gravity are exactly as open as before. SUCC still has no proof of RH; `RH_PROVED` stays NO.
+
+**How the packets were checked.** Each donor file is kept byte for byte. A per-packet adversarial audit (one reviewer per packet, plus a verifier pass) returned zero overclaim or caution flags across all packets, and the five load-bearing central results were re-derived by hand. Every auditor was a same-model agent, so their agreement is a consistency check, not independent human review. The [Main XXXI claim audit](../../docs/integration/main_xxxi/CLAIM_AUDIT.md) is authoritative, and sixteen reused identifier prefixes are cited by packet path.
+
+### What Main XXXI proved (with its boundary)
+
+| Result | Label | Boundary |
+|---|---|---|
+| SX-01: exact-transport source-below gate $`T^r(u)<n`$ | PROVED LOCAL | Strictly dominates the RN-71 integer gate and extends to $`r=1`$ (0 violations across 10,566,359 events). A sharper *local* certificate; SX-04 refutes "fires for every $`n>2`$ at its first deep near-miss" |
+| RN-01–74: block compiler, Chebyshev shadow, integer gate | PROVED LOCAL | RN-06 refutes universal one-block descent (Mersenne). Local descent is not descent below the source; the RN-20 root-only guard is kept |
+| OR-01: central-node exact-two descent, $`5/6`$ contraction | PROVED LOCAL | Universal at central Pascal nodes only; $`31`$ never reaches the central line |
+| OR-04/05: integer-cycle count via $`\Pi_0`$; Knight exclusion | PROVED LOCAL | Rational periodic-word counts are not integer cycles (the $`19/5`$ control). Uniform projector-vanishing OR-07 is OPEN |
+| DI-05: BBP orbit equidistribution-equivalent to the π digit orbit | PROVED LOCAL (criterion) | The Weyl decay / entropy debt (CH) is OPEN; base-16 normality implies base-2 only |
+| PA-04: completed-Weil / Yoneda pinbed | CONDITIONAL | Global positivity is equivalent to RH as a cofinal test, not a proof; PV-11 and the eigenvalue $`-1/2`$ pair are refuted controls |
+
+### What Main XXXI did not prove
+
+- **Universal Collatz — OPEN.** The new gate is a sharper *local* certificate. A proof that it fires below the source for *every* $`n>2`$ would close Collatz by strong induction; that proof is not given, and 2.21% of deep near-misses are local-only. Nontrivial positive cycles and divergent orbits stay open; OR-04's projector sees integer cycles but OR-07's uniform vanishing is open.
+- **π base-16 normality — OPEN.** DI-05 matches the BBP source orbit to the π digit orbit, but the required density/decay input (CH) is still missing, and no normality follows from mixing, entropy or affinity.
+- **RH — no SUCC proof.** `RH_PROVED` stays NO. PA-04 reduces RH to a cofinal positivity test; no completed-Weil positivity is inferred from a positive exterior form, and no zero positions enter any construction. The external machine-checked Lean proof is unchanged and was not replayed by SUCC.
+- **Physical ER=EPR and quantum gravity — not claimed.** The #929 EHHS strand includes hard negative results (PX-01/09/10); no physical bridge, traversability, spacetime emergence or mass calibration is claimed.
+
+---
+
 ## What changed with Main XXX (2026-12-14)?
 
 **In plain terms.** Main XXX brought fourteen research packets into the repository and added one new packet, PRINCIPIA REDITUS. It proved several exact statements. Most of them say *where* a hard problem sits rather than solving it. Universal Collatz, π normality, TARGET PS, physical gravity and quantum gravity are as open as before. SUCC still has no proof of RH. Externally, RH now has a machine-checked proof, which SUCC did not replay.
