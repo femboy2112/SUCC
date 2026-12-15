@@ -161,6 +161,10 @@ Frodo: literal source and chronological activations. Sam: peeled payload, carry 
 
 [PRINCIPIA PHASIUM RECIPROCARUM RN-24–29](SIGNED_PHASE_COUPLING.md) gives an injective periodic-anchor address for positive root inverse histories, an exact signed reciprocal denominator-debt classifier, the negative -5 block reference and its 27/31 phase exit, arbitrarily deep actual terminating whole-block witnesses, and the exact lane horizon for 27. Negative and fractional companions are legal phase transports, not positive convergence witnesses. The general uniform asynchronous block horizon remains OPEN. BigInt and disjoint Python Fraction receipts retained.
 
+## Continuation: Gamma, phase transitions and Oily seam action
+
+[PRINCIPIA GAMMATIS RN-30–36](GAMMA_SEAM_ACTION.md) derives the exact frame-change cocycle and asymmetric binary-prefix/ternary-suffix anchor triangle, Gamma products and signed discrete-continuum seam finite parts on actual legal integer rays, trigamma Green response and orthogonal retained-action ledger. A separately declared symmetric clock tilt recovers Gamma(2), Euler–Mascheroni and the canonical auxiliary Oily transform; the sign-split control shows that the limiting scalar does not distinguish expanding from contracting reference phases. Global selected-source transition bounds remain OPEN. Exact and numerical receipts retained.
+
 ## Reproduction
 
 Standalone exact BigInt probe: node probe.mjs. Independent literal-clock oracle: python multiblock_probe.py. See [receipt](RECEIPT.md). Full checkout/provenance/Lean/root test suite and hosted CI are not established by this connector session. No edits to imported, archival, canonical or workflow files; draft integration only.
