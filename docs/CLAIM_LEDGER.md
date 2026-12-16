@@ -1724,3 +1724,30 @@ cannot imply it (same-forcing exact rational wrong-root lock).
 Exact sliding Fenwick stress/tent sweep O(B log B) tree operations,
 not bit complexity. No finite receipt is an asymptotic estimate.
 [Validation](../research/2026-12-16/principia_stress_transport/VALIDATION.md).
+
+### 2026-12-16 — PRINCIPIA RIGIDITATIS RADICIS (RR-01–08)
+
+[Proof manuscript](../research/2026-12-16/principia_routing_rigidity/MANUSCRIPT.md).
+RR-01 authentic P/Q pair carries and antisymmetric relative digit
+routing (PROVED LOCAL). RR-02 exact complete-graph gradient/cycle
+mixed Hodge covariance and signed triangle reversal correction;
+cycle contribution cancels in net compensation (PROVED LOCAL).
+RR-03 neutral temporal rank budget, chronological multiplier
+band [b-1,b+1], inherited direct-source innovation o(B)
+(PROVED LOCAL; strict selected stress bound OPEN).
+RR-04 rank-frozen invariant quantile joining is Haar or purely
+atomic, including nonergodic laws; ergodic frozen atomic radix-16
+grids have sizes 3^a 5^d with transitive affine routing
+(PROVED LOCAL). RR-05 genuine selected rank mismatch decay plus
+exclusion of purely atomic subsequential limits implies base-16
+normality; a uniform positive digit entropy rate is sufficient for
+the latter gate; compactness gives a nonquantitative mismatch gap
+away from Haar in positive-entropy invariant laws
+(PROVED CONDITIONAL; both selected-source gates OPEN).
+RR-06 constrained four-field Gram has rank at most three
+(PROVED LOCAL; no physical 3+1 or Lorentz metric identification).
+RR-07 exact finite receipts and atomic/nonatomic/incorrect-origin
+controls, no asymptotic claim. RR-08 same-forcing continuous
+uniform-origin reference covariance (PROVED LOCAL REFERENCE;
+not the selected seed). TARGET PS, pi normality, RH and Collatz
+remain OPEN. See [validation](../research/2026-12-16/principia_routing_rigidity/VALIDATION.md).
