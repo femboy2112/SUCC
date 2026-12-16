@@ -1,5 +1,18 @@
 # Research claim ledger
 
+## Draft donor · PRINCIPIA ASSIMILATIO FROBENII, 2026-12-16
+
+Research branch based at Main XXXI `58fc90ef`. [Packet](../research/2026-12-16/principia_assimilatio_frobenii/README.md) · [Proofs and controls](../research/2026-12-16/principia_assimilatio_frobenii/MANUSCRIPT.md). No earlier statuses altered; no independent characteristic-zero RH proof, π normality or Collatz convergence.
+
+| Reference | Scope and verdict | Proof, control and next test |
+|---|---|---|
+| `principia_assimilatio_frobenii` AF-01–02 | **CLASSICAL / PROVED LOCAL.** Closed-point clock ledger; projected Frobenius graph negative intersection is the exact point-count Gram, Hodge positivity and intrinsic normalized graph shift | Hodge index and graph intersection; AF-04 counterfeit. Find actual source-derived characteristic-zero form. |
+| AF-03 | **PROVED LOCAL.** A degree-D reciprocal polynomial's source Gram of size D has negative index equal to distinct off-circle reciprocal-conjugate pair count; rational graph shift recovers transported adjoint on pure source | Vandermonde congruence and exact finite curves, repeated and complex quartet controls. |
+| AF-04–05 | **REFUTED** orbit data+functional symmetry imply purity; **REFUTED** normalization-blind positivity | Actual symbolic periodic source at q=16 has determinant −36; excessive damping plus artificial reciprocal moments gives +924 and all-size positivity. Authenticate geometry and half-density. |
+| AF-06 | **PROVED LOCAL** native-clock obstructions | Prime atoms log 2, log 3 require mesh→0; zero periodicity and Hurwitz rule out raw locally uniform ξ limit with zero-free normalizers. Deperiodize with genuine source transport. |
+| AF-07 | **PROVED CONDITIONAL; construction OPEN.** Positive lattice distributions transfer sign under actual distribution convergence to completed Weil | Explicit original primes/Gamma/poles and test space, fake-six contact; require new positive source-complete transport and matched non-Euler controls. RH_PROVED: NO. |
+| AF-08–09 | **PROVED LOCAL** normality moment criterion; cycle spectrum blind to escape | Constant pure spectrum not Haar; ray truncation nilpotent and same cycle determinant. BBP selected-source decay and Collatz individual capture OPEN. |
+
 ## Main XXXI · PRINCIPIA SYNTHESIS CUCC, 2026-12-15
 
 Main XXXI integrates three outstanding draft donor packets (#928 NUMMI, #929 PONTIS EX CUCC, #930 RENORMALIZATIONIS) additively onto Main XXX `4830c1ee` ([donor inventory](integration/main_xxxi/DONORS.tsv)). No donor file is edited. The [Main XXXI claim audit](integration/main_xxxi/CLAIM_AUDIT.md) is authoritative for the operative status and wording of donor claims. A per-packet adversarial audit (21 independent reviewers) found all 21 ledgers consistent with their theorems and zero overclaim or caution flags; all 52 donor probes reproduce at rc 0 and all 11 SHA256SUMS manifests verify. The integration round's own research is [PRINCIPIA SYNTHESIS XXXI](../research/2026-12-14/principia_synthesis_xxxi/MANUSCRIPT.md) (prefix SX).
