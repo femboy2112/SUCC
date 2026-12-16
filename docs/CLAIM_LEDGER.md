@@ -1622,3 +1622,27 @@ and integer residual bounds; no nontrivial zero locations.
 Formal Hodge extension has one positive direction on every finite
 test span in this aperture. Uniform growing-aperture coercivity
 and the actual motivic geometry remain OPEN. [Validation and controls](../research/2026-12-16/principia_activationis_multiclock/VALIDATION.md).
+
+### RM-01–06 — PRINCIPIA RENORMALISATIONIS MULTICLOCK (2026-12-16)
+[Scoped manuscript and claim ledger](../research/2026-12-16/principia_renormalisationis_multiclock/MANUSCRIPT.md).
+Fixed-bank parity Schur aperture flow S'=−hh*/A (boundary
+amplitude after positive-bank response), exact inherited
+stress update and relative Schur criterion; at source activation
+the exact signed phase update cancels on the seam, and its cutoff
+error is controlled by Gamma energy. The spectral positive reserve
+must not be silently equated to a physical clipped deficit. At
+L=1.39 the second winding of 2 closes a seven-vertex fiber with
+one flat triangle, mixed fifth fiber trace 20w2²w3²w4. Keeping
+multiple parity-signed Gamma image rungs proves **PROVED LOCAL**
+completed conductor-one Q≥10^-14||f||² on every smooth test
+supported in length ≤139/100 (all three genuine marks).
+Two exact parity certificates of dimensions 337,340 pay all
+unresolved modes. Collatz affine commutator has additive holonomy
+1/4 even when homogeneous clock winding vanishes; adjacent-swap
+numerator offset Δc=2^j3^s is invisible iff h≤j and r≤s on
+the CRT bank 2^h3^r. **REFUTED** fixed h=2,r=3 phase bank with
+equal winding and endpoint residues decides block descent:
+6390→6068 versus 18→20 in eight legal shortcut steps. Bare
+commutator gap vanishes under odd-modulus refinement. Uniform
+cofinal Hodge bounds and source-selected Collatz descent OPEN.
+[Validation](../research/2026-12-16/principia_renormalisationis_multiclock/VALIDATION.md).

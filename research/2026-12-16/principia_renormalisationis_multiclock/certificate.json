@@ -1,0 +1,88 @@
+{
+  "length": "139/100",
+  "period": "6",
+  "alpha": "13/4",
+  "gap": "1/100000000000000",
+  "eta_odd": "1/10000000000000000",
+  "eta_even": "0",
+  "tail_n": 3300,
+  "image_rungs": 4,
+  "tail_gamma_lower": [
+    "266836073953548555361480368685/79228162514264337593543950336",
+    "133418036976774277681081749479/39614081257132168796771975168"
+  ],
+  "image_tail": [
+    "132135081743/4951760157141521099596496896",
+    "2114161307893/79228162514264337593543950336"
+  ],
+  "source_marks": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "no_zeros_used": true,
+  "even": {
+    "dimension": 337,
+    "delta": "1/20000000000000",
+    "factor_scale": "18014398509481984",
+    "max_residual_row_sum": "1642772058695916427/324518553658426726783156020576256",
+    "residual_display": 5.0621822394322104e-15,
+    "certified": true,
+    "minimum_eigenvalue_float_diagnostic": 1.2101660169296233e-13
+  },
+  "even_zero_witness_rejected": true,
+  "odd": {
+    "dimension": 340,
+    "delta": "1/20000000000000",
+    "factor_scale": "18014398509481984",
+    "max_residual_row_sum": "246192446310316695/40564819207303340847894502572032",
+    "residual_display": 6.069112376716618e-15,
+    "certified": true,
+    "minimum_eigenvalue_float_diagnostic": 1.1067984682997075e-10
+  },
+  "odd_zero_witness_rejected": true,
+  "one_image_min_eigenvalue_float_diagnostic": -1.9807836437730006e-07,
+  "one_image_negative_schur_rayleigh_interval": [
+    "-15693384833054639663045/79228162514264337593543950336",
+    "-15693384833054639549097/79228162514264337593543950336"
+  ],
+  "gamma_donor_overlap_indices": [
+    0,
+    1,
+    7,
+    50,
+    3300
+  ],
+  "rounded_second_winding_premature_activation": "11/8",
+  "double_winding_phase_identity_indices": [
+    1,
+    7,
+    50
+  ],
+  "matched_non_euler": {
+    "difference": [
+      "-0.148687295754",
+      "-0.148687295753"
+    ],
+    "composite6": [
+      "-0.000026088673",
+      "-0.000026088672"
+    ],
+    "contact5_null": true,
+    "scope": "donor cubic radius 1; not the new short aperture"
+  },
+  "controls": {
+    "fake6_outside": true,
+    "fake6_larger_window": true,
+    "wrong_half_changed": true
+  }
+}
