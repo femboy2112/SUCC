@@ -1646,3 +1646,32 @@ equal winding and endpoint residues decides block descent:
 commutator gap vanishes under odd-modulus refinement. Uniform
 cofinal Hodge bounds and source-selected Collatz descent OPEN.
 [Validation](../research/2026-12-16/principia_renormalisationis_multiclock/VALIDATION.md).
+
+### HP-01–07 — PRINCIPIA HODGE PARITATIS (2026-12-16)
+[Scoped manuscript and claim ledger](../research/2026-12-16/principia_hodge_paritatis/MANUSCRIPT.md).
+Native parity-gated integer twisted incidence D_e x=2x_v−3^b x_u,
+forcing b, real Hodge projection versus integral cokernel.
+Spanning-tree affine holonomy over Z[1/6] gives a single chord
+column, free compatibility stress and cyclic torsion; on strong
+graphs with an odd edge integral coker ≅ Z^(r−1)⊕Z/g, no
+2/3-primary factors. Finite rooted directed closed-word test
+(length ≤2V−1) characterizes shared-root compatibility and
+computes winding gcd. Authenticated strong graphs quotient
+to one deterministic rational/integer orbit. For two forward
+words, shared-root closure iff they commute as words/affine
+maps; commutator offset (cD'−c'D)/2^(n+n') and its 2-adic
+valuation identify first parity mismatch. Bouquet counting
+Hodge stress = squared offset numerator divided by
+D² L'+D'² L, native path compliance L=||ell||². Uniform relaxed
+gap refuted by explicit first-bit clash family. Ambient affine
+semidirect group admits genuine Hurwitz braided graded-set
+category, but its native integer rail restriction fails.
+**PROVED LOCAL:** full twist m of any positive rational periodic
+word with original reduced denominator q has intermediate
+lcm denominator q·3^(km) (m>0), q (m=0), q·2^(n|m|) (m<0).
+Thus nonzero full twists are never all-integer on a positive
+integer cycle, including the known trivial cycle; native
+braid-invariance is REFUTED, Collatz cycle and escape closure
+remain OPEN. Single-cycle torsion and original rotation results
+credited to OR-03/04, CY-04, DG and classical antecedents.
+[Validation](../research/2026-12-16/principia_hodge_paritatis/VALIDATION.md).
