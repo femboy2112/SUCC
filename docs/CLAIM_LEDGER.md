@@ -1675,3 +1675,28 @@ braid-invariance is REFUTED, Collatz cycle and escape closure
 remain OPEN. Single-cycle torsion and original rotation results
 credited to OR-03/04, CY-04, DG and classical antecedents.
 [Validation](../research/2026-12-16/principia_hodge_paritatis/VALIDATION.md).
+
+### PA-01–06 — PRINCIPIA PISOT ADELICI (2026-12-16)
+[Scoped proofs and controls](../research/2026-12-16/principia_pisot_adelici/MANUSCRIPT.md).
+**PROVED LOCAL:** exact denominator LCM for a rational affine image
+of an observed packet via its difference lattice; mixed parity gives
+a four-endpoint integer-linear witness of slope (even for irrational
+real starting slope), primitive integral lattice and identity if
+both edge maps must commute. Generalizes HP full-twist denominators.
+Native gcd wavefront d'=gcd(d,x_new−x_anchor) activates denominator
+depth monotonically at each prime; permanent saturation no later
+than first parity switch, within seed bitlength+1, often earlier.
+Three-place product formula gives a balanced log plane, chosen
+stereographic S² compactification, 60-degree integer S-unit wedge;
+omitted-prime approximate balance and slope-only word resolution
+REFUTED. Native root-of-unity residue circle over the sphere gives
+an injective finite-word Hopf lift (integer seed lift still needed),
+with exact arithmetic carry selecting the new square root.
+**PROVED LOCAL:** compatible residue phases tend to 1 iff the
+2-adic anchor is a signed ordinary integer; all nonordinary anchors
+have limsup chordal phase distance >=sqrt(3), sharp at -2/3.
+Positivity requires orientation. This is a Pisot-type criterion, not a classical Pisot
+theorem and not an orbital convergence criterion. All word bases
+approach the same north pole, so keep inverse history. Cycle and
+escape exclusion, and cofinal RH rigidity, remain OPEN.
+[Validation](../research/2026-12-16/principia_pisot_adelici/VALIDATION.md).
