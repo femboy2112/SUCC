@@ -1569,3 +1569,18 @@ retain source, sign, offset, lock and sample-budget controls. Selected
 chronological cancellation and pi normality remain OPEN; observer refinement
 does not change an existing sample's mean energy. Validation and source scope
 are recorded in the packet; no imported archive or earlier status is rewritten.
+
+## Draft — Principia Observatoris Volumetrici (2026-12-16)
+
+[Scoped manuscript and claims VO-01–07](../research/2026-12-16/principia_observatoris_volumetrici/MANUSCRIPT.md).
+Exact projected volumes, mixed simplex-budget covariance and marginal
+non-identifiability; typed complement/power, Chebyshev, Pisot and native
+prime scale–phase transport; completed arithmetic dilation stress and
+fixed-width Gaussian limit. Directed interval certificates refute energy
+minimality and aperture stationarity of the cubic at (m,R)=(3,1);
+matched-mean joint/independent fibers have different mixed covariances
+despite identical cubic marginals. Dense translated-bump reduction and
+interpolation/truncation controls are conditional proof targets, not
+positivity. The actual native cross-fiber construction and uniform
+cofinal Gram lower bound remain OPEN. [Validation](../research/2026-12-16/principia_observatoris_volumetrici/VALIDATION.md).
+No prior claim status, imported archive, or main branch altered.
