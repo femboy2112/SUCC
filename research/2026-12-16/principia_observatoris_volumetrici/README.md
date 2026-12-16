@@ -17,3 +17,7 @@ with certified positive residuals; an exactly equal-variance rival also wins by 
 is also nonzero. A fixed cubic can nevertheless generate a cofinal
 dense linear test family via translates and shrinking apertures.
 No zero coordinates, no RH proof. Publication is a draft research branch.
+
+- [VO-08 addendum: causal-information shrinkwrapping](SHRINKWRAP.md):
+  exact conditional susceptibility and extra-contact cost, with a
+  warning that restricted minimization can hide negative directions.
