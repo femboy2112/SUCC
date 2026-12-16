@@ -1584,3 +1584,21 @@ interpolation/truncation controls are conditional proof targets, not
 positivity. The actual native cross-fiber construction and uniform
 cofinal Gram lower bound remain OPEN. [Validation](../research/2026-12-16/principia_observatoris_volumetrici/VALIDATION.md).
 No prior claim status, imported archive, or main branch altered.
+
+## Draft — Principia Causalis Variationalis (2026-12-16)
+
+[Scoped manuscript and claims CV-01–07](../research/2026-12-16/principia_causalis_variationalis/MANUSCRIPT.md).
+Native signed-source incidence factorization M=B*WB, exact mass and pole
+correction, dual current minimum constrained by A=B*, marked-cycle
+covariance including retained parallel-channel contrasts. Native unequal
+prime-port correlations and three-prime cube rank refute automatic
+exchangeable cubic selection. Exact parity capacity tests separate
+mass/pole Hodge debt from positive deformation energy. CV-06 certifies
+a genuine full-continuum lower bound Q≥||f||²/20000 on any interval
+of radius (35/64)log2, including the first prime crossing, via exact
+cell Galerkin entry intervals, verified integer residuals and Schur
+control of all unresolved modes. CV-07 proves fixed-aperture min-max
+convergence and bounded negative index under UV refinement; the
+growing-aperture lower bound and complete native observer geometry
+remain OPEN. [Validation](../research/2026-12-16/principia_causalis_variationalis/VALIDATION.md).
+No imported archives, prior theorem status, or main branch altered.
