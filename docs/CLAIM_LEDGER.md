@@ -1602,3 +1602,23 @@ convergence and bounded negative index under UV refinement; the
 growing-aperture lower bound and complete native observer geometry
 remain OPEN. [Validation](../research/2026-12-16/principia_causalis_variationalis/VALIDATION.md).
 No imported archives, prior theorem status, or main branch altered.
+
+### AM-01–06 — PRINCIPIA ACTIVATIONIS MULTICLOCK (2026-12-16)
+[Scoped proof and ledger](../research/2026-12-16/principia_activationis_multiclock/MANUSCRIPT.md).
+The factorial fan activates genuine marked translations at their
+exact support-width thresholds. For log3<L<2log2, a new strip of
+width L−log3 joins two prime-2 pairs into a four-site direct-integral
+path, with exact mixed fourth fiber trace 8w2²w3². The contact is
+not norm-small at onset but is continuous on bounded Gamma-energy
+sets. A common Fourier extension carries arbitrary finite
+incommensurate prime phases exactly; periodic Gamma images combine
+the first rung with the two poles and admit an explicit operator
+norm bound. Finite spectral deficit matrices control all modes
+without truncating tests. **PROVED LOCAL:** genuine completed
+conductor-one Q≥10^(-9)||f||² for all smooth tests supported on an
+interval of length ≤111/100 (both prime 2 and prime 3 first windings).
+Two 436-dimensional parity Schur certificates use exact interval
+and integer residual bounds; no nontrivial zero locations.
+Formal Hodge extension has one positive direction on every finite
+test span in this aperture. Uniform growing-aperture coercivity
+and the actual motivic geometry remain OPEN. [Validation and controls](../research/2026-12-16/principia_activationis_multiclock/VALIDATION.md).

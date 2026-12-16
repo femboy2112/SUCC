@@ -1,0 +1,118 @@
+{
+  "length": "111/100",
+  "radius": "111/200",
+  "period": "12",
+  "alpha": "3",
+  "gap": "1/1000000000",
+  "eta": "1/100000000000",
+  "wrap_bound": [
+    "0.000000000003331",
+    "0.000000000003332"
+  ],
+  "tail_n": 2500,
+  "tail_lower_interval": [
+    "122419909978511100870070947765/39614081257132168796771975168",
+    "3825622186829068955545118473/1237940039285380274899124224"
+  ],
+  "positive_deficit_modes": 436,
+  "source_marks": [
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "no_zeros_used": true,
+  "even": {
+    "dimension": 436,
+    "witness_scale": "70368744177664",
+    "delta": "1/1000000000",
+    "max_residual_row_sum": "128694687452171277/79228162514264337593543950336",
+    "residual_upper_decimal": 1.6243553222504804e-12,
+    "certified": true,
+    "candidate_min_eigenvalue_float_diagnostic": 7.861349105920453e-09
+  },
+  "even_zero_witness_rejected": true,
+  "odd": {
+    "dimension": 436,
+    "witness_scale": "70368744177664",
+    "delta": "1/1000000000",
+    "max_residual_row_sum": "10147469013074121/4951760157141521099596496896",
+    "residual_upper_decimal": 2.0492650473870893e-12,
+    "certified": true,
+    "candidate_min_eigenvalue_float_diagnostic": 3.2967842397226043e-06
+  },
+  "odd_zero_witness_rejected": true,
+  "wavefront": {
+    "formal_cell_edges": {
+      "2": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "3": [
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    "new_strip_width": [
+      "0.011387711331",
+      "0.011387711332"
+    ],
+    "path_norm": [
+      "0.900927616261",
+      "0.900927616262"
+    ],
+    "mixed_fourth_fiber_trace": [
+      "0.773176354490",
+      "0.773176354491"
+    ],
+    "aperture_integrated_mixed_trace": [
+      "0.008804709133",
+      "0.008804709134"
+    ]
+  },
+  "factorial_fan_prime_powers_through_12": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11
+  ],
+  "matched_non_euler": {
+    "difference": [
+      "-0.148687295754",
+      "-0.148687295753"
+    ],
+    "composite6": [
+      "-0.000026088673",
+      "-0.000026088672"
+    ],
+    "contact5_null": true,
+    "scope": "donor cubic radius 1; not the new short aperture"
+  },
+  "controls": {
+    "fake6_outside_here": true,
+    "rounded_log3_false_deactivation": "9/8",
+    "rounded_phase7_disjoint": true,
+    "fake6_enters_at_9_over_5": true,
+    "wrong_half_strictly_changes_weights": true
+  }
+}
