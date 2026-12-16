@@ -1,5 +1,18 @@
 # Research claim ledger
 
+## Draft donor continuation · PRINCIPIA FROBENII SCALING SITE, 2026-12-16
+
+Continues AF packet (PR #934, remote base `21983222`). [Packet](../research/2026-12-16/principia_frobenii_scaling_site/README.md) · [Manuscript](../research/2026-12-16/principia_frobenii_scaling_site/MANUSCRIPT.md). Original source and completed Gamma/pole transport achieved per fixed compact test; growing-space sign debt unpaid. No earlier status upgraded.
+
+| Reference | Scope and verdict | Proof, control and next test |
+|---|---|---|
+| `principia_frobenii_scaling_site` FS-01–02 | **PROVED LOCAL.** Exact finite cyclic scaling traces at genuine log-prime lengths; subdivision-invariant weights; cofinal marked common-mesh source approximation | 810 direct permutation traces, explicit rounding error and mark-collision guard; composite6, phase, weight, half-density mutants. |
+| FS-03–04 | **PROVED LOCAL.** Actual full signed conductor-one finite Gram compiler, Gamma inverse-Laplacian resolvent ladder and bounded tail, both poles; convergence on fixed compact smooth tests | exact discrete Green recurrence, rational interval receipts; cofinal lower-sign inequality OPEN. |
+| FS-05 | **PROVED LOCAL** formal hyperbolic fiber extension and primitive Hodge Gram identity; signature OPEN | exact congruence H⊕−Q, not a true divisor intersection theorem. Need source-derived index bound. |
+| FS-06–08 | **PROVED LOCAL no-go.** Independent finite scalar place budget diverges; exact scalar pole-balancing positive damped curve limits collapse to δ_0; fixed prime cutoff cannot have global sign | Poisson maxima, harmonic-cylinder density bound, pole-free rescaled smooth tests. Not a negative full Weil witness. |
+| FS-09 | **CLASSICAL FE / PROVED LOCAL.** Genuine matched Euler vs Davenport–Heilbronn squared conductor-25 degree-two contrast | Same completed gamma/pole structure and reciprocity, strictly nonzero log6 difference; no global comparison sign claimed. |
+| FS-10 | **PROVED LOCAL; REFUTED naive finite sign inheritance.** Positive continuum pin with negative authentic discretizations; second-order marked interpolation | independent exact polynomial integrals, 2048-rung tail, source channel intervals; prove uniform vanishing error/sign over expanding spaces. RH_PROVED: NO. |
+
 ## Draft donor · PRINCIPIA ASSIMILATIO FROBENII, 2026-12-16
 
 Research branch based at Main XXXI `58fc90ef`. [Packet](../research/2026-12-16/principia_assimilatio_frobenii/README.md) · [Proofs and controls](../research/2026-12-16/principia_assimilatio_frobenii/MANUSCRIPT.md). No earlier statuses altered; no independent characteristic-zero RH proof, π normality or Collatz convergence.
