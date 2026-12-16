@@ -1700,3 +1700,27 @@ theorem and not an orbital convergence criterion. All word bases
 approach the same north pole, so keep inverse history. Cycle and
 escape exclusion, and cofinal RH rigidity, remain OPEN.
 [Validation](../research/2026-12-16/principia_pisot_adelici/VALIDATION.md).
+
+### IT-01–07 — PRINCIPIA TRANSPORTUS INTERFERENTIAE (2026-12-16)
+[Scoped proofs and ledger](../research/2026-12-16/principia_stress_transport/MANUSCRIPT.md).
+**PROVED LOCAL:** equal-weight ranked Green stress = twice squared
+midrank displacement plus cubic tie floor; native impulse work is
+4Cov(kick,rank)+2Var(kick)−nonnegative seam work; centered RMS
+stability of root excess and exact antisymmetric half-winding rank
+current. The literal BBP pole law and cofactor correction give strictly
+ordered late lag shear; after a downward seam crossing there is a
+logarithmic refractory interval. Thus on the B-by-B sliding cone,
+uniform for integer m≤B^(2−epsilon), the cumulative direct rank
+innovation squared is O_epsilon(B/log B+m/B)=o(B), seam work
+O_epsilon(m/(B log B)), and Green work O(m/B+m²/B³)=o(B).
+Exact source-variance constant, adaptive raw/cofactor/completed
+transport. Fresh raw p=1 mod4 pole births in a window must divide
+the reduced denominator of each separated pair difference unless
+masked by m or seed denominator; exact tie classes lie inside
+birth blocks. With classical PNT-AP and polynomial m the total raw
+cubic tie floor is o(B). True inherited rank displacement o(B)
+remains OPEN, equivalent at m=1 to selected normality; local work
+cannot imply it (same-forcing exact rational wrong-root lock).
+Exact sliding Fenwick stress/tent sweep O(B log B) tree operations,
+not bit complexity. No finite receipt is an asymptotic estimate.
+[Validation](../research/2026-12-16/principia_stress_transport/VALIDATION.md).

@@ -1,0 +1,439 @@
+{
+  "rank_work_controls": 135,
+  "independent_source_clocks": 97,
+  "masked_births": {
+    "max_tie": 1,
+    "max_birth_block": 6,
+    "max_tie_floor": "1/5766",
+    "exact_pair_den_checks": 900
+  },
+  "transport": [
+    {
+      "B": 8,
+      "kind": "raw",
+      "m": 1,
+      "seam_events": 0,
+      "minimum_refractory": 2,
+      "work": "0.00023461198885015808",
+      "bulk_covariance": "0.00023165260303501412",
+      "quadratic": "2.9593858151439544e-06",
+      "seam_loss": "0.0",
+      "seam_upper": "0.022239569726784324",
+      "stress": "0.15076402418443546",
+      "rank_l1": "0.00260849315982283",
+      "rank_l2_squared": "1.4796929075719772e-06",
+      "rank_current": "0.0",
+      "rank_current_upper": "15.75"
+    },
+    {
+      "B": 16,
+      "kind": "raw",
+      "m": 16,
+      "seam_events": 0,
+      "minimum_refractory": 1,
+      "work": "0.001154200787712067",
+      "bulk_covariance": "0.0010707061520326513",
+      "quadratic": "8.349463567941564e-05",
+      "seam_loss": "0.0",
+      "seam_upper": "0.2831975886963764",
+      "stress": "0.2765160957412",
+      "rank_l1": "0.019689880174854582",
+      "rank_l2_squared": "4.174731783970782e-05",
+      "rank_current": "0.0",
+      "rank_current_upper": "43.375"
+    },
+    {
+      "B": 31,
+      "kind": "raw",
+      "m": 1,
+      "seam_events": 1,
+      "minimum_refractory": 3,
+      "work": "-2.4998499681000122e-05",
+      "bulk_covariance": "-2.4803040164034787e-05",
+      "quadratic": "4.194371377027727e-08",
+      "seam_loss": "2.374032307356143e-07",
+      "seam_upper": "0.005047312005503605",
+      "stress": "0.09607399756271433",
+      "rank_l1": "0.0026883726947785273",
+      "rank_l2_squared": "6.691352900872096e-05",
+      "rank_current": "0.002081165452653486",
+      "rank_current_upper": "47.354838709677416"
+    },
+    {
+      "B": 16,
+      "kind": "cofactor",
+      "m": 1,
+      "seam_events": 0,
+      "minimum_refractory": 2,
+      "work": "9.491341839675041e-05",
+      "bulk_covariance": "9.458726747491026e-05",
+      "quadratic": "3.2615092184015567e-07",
+      "seam_loss": "0.0",
+      "seam_upper": "0.012214233702543788",
+      "stress": "0.2821719260531182",
+      "rank_l1": "0.001230617511999502",
+      "rank_l2_squared": "1.6307546092007784e-07",
+      "rank_current": "0.0",
+      "rank_current_upper": "30.875"
+    },
+    {
+      "B": 31,
+      "kind": "cofactor",
+      "m": 16,
+      "seam_events": 1,
+      "minimum_refractory": 2,
+      "work": "-0.0003758458019499714",
+      "bulk_covariance": "-0.00038278494098339255",
+      "quadratic": "1.0737590725190981e-05",
+      "seam_loss": "3.7984516917698288e-06",
+      "seam_upper": "0.10662000460374087",
+      "stress": "0.09657986497559995",
+      "rank_l1": "0.01179648132665415",
+      "rank_l2_squared": "6.863416818544315e-05",
+      "rank_current": "0.002081165452653486",
+      "rank_current_upper": "61.935483870967744"
+    },
+    {
+      "B": 47,
+      "kind": "cofactor",
+      "m": 1,
+      "seam_events": 0,
+      "minimum_refractory": 3,
+      "work": "-1.7074920779752177e-06",
+      "bulk_covariance": "-1.7192283076852305e-06",
+      "quadratic": "1.1736229710012603e-08",
+      "seam_loss": "0.0",
+      "seam_upper": "0.00336372254015509",
+      "stress": "0.0980899894145086",
+      "rank_l1": "0.00040062610495204966",
+      "rank_l2_squared": "5.868114855006302e-09",
+      "rank_current": "0.0",
+      "rank_current_upper": "70.29787234042553"
+    }
+  ],
+  "sweeps": [
+    {
+      "B": 8,
+      "conductor_bits": 67,
+      "stress": "0.1507639856586796",
+      "weighted_tent_excess_per_depth": "2.1817530204160933",
+      "average_J": "0.018925130566628624",
+      "B_cubed_kick_variance": "0.0007737319334050252",
+      "exact_enclosures_units_1e_minus_12": {
+        "stress": [
+          150763985658,
+          150763985659
+        ],
+        "tent_excess_per_depth": [
+          2181753020416,
+          2181753020417
+        ],
+        "average_J": [
+          18925130566,
+          18925130567
+        ],
+        "B_cubed_kick_variance": [
+          773731933,
+          773731934
+        ]
+      },
+      "raw_birth_control": {
+        "max_tie": 1,
+        "max_birth_block": 3,
+        "max_tie_floor": "1/384",
+        "exact_pair_den_checks": 52
+      },
+      "wrong_origin_stress_per_depth": "0.16598908728190878",
+      "wrong_origin_enclosure_units_1e_minus_12": [
+        165989087281,
+        165989087282
+      ]
+    },
+    {
+      "B": 16,
+      "conductor_bits": 130,
+      "stress": "0.2821719260531182",
+      "weighted_tent_excess_per_depth": "1.1767611489815695",
+      "average_J": "0.01770351475781581",
+      "B_cubed_kick_variance": "0.0006679570879286388",
+      "exact_enclosures_units_1e_minus_12": {
+        "stress": [
+          282171926053,
+          282171926054
+        ],
+        "tent_excess_per_depth": [
+          1176761148981,
+          1176761148982
+        ],
+        "average_J": [
+          17703514757,
+          17703514758
+        ],
+        "B_cubed_kick_variance": [
+          667957087,
+          667957088
+        ]
+      },
+      "raw_birth_control": {
+        "max_tie": 1,
+        "max_birth_block": 4,
+        "max_tie_floor": "1/1536",
+        "exact_pair_den_checks": 230
+      },
+      "wrong_origin_stress_per_depth": "0.16600930768060224",
+      "wrong_origin_enclosure_units_1e_minus_12": [
+        166009307680,
+        166009307681
+      ]
+    },
+    {
+      "B": 31,
+      "conductor_bits": 260,
+      "stress": "0.09607399756271433",
+      "weighted_tent_excess_per_depth": "0.40217270569983765",
+      "average_J": "0.0031113800373616064",
+      "B_cubed_kick_variance": "0.000624772588465165",
+      "exact_enclosures_units_1e_minus_12": {
+        "stress": [
+          96073997562,
+          96073997563
+        ],
+        "tent_excess_per_depth": [
+          402172705699,
+          402172705700
+        ],
+        "average_J": [
+          3111380037,
+          3111380038
+        ],
+        "B_cubed_kick_variance": [
+          624772588,
+          624772589
+        ]
+      },
+      "raw_birth_control": {
+        "max_tie": 1,
+        "max_birth_block": 6,
+        "max_tie_floor": "1/5766",
+        "exact_pair_den_checks": 905
+      },
+      "wrong_origin_stress_per_depth": "0.16601398664249042",
+      "wrong_origin_enclosure_units_1e_minus_12": [
+        166013986642,
+        166013986643
+      ]
+    },
+    {
+      "B": 67,
+      "conductor_bits": 575,
+      "stress": "0.21115374141934806",
+      "weighted_tent_excess_per_depth": "0.23844765089424808",
+      "average_J": "0.0031641894143874818",
+      "B_cubed_kick_variance": "0.0006003145078999762",
+      "exact_enclosures_units_1e_minus_12": {
+        "stress": [
+          211153741419,
+          211153741420
+        ],
+        "tent_excess_per_depth": [
+          238447650894,
+          238447650895
+        ],
+        "average_J": [
+          3164189414,
+          3164189415
+        ],
+        "B_cubed_kick_variance": [
+          600314507,
+          600314508
+        ]
+      },
+      "raw_birth_control": {
+        "max_tie": 1,
+        "max_birth_block": 7,
+        "max_tie_floor": "1/26934",
+        "exact_pair_den_checks": 4375
+      },
+      "wrong_origin_stress_per_depth": "0.16601527991086132",
+      "wrong_origin_enclosure_units_1e_minus_12": [
+        166015279910,
+        166015279911
+      ]
+    },
+    {
+      "B": 128,
+      "conductor_bits": 1106,
+      "stress": "0.17731507039684943",
+      "weighted_tent_excess_per_depth": "0.1046709654908371",
+      "average_J": "0.0013906856848222996",
+      "B_cubed_kick_variance": "0.0005903608994581998",
+      "exact_enclosures_units_1e_minus_12": {
+        "stress": [
+          177315070396,
+          177315070397
+        ],
+        "tent_excess_per_depth": [
+          104670965490,
+          104670965491
+        ],
+        "average_J": [
+          1390685684,
+          1390685685
+        ],
+        "B_cubed_kick_variance": [
+          590360899,
+          590360900
+        ]
+      },
+      "raw_birth_control": {
+        "max_tie": 1,
+        "max_birth_block": 7,
+        "max_tie_floor": "1/98304",
+        "exact_pair_den_checks": 0
+      },
+      "wrong_origin_stress_per_depth": "0.1660155310949627",
+      "wrong_origin_enclosure_units_1e_minus_12": [
+        166015531094,
+        166015531095
+      ]
+    },
+    {
+      "B": 257,
+      "conductor_bits": 2210,
+      "stress": "0.1930178964464538",
+      "weighted_tent_excess_per_depth": "0.06044236211350713",
+      "average_J": "0.0007539854714758488",
+      "B_cubed_kick_variance": "0.0005848966268138038",
+      "exact_enclosures_units_1e_minus_12": {
+        "stress": [
+          193017896446,
+          193017896447
+        ],
+        "tent_excess_per_depth": [
+          60442362113,
+          60442362114
+        ],
+        "average_J": [
+          753985471,
+          753985472
+        ],
+        "B_cubed_kick_variance": [
+          584896626,
+          584896627
+        ]
+      },
+      "raw_birth_control": {
+        "max_tie": 1,
+        "max_birth_block": 8,
+        "max_tie_floor": "1/396294",
+        "exact_pair_den_checks": 0
+      },
+      "wrong_origin_stress_per_depth": "0.1660156017948333",
+      "wrong_origin_enclosure_units_1e_minus_12": [
+        166015601794,
+        166015601795
+      ]
+    },
+    {
+      "B": 512,
+      "conductor_bits": 4423,
+      "stress": "0.1321722365914603",
+      "weighted_tent_excess_per_depth": "0.03199368081732192",
+      "average_J": "0.0002591622775704401",
+      "B_cubed_kick_variance": "0.0005822026766648128",
+      "exact_enclosures_units_1e_minus_12": {
+        "stress": [
+          132172236591,
+          132172236592
+        ],
+        "tent_excess_per_depth": [
+          31993680817,
+          31993680818
+        ],
+        "average_J": [
+          259162277,
+          259162278
+        ],
+        "B_cubed_kick_variance": [
+          582202676,
+          582202677
+        ]
+      },
+      "raw_birth_control": {
+        "max_tie": 1,
+        "max_birth_block": 9,
+        "max_tie_floor": "1/1572864",
+        "exact_pair_den_checks": 0
+      },
+      "wrong_origin_stress_per_depth": "0.16601561916438465",
+      "wrong_origin_enclosure_units_1e_minus_12": [
+        166015619164,
+        166015619165
+      ]
+    },
+    {
+      "B": 1024,
+      "conductor_bits": 8854,
+      "stress": "0.13237669790139728",
+      "weighted_tent_excess_per_depth": "0.012252392178229567",
+      "average_J": "0.00012978054552868274",
+      "B_cubed_kick_variance": "0.0005808467839266921",
+      "exact_enclosures_units_1e_minus_12": {
+        "stress": [
+          132376697901,
+          132376697902
+        ],
+        "tent_excess_per_depth": [
+          12252392178,
+          12252392179
+        ],
+        "average_J": [
+          129780545,
+          129780546
+        ],
+        "B_cubed_kick_variance": [
+          580846783,
+          580846784
+        ]
+      },
+      "raw_birth_control": {
+        "max_tie": 1,
+        "max_birth_block": 11,
+        "max_tie_floor": "1/6291456",
+        "exact_pair_den_checks": 0
+      }
+    },
+    {
+      "B": 2048,
+      "conductor_bits": 17705,
+      "stress": "0.1643677624365557",
+      "weighted_tent_excess_per_depth": "0.00554342601392546",
+      "average_J": "8.057245205637776e-05",
+      "B_cubed_kick_variance": "0.0005801692561612956",
+      "exact_enclosures_units_1e_minus_12": {
+        "stress": [
+          164367762436,
+          164367762437
+        ],
+        "tent_excess_per_depth": [
+          5543426013,
+          5543426014
+        ],
+        "average_J": [
+          80572452,
+          80572453
+        ],
+        "B_cubed_kick_variance": [
+          580169256,
+          580169257
+        ]
+      },
+      "raw_birth_control": {
+        "max_tie": 1,
+        "max_birth_block": 16,
+        "max_tie_floor": "1/25165824",
+        "exact_pair_den_checks": 0
+      }
+    }
+  ]
+}
