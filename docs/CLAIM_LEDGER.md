@@ -1918,3 +1918,20 @@ Stacked on HNR #939 at `5a134c01e70417eee3827e07fb42e47fa0c3e6dd`.
 | TR-05 | PROVED LOCAL / early control | n≥4 signed normalized quadratic force stiffness ≥(1/10) j²; n=3 counterexample to all-clock signed minimizer; authentic interval still selects unique source. |
 | TR-06 | PROVED LOCAL / inference REFUTED | Fixed infinite zero-seeded common-null mutant using only legal odd local denominator envelopes, arbitrary authentic prefix, infinitely many biased shells with lower limit ≥4/log 16−1; fails literal force passport/small cap. Envelope-only selected stress rigidity refuted, literal source untouched. |
 | TR-07 | OPEN | Need source-specific strict compensation/selected stress sign, not further ensemble averaging; RH-to-BBP transport, TARGET PS, π normality and SUCC-native RH remain open. |
+
+## Draft continuation · PRINCIPIA ACTIONIS STRESSUS, 2026-12-17
+
+Stacked on TR #940 at `61b9c4d2c82a6024544958625f8934e4deeae578`.
+[Packet](../research/2026-12-17/principia_actionis_stressus/README.md) · [proofs](../research/2026-12-17/principia_actionis_stressus/MANUSCRIPT.md) · [archive](../research/2026-12-17/principia_actionis_stressus/ARCHIVE_UPGRADE.md) · [validation](../research/2026-12-17/principia_actionis_stressus/VALIDATION.md).
+
+| ID | Status | Scope |
+|---|---|---|
+| AS-01 | PROVED LOCAL | Native integer common alteration action, signed literal force excess gap n≥4, exact chronological winding innovation. Null invariance does not imply equal action. |
+| AS-02 | PROVED LOCAL | Exact weighted action endpoint projection and strictly positive intermediate-cut sewing residual, real relaxation distinct from integer feasibility. |
+| AS-03 | PROVED LOCAL | Stable full-endpoint backward convolution, geometric conductor Green kernel, rank-one fixed-endpoint Gram projection and action-tail norm. Terminal word capacity retains integer winding. |
+| AS-04 | PROVED LOCAL (endpoint-compensated) | Exact signed rank/seam work and winding current. Strict Ω(B³) conductor action for fixed macroscopic compensated stress excess; cost inequality includes the seam, not unconditioned selected dissipation. |
+| AS-05 | PROVED LOCAL | Exact mixed CUCC P/Q stress plus null sewing defect; defect O(B^-1) under all common translations. Endpoint-compensated two-rail coercivity. |
+| AS-06 | PROVED LOCAL | Finite common action iff finite edits; rational translation preserves base-16 normality verdict. Sublinear action budget gives subexponential number of available finite histories, not selected typicality. |
+| AS-06b | PROVED LOCAL | Exact prime-birth endpoint-phase coset minimum, strict integer winding lift surcharge, uniform bank action mean (3/4)Σ(p²−1). Not real or global integer minimization outside declared birth bank. |
+| AS-07 | PROVED LOCAL / broader inference REFUTED | TR-06 fixed infinite source has cumulative common conductor action O(N³/log N), raw mean-square edit action O(N/log N) total, zero shell-interior action at witnesses, yet macroscopic selected bias. Unconditioned small-normalized-action⇒decay false on envelope family; literal force gate fails. |
+| AS-08 | PROVED identity and equivalence / OPEN selected bound | Literal action tail O(B^-1); endpoint-compensated stress amplitude error O(B^-2); exact joint binary/odd winding screen, integer word alone error O(B^-1). TARGET AS on the actual winding equivalent to normality. Absolute strict native Hodge sign, TARGET TR/PS, RH-to-BBP and SUCC-native RH remain OPEN. |
