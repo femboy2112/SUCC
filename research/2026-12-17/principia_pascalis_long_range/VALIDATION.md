@@ -52,3 +52,12 @@ and both foundation/ordinal probes passed. The full repository
 unittest discovery was launched, with completion unverified here.
 No root-suite or CI pass claimed. All files are additive under this
 research packet; no core/archival source or prior packets changed.
+
+During full-suite progress an existing meta-choice probe test emitted
+an error. Isolated replay of
+`test_eodcs_meta_choice_descent.TestMetaChoiceDescent.test_exact_probe_receipt_and_independent_count`
+confirmed the subprocess exited with ModuleNotFoundError for the
+repository package when invoked by filename without the root on
+PYTHONPATH. The same test passed with `PYTHONPATH=.:tests`. No change
+was made to the existing scripts. Full suite remains uncertified;
+we do not imply that this explains every possible root-suite error.
