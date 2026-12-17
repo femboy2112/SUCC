@@ -1751,3 +1751,32 @@ controls, no asymptotic claim. RR-08 same-forcing continuous
 uniform-origin reference covariance (PROVED LOCAL REFERENCE;
 not the selected seed). TARGET PS, pi normality, RH and Collatz
 remain OPEN. See [validation](../research/2026-12-16/principia_routing_rigidity/VALIDATION.md).
+
+### 2026-12-17 — PRINCIPIA RIGIDITATIS ADJUNCTAE (AR-01–08)
+
+[Manuscript](../research/2026-12-17/principia_rigiditatis_adjunctae/MANUSCRIPT.md).
+AR-01 authentic prime delay and half-density define an exact
+lossless two-port feedback colligation; strict modulus axis,
+minimal nonconstant all-pass transfer uniquely fixed by its
+Euler denominator (PROVED LOCAL). AR-02 de-wound phase delay
+equals the signed Mangoldt bank, with exact Chebyshev return
+recursion and uniform individual return cutoff (PROVED LOCAL).
+AR-03 compressed new prime-power shift norm
+2(log p)/sqrt(p^k) cos(pi/(ceil(L/log(p^k))+1)), indefinite
+after arrival (PROVED LOCAL). AR-04 primitive lag reconstruction,
+fake-six, phase/half-density and matched non-Euler mixed-35
+controls (PROVED LOCAL). AR-05 classical Poisson/theta reflection
+as half-density adjoint inversion including poles; positive
+even xi kernel gives exact unitary matrix element, not a
+spectral determinant (CLASSICAL / PROVED LOCAL representation).
+AR-06 exact completed Guinand–Weil form on compact smooth
+autocorrelation tests; elementary bound >=(2/5)||g||² for
+aperture length <=1/200, before first prime arrival (CLASSICAL
+formula / PROVED LOCAL bound). AR-07 raw infinite feedback
+product collapses in the right half-plane, de-wound phase
+ratio loses common zero divisor, positive even unitary
+matrix element alone does not imply zero-line rigidity
+(PROVED LOCAL / inference REFUTED). AR-08 native completed
+cofinal positivity and self-adjoint determinant identification
+OPEN for the SUCC route; RH_PROVED by SUCC: NO.
+[Validation](../research/2026-12-17/principia_rigiditatis_adjunctae/VALIDATION.md).
