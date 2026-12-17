@@ -1,0 +1,71 @@
+{
+  "status": "numerical only, exact proof in manuscript",
+  "gram": [
+    {
+      "B": 7,
+      "h": 1,
+      "k": 0,
+      "locked_control": false,
+      "energy": "0.12307289711866",
+      "residual": "1.09476e-47"
+    },
+    {
+      "B": 9,
+      "h": 1,
+      "k": -1,
+      "locked_control": false,
+      "energy": "0.69307695704019",
+      "residual": "8.75812e-47"
+    },
+    {
+      "B": 9,
+      "h": 2,
+      "k": -1,
+      "locked_control": false,
+      "energy": "0.025046389859636",
+      "residual": "2.73691e-48"
+    },
+    {
+      "B": 7,
+      "h": 1,
+      "k": 0,
+      "locked_control": true,
+      "energy": "0.69314718055995",
+      "residual": "8.75812e-47"
+    }
+  ],
+  "conditional_means": [
+    {
+      "mixed": false,
+      "B": 3,
+      "birth": 4,
+      "new": [
+        29
+      ],
+      "enumerated": 28,
+      "residual": "2.65706e-47"
+    },
+    {
+      "mixed": false,
+      "B": 3,
+      "birth": 5,
+      "new": [
+        37
+      ],
+      "enumerated": 36,
+      "residual": "2.59646e-47"
+    },
+    {
+      "mixed": true,
+      "B": 2,
+      "birth": 3,
+      "new": [
+        17,
+        19,
+        23
+      ],
+      "enumerated": 6336,
+      "residual": "6.62688e-48"
+    }
+  ]
+}
