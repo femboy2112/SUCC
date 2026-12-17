@@ -1979,3 +1979,18 @@ Additive child of reciprocal spectral RS #943; see [TD manuscript](../research/2
 | TD-06 | PROVED LOCAL / shortcut REFUTED | Relative endpoint-compensated hard-digit interaction cost with contact term; contact-free mismatch estimate fails at a boundary. |
 | TD-07 | OPEN | Authentic selected upper bound and full CM/AS metric bridge; RH/BBP, Collatz and physical gates unchanged. |
 
+
+### PRINCIPIA INTERPOLATIONIS — native reflected causal geometry (2026-12-17)
+
+Additive child of TD #945. [IP manuscript](../research/2026-12-17/principia_interpolationis/MANUSCRIPT.md) and [validation](../research/2026-12-17/principia_interpolationis/VALIDATION.md). Full reflected kernel, spatial weighted cycle inverse and native inverse-chart rank current; no headline promotion.
+
+| Claim | Status | Boundary |
+|---|---|---|
+| IP-01 | CLASSICAL / PROVED LOCAL | Full position-dependent Bernoulli/Hurwitz reflected Green and centered primitive; s reflection not itself a point-map theorem. |
+| IP-02 | PROVED LOCAL | Voronoi weights uniquely minimize fixed-support Green energy; exact gap floor plus graph-inverse mass stress, ties merged and all seams retained. |
+| IP-03 | PROVED LOCAL | Exact marked inverse-chart rank-current and primitive Green split; not independent source statistics. |
+| IP-04 | PROVED LOCAL / OPEN upper bound | Literal cofactor full stable primitive-current reconstruction, O(B^-1) source/seam error; selected branch-current decay not established. |
+| IP-05 | PROVED LOCAL | Reflected central difference equals fixed-width signed tent; uniform equivalence on full pair mask, chronological far restriction must be paid separately. |
+| IP-06 | REFUTED shortcut / PROVED LOCAL family | Dense, distinct, reflection-symmetric, exactly stationary cyclic phase banks can retain nonzero bulk Green energy; off literal passport. |
+| IP-07 | OPEN | Selected marked inverse-chart current upper bound, RH/BBP, Collatz and physical gates unchanged. |
+
