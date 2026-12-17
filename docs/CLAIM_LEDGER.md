@@ -1950,3 +1950,17 @@ Stacked on AS #941 at `c1b56ef9410d7a02e85afa5ba0dc9001b1908623`; read-only sibl
 | AQ-05 | PROVED LOCAL | Green-normalized rho is sign tensor exterior b=2 marginal; exact trace C(t)=zeta(2+it)/pi²=(1/6) normalized overlap. Gauge-minimized Green phase Hessian=(1/6) prime occupation covariance; unconstrained high primes give soft modes. No hbar/6 inference. |
 | AQ-06 | PROVED LOCAL | Equal-Haar unit-circumference compliance C_K=(1-K^-2)/6, calibrated point tension 1/C_K, exact birth flow including inherited/born modes. Same phase laws under stiffness rescaling; composite refinement control. |
 | AQ-07 | OPEN | Independently calibrated oriented and positive historical action bridge, selected rigidity, physical units/string dynamics, SUCC-native RH, RH→BBP, π normality, Collatz and EHHS. |
+
+## Draft continuation · PRINCIPIA RIGIDITATIS RECIPROCAE, 2026-12-17
+
+Stacked on AQ #942 at `d52d05b47463a18d33d3b968a3b6dfae871cc7a3`; PC/CM sibling #934 read-only. [Packet](../research/2026-12-17/principia_rigiditatis_reciprocae/README.md) · [proofs](../research/2026-12-17/principia_rigiditatis_reciprocae/MANUSCRIPT.md) · [validation](../research/2026-12-17/principia_rigiditatis_reciprocae/VALIDATION.md).
+
+| ID | Status | Scope |
+|---|---|---|
+| RS-01 | PROVED LOCAL | Exact 1/12 reciprocal half-spectrum; antiunitary common-coordinate transform, explicit marked linear wave; fixed linear same-coordinate map refuted, trace alone cannot select phases. |
+| RS-02 | PROVED LOCAL | Complex conjugate one-sided Green kernels sew to real Bernoulli B2 and 1/6; normalized graph lift and full direct-sum trace distinct; exact type-aware common/differential split. |
+| RS-03 | PROVED LOCAL / stronger inference REFUTED | Explicit 11/[40(n+1)] literal BBP null bound, reciprocal shell differential squared norm ≤11/[80(B+1)]. Fixed infinite common-lattice edit lock preserves arbitrary authentic prefix and full null while matched norm²→1/6, differential norm→0. Force passport not preserved. |
+| RS-04 | PROVED LOCAL | Odd conductor 1/12 fixed-point flow; even self-conjugate Nyquist retained, chronological pullback d^-2. |
+| RS-05 | PROVED LOCAL / strict sign invariance REFUTED | Actual affine antiunitary and anchored reflection, inverse radix Fourier charge, exact alias count and canonical sign mixing at genuine births. |
+| RS-06 | PROVED LOCAL | Actual affine Green compression d^-1 with constant-alias correction, reciprocal trace sewing distinct from chronological d^-2; normalized limiting half-budget 1/12. |
+| RS-07 | OPEN | Native common-mode selection with endpoint/binary winding and independently calibrated AS–CM exposure, physical action/tension, native RH, RH→BBP, pi normality, Collatz, EHHS. |

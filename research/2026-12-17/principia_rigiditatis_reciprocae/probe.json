@@ -1,0 +1,79 @@
+{
+  "BBP": {
+    "authentic_prefix": 8,
+    "clock_checks": 80,
+    "shells": [
+      {
+        "B": 8,
+        "anti_upper_bound": "11/720",
+        "common_decimal_hint_thousandths": 16,
+        "history": "literal"
+      },
+      {
+        "B": 8,
+        "anti_upper_bound": "11/720",
+        "common_decimal_hint_thousandths": 102,
+        "history": "common_edit_lock"
+      },
+      {
+        "B": 16,
+        "anti_upper_bound": "11/1360",
+        "common_decimal_hint_thousandths": 18,
+        "history": "literal"
+      },
+      {
+        "B": 16,
+        "anti_upper_bound": "11/1360",
+        "common_decimal_hint_thousandths": 162,
+        "history": "common_edit_lock"
+      },
+      {
+        "B": 24,
+        "anti_upper_bound": "11/2000",
+        "common_decimal_hint_thousandths": 11,
+        "history": "literal"
+      },
+      {
+        "B": 24,
+        "anti_upper_bound": "11/2000",
+        "common_decimal_hint_thousandths": 163,
+        "history": "common_edit_lock"
+      },
+      {
+        "B": 40,
+        "anti_upper_bound": "11/3280",
+        "common_decimal_hint_thousandths": 2,
+        "history": "literal"
+      },
+      {
+        "B": 40,
+        "anti_upper_bound": "11/3280",
+        "common_decimal_hint_thousandths": 164,
+        "history": "common_edit_lock"
+      }
+    ]
+  },
+  "compression": {
+    "centered_difference_cases": 210,
+    "compression_entries": 2373
+  },
+  "nonidentifiability": 2,
+  "reflection": {
+    "birth_mixed_modes": 47,
+    "first_no_birth_flip": {
+      "K": 45045,
+      "M": 45045,
+      "clock": 8,
+      "ell": 40822,
+      "h": 22522
+    },
+    "no_birth_sign_flips": 4,
+    "reflection_cases": 730
+  },
+  "traces": {
+    "chronological_births": 17,
+    "even_nyquist_checks": 75,
+    "green_cell_checks": 11324
+  },
+  "wave_phase_cases": 2105
+}
