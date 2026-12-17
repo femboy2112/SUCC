@@ -1,0 +1,23 @@
+{
+  "method": "45-digit finite-sum mpmath quadrature; numerical only",
+  "points": [
+    {
+      "u": "0.25",
+      "theta_absolute_residual": "0.0",
+      "bbp_absolute_residual": "1.7516231e-46",
+      "bbp_heat": "1.82374553340949"
+    },
+    {
+      "u": "1.0",
+      "theta_absolute_residual": "0.0",
+      "bbp_absolute_residual": "2.1895289e-47",
+      "bbp_heat": "0.172855673055089"
+    },
+    {
+      "u": "2.0",
+      "theta_absolute_residual": "0.0",
+      "bbp_absolute_residual": "6.8422777e-49",
+      "bbp_heat": "0.007469770926831955"
+    }
+  ]
+}
