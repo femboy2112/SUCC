@@ -1,0 +1,350 @@
+{
+  "aperture": {
+    "complete_period_apertures": 762,
+    "exact_TV_cases": 12800,
+    "undersampled_apertures": 3160
+  },
+  "birth": {
+    "L_16": 720720,
+    "all_divisor_factor_mutant_mismatches": 201,
+    "prime_power_births": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        17,
+        17
+      ],
+      [
+        19,
+        19
+      ],
+      [
+        23,
+        23
+      ],
+      [
+        25,
+        5
+      ],
+      [
+        27,
+        3
+      ],
+      [
+        29,
+        29
+      ],
+      [
+        31,
+        31
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        37,
+        37
+      ],
+      [
+        41,
+        41
+      ],
+      [
+        43,
+        43
+      ],
+      [
+        47,
+        47
+      ],
+      [
+        49,
+        7
+      ],
+      [
+        53,
+        53
+      ],
+      [
+        59,
+        59
+      ],
+      [
+        61,
+        61
+      ],
+      [
+        64,
+        2
+      ],
+      [
+        67,
+        67
+      ],
+      [
+        71,
+        71
+      ],
+      [
+        73,
+        73
+      ],
+      [
+        79,
+        79
+      ],
+      [
+        81,
+        3
+      ],
+      [
+        83,
+        83
+      ],
+      [
+        89,
+        89
+      ],
+      [
+        97,
+        97
+      ],
+      [
+        101,
+        101
+      ],
+      [
+        103,
+        103
+      ],
+      [
+        107,
+        107
+      ],
+      [
+        109,
+        109
+      ],
+      [
+        113,
+        113
+      ],
+      [
+        121,
+        11
+      ],
+      [
+        125,
+        5
+      ],
+      [
+        127,
+        127
+      ],
+      [
+        128,
+        2
+      ],
+      [
+        131,
+        131
+      ],
+      [
+        137,
+        137
+      ],
+      [
+        139,
+        139
+      ],
+      [
+        149,
+        149
+      ],
+      [
+        151,
+        151
+      ],
+      [
+        157,
+        157
+      ],
+      [
+        163,
+        163
+      ],
+      [
+        167,
+        167
+      ],
+      [
+        169,
+        13
+      ],
+      [
+        173,
+        173
+      ],
+      [
+        179,
+        179
+      ],
+      [
+        181,
+        181
+      ],
+      [
+        191,
+        191
+      ],
+      [
+        193,
+        193
+      ],
+      [
+        197,
+        197
+      ],
+      [
+        199,
+        199
+      ],
+      [
+        211,
+        211
+      ],
+      [
+        223,
+        223
+      ],
+      [
+        227,
+        227
+      ],
+      [
+        229,
+        229
+      ],
+      [
+        233,
+        233
+      ],
+      [
+        239,
+        239
+      ],
+      [
+        241,
+        241
+      ],
+      [
+        243,
+        3
+      ],
+      [
+        251,
+        251
+      ],
+      [
+        256,
+        2
+      ]
+    ],
+    "tested_apertures": 255,
+    "unreduced_power_mutant_mismatches": 16
+  },
+  "green": {
+    "exact_poisson_cases": 3340,
+    "green_pullback_cases": 12980,
+    "kernel_interpolation_cases": 16700,
+    "rescaled_pullback_cases": 12980,
+    "unchanged_rescale_mutant_mismatches": 12780
+  },
+  "jet": {
+    "exact_moment_matches": 135,
+    "first_controls": [
+      {
+        "added_weight": "1/1000",
+        "first_unmatched_even_moment": "-1/500",
+        "matched_order": 3
+      },
+      {
+        "added_weight": "1/1000",
+        "first_unmatched_even_moment": "7/500",
+        "matched_order": 5
+      },
+      {
+        "added_weight": "1/1000",
+        "first_unmatched_even_moment": "-49/250",
+        "matched_order": 7
+      }
+    ],
+    "positive_jet_countermodels": 15
+  },
+  "pairing": {
+    "associative_phase_cases": 4400,
+    "chronological_packet_cases": 880,
+    "deck_packet_cases": 160,
+    "reciprocal_pairing_cases": 40
+  },
+  "quotient": {
+    "current_only_alias": [
+      1,
+      5
+    ],
+    "phase_transport_cases": 4229,
+    "reduction_successor_cases": 580,
+    "same_label_phase_mutant_mismatches": 3801,
+    "stationary_orbits": 7,
+    "translated_report_cases": 1400
+  },
+  "refinement": {
+    "pell_cases": 27,
+    "pell_last": {
+      "height": 18457556052,
+      "norm": -1,
+      "strict_gap_upper_bound": "1/18457556052"
+    },
+    "rational_certificates": 1830
+  },
+  "status": "exact finite receipts; topology and limit statements are proved conditionally in manuscript"
+}
