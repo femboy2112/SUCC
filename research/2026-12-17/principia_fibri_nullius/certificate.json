@@ -1,0 +1,170 @@
+{
+  "algebra": [
+    {
+      "blocks": 48,
+      "divisor": 1,
+      "erasure_fidelity": "1",
+      "matrix_size": 1
+    },
+    {
+      "blocks": 24,
+      "divisor": 3,
+      "erasure_fidelity": "1/2",
+      "matrix_size": 2
+    },
+    {
+      "blocks": 6,
+      "divisor": 15,
+      "erasure_fidelity": "1/8",
+      "matrix_size": 8
+    },
+    {
+      "blocks": 1,
+      "divisor": 105,
+      "erasure_fidelity": "1/48",
+      "matrix_size": 48
+    }
+  ],
+  "distinct_birth_clocks": 1439,
+  "edge_checks": 89,
+  "erasure_cases": 15,
+  "gap_sample_checks": 42,
+  "instantaneous_alias": {
+    "E_over_D": 13,
+    "fails_at_clock": 18,
+    "n": 20
+  },
+  "max_B": 1024,
+  "noisy_shell_decodes": 24,
+  "prefix_clocks": 2047,
+  "prime_power_birth_checks": 1946,
+  "prime_witness_checks": 25615,
+  "selected_rows": [
+    {
+      "B": 7,
+      "K": 53,
+      "bits": 144,
+      "edge_witnesses": 1,
+      "prime_witnesses": 26
+    },
+    {
+      "B": 13,
+      "K": 10403,
+      "bits": 291,
+      "edge_witnesses": 2,
+      "prime_witnesses": 45
+    },
+    {
+      "B": 31,
+      "K": 1,
+      "bits": 698,
+      "edge_witnesses": 0,
+      "prime_witnesses": 92
+    },
+    {
+      "B": 64,
+      "K": 509,
+      "bits": 1449,
+      "edge_witnesses": 1,
+      "prime_witnesses": 169
+    },
+    {
+      "B": 127,
+      "K": 1013,
+      "bits": 2901,
+      "edge_witnesses": 1,
+      "prime_witnesses": 305
+    },
+    {
+      "B": 137,
+      "K": 1093,
+      "bits": 3133,
+      "edge_witnesses": 1,
+      "prime_witnesses": 326
+    },
+    {
+      "B": 211,
+      "K": 1,
+      "bits": 4834,
+      "edge_witnesses": 0,
+      "prime_witnesses": 473
+    },
+    {
+      "B": 257,
+      "K": 2053,
+      "bits": 5925,
+      "edge_witnesses": 1,
+      "prime_witnesses": 564
+    },
+    {
+      "B": 511,
+      "K": 1,
+      "bits": 11745,
+      "edge_witnesses": 0,
+      "prime_witnesses": 1024
+    },
+    {
+      "B": 1024,
+      "K": 8191,
+      "bits": 23645,
+      "edge_witnesses": 1,
+      "prime_witnesses": 1898
+    }
+  ],
+  "shells": 133,
+  "small_shells": [
+    "105",
+    "334639305",
+    "166966608033225"
+  ],
+  "sparse_prefix_decodes": [
+    {
+      "N": 1,
+      "bits_per_report": 28,
+      "clock_count": 1,
+      "total_bits": 28
+    },
+    {
+      "N": 7,
+      "bits_per_report": 47,
+      "clock_count": 7,
+      "total_bits": 329
+    },
+    {
+      "N": 31,
+      "bits_per_report": 62,
+      "clock_count": 31,
+      "total_bits": 1922
+    },
+    {
+      "N": 127,
+      "bits_per_report": 77,
+      "clock_count": 126,
+      "total_bits": 9702
+    },
+    {
+      "N": 512,
+      "bits_per_report": 91,
+      "clock_count": 493,
+      "total_bits": 44863
+    }
+  ],
+  "status": "exact finite certificates and holdouts; analytic proofs in manuscript",
+  "tower": {
+    "N": 2,
+    "energies": [
+      "74666881/17280",
+      "1555561/360",
+      "146873"
+    ],
+    "nonnegative_debt": [
+      "47/17280",
+      "51318719/360"
+    ],
+    "ranks": [
+      17280,
+      360,
+      1
+    ]
+  }
+}
