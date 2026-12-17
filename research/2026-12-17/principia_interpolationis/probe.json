@@ -1,0 +1,130 @@
+{
+  "exact_banks": 2346,
+  "hostile_cycles": [
+    {
+      "bulk_ppm": 29009,
+      "floor_ppm": 2603,
+      "green_ppm": 31613,
+      "k": 2,
+      "max_gap_ppm": 186966,
+      "points": 24,
+      "radix": 2
+    },
+    {
+      "bulk_ppm": 41821,
+      "floor_ppm": 783,
+      "green_ppm": 42604,
+      "k": 3,
+      "max_gap_ppm": 89843,
+      "points": 46,
+      "radix": 2
+    },
+    {
+      "bulk_ppm": 47252,
+      "floor_ppm": 190,
+      "green_ppm": 47442,
+      "k": 4,
+      "max_gap_ppm": 52551,
+      "points": 84,
+      "radix": 2
+    },
+    {
+      "bulk_ppm": 48240,
+      "floor_ppm": 60,
+      "green_ppm": 48301,
+      "k": 5,
+      "max_gap_ppm": 34278,
+      "points": 154,
+      "radix": 2
+    },
+    {
+      "bulk_ppm": 46903,
+      "floor_ppm": 16,
+      "green_ppm": 46919,
+      "k": 6,
+      "max_gap_ppm": 17384,
+      "points": 288,
+      "radix": 2
+    },
+    {
+      "bulk_ppm": 45397,
+      "floor_ppm": 5,
+      "green_ppm": 45402,
+      "k": 7,
+      "max_gap_ppm": 8618,
+      "points": 550,
+      "radix": 2
+    },
+    {
+      "bulk_ppm": 49414,
+      "floor_ppm": 484,
+      "green_ppm": 49899,
+      "k": 1,
+      "max_gap_ppm": 58055,
+      "points": 66,
+      "radix": 16
+    }
+  ],
+  "native_shells": [
+    {
+      "B": 8,
+      "bulk_ppm": 11860,
+      "cyclic_green_ppm": 16080,
+      "distinct": 8,
+      "floor_ppm": 4902,
+      "green_ppm": 16763,
+      "max_gap_ppm": 209939,
+      "primitive_branch_ppm": 16728
+    },
+    {
+      "B": 16,
+      "bulk_ppm": 14315,
+      "cyclic_green_ppm": 18394,
+      "distinct": 16,
+      "floor_ppm": 3853,
+      "green_ppm": 18168,
+      "max_gap_ppm": 239610,
+      "primitive_branch_ppm": 18107
+    },
+    {
+      "B": 32,
+      "bulk_ppm": 2126,
+      "cyclic_green_ppm": 2874,
+      "distinct": 32,
+      "floor_ppm": 821,
+      "green_ppm": 2948,
+      "max_gap_ppm": 117626,
+      "primitive_branch_ppm": 2933
+    },
+    {
+      "B": 64,
+      "bulk_ppm": 1054,
+      "cyclic_green_ppm": 1206,
+      "distinct": 64,
+      "floor_ppm": 146,
+      "green_ppm": 1201,
+      "max_gap_ppm": 65141,
+      "primitive_branch_ppm": 1196
+    },
+    {
+      "B": 128,
+      "bulk_ppm": 1277,
+      "cyclic_green_ppm": 1317,
+      "distinct": 128,
+      "floor_ppm": 54,
+      "green_ppm": 1331,
+      "max_gap_ppm": 50206,
+      "primitive_branch_ppm": 1326
+    },
+    {
+      "B": 256,
+      "bulk_ppm": 751,
+      "cyclic_green_ppm": 762,
+      "distinct": 256,
+      "floor_ppm": 17,
+      "green_ppm": 768,
+      "max_gap_ppm": 21872,
+      "primitive_branch_ppm": 765
+    }
+  ]
+}
