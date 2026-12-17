@@ -1780,3 +1780,28 @@ matrix element alone does not imply zero-line rigidity
 cofinal positivity and self-adjoint determinant identification
 OPEN for the SUCC route; RH_PROVED by SUCC: NO.
 [Validation](../research/2026-12-17/principia_rigiditatis_adjunctae/VALIDATION.md).
+
+### 2026-12-17 — PRINCIPIA TRIADIS ADJUNCTAE (TA-01–07)
+
+[Manuscript](../research/2026-12-17/principia_triadis_adjunctae/MANUSCRIPT.md).
+TA-01 reflection, conjugation and inverse-adjoint twist form a Klein
+four action; fixed loci and orbit degeneracy exact (PROVED LOCAL).
+TA-02 authentic marked character inverse/conjugation mismatch
+4 sinh²(k log(p) (Re(s)-1/2)), weighted finite-bank coercivity and
+Chebyshev even/odd transport (PROVED LOCAL kinematics, not Weil sign).
+TA-03 injectivity of the two true prime clocks 2 and 3 and explicit
+finite-window stability bound (PROVED LOCAL). TA-04 unique diagonal
+metric W(q)=W(1)q for the declared reversible multiplicative lift,
+coordinate-level unitary inversion and antiunitary conjugation,
+formal characters not Hilbert vectors, integer compression boundary
+defect (PROVED LOCAL). TA-05 actual prime/Gamma/pole completion
+retains scalar reflection and adjoint compatibility; constraining
+the zero divisor to the fixed locus is OPEN for SUCC (CLASSICAL
+completion; equivalent target, no advance of headline status).
+TA-06 stationary positive Gram iff cyclic unitary realization;
+trace/determinant alone do not fix unitarity (REFUTED inference,
+exact all-signed-winding Jordan counterfeit). TA-07 causal
+rail/bordism sewing comparison is a research direction, not
+derived physical string theory, Witten TQFT or spacetime.
+[Validation](../research/2026-12-17/principia_triadis_adjunctae/VALIDATION.md).
+RH_PROVED by SUCC: NO; pi normality and Collatz remain OPEN.

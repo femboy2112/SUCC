@@ -1,0 +1,28 @@
+{
+  "characters": {
+    "actual_real_windings": 294,
+    "chebyshev_exact": 1440,
+    "generic_exact": 123
+  },
+  "clock": {
+    "integer_power_pairs": 1680,
+    "min_sampled_defect": 0.034329947989,
+    "numeric_actual_clock_cells": 5397,
+    "p2_alias_p3_defect": 1.929176995956
+  },
+  "gram_trace": {
+    "all_signed_trace_comparisons": 257,
+    "indefinite_gram_mutation": true,
+    "off_circle_positive_kernel": true,
+    "positive_metric_comparisons": 1028,
+    "stationary_gram_entries": 2800
+  },
+  "note": "Exact arithmetic unless explicitly numeric_actual_clock; no zeros or external fitted values.",
+  "parameter_cases": 28,
+  "valuation": {
+    "integer_boundary_cases": 2400,
+    "inversion_cases": 203,
+    "rational_vertices": 203,
+    "shift_conjugations": 1421
+  }
+}
