@@ -1902,3 +1902,19 @@ Stacked on WBT #938 at `68574a105504d3f2fe635bc6969c23e9fa22c3ec`.
 | HNR-08 | PROVED LOCAL | Genuine null-report plus unit translations generates arithmetic block algebra, rank-one full projectors at saturation; separate equal-fiber erasure code correctable dimension and fidelity. No physical quantum or computational speedup claim. |
 
 The seven previously observed shell equalities are now universally proved within the declared genuine source; no unrelated conjecture promoted. Exact phase reconstruction and finite objective access are not proofs of statistical phase decay.
+
+## Draft continuation · PRINCIPIA RIGIDITATIS TRANSVERSAE, 2026-12-17
+
+Stacked on HNR #939 at `5a134c01e70417eee3827e07fb42e47fa0c3e6dd`.
+[Packet](../research/2026-12-17/principia_rigiditatis_transversae/README.md) · [proofs](../research/2026-12-17/principia_rigiditatis_transversae/MANUSCRIPT.md) · [archive](../research/2026-12-17/principia_rigiditatis_transversae/ARCHIVE_UPGRADE.md) · [validation](../research/2026-12-17/principia_rigiditatis_transversae/VALIDATION.md).
+
+| ID | Status | Scope |
+|---|---|---|
+| TR-01 | PROVED LOCAL | Native selected cofactor isometric embedding and exact adjoint/Fourier law. Common prime-birth transverse perturbation preserves exact null and anchors before enforcing source interval. |
+| TR-02 | PROVED LOCAL | Single birth, rest frozen: exact cyclic Fourier collision by ord_p(16); second-moment bound 1/B+1/ord for p∤h. |
+| TR-03 | PROVED LOCAL | PNT plus elementary multiplicative-order counting gives averaged one-direction inverse-Hamiltonian reference O(B^-1/2), uniformly for any phase cloud. Exact rational Bernoulli order mask. Not selected decay. |
+| TR-04 | PROVED equivalence / OPEN selected sign | Persistent selected mode forces macroscopic positive stress on positive fraction of births; limsup selected signed stress ≤0 iff π base-16 normality. |
+| TR-04b | PROVED LOCAL | Authentic mixed P/Q sewing discrepancy O(B^-1/2); exact chronological flux and TR-RANK identify signed transverse stress with weighted squared midrank displacement plus O(1/log B), including actual tie-repulsion debt. Strict bulk estimate OPEN. |
+| TR-05 | PROVED LOCAL / early control | n≥4 signed normalized quadratic force stiffness ≥(1/10) j²; n=3 counterexample to all-clock signed minimizer; authentic interval still selects unique source. |
+| TR-06 | PROVED LOCAL / inference REFUTED | Fixed infinite zero-seeded common-null mutant using only legal odd local denominator envelopes, arbitrary authentic prefix, infinitely many biased shells with lower limit ≥4/log 16−1; fails literal force passport/small cap. Envelope-only selected stress rigidity refuted, literal source untouched. |
+| TR-07 | OPEN | Need source-specific strict compensation/selected stress sign, not further ensemble averaging; RH-to-BBP transport, TARGET PS, π normality and SUCC-native RH remain open. |
