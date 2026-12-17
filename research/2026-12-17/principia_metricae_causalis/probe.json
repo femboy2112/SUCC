@@ -1,0 +1,143 @@
+{
+  "frontier": {
+    "bounded_pair_diagnostics": {
+      "11": {
+        "count": 9,
+        "last": [
+          [
+            121,
+            11
+          ],
+          [
+            125,
+            5
+          ]
+        ]
+      },
+      "13": {
+        "count": 12,
+        "last": [
+          [
+            2187,
+            3
+          ],
+          [
+            2197,
+            13
+          ]
+        ]
+      },
+      "17": {
+        "count": 13,
+        "last": [
+          [
+            2187,
+            3
+          ],
+          [
+            2197,
+            13
+          ]
+        ]
+      },
+      "2": {
+        "count": 0,
+        "last": null
+      },
+      "3": {
+        "count": 3,
+        "last": [
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            3
+          ]
+        ]
+      },
+      "5": {
+        "count": 5,
+        "last": [
+          [
+            25,
+            5
+          ],
+          [
+            27,
+            3
+          ]
+        ]
+      },
+      "7": {
+        "count": 7,
+        "last": [
+          [
+            25,
+            5
+          ],
+          [
+            27,
+            3
+          ]
+        ]
+      }
+    },
+    "exact_log_partition_paths": 26,
+    "lcm_crosschecks": 99,
+    "native_births_through_100000": 9700
+  },
+  "interpolation": {
+    "affine_cell_checks": 147,
+    "late_binary_weights": [
+      {
+        "affine": "1/16",
+        "left": "1/8",
+        "preceding_factor": 2,
+        "right": "1/64"
+      },
+      {
+        "affine": "1/24",
+        "left": "1/8",
+        "preceding_factor": 3,
+        "right": "1/216"
+      },
+      {
+        "affine": "1/40",
+        "left": "1/8",
+        "preceding_factor": 5,
+        "right": "1/1000"
+      },
+      {
+        "affine": "1/808",
+        "left": "1/8",
+        "preceding_factor": 101,
+        "right": "1/8242408"
+      },
+      {
+        "affine": "1/8072",
+        "left": "1/8",
+        "preceding_factor": 1009,
+        "right": "1/8217949832"
+      }
+    ]
+  },
+  "metric": {
+    "metric_transport_checks": 105,
+    "spectral_countermodel_ratio": 2
+  },
+  "reports": {
+    "crt_basis_checks": 6,
+    "joint_interaction_norm": "2/3",
+    "nonperpendicular_covariance": "1/9"
+  },
+  "sheet": {
+    "boundary_sewings": 45,
+    "floating_cost": 0,
+    "floating_origin_cases": 10,
+    "innovation_cost": 1,
+    "mixed_source_cases": 25,
+    "persistent_history_cost": 3
+  }
+}

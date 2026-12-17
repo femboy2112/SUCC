@@ -1,0 +1,317 @@
+{
+  "affine_braid": {
+    "words_through": 10,
+    "words": 2046,
+    "gate_steps": 18434,
+    "pair_words_through": 5,
+    "pairs": 3844,
+    "noncommuting_valuations": 3738,
+    "positive_rational_words": 1625,
+    "integral_positive_words": 10,
+    "max_positive_denominator": 1021,
+    "full_twist_tests": 6679,
+    "braid_triples": 512,
+    "native_hurwitz_counterexample": [
+      "1/2",
+      "-1/6"
+    ],
+    "trivial_twist_forward": [
+      "1",
+      "7/3"
+    ],
+    "trivial_twist_reverse": [
+      "1",
+      "7/4"
+    ]
+  },
+  "graph_hodge": {
+    "graph_controls": {
+      "single_rational_cycle": {
+        "rank": 3,
+        "edges": 3,
+        "vertices": 3,
+        "real_solvable": true,
+        "smith_nonzero": [
+          1,
+          1,
+          5
+        ],
+        "localized_chord_gcd": 5,
+        "localized_torsion_order": 5,
+        "chord_coefficients": [
+          [
+            "5/4",
+            "1/4"
+          ]
+        ],
+        "hodge_stress": "0",
+        "minimizer": [
+          "1/5",
+          "4/5",
+          "2/5"
+        ],
+        "integer_solution": false
+      },
+      "trivial_cycle": {
+        "rank": 2,
+        "edges": 2,
+        "vertices": 2,
+        "real_solvable": true,
+        "smith_nonzero": [
+          1,
+          1
+        ],
+        "localized_chord_gcd": 1,
+        "localized_torsion_order": 1,
+        "chord_coefficients": [
+          [
+            "1/2",
+            "1/2"
+          ]
+        ],
+        "hodge_stress": "0",
+        "minimizer": [
+          "1",
+          "2"
+        ],
+        "integer_solution": true
+      },
+      "shared_root_compatible": {
+        "rank": 5,
+        "edges": 6,
+        "vertices": 5,
+        "real_solvable": true,
+        "smith_nonzero": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "localized_chord_gcd": 1,
+        "localized_torsion_order": 1,
+        "chord_coefficients": [
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "7/8",
+            "7/8"
+          ]
+        ],
+        "hodge_stress": "0",
+        "minimizer": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "2"
+        ],
+        "integer_solution": true
+      },
+      "shared_root_incompatible": {
+        "rank": 3,
+        "edges": 4,
+        "vertices": 3,
+        "real_solvable": false,
+        "smith_nonzero": [
+          1,
+          1,
+          1
+        ],
+        "localized_chord_gcd": 1,
+        "localized_torsion_order": 1,
+        "chord_coefficients": [
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "hodge_stress": "1/18",
+        "minimizer": [
+          "23/18",
+          "22/9",
+          "5/9"
+        ]
+      },
+      "tree_parity_clash": {
+        "rank": 2,
+        "edges": 2,
+        "vertices": 3,
+        "real_solvable": true,
+        "smith_nonzero": [
+          1,
+          2
+        ],
+        "localized_chord_gcd": 0,
+        "localized_torsion_order": 1,
+        "chord_coefficients": []
+      },
+      "reverse_tree": {
+        "rank": 2,
+        "edges": 2,
+        "vertices": 3,
+        "real_solvable": true,
+        "smith_nonzero": [
+          1,
+          1
+        ],
+        "localized_chord_gcd": 0,
+        "localized_torsion_order": 1,
+        "chord_coefficients": []
+      },
+      "three_cycle_bouquet": {
+        "rank": 8,
+        "edges": 10,
+        "vertices": 8,
+        "real_solvable": false,
+        "smith_nonzero": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "localized_chord_gcd": 1,
+        "localized_torsion_order": 1,
+        "chord_coefficients": [
+          [
+            "5/4",
+            "1/4"
+          ],
+          [
+            "5/4",
+            "1/2"
+          ],
+          [
+            "7/8",
+            "7/8"
+          ]
+        ],
+        "hodge_stress": "35122/186091",
+        "minimizer": [
+          "74216/186091",
+          "208774/186091",
+          "113196/186091",
+          "37051/186091",
+          "148584/186091",
+          "194972/186091",
+          "78691/186091",
+          "198552/186091"
+        ]
+      },
+      "parallel_same_mark": {
+        "rank": 2,
+        "edges": 3,
+        "vertices": 2,
+        "real_solvable": true,
+        "smith_nonzero": [
+          1,
+          1
+        ],
+        "localized_chord_gcd": 1,
+        "localized_torsion_order": 1,
+        "chord_coefficients": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ]
+        ],
+        "hodge_stress": "0",
+        "minimizer": [
+          "1",
+          "2"
+        ],
+        "integer_solution": true
+      },
+      "odd_self_loop": {
+        "rank": 1,
+        "edges": 1,
+        "vertices": 1,
+        "real_solvable": true,
+        "smith_nonzero": [
+          1
+        ],
+        "localized_chord_gcd": 1,
+        "localized_torsion_order": 1,
+        "chord_coefficients": [
+          [
+            "-1",
+            "1"
+          ]
+        ],
+        "hodge_stress": "0",
+        "minimizer": [
+          "-1"
+        ],
+        "integer_solution": true
+      },
+      "even_self_loop": {
+        "rank": 1,
+        "edges": 1,
+        "vertices": 1,
+        "real_solvable": true,
+        "smith_nonzero": [
+          1
+        ],
+        "localized_chord_gcd": 1,
+        "localized_torsion_order": 1,
+        "chord_coefficients": [
+          [
+            "1",
+            "0"
+          ]
+        ],
+        "hodge_stress": "0",
+        "minimizer": [
+          "0"
+        ],
+        "integer_solution": true
+      }
+    },
+    "tree_reductions": 10,
+    "bouquet_least_squares_pairs": 196,
+    "cycle_smith_checks": 126,
+    "first_bit_clash_real_gap_decay": [
+      [
+        2,
+        "1/18"
+      ],
+      [
+        4,
+        "1/178"
+      ],
+      [
+        8,
+        "1/43698"
+      ],
+      [
+        16,
+        "1/2863311538"
+      ],
+      [
+        32,
+        "1/12297829382473034418"
+      ]
+    ],
+    "strong_graph_scan": {
+      "graphs": 216,
+      "consistent": 22,
+      "inconsistent": 194,
+      "odd_edge_graphs": 208,
+      "short_closed_words": 1512
+    }
+  }
+}
