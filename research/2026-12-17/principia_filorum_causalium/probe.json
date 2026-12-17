@@ -1,0 +1,151 @@
+{
+  "swap": {
+    "overlap_cases": [
+      {
+        "k": "1",
+        "mismatch_squared": "0",
+        "metric_det": "-1"
+      },
+      {
+        "k": "3/5",
+        "mismatch_squared": "4/5",
+        "metric_det": "-9/25"
+      },
+      {
+        "k": "0",
+        "mismatch_squared": "2",
+        "metric_det": "0"
+      },
+      {
+        "k": "-1",
+        "mismatch_squared": "4",
+        "metric_det": "-1"
+      }
+    ],
+    "reciprocal_boosts": 12,
+    "full_split_signature": [
+      2,
+      2
+    ],
+    "activation": [
+      {
+        "matched_rank": 0,
+        "signature": [
+          0,
+          0
+        ],
+        "radical_dimension": 4
+      },
+      {
+        "matched_rank": 1,
+        "signature": [
+          1,
+          1
+        ],
+        "radical_dimension": 2
+      },
+      {
+        "matched_rank": 2,
+        "signature": [
+          2,
+          2
+        ],
+        "radical_dimension": 0
+      }
+    ]
+  },
+  "curvature": {
+    "rectangular_sewings": [
+      {
+        "shape": [
+          2,
+          2
+        ],
+        "curved": false,
+        "sewn_cross_ratio": "1"
+      },
+      {
+        "shape": [
+          2,
+          2
+        ],
+        "curved": true,
+        "sewn_cross_ratio": "2"
+      },
+      {
+        "shape": [
+          3,
+          5
+        ],
+        "curved": false,
+        "sewn_cross_ratio": "1"
+      },
+      {
+        "shape": [
+          3,
+          5
+        ],
+        "curved": true,
+        "sewn_cross_ratio": "256"
+      },
+      {
+        "shape": [
+          5,
+          4
+        ],
+        "curved": false,
+        "sewn_cross_ratio": "1"
+      },
+      {
+        "shape": [
+          5,
+          4
+        ],
+        "curved": true,
+        "sewn_cross_ratio": "4096"
+      }
+    ]
+  },
+  "lift_sew": {
+    "null_lift_pairs": 9,
+    "sewn_cells": 9,
+    "cross_distance_rank": 2,
+    "witness_gram_rank": 2,
+    "null_closed_nonsewn_defect": [
+      0,
+      -1,
+      -1
+    ],
+    "curved_metric_sample_ranks": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "rotating_example": {
+    "rotating_null_pairs": 48,
+    "regge_coefficients": "E/(pi T)=L; J/(pi T)=L^2/2"
+  },
+  "action": {
+    "metric_density_covariance_cases": 16,
+    "bilinear_action_cases": 3,
+    "checkerboard_cell_defect": -2
+  },
+  "virasoro": {
+    "exact_poisson_mode_cases": 49,
+    "cutoff_counterexample": {
+      "cutoff": 2,
+      "m": -2,
+      "n": 1,
+      "bracket": "-4",
+      "witt_rhs": "0"
+    },
+    "central_contraction_sums": 32,
+    "jacobi_and_cocycle_cases": 343
+  },
+  "physical_string_theory_derived": false,
+  "RH_PROVED": false
+}

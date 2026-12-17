@@ -1813,3 +1813,38 @@ not a finite Euler product or signed-Weil stress.
 TF-07 cofinal signed completed positivity and native
 self-adjoint determinant remain OPEN for the SUCC route.
 [Validation](../research/2026-12-17/principia_triadis_adjoint/VALIDATION.md).
+
+### 2026-12-17 — PRINCIPIA FILORUM CAUSALIUM (CRST-01–09)
+
+[Manuscript](../research/2026-12-17/principia_filorum_causalium/MANUSCRIPT.md).
+CRST-01 carrier-neutral CT-07 adjoint swap cross pairing gives
+paired split signature, uniquely off-diagonal under reciprocal
+boost, with partial-pair activation from all-radical geometry
+(PROVED LOCAL; positive Hilbert norm distinct). CRST-02
+independent causal quadrant plus positive calibrated joint
+area determines unique time-oriented 1+1 metric (PROVED LOCAL
+conditional on smooth realized product and calibration).
+CRST-03 curvature R=2/k d_u d_v log k, exact corner cross ratio
+equals half integrated scalar curvature and telescopes under
+sewing; flat iff separable factor, native unit overlap mismatch
+curvature (PROVED LOCAL). CRST-04 pure fixed-rail integrability
+gives free wave/characteristic sewing; four-null-edge closure
+and centered lattice variational checkerboard counterexamples
+(PROVED LOCAL). CRST-05 one-time transverse null lift, cross
+distance Gram realizability and finite-dimensional rank
+obstruction (PROVED LOCAL). CRST-06 fixed-calibration mismatch
+equals area action up to constant; metric-only reparameterized
+first-order density selects Nambu–Goto form, not numerical
+tension (PROVED CONDITIONAL). CRST-07 Polyakov metric variation,
+null stress constraints, two classical Witt algebras and
+seam flux; exact rotating open one-time classical example
+E=pi T L, J=pi T L²/2, Regge calibration, integer Fourier labels
+from closed sewing rather than an integer dynamical carrier
+(CLASSICAL / PROVED CONDITIONAL reconstruction). CRST-08
+conventional quantization central term and anomaly obstacle,
+exact cutoff bracket counterexample (CLASSICAL / local control).
+Physical target/area calibration, native tension scale,
+quantization and spectrum OPEN; removing N alone does not
+imply Lorentzian/physical string theory. No change to
+arithmetic conjecture statuses.
+[Validation](../research/2026-12-17/principia_filorum_causalium/VALIDATION.md).
