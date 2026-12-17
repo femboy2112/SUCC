@@ -1780,3 +1780,36 @@ matrix element alone does not imply zero-line rigidity
 cofinal positivity and self-adjoint determinant identification
 OPEN for the SUCC route; RH_PROVED by SUCC: NO.
 [Validation](../research/2026-12-17/principia_rigiditatis_adjunctae/VALIDATION.md).
+
+### 2026-12-17 — PRINCIPIA TRIADIS ADIUNCTAE (TF-01–07)
+
+[Manuscript](../research/2026-12-17/principia_triadis_adjoint/MANUSCRIPT.md).
+TF-01 actual completed theta amplitude as matrix coefficient,
+three operator involutions R,C,J=RC, exact operator unitarity
+axis, projected amplitude contractive (PROVED LOCAL).
+TF-02 parity-block four-state Gram spectrum and two-disk lens,
+adjoint-state defect 1-M(sigma)^-2, off-axis-zero necessary
+window, compensated overlap-square holonomy (PROVED LOCAL).
+An exact positive even unitary-carrier off-axis counterexample
+REFUTES zero-line inference from Gram closure alone.
+TF-03 even polynomial-growth integer comb with a0=1 is
+uniquely the unit comb under conductor-one Gaussian theta
+reciprocity (Hermite Schwartz density and period-one Fourier
+distribution); scalar reflection converse conditional on exact
+poles and vertical contour decay, all defect jets separate
+sources (PROVED LOCAL / CLASSICAL converse-type ingredients).
+TF-04 one-sided modular closure defect sign and adaptive bound
+>=|delta_n| exp(-pi) at u=n^-2; fake-six, deleted-five,
+matched non-Euler mixed-35 distinguishable despite local
+losslessness (PROVED LOCAL). TF-05 exact conserved accessible/
+retained norm, observer motion plus aperture activation with
+signed mixed second-order coefficient ||Q(X-K)Omega||²;
+full coherent feedback versus discarded projection channels
+(PROVED LOCAL, no physical energy identification).
+TF-06 authentic integer-labelled Gaussian prime-bank lift,
+summable activation norm, explicit Gaussian absolute strip tail
+and positive generator-even-moment budget (PROVED LOCAL);
+not a finite Euler product or signed-Weil stress.
+TF-07 cofinal signed completed positivity and native
+self-adjoint determinant remain OPEN for the SUCC route.
+[Validation](../research/2026-12-17/principia_triadis_adjoint/VALIDATION.md).
