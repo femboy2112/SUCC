@@ -1,0 +1,65 @@
+{
+  "entropy": {
+    "bounded_beta_cases": 15,
+    "constant_scaled_beta_cases": 15,
+    "critical_window_controls": [
+      {
+        "lock_mass_ge_1_4": "True",
+        "lock_mass_le_1_2": "True",
+        "q": 8
+      },
+      {
+        "lock_mass_ge_1_4": "True",
+        "lock_mass_le_1_2": "True",
+        "q": 16
+      },
+      {
+        "lock_mass_ge_1_4": "True",
+        "lock_mass_le_1_2": "True",
+        "q": 32
+      },
+      {
+        "lock_mass_ge_1_4": "True",
+        "lock_mass_le_1_2": "True",
+        "q": 64
+      }
+    ],
+    "high_confidence_schedules": 15,
+    "summable_schedules": 15
+  },
+  "gap": {
+    "crude_bound_cases": 234,
+    "first_error_only_mutant_failures": 228,
+    "gap_cases": 234,
+    "positive_circulant_cases": 66,
+    "sharp_bound_cases": 142
+  },
+  "sheet": {
+    "explicit_route_count": 28,
+    "normalized_aligned_endpoint": [
+      "355/549",
+      "38/63"
+    ],
+    "route_weights": [
+      [
+        "1065/1024",
+        "291/512"
+      ],
+      [
+        "19/16",
+        "25/32"
+      ]
+    ],
+    "sheet_cases": 6,
+    "sheet_cells": 39
+  },
+  "status": "exact finite controls, not proof by numerical extrapolation",
+  "transfer": {
+    "automata_cases": 160,
+    "bridge_row_cases": 1176,
+    "brute_paths_compared": 19128,
+    "endpoint_cases": 444,
+    "restricted_banks": 160,
+    "unique_endpoint_minima": 144
+  }
+}
