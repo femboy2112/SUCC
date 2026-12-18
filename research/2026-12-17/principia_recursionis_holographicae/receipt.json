@@ -1,0 +1,827 @@
+[
+  {
+    "B": 16,
+    "isolated_primes": 10,
+    "low_order_recursive_defect_certified_below_1e_minus_6": -1,
+    "whole_word_reference_tv_upper_decade": 0,
+    "late_birth": {
+      "prime": 61,
+      "birth": 31,
+      "affected_clocks": 2,
+      "action_change_upper_ppb": 1162783,
+      "causal_exposure_bound_upper_ppb": 187500000
+    },
+    "literal": {
+      "full_action_floor_ppb": 36575048,
+      "root_energy_floor_ppb": 61238692,
+      "left_energy_floor_ppb": 271905581,
+      "right_energy_floor_ppb": 107508046,
+      "recursive_mixed_defect_floor_ppb": -33614715,
+      "temporal_levels": [
+        {
+          "level": 0,
+          "max_block": 16,
+          "coarse_action_floor_ppb": 22366475,
+          "detail_action_upper_ppb": 8569559,
+          "rigorous_detail_contraction_bound_upper_ppb": 865982591
+        },
+        {
+          "level": 1,
+          "max_block": 8,
+          "coarse_action_floor_ppb": 43430636,
+          "detail_action_upper_ppb": 3066112,
+          "rigorous_detail_contraction_bound_upper_ppb": 184378618
+        },
+        {
+          "level": 2,
+          "max_block": 4,
+          "coarse_action_floor_ppb": 37637976,
+          "detail_action_upper_ppb": 1857792,
+          "rigorous_detail_contraction_bound_upper_ppb": 42773967
+        },
+        {
+          "level": 3,
+          "max_block": 2,
+          "coarse_action_floor_ppb": 36323533,
+          "detail_action_upper_ppb": 981690,
+          "rigorous_detail_contraction_bound_upper_ppb": 7853518
+        },
+        {
+          "level": 4,
+          "max_block": 1,
+          "coarse_action_floor_ppb": 36575048,
+          "detail_action_upper_ppb": 0,
+          "rigorous_detail_contraction_bound_upper_ppb": 0
+        }
+      ],
+      "radial_levels": [
+        {
+          "depth": 0,
+          "inherited_energy_upper_decade": -1,
+          "contraction_defect_squared_upper_decade": -4,
+          "inherited_energy_floor_ppb": 17072138
+        },
+        {
+          "depth": 1,
+          "inherited_energy_upper_decade": -4,
+          "contraction_defect_squared_upper_decade": -6,
+          "inherited_energy_floor_ppb": 56955
+        },
+        {
+          "depth": 2,
+          "inherited_energy_upper_decade": -6,
+          "contraction_defect_squared_upper_decade": -8,
+          "inherited_energy_floor_ppb": 229
+        },
+        {
+          "depth": 3,
+          "inherited_energy_upper_decade": -9,
+          "contraction_defect_squared_upper_decade": -9,
+          "inherited_energy_floor_ppb": 0
+        },
+        {
+          "depth": 4,
+          "inherited_energy_upper_decade": -11,
+          "contraction_defect_squared_upper_decade": -11,
+          "inherited_energy_floor_ppb": 0
+        }
+      ]
+    },
+    "null_preserving_shadow": {
+      "full_action_floor_ppb": 354463832,
+      "root_energy_floor_ppb": 366989826,
+      "left_energy_floor_ppb": 1854436833,
+      "right_energy_floor_ppb": 165601052,
+      "recursive_mixed_defect_floor_ppb": -138019646,
+      "temporal_levels": [
+        {
+          "level": 0,
+          "max_block": 16,
+          "coarse_action_floor_ppb": 134037299,
+          "detail_action_upper_ppb": 87107099,
+          "rigorous_detail_contraction_bound_upper_ppb": 1314316860
+        },
+        {
+          "level": 1,
+          "max_block": 8,
+          "coarse_action_floor_ppb": 293593934,
+          "detail_action_upper_ppb": 8977646,
+          "rigorous_detail_contraction_bound_upper_ppb": 167821936
+        },
+        {
+          "level": 2,
+          "max_block": 4,
+          "coarse_action_floor_ppb": 336869077,
+          "detail_action_upper_ppb": 1482637,
+          "rigorous_detail_contraction_bound_upper_ppb": 26062049
+        },
+        {
+          "level": 3,
+          "max_block": 2,
+          "coarse_action_floor_ppb": 348281207,
+          "detail_action_upper_ppb": 477298,
+          "rigorous_detail_contraction_bound_upper_ppb": 3818379
+        },
+        {
+          "level": 4,
+          "max_block": 1,
+          "coarse_action_floor_ppb": 354463832,
+          "detail_action_upper_ppb": 0,
+          "rigorous_detail_contraction_bound_upper_ppb": 0
+        }
+      ],
+      "radial_levels": [
+        {
+          "depth": 0,
+          "inherited_energy_upper_decade": -1,
+          "contraction_defect_squared_upper_decade": -4,
+          "inherited_energy_floor_ppb": 38760334
+        },
+        {
+          "depth": 1,
+          "inherited_energy_upper_decade": -3,
+          "contraction_defect_squared_upper_decade": -6,
+          "inherited_energy_floor_ppb": 110242
+        },
+        {
+          "depth": 2,
+          "inherited_energy_upper_decade": -6,
+          "contraction_defect_squared_upper_decade": -8,
+          "inherited_energy_floor_ppb": 261
+        },
+        {
+          "depth": 3,
+          "inherited_energy_upper_decade": -9,
+          "contraction_defect_squared_upper_decade": -9,
+          "inherited_energy_floor_ppb": 0
+        },
+        {
+          "depth": 4,
+          "inherited_energy_upper_decade": -11,
+          "contraction_defect_squared_upper_decade": -11,
+          "inherited_energy_floor_ppb": 0
+        }
+      ]
+    }
+  },
+  {
+    "B": 32,
+    "isolated_primes": 21,
+    "low_order_recursive_defect_certified_below_1e_minus_6": 0,
+    "whole_word_reference_tv_upper_decade": -9,
+    "late_birth": {
+      "prime": 127,
+      "birth": 64,
+      "affected_clocks": 1,
+      "action_change_upper_ppb": 205578,
+      "causal_exposure_bound_upper_ppb": 15625000
+    },
+    "literal": {
+      "full_action_floor_ppb": 33977697,
+      "root_energy_floor_ppb": 50524664,
+      "left_energy_floor_ppb": 123558022,
+      "right_energy_floor_ppb": 31525062,
+      "recursive_mixed_defect_floor_ppb": 11753893,
+      "temporal_levels": [
+        {
+          "level": 0,
+          "max_block": 32,
+          "coarse_action_floor_ppb": 17639226,
+          "detail_action_upper_ppb": 6201970,
+          "rigorous_detail_contraction_bound_upper_ppb": 983562653
+        },
+        {
+          "level": 1,
+          "max_block": 16,
+          "coarse_action_floor_ppb": 25647089,
+          "detail_action_upper_ppb": 4399944,
+          "rigorous_detail_contraction_bound_upper_ppb": 239136444
+        },
+        {
+          "level": 2,
+          "max_block": 8,
+          "coarse_action_floor_ppb": 29132803,
+          "detail_action_upper_ppb": 1521304,
+          "rigorous_detail_contraction_bound_upper_ppb": 54261898
+        },
+        {
+          "level": 3,
+          "max_block": 4,
+          "coarse_action_floor_ppb": 34599136,
+          "detail_action_upper_ppb": 739328,
+          "rigorous_detail_contraction_bound_upper_ppb": 11449316
+        },
+        {
+          "level": 4,
+          "max_block": 2,
+          "coarse_action_floor_ppb": 34071207,
+          "detail_action_upper_ppb": 185044,
+          "rigorous_detail_contraction_bound_upper_ppb": 1480346
+        }
+      ],
+      "radial_levels": [
+        {
+          "depth": 0,
+          "inherited_energy_upper_decade": -2,
+          "contraction_defect_squared_upper_decade": -5,
+          "inherited_energy_floor_ppb": 3281330
+        },
+        {
+          "depth": 1,
+          "inherited_energy_upper_decade": -4,
+          "contraction_defect_squared_upper_decade": -7,
+          "inherited_energy_floor_ppb": 13875
+        },
+        {
+          "depth": 2,
+          "inherited_energy_upper_decade": -7,
+          "contraction_defect_squared_upper_decade": -9,
+          "inherited_energy_floor_ppb": 57
+        },
+        {
+          "depth": 3,
+          "inherited_energy_upper_decade": -9,
+          "contraction_defect_squared_upper_decade": -10,
+          "inherited_energy_floor_ppb": 0
+        },
+        {
+          "depth": 4,
+          "inherited_energy_upper_decade": -12,
+          "contraction_defect_squared_upper_decade": -11,
+          "inherited_energy_floor_ppb": 0
+        }
+      ]
+    },
+    "null_preserving_shadow": {
+      "full_action_floor_ppb": 330624586,
+      "root_energy_floor_ppb": 451881459,
+      "left_energy_floor_ppb": 1513928890,
+      "right_energy_floor_ppb": 47766657,
+      "recursive_mixed_defect_floor_ppb": 61457572,
+      "temporal_levels": [
+        {
+          "level": 0,
+          "max_block": 32,
+          "coarse_action_floor_ppb": 157761349,
+          "detail_action_upper_ppb": 58864641,
+          "rigorous_detail_contraction_bound_upper_ppb": 1298196330
+        },
+        {
+          "level": 1,
+          "max_block": 16,
+          "coarse_action_floor_ppb": 276863891,
+          "detail_action_upper_ppb": 11888234,
+          "rigorous_detail_contraction_bound_upper_ppb": 242307504
+        },
+        {
+          "level": 2,
+          "max_block": 8,
+          "coarse_action_floor_ppb": 314475608,
+          "detail_action_upper_ppb": 1445687,
+          "rigorous_detail_contraction_bound_upper_ppb": 38235092
+        },
+        {
+          "level": 3,
+          "max_block": 4,
+          "coarse_action_floor_ppb": 321402464,
+          "detail_action_upper_ppb": 454738,
+          "rigorous_detail_contraction_bound_upper_ppb": 6827372
+        },
+        {
+          "level": 4,
+          "max_block": 2,
+          "coarse_action_floor_ppb": 330825920,
+          "detail_action_upper_ppb": 92328,
+          "rigorous_detail_contraction_bound_upper_ppb": 738622
+        }
+      ],
+      "radial_levels": [
+        {
+          "depth": 0,
+          "inherited_energy_upper_decade": -1,
+          "contraction_defect_squared_upper_decade": -5,
+          "inherited_energy_floor_ppb": 17153024
+        },
+        {
+          "depth": 1,
+          "inherited_energy_upper_decade": -4,
+          "contraction_defect_squared_upper_decade": -7,
+          "inherited_energy_floor_ppb": 49426
+        },
+        {
+          "depth": 2,
+          "inherited_energy_upper_decade": -6,
+          "contraction_defect_squared_upper_decade": -9,
+          "inherited_energy_floor_ppb": 136
+        },
+        {
+          "depth": 3,
+          "inherited_energy_upper_decade": -9,
+          "contraction_defect_squared_upper_decade": -10,
+          "inherited_energy_floor_ppb": 0
+        },
+        {
+          "depth": 4,
+          "inherited_energy_upper_decade": -11,
+          "contraction_defect_squared_upper_decade": -11,
+          "inherited_energy_floor_ppb": 0
+        }
+      ]
+    }
+  },
+  {
+    "B": 64,
+    "isolated_primes": 38,
+    "low_order_recursive_defect_certified_below_1e_minus_6": 3,
+    "whole_word_reference_tv_upper_decade": -21,
+    "late_birth": {
+      "prime": 251,
+      "birth": 126,
+      "affected_clocks": 3,
+      "action_change_upper_ppb": 37552,
+      "causal_exposure_bound_upper_ppb": 23437500
+    },
+    "literal": {
+      "full_action_floor_ppb": 3963046,
+      "root_energy_floor_ppb": 5716943,
+      "left_energy_floor_ppb": 18430534,
+      "right_energy_floor_ppb": 9623560,
+      "recursive_mixed_defect_floor_ppb": -1296581,
+      "temporal_levels": [
+        {
+          "level": 0,
+          "max_block": 64,
+          "coarse_action_floor_ppb": 1950544,
+          "detail_action_upper_ppb": 2164443,
+          "rigorous_detail_contraction_bound_upper_ppb": 951808324
+        },
+        {
+          "level": 1,
+          "max_block": 32,
+          "coarse_action_floor_ppb": 3193826,
+          "detail_action_upper_ppb": 1188994,
+          "rigorous_detail_contraction_bound_upper_ppb": 235874555
+        },
+        {
+          "level": 2,
+          "max_block": 16,
+          "coarse_action_floor_ppb": 3808258,
+          "detail_action_upper_ppb": 654997,
+          "rigorous_detail_contraction_bound_upper_ppb": 57563013
+        },
+        {
+          "level": 3,
+          "max_block": 8,
+          "coarse_action_floor_ppb": 3648311,
+          "detail_action_upper_ppb": 344806,
+          "rigorous_detail_contraction_bound_upper_ppb": 13758714
+        },
+        {
+          "level": 4,
+          "max_block": 4,
+          "coarse_action_floor_ppb": 3644853,
+          "detail_action_upper_ppb": 143648,
+          "rigorous_detail_contraction_bound_upper_ppb": 2803420
+        }
+      ],
+      "radial_levels": [
+        {
+          "depth": 0,
+          "inherited_energy_upper_decade": -2,
+          "contraction_defect_squared_upper_decade": -5,
+          "inherited_energy_floor_ppb": 1433694
+        },
+        {
+          "depth": 1,
+          "inherited_energy_upper_decade": -5,
+          "contraction_defect_squared_upper_decade": -8,
+          "inherited_energy_floor_ppb": 4874
+        },
+        {
+          "depth": 2,
+          "inherited_energy_upper_decade": -7,
+          "contraction_defect_squared_upper_decade": -9,
+          "inherited_energy_floor_ppb": 19
+        },
+        {
+          "depth": 3,
+          "inherited_energy_upper_decade": -10,
+          "contraction_defect_squared_upper_decade": -10,
+          "inherited_energy_floor_ppb": 0
+        },
+        {
+          "depth": 4,
+          "inherited_energy_upper_decade": -12,
+          "contraction_defect_squared_upper_decade": -12,
+          "inherited_energy_floor_ppb": 0
+        }
+      ]
+    },
+    "null_preserving_shadow": {
+      "full_action_floor_ppb": 312411206,
+      "root_energy_floor_ppb": 381046111,
+      "left_energy_floor_ppb": 1485066605,
+      "right_energy_floor_ppb": 19901885,
+      "recursive_mixed_defect_floor_ppb": 4803988,
+      "temporal_levels": [
+        {
+          "level": 0,
+          "max_block": 64,
+          "coarse_action_floor_ppb": 130007798,
+          "detail_action_upper_ppb": 65418248,
+          "rigorous_detail_contraction_bound_upper_ppb": 1553501984
+        },
+        {
+          "level": 1,
+          "max_block": 32,
+          "coarse_action_floor_ppb": 252548884,
+          "detail_action_upper_ppb": 12271247,
+          "rigorous_detail_contraction_bound_upper_ppb": 295515963
+        },
+        {
+          "level": 2,
+          "max_block": 16,
+          "coarse_action_floor_ppb": 290616417,
+          "detail_action_upper_ppb": 1774719,
+          "rigorous_detail_contraction_bound_upper_ppb": 53410140
+        },
+        {
+          "level": 3,
+          "max_block": 8,
+          "coarse_action_floor_ppb": 304715330,
+          "detail_action_upper_ppb": 345391,
+          "rigorous_detail_contraction_bound_upper_ppb": 10372574
+        },
+        {
+          "level": 4,
+          "max_block": 4,
+          "coarse_action_floor_ppb": 311998395,
+          "detail_action_upper_ppb": 125594,
+          "rigorous_detail_contraction_bound_upper_ppb": 2065748
+        }
+      ],
+      "radial_levels": [
+        {
+          "depth": 0,
+          "inherited_energy_upper_decade": -1,
+          "contraction_defect_squared_upper_decade": -5,
+          "inherited_energy_floor_ppb": 15926402
+        },
+        {
+          "depth": 1,
+          "inherited_energy_upper_decade": -4,
+          "contraction_defect_squared_upper_decade": -8,
+          "inherited_energy_floor_ppb": 56117
+        },
+        {
+          "depth": 2,
+          "inherited_energy_upper_decade": -6,
+          "contraction_defect_squared_upper_decade": -9,
+          "inherited_energy_floor_ppb": 192
+        },
+        {
+          "depth": 3,
+          "inherited_energy_upper_decade": -9,
+          "contraction_defect_squared_upper_decade": -10,
+          "inherited_energy_floor_ppb": 0
+        },
+        {
+          "depth": 4,
+          "inherited_energy_upper_decade": -11,
+          "contraction_defect_squared_upper_decade": -12,
+          "inherited_energy_floor_ppb": 0
+        }
+      ]
+    }
+  },
+  {
+    "B": 128,
+    "isolated_primes": 66,
+    "low_order_recursive_defect_certified_below_1e_minus_6": 6,
+    "whole_word_reference_tv_upper_decade": -35,
+    "late_birth": {
+      "prime": 509,
+      "birth": 255,
+      "affected_clocks": 2,
+      "action_change_upper_ppb": 10207,
+      "causal_exposure_bound_upper_ppb": 2929688
+    },
+    "literal": {
+      "full_action_floor_ppb": 4892638,
+      "root_energy_floor_ppb": 5059945,
+      "left_energy_floor_ppb": 36622570,
+      "right_energy_floor_ppb": 6797689,
+      "recursive_mixed_defect_floor_ppb": -5795120,
+      "temporal_levels": [
+        {
+          "level": 0,
+          "max_block": 128,
+          "coarse_action_floor_ppb": 1706465,
+          "detail_action_upper_ppb": 1476706,
+          "rigorous_detail_contraction_bound_upper_ppb": 1055560852
+        },
+        {
+          "level": 1,
+          "max_block": 64,
+          "coarse_action_floor_ppb": 4958205,
+          "detail_action_upper_ppb": 465635,
+          "rigorous_detail_contraction_bound_upper_ppb": 259727667
+        },
+        {
+          "level": 2,
+          "max_block": 32,
+          "coarse_action_floor_ppb": 4426175,
+          "detail_action_upper_ppb": 305385,
+          "rigorous_detail_contraction_bound_upper_ppb": 63958898
+        },
+        {
+          "level": 3,
+          "max_block": 16,
+          "coarse_action_floor_ppb": 5113633,
+          "detail_action_upper_ppb": 141777,
+          "rigorous_detail_contraction_bound_upper_ppb": 15421454
+        },
+        {
+          "level": 4,
+          "max_block": 8,
+          "coarse_action_floor_ppb": 4931080,
+          "detail_action_upper_ppb": 76259,
+          "rigorous_detail_contraction_bound_upper_ppb": 3643935
+        }
+      ],
+      "radial_levels": [
+        {
+          "depth": 0,
+          "inherited_energy_upper_decade": -2,
+          "contraction_defect_squared_upper_decade": -6,
+          "inherited_energy_floor_ppb": 1351246
+        },
+        {
+          "depth": 1,
+          "inherited_energy_upper_decade": -5,
+          "contraction_defect_squared_upper_decade": -8,
+          "inherited_energy_floor_ppb": 5042
+        },
+        {
+          "depth": 2,
+          "inherited_energy_upper_decade": -7,
+          "contraction_defect_squared_upper_decade": -10,
+          "inherited_energy_floor_ppb": 19
+        },
+        {
+          "depth": 3,
+          "inherited_energy_upper_decade": -10,
+          "contraction_defect_squared_upper_decade": -11,
+          "inherited_energy_floor_ppb": 0
+        },
+        {
+          "depth": 4,
+          "inherited_energy_upper_decade": -12,
+          "contraction_defect_squared_upper_decade": -12,
+          "inherited_energy_floor_ppb": 0
+        }
+      ]
+    },
+    "null_preserving_shadow": {
+      "full_action_floor_ppb": 329962256,
+      "root_energy_floor_ppb": 395828395,
+      "left_energy_floor_ppb": 1673476686,
+      "right_energy_floor_ppb": 4685939,
+      "recursive_mixed_defect_floor_ppb": -23712261,
+      "temporal_levels": [
+        {
+          "level": 0,
+          "max_block": 128,
+          "coarse_action_floor_ppb": 133493029,
+          "detail_action_upper_ppb": 68541732,
+          "rigorous_detail_contraction_bound_upper_ppb": 1610296295
+        },
+        {
+          "level": 1,
+          "max_block": 64,
+          "coarse_action_floor_ppb": 274734703,
+          "detail_action_upper_ppb": 10094757,
+          "rigorous_detail_contraction_bound_upper_ppb": 291760845
+        },
+        {
+          "level": 2,
+          "max_block": 32,
+          "coarse_action_floor_ppb": 304825663,
+          "detail_action_upper_ppb": 1667346,
+          "rigorous_detail_contraction_bound_upper_ppb": 56449735
+        },
+        {
+          "level": 3,
+          "max_block": 16,
+          "coarse_action_floor_ppb": 323853573,
+          "detail_action_upper_ppb": 269847,
+          "rigorous_detail_contraction_bound_upper_ppb": 11279387
+        },
+        {
+          "level": 4,
+          "max_block": 8,
+          "coarse_action_floor_ppb": 328567160,
+          "detail_action_upper_ppb": 70880,
+          "rigorous_detail_contraction_bound_upper_ppb": 2376009
+        }
+      ],
+      "radial_levels": [
+        {
+          "depth": 0,
+          "inherited_energy_upper_decade": -1,
+          "contraction_defect_squared_upper_decade": -6,
+          "inherited_energy_floor_ppb": 19597618
+        },
+        {
+          "depth": 1,
+          "inherited_energy_upper_decade": -4,
+          "contraction_defect_squared_upper_decade": -8,
+          "inherited_energy_floor_ppb": 72715
+        },
+        {
+          "depth": 2,
+          "inherited_energy_upper_decade": -6,
+          "contraction_defect_squared_upper_decade": -10,
+          "inherited_energy_floor_ppb": 272
+        },
+        {
+          "depth": 3,
+          "inherited_energy_upper_decade": -8,
+          "contraction_defect_squared_upper_decade": -11,
+          "inherited_energy_floor_ppb": 1
+        },
+        {
+          "depth": 4,
+          "inherited_energy_upper_decade": -11,
+          "contraction_defect_squared_upper_decade": -12,
+          "inherited_energy_floor_ppb": 0
+        }
+      ]
+    }
+  },
+  {
+    "B": 256,
+    "isolated_primes": 127,
+    "low_order_recursive_defect_certified_below_1e_minus_6": 19,
+    "whole_word_reference_tv_upper_decade": -95,
+    "late_birth": {
+      "prime": 1021,
+      "birth": 511,
+      "affected_clocks": 2,
+      "action_change_upper_ppb": 1033,
+      "causal_exposure_bound_upper_ppb": 732422
+    },
+    "literal": {
+      "full_action_floor_ppb": 1871477,
+      "root_energy_floor_ppb": 7539763,
+      "left_energy_floor_ppb": 3828337,
+      "right_energy_floor_ppb": 15756879,
+      "recursive_mixed_defect_floor_ppb": 2643458,
+      "temporal_levels": [
+        {
+          "level": 0,
+          "max_block": 256,
+          "coarse_action_floor_ppb": 2527999,
+          "detail_action_upper_ppb": 506175,
+          "rigorous_detail_contraction_bound_upper_ppb": 930971508
+        },
+        {
+          "level": 1,
+          "max_block": 128,
+          "coarse_action_floor_ppb": 1970208,
+          "detail_action_upper_ppb": 418567,
+          "rigorous_detail_contraction_bound_upper_ppb": 232179666
+        },
+        {
+          "level": 2,
+          "max_block": 64,
+          "coarse_action_floor_ppb": 1753454,
+          "detail_action_upper_ppb": 157034,
+          "rigorous_detail_contraction_bound_upper_ppb": 57200157
+        },
+        {
+          "level": 3,
+          "max_block": 32,
+          "coarse_action_floor_ppb": 1833665,
+          "detail_action_upper_ppb": 76938,
+          "rigorous_detail_contraction_bound_upper_ppb": 14157154
+        },
+        {
+          "level": 4,
+          "max_block": 16,
+          "coarse_action_floor_ppb": 1841159,
+          "detail_action_upper_ppb": 38725,
+          "rigorous_detail_contraction_bound_upper_ppb": 3429804
+        }
+      ],
+      "radial_levels": [
+        {
+          "depth": 0,
+          "inherited_energy_upper_decade": -3,
+          "contraction_defect_squared_upper_decade": -7,
+          "inherited_energy_floor_ppb": 733214
+        },
+        {
+          "depth": 1,
+          "inherited_energy_upper_decade": -5,
+          "contraction_defect_squared_upper_decade": -9,
+          "inherited_energy_floor_ppb": 2890
+        },
+        {
+          "depth": 2,
+          "inherited_energy_upper_decade": -7,
+          "contraction_defect_squared_upper_decade": -10,
+          "inherited_energy_floor_ppb": 11
+        },
+        {
+          "depth": 3,
+          "inherited_energy_upper_decade": -10,
+          "contraction_defect_squared_upper_decade": -12,
+          "inherited_energy_floor_ppb": 0
+        },
+        {
+          "depth": 4,
+          "inherited_energy_upper_decade": -12,
+          "contraction_defect_squared_upper_decade": -13,
+          "inherited_energy_floor_ppb": 0
+        }
+      ]
+    },
+    "null_preserving_shadow": {
+      "full_action_floor_ppb": 382205366,
+      "root_energy_floor_ppb": 524362978,
+      "left_energy_floor_ppb": 2060494694,
+      "right_energy_floor_ppb": 1880771,
+      "recursive_mixed_defect_floor_ppb": 8769112,
+      "temporal_levels": [
+        {
+          "level": 0,
+          "max_block": 256,
+          "coarse_action_floor_ppb": 175813139,
+          "detail_action_upper_ppb": 66852849,
+          "rigorous_detail_contraction_bound_upper_ppb": 1538676088
+        },
+        {
+          "level": 1,
+          "max_block": 128,
+          "coarse_action_floor_ppb": 346713194,
+          "detail_action_upper_ppb": 7213663,
+          "rigorous_detail_contraction_bound_upper_ppb": 257962834
+        },
+        {
+          "level": 2,
+          "max_block": 64,
+          "coarse_action_floor_ppb": 365646327,
+          "detail_action_upper_ppb": 1387037,
+          "rigorous_detail_contraction_bound_upper_ppb": 54012723
+        },
+        {
+          "level": 3,
+          "max_block": 32,
+          "coarse_action_floor_ppb": 381088260,
+          "detail_action_upper_ppb": 96856,
+          "rigorous_detail_contraction_bound_upper_ppb": 10639902
+        },
+        {
+          "level": 4,
+          "max_block": 16,
+          "coarse_action_floor_ppb": 381205401,
+          "detail_action_upper_ppb": 41843,
+          "rigorous_detail_contraction_bound_upper_ppb": 2545214
+        }
+      ],
+      "radial_levels": [
+        {
+          "depth": 0,
+          "inherited_energy_upper_decade": -1,
+          "contraction_defect_squared_upper_decade": -7,
+          "inherited_energy_floor_ppb": 21047909
+        },
+        {
+          "depth": 1,
+          "inherited_energy_upper_decade": -4,
+          "contraction_defect_squared_upper_decade": -9,
+          "inherited_energy_floor_ppb": 81293
+        },
+        {
+          "depth": 2,
+          "inherited_energy_upper_decade": -6,
+          "contraction_defect_squared_upper_decade": -10,
+          "inherited_energy_floor_ppb": 307
+        },
+        {
+          "depth": 3,
+          "inherited_energy_upper_decade": -8,
+          "contraction_defect_squared_upper_decade": -12,
+          "inherited_energy_floor_ppb": 1
+        },
+        {
+          "depth": 4,
+          "inherited_energy_upper_decade": -11,
+          "contraction_defect_squared_upper_decade": -13,
+          "inherited_energy_floor_ppb": 0
+        }
+      ]
+    }
+  }
+]
