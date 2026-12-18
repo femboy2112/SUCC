@@ -1,0 +1,117 @@
+[
+  {
+    "B": 16,
+    "K": 65536,
+    "Q": 8,
+    "n_squared_force_floor_ppb": 254031627,
+    "scaled_source_mean_floor_ppb": 2082493237,
+    "scaled_source_variance_floor_ppb": 2169038265,
+    "gamma_density_l1_upper_ppb": 164986475,
+    "literal": {
+      "full_action_floor_ppb": 36575048,
+      "gamma_packet_mean_envelope_upper_ppb": 15817076,
+      "gamma_resolved_dark_abs_action_upper_ppb": 90476,
+      "selected_transport_defect_abs_upper_ppb": 32960561,
+      "selected_late_record_abs_upper_ppb": 33204874
+    },
+    "null_anchor_preserving_shadow": {
+      "full_action_floor_ppb": 354463832,
+      "gamma_packet_mean_envelope_upper_ppb": 34528769,
+      "gamma_resolved_dark_abs_action_upper_ppb": 64141596,
+      "selected_transport_defect_abs_upper_ppb": 48864089,
+      "selected_late_record_abs_upper_ppb": 77421873
+    }
+  },
+  {
+    "B": 32,
+    "K": 65536,
+    "Q": 13,
+    "n_squared_force_floor_ppb": 243888176,
+    "scaled_source_mean_floor_ppb": 2040259905,
+    "scaled_source_variance_floor_ppb": 2081480994,
+    "gamma_density_l1_upper_ppb": 80519811,
+    "literal": {
+      "full_action_floor_ppb": 33977697,
+      "gamma_packet_mean_envelope_upper_ppb": 12692318,
+      "gamma_resolved_dark_abs_action_upper_ppb": 1514291,
+      "selected_transport_defect_abs_upper_ppb": 16084226,
+      "selected_late_record_abs_upper_ppb": 16115863
+    },
+    "null_anchor_preserving_shadow": {
+      "full_action_floor_ppb": 330624586,
+      "gamma_packet_mean_envelope_upper_ppb": 54050923,
+      "gamma_resolved_dark_abs_action_upper_ppb": 101641037,
+      "selected_transport_defect_abs_upper_ppb": 123473960,
+      "selected_late_record_abs_upper_ppb": 158353156
+    }
+  },
+  {
+    "B": 64,
+    "K": 1048576,
+    "Q": 22,
+    "n_squared_force_floor_ppb": 239056278,
+    "scaled_source_mean_floor_ppb": 2019892721,
+    "scaled_source_variance_floor_ppb": 2040019649,
+    "gamma_density_l1_upper_ppb": 39785443,
+    "literal": {
+      "full_action_floor_ppb": 3963046,
+      "gamma_packet_mean_envelope_upper_ppb": 4380170,
+      "gamma_resolved_dark_abs_action_upper_ppb": 282418,
+      "selected_transport_defect_abs_upper_ppb": 7930765,
+      "selected_late_record_abs_upper_ppb": 7934579
+    },
+    "null_anchor_preserving_shadow": {
+      "full_action_floor_ppb": 312411206,
+      "gamma_packet_mean_envelope_upper_ppb": 70574962,
+      "gamma_resolved_dark_abs_action_upper_ppb": 182000471,
+      "selected_transport_defect_abs_upper_ppb": 157805463,
+      "selected_late_record_abs_upper_ppb": 170890178
+    }
+  },
+  {
+    "B": 128,
+    "K": 1048576,
+    "Q": 38,
+    "n_squared_force_floor_ppb": 236697224,
+    "scaled_source_mean_floor_ppb": 2009888179,
+    "scaled_source_variance_floor_ppb": 2019834171,
+    "gamma_density_l1_upper_ppb": 19776359,
+    "literal": {
+      "full_action_floor_ppb": 4892638,
+      "gamma_packet_mean_envelope_upper_ppb": 3789952,
+      "gamma_resolved_dark_abs_action_upper_ppb": 1224699,
+      "selected_transport_defect_abs_upper_ppb": 3938595,
+      "selected_late_record_abs_upper_ppb": 3939161
+    },
+    "null_anchor_preserving_shadow": {
+      "full_action_floor_ppb": 329962256,
+      "gamma_packet_mean_envelope_upper_ppb": 95832819,
+      "gamma_resolved_dark_abs_action_upper_ppb": 165292733,
+      "selected_transport_defect_abs_upper_ppb": 286213548,
+      "selected_late_record_abs_upper_ppb": 297532925
+    }
+  },
+  {
+    "B": 256,
+    "K": 16777216,
+    "Q": 64,
+    "n_squared_force_floor_ppb": 235531558,
+    "scaled_source_mean_floor_ppb": 2004929681,
+    "scaled_source_variance_floor_ppb": 2009873725,
+    "gamma_density_l1_upper_ppb": 9859364,
+    "literal": {
+      "full_action_floor_ppb": 1871477,
+      "gamma_packet_mean_envelope_upper_ppb": 1257090,
+      "gamma_resolved_dark_abs_action_upper_ppb": 206892,
+      "selected_transport_defect_abs_upper_ppb": 1960705,
+      "selected_late_record_abs_upper_ppb": 1960764
+    },
+    "null_anchor_preserving_shadow": {
+      "full_action_floor_ppb": 382205366,
+      "gamma_packet_mean_envelope_upper_ppb": 108124543,
+      "gamma_resolved_dark_abs_action_upper_ppb": 270931564,
+      "selected_transport_defect_abs_upper_ppb": 249865308,
+      "selected_late_record_abs_upper_ppb": 253501331
+    }
+  }
+]
