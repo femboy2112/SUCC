@@ -1,0 +1,152 @@
+[
+  {
+    "B": 16,
+    "isolated_primes": 10,
+    "bank_bits": 76,
+    "winding_bits": 64,
+    "raw_conductor_bits": 256,
+    "whole_word_reference_tv_upper_decade": 0,
+    "low_quarter_order_winding_bound_upper_decade": 3,
+    "max_order_certified_pointwise_below_1e_minus_6": -1,
+    "fixed_order_four_bound_upper_decade": 12,
+    "uniform_winding_action_exact_ppb_floor": 33203125,
+    "scaled_virtual_tail_lower_ppb": 14818965,
+    "scaled_virtual_tail_upper_ppb": 14818966,
+    "shadow_same_recent_binary_report": true,
+    "shadow_same_isolated_prime_marks": true,
+    "shadow_same_full_odd_report": false,
+    "shadow_same_winding_word": false,
+    "literal": {
+      "full_action_floor_ppb": 36575048,
+      "winding_action_floor_ppb": 35824277,
+      "actual_transfer_error_upper_ppb": 750772,
+      "rigorous_transfer_bound_upper_ppb": 9714402
+    },
+    "null_preserving_shadow": {
+      "full_action_floor_ppb": 354463832,
+      "winding_action_floor_ppb": 355946859,
+      "actual_transfer_error_upper_ppb": 1483028,
+      "rigorous_transfer_bound_upper_ppb": 16384861
+    }
+  },
+  {
+    "B": 32,
+    "isolated_primes": 21,
+    "bank_bits": 179,
+    "winding_bits": 128,
+    "raw_conductor_bits": 542,
+    "whole_word_reference_tv_upper_decade": -9,
+    "low_quarter_order_winding_bound_upper_decade": 7,
+    "max_order_certified_pointwise_below_1e_minus_6": 0,
+    "fixed_order_four_bound_upper_decade": 6,
+    "uniform_winding_action_exact_ppb_floor": 16113281,
+    "scaled_virtual_tail_lower_ppb": 15210341,
+    "scaled_virtual_tail_upper_ppb": 15210342,
+    "shadow_same_recent_binary_report": true,
+    "shadow_same_isolated_prime_marks": true,
+    "shadow_same_full_odd_report": false,
+    "shadow_same_winding_word": false,
+    "literal": {
+      "full_action_floor_ppb": 33977697,
+      "winding_action_floor_ppb": 33791439,
+      "actual_transfer_error_upper_ppb": 186259,
+      "rigorous_transfer_bound_upper_ppb": 4840053
+    },
+    "null_preserving_shadow": {
+      "full_action_floor_ppb": 330624586,
+      "winding_action_floor_ppb": 329883310,
+      "actual_transfer_error_upper_ppb": 741277,
+      "rigorous_transfer_bound_upper_ppb": 2609286
+    }
+  },
+  {
+    "B": 64,
+    "isolated_primes": 38,
+    "bank_bits": 364,
+    "winding_bits": 256,
+    "raw_conductor_bits": 1116,
+    "whole_word_reference_tv_upper_decade": -21,
+    "low_quarter_order_winding_bound_upper_decade": 12,
+    "max_order_certified_pointwise_below_1e_minus_6": 3,
+    "fixed_order_four_bound_upper_decade": -4,
+    "uniform_winding_action_exact_ppb_floor": 7934570,
+    "scaled_virtual_tail_lower_ppb": 15414587,
+    "scaled_virtual_tail_upper_ppb": 15414588,
+    "shadow_same_recent_binary_report": true,
+    "shadow_same_isolated_prime_marks": true,
+    "shadow_same_full_odd_report": false,
+    "shadow_same_winding_word": false,
+    "literal": {
+      "full_action_floor_ppb": 3963046,
+      "winding_action_floor_ppb": 3974165,
+      "actual_transfer_error_upper_ppb": 11119,
+      "rigorous_transfer_bound_upper_ppb": 990242
+    },
+    "null_preserving_shadow": {
+      "full_action_floor_ppb": 312411206,
+      "winding_action_floor_ppb": 312499062,
+      "actual_transfer_error_upper_ppb": 87857,
+      "rigorous_transfer_bound_upper_ppb": 595865
+    }
+  },
+  {
+    "B": 128,
+    "isolated_primes": 66,
+    "bank_bits": 696,
+    "winding_bits": 512,
+    "raw_conductor_bits": 2181,
+    "whole_word_reference_tv_upper_decade": -35,
+    "low_quarter_order_winding_bound_upper_decade": 21,
+    "max_order_certified_pointwise_below_1e_minus_6": 6,
+    "fixed_order_four_bound_upper_decade": -16,
+    "uniform_winding_action_exact_ppb_floor": 3936767,
+    "scaled_virtual_tail_lower_ppb": 15518999,
+    "scaled_virtual_tail_upper_ppb": 15519000,
+    "shadow_same_recent_binary_report": true,
+    "shadow_same_isolated_prime_marks": true,
+    "shadow_same_full_odd_report": false,
+    "shadow_same_winding_word": false,
+    "literal": {
+      "full_action_floor_ppb": 4892638,
+      "winding_action_floor_ppb": 4895236,
+      "actual_transfer_error_upper_ppb": 2598,
+      "rigorous_transfer_bound_upper_ppb": 315083
+    },
+    "null_preserving_shadow": {
+      "full_action_floor_ppb": 329962256,
+      "winding_action_floor_ppb": 330003796,
+      "actual_transfer_error_upper_ppb": 41541,
+      "rigorous_transfer_bound_upper_ppb": 382264
+    }
+  },
+  {
+    "B": 256,
+    "isolated_primes": 127,
+    "bank_bits": 1466,
+    "winding_bits": 1024,
+    "raw_conductor_bits": 4431,
+    "whole_word_reference_tv_upper_decade": -95,
+    "low_quarter_order_winding_bound_upper_decade": 40,
+    "max_order_certified_pointwise_below_1e_minus_6": 19,
+    "fixed_order_four_bound_upper_decade": -73,
+    "uniform_winding_action_exact_ppb_floor": 1960754,
+    "scaled_virtual_tail_lower_ppb": 15571798,
+    "scaled_virtual_tail_upper_ppb": 15571799,
+    "shadow_same_recent_binary_report": true,
+    "shadow_same_isolated_prime_marks": true,
+    "shadow_same_full_odd_report": false,
+    "shadow_same_winding_word": false,
+    "literal": {
+      "full_action_floor_ppb": 1871477,
+      "winding_action_floor_ppb": 1871731,
+      "actual_transfer_error_upper_ppb": 255,
+      "rigorous_transfer_bound_upper_ppb": 30472
+    },
+    "null_preserving_shadow": {
+      "full_action_floor_ppb": 382205366,
+      "winding_action_floor_ppb": 382206987,
+      "actual_transfer_error_upper_ppb": 1622,
+      "rigorous_transfer_bound_upper_ppb": 74804
+    }
+  }
+]
