@@ -1,0 +1,90 @@
+{
+  "utc": "2026-10-13T12:25:32.246903+00:00",
+  "records": [
+    {
+      "branch": "research/swm-x11-2026-10-13",
+      "run_id": 38397058094,
+      "head_sha": "30d630504ee429bfcba8be83f921eb57a2b8eb36",
+      "previous_status": "in_progress",
+      "command": [
+        "gh",
+        "api",
+        "--method",
+        "POST",
+        "repos/femboy2112/SUCC/actions/runs/38397058094/cancel"
+      ],
+      "exit": 0,
+      "stdout": "{}",
+      "stderr": "",
+      "reason": "Redundant owned raw-author/reviewer branch CI; integration PR49 full repository/kernel gates remain enabled. Cancellation is not PASS."
+    },
+    {
+      "branch": "research/swm-x12-2026-10-13",
+      "run_id": 38397057876,
+      "head_sha": "71b222fae2a84723cc900b47614943a25f6c966c",
+      "previous_status": "in_progress",
+      "command": [
+        "gh",
+        "api",
+        "--method",
+        "POST",
+        "repos/femboy2112/SUCC/actions/runs/38397057876/cancel"
+      ],
+      "exit": 0,
+      "stdout": "{}",
+      "stderr": "",
+      "reason": "Redundant owned raw-author/reviewer branch CI; integration PR49 full repository/kernel gates remain enabled. Cancellation is not PASS."
+    },
+    {
+      "branch": "research/swm-f48-2026-10-13",
+      "run_id": 38397057420,
+      "head_sha": "8dacc56cec68b2e998529caf31f34fb5beeaa1d3",
+      "previous_status": "in_progress",
+      "command": [
+        "gh",
+        "api",
+        "--method",
+        "POST",
+        "repos/femboy2112/SUCC/actions/runs/38397057420/cancel"
+      ],
+      "exit": 0,
+      "stdout": "{}",
+      "stderr": "",
+      "reason": "Redundant owned raw-author/reviewer branch CI; integration PR49 full repository/kernel gates remain enabled. Cancellation is not PASS."
+    },
+    {
+      "branch": "research/swm-b11-2026-10-13",
+      "run_id": 38397056522,
+      "head_sha": "fb284c209e38436f8ebeef194cabb65cafb465ce",
+      "previous_status": "in_progress",
+      "command": [
+        "gh",
+        "api",
+        "--method",
+        "POST",
+        "repos/femboy2112/SUCC/actions/runs/38397056522/cancel"
+      ],
+      "exit": 0,
+      "stdout": "{}",
+      "stderr": "",
+      "reason": "Redundant owned raw-author/reviewer branch CI; integration PR49 full repository/kernel gates remain enabled. Cancellation is not PASS."
+    },
+    {
+      "branch": "research/swm-a03-2026-10-13",
+      "run_id": 38397057676,
+      "head_sha": "bb1c00ff04259d7d0c53727a18597b4fba3ee5cc",
+      "previous_status": "in_progress",
+      "command": [
+        "gh",
+        "api",
+        "--method",
+        "POST",
+        "repos/femboy2112/SUCC/actions/runs/38397057676/cancel"
+      ],
+      "exit": 0,
+      "stdout": "{}",
+      "stderr": "",
+      "reason": "Redundant owned raw-author/reviewer branch CI; integration PR49 full repository/kernel gates remain enabled. Cancellation is not PASS."
+    }
+  ]
+}
