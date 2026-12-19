@@ -8,6 +8,18 @@ import unittest
 
 
 class EllipticSolenoidReceipt(unittest.TestCase):
+    def test_signed_shear_receipt(self):
+        root = Path(__file__).resolve().parents[1]
+        packet = root / "research/2026-12-19/principia_elliptica_spectralis"
+        env = dict(os.environ)
+        env["PYTHONPATH"] = str(root) + os.pathsep + env.get("PYTHONPATH", "")
+        actual = subprocess.check_output([sys.executable, str(packet/"shear_probe.py")],
+                                         cwd=root, env=env, text=True)
+        self.assertEqual(actual, (packet/"SHEAR_RECEIPT.json").read_text())
+        result = json.loads(actual)
+        self.assertEqual(result["strict_orientation_pairs"], 130816)
+        self.assertEqual(len(result["matched_angle_rational_controls"]), 6)
+
     def test_replay(self):
         root = Path(__file__).resolve().parents[1]
         packet = root / "research/2026-12-19/principia_elliptica_spectralis"

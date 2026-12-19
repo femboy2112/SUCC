@@ -30,3 +30,22 @@ Final targeted run: 25 tests, 3.698 s, OK. The new test replays the complete exa
 - 64 actual BBP two-lane source steps; selected identity and exact delayed forcing checks; 256 carry and 1,024 phase checks. First two lane forcing vectors have determinant 489731/561600. This certifies finite algebraic transport, not long-time orbit distribution.
 
 Paper claims are grounded by explicit derivations; tests are finite corroboration, and share some source dependencies with the original reference implementation. No status promotion of open SUCC/RH, pi normality, Collatz or physical conjectures. No formal Lean or computer algebra proof claim. Review the packet independently before incorporation with the ongoing consolidation.
+
+## Round II — SIGNED_SHEAR and canonical-sign erratum
+
+The first draft's sign in the arithmetic source recurrence was wrong. It produced the negative of the genuine orbit and the self-comparison failed to detect that. Corrected display, sign-sensitive arithmetic, carry and phase receipts in a new draft commit, preserving the initial commit in history. The exact fresh regression compares the revised selected projection to **both** original-state implementations (128 comparisons at 64 exact times) and rejects the minus-sign mutation at time one. The scalar atom/cover results were not sign-dependent.
+
+New exact finite replay:
+
+    PYTHONPATH=. python research/2026-12-19/principia_elliptica_spectralis/shear_probe.py
+
+- 512 source times, 130,816 distinct ordered-time strict orientation comparisons (all n<m), rank-one mutation rejected.
+- Exact rational dyadic Gram diagnostics on six actual forcing shells, five adjacent-determinant calibrations, no floating point.
+- Six endpoint-matched polynomial competitors at M=1,2,4,8,12,16; 390 pointwise rational angular equality checks, 384 source recurrence/boundary identity checks per positive lane pair; exact nonnormal resonance certificates.
+- 128 additional original canonical orbit comparisons; 40 exact moment-bound verifications.
+- 12 critical-resolution schedules at N=4,8,16,32 and offsets −2,0,2, using exact zero-seed orbit and rational source tail bracket. Observed difference divided by alpha 16^N rho_M close to 1; asymptotics proved in SIGNED_SHEAR.md, not inferred from the measurements.
+- Final focused suite replays both receipts and original atom/Farey/mixture tests. See execution summary below.
+
+No prior full-suite pass claimed. Earlier baseline full discovery log stayed incomplete (no Ran/OK footer) after the preceding turn; full discovery on final remote integration is still owed. No hosted CI or Lean proof claimed.
+
+Round II final focused suite: **26 tests, 4.807s, OK**. The three required provenance, foundations and ordinal scripts were rerun on this additive working tree, all exit 0. The final full test discovery was launched with an explicit 60-second budget to avoid the previously unfinished ~full-repository run; it is not used as a passing gate. A complete run remains required before integration.

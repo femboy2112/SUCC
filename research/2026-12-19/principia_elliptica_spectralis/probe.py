@@ -303,6 +303,8 @@ def carry_checks():
 def source_solenoid_checks():
     """Exact authentic two-lane arithmetic recurrence plus depth-eight transport."""
     from observational_succ.bbp_atomic_substrate import exact_forcing
+    from observational_succ.bbp_natural_carrier import orbit_state
+    from observational_succ.succ_internal_matrix_walk import original_state
     from math import floor
     z=w=ONE
     left,right=[],[]
@@ -323,14 +325,19 @@ def source_solenoid_checks():
         forcing.append(R)
         assert_eq(sum(R),exact_forcing(n))
         previous=states[-1]
-        state=plus(scale(16,previous),scale(-1,R))
+        state=plus(scale(16,previous),R)
         states.append(state)
-        selected=16*selected-exact_forcing(n)
+        selected=16*selected+exact_forcing(n)
         assert_eq(sum(state),selected)
+        assert_eq(selected,orbit_state(n).rational)
+        assert_eq(selected,original_state(n))
+        # Deliberate sign mutation: its first state is the negative.
+        if n==1:
+            assert -selected != orbit_state(n).rational
         # Signed winding in each real lane; carries are the actual source marks.
         old_wind=tuple(floor(k) for k in previous)
         phase=tuple(k-floor(k) for k in previous)
-        signed_impulse=tuple(floor(16*a-b) for a,b in zip(phase,R))
+        signed_impulse=tuple(floor(16*a+b) for a,b in zip(phase,R))
         wind=tuple(floor(k) for k in state)
         assert_eq(wind,tuple(16*a+b for a,b in zip(old_wind,signed_impulse)))
         for r in (1,2,3,8):
@@ -357,17 +364,18 @@ def source_solenoid_checks():
             for t in (ONE,I,PI,(Q(1),Q(-1))):
                 q=scale(Q(1,norm(power)),mul(t,conj(power)))
                 phase_new=mul(q,state)[0]%1
-                phase_affine=(16*mul(q,previous)[0]-mul(q,R)[0])%1
+                phase_affine=(16*mul(q,previous)[0]+mul(q,R)[0])%1
                 assert_eq(phase_new,phase_affine)
                 phase_checks+=1
         for k in range(1,min(n,4)+1):
-            expected=plus(states[n-k],scale(-1,
+            expected=plus(states[n-k],
                 tuple(sum(forcing[n-j-1][i]/16**(k-j) for j in range(k))
-                      for i in (0,1))))
+                      for i in (0,1)))
             assert_eq(scale(Q(1,16**k),state),expected)
     det=forcing[0][0]*forcing[1][1]-forcing[0][1]*forcing[1][0]
     assert det!=0
     return {"source_steps":64,"selected_identity":True,
+            "canonical_orbit_comparisons":128,"minus_sign_control_rejected_at":1,
             "carry_checks":seam_checks,"phase_checks":phase_checks,
             "first_two_forcing_vectors":[list(map(str,R)) for R in forcing[:2]],
             "forcing_vector_determinant":str(det),

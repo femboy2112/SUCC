@@ -165,6 +165,8 @@ The solenoid makes phase transport and historical lifting explicit. It does not 
 
 ## 8. Authentic two-lane BBP solenoid, not an invented transverse clock (ES-09–11)
 
+**Erratum (2026-12-19):** Initial draft 38781efdb3e1471e6f16d4e27a2447656a625845 used a minus forcing sign in this section and its self-comparison probe. Canonical SUCC uses U_(n+1)=16 U_n+r(n+1), as is independently implemented in bbp_natural_carrier.orbit_state and succ_internal_matrix_walk.original_state. The erroneous lift described −U_n. The display, carries, delayed transport and finite receipt are corrected below; the old receipt remains in Git history. The integral formulas, atom/cover identities, and Weyl equivalence under sign conjugation were unaffected. The revised exact probe checks both canonical orbit implementations and explicitly rejects reversal of the plus sign at n=1.
+
 The previous sections left a real pathway gap: one seam cannot sample the Gaussian fiber, and picking an unrelated second analytic direction would fail provenance. The original #309 TWO-ATOM source itself provides a distinguished pair of coordinates. Keep the reflected and holomorphic output contributions separate:
 
     R_C(x)=−x/[4(2−x²)],   R_D(x)=(2−x)/[4(x²−2x+2)], R=R_C+R_D.
@@ -176,14 +178,14 @@ Let c^C_m and c^D_m be the original component outputs using the original v,w and
 
 All r_J(n) are exact rational. From the period coefficient series, T_J(n)=Σ_{j≥1}16^−j r_J(n+j). No arbitrary seed, empirical fit or pi digit needed. The sum is the authentic r(n), T_n. Starting from zero individually define
 
-    U_C(n+1)=16 U_C(n)−r_C(n+1),
-    U_D(n+1)=16 U_D(n)−r_D(n+1),
+    U_C(n+1)=16 U_C(n)+r_C(n+1),
+    U_D(n+1)=16 U_D(n)+r_D(n+1),
     Z_n=U_C(n)+i U_D(n).
 
 Then for EVERY n≥0,
 
     U_C(n)+U_D(n)=U_n,
-    Z_(n+1)=16 Z_n−(r_C(n+1)+i r_D(n+1)).
+    Z_(n+1)=16 Z_n+(r_C(n+1)+i r_D(n+1)).
 
 This is an actual two-lane arithmetic source, NOT merely a common limiting scalar or endpoint match. The two forcing vectors are not collinear: at n=1 and 2 they are (−131/96,2159/480) and (−2249/6720,121631/262080), determinant 489731/561600>0. These are exact source values, establishing two directions in forcing, NOT orbit-density or independent seam generation. The lane functions are signed and their positive/negative cancellation is load-bearing.
 
@@ -205,7 +207,7 @@ Each tail tends to zero by boundedness on [0,1], in fact T_C(n)~−1/(32n) and T
 
 Define the continuous group map s:C→S by s(z)_r=z/pG^r mod Z[i]. It is injective, because the intersection of pG^r Z[i] is {0}. Its image is dense: a character q∈Z[i][1/2] trivial on all z∈C must have q=0. Let X_n=s(Z_n). Because multiplication by pG on S is an automorphism (its inverse shifts to the next coordinate), [16]=[pG^8] is invertible on S. The exact inhomogeneous solenoid transition is
 
-    X_(n+1)=[pG]^8 X_n − s(r_C(n+1)+i r_D(n+1)).
+    X_(n+1)=[pG]^8 X_n + s(r_C(n+1)+i r_D(n+1)).
 
 For the originally selected integer h, the base character with t=h(1−i) recovers exactly
 
@@ -215,11 +217,11 @@ This closes a *representation* arrow including original signed source, harmonic 
 
 At level 8k and n≥k the rational identity is
 
-    Z_n/16^k = Z_(n−k) − Σ_{j=0}^{k−1} (r_C(n−j)+i r_D(n−j))/16^(k−j).
+    Z_n/16^k = Z_(n−k) + Σ_{j=0}^{k−1} (r_C(n−j)+i r_D(n−j))/16^(k−j).
 
 Consequently deep clocks retain delayed state plus the actual signed forcing history. The two unwrapped winding coordinates W_n=(floor U_C(n),floor U_D(n)) and phases theta_n=(U_C(n),U_D(n))−W_n obey exactly
 
-    W_(n+1)=16 W_n + floor(16 theta_n−(r_C(n+1),r_D(n+1))),
+    W_(n+1)=16 W_n + floor(16 theta_n+(r_C(n+1),r_D(n+1))),
 
 with componentwise signed floors. The final integer vector is a Gaussian-adic carry impulse from §4, not a fabricated transverse rotation. At 8-fold depth, 16W_n has shifted four binary places in each lane. Whether this actual sequence generates both seam directions often enough for effective equidistribution remains open. Noncollinear forcing is insufficient.
 

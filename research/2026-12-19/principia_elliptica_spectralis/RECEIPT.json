@@ -1,5 +1,6 @@
 {
   "actual_source_solenoid": {
+    "canonical_orbit_comparisons": 128,
     "carry_checks": 256,
     "first_two_forcing_vectors": [
       [
@@ -13,6 +14,7 @@
     ],
     "forcing_vector_determinant": "489731/561600",
     "limit": "Algebraic transport only; no actual dense orbit certificate.",
+    "minus_sign_control_rejected_at": 1,
     "noncollinear_forcing": true,
     "phase_checks": 1024,
     "selected_identity": true,
