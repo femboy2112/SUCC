@@ -1,0 +1,75 @@
+{
+  "clock_3_negative_control": true,
+  "cofactor_and_transverse": [
+    {
+      "B": 5,
+      "E_B_display": 0.09853120018338883,
+      "R_B_display": 0.017831377027281468,
+      "Sigma_B_display": 0.029803713357806325,
+      "births": 3,
+      "direct_average_checks": 3
+    },
+    {
+      "B": 11,
+      "E_B_display": 0.014742078368503208,
+      "R_B_display": 0.007238705449120072,
+      "Sigma_B_display": 0.00048539851963471845,
+      "births": 5,
+      "direct_average_checks": 5
+    },
+    {
+      "B": 19,
+      "E_B_display": 0.011782456486739565,
+      "R_B_display": 0.005008341360402971,
+      "Sigma_B_display": 0.0016628923777143247,
+      "births": 10,
+      "direct_average_checks": 1
+    },
+    {
+      "B": 37,
+      "E_B_display": 0.003902695391127472,
+      "R_B_display": 0.0024853008614448735,
+      "Sigma_B_display": -0.001031482386857121,
+      "births": 14,
+      "direct_average_checks": 1
+    },
+    {
+      "B": 64,
+      "E_B_display": 0.0012016791932181212,
+      "R_B_display": 0.0013671852028850043,
+      "Sigma_B_display": -0.000507880908609019,
+      "births": 24,
+      "direct_average_checks": 1
+    },
+    {
+      "B": 97,
+      "E_B_display": 0.0037491550108257774,
+      "R_B_display": 0.0009422017881446973,
+      "Sigma_B_display": 0.0007662666853926898,
+      "births": 33,
+      "direct_average_checks": 1
+    }
+  ],
+  "locks": [
+    {
+      "B": 97,
+      "conductor_bits": 250,
+      "lock_fraction": "60/97",
+      "locked_clocks": 60,
+      "nonzero_edits": 40,
+      "prime_count": 40,
+      "prior_clock": 5
+    },
+    {
+      "B": 1501,
+      "conductor_bits": 3725,
+      "lock_fraction": "928/1501",
+      "locked_clocks": 928,
+      "nonzero_edits": 354,
+      "prime_count": 355,
+      "prior_clock": 194
+    }
+  ],
+  "scope": "exact finite receipts; asymptotic proof in manuscript",
+  "stiffness_clocks": 997
+}

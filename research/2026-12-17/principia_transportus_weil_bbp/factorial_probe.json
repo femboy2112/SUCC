@@ -1,0 +1,83 @@
+{
+  "status": "exact finite factorial control; no limiting law",
+  "cases": [
+    {
+      "B": 2,
+      "width": "1/32",
+      "tent_threshold": "8",
+      "primes": [
+        17,
+        19,
+        23
+      ],
+      "cells_rows_null_false_true_cols_bias_false_true": [
+        [
+          5225,
+          639
+        ],
+        [
+          418,
+          54
+        ]
+      ],
+      "bias_unconditional": "7/64",
+      "bias_conditional": "27/236",
+      "canonical_flags": [
+        1,
+        1
+      ]
+    },
+    {
+      "B": 3,
+      "width": "1/32",
+      "tent_threshold": "6",
+      "primes": [
+        29,
+        31,
+        37
+      ],
+      "cells_rows_null_false_true_cols_bias_false_true": [
+        [
+          24244,
+          5744
+        ],
+        [
+          194,
+          58
+        ]
+      ],
+      "bias_unconditional": "967/5040",
+      "bias_conditional": "29/126",
+      "canonical_flags": [
+        1,
+        0
+      ]
+    },
+    {
+      "B": 3,
+      "width": "1/16",
+      "tent_threshold": "6",
+      "primes": [
+        29,
+        31,
+        37
+      ],
+      "cells_rows_null_false_true_cols_bias_false_true": [
+        [
+          23562,
+          5592
+        ],
+        [
+          876,
+          210
+        ]
+      ],
+      "bias_unconditional": "967/5040",
+      "bias_conditional": "35/181",
+      "canonical_flags": [
+        1,
+        0
+      ]
+    }
+  ]
+}

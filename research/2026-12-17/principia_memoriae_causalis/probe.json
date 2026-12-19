@@ -1,0 +1,193 @@
+{
+  "conductor": {
+    "divisor_birth_checks": 99,
+    "ramp_birth_checks": 12,
+    "strict_births_through_100": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        17,
+        17
+      ],
+      [
+        19,
+        19
+      ],
+      [
+        23,
+        23
+      ],
+      [
+        25,
+        5
+      ],
+      [
+        27,
+        3
+      ],
+      [
+        29,
+        29
+      ],
+      [
+        31,
+        31
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        37,
+        37
+      ],
+      [
+        41,
+        41
+      ],
+      [
+        43,
+        43
+      ],
+      [
+        47,
+        47
+      ],
+      [
+        49,
+        7
+      ],
+      [
+        53,
+        53
+      ],
+      [
+        59,
+        59
+      ],
+      [
+        61,
+        61
+      ],
+      [
+        64,
+        2
+      ],
+      [
+        67,
+        67
+      ],
+      [
+        71,
+        71
+      ],
+      [
+        73,
+        73
+      ],
+      [
+        79,
+        79
+      ],
+      [
+        81,
+        3
+      ],
+      [
+        83,
+        83
+      ],
+      [
+        89,
+        89
+      ],
+      [
+        97,
+        97
+      ]
+    ]
+  },
+  "history": {
+    "histories": 196,
+    "mutation_B": "2",
+    "neutral_loop_B": "1",
+    "neutral_loop_H": "1/16",
+    "schedule_cases": 16
+  },
+  "retrospective": {
+    "exact_partition_paths": 16,
+    "geometric_envelopes": 63,
+    "late_binary_defect_B": "2",
+    "partitions": [
+      {
+        "L": [
+          1,
+          2
+        ],
+        "mgf_le_half_product": true,
+        "partition_le_product": true,
+        "paths": 1
+      },
+      {
+        "L": [
+          1,
+          2,
+          6
+        ],
+        "mgf_le_half_product": true,
+        "partition_le_product": true,
+        "paths": 3
+      },
+      {
+        "L": [
+          1,
+          2,
+          6,
+          12
+        ],
+        "mgf_le_half_product": true,
+        "partition_le_product": true,
+        "paths": 12
+      }
+    ],
+    "prime_tail_cases": 6
+  }
+}

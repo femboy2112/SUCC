@@ -1,0 +1,175 @@
+{
+  "parent": "c0c758cc69678ea65804b1e5fcfa48bb95843beb",
+  "screens": [
+    {
+      "lo": 11,
+      "hi": 41,
+      "word": [
+        1,
+        1
+      ],
+      "B": 8,
+      "screen": {
+        "entries": 16,
+        "Q": 2,
+        "K": 65536,
+        "rho": "1/12100",
+        "contacts": 20,
+        "normalized_envelope_upper": "1953133/25000000"
+      },
+      "exact_infinite_bright": "3/64"
+    },
+    {
+      "lo": 61,
+      "hi": 92,
+      "word": [
+        1,
+        2
+      ],
+      "B": 4,
+      "screen": {
+        "entries": 8,
+        "Q": 2,
+        "K": 4096,
+        "rho": "1/372100",
+        "contacts": 8,
+        "normalized_envelope_upper": "6251967/50000000"
+      },
+      "exact_infinite_bright": "1/8"
+    },
+    {
+      "lo": 92,
+      "hi": 365,
+      "word": [
+        3,
+        2
+      ],
+      "B": 8,
+      "screen": {
+        "entries": 16,
+        "Q": 2,
+        "K": 65536,
+        "rho": "1/846400",
+        "contacts": 16,
+        "normalized_envelope_upper": "781251/12500000"
+      },
+      "exact_infinite_bright": "1/16"
+    },
+    {
+      "lo": 547,
+      "hi": 821,
+      "word": [
+        3,
+        2
+      ],
+      "B": 8,
+      "screen": {
+        "entries": 16,
+        "Q": 2,
+        "K": 65536,
+        "rho": "1/29920900",
+        "contacts": 16,
+        "normalized_envelope_upper": "6250067/100000000"
+      },
+      "exact_infinite_bright": "1/16"
+    }
+  ],
+  "curvature": [
+    {
+      "A": 32,
+      "C": 12,
+      "n": 567,
+      "m": 213,
+      "folded": false,
+      "sign": -1,
+      "interval_excludes_zero": true,
+      "exact_nonzero": true
+    },
+    {
+      "A": 32,
+      "C": 12,
+      "n": 567,
+      "m": 213,
+      "folded": true,
+      "sign": -1,
+      "interval_excludes_zero": true,
+      "exact_nonzero": true
+    },
+    {
+      "A": 32,
+      "C": 32,
+      "n": 567,
+      "m": 599,
+      "folded": false,
+      "sign": -1,
+      "interval_excludes_zero": true,
+      "exact_nonzero": true
+    },
+    {
+      "A": 32,
+      "C": 32,
+      "n": 567,
+      "m": 599,
+      "folded": true,
+      "sign": -1,
+      "interval_excludes_zero": true,
+      "exact_nonzero": true
+    },
+    {
+      "A": 12,
+      "C": 32,
+      "n": 213,
+      "m": 567,
+      "folded": false,
+      "sign": -1,
+      "interval_excludes_zero": true,
+      "exact_nonzero": true
+    },
+    {
+      "A": 12,
+      "C": 32,
+      "n": 213,
+      "m": 567,
+      "folded": true,
+      "sign": -1,
+      "interval_excludes_zero": true,
+      "exact_nonzero": true
+    }
+  ],
+  "higher_order": [
+    {
+      "steps": [
+        1,
+        2,
+        3
+      ],
+      "degree": 3
+    },
+    {
+      "steps": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "degree": 4
+    },
+    {
+      "steps": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "degree": 3
+    }
+  ],
+  "alien": {
+    "B": 8,
+    "edit_nonzero": true,
+    "edit_at": 10,
+    "normalized_work_upper": "-9",
+    "normalized_work_below_bound": true,
+    "exact_equality_port": "1/16"
+  }
+}

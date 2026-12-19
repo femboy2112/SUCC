@@ -1,0 +1,1097 @@
+{
+  "independent_PQ_clocks": 127,
+  "hodge": [
+    {
+      "N": 8,
+      "flips": 144,
+      "both_oriented": 336,
+      "compensated": "2324857079509/1285014931200",
+      "rank_mismatch": "11862697564821203/895867715607064200"
+    },
+    {
+      "N": 15,
+      "flips": 1260,
+      "both_oriented": 2730,
+      "compensated": "42307252658262810792148/37254138823723297100625",
+      "rank_mismatch": "397161863316962218465642079647256790647786/26345558439048983626844906625785010422750625"
+    },
+    {
+      "N": 23,
+      "flips": 5130,
+      "both_oriented": 10626,
+      "compensated": "924452190147045869030024152567220324218/457004342988177790692386807677193306175",
+      "rank_mismatch": "3492069058954368883564159010139190403216022042792563860038438065880736576/296544018880062776256171754637796948103907216364386640367057616668098404025"
+    },
+    {
+      "N": 4,
+      "flips": 0,
+      "both_oriented": 0,
+      "compensated": "827/192",
+      "rank_mismatch": "67/4096"
+    },
+    {
+      "N": 4,
+      "flips": 24,
+      "both_oriented": 24,
+      "compensated": "4515/1088",
+      "rank_mismatch": "301/4624"
+    },
+    {
+      "N": 4,
+      "flips": 0,
+      "both_oriented": 0,
+      "compensated": "45/4",
+      "rank_mismatch": "45/1024"
+    },
+    {
+      "N": 4,
+      "flips": 0,
+      "both_oriented": 0,
+      "compensated": "0",
+      "rank_mismatch": "0"
+    }
+  ],
+  "samples": [
+    {
+      "raw": {
+        "B": 16,
+        "D_bits": 415,
+        "rank_energy": [
+          8758849570,
+          8758849571
+        ],
+        "rank_time_mismatch": [
+          12731632630,
+          12731632631
+        ],
+        "rank_successor_mismatch": [
+          12732581412,
+          12732581413
+        ],
+        "direct_source_rank_work": [
+          35943,
+          35944
+        ],
+        "routing_covariance": [
+          138346411108,
+          138346411109
+        ],
+        "routing_self_energy": [
+          2192382812500,
+          2192382812500
+        ],
+        "net_compensation": [
+          2234702342964,
+          2234702342965
+        ],
+        "neutral_residual": [
+          1195702469,
+          1195702470
+        ],
+        "tie_floor": "1/1536"
+      },
+      "cofactor": {
+        "B": 16,
+        "D_bits": 130,
+        "rank_energy": [
+          8758849570,
+          8758849571
+        ],
+        "rank_time_mismatch": [
+          12731632630,
+          12731632631
+        ],
+        "rank_successor_mismatch": [
+          12732581412,
+          12732581413
+        ],
+        "direct_source_rank_work": [
+          35943,
+          35944
+        ],
+        "routing_covariance": [
+          138346411108,
+          138346411109
+        ],
+        "routing_self_energy": [
+          2192382812500,
+          2192382812500
+        ],
+        "net_compensation": [
+          2234702342963,
+          2234702342964
+        ],
+        "neutral_residual": [
+          1195702469,
+          1195702470
+        ],
+        "tie_floor": "1/1536"
+      },
+      "wrong_origin": {
+        "B": 16,
+        "D_bits": 594,
+        "rank_energy": [
+          83000842202,
+          83000842203
+        ],
+        "rank_time_mismatch": [
+          35335,
+          35336
+        ],
+        "rank_successor_mismatch": [
+          2,
+          3
+        ],
+        "direct_source_rank_work": [
+          35943,
+          35944
+        ],
+        "routing_covariance": [
+          1245064909091,
+          1245064909092
+        ],
+        "routing_self_energy": [
+          18676757812500,
+          18676757812500
+        ],
+        "net_compensation": [
+          21165319278443,
+          21165319278444
+        ],
+        "neutral_residual": [
+          104516769,
+          104516770
+        ],
+        "tie_floor": "1/1536"
+      }
+    },
+    {
+      "raw": {
+        "B": 31,
+        "D_bits": 786,
+        "rank_energy": [
+          1886198452,
+          1886198453
+        ],
+        "rank_time_mismatch": [
+          3514467349,
+          3514467350
+        ],
+        "rank_successor_mismatch": [
+          3514782083,
+          3514782084
+        ],
+        "direct_source_rank_work": [
+          2520,
+          2521
+        ],
+        "routing_covariance": [
+          30215435951,
+          30215435952
+        ],
+        "routing_self_energy": [
+          485582894162,
+          485582894163
+        ],
+        "net_compensation": [
+          481311056279,
+          481311056280
+        ],
+        "neutral_residual": [
+          330450989,
+          330450990
+        ],
+        "tie_floor": "1/5766"
+      },
+      "cofactor": {
+        "B": 31,
+        "D_bits": 260,
+        "rank_energy": [
+          1886198452,
+          1886198453
+        ],
+        "rank_time_mismatch": [
+          3514467349,
+          3514467350
+        ],
+        "rank_successor_mismatch": [
+          3514782083,
+          3514782084
+        ],
+        "direct_source_rank_work": [
+          2520,
+          2521
+        ],
+        "routing_covariance": [
+          30215435951,
+          30215435952
+        ],
+        "routing_self_energy": [
+          485582894162,
+          485582894163
+        ],
+        "net_compensation": [
+          481311056279,
+          481311056280
+        ],
+        "neutral_residual": [
+          330450989,
+          330450990
+        ],
+        "tie_floor": "1/5766"
+      },
+      "wrong_origin": {
+        "B": 31,
+        "D_bits": 1158,
+        "rank_energy": [
+          83244763215,
+          83244763216
+        ],
+        "rank_time_mismatch": [
+          2497,
+          2498
+        ],
+        "rank_successor_mismatch": [
+          0,
+          1
+        ],
+        "direct_source_rank_work": [
+          2520,
+          2521
+        ],
+        "routing_covariance": [
+          1248685359830,
+          1248685359831
+        ],
+        "routing_self_energy": [
+          18730489073881,
+          18730489073882
+        ],
+        "net_compensation": [
+          21227442440688,
+          21227442440689
+        ],
+        "neutral_residual": [
+          27820693,
+          27820694
+        ],
+        "tie_floor": "1/5766"
+      }
+    },
+    {
+      "raw": {
+        "B": 67,
+        "D_bits": 1711,
+        "rank_energy": [
+          464859997,
+          464859998
+        ],
+        "rank_time_mismatch": [
+          1128291188,
+          1128291189
+        ],
+        "rank_successor_mismatch": [
+          1128279698,
+          1128279699
+        ],
+        "direct_source_rank_work": [
+          114,
+          115
+        ],
+        "routing_covariance": [
+          7466621714,
+          7466621715
+        ],
+        "routing_self_energy": [
+          120533443275,
+          120533443276
+        ],
+        "net_compensation": [
+          118398451589,
+          118398451590
+        ],
+        "neutral_residual": [
+          -140847673,
+          -140847672
+        ],
+        "tie_floor": "1/26934"
+      },
+      "cofactor": {
+        "B": 67,
+        "D_bits": 575,
+        "rank_energy": [
+          464859997,
+          464859998
+        ],
+        "rank_time_mismatch": [
+          1128291188,
+          1128291189
+        ],
+        "rank_successor_mismatch": [
+          1128279698,
+          1128279699
+        ],
+        "direct_source_rank_work": [
+          114,
+          115
+        ],
+        "routing_covariance": [
+          7466621714,
+          7466621715
+        ],
+        "routing_self_energy": [
+          120533443275,
+          120533443276
+        ],
+        "net_compensation": [
+          118398451589,
+          118398451590
+        ],
+        "neutral_residual": [
+          -140847673,
+          -140847672
+        ],
+        "tie_floor": "1/26934"
+      },
+      "wrong_origin": {
+        "B": 67,
+        "D_bits": 2494,
+        "rank_energy": [
+          83314372939,
+          83314372940
+        ],
+        "rank_time_mismatch": [
+          114,
+          115
+        ],
+        "rank_successor_mismatch": [
+          0,
+          1
+        ],
+        "direct_source_rank_work": [
+          114,
+          115
+        ],
+        "routing_covariance": [
+          1249718567815,
+          1249718567816
+        ],
+        "routing_self_energy": [
+          18745823123190,
+          18745823123191
+        ],
+        "net_compensation": [
+          21245171046901,
+          21245171046902
+        ],
+        "neutral_residual": [
+          5947332,
+          5947333
+        ],
+        "tie_floor": "1/26934"
+      }
+    },
+    {
+      "raw": {
+        "B": 128,
+        "D_bits": 3342,
+        "rank_energy": [
+          660802894,
+          660802895
+        ],
+        "rank_time_mismatch": [
+          1334818646,
+          1334818647
+        ],
+        "rank_successor_mismatch": [
+          1334816512,
+          1334816513
+        ],
+        "direct_source_rank_work": [
+          8,
+          9
+        ],
+        "routing_covariance": [
+          10563891847,
+          10563891848
+        ],
+        "routing_self_energy": [
+          169570922851,
+          169570922852
+        ],
+        "net_compensation": [
+          168473616264,
+          168473616265
+        ],
+        "neutral_residual": [
+          -31121781,
+          -31121780
+        ],
+        "tie_floor": "1/98304"
+      },
+      "cofactor": {
+        "B": 128,
+        "D_bits": 1106,
+        "rank_energy": [
+          660802894,
+          660802895
+        ],
+        "rank_time_mismatch": [
+          1334818646,
+          1334818647
+        ],
+        "rank_successor_mismatch": [
+          1334816512,
+          1334816513
+        ],
+        "direct_source_rank_work": [
+          8,
+          9
+        ],
+        "routing_covariance": [
+          10563891847,
+          10563891848
+        ],
+        "routing_self_energy": [
+          169570922851,
+          169570922852
+        ],
+        "net_compensation": [
+          168473616264,
+          168473616265
+        ],
+        "neutral_residual": [
+          -31121781,
+          -31121780
+        ],
+        "tie_floor": "1/98304"
+      },
+      "wrong_origin": {
+        "B": 128,
+        "D_bits": 4871,
+        "rank_energy": [
+          83328138522,
+          83328138523
+        ],
+        "rank_time_mismatch": [
+          8,
+          9
+        ],
+        "rank_successor_mismatch": [
+          0,
+          1
+        ],
+        "direct_source_rank_work": [
+          8,
+          9
+        ],
+        "routing_covariance": [
+          1249922891947,
+          1249922891948
+        ],
+        "routing_self_energy": [
+          18748855590820,
+          18748855590821
+        ],
+        "net_compensation": [
+          21248676951505,
+          21248676951506
+        ],
+        "neutral_residual": [
+          1628204,
+          1628205
+        ],
+        "tie_floor": "1/98304"
+      }
+    },
+    {
+      "raw": {
+        "B": 257,
+        "D_bits": 6632,
+        "rank_energy": [
+          373554780,
+          373554781
+        ],
+        "rank_time_mismatch": [
+          730191857,
+          730191858
+        ],
+        "rank_successor_mismatch": [
+          730191870,
+          730191871
+        ],
+        "direct_source_rank_work": [
+          0,
+          1
+        ],
+        "routing_covariance": [
+          5966495280,
+          5966495281
+        ],
+        "routing_self_energy": [
+          95675224731,
+          95675224732
+        ],
+        "net_compensation": [
+          95252624229,
+          95252624230
+        ],
+        "neutral_residual": [
+          -3844701,
+          -3844700
+        ],
+        "tie_floor": "1/396294"
+      },
+      "cofactor": {
+        "B": 257,
+        "D_bits": 2210,
+        "rank_energy": [
+          373554780,
+          373554781
+        ],
+        "rank_time_mismatch": [
+          730191857,
+          730191858
+        ],
+        "rank_successor_mismatch": [
+          730191870,
+          730191871
+        ],
+        "direct_source_rank_work": [
+          0,
+          1
+        ],
+        "routing_covariance": [
+          5966495280,
+          5966495281
+        ],
+        "routing_self_energy": [
+          95675224731,
+          95675224732
+        ],
+        "net_compensation": [
+          95252624229,
+          95252624230
+        ],
+        "neutral_residual": [
+          -3844701,
+          -3844700
+        ],
+        "tie_floor": "1/396294"
+      },
+      "wrong_origin": {
+        "B": 257,
+        "D_bits": 9703,
+        "rank_energy": [
+          83332044730,
+          83332044731
+        ],
+        "rank_time_mismatch": [
+          0,
+          1
+        ],
+        "rank_successor_mismatch": [
+          0,
+          1
+        ],
+        "direct_source_rank_work": [
+          0,
+          1
+        ],
+        "routing_covariance": [
+          1249980872809,
+          1249980872810
+        ],
+        "routing_self_energy": [
+          18749716119850,
+          18749716119851
+        ],
+        "net_compensation": [
+          21249671810059,
+          21249671810060
+        ],
+        "neutral_residual": [
+          403693,
+          403694
+        ],
+        "tie_floor": "1/396294"
+      }
+    },
+    {
+      "raw": {
+        "B": 512,
+        "D_bits": 13280,
+        "rank_energy": [
+          140590891,
+          140590892
+        ],
+        "rank_time_mismatch": [
+          254245073,
+          254245074
+        ],
+        "rank_successor_mismatch": [
+          254245077,
+          254245078
+        ],
+        "direct_source_rank_work": [
+          0,
+          1
+        ],
+        "routing_covariance": [
+          2240871029,
+          2240871030
+        ],
+        "routing_self_energy": [
+          35847425460,
+          35847425461
+        ],
+        "net_compensation": [
+          35860447481,
+          35860447482
+        ],
+        "neutral_residual": [
+          9770252,
+          9770253
+        ],
+        "tie_floor": "1/1572864"
+      },
+      "cofactor": {
+        "B": 512,
+        "D_bits": 4423,
+        "rank_energy": [
+          140590891,
+          140590892
+        ],
+        "rank_time_mismatch": [
+          254245073,
+          254245074
+        ],
+        "rank_successor_mismatch": [
+          254245077,
+          254245078
+        ],
+        "direct_source_rank_work": [
+          0,
+          1
+        ],
+        "routing_covariance": [
+          2240871029,
+          2240871030
+        ],
+        "routing_self_energy": [
+          35847425460,
+          35847425461
+        ],
+        "net_compensation": [
+          35860447481,
+          35860447482
+        ],
+        "neutral_residual": [
+          9770252,
+          9770253
+        ],
+        "tie_floor": "1/1572864"
+      },
+      "wrong_origin": {
+        "B": 512,
+        "D_bits": 19401,
+        "rank_energy": [
+          83333008662,
+          83333008663
+        ],
+        "rank_time_mismatch": [
+          0,
+          1
+        ],
+        "rank_successor_mismatch": [
+          0,
+          1
+        ],
+        "direct_source_rank_work": [
+          0,
+          1
+        ],
+        "routing_covariance": [
+          1249995180784,
+          1249995180785
+        ],
+        "routing_self_energy": [
+          18749928474426,
+          18749928474427
+        ],
+        "net_compensation": [
+          21249917310680,
+          21249917310681
+        ],
+        "neutral_residual": [
+          101687,
+          101688
+        ],
+        "tie_floor": "1/1572864"
+      }
+    },
+    {
+      "raw": {
+        "B": 1024,
+        "D_bits": 26672,
+        "rank_energy": [
+          138408405,
+          138408406
+        ],
+        "rank_time_mismatch": [
+          256830742,
+          256830743
+        ],
+        "rank_successor_mismatch": [
+          256830737,
+          256830738
+        ],
+        "direct_source_rank_work": [
+          0,
+          1
+        ],
+        "routing_covariance": [
+          2205753985,
+          2205753986
+        ],
+        "routing_self_energy": [
+          35287559032,
+          35287559033
+        ],
+        "net_compensation": [
+          35296568494,
+          35296568495
+        ],
+        "neutral_residual": [
+          2425058,
+          2425059
+        ],
+        "tie_floor": "1/6291456"
+      },
+      "cofactor": {
+        "B": 1024,
+        "D_bits": 8854,
+        "rank_energy": [
+          138408405,
+          138408406
+        ],
+        "rank_time_mismatch": [
+          256830742,
+          256830743
+        ],
+        "rank_successor_mismatch": [
+          256830737,
+          256830738
+        ],
+        "direct_source_rank_work": [
+          0,
+          1
+        ],
+        "routing_covariance": [
+          2205753985,
+          2205753986
+        ],
+        "routing_self_energy": [
+          35287559032,
+          35287559033
+        ],
+        "net_compensation": [
+          35296568494,
+          35296568495
+        ],
+        "neutral_residual": [
+          2425058,
+          2425059
+        ],
+        "tie_floor": "1/6291456"
+      }
+    },
+    {
+      "raw": {
+        "B": 2048,
+        "D_bits": 53130,
+        "rank_energy": [
+          30290067,
+          30290068
+        ],
+        "rank_time_mismatch": [
+          57520293,
+          57520294
+        ],
+        "rank_successor_mismatch": [
+          57520294,
+          57520295
+        ],
+        "direct_source_rank_work": [
+          0,
+          1
+        ],
+        "routing_covariance": [
+          482287550,
+          482287551
+        ],
+        "routing_self_energy": [
+          7710881531,
+          7710881532
+        ],
+        "net_compensation": [
+          7722320088,
+          7722320089
+        ],
+        "neutral_residual": [
+          -1647231,
+          -1647230
+        ],
+        "tie_floor": "1/25165824"
+      },
+      "cofactor": {
+        "B": 2048,
+        "D_bits": 17705,
+        "rank_energy": [
+          30290067,
+          30290068
+        ],
+        "rank_time_mismatch": [
+          57520293,
+          57520294
+        ],
+        "rank_successor_mismatch": [
+          57520294,
+          57520295
+        ],
+        "direct_source_rank_work": [
+          0,
+          1
+        ],
+        "routing_covariance": [
+          482287550,
+          482287551
+        ],
+        "routing_self_energy": [
+          7710881531,
+          7710881532
+        ],
+        "net_compensation": [
+          7722320088,
+          7722320089
+        ],
+        "neutral_residual": [
+          -1647231,
+          -1647230
+        ],
+        "tie_floor": "1/25165824"
+      }
+    }
+  ],
+  "atomic": {
+    "cycles": 30,
+    "roots": [
+      {
+        "q": 1,
+        "root": "1/15"
+      },
+      {
+        "q": 3,
+        "root": "1/45"
+      },
+      {
+        "q": 5,
+        "root": "1/75"
+      },
+      {
+        "q": 9,
+        "root": "1/135"
+      },
+      {
+        "q": 15,
+        "root": "1/225"
+      },
+      {
+        "q": 25,
+        "root": "1/375"
+      },
+      {
+        "q": 27,
+        "root": "1/405"
+      },
+      {
+        "q": 45,
+        "root": "1/675"
+      },
+      {
+        "q": 75,
+        "root": "1/1125"
+      },
+      {
+        "q": 81,
+        "root": "1/1215"
+      }
+    ],
+    "fixed_point_mixture": "7/90",
+    "near_atomic": [
+      {
+        "N": 8,
+        "rank_energy": [
+          81871110945,
+          81871110946
+        ],
+        "mismatch": [
+          17601996,
+          17601997
+        ]
+      },
+      {
+        "N": 16,
+        "rank_energy": [
+          82967286289,
+          82967286290
+        ],
+        "mismatch": [
+          1113221,
+          1113222
+        ]
+      },
+      {
+        "N": 64,
+        "rank_energy": [
+          83310445790,
+          83310445791
+        ],
+        "mismatch": [
+          4364,
+          4365
+        ]
+      },
+      {
+        "N": 256,
+        "rank_energy": [
+          83331902824,
+          83331902825
+        ],
+        "mismatch": [
+          17,
+          18
+        ]
+      }
+    ]
+  },
+  "nonatomic": [
+    {
+      "law": "haar",
+      "rank_variance": "0",
+      "rank_mismatch": "0"
+    },
+    {
+      "law": "biased_full_support",
+      "rank_variance": "4579/18099492",
+      "rank_mismatch": "750/1508291"
+    },
+    {
+      "law": "singular_two_digit",
+      "rank_variance": "98/1581",
+      "rank_mismatch": "3773/25296"
+    },
+    {
+      "law": "mixture_delta_haar",
+      "rank_mismatch": "5/432"
+    }
+  ],
+  "reference": {
+    "piecewise_controls": 6,
+    "reference": [
+      {
+        "B": 4,
+        "V": [
+          15625000000,
+          15625000000
+        ],
+        "VT": [
+          15625000000,
+          15625000000
+        ],
+        "cross": [
+          -1466954430,
+          -1466954429
+        ],
+        "mismatch": [
+          34183908858,
+          34183908859
+        ],
+        "reference_mismatch_leading": [
+          29296875000,
+          29296875000
+        ]
+      },
+      {
+        "B": 8,
+        "V": [
+          9114583333,
+          9114583334
+        ],
+        "VT": [
+          9114583333,
+          9114583334
+        ],
+        "cross": [
+          -429833144,
+          -429833143
+        ],
+        "mismatch": [
+          19088832953,
+          19088832954
+        ],
+        "reference_mismatch_leading": [
+          17089843750,
+          17089843750
+        ]
+      },
+      {
+        "B": 16,
+        "V": [
+          4882812500,
+          4882812500
+        ],
+        "VT": [
+          4882812500,
+          4882812500
+        ],
+        "cross": [
+          5508664,
+          5508665
+        ],
+        "mismatch": [
+          9754607671,
+          9754607672
+        ],
+        "reference_mismatch_leading": [
+          9155273437,
+          9155273438
+        ]
+      },
+      {
+        "B": 31,
+        "V": [
+          2601456815,
+          2601456816
+        ],
+        "VT": [
+          2601456815,
+          2601456816
+        ],
+        "cross": [
+          76455384,
+          76455385
+        ],
+        "mismatch": [
+          5050002862,
+          5050002863
+        ],
+        "reference_mismatch_leading": [
+          4877731529,
+          4877731530
+        ]
+      }
+    ]
+  },
+  "enclosure_units": "1e-12"
+}

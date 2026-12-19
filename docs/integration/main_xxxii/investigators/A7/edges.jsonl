@@ -1,0 +1,70 @@
+{"src": "collatz-frontier:LANE-OBL", "dst": "collatz-frontier:FO-01-04", "type": "requires", "evidence": "docs/COLLATZ_FRONTIER.md:21-30", "proved": true}
+{"src": "collatz-frontier:DI-SELECT", "dst": "collatz-frontier:DI-CLOCK", "type": "contradicts", "evidence": "limits inference from DI-CLOCK to individual coverage", "proved": true}
+{"src": "collatz-frontier:XC-C1", "dst": "collatz-frontier:FSM_4", "type": "requires", "evidence": "XC-08", "proved": false}
+{"src": "collatz-frontier:RN-72", "dst": "collatz-frontier:RN-71", "type": "contradicts", "evidence": "local descent at 2308 is not source-below (RN-72)", "proved": true}
+{"src": "collatz-frontier:A7-A1-EQUIV", "dst": "collatz-frontier:SX-01", "type": "requires", "evidence": "FRONTIER.md:113", "proved": true}
+{"src": "collatz-frontier:A7-A1-EQUIV", "dst": "collatz-frontier:COLLATZ", "type": "equivalent_to", "evidence": "auditor proof", "proved": true}
+{"src": "collatz-frontier:CP-05", "dst": "collatz-frontier:COLLATZ", "type": "supplies_bound_for", "evidence": "sufficiency reductions", "proved": true}
+{"src": "collatz-frontier:FO-01-04", "dst": "collatz-frontier:COLLATZ", "type": "supplies_bound_for", "evidence": "sufficiency reductions", "proved": true}
+{"src": "collatz-frontier:LANE-OBL", "dst": "collatz-frontier:COLLATZ", "type": "equivalent_to", "evidence": "via FO-01-04", "proved": true}
+{"src": "collatz-frontier:XC-03", "dst": "collatz-frontier:COLLATZ", "type": "equivalent_to", "evidence": "XC-03", "proved": true}
+{"src": "collatz-frontier:GA-44", "dst": "collatz-frontier:COLLATZ", "type": "equivalent_to", "evidence": "GA-44", "proved": true}
+{"src": "collatz-frontier:RO-03-05", "dst": "collatz-frontier:COLLATZ", "type": "equivalent_to", "evidence": "RO-05 criterion", "proved": true}
+{"src": "collatz-frontier:RN-68-69", "dst": "collatz-frontier:COLLATZ", "type": "equivalent_to", "evidence": "RN-69 inf criterion", "proved": true}
+{"src": "collatz-frontier:OR-07", "dst": "collatz-frontier:COLLATZ", "type": "specializes", "evidence": "cycle part", "proved": true}
+{"src": "collatz-frontier:MXXIX-RECORDS", "dst": "collatz-frontier:LANE-OBL", "type": "contradicts", "evidence": "one-step DG-101 induction cannot cover the lane", "proved": true}
+{"src": "collatz-frontier:MXXIX-JOINDEPTH", "dst": "collatz-frontier:MXXIX-RECORDS", "type": "generalizes", "evidence": "depth bound for arbitrary smaller z", "proved": true}
+{"src": "collatz-frontier:MXXIX-BUDGET", "dst": "collatz-frontier:MXXIX-JOINDEPTH", "type": "specializes", "evidence": "budget defeat uses the depth construction", "proved": true}
+{"src": "collatz-frontier:MXXIX-EXCESS", "dst": "collatz-frontier:MXXIX-JOINDEPTH", "type": "requires", "evidence": "", "proved": true}
+{"src": "collatz-frontier:SX-01", "dst": "collatz-frontier:RN-71", "type": "generalizes", "evidence": "SX-01 dominance", "proved": true}
+{"src": "collatz-frontier:RN-71", "dst": "collatz-frontier:RN-70", "type": "requires", "evidence": "", "proved": true}
+{"src": "collatz-frontier:RN-70", "dst": "collatz-frontier:RN-68-69", "type": "requires", "evidence": "", "proved": true}
+{"src": "collatz-frontier:RN-06", "dst": "collatz-frontier:RN-03", "type": "requires", "evidence": "", "proved": true}
+{"src": "collatz-frontier:RN-04", "dst": "collatz-frontier:RN-03", "type": "requires", "evidence": "", "proved": true}
+{"src": "collatz-frontier:OR-06", "dst": "collatz-frontier:OR-04", "type": "requires", "evidence": "", "proved": true}
+{"src": "collatz-frontier:OR-05", "dst": "collatz-frontier:OR-04", "type": "supplies_bound_for", "evidence": "mechanical family", "proved": true}
+{"src": "collatz-frontier:DG-129", "dst": "collatz-frontier:NV-01", "type": "generalizes", "evidence": "obstruction group refines integrality", "proved": true}
+{"src": "collatz-frontier:DG-ROT", "dst": "collatz-frontier:DG-129", "type": "requires", "evidence": "", "proved": true}
+{"src": "collatz-frontier:DG-REP", "dst": "collatz-frontier:DG-129", "type": "requires", "evidence": "", "proved": true}
+{"src": "collatz-frontier:DG-APERTURE", "dst": "collatz-frontier:DG-129", "type": "requires", "evidence": "", "proved": true}
+{"src": "collatz-frontier:HURWITZ-DET", "dst": "collatz-frontier:NV-01", "type": "equivalent_to", "evidence": "audit: relabeling", "proved": true}
+{"src": "collatz-frontier:NV-VERDICT", "dst": "collatz-frontier:NV-08-10", "type": "requires", "evidence": "", "proved": true}
+{"src": "collatz-frontier:GA-31-34", "dst": "collatz-frontier:GA-38/RO-01", "type": "implements", "evidence": "jet compiler of P_w", "proved": true}
+{"src": "collatz-frontier:GA-40-42", "dst": "collatz-frontier:GA-38/RO-01", "type": "implements", "evidence": "", "proved": true}
+{"src": "collatz-frontier:GA-43-CX", "dst": "collatz-frontier:GA-40-42", "type": "contradicts", "evidence": "negative rapidity ≠ descent", "proved": true}
+{"src": "collatz-frontier:XC-14", "dst": "collatz-frontier:FSM_4", "type": "suggests_connection", "evidence": "closes a route to FSM_4 without refuting it", "proved": true}
+{"src": "collatz-frontier:MXXIX-PARTITION", "dst": "collatz-frontier:MXXIX-WAVEFRONT", "type": "requires", "evidence": "", "proved": true}
+{"src": "collatz-frontier:MXXIX-O1COND", "dst": "collatz-frontier:MXXIX-PARTITION", "type": "generalizes", "evidence": "conditional", "proved": false}
+{"src": "collatz-frontier:CY-CLOCKID", "dst": "collatz-frontier:CY-DEBT", "type": "supplies_bound_for", "evidence": "", "proved": true}
+{"src": "collatz-frontier:CY-PORTS", "dst": "collatz-frontier:CY-CLOCKID", "type": "requires", "evidence": "", "proved": true}
+{"src": "collatz-frontier:DI-SELECT", "dst": "collatz-frontier:DI-CLOCK", "type": "contradicts", "evidence": "selection control", "proved": true}
+{"src": "collatz-frontier:RO-13-21", "dst": "collatz-frontier:RO-22", "type": "suggests_connection", "evidence": "", "proved": true}
+{"src": "collatz-frontier:RO-24/XC-02", "dst": "collatz-frontier:XC-03", "type": "requires", "evidence": "", "proved": true}
+{"src": "collatz-frontier:RO24-UCJ4-CERT", "dst": "collatz-frontier:RO-24/XC-02", "type": "verifies", "evidence": "finite", "proved": true}
+{"src": "collatz-frontier:XC-04", "dst": "collatz-frontier:COLLATZ", "type": "specializes", "evidence": "divergence part per seed", "proved": true}
+{"src": "collatz-frontier:UC-J1-J3", "dst": "collatz-frontier:XC-03", "type": "suggests_connection", "evidence": "UC-J4 fixed-floor estimate equivalent to Collatz", "proved": true}
+{"src": "collatz-frontier:CD-01-07", "dst": "collatz-frontier:GA-44", "type": "contradicts", "evidence": "density one does not give pointwise coverage", "proved": true}
+{"src": "collatz-frontier:OM-T7", "dst": "collatz-frontier:OM-Z-T", "type": "supplies_bound_for", "evidence": "", "proved": false}
+{"src": "collatz-frontier:RN-02", "dst": "collatz-frontier:RN-04", "type": "suggests_connection", "evidence": "both restrict least counterexample residues", "proved": true}
+{"src": "collatz-frontier:RN-07", "dst": "collatz-frontier:RN-06", "type": "suggests_connection", "evidence": "reference drift vs pathwise Mersenne growth", "proved": true}
+{"src": "collatz-frontier:DRCS-05", "dst": "collatz-frontier:DCP-01-03", "type": "specializes", "evidence": "", "proved": true}
+{"src": "collatz-frontier:DRCS-11", "dst": "collatz-frontier:DCP-01-03", "type": "suggests_connection", "evidence": "no continuous chart Z2→Z3", "proved": true}
+{"src": "collatz-frontier:SX-02", "dst": "collatz-frontier:A7-A1-EQUIV", "type": "suggests_connection", "evidence": "statistic does not measure A.1", "proved": false}
+{"src": "ehhs-frontier:NO-PHYS-INSTR", "dst": "ehhs-frontier:WE-VACUITY", "type": "requires", "evidence": "", "proved": true}
+{"src": "ehhs-frontier:PD06-PV03", "dst": "ehhs-frontier:WE-VACUITY", "type": "requires", "evidence": "", "proved": true}
+{"src": "ehhs-frontier:PD-01-04", "dst": "ehhs-frontier:WE-VACUITY", "type": "requires", "evidence": "PD-03/04 nonzero only if W_E>0", "proved": true}
+{"src": "ehhs-frontier:FLYWHEEL-VERDICT", "dst": "ehhs-frontier:XP-07/12/14", "type": "requires", "evidence": "", "proved": true}
+{"src": "ehhs-frontier:FW-07", "dst": "ehhs-frontier:WE-VACUITY", "type": "requires", "evidence": "", "proved": true}
+{"src": "ehhs-frontier:UR-13-17", "dst": "ehhs-frontier:WE-VACUITY", "type": "requires", "evidence": "", "proved": true}
+{"src": "ehhs-frontier:GL1-4/O459-O471", "dst": "ehhs-frontier:CV1-2/O397-398", "type": "generalizes", "evidence": "1+1 → 2+1 frame maps", "proved": true}
+{"src": "ehhs-frontier:CV9/O408", "dst": "ehhs-frontier:CV1-2/O397-398", "type": "suggests_connection", "evidence": "interpretive overlay", "proved": false}
+{"src": "ehhs-frontier:CT-07-ESU", "dst": "ehhs-frontier:GEO-CLOCKREACH", "type": "suggests_connection", "evidence": "same CT clock family", "proved": true}
+{"src": "ehhs-frontier:RE-01-04", "dst": "ehhs-frontier:NON-CLAIMS", "type": "specializes", "evidence": "", "proved": true}
+{"src": "ehhs-frontier:PH-09", "dst": "ehhs-frontier:NON-CLAIMS", "type": "specializes", "evidence": "", "proved": true}
+{"src": "ehhs-frontier:GA-43/GA-07", "dst": "collatz-frontier:GA-43-CX", "type": "suggests_connection", "evidence": "boost algebra on Collatz slope", "proved": true}
+{"src": "ehhs-frontier:XP-C1/NS-03", "dst": "ehhs-frontier:UR-13-17", "type": "supplies_bound_for", "evidence": "UR-06 dwell constant inherits NS-03", "proved": false}
+{"src": "ehhs-frontier:FW-06", "dst": "ehhs-frontier:UR-13-17", "type": "suggests_connection", "evidence": "shared NS-05 measure limits", "proved": false}
+{"src": "ehhs-frontier:PBR-01-03", "dst": "ehhs-frontier:PX-09-10", "type": "suggests_connection", "evidence": "arithmetic TFD reused in PONTIS EX CUCC", "proved": true}
+{"src": "ehhs-frontier:WE-VACUITY", "dst": "collatz-frontier:COLLATZ", "type": "equivalent_to", "evidence": "W_E>0 iff divergent orbit (part of ¬Collatz)", "proved": true}
+{"src": "side-branches:KAN-TAG@343f95e5", "dst": "side-branches:E40-DELAY@343f95e5", "type": "suggests_connection", "evidence": "same reconciliation document", "proved": true}
+{"src": "side-branches:OPS-R3@cae35ef9", "dst": "side-branches:ABC-DEC-03@35a7ce61", "type": "suggests_connection", "evidence": "both pf3 lanes", "proved": false}

@@ -1,0 +1,1745 @@
+{
+  "parent": "c816f48b1e4052db7a2dc9c4e7ddaf66fc1475bc",
+  "lambda_fourth": [
+    2177,
+    528
+  ],
+  "lambda_eighth": [
+    9478657,
+    2298912
+  ],
+  "norm_lambda": -1,
+  "conductors": [
+    {
+      "depth": 1,
+      "q": 3,
+      "radix_order": 1,
+      "quadratic_order": 8,
+      "eta": [
+        1,
+        0
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 2,
+      "q": 9,
+      "radix_order": 3,
+      "quadratic_order": 24,
+      "eta": [
+        1,
+        6
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 3,
+      "q": 27,
+      "radix_order": 9,
+      "quadratic_order": 72,
+      "eta": [
+        10,
+        24
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 4,
+      "q": 81,
+      "radix_order": 27,
+      "quadratic_order": 216,
+      "eta": [
+        37,
+        51
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 5,
+      "q": 243,
+      "radix_order": 81,
+      "quadratic_order": 648,
+      "eta": [
+        199,
+        132
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 6,
+      "q": 729,
+      "radix_order": 243,
+      "quadratic_order": 1944,
+      "eta": [
+        199,
+        375
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 7,
+      "q": 2187,
+      "radix_order": 729,
+      "quadratic_order": 5832,
+      "eta": [
+        199,
+        375
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 8,
+      "q": 6561,
+      "radix_order": 2187,
+      "quadratic_order": 17496,
+      "eta": [
+        4573,
+        2562
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 9,
+      "q": 19683,
+      "radix_order": 6561,
+      "quadratic_order": 52488,
+      "eta": [
+        11134,
+        15684
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 10,
+      "q": 59049,
+      "radix_order": 19683,
+      "quadratic_order": 157464,
+      "eta": [
+        30817,
+        55050
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 11,
+      "q": 177147,
+      "radix_order": 59049,
+      "quadratic_order": 472392,
+      "eta": [
+        89866,
+        173148
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 12,
+      "q": 531441,
+      "radix_order": 177147,
+      "quadratic_order": 1417176,
+      "eta": [
+        444160,
+        173148
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 13,
+      "q": 1594323,
+      "radix_order": 531441,
+      "quadratic_order": 4251528,
+      "eta": [
+        1507042,
+        704589
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 14,
+      "q": 4782969,
+      "radix_order": 1594323,
+      "quadratic_order": 12754584,
+      "eta": [
+        4695688,
+        2298912
+      ],
+      "norm": 1
+    },
+    {
+      "depth": 15,
+      "q": 14348907,
+      "radix_order": 4782969,
+      "quadratic_order": 38263752,
+      "eta": [
+        9478657,
+        2298912
+      ],
+      "norm": 1
+    }
+  ],
+  "binary_root": [
+    {
+      "k": 3,
+      "s": 1
+    },
+    {
+      "k": 4,
+      "s": 9
+    },
+    {
+      "k": 8,
+      "s": 233
+    },
+    {
+      "k": 16,
+      "s": 9961
+    },
+    {
+      "k": 32,
+      "s": 869476073
+    },
+    {
+      "k": 64,
+      "s": 9629331466073876201
+    }
+  ],
+  "binding_delta_bounds": [
+    "1190604554792015761055267/9671406556917033397649408",
+    "297651138698003940263817/2417851639229258349412352"
+  ],
+  "at_birth": [
+    {
+      "N": 1,
+      "depth": 1,
+      "source_unit": 1,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 1,
+      "radix_index": 0,
+      "binary_bits": 12,
+      "binary_source": 3553,
+      "period": 4096,
+      "exponent": 3553,
+      "binary_modulus": 131072,
+      "binary_lift": 118561,
+      "ternary_modulus": 3,
+      "ternary_lift": [
+        1,
+        0
+      ]
+    },
+    {
+      "N": 2,
+      "depth": 2,
+      "source_unit": 1,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 5,
+      "radix_index": 2,
+      "binary_bits": 12,
+      "binary_source": 3070,
+      "period": 12288,
+      "exponent": 7166,
+      "binary_modulus": 131072,
+      "binary_lift": 39487,
+      "ternary_modulus": 9,
+      "ternary_lift": [
+        8,
+        6
+      ]
+    },
+    {
+      "N": 7,
+      "depth": 3,
+      "source_unit": 4,
+      "orientation": -1,
+      "collatz_gap": 3,
+      "collatz_y": 5,
+      "radix_index": 3,
+      "binary_bits": 12,
+      "binary_source": 2907,
+      "period": 36864,
+      "exponent": 15195,
+      "binary_modulus": 131072,
+      "binary_lift": 79775,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        26,
+        9
+      ]
+    },
+    {
+      "N": 11,
+      "depth": 4,
+      "source_unit": 7,
+      "orientation": 1,
+      "collatz_gap": 6,
+      "collatz_y": 1,
+      "radix_index": 23,
+      "binary_bits": 12,
+      "binary_source": 71,
+      "period": 110592,
+      "exponent": 24647,
+      "binary_modulus": 131072,
+      "binary_lift": 49633,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        10,
+        12
+      ]
+    },
+    {
+      "N": 61,
+      "depth": 5,
+      "source_unit": 139,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 91,
+      "radix_index": 37,
+      "binary_bits": 12,
+      "binary_source": 725,
+      "period": 331776,
+      "exponent": 242389,
+      "binary_modulus": 131072,
+      "binary_lift": 37281,
+      "ternary_modulus": 243,
+      "ternary_lift": [
+        118,
+        105
+      ]
+    },
+    {
+      "N": 92,
+      "depth": 6,
+      "source_unit": 547,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 275,
+      "radix_index": 22,
+      "binary_bits": 12,
+      "binary_source": 1620,
+      "period": 995328,
+      "exponent": 18004,
+      "binary_modulus": 131072,
+      "binary_lift": 98687,
+      "ternary_modulus": 729,
+      "ternary_lift": [
+        557,
+        309
+      ]
+    },
+    {
+      "N": 547,
+      "depth": 7,
+      "source_unit": 1840,
+      "orientation": 1,
+      "collatz_gap": 4,
+      "collatz_y": 205,
+      "radix_index": 77,
+      "binary_bits": 12,
+      "binary_source": 2191,
+      "period": 2985984,
+      "exponent": 2439311,
+      "binary_modulus": 131072,
+      "binary_lift": 62177,
+      "ternary_modulus": 2187,
+      "ternary_lift": [
+        1063,
+        417
+      ]
+    },
+    {
+      "N": 821,
+      "depth": 8,
+      "source_unit": 6136,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 1231,
+      "radix_index": 366,
+      "binary_bits": 12,
+      "binary_source": 2685,
+      "period": 8957952,
+      "exponent": 7867005,
+      "binary_modulus": 131072,
+      "binary_lift": 85665,
+      "ternary_modulus": 6561,
+      "ternary_lift": [
+        3970,
+        1467
+      ]
+    },
+    {
+      "N": 4921,
+      "depth": 9,
+      "source_unit": 6214,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 7381,
+      "radix_index": 5545,
+      "binary_bits": 12,
+      "binary_source": 2249,
+      "period": 26873856,
+      "exponent": 25409737,
+      "binary_modulus": 131072,
+      "binary_lift": 46113,
+      "ternary_modulus": 19683,
+      "ternary_lift": [
+        16156,
+        18087
+      ]
+    },
+    {
+      "N": 7382,
+      "depth": 10,
+      "source_unit": 17071,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 22145,
+      "radix_index": 11119,
+      "binary_bits": 12,
+      "binary_source": 3674,
+      "period": 80621568,
+      "exponent": 42073690,
+      "binary_modulus": 131072,
+      "binary_lift": 127679,
+      "ternary_modulus": 59049,
+      "ternary_lift": [
+        35549,
+        9543
+      ]
+    }
+  ],
+  "active_addresses": [
+    {
+      "N": 1,
+      "depth": 1,
+      "source_unit": 1,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 1,
+      "radix_index": 0,
+      "binary_bits": 8,
+      "binary_source": 225,
+      "period": 256,
+      "exponent": 225,
+      "binary_modulus": 8192,
+      "binary_lift": 3873,
+      "ternary_modulus": 3,
+      "ternary_lift": [
+        1,
+        0
+      ]
+    },
+    {
+      "N": 2,
+      "depth": 2,
+      "source_unit": 1,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 5,
+      "radix_index": 2,
+      "binary_bits": 8,
+      "binary_source": 254,
+      "period": 768,
+      "exponent": 254,
+      "binary_modulus": 8192,
+      "binary_lift": 6719,
+      "ternary_modulus": 9,
+      "ternary_lift": [
+        8,
+        6
+      ]
+    },
+    {
+      "N": 3,
+      "depth": 2,
+      "source_unit": 4,
+      "orientation": 1,
+      "collatz_gap": 4,
+      "collatz_y": 1,
+      "radix_index": 1,
+      "binary_bits": 8,
+      "binary_source": 47,
+      "period": 768,
+      "exponent": 559,
+      "binary_modulus": 8192,
+      "binary_lift": 1761,
+      "ternary_modulus": 9,
+      "ternary_lift": [
+        1,
+        6
+      ]
+    },
+    {
+      "N": 4,
+      "depth": 2,
+      "source_unit": 7,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 11,
+      "radix_index": 0,
+      "binary_bits": 8,
+      "binary_source": 12,
+      "period": 768,
+      "exponent": 12,
+      "binary_modulus": 8192,
+      "binary_lift": 4735,
+      "ternary_modulus": 9,
+      "ternary_lift": [
+        8,
+        0
+      ]
+    },
+    {
+      "N": 5,
+      "depth": 2,
+      "source_unit": 5,
+      "orientation": -1,
+      "collatz_gap": 2,
+      "collatz_y": 7,
+      "radix_index": 2,
+      "binary_bits": 8,
+      "binary_source": 109,
+      "period": 768,
+      "exponent": 365,
+      "binary_modulus": 8192,
+      "binary_lift": 863,
+      "ternary_modulus": 9,
+      "ternary_lift": [
+        8,
+        6
+      ]
+    },
+    {
+      "N": 6,
+      "depth": 1,
+      "source_unit": 2,
+      "orientation": 1,
+      "collatz_gap": 1,
+      "collatz_y": 17,
+      "radix_index": 0,
+      "binary_bits": 8,
+      "binary_source": 234,
+      "period": 256,
+      "exponent": 234,
+      "binary_modulus": 8192,
+      "binary_lift": 3905,
+      "ternary_modulus": 3,
+      "ternary_lift": [
+        1,
+        0
+      ]
+    },
+    {
+      "N": 7,
+      "depth": 3,
+      "source_unit": 4,
+      "orientation": -1,
+      "collatz_gap": 3,
+      "collatz_y": 5,
+      "radix_index": 3,
+      "binary_bits": 8,
+      "binary_source": 91,
+      "period": 2304,
+      "exponent": 1371,
+      "binary_modulus": 8192,
+      "binary_lift": 6047,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        26,
+        9
+      ]
+    },
+    {
+      "N": 8,
+      "depth": 3,
+      "source_unit": 10,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 23,
+      "radix_index": 8,
+      "binary_bits": 8,
+      "binary_source": 88,
+      "period": 2304,
+      "exponent": 1880,
+      "binary_modulus": 8192,
+      "binary_lift": 7423,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        17,
+        24
+      ]
+    },
+    {
+      "N": 9,
+      "depth": 3,
+      "source_unit": 7,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 13,
+      "radix_index": 7,
+      "binary_bits": 8,
+      "binary_source": 185,
+      "period": 2304,
+      "exponent": 1465,
+      "binary_modulus": 8192,
+      "binary_lift": 545,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        10,
+        6
+      ]
+    },
+    {
+      "N": 10,
+      "depth": 3,
+      "source_unit": 13,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 29,
+      "radix_index": 5,
+      "binary_bits": 8,
+      "binary_source": 22,
+      "period": 2304,
+      "exponent": 1814,
+      "binary_modulus": 8192,
+      "binary_lift": 7999,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        17,
+        15
+      ]
+    },
+    {
+      "N": 11,
+      "depth": 4,
+      "source_unit": 7,
+      "orientation": 1,
+      "collatz_gap": 6,
+      "collatz_y": 1,
+      "radix_index": 23,
+      "binary_bits": 8,
+      "binary_source": 71,
+      "period": 6912,
+      "exponent": 3911,
+      "binary_modulus": 8192,
+      "binary_lift": 481,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        10,
+        12
+      ]
+    },
+    {
+      "N": 12,
+      "depth": 4,
+      "source_unit": 4,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 35,
+      "radix_index": 16,
+      "binary_bits": 8,
+      "binary_source": 228,
+      "period": 6912,
+      "exponent": 5092,
+      "binary_modulus": 8192,
+      "binary_lift": 8063,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        17,
+        21
+      ]
+    },
+    {
+      "N": 13,
+      "depth": 4,
+      "source_unit": 37,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 19,
+      "radix_index": 15,
+      "binary_bits": 8,
+      "binary_source": 197,
+      "period": 6912,
+      "exponent": 3525,
+      "binary_modulus": 8192,
+      "binary_lift": 8097,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        1,
+        9
+      ]
+    },
+    {
+      "N": 14,
+      "depth": 4,
+      "source_unit": 37,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 41,
+      "radix_index": 23,
+      "binary_bits": 8,
+      "binary_source": 130,
+      "period": 6912,
+      "exponent": 6530,
+      "binary_modulus": 8192,
+      "binary_lift": 1471,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        71,
+        69
+      ]
+    },
+    {
+      "N": 15,
+      "depth": 4,
+      "source_unit": 43,
+      "orientation": -1,
+      "collatz_gap": 3,
+      "collatz_y": 11,
+      "radix_index": 18,
+      "binary_bits": 8,
+      "binary_source": 243,
+      "period": 6912,
+      "exponent": 4851,
+      "binary_modulus": 8192,
+      "binary_lift": 3231,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        80,
+        54
+      ]
+    },
+    {
+      "N": 16,
+      "depth": 4,
+      "source_unit": 22,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 47,
+      "radix_index": 5,
+      "binary_bits": 8,
+      "binary_source": 176,
+      "period": 6912,
+      "exponent": 4784,
+      "binary_modulus": 8192,
+      "binary_lift": 6655,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        71,
+        15
+      ]
+    },
+    {
+      "N": 17,
+      "depth": 4,
+      "source_unit": 28,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 25,
+      "radix_index": 7,
+      "binary_bits": 8,
+      "binary_source": 145,
+      "period": 6912,
+      "exponent": 1681,
+      "binary_modulus": 8192,
+      "binary_lift": 5409,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        64,
+        6
+      ]
+    },
+    {
+      "N": 18,
+      "depth": 4,
+      "source_unit": 70,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 53,
+      "radix_index": 8,
+      "binary_bits": 8,
+      "binary_source": 46,
+      "period": 6912,
+      "exponent": 5678,
+      "binary_modulus": 8192,
+      "binary_lift": 1087,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        44,
+        78
+      ]
+    },
+    {
+      "N": 19,
+      "depth": 4,
+      "source_unit": 13,
+      "orientation": 1,
+      "collatz_gap": 4,
+      "collatz_y": 7,
+      "radix_index": 2,
+      "binary_bits": 8,
+      "binary_source": 95,
+      "period": 6912,
+      "exponent": 6239,
+      "binary_modulus": 8192,
+      "binary_lift": 7393,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        64,
+        48
+      ]
+    },
+    {
+      "N": 20,
+      "depth": 4,
+      "source_unit": 37,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 59,
+      "radix_index": 20,
+      "binary_bits": 8,
+      "binary_source": 188,
+      "period": 6912,
+      "exponent": 3260,
+      "binary_modulus": 8192,
+      "binary_lift": 3199,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        17,
+        6
+      ]
+    },
+    {
+      "N": 21,
+      "depth": 4,
+      "source_unit": 79,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 31,
+      "radix_index": 25,
+      "binary_bits": 8,
+      "binary_source": 29,
+      "period": 6912,
+      "exponent": 2077,
+      "binary_modulus": 8192,
+      "binary_lift": 673,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        64,
+        33
+      ]
+    },
+    {
+      "N": 22,
+      "depth": 4,
+      "source_unit": 22,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 65,
+      "radix_index": 11,
+      "binary_bits": 8,
+      "binary_source": 26,
+      "period": 6912,
+      "exponent": 794,
+      "binary_modulus": 8192,
+      "binary_lift": 6847,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        17,
+        60
+      ]
+    },
+    {
+      "N": 23,
+      "depth": 4,
+      "source_unit": 73,
+      "orientation": -1,
+      "collatz_gap": 3,
+      "collatz_y": 17,
+      "radix_index": 21,
+      "binary_bits": 8,
+      "binary_source": 139,
+      "period": 6912,
+      "exponent": 5259,
+      "binary_modulus": 8192,
+      "binary_lift": 415,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        80,
+        36
+      ]
+    },
+    {
+      "N": 24,
+      "depth": 4,
+      "source_unit": 22,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 71,
+      "radix_index": 16,
+      "binary_bits": 8,
+      "binary_source": 8,
+      "period": 6912,
+      "exponent": 2824,
+      "binary_modulus": 8192,
+      "binary_lift": 5887,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        17,
+        21
+      ]
+    },
+    {
+      "N": 25,
+      "depth": 4,
+      "source_unit": 46,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 37,
+      "radix_index": 21,
+      "binary_bits": 8,
+      "binary_source": 105,
+      "period": 6912,
+      "exponent": 1641,
+      "binary_modulus": 8192,
+      "binary_lift": 2081,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        1,
+        45
+      ]
+    },
+    {
+      "N": 26,
+      "depth": 4,
+      "source_unit": 7,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 77,
+      "radix_index": 10,
+      "binary_bits": 8,
+      "binary_source": 70,
+      "period": 6912,
+      "exponent": 3142,
+      "binary_modulus": 8192,
+      "binary_lift": 2367,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        44,
+        57
+      ]
+    },
+    {
+      "N": 27,
+      "depth": 4,
+      "source_unit": 58,
+      "orientation": -1,
+      "collatz_gap": 5,
+      "collatz_y": 5,
+      "radix_index": 3,
+      "binary_bits": 8,
+      "binary_source": 119,
+      "period": 6912,
+      "exponent": 4215,
+      "binary_modulus": 8192,
+      "binary_lift": 2079,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        80,
+        63
+      ]
+    },
+    {
+      "N": 28,
+      "depth": 4,
+      "source_unit": 64,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 83,
+      "radix_index": 19,
+      "binary_bits": 8,
+      "binary_source": 148,
+      "period": 6912,
+      "exponent": 3988,
+      "binary_modulus": 8192,
+      "binary_lift": 6527,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        44,
+        3
+      ]
+    },
+    {
+      "N": 29,
+      "depth": 4,
+      "source_unit": 61,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 43,
+      "radix_index": 6,
+      "binary_bits": 8,
+      "binary_source": 117,
+      "period": 6912,
+      "exponent": 1653,
+      "binary_modulus": 8192,
+      "binary_lift": 1441,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        1,
+        36
+      ]
+    },
+    {
+      "N": 30,
+      "depth": 4,
+      "source_unit": 58,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 89,
+      "radix_index": 25,
+      "binary_bits": 8,
+      "binary_source": 178,
+      "period": 6912,
+      "exponent": 2482,
+      "binary_modulus": 8192,
+      "binary_lift": 4031,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        17,
+        48
+      ]
+    },
+    {
+      "N": 31,
+      "depth": 4,
+      "source_unit": 10,
+      "orientation": -1,
+      "collatz_gap": 3,
+      "collatz_y": 23,
+      "radix_index": 17,
+      "binary_bits": 8,
+      "binary_source": 35,
+      "period": 6912,
+      "exponent": 2339,
+      "binary_modulus": 8192,
+      "binary_lift": 5791,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        44,
+        24
+      ]
+    },
+    {
+      "N": 32,
+      "depth": 4,
+      "source_unit": 34,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 95,
+      "radix_index": 16,
+      "binary_bits": 8,
+      "binary_source": 96,
+      "period": 6912,
+      "exponent": 6496,
+      "binary_modulus": 8192,
+      "binary_lift": 5119,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        17,
+        21
+      ]
+    },
+    {
+      "N": 33,
+      "depth": 4,
+      "source_unit": 13,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 49,
+      "radix_index": 6,
+      "binary_bits": 8,
+      "binary_source": 65,
+      "period": 6912,
+      "exponent": 2625,
+      "binary_modulus": 8192,
+      "binary_lift": 6945,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        1,
+        36
+      ]
+    },
+    {
+      "N": 34,
+      "depth": 4,
+      "source_unit": 70,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 101,
+      "radix_index": 3,
+      "binary_bits": 8,
+      "binary_source": 94,
+      "period": 6912,
+      "exponent": 5214,
+      "binary_modulus": 8192,
+      "binary_lift": 3647,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        80,
+        63
+      ]
+    },
+    {
+      "N": 35,
+      "depth": 4,
+      "source_unit": 67,
+      "orientation": 1,
+      "collatz_gap": 4,
+      "collatz_y": 13,
+      "radix_index": 18,
+      "binary_bits": 8,
+      "binary_source": 143,
+      "period": 6912,
+      "exponent": 1935,
+      "binary_modulus": 8192,
+      "binary_lift": 4833,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        1,
+        27
+      ]
+    },
+    {
+      "N": 36,
+      "depth": 4,
+      "source_unit": 46,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 107,
+      "radix_index": 6,
+      "binary_bits": 8,
+      "binary_source": 108,
+      "period": 6912,
+      "exponent": 3948,
+      "binary_modulus": 8192,
+      "binary_lift": 1663,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        80,
+        45
+      ]
+    },
+    {
+      "N": 37,
+      "depth": 4,
+      "source_unit": 34,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 55,
+      "radix_index": 14,
+      "binary_bits": 8,
+      "binary_source": 205,
+      "period": 6912,
+      "exponent": 1229,
+      "binary_modulus": 8192,
+      "binary_lift": 2209,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        10,
+        39
+      ]
+    },
+    {
+      "N": 38,
+      "depth": 4,
+      "source_unit": 64,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 113,
+      "radix_index": 20,
+      "binary_bits": 8,
+      "binary_source": 74,
+      "period": 6912,
+      "exponent": 74,
+      "binary_modulus": 8192,
+      "binary_lift": 1215,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        17,
+        6
+      ]
+    },
+    {
+      "N": 39,
+      "depth": 4,
+      "source_unit": 25,
+      "orientation": -1,
+      "collatz_gap": 3,
+      "collatz_y": 29,
+      "radix_index": 18,
+      "binary_bits": 8,
+      "binary_source": 187,
+      "period": 6912,
+      "exponent": 3771,
+      "binary_modulus": 8192,
+      "binary_lift": 2975,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        80,
+        54
+      ]
+    },
+    {
+      "N": 40,
+      "depth": 4,
+      "source_unit": 49,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 119,
+      "radix_index": 11,
+      "binary_bits": 8,
+      "binary_source": 184,
+      "period": 6912,
+      "exponent": 5816,
+      "binary_modulus": 8192,
+      "binary_lift": 4351,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        17,
+        60
+      ]
+    },
+    {
+      "N": 41,
+      "depth": 4,
+      "source_unit": 68,
+      "orientation": -1,
+      "collatz_gap": 2,
+      "collatz_y": 61,
+      "radix_index": 11,
+      "binary_bits": 8,
+      "binary_source": 25,
+      "period": 6912,
+      "exponent": 281,
+      "binary_modulus": 8192,
+      "binary_lift": 4575,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        17,
+        60
+      ]
+    },
+    {
+      "N": 42,
+      "depth": 4,
+      "source_unit": 26,
+      "orientation": 1,
+      "collatz_gap": 1,
+      "collatz_y": 125,
+      "radix_index": 15,
+      "binary_bits": 8,
+      "binary_source": 118,
+      "period": 6912,
+      "exponent": 4470,
+      "binary_modulus": 8192,
+      "binary_lift": 3265,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        1,
+        9
+      ]
+    },
+    {
+      "N": 43,
+      "depth": 4,
+      "source_unit": 47,
+      "orientation": -1,
+      "collatz_gap": 8,
+      "collatz_y": 1,
+      "radix_index": 5,
+      "binary_bits": 8,
+      "binary_source": 167,
+      "period": 6912,
+      "exponent": 167,
+      "binary_modulus": 8192,
+      "binary_lift": 4639,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        71,
+        15
+      ]
+    },
+    {
+      "N": 44,
+      "depth": 4,
+      "source_unit": 23,
+      "orientation": 1,
+      "collatz_gap": 1,
+      "collatz_y": 131,
+      "radix_index": 9,
+      "binary_bits": 8,
+      "binary_source": 68,
+      "period": 6912,
+      "exponent": 2628,
+      "binary_modulus": 8192,
+      "binary_lift": 3201,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        1,
+        54
+      ]
+    },
+    {
+      "N": 45,
+      "depth": 4,
+      "source_unit": 71,
+      "orientation": -1,
+      "collatz_gap": 2,
+      "collatz_y": 67,
+      "radix_index": 5,
+      "binary_bits": 8,
+      "binary_source": 37,
+      "period": 6912,
+      "exponent": 2597,
+      "binary_modulus": 8192,
+      "binary_lift": 5215,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        71,
+        15
+      ]
+    },
+    {
+      "N": 46,
+      "depth": 4,
+      "source_unit": 29,
+      "orientation": 1,
+      "collatz_gap": 1,
+      "collatz_y": 137,
+      "radix_index": 9,
+      "binary_bits": 8,
+      "binary_source": 226,
+      "period": 6912,
+      "exponent": 738,
+      "binary_modulus": 8192,
+      "binary_lift": 1601,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        1,
+        54
+      ]
+    },
+    {
+      "N": 47,
+      "depth": 4,
+      "source_unit": 77,
+      "orientation": 1,
+      "collatz_gap": 3,
+      "collatz_y": 35,
+      "radix_index": 16,
+      "binary_bits": 8,
+      "binary_source": 83,
+      "period": 6912,
+      "exponent": 6739,
+      "binary_modulus": 8192,
+      "binary_lift": 8033,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        64,
+        60
+      ]
+    },
+    {
+      "N": 48,
+      "depth": 4,
+      "source_unit": 71,
+      "orientation": 1,
+      "collatz_gap": 1,
+      "collatz_y": 143,
+      "radix_index": 6,
+      "binary_bits": 8,
+      "binary_source": 16,
+      "period": 6912,
+      "exponent": 5136,
+      "binary_modulus": 8192,
+      "binary_lift": 4609,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        1,
+        36
+      ]
+    },
+    {
+      "N": 49,
+      "depth": 4,
+      "source_unit": 56,
+      "orientation": -1,
+      "collatz_gap": 2,
+      "collatz_y": 73,
+      "radix_index": 23,
+      "binary_bits": 8,
+      "binary_source": 241,
+      "period": 6912,
+      "exponent": 1265,
+      "binary_modulus": 8192,
+      "binary_lift": 7903,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        71,
+        69
+      ]
+    },
+    {
+      "N": 50,
+      "depth": 4,
+      "source_unit": 77,
+      "orientation": 1,
+      "collatz_gap": 1,
+      "collatz_y": 149,
+      "radix_index": 15,
+      "binary_bits": 8,
+      "binary_source": 142,
+      "period": 6912,
+      "exponent": 2958,
+      "binary_modulus": 8192,
+      "binary_lift": 1985,
+      "ternary_modulus": 81,
+      "ternary_lift": [
+        1,
+        9
+      ]
+    },
+    {
+      "N": 51,
+      "depth": 3,
+      "source_unit": 11,
+      "orientation": -1,
+      "collatz_gap": 4,
+      "collatz_y": 19,
+      "radix_index": 2,
+      "binary_bits": 8,
+      "binary_source": 191,
+      "period": 2304,
+      "exponent": 191,
+      "binary_modulus": 8192,
+      "binary_lift": 5919,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        17,
+        6
+      ]
+    },
+    {
+      "N": 52,
+      "depth": 3,
+      "source_unit": 11,
+      "orientation": 1,
+      "collatz_gap": 1,
+      "collatz_y": 155,
+      "radix_index": 3,
+      "binary_bits": 8,
+      "binary_source": 28,
+      "period": 2304,
+      "exponent": 1308,
+      "binary_modulus": 8192,
+      "binary_lift": 8065,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        1,
+        18
+      ]
+    },
+    {
+      "N": 53,
+      "depth": 3,
+      "source_unit": 14,
+      "orientation": -1,
+      "collatz_gap": 2,
+      "collatz_y": 79,
+      "radix_index": 5,
+      "binary_bits": 8,
+      "binary_source": 125,
+      "period": 2304,
+      "exponent": 1661,
+      "binary_modulus": 8192,
+      "binary_lift": 4447,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        17,
+        15
+      ]
+    },
+    {
+      "N": 54,
+      "depth": 3,
+      "source_unit": 17,
+      "orientation": 1,
+      "collatz_gap": 1,
+      "collatz_y": 161,
+      "radix_index": 3,
+      "binary_bits": 8,
+      "binary_source": 122,
+      "period": 2304,
+      "exponent": 1146,
+      "binary_modulus": 8192,
+      "binary_lift": 4417,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        1,
+        18
+      ]
+    },
+    {
+      "N": 55,
+      "depth": 3,
+      "source_unit": 11,
+      "orientation": 1,
+      "collatz_gap": 3,
+      "collatz_y": 41,
+      "radix_index": 1,
+      "binary_bits": 8,
+      "binary_source": 235,
+      "period": 2304,
+      "exponent": 235,
+      "binary_modulus": 8192,
+      "binary_lift": 2657,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        10,
+        24
+      ]
+    },
+    {
+      "N": 56,
+      "depth": 3,
+      "source_unit": 26,
+      "orientation": 1,
+      "collatz_gap": 1,
+      "collatz_y": 167,
+      "radix_index": 8,
+      "binary_bits": 8,
+      "binary_source": 104,
+      "period": 2304,
+      "exponent": 872,
+      "binary_modulus": 8192,
+      "binary_lift": 5377,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        10,
+        3
+      ]
+    },
+    {
+      "N": 57,
+      "depth": 3,
+      "source_unit": 2,
+      "orientation": -1,
+      "collatz_gap": 2,
+      "collatz_y": 85,
+      "radix_index": 7,
+      "binary_bits": 8,
+      "binary_source": 201,
+      "period": 2304,
+      "exponent": 457,
+      "binary_modulus": 8192,
+      "binary_lift": 3039,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        17,
+        21
+      ]
+    },
+    {
+      "N": 58,
+      "depth": 3,
+      "source_unit": 23,
+      "orientation": 1,
+      "collatz_gap": 1,
+      "collatz_y": 173,
+      "radix_index": 5,
+      "binary_bits": 8,
+      "binary_source": 166,
+      "period": 2304,
+      "exponent": 1958,
+      "binary_modulus": 8192,
+      "binary_lift": 705,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        10,
+        12
+      ]
+    },
+    {
+      "N": 59,
+      "depth": 3,
+      "source_unit": 11,
+      "orientation": 1,
+      "collatz_gap": 5,
+      "collatz_y": 11,
+      "radix_index": 0,
+      "binary_bits": 8,
+      "binary_source": 215,
+      "period": 2304,
+      "exponent": 2007,
+      "binary_modulus": 8192,
+      "binary_lift": 993,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        1,
+        0
+      ]
+    },
+    {
+      "N": 60,
+      "depth": 3,
+      "source_unit": 17,
+      "orientation": 1,
+      "collatz_gap": 1,
+      "collatz_y": 179,
+      "radix_index": 0,
+      "binary_bits": 8,
+      "binary_source": 244,
+      "period": 2304,
+      "exponent": 756,
+      "binary_modulus": 8192,
+      "binary_lift": 4737,
+      "ternary_modulus": 27,
+      "ternary_lift": [
+        1,
+        0
+      ]
+    },
+    {
+      "N": 61,
+      "depth": 5,
+      "source_unit": 139,
+      "orientation": 1,
+      "collatz_gap": 2,
+      "collatz_y": 91,
+      "radix_index": 37,
+      "binary_bits": 8,
+      "binary_source": 213,
+      "period": 20736,
+      "exponent": 14293,
+      "binary_modulus": 8192,
+      "binary_lift": 4513,
+      "ternary_modulus": 243,
+      "ternary_lift": [
+        118,
+        105
+      ]
+    },
+    {
+      "N": 62,
+      "depth": 5,
+      "source_unit": 37,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 185,
+      "radix_index": 26,
+      "binary_bits": 8,
+      "binary_source": 18,
+      "period": 20736,
+      "exponent": 9746,
+      "binary_modulus": 8192,
+      "binary_lift": 959,
+      "ternary_modulus": 243,
+      "ternary_lift": [
+        44,
+        213
+      ]
+    },
+    {
+      "N": 63,
+      "depth": 5,
+      "source_unit": 187,
+      "orientation": -1,
+      "collatz_gap": 3,
+      "collatz_y": 47,
+      "radix_index": 78,
+      "binary_bits": 8,
+      "binary_source": 131,
+      "period": 20736,
+      "exponent": 13443,
+      "binary_modulus": 8192,
+      "binary_lift": 2719,
+      "ternary_modulus": 243,
+      "ternary_lift": [
+        161,
+        18
+      ]
+    },
+    {
+      "N": 64,
+      "depth": 5,
+      "source_unit": 157,
+      "orientation": -1,
+      "collatz_gap": 1,
+      "collatz_y": 191,
+      "radix_index": 71,
+      "binary_bits": 8,
+      "binary_source": 192,
+      "period": 20736,
+      "exponent": 13760,
+      "binary_modulus": 8192,
+      "binary_lift": 2047,
+      "ternary_modulus": 243,
+      "ternary_lift": [
+        125,
+        186
+      ]
+    }
+  ],
+  "hostile_couplings": [
+    {
+      "g": 0,
+      "discriminant": 16,
+      "mod8": 0,
+      "mod3": 1,
+      "determinant": 0
+    },
+    {
+      "g": 1,
+      "discriminant": 17,
+      "mod8": 1,
+      "mod3": 2,
+      "determinant": -1
+    },
+    {
+      "g": 2,
+      "discriminant": 20,
+      "mod8": 4,
+      "mod3": 2,
+      "determinant": -4
+    },
+    {
+      "g": 3,
+      "discriminant": 25,
+      "mod8": 1,
+      "mod3": 1,
+      "determinant": -9
+    },
+    {
+      "g": 5,
+      "discriminant": 41,
+      "mod8": 1,
+      "mod3": 2,
+      "determinant": -25
+    },
+    {
+      "g": 7,
+      "discriminant": 65,
+      "mod8": 1,
+      "mod3": 2,
+      "determinant": -49
+    },
+    {
+      "g": 11,
+      "discriminant": 137,
+      "mod8": 1,
+      "mod3": 2,
+      "determinant": -121
+    }
+  ],
+  "scope": "Normalized equal-differential model and conditional integral reversible transfer; not a source-selected energy scale."
+}

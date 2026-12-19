@@ -15,7 +15,7 @@ The [frozen source table](SOURCES.tsv) now distinguishes **284 origins**. Main X
 | Where is the positive Nyman–Beurling reachability form? | `python docs/principia/registry.py --pr 928 PV-03` |
 | Where is the sharpened exact-transport gate (research round)? | `python docs/principia/registry.py --origin SYNTHESIS_XXXI SX-01` |
 
-**Main XXXI identifier collisions.** Main XXXI renumbers no identifier. Sixteen reused bare prefixes are cited by packet path: **PA, CH, MM, PV, FP** (#928) and **CJ, CY, DS, DI, GA, IF, LA, OR, PX, TA, VA** (#929). Six are collision-free: **NM, MI, PU, PY, RN, SX**. For example `python docs/principia/registry.py --pr 929 OR-01` returns the orbitarum central-descent theorem, not the unrelated `principia_originis` OR. The full table with earlier sources is in the [claim audit](../integration/main_xxxi/CLAIM_AUDIT.md#identifier-collisions) and [namespace contract](../CLAIM_NAMESPACE_REGISTRY.json).
+**Main XXXI identifier collisions.** Main XXXI renumbers no identifier. Sixteen reused bare prefixes are cited by packet path: **PA, CH, MM, PV, FP** (#928) and **CJ, CY, DS, DI, GA, IF, LA, OR, PX, TA, VA** (#929). Six are collision-free: **NM, MI, PU, PY, RN, SX**. For example `python docs/principia/registry.py --pr 929 OR-01` returns the orbitarum central-descent theorem, not the unrelated `principia_originis` OR. The full table with earlier sources is in the [claim audit](../integration/main_xxxi/CLAIM_AUDIT.md#identifier-collisions-resolve-by-packet-path-no-renumbering) and [namespace contract](../CLAIM_NAMESPACE_REGISTRY.json).
 
 ## Finding a source in Main XXX
 

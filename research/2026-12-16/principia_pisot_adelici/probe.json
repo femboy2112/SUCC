@@ -1,0 +1,207 @@
+{
+  "activation": {
+    "seeds": 4096,
+    "prefixes": 12286,
+    "denominator_checks": 110574,
+    "max_first_mixed_depth": 13,
+    "examples": {
+      "1": {
+        "parity_word": "10",
+        "activation": 2,
+        "gcd_by_depth": [
+          1,
+          1
+        ]
+      },
+      "2": {
+        "parity_word": "01",
+        "activation": 2,
+        "gcd_by_depth": [
+          1,
+          1
+        ]
+      },
+      "3": {
+        "parity_word": "110",
+        "activation": 3,
+        "gcd_by_depth": [
+          2,
+          1,
+          1
+        ]
+      },
+      "15": {
+        "parity_word": "11110",
+        "activation": 5,
+        "gcd_by_depth": [
+          8,
+          4,
+          2,
+          1,
+          1
+        ]
+      },
+      "16": {
+        "parity_word": "00001",
+        "activation": 5,
+        "gcd_by_depth": [
+          8,
+          4,
+          2,
+          1,
+          1
+        ]
+      },
+      "31": {
+        "parity_word": "111110",
+        "activation": 6,
+        "gcd_by_depth": [
+          16,
+          8,
+          4,
+          2,
+          1,
+          1
+        ]
+      },
+      "32": {
+        "parity_word": "000001",
+        "activation": 6,
+        "gcd_by_depth": [
+          16,
+          8,
+          4,
+          2,
+          1,
+          1
+        ]
+      },
+      "255": {
+        "parity_word": "111111110",
+        "activation": 9,
+        "gcd_by_depth": [
+          128,
+          64,
+          32,
+          16,
+          8,
+          4,
+          2,
+          1,
+          1
+        ]
+      },
+      "256": {
+        "parity_word": "000000001",
+        "activation": 9,
+        "gcd_by_depth": [
+          128,
+          64,
+          32,
+          16,
+          8,
+          4,
+          2,
+          1,
+          1
+        ]
+      },
+      "4095": {
+        "parity_word": "1111111111110",
+        "activation": 13,
+        "gcd_by_depth": [
+          2048,
+          1024,
+          512,
+          256,
+          128,
+          64,
+          32,
+          16,
+          8,
+          4,
+          2,
+          1,
+          1
+        ]
+      },
+      "4096": {
+        "parity_word": "0000000000001",
+        "activation": 13,
+        "gcd_by_depth": [
+          2048,
+          1024,
+          512,
+          256,
+          128,
+          64,
+          32,
+          16,
+          8,
+          4,
+          2,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "rational_cycle_packets": {
+    "positive_rational_words_through": 9,
+    "words": 778,
+    "s_unit_denom_checks": 19450
+  },
+  "sphere": {
+    "words_through": 11,
+    "words": 4095,
+    "base_points": 78,
+    "max_base_collision": 462,
+    "lift_steps": 40962,
+    "rational_sphere_calibrations": 25,
+    "hopf_float_roundtrip_max_diagnostic": 9.930136612989092e-16,
+    "signed_integer_seed_controls": 513,
+    "phase_arc_controls": 248,
+    "sharp_arc_controls": 681,
+    "alternating_even_errors": [
+      "1/6",
+      "1/24",
+      "1/96",
+      "1/384",
+      "1/1536",
+      "1/6144",
+      "1/24576",
+      "1/98304",
+      "1/393216",
+      "1/1572864",
+      "1/6291456",
+      "1/25165824"
+    ],
+    "hidden_prime_residuals": [
+      [
+        1,
+        "11/7",
+        "4/7"
+      ],
+      [
+        10,
+        "65/61",
+        "4/61"
+      ],
+      [
+        100,
+        "605/601",
+        "4/601"
+      ],
+      [
+        1000,
+        "6005/6001",
+        "4/6001"
+      ],
+      [
+        10000,
+        "60005/60001",
+        "4/60001"
+      ]
+    ]
+  }
+}

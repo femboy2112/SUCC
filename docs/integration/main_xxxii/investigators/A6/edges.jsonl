@@ -1,0 +1,31 @@
+{"src": "proof_spine:PS-EQUIV", "dst": "proof_spine:TARGET-PS", "type": "equivalent_to", "evidence": "PROOF_SPINE.md step 6", "proved": true}
+{"src": "proof_spine:TENT-SPECTRUM", "dst": "proof_spine:PS-EQUIV", "type": "requires", "evidence": "PROOF_SPINE.md sec 4", "proved": true}
+{"src": "proof_spine:TRANSPORT", "dst": "proof_spine:PS-EQUIV", "type": "requires", "evidence": "PROOF_SPINE.md sec 3", "proved": true}
+{"src": "single_residue:RIESZ-AMPLIFICATION", "dst": "branch_excess:HB-07", "type": "supplies_bound_for", "evidence": "BRANCH_EXCESS.md HB-06 imports #741", "proved": true}
+{"src": "single_residue:RIESZ-AMPLIFICATION", "dst": "signed_innov:LC-07", "type": "supplies_bound_for", "evidence": "SIGNED_INNOVATIONS.md LC-07", "proved": true}
+{"src": "dual_volume:TA-2", "dst": "signed_innov:LC-06", "type": "requires", "evidence": "LC-06 norm form of TA-3 kernel", "proved": true}
+{"src": "selected_pair:SP3", "dst": "proof_spine:TARGET-PS", "type": "suggests_connection", "evidence": "SP3 saves only O(B^-2); does not supply TARGET PS", "proved": true}
+{"src": "branch_excess:HB-05", "dst": "dual_volume:TA-2", "type": "generalizes", "evidence": "TA-3 = HB-5 at successive resolutions", "proved": true}
+{"src": "selected_current_front:MARTINGALE-ENERGY", "dst": "branch_excess:HB-05", "type": "generalizes", "evidence": "HB-05 is the centered/predecessor refinement of the 16-ary martingale energy identity", "proved": true}
+{"src": "dual_volume:TA-2", "dst": "mahler_radialis_offmain:MR-04", "type": "suggests_connection", "evidence": "q-direction innovation identity; MR-04 = radial difference of TA-3-type increments", "proved": true}
+{"src": "bifurcationis_bbp:BF-04", "dst": "mahler_radialis_offmain:MR-04", "type": "suggests_connection", "evidence": "same parallelogram/DFT Parseval mechanism as LR overlap identity (r vs 2r)", "proved": true}
+{"src": "zero_anchored_lambda_haar:OVERLAP-ID", "dst": "mahler_radialis_offmain:MR-04", "type": "suggests_connection", "evidence": "L1 two-block analogue of U(2r)-U(r) cross term", "proved": true}
+{"src": "signed_innov:LC-07", "dst": "mahler_radialis_offmain:MR-04", "type": "suggests_connection", "evidence": "LC-07 F_B is the q-telescoped far-block sum; MR-04 refines it into radial-dyadic cells", "proved": false}
+{"src": "single_residue:RIESZ-AMPLIFICATION", "dst": "mahler_radialis_offmain:MR-04", "type": "supplies_bound_for", "evidence": "lower bound side (RP-01 analogue): persistent bias forces polynomial mixed sum", "proved": false}
+{"src": "seinfeld_phase:SPH-06", "dst": "mahler_radialis_offmain:MR-04", "type": "suggests_connection", "evidence": "vanishing mixed differences <=> potential (discrete Poincare lemma)", "proved": true}
+{"src": "seinfeld_phase:SPH-08", "dst": "seinfeld_phase:SPH-06", "type": "contradicts", "evidence": "flat potentials exist for nonnormal counterfeit: potential alone insufficient", "proved": true}
+{"src": "recursive_carrier_triangle:OCT-01", "dst": "mahler_radialis_offmain:MR-04", "type": "suggests_connection", "evidence": "discrete Stokes: area sum of cell curvature = boundary ratio", "proved": true}
+{"src": "principia_curvatura:PC-03", "dst": "mahler_radialis_offmain:MR-04", "type": "suggests_connection", "evidence": "cycle-period lower bound on distance to gradients", "proved": true}
+{"src": "incrementi:MX-3", "dst": "mahler_radialis_offmain:MR-04", "type": "suggests_connection", "evidence": "explicit cyclic flux F(x,y)=(y-x)^3/(x+y) bounding squared second differences", "proved": true}
+{"src": "osp:CONDUCTOR-FLAT", "dst": "signed_innov:LC-06", "type": "suggests_connection", "evidence": "prime-birth/conductor clocks partition", "proved": true}
+{"src": "reditus:XB-05", "dst": "pi_frontier:CH", "type": "requires", "evidence": "XB-05(b1): (CH) implies non-collapse", "proved": true}
+{"src": "gandalf:GA-22", "dst": "pi_frontier:LOCALIZED-OBSTRUCTION", "type": "equivalent_to", "evidence": "GA-22", "proved": false}
+{"src": "unitatis:UK-2", "dst": "selected_pair:SP3", "type": "equivalent_to", "evidence": "same Riemann-sum constant 3-4log2 for locked seed", "proved": true}
+{"src": "bifurcationis_bbp:BF-06", "dst": "bifurcationis_bbp:BF-05", "type": "contradicts", "evidence": "no linear version of BF-05", "proved": true}
+{"src": "reditus:XB-02", "dst": "bifurcationis_bbp:BF-05", "type": "requires", "evidence": "XB-02(g) imports BF-05", "proved": true}
+{"src": "pi_pascal_mahler:V2-DELTA", "dst": "proof_spine:PS-EQUIV", "type": "suggests_connection", "evidence": "TF-01 second authentication uses even-step 2-adic signatures", "proved": true}
+{"src": "transductionis_bbp:TD-04", "dst": "pi_frontier:LOCALIZED-OBSTRUCTION", "type": "equivalent_to", "evidence": "both equivalent to selected equidistribution", "proved": false}
+{"src": "discriminis:DI-05", "dst": "proof_spine:BBP-SOURCE", "type": "equivalent_to", "evidence": "same BBP tail identity, index shifted", "proved": true}
+{"src": "pi_frontier:PE-07-CORRECTION", "dst": "pi_frontier:FOURIER-BUDGET", "type": "suggests_connection", "evidence": "same overlap-piece argument", "proved": true}
+{"src": "nibble:R1-RETURNS", "dst": "pi_frontier:R0", "type": "supplies_bound_for", "evidence": "R1 implies R0", "proved": true}
+{"src": "a6_audit:MR-SWAP-FORM", "dst": "mahler_radialis_offmain:MR-04", "type": "equivalent_to", "evidence": "check_swap.py", "proved": true}

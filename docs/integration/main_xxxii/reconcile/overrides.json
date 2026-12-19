@@ -1,0 +1,10 @@
+{"rigiditatis_cohaerentiae:C3": {"audited_status": "CLASSICAL", "note": "van der Corput inequality; proof correct (A3, B2). DUET_RECONCILIATION 2.2"},
+ "rigiditatis_mahler_radialis:MR-01": {"audited_status": "ORIGINAL_PROVED", "note": "MH-01 general proof on main read; coefficient lemma verified exactly (reconcile/mh01_coefficients_check.py). DUET_RECONCILIATION 2.3"},
+ "rigiditatis_riesz_pascalis:RP-04": {"audited_status": "ORIGINAL_PROVED", "note": "depends on MH-01 (settled, 2.3) and LC-03. DUET_RECONCILIATION 2.3"},
+ "rigiditatis_riesz_pascalis:RP-01": {"audited_status": "NEW_COMBINATION", "note": "classical Riesz-product/Parseval method on a new bank; correct (A3, B2). DUET_RECONCILIATION 2.4"},
+ "claim_supplement_hilbert_carrier:HC-05": {"audited_status": "CLASSICAL", "note": "A4 read; A5 catalog-only. 2.5"},
+ "claim_supplement_hilbert_zeno:HZ-05": {"audited_status": "CLASSICAL", "note": "A4 read; A5 catalog-only. 2.5"},
+ "claim_supplement_hilbert_zeno:HZ-11": {"audited_status": "CLASSICAL", "note": "A4 read; A5 catalog-only. 2.5"},
+ "claim_supplement_hilbert_succ:HSC-06": {"audited_status": "REFUTED", "note": "A4 read with receipt; A5 catalog-only. 2.5"},
+ "claim_supplement_hilbert_weil_atlas:HW-09": {"audited_status": "REFUTED", "note": "A4 read with receipt; A5 catalog-only. 2.5"},
+ "mixed_clock:TF-01/MH-01": {"audited_status": "ORIGINAL_PROVED", "note": "B2 could only test finite cases; general proof read and coefficient lemma verified by reconciler. 2.3"}}

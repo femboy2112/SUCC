@@ -1,0 +1,11 @@
+# A4 checkpoint
+- 2026-12-19 start. Read SCHEMA, AGENTS.md, METHOD.md. Plan: (1) formal/ Lean audit, (2) foundations docs, (3) core modules, (4) genealogy via git log, (5) dictionary.
+- Lean audit done (scratch/A4/lean_audit.json): 88 .lean, 793 thm/lemma, 0 sorry/admit/axiom decl; native_decide 11 only in formal/scott_omega (3 files, no CI workflow). Root toolchain v4.14.0; obstruction_synthesis v4.19.0. Lean not installed locally -> no replay.
+- Rechecked: GA-38 (6.1M cases), FUCC reverse, preimage<=2, x=7 word; t^4 Gram -192; b(pq); E_1 identities; UC-02 chain rule; defect identity.
+- KEY FINDING: descent/quotient theorem restated 5x: O44/O50/O52 (Oct10 PR#6) -> NoGhost (Oct13 #54) -> InstituteCausal+FutureSafeForgetting Lean (Oct18 #178/#179) -> RealityPin Lean (Oct22 #244) -> Principia Observatoris PO-Q1 (Nov13 #619, cites FSF.lean) -> CNJ-01 (Dec11 #887 PROVED LOCAL) / CP-03 (Dec12 #905 DISCLOSED) / DAEMONIS DM (#911) / UC-01 (Dec14 #926 DISCLOSED); Dec layer cites none of the Lean/Oct predecessors.
+- FUCC drift: Oct10 multiplicative scale op (core.py) -> prime dilation V_p (Oct11-Nov) -> SUCCxFUCC factorial/Gamma (Oct16) -> reciprocal/converse/adjoint (Dec11 CNJ; Dec13 GANDALF FUCC_w=SUCC_w^*). CUCC first 80c48200 Dec11.
+- Era signal in scratch/A4/topic_signal.txt; merges in merges.txt; era_adds.txt.
+- NEXT: write claims.jsonl, edges.jsonl, genealogy.md, dictionary.md, report.md, coverage.json.
+- Wrote claims.jsonl (75), edges.jsonl (43), genealogy.md, dictionary.md. Added O212/O215 (Oct 11 Yoneda) as UC-01 predecessor; CNJ-01, UC-01, DM marked REDISCOVERY.
+- NEXT: coverage.json, report.md, final handback.
+- DONE: report.md, coverage.json, receipts/ written; final validation ok.
