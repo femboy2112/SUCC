@@ -1,0 +1,652 @@
+{
+ "schema_version": "bibliotheca-1",
+ "integration_branch": "integration/main-xxxii-bibliotheca",
+ "base": "58fc90ef24ef75d0dd070b023979db06a1524b5d",
+ "research_branch": "research/bibliotheca-alexandrina-2026-12-19",
+ "rehearsal": "All steps B0.4-B8 rehearsed in a scratch clone on 2026-12-19; expected trees are from that rehearsal and are deterministic.",
+ "stop_rule": "Any tree mismatch, unexpected conflict, lost line, or new FAIL: stop, do not improvise, report the step id and output to Leah.",
+ "batches": [
+  {
+   "id": "B0",
+   "name": "Preflight",
+   "gated_by": "Leah yes to hand-off (includes local venv install of the repo test extras)",
+   "changes_repo": false,
+   "steps": [
+    {
+     "step": "B0.1",
+     "command": "git fetch origin --prune && git fetch origin \"+refs/pull/*/head:refs/pull/*/head\""
+    },
+    {
+     "step": "B0.2",
+     "command": "git rev-parse origin/main  # must print 58fc90ef24ef75d0dd070b023979db06a1524b5d, else STOP (main moved)"
+    },
+    {
+     "step": "B0.3",
+     "command": "for s in b80f9994628d516ad526d6f60eb47f75947f5eaf 40399ba01bef99de29768ad782bfd904f44a6bfa 677b123a87348d706720347348fc00f452ee45e1 c5085e61ec250089f642516a840d388ec24e04dc 5a1751c95d 343f95e5; do git cat-file -e $s^{commit} || echo MISSING $s; done"
+    },
+    {
+     "step": "B0.4",
+     "command": "git worktree add ../succ-main-xxxii -b integration/main-xxxii-bibliotheca origin/main && cd ../succ-main-xxxii"
+    },
+    {
+     "step": "B0.5",
+     "command": "mkdir -p /tmp/bibliotheca && for f in resolve_append_conflict.py SOURCES_rows_933_973.tsv insert_sources_rows.py; do git show origin/research/bibliotheca-alexandrina-2026-12-19:docs/integration/main_xxxii/tools/$f > /tmp/bibliotheca/$f; done && for f in B7_docs_repairs.patch B8_catalog_coverage_and_ci.patch B9_ledger_and_crossrefs.patch; do git show origin/research/bibliotheca-alexandrina-2026-12-19:docs/integration/main_xxxii/patches/$f > /tmp/bibliotheca/$f; done"
+    },
+    {
+     "step": "B0.6",
+     "command": "python3 -m venv /tmp/succ-venv && . /tmp/succ-venv/bin/activate && python -m pip install -e '.[test]'"
+    },
+    {
+     "step": "B0.7",
+     "command": "python scripts/verify_provenance.py && python -m unittest discover -s tests -p 'test_*.py' 2>&1 | tail -3  # record baseline counts in /tmp/bibliotheca/baseline.txt"
+    }
+   ],
+   "expected_tree": "b90d0feccae0921fc18638b1f75250af101162dc",
+   "acceptance": [
+    "origin/main == 58fc90ef",
+    "all source SHAs present",
+    "baseline unittest has 0 FAIL lines (errors only allowed if dependency-related; record counts)"
+   ],
+   "rollback": "git worktree remove ../succ-main-xxxii; git branch -D integration/main-xxxii-bibliotheca"
+  },
+  {
+   "id": "B1",
+   "name": "Archival recoveries (no mathematics changes)",
+   "gated_by": "hand-off yes",
+   "changes_repo": true,
+   "steps": [
+    {
+     "step": "B1.1",
+     "command": "git merge --no-ff -m \"Bibliotheca B1.1: merge parked-work note 2026-12-18 (5a1751c9)\" 5a1751c95d",
+     "expected_tree": "da003dfdf8a759c708c77770984a1b360740cc11"
+    },
+    {
+     "step": "B1.2",
+     "command": "git merge --no-ff -m \"Bibliotheca B1.2: recover swarm FULL_RECONCILIATION audit (343f95e5), linked from SWARM_ATLAS/README.md:23\" 343f95e5",
+     "expected_tree": "75d84fe07bc27c5f28ecef5bd922ae7be10edbb3"
+    },
+    {
+     "step": "B1.3",
+     "command": "H=docs/integration/main_xxvii/historical/tree; for spec in 1e58c623:.github/workflows/bbp-minimal-path.yml 1e58c623:scripts/bbp_minimal_path_probe.py 1d5df450:scripts/mobius_matrix_probe.py 6283ff68:docs/FRAMEWORK_CONSOLIDATION_MANIFEST.md; do c=${spec%%:*}; p=${spec#*:}; mkdir -p \"$H/$(dirname $p)\"; git show \"$c:$p\" > \"$H/$p\"; git add \"$H/$p\"; done; git commit -m \"Bibliotheca B1.3: restore four dropped blobs under historical/tree (referenced by live docs)\"",
+     "expected_tree": "e735fdd15707f337bd9b33ff479ddebf9fcbc41b"
+    }
+   ],
+   "acceptance": [
+    "git rev-parse HEAD^{tree} equals expected_tree after each step",
+    "python scripts/verify_provenance.py passes"
+   ],
+   "rollback": "git reset --hard <tree-before> commit (git reset --hard HEAD~1 per step)"
+  },
+  {
+   "id": "B2",
+   "name": "Independent donors: #933 Objectivitatis, #944 Grammatica, #934 Assimilatio Frobenii (full head incl. 8-commit tail)",
+   "gated_by": "hand-off yes",
+   "changes_repo": true,
+   "steps": [
+    {
+     "step": "B2.933",
+     "pr": 933,
+     "head": "b80f9994628d516ad526d6f60eb47f75947f5eaf",
+     "title": "PRINCIPIA OBJECTIVITATIS I–IV — objective CUCC, EHHS and arithmetic material stiffness",
+     "command": "git merge --no-ff -m \"Merge PR #933: PRINCIPIA OBJECTIVITATIS I–IV — objective CUCC, EHHS and ari (b80f9994628d)\" b80f9994628d516ad526d6f60eb47f75947f5eaf",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "50ce89334bdaae1d7aec5bcc36b502f0dcfe1c6c"
+    },
+    {
+     "step": "B2.944",
+     "pr": 944,
+     "head": "677b123a87348d706720347348fc00f452ee45e1",
+     "title": "PRINCIPIA GRAMMATICA — grounded Turing–Shannon CUCC and causal residual compression",
+     "command": "git merge --no-ff -m \"Merge PR #944: PRINCIPIA GRAMMATICA — grounded Turing–Shannon CUCC and caus (677b123a8734)\" 677b123a87348d706720347348fc00f452ee45e1",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "9565ba085a1e32e323768e1d35b9c458b3c0cbec"
+    },
+    {
+     "step": "B2.934",
+     "pr": 934,
+     "head": "40399ba01bef99de29768ad782bfd904f44a6bfa",
+     "title": "PRINCIPIA ASSIMILATIO FROBENII — Frobenius graph CUCC and source-faithful transport",
+     "command": "git merge --no-ff -m \"Merge PR #934: PRINCIPIA ASSIMILATIO FROBENII — Frobenius graph CUCC and so (40399ba01bef)\" 40399ba01bef99de29768ad782bfd904f44a6bfa",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "9e2d29dc61a2b714efdbbd4f46b891d8afc460a6"
+    }
+   ],
+   "acceptance": [
+    "tree equals expected after each merge",
+    "no conflicts",
+    "verify_provenance passes"
+   ],
+   "rollback": "git reset --hard HEAD~1 (per merge)"
+  },
+  {
+   "id": "B3",
+   "name": "Stack I: #935-#943, #945 (Triadis..Tenacitatis)",
+   "gated_by": "hand-off yes",
+   "changes_repo": true,
+   "steps": [
+    {
+     "step": "S.935",
+     "pr": 935,
+     "head": "c3f81402d2437de63b585dc2be0e98fddba901b7",
+     "title": "PRINCIPIA TRIADIS ADJUNCTAE — three arithmetic frames and native inverse-adjoint rigidity",
+     "command": "git merge --no-ff -m \"Merge PR #935: PRINCIPIA TRIADIS ADJUNCTAE — three arithmetic frames and na (c3f81402d243)\" c3f81402d2437de63b585dc2be0e98fddba901b7",
+     "on_conflict": "python3 -I /tmp/bibliotheca/resolve_append_conflict.py docs/CLAIM_LEDGER.md && git commit --no-edit",
+     "expected_tree": "aaa8d0357c20711abc0e9e959ee6a48a699d3a50"
+    },
+    {
+     "step": "S.936",
+     "pr": 936,
+     "head": "6de0ff42db974dcbadd915e0fcbc5eacaa38e444",
+     "title": "PRINCIPIA TEXTURAE ARITHMETICAE — native worldsheet geometry, certified curvature transition and CUCC sewing",
+     "command": "git merge --no-ff -m \"Merge PR #936: PRINCIPIA TEXTURAE ARITHMETICAE — native worldsheet geometry (6de0ff42db97)\" 6de0ff42db974dcbadd915e0fcbc5eacaa38e444",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "b6db0b27d8813b71d3139c4bede5c056a4396624"
+    },
+    {
+     "step": "S.937",
+     "pr": 937,
+     "head": "18f3c33bed00a7caf41f7b3f95256555fe2a020f",
+     "title": "Principia Campi Gaussiani — unified Gaussian carrier, distinct RH/BBP boundaries and exact radial 4D",
+     "command": "git merge --no-ff -m \"Merge PR #937: Principia Campi Gaussiani — unified Gaussian carrier, distin (18f3c33bed00)\" 18f3c33bed00a7caf41f7b3f95256555fe2a020f",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "cdbe0195d58449d8d26e5f183ce70c65c87d4da0"
+    },
+    {
+     "step": "S.938",
+     "pr": 938,
+     "head": "68574a105504d3f2fe635bc6969c23e9fa22c3ec",
+     "title": "Principia Transportus Weil–BBP — authentic mixed-prime phase transport and null-conditioned gate",
+     "command": "git merge --no-ff -m \"Merge PR #938: Principia Transportus Weil–BBP — authentic mixed-prime phase (68574a105504)\" 68574a105504d3f2fe635bc6969c23e9fa22c3ec",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "29e3519f54a5dcd65bbdb4ada766e6c7f432ded8"
+    },
+    {
+     "step": "S.939",
+     "pr": 939,
+     "head": "5a134c01e70417eee3827e07fb42e47fa0c3e6dd",
+     "title": "Principia Fibri Nullius — universal null-conductor saturation and holographic arithmetic resolutions",
+     "command": "git merge --no-ff -m \"Merge PR #939: Principia Fibri Nullius — universal null-conductor saturatio (5a134c01e704)\" 5a134c01e70417eee3827e07fb42e47fa0c3e6dd",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "c8306b37ac9673ad0c444a683e50d9a5bba7c120"
+    },
+    {
+     "step": "S.940",
+     "pr": 940,
+     "head": "61b9c4d2c82a6024544958625f8934e4deeae578",
+     "title": "PRINCIPIA RIGIDITATIS TRANSVERSAE — selected cofactor Green stress and rank transport",
+     "command": "git merge --no-ff -m \"Merge PR #940: PRINCIPIA RIGIDITATIS TRANSVERSAE — selected cofactor Green  (61b9c4d2c82a)\" 61b9c4d2c82a6024544958625f8934e4deeae578",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "cda3bc698dcfb1a089f3f419d8f24bee7640e160"
+    },
+    {
+     "step": "S.941",
+     "pr": 941,
+     "head": "c1b56ef9410d7a02e85afa5ba0dc9001b1908623",
+     "title": "PRINCIPIA ACTIONIS STRESSUS — native historical Hodge action and winding coercivity",
+     "command": "git merge --no-ff -m \"Merge PR #941: PRINCIPIA ACTIONIS STRESSUS — native historical Hodge action (c1b56ef9410d)\" c1b56ef9410d7a02e85afa5ba0dc9001b1908623",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "3b8250894102183fed04fc3f349f986ebba6d451"
+    },
+    {
+     "step": "S.942",
+     "pr": 942,
+     "head": "d52d05b47463a18d33d3b968a3b6dfae871cc7a3",
+     "title": "PRINCIPIA QUANTI CAUSALIS — native action quantization, Weyl holonomy and 1/6 spectral tension",
+     "command": "git merge --no-ff -m \"Merge PR #942: PRINCIPIA QUANTI CAUSALIS — native action quantization, Weyl (d52d05b47463)\" d52d05b47463a18d33d3b968a3b6dfae871cc7a3",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "6444ef0eb8b837403c3a9d3ca33f9e7bac6efa17"
+    },
+    {
+     "step": "S.943",
+     "pr": 943,
+     "head": "afc6d68830e9c197a409cfae3fdcc9b74938104d",
+     "title": "PRINCIPIA RIGIDITATIS RECIPROCAE — one-sided Green wave, CUCC sewing and affine spectral rigidity",
+     "command": "git merge --no-ff -m \"Merge PR #943: PRINCIPIA RIGIDITATIS RECIPROCAE — one-sided Green wave, CUC (afc6d68830e9)\" afc6d68830e9c197a409cfae3fdcc9b74938104d",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "b4a9e8bdca3d7c919f5f902b77ff345be2ca5af8"
+    },
+    {
+     "step": "S.945",
+     "pr": 945,
+     "head": "c27505d92a6fa10c3d7763188f39f1bc4d4f813a",
+     "title": "PRINCIPIA TENACITATIS — native joint-interaction and common-mode historical coercivity",
+     "command": "git merge --no-ff -m \"Merge PR #945: PRINCIPIA TENACITATIS — native joint-interaction and common- (c27505d92a6f)\" c27505d92a6fa10c3d7763188f39f1bc4d4f813a",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "bbb30cccaa0ccf63e06c99d54a2ecd001ce26548"
+    }
+   ],
+   "acceptance": [
+    "tree equals expected after each merge",
+    "only #935 may conflict, only in docs/CLAIM_LEDGER.md; resolver must print blob ccfd9c1f382f022d963b0d9a9d556054dcdb0ab7",
+    "end of batch: verify_provenance; python -m unittest discover -s tests -p 'test_*.py' shows no new FAIL lines vs B0 baseline; run the new packet tests listed in VALIDATION_AND_ACCEPTANCE.md"
+   ],
+   "rollback": "git reset --hard <expected tree of previous batch end> commit"
+  },
+  {
+   "id": "B4",
+   "name": "Stack II: #946-#958 (Interpolationis..Materiae)",
+   "gated_by": "hand-off yes",
+   "changes_repo": true,
+   "steps": [
+    {
+     "step": "S.946",
+     "pr": 946,
+     "head": "1f7035c1d214c8cd787ff9dcf704b9532176214c",
+     "title": "PRINCIPIA INTERPOLATIONIS — native reflected causal geometry and inverse-chart stress",
+     "command": "git merge --no-ff -m \"Merge PR #946: PRINCIPIA INTERPOLATIONIS — native reflected causal geometry (1f7035c1d214)\" 1f7035c1d214c8cd787ff9dcf704b9532176214c",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "4c10a95b9558292993409e20bf43d58c887591f3"
+    },
+    {
+     "step": "S.947",
+     "pr": 947,
+     "head": "e6bb70a34468538bd6ebaaa4ace7622b3c03fb39",
+     "title": "PRINCIPIA PASCALIS — BBP carry filtration, four binary cuts and mixed history action",
+     "command": "git merge --no-ff -m \"Merge PR #947: PRINCIPIA PASCALIS — BBP carry filtration, four binary cuts  (e6bb70a34468)\" e6bb70a34468538bd6ebaaa4ace7622b3c03fb39",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "7e975c3b5b08e4dd8088469b7c87350002613b90"
+    },
+    {
+     "step": "S.948",
+     "pr": 948,
+     "head": "40877bb46540b4e54a9e860e39b231497d11e9cc",
+     "title": "PRINCIPIA PASCALIS LONGI — macroscopic prime interaction and Chebyshev carry rigidity",
+     "command": "git merge --no-ff -m \"Merge PR #948: PRINCIPIA PASCALIS LONGI — macroscopic prime interaction and (40877bb46540)\" 40877bb46540b4e54a9e860e39b231497d11e9cc",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "3fcd3e5011db854b3c9044642946ed16b260afe4"
+    },
+    {
+     "step": "S.949",
+     "pr": 949,
+     "head": "a2b464e5a802aee5f251b83b9b9c6bd07e1f6049",
+     "title": "PRINCIPIA VACUI ADELICI — native vacuum sewing, Pascal dimensions and high-order null rigidity",
+     "command": "git merge --no-ff -m \"Merge PR #949: PRINCIPIA VACUI ADELICI — native vacuum sewing, Pascal dimen (a2b464e5a802)\" a2b464e5a802aee5f251b83b9b9c6bd07e1f6049",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "8cb62d1313c1ba91476c8664b1c9964463178f89"
+    },
+    {
+     "step": "S.950",
+     "pr": 950,
+     "head": "5a91c8e6d0b138489f58c1fa89d724ce808029c6",
+     "title": "PRINCIPIA RANGI ADELICI — native adelic rank rigidity",
+     "command": "git merge --no-ff -m \"Merge PR #950: PRINCIPIA RANGI ADELICI — native adelic rank rigidity (5a91c8e6d0b1)\" 5a91c8e6d0b138489f58c1fa89d724ce808029c6",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "44e1601bcdc94521a9df49c89364ffc5c9da7762"
+    },
+    {
+     "step": "S.951",
+     "pr": 951,
+     "head": "df3f388aa0110e1107ab2f4118dcf653cc45d595",
+     "title": "PRINCIPIA INTERFERENTIAE HOLOGRAPHICAE — native phase-selective BBP bridge",
+     "command": "git merge --no-ff -m \"Merge PR #951: PRINCIPIA INTERFERENTIAE HOLOGRAPHICAE — native phase-select (df3f388aa011)\" df3f388aa0110e1107ab2f4118dcf653cc45d595",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "98682001e1717a8ecd6fa8946564d96a1a4b961b"
+    },
+    {
+     "step": "S.952",
+     "pr": 952,
+     "head": "d5a482ec8b93cf94f0d2e9355a0da7776f29a079",
+     "title": "PRINCIPIA RIGORIS OBSCURI — Gamma-time dark-channel stress transport",
+     "command": "git merge --no-ff -m \"Merge PR #952: PRINCIPIA RIGORIS OBSCURI — Gamma-time dark-channel stress t (d5a482ec8b93)\" d5a482ec8b93cf94f0d2e9355a0da7776f29a079",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "3acd0cd9d04f913d62589c37d11e6c45108a4fd7"
+    },
+    {
+     "step": "S.953",
+     "pr": 953,
+     "head": "6c9df9b3707bc80ef280e36d0d517ff8c6f653cc",
+     "title": "PRINCIPIA CLAUSURAE HOLOGRAPHICAE — virtual flux and global winding CRT rigidity",
+     "command": "git merge --no-ff -m \"Merge PR #953: PRINCIPIA CLAUSURAE HOLOGRAPHICAE — virtual flux and global  (6c9df9b3707b)\" 6c9df9b3707bc80ef280e36d0d517ff8c6f653cc",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "a1a5b74817393f6981db5da55737c97f3d909944"
+    },
+    {
+     "step": "S.954",
+     "pr": 954,
+     "head": "4e0a3d0553a725521ca3ab331bd72e6bb65fd425",
+     "title": "Principia Recursionis Holographicae — native oriented recursive rigidity",
+     "command": "git merge --no-ff -m \"Merge PR #954: Principia Recursionis Holographicae — native oriented recurs (4e0a3d0553a7)\" 4e0a3d0553a725521ca3ab331bd72e6bb65fd425",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "0bd0305f1b325b5ff0077d5097bc710516f1c99b"
+    },
+    {
+     "step": "S.955",
+     "pr": 955,
+     "head": "ca829213c9afe20fe9d21ad8ad04ffe116a2a3a8",
+     "title": "Principia Dualitatis Causalis — native Oily–Pascal reconstruction rigidity",
+     "command": "git merge --no-ff -m \"Merge PR #955: Principia Dualitatis Causalis — native Oily–Pascal reconstru (ca829213c9af)\" ca829213c9afe20fe9d21ad8ad04ffe116a2a3a8",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "c0e368fd9f98fdeb8131508078565c7dc2cd879d"
+    },
+    {
+     "step": "S.956",
+     "pr": 956,
+     "head": "c801c48d3583281a7370e68c69f8d0e3949787ea",
+     "title": "Principia Einsteini Causalis — calibrated native geometric response and reconstruction rigidity",
+     "command": "git merge --no-ff -m \"Merge PR #956: Principia Einsteini Causalis — calibrated native geometric r (c801c48d3583)\" c801c48d3583281a7370e68c69f8d0e3949787ea",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "66c5549430ff3abff31d35047ee7b6205a80e487"
+    },
+    {
+     "step": "S.957",
+     "pr": 957,
+     "head": "8630637de5b82921ded328671b7fecaa36c1111b",
+     "title": "Principia Dynamica Causalis — Pascal volume, historical stress and local Einstein closure",
+     "command": "git merge --no-ff -m \"Merge PR #957: Principia Dynamica Causalis — Pascal volume, historical stre (8630637de5b8)\" 8630637de5b82921ded328671b7fecaa36c1111b",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "a1d4c85df1fb513bbaf9d8a0cf4a77a5f526e148"
+    },
+    {
+     "step": "S.958",
+     "pr": 958,
+     "head": "610216afb4136d1d37b2c1ced1a9220084527fc7",
+     "title": "Principia Materiae — Pascal–Clifford gauge rigidity, arithmetic photoemission and Maxwell backreaction",
+     "command": "git merge --no-ff -m \"Merge PR #958: Principia Materiae — Pascal–Clifford gauge rigidity, arithme (610216afb413)\" 610216afb4136d1d37b2c1ced1a9220084527fc7",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "174ed4811fd7665ab993a3f371b0fb3fdda50f7b"
+    }
+   ],
+   "acceptance": [
+    "tree equals expected after each merge",
+    "only #935 may conflict, only in docs/CLAIM_LEDGER.md; resolver must print blob ccfd9c1f382f022d963b0d9a9d556054dcdb0ab7",
+    "end of batch: verify_provenance; python -m unittest discover -s tests -p 'test_*.py' shows no new FAIL lines vs B0 baseline; run the new packet tests listed in VALIDATION_AND_ACCEPTANCE.md"
+   ],
+   "rollback": "git reset --hard <expected tree of previous batch end> commit"
+  },
+  {
+   "id": "B5",
+   "name": "Stack III: #959-#973 (Chemiae..Mahler-Radialis, incl. anchors #970-#973)",
+   "gated_by": "hand-off yes",
+   "changes_repo": true,
+   "steps": [
+    {
+     "step": "S.959",
+     "pr": 959,
+     "head": "7f19a6e2ccd6c92b2461f6a649d1e17fa73ad619",
+     "title": "Principia Chemiae — native theta fold, BBP spin winding and reflected binding rigidity",
+     "command": "git merge --no-ff -m \"Merge PR #959: Principia Chemiae — native theta fold, BBP spin winding and  (7f19a6e2ccd6)\" 7f19a6e2ccd6c92b2461f6a649d1e17fa73ad619",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "6b04dc10cf82a2242860938ec34c0e40e7edb131"
+    },
+    {
+     "step": "S.960",
+     "pr": 960,
+     "head": "c816f48b1e4052db7a2dc9c4e7ddaf66fc1475bc",
+     "title": "Principia Oleo–Chemiae — exact common-N adelic phase seam and paired binding",
+     "command": "git merge --no-ff -m \"Merge PR #960: Principia Oleo–Chemiae — exact common-N adelic phase seam an (c816f48b1e40)\" c816f48b1e4052db7a2dc9c4e7ddaf66fc1475bc",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "679de655b5168eaa87ccedae2bc6ce182230e7ba"
+    },
+    {
+     "step": "S.961",
+     "pr": 961,
+     "head": "3dff9b5d9a06bf79c55798c41497ae0c455c19a4",
+     "title": "Principia Rigiditatis Quadraticae Adelicae — unit loss and common-N quadratic extrusion",
+     "command": "git merge --no-ff -m \"Merge PR #961: Principia Rigiditatis Quadraticae Adelicae — unit loss and c (3dff9b5d9a06)\" 3dff9b5d9a06bf79c55798c41497ae0c455c19a4",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "802ebcc00379fa0b950437616e998e261d69a1b7"
+    },
+    {
+     "step": "S.962",
+     "pr": 962,
+     "head": "66e7f94371f309f5b79b1c52551bd7545fc8249c",
+     "title": "Principia Reciprocitatis Convolutionalis — marked feedback, semigroup and Yoneda sewing",
+     "command": "git merge --no-ff -m \"Merge PR #962: Principia Reciprocitatis Convolutionalis — marked feedback,  (66e7f94371f3)\" 66e7f94371f309f5b79b1c52551bd7545fc8249c",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "e8da2d6db4eae2a53e0824e54778cec92dd8cede"
+    },
+    {
+     "step": "S.963",
+     "pr": 963,
+     "head": "903d8468c8cb60d8a70e1a307774f1ceeee81634",
+     "title": "Principia Vacui Conjugationis — exact zero seed and selected SUCC–FUCC stress",
+     "command": "git merge --no-ff -m \"Merge PR #963: Principia Vacui Conjugationis — exact zero seed and selected (903d8468c8cb)\" 903d8468c8cb60d8a70e1a307774f1ceeee81634",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "13669827d8f49b141e35d3e10a804fe2550e46ed"
+    },
+    {
+     "step": "S.964",
+     "pr": 964,
+     "head": "26cf42e162a8b552f0002d0c0908e4ef624e52c7",
+     "title": "Principia Rigiditatis Acquisitionis — native phase decoder and observation duality",
+     "command": "git merge --no-ff -m \"Merge PR #964: Principia Rigiditatis Acquisitionis — native phase decoder a (26cf42e162a8)\" 26cf42e162a8b552f0002d0c0908e4ef624e52c7",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "264750a55b8db89b12db326ed0a5e95afe4eec60"
+    },
+    {
+     "step": "S.965",
+     "pr": 965,
+     "head": "6b8f5506968f76cc65df3b7b61aae71491eb90b6",
+     "title": "Principia Rigiditatis Operis Relativi — Unweighted work and three-place parallax",
+     "command": "git merge --no-ff -m \"Merge PR #965: Principia Rigiditatis Operis Relativi — Unweighted work and  (6b8f5506968f)\" 6b8f5506968f76cc65df3b7b61aae71491eb90b6",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "aa2a0c7271c81499c05445cbb438bc8912ec38a6"
+    },
+    {
+     "step": "S.966",
+     "pr": 966,
+     "head": "0dbc701b573584945c75aeee614155e3e86c1479",
+     "title": "Principia Rigiditatis Mangoldtianae — Pascal conductors and damped spectral trace",
+     "command": "git merge --no-ff -m \"Merge PR #966: Principia Rigiditatis Mangoldtianae — Pascal conductors and  (0dbc701b5735)\" 0dbc701b573584945c75aeee614155e3e86c1479",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "10b13efb51183602356a4be213e2e922b99ef878"
+    },
+    {
+     "step": "S.967",
+     "pr": 967,
+     "head": "c0c758cc69678ea65804b1e5fcfa48bb95843beb",
+     "title": "Principia Rigiditatis Inclusionis — Native conditional spectral contraction and reflected support",
+     "command": "git merge --no-ff -m \"Merge PR #967: Principia Rigiditatis Inclusionis — Native conditional spect (c0c758cc6967)\" c0c758cc69678ea65804b1e5fcfa48bb95843beb",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "efaf42f264be60e1da6818919f848d85ee0ea0b0"
+    },
+    {
+     "step": "S.968",
+     "pr": 968,
+     "head": "06382e6cdc2a061b2dd3be05095ebd55056ba18e",
+     "title": "Principia Rigiditatis Antifocalis — Native bright anti-focusing and infinite frame fold",
+     "command": "git merge --no-ff -m \"Merge PR #968: Principia Rigiditatis Antifocalis — Native bright anti-focus (06382e6cdc2a)\" 06382e6cdc2a061b2dd3be05095ebd55056ba18e",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "e68aa8800d36b8a69c0aecc5956ce87afb2f013a"
+    },
+    {
+     "step": "S.969",
+     "pr": 969,
+     "head": "9d96cf308b5d20223768549c4a2272eb431f0ffe",
+     "title": "Principia Rigiditatis Originis — transported identity current and zero-origin cylinder constraint",
+     "command": "git merge --no-ff -m \"Merge PR #969: Principia Rigiditatis Originis — transported identity curren (9d96cf308b5d)\" 9d96cf308b5d20223768549c4a2272eb431f0ffe",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "35bff39dd71b8ded0389fa7585760161dca0bb74"
+    },
+    {
+     "step": "S.970",
+     "pr": 970,
+     "head": "f7020038d4eb0ef03703664ac7bbcb935fa4cf2e",
+     "title": "Principia Rigiditatis Cohaerentiae — signed dipoles and two-rate coherence ladder",
+     "command": "git merge --no-ff -m \"Merge PR #970: Principia Rigiditatis Cohaerentiae — signed dipoles and two- (f7020038d4eb)\" f7020038d4eb0ef03703664ac7bbcb935fa4cf2e",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "ee5f4ae12a3111ea0e171b932224db8f0d144961"
+    },
+    {
+     "step": "S.971",
+     "pr": 971,
+     "head": "377ae4dc804fc3dcfc13545e847aa9354f558d75",
+     "title": "Principia Rigiditatis Riesz–Pascalis: signed two-rate bank rigidity",
+     "command": "git merge --no-ff -m \"Merge PR #971: Principia Rigiditatis Riesz–Pascalis: signed two-rate bank r (377ae4dc804f)\" 377ae4dc804fc3dcfc13545e847aa9354f558d75",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "0decee1a0f1371d4e15f5140be7be3224feb1c6c"
+    },
+    {
+     "step": "S.972",
+     "pr": 972,
+     "head": "29c653a0ca648c75696bb800c81bbde08061b702",
+     "title": "Principia Rigiditatis Lorentz–Radialis: marked clock frames and uniform angular work",
+     "command": "git merge --no-ff -m \"Merge PR #972: Principia Rigiditatis Lorentz–Radialis: marked clock frames  (29c653a0ca64)\" 29c653a0ca648c75696bb800c81bbde08061b702",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "377788aa9b0c9cd6c8ed596a1aa604538089994e"
+    },
+    {
+     "step": "S.973",
+     "pr": 973,
+     "head": "c5085e61ec250089f642516a840d388ec24e04dc",
+     "title": "Principia Rigiditatis Mahler–Radialis: native two-resolution signed work",
+     "command": "git merge --no-ff -m \"Merge PR #973: Principia Rigiditatis Mahler–Radialis: native two-resolution (c5085e61ec25)\" c5085e61ec250089f642516a840d388ec24e04dc",
+     "on_conflict": "STOP: unexpected conflict; git merge --abort; report",
+     "expected_tree": "63de8b482873f416af96b78ca2fd1ec54e6e0f5f"
+    }
+   ],
+   "acceptance": [
+    "tree equals expected after each merge",
+    "only #935 may conflict, only in docs/CLAIM_LEDGER.md; resolver must print blob ccfd9c1f382f022d963b0d9a9d556054dcdb0ab7",
+    "end of batch: verify_provenance; python -m unittest discover -s tests -p 'test_*.py' shows no new FAIL lines vs B0 baseline; run the new packet tests listed in VALIDATION_AND_ACCEPTANCE.md"
+   ],
+   "rollback": "git reset --hard <expected tree of previous batch end> commit"
+  },
+  {
+   "id": "B6",
+   "name": "Registration: Principia origins 933-973 and catalog refresh",
+   "gated_by": "hand-off yes",
+   "changes_repo": true,
+   "steps": [
+    {
+     "step": "B6.1",
+     "command": "python3 -I /tmp/bibliotheca/insert_sources_rows.py docs/principia/SOURCES.tsv /tmp/bibliotheca/SOURCES_rows_933_973.tsv && python docs/principia/registry.py --rebuild && python docs/principia/registry.py --check && git add docs/principia && git commit -m \"Bibliotheca B6.1: register Principia origins 933-973 (41 PRs, 59 packets)\"",
+     "expected_tree": "9777b14965a82e2fad2d5edf47b9fa0bb96a783f"
+    },
+    {
+     "step": "B6.2",
+     "command": "python scripts/build_math_memory.py --write && python scripts/build_math_memory.py --check && git add docs/math_memory && git commit -m \"Bibliotheca B6.2: refresh claim catalog\"",
+     "expected_tree": "508d55aef6ad581123673f477904c7f8e53244d2"
+    }
+   ],
+   "acceptance": [
+    "registry --check prints 325 packets; 5168 file appearances; 4912 distinct path/blob pairs; 13587 locators",
+    "no line of the old SOURCE_INDEX.jsonl/PACKETS.md/SOURCES.tsv is lost (comm check)"
+   ],
+   "rollback": "git reset --hard HEAD~1 per step"
+  },
+  {
+   "id": "B7",
+   "name": "Documentation repairs (anchor, stale pointers, RN-20 slip, README RH wording and frontier row)",
+   "gated_by": "hand-off yes",
+   "changes_repo": true,
+   "steps": [
+    {
+     "step": "B7.1",
+     "command": "git apply --index /tmp/bibliotheca/B7_docs_repairs.patch && python3 -c \"import json;json.load(open('docs/CLAIM_NAMESPACE_REGISTRY.json'))\" && git commit -m \"Bibliotheca B7: documentation repairs\"",
+     "expected_tree": "b69a62afaf1f90ac6f432fa669c1e1cf6586e5d6"
+    }
+   ],
+   "acceptance": [
+    "tree equals expected",
+    "registry JSON parses"
+   ],
+   "rollback": "git revert HEAD"
+  },
+  {
+   "id": "B8",
+   "name": "Catalog coverage fix (+188 rows, zero silent drops) and CI checks for catalog and Principia index",
+   "gated_by": "hand-off yes",
+   "changes_repo": true,
+   "steps": [
+    {
+     "step": "B8.1",
+     "command": "git apply --index /tmp/bibliotheca/B8_catalog_coverage_and_ci.patch && python scripts/build_math_memory.py --check && python -m unittest tests.test_math_memory tests.test_math_memory_graph && git commit -m \"Bibliotheca B8: catalog coverage fix and CI checks\"",
+     "expected_tree": "cc1239dc6c424dbe5b4d068ba17375bf3c106fee"
+    }
+   ],
+   "acceptance": [
+    "catalog coverage claim_rows_found 2251 (was 2063), 0 DUPLICATE warnings, 9 UNDER-CATALOGUED warnings now visible",
+    "math memory tests OK"
+   ],
+   "rollback": "git revert HEAD"
+  },
+  {
+   "id": "B9",
+   "name": "Audit packet import and cross-references (Main XXXII ledger head, CUCC prior formal results, frontier pointers)",
+   "gated_by": "hand-off yes",
+   "changes_repo": true,
+   "steps": [
+    {
+     "step": "B9.1",
+     "command": "git merge --no-ff -m \"Bibliotheca B9.1: import the Bibliotheca Alexandrina audit packet\" origin/research/bibliotheca-alexandrina-2026-12-19"
+    },
+    {
+     "step": "B9.2",
+     "command": "git apply --index /tmp/bibliotheca/B9_ledger_and_crossrefs.patch && git commit -m \"Bibliotheca B9.2: Main XXXII ledger head, CUCC prior formal results, frontier pointers\""
+    },
+    {
+     "step": "B9.3",
+     "command": "python scripts/build_math_memory.py --write && git add docs/math_memory && git commit -m \"Bibliotheca B9.3: catalog refresh after packet import\" || true"
+    }
+   ],
+   "acceptance": [
+    "B9.1 adds only files under docs/integration/main_xxxii/ (git diff --name-only HEAD~1 HEAD | grep -v ^docs/integration/main_xxxii/ prints nothing)",
+    "B9.2 touches only docs/CLAIM_LEDGER.md docs/CUCC.md docs/AXIOM_OF_INFORMATION_CONSERVATION.md docs/PI_NORMALITY_FRONTIER.md docs/COLLATZ_FRONTIER.md AGENTS.md"
+   ],
+   "rollback": "git reset --hard HEAD~3"
+  },
+  {
+   "id": "B10",
+   "name": "Full validation, push integration branch, open DRAFT PR to main",
+   "gated_by": "hand-off yes",
+   "changes_repo": false,
+   "steps": [
+    {
+     "step": "B10.1",
+     "command": "python scripts/verify_provenance.py && python scripts/observer_foundations_probe.py && python scripts/ordinal_succ_report_probe.py && python scripts/verify_math_memory_graph.py && python scripts/build_math_memory.py --check && python docs/principia/registry.py --check && python -m unittest discover -s tests -p 'test_*.py'"
+    },
+    {
+     "step": "B10.2",
+     "command": "for d in $(git diff --name-only origin/main HEAD -- research | grep \"/test_.*\\.py$\" | xargs -n1 dirname | sort -u); do python -m unittest discover -s $d -p \"test_*.py\" || echo \"FAILED $d\"; done"
+    },
+    {
+     "step": "B10.3",
+     "command": "git push -u origin integration/main-xxxii-bibliotheca"
+    },
+    {
+     "step": "B10.4",
+     "command": "gh api repos/femboy2112/SUCC/pulls -f title=\"Main XXXII: Bibliotheca Alexandrina integration (#933-#973, archival recoveries, registry)\" -f head=integration/main-xxxii-bibliotheca -f base=main -F draft=true -f body=\"$(cat docs/integration/main_xxxii/INTEGRATION_PLAN.md | head -60)\""
+    }
+   ],
+   "acceptance": [
+    "every check passes or fails only on documented environment causes",
+    "zero assertion FAIL lines",
+    "CI green on the draft PR before asking Leah to merge"
+   ],
+   "rollback": "close the draft PR; delete the integration branch (no main change happened)"
+  },
+  {
+   "id": "B11",
+   "name": "Merge the draft PR into main",
+   "gated_by": "SEPARATE explicit yes from Leah",
+   "changes_repo": true,
+   "steps": "see INTEGRATION_PLAN.md",
+   "acceptance": "see INTEGRATION_PLAN.md"
+  },
+  {
+   "id": "B12",
+   "name": "PR housekeeping: record dispositions for #933-#973 and the 9 PRs without one; comment/close stacked PRs",
+   "gated_by": "SEPARATE explicit yes (public GitHub comments)",
+   "changes_repo": true,
+   "steps": "see INTEGRATION_PLAN.md",
+   "acceptance": "see INTEGRATION_PLAN.md"
+  },
+  {
+   "id": "B13",
+   "name": "Wiki Main XXXII edition: render from main, verify, publish",
+   "gated_by": "SEPARATE explicit yes (publishing)",
+   "changes_repo": true,
+   "steps": "see INTEGRATION_PLAN.md",
+   "acceptance": "see INTEGRATION_PLAN.md"
+  },
+  {
+   "id": "B14",
+   "name": "Architecture migration (STATUS.json, docs restructure, main-as-wiki-source)",
+   "gated_by": "Later project; separate authorization",
+   "changes_repo": true,
+   "steps": "see INTEGRATION_PLAN.md",
+   "acceptance": "see INTEGRATION_PLAN.md"
+  }
+ ]
+}

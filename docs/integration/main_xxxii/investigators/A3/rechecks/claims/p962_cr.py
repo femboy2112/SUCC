@@ -1,0 +1,24 @@
+PACKET='principia_reciprocitatis_convolutionalis'; PR=962
+DEST='docs/CLAIM_SUPPLEMENT_BBP_* + Collatz supplement (CR-01,03,05); CR-06 to categorical atlas'
+R='/home/claude/scratch/A3/chk962.py'
+CLAIMS=[
+dict(local_id='CR-01',kind='identity',line=33,statement='r(N)+B(N)=A(N) with B=(3k+1)/[2k(2k+1)], A=4/(4k-3)-1/(4k+1), k=2N-1; hence pi+log5-2atan(1/2)=sum_{N>=1}16^{1-N}[4/(8N-7)-1/(8N-3)] (CR-PI); marked generating function B(z,u) retains gap moments.',
+ domain='BBP series',quantifiers='exact analytic identity',repo_status='DISCLOSED exact shifted analytic identity',audited='ORIGINAL_PROVED',rechecked=True,recheck=R+': CR-PI agrees to double precision (diff 0.0).',
+ notes='Elementary BBP-type rearrangement (series for log, atanh, atan at 1/2, 1/4); the "Collatz form" is just (3k+1) rewritten; repo honestly disclaims oracle readings. Equivalent to classical BBP-type log/arctan series.',deps=['principia_oleo_chemiae:OC-01']),
+dict(local_id='CR-02',kind='construction',line=111,statement='From innovation r(N): Q_N=k(2k+1)[A-r]=3N-1, h_N=1+v2(Q_N), y_N=Q_N/2^{h_N-1}; N recoverable from r(N) by 2-adic isometry digit-solve; path-sampled V_{i+1}=16V_i+r(N_i) gives autonomous second-order recursion CR-FEEDBACK; endpoint-only chronological transport is a coboundary (loops trivial) — REFUTED as history cocycle; binary precision cost: no uniform input precision suffices for one output bit.',
+ repo_status='DISCLOSED',audited='ORIGINAL_PROVED',notes='Mostly bookkeeping; the precision no-go is a correct elementary counterexample (N, N+2^h).',deps=['principia_reciprocitatis_convolutionalis:CR-01','principia_oleo_chemiae:OC-01']),
+dict(local_id='CR-03',kind='theorem',line=195,statement='Marked affine maps f_h=(3x+1)/2^h generate a free semigroup; f_w(x)=(3^m x+B_w)/2^H, B_w=sum 3^{m-1-i}2^{H_i}; each gap word has exactly one source cylinder k=(2^H-B_w)3^{-m} mod 2^{H+1} and terminal cylinder y=B_w 2^{-H} mod 3^m; infinite words have unique Z2 source k_0=-sum 2^{H_i}/3^{i+1}.',
+ domain='accelerated Collatz',quantifiers='all finite words; infinite words in Z2',repo_status='DISCLOSED / PROVED',audited='REDISCOVERY',agrees=False,
+ disagree='Parity-vector/cylinder correspondence (each length-n parity vector realized by exactly one residue class mod 2^n) is Terras (1976)/Everett (1977); the 2-adic conjugacy of the shift is Lagarias (1985) / Bernstein-Lagarias. Correct but classical; repo presents as new without citation.',
+ rechecked=True,recheck=R+': all words over {1,2,3} length<=3 realize their marks from CR-4 representative and satisfy CR-5.',deps=['principia_reciprocitatis_convolutionalis:CR-02']),
+dict(local_id='CR-04',kind='construction',line=297,statement='If active depth a<=m, CR-5 fixes y mod 3^a from the gap word and with b determines J; feed into AQ-06 CRT clock; ternary precision m vs binary depth H>=m.',
+ repo_status='PROVED given actual active conductor',audited='NEW_COMBINATION',deps=['principia_reciprocitatis_convolutionalis:CR-03','principia_rigiditatis_quadraticae_adelicae:AQ-06']),
+dict(local_id='CR-05',kind='theorem',line=342,statement='P_X=(I-zX*)^{-1}r for X=S,C bounded unique; P_S(1,1/16)=pi; gap-weighted kernel K_beta f(k)=2^{beta h(k)}f(y(k))/16 has ||K_beta||_{X_beta}=4^beta/16 (1/4 at beta=1); at beta=2 critical (fixed point k=1), on X_2^0={f(1)=0} norm exactly 25/36.',
+ domain='weighted sup-norm spaces on positive odds',quantifiers='all positive odd initial k, terminating or not',repo_status='DISCLOSED',audited='ORIGINAL_PROVED',
+ rechecked=True,recheck='by hand: q_beta(k)=(3+1/k)^beta/16 from 2^h k_{i+1}=3k_i+1; max at k=1 gives 4^beta/16; on k>=3 max (10/3)^2/16=25/36.',
+ notes='Contraction is by explicit discounting (16^-t dominates); repo itself says it is not a bound on k_t and not Collatz convergence. Correct and modest.',deps=['principia_reciprocitatis_convolutionalis:CR-02']),
+dict(local_id='CR-06',kind='construction',line=436,statement='Free typed path category P (edges s_N, c_N); functors F_split (Q^3) and F_r (Q^2); L_N(a,b,w)=(a-b,w) is a natural transformation with short exact sequence 0->Q->F_split->F_r->0; full discounted edge tape mu_p=sum 16^{-i}e_i is faithful; P_C(1,1/16)=752/225 > pi (pi not the Collatz boundary).',
+ repo_status='PROVED; DISCLOSED',audited='ORIGINAL_PROVED',agrees=True,rechecked=True,recheck=R+': 752/225=(16/15)(47/15) and >pi.',
+ notes='Naturality is an immediate consequence of CR-1 per edge; Yoneda use is formal (representable evaluation). Mathematical content low but correct.',deps=['principia_reciprocitatis_convolutionalis:CR-01','principia_reciprocitatis_convolutionalis:CR-05']),
+dict(local_id='CR-07',kind='obligation',line=538,statement='Need source-selected non-tautological estimate for unweighted positive-integer evolution or real BBP phase current, not contraction by explicit discounting.',repo_status='OPEN',audited='PROPOSED_ROUTE'),
+]

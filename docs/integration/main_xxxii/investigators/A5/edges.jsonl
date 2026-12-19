@@ -1,0 +1,32 @@
+{"src": "principia_acuum:PA-02", "dst": "principia_acuum:PA-01", "type": "requires", "evidence": "research/2026-12-14/principia_acuum/THEOREMS.md:21", "proved": true}
+{"src": "principia_acuum:PA-03", "dst": "principia_acuum:PA-02", "type": "requires", "evidence": "research/2026-12-14/principia_acuum/THEOREMS.md:60", "proved": true}
+{"src": "principia_acuum:PA-03", "dst": "principia_circuitus:CI-07", "type": "generalizes", "evidence": "research/2026-12-14/principia_acuum/THEOREMS.md:82", "proved": true}
+{"src": "principia_acuum:PA-04", "dst": "principia_acuum:PA-03", "type": "requires", "evidence": "research/2026-12-14/principia_acuum/THEOREMS.md:96", "proved": true}
+{"src": "principia_acuum:PA-04", "dst": "docs:CW-20", "type": "equivalent_to", "evidence": "both are Weil's criterion (Bombieri 2000 Thm 2)", "proved": true}
+{"src": "principia_acuum:PA-05", "dst": "principia_acuum:PA-04", "type": "specializes", "evidence": "Schur complement refinement of K_m PSD", "proved": true}
+{"src": "principia_acuum:PA-REF", "dst": "principia_acuum:PA-05", "type": "requires", "evidence": "synthetic pair receipt", "proved": true}
+{"src": "principia_acuum:PA-REF", "dst": "principia_nummi:NM-07", "type": "requires", "evidence": "research/2026-12-14/principia_acuum/CLAIMS.md:10", "proved": true}
+{"src": "principia_acuum:PA-06", "dst": "principia_memoriae:MM-09", "type": "equivalent_to", "evidence": "research/2026-12-14/principia_acuum/THEOREMS.md:136 (both equivalent to RH)", "proved": true}
+{"src": "principia_chebyshevi:CH-03", "dst": "principia_acuum:PA-02", "type": "requires", "evidence": "research/2026-12-14/principia_chebyshevi/THEOREMS.md:46", "proved": true}
+{"src": "principia_chebyshevi:CH-05", "dst": "principia_chebyshevi:CH-04", "type": "requires", "evidence": "research/2026-12-14/principia_chebyshevi/THEOREMS.md:90", "proved": true}
+{"src": "principia_chebyshevi:CH-05", "dst": "principia_acuum:PA-04", "type": "equivalent_to", "evidence": "both RH-equivalent", "proved": true}
+{"src": "principia_chebyshevi:CH-06", "dst": "principia_chebyshevi:CH-05", "type": "requires", "evidence": "research/2026-12-14/principia_chebyshevi/THEOREMS.md:121", "proved": true}
+{"src": "principia_chebyshevi:CH-07", "dst": "principia_chebyshevi:CH-06", "type": "requires", "evidence": "research/2026-12-14/principia_chebyshevi/THEOREMS.md:162", "proved": true}
+{"src": "principia_chebyshevi:CH-08", "dst": "principia_chebyshevi:CH-06", "type": "supplies_bound_for", "evidence": "research/2026-12-14/principia_chebyshevi/THEOREMS.md:208", "proved": true}
+{"src": "principia_chebyshevi:CH-OPEN", "dst": "principia_chebyshevi:CH-07", "type": "requires", "evidence": "open target is the CH-07 remainder", "proved": false}
+{"src": "principia_perventionis:PV-02", "dst": "principia_perventionis:PV-01", "type": "requires", "evidence": "research/2026-12-14/principia_perventionis/THEOREMS.md:25", "proved": true}
+{"src": "principia_perventionis:PV-04", "dst": "principia_perventionis:PV-03", "type": "requires", "evidence": "research/2026-12-14/principia_perventionis/THEOREMS.md:50", "proved": true}
+{"src": "principia_perventionis:PV-05", "dst": "principia_perventionis:PV-04", "type": "requires", "evidence": "research/2026-12-14/principia_perventionis/THEOREMS.md:72", "proved": true}
+{"src": "principia_perventionis:PV-06", "dst": "principia_perventionis:PV-05", "type": "requires", "evidence": "research/2026-12-14/principia_perventionis/THEOREMS.md:98", "proved": true}
+{"src": "principia_perventionis:PV-11", "dst": "principia_perventionis:PV-06", "type": "requires", "evidence": "research/2026-12-14/principia_perventionis/THEOREMS.md:182", "proved": true}
+{"src": "principia_perventionis:PV-10", "dst": "principia_perventionis:PV-04", "type": "requires", "evidence": "research/2026-12-14/principia_perventionis/THEOREMS.md:174", "proved": true}
+{"src": "principia_perventionis:PV-03", "dst": "principia_acuum:PA-04", "type": "equivalent_to", "evidence": "both RH-equivalent (B\u00e1ez-Duarte vs Weil)", "proved": true}
+{"src": "principia_unitatis_cucc:UZ-1", "dst": "principia_circuitus:CI-07", "type": "requires", "evidence": "BBP_AND_WEIL.md \u00a7L uses CI-07 normalization", "proved": true}
+{"src": "principia_unitatis_cucc:UZ-2", "dst": "principia_unitatis_cucc:UZ-1", "type": "requires", "evidence": "BBP_AND_WEIL.md \u00a7L", "proved": true}
+{"src": "principia_quadraturae:ND-02", "dst": "principia_acuum:PA-04", "type": "equivalent_to", "evidence": "both RH-equivalent", "proved": true}
+{"src": "docs:FSW-03", "dst": "docs:CW-20", "type": "equivalent_to", "evidence": "both RH-equivalent", "proved": true}
+{"src": "docs:CFS-04", "dst": "docs:WB4-12", "type": "requires", "evidence": "WB4 high-sector coercivity", "proved": true}
+{"src": "docs:PDQ-08", "dst": "docs:WB4-12", "type": "requires", "evidence": "pinned signed-Weil budget", "proved": true}
+{"src": "docs:AMW-06B", "dst": "docs:WB4-12", "type": "suggests_connection", "evidence": "WB4-12 supersedes in constant/codimension", "proved": true}
+{"src": "docs:WB4-12", "dst": "docs:CW-05", "type": "requires", "evidence": "original completed Weil source", "proved": true}
+{"src": "docs:RH_HANDOFF-EXT", "dst": "docs:CW-20", "type": "proves", "evidence": "external Lean proof (reported, not replayed)", "proved": false}

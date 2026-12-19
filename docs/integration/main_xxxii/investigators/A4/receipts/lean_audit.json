@@ -1,0 +1,1285 @@
+[
+ {
+  "path": "formal/CarryDefect.lean",
+  "lines": 62,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 4,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/CarrySafePolyphase.lean",
+  "lines": 78,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 5,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/DivisorBoundary.lean",
+  "lines": 67,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 4,
+  "workflows": [
+   "carry-polya-source.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/DuckObserver.lean",
+  "lines": 270,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 17,
+  "workflows": [
+   "duck-pi-proof.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/DuckPrinciple.lean",
+  "lines": 159,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 8,
+  "workflows": [
+   "duck-principle-lean.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_ActionClosure.lean",
+  "lines": 62,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 3,
+  "workflows": [
+   "eodcs-lean.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_CambrianRealization.lean",
+  "lines": 211,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 8,
+  "workflows": [
+   "academic-transmutation.yml",
+   "eodcs-lean.yml",
+   "lonely-referee.yml",
+   "lonely-runner.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_CarrierIndexed.lean",
+  "lines": 148,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 6,
+  "workflows": [
+   "eodcs-lean.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_CausalDescent.lean",
+  "lines": 169,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 9,
+  "workflows": [
+   "eodcs-lean.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_MetaChoiceParity.lean",
+  "lines": 87,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 6,
+  "workflows": [
+   "eodcs-lean.yml",
+   "mathlib_bridge.yml",
+   "meta-choice-descent.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_NerodePlateau.lean",
+  "lines": 98,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 4,
+  "workflows": [
+   "eodcs-lean.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_OrderAdjunction.lean",
+  "lines": 117,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 5,
+  "workflows": [
+   "eodcs-lean.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_PositiveCarrier.lean",
+  "lines": 243,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 12,
+  "workflows": [
+   "eodcs-lean.yml",
+   "eodcs-tests.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_PositiveCarrierCone.lean",
+  "lines": 323,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 18,
+  "workflows": [
+   "eodcs-lean.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_PositiveCarrierII.lean",
+  "lines": 340,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 16,
+  "workflows": [
+   "eodcs-lean.yml",
+   "eodcs-tests.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_RelationalChoice.lean",
+  "lines": 207,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 10,
+  "workflows": [
+   "eodcs-lean.yml",
+   "mathlib_bridge.yml",
+   "meta-choice-descent.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_VoyagerMemoryDebt.lean",
+  "lines": 100,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 4,
+  "workflows": [
+   "eodcs-lean.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_VoyagerPhantom.lean",
+  "lines": 239,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 15,
+  "workflows": [
+   "eodcs-lean.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/EODCS_VoyagerTrace.lean",
+  "lines": 159,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 7,
+  "workflows": [
+   "eodcs-lean.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/ForgeGameCertificates.lean",
+  "lines": 200,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 8,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/ForgeQuotientAdapters.lean",
+  "lines": 122,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 7,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/FutureSafeForgetting.lean",
+  "lines": 219,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 6,
+  "workflows": [
+   "academic-transmutation.yml",
+   "mathlib_bridge.yml",
+   "tenacious-observer-descent.yml",
+   "theorem-forge-ii.yml"
+  ]
+ },
+ {
+  "path": "formal/GammaBoundaryShapeTransport.lean",
+  "lines": 31,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 2,
+  "workflows": [
+   "gamma-boundary-transport.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/GaussianTwoSuccessor.lean",
+  "lines": 35,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 4,
+  "workflows": [
+   "gaussian-kresidual-bridge.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/GlobalSigned.lean",
+  "lines": 138,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 13,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/InfiniteGammaGeometric.lean",
+  "lines": 40,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 4,
+  "workflows": [
+   "infinite-gamma-carleman.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/InstituteCausal.lean",
+  "lines": 222,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 8,
+  "workflows": [
+   "institute.yml",
+   "mathlib_bridge.yml",
+   "theorem-forge-ii.yml"
+  ]
+ },
+ {
+  "path": "formal/LonelyRunnerCover.lean",
+  "lines": 80,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 4,
+  "workflows": [
+   "lonely-referee.yml",
+   "lonely-runner.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/LonelyRunnerDeletion.lean",
+  "lines": 182,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 8,
+  "workflows": [
+   "lonely-referee.yml",
+   "lonely-runner.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/LonelyRunnerGrowth.lean",
+  "lines": 571,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 18,
+  "workflows": [
+   "lonely-referee.yml",
+   "lonely-runner.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/LonelyRunnerTwoEntry.lean",
+  "lines": 214,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 7,
+  "workflows": [
+   "lonely-referee.yml",
+   "lonely-runner.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/LonelyRunnerUniform.lean",
+  "lines": 61,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 5,
+  "workflows": [
+   "lonely-referee.yml",
+   "lonely-runner.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/MasonStothersDegreeDescent.lean",
+  "lines": 53,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 2,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/MaximalSourceFactor.lean",
+  "lines": 56,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 5,
+  "workflows": [
+   "mathlib_bridge.yml",
+   "maximal-source-novelty.yml"
+  ]
+ },
+ {
+  "path": "formal/MetaChoiceRelationalDescent.lean",
+  "lines": 123,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 6,
+  "workflows": [
+   "mathlib_bridge.yml",
+   "meta-choice-descent.yml"
+  ]
+ },
+ {
+  "path": "formal/NoGhost.lean",
+  "lines": 303,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 12,
+  "workflows": [
+   "mathlib_bridge.yml",
+   "no-ghost.yml"
+  ]
+ },
+ {
+  "path": "formal/ObservatorisQuantale.lean",
+  "lines": 753,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 45,
+  "workflows": [
+   "mathlib_bridge.yml",
+   "principia-observatoris.yml",
+   "tenacious-observer-descent.yml"
+  ]
+ },
+ {
+  "path": "formal/OilyBranchCoercivity.lean",
+  "lines": 74,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 9,
+  "workflows": [
+   "mathlib_bridge.yml",
+   "oily-branch-coercivity.yml"
+  ]
+ },
+ {
+  "path": "formal/PeriodicResidue.lean",
+  "lines": 45,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 4,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/PolyaCoherence.lean",
+  "lines": 68,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 5,
+  "workflows": [
+   "carry-polya-source.yml",
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/PortablePrimeSundial.lean",
+  "lines": 53,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 4,
+  "workflows": [
+   "mathlib_bridge.yml",
+   "portable-prime-sundial.yml"
+  ]
+ },
+ {
+  "path": "formal/PrimeBridge.lean",
+  "lines": 204,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 11,
+  "workflows": [
+   "mathlib_bridge.yml",
+   "prime-bridge-formal.yml"
+  ]
+ },
+ {
+  "path": "formal/PrimeClockProjection.lean",
+  "lines": 160,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 9,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/PrincipiaAncestral.lean",
+  "lines": 211,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 9,
+  "workflows": [
+   "mathlib_bridge.yml",
+   "principia-ancestral.yml"
+  ]
+ },
+ {
+  "path": "formal/RealityPin.lean",
+  "lines": 224,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 14,
+  "workflows": [
+   "mathlib_bridge.yml",
+   "reality-pin.yml"
+  ]
+ },
+ {
+  "path": "formal/SWM_A01_BaseChange.lean",
+  "lines": 100,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 4,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/SWM_B09_InverseFamilies.lean",
+  "lines": 274,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 17,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/SWM_B09_TopologicalCompletion.lean",
+  "lines": 285,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 18,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/SWM_C19_FiniteHeight.lean",
+  "lines": 59,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 2,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/SWM_F48_InterfaceJoin.lean",
+  "lines": 37,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 2,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/SWM_X07_DirectedHeight.lean",
+  "lines": 72,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 3,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/SelectedBranch.lean",
+  "lines": 96,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 10,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/SelectedPhase.lean",
+  "lines": 101,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 8,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/SourceFaithfulCarry.lean",
+  "lines": 279,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 22,
+  "workflows": [
+   "mathlib_bridge.yml",
+   "source-faithful-carry.yml"
+  ]
+ },
+ {
+  "path": "formal/SpectralPurity.lean",
+  "lines": 215,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 10,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/Swarm_ArithmeticTransport.lean",
+  "lines": 71,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 6,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/Swarm_Completion.lean",
+  "lines": 112,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 6,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/Swarm_Repair.lean",
+  "lines": 110,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 8,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/Swarm_X08AffineRepair.lean",
+  "lines": 44,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 3,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/Z2FiniteCharacterAtom.lean",
+  "lines": 243,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 14,
+  "workflows": [
+   "mathlib_bridge.yml"
+  ]
+ },
+ {
+  "path": "formal/cloud_schur/CloudSchur.lean",
+  "lines": 64,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 5,
+  "workflows": []
+ },
+ {
+  "path": "formal/duck_pi/AsymptoticTransport.lean",
+  "lines": 89,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 6,
+  "workflows": [
+   "duck-pi-proof.yml"
+  ]
+ },
+ {
+  "path": "formal/duck_pi/BBPIntegral.lean",
+  "lines": 164,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 14,
+  "workflows": [
+   "duck-pi-proof.yml",
+   "pi-source-genesis.yml"
+  ]
+ },
+ {
+  "path": "formal/duck_pi/BBPSourceGenesis.lean",
+  "lines": 385,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 41,
+  "workflows": [
+   "duck-pi-proof.yml",
+   "pi-source-genesis.yml"
+  ]
+ },
+ {
+  "path": "formal/duck_pi/BaileyCrandall.lean",
+  "lines": 365,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 35,
+  "workflows": [
+   "duck-pi-proof.yml"
+  ]
+ },
+ {
+  "path": "formal/duck_pi/CyclotomicSelectedSource.lean",
+  "lines": 245,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 13,
+  "workflows": [
+   "duck-pi-proof.yml"
+  ]
+ },
+ {
+  "path": "formal/duck_pi/HaarBoundary.lean",
+  "lines": 83,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 5,
+  "workflows": [
+   "duck-pi-proof.yml"
+  ]
+ },
+ {
+  "path": "formal/duck_pi/HaarIntervals.lean",
+  "lines": 125,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 12,
+  "workflows": [
+   "duck-pi-proof.yml"
+  ]
+ },
+ {
+  "path": "formal/duck_pi/LogisticFactor.lean",
+  "lines": 115,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 10,
+  "workflows": [
+   "duck-pi-proof.yml"
+  ]
+ },
+ {
+  "path": "formal/duck_pi/Normality.lean",
+  "lines": 155,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 10,
+  "workflows": [
+   "duck-pi-proof.yml"
+  ]
+ },
+ {
+  "path": "formal/duck_pi/PiSource.lean",
+  "lines": 61,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 7,
+  "workflows": [
+   "duck-pi-proof.yml",
+   "pi-source-genesis.yml"
+  ]
+ },
+ {
+  "path": "formal/duck_pi/WeylBridge.lean",
+  "lines": 193,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 21,
+  "workflows": [
+   "duck-pi-proof.yml"
+  ]
+ },
+ {
+  "path": "formal/exterior_rigidity/ExteriorRigidity.lean",
+  "lines": 166,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 11,
+  "workflows": [
+   "exterior-rigidity.yml"
+  ]
+ },
+ {
+  "path": "formal/kernel_audit/ExportCommand.lean",
+  "lines": 26,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 0,
+  "workflows": [
+   "carry-polya-source.yml",
+   "duck-pi-proof.yml",
+   "lonely-referee.yml",
+   "lonely-runner.yml",
+   "oily-branch-coercivity.yml",
+   "prime-bridge-formal.yml",
+   "source-faithful-carry.yml"
+  ]
+ },
+ {
+  "path": "formal/mathlib_bridge/MasonStothersBridge.lean",
+  "lines": 224,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 5,
+  "workflows": []
+ },
+ {
+  "path": "formal/mathlib_bridge/controls/WrongSource.lean",
+  "lines": 44,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 0,
+  "workflows": []
+ },
+ {
+  "path": "formal/obstruction_synthesis/DiscoveredInstance.lean",
+  "lines": 53,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 9,
+  "workflows": [
+   "obstruction-synthesis.yml"
+  ]
+ },
+ {
+  "path": "formal/obstruction_synthesis/RepairKernel.lean",
+  "lines": 161,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 15,
+  "workflows": [
+   "obstruction-synthesis.yml"
+  ]
+ },
+ {
+  "path": "formal/round2/PublicBelief.lean",
+  "lines": 230,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 10,
+  "workflows": [
+   "institute.yml"
+  ]
+ },
+ {
+  "path": "formal/round2/ResidueTransfer.lean",
+  "lines": 40,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 3,
+  "workflows": [
+   "institute.yml"
+  ]
+ },
+ {
+  "path": "formal/scott_omega/FiniteSourceSquareCore.lean",
+  "lines": 56,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 2,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 2,
+  "workflows": []
+ },
+ {
+  "path": "formal/scott_omega/Lag1Autocorrelation.lean",
+  "lines": 42,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 3,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 3,
+  "workflows": []
+ },
+ {
+  "path": "formal/scott_omega/ParityFourierSupport.lean",
+  "lines": 20,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 6,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 6,
+  "workflows": []
+ },
+ {
+  "path": "formal/slope_rigidity/PrimitiveSlope.lean",
+  "lines": 142,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 9,
+  "workflows": [
+   "slope-rigidity.yml"
+  ]
+ },
+ {
+  "path": "formal/swarm_topology/SwarmPolicyCompactness.lean",
+  "lines": 33,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 1,
+  "workflows": [
+   "swarm-lean.yml"
+  ]
+ },
+ {
+  "path": "formal/swarm_topology/SwarmTopology.lean",
+  "lines": 183,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": true,
+  "theorems": 12,
+  "workflows": [
+   "swarm-lean.yml"
+  ]
+ },
+ {
+  "path": "formal/swarm_topology/SwarmX01CompletionTransport.lean",
+  "lines": 98,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 5,
+  "workflows": [
+   "swarm-lean.yml"
+  ]
+ },
+ {
+  "path": "formal/swarm_topology/lakefile.lean",
+  "lines": 7,
+  "sorry": 0,
+  "admit": 0,
+  "axiom": 0,
+  "native_decide": 0,
+  "opaque": 0,
+  "mathlib": false,
+  "theorems": 0,
+  "workflows": [
+   "swarm-lean.yml"
+  ]
+ }
+]

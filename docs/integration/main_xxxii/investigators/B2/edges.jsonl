@@ -1,0 +1,11 @@
+{"src": "riesz_pascalis:RP-05", "dst": "riesz_pascalis:RP-01", "type": "equivalent_to", "evidence": "RP-05 OPEN arrow = E(0)+o(1)", "proved": true}
+{"src": "lorentz_radialis:LR-04/05", "dst": "riesz_pascalis:RP-05", "type": "equivalent_to", "evidence": "LR-05 telescoping equals E^raw(0)+o(1)", "proved": true}
+{"src": "mahler_radialis:MR-03/04", "dst": "lorentz_radialis:LR-04/05", "type": "equivalent_to", "evidence": "MR-04 weighted mixed sum = E_B+o(1)", "proved": true}
+{"src": "B2:selected-coherent-work-target", "dst": "riesz_pascalis:RP-01", "type": "supplies_bound_for", "evidence": "target implies F_v->0 via RP-01", "proved": true}
+{"src": "mahler_radialis:MR-01", "dst": "main:TF-01/MH-01", "type": "requires", "evidence": "MH-01 on each leg", "proved": true}
+{"src": "riesz_pascalis:RP-04", "dst": "main:TF-01/MH-01", "type": "requires", "evidence": "signature", "proved": true}
+{"src": "main:PROOF_SPINE:TARGET_PS_equivalence", "dst": "main:PROOF_SPINE:step4-transport", "type": "requires", "evidence": "L_B(1)=A_z(1)+o(1)", "proved": true}
+{"src": "main:PROOF_SPINE:TARGET_PS_equivalence", "dst": "main:PROOF_SPINE:step2-LC04", "type": "requires", "evidence": "B^2L=bG-|S|", "proved": true}
+{"src": "main:PROOF_SPINE:TARGET_PS_equivalence", "dst": "main:PROOF_SPINE:step3-Kq", "type": "requires", "evidence": "positive spectrum", "proved": true}
+{"src": "lorentz_radialis:LR-06", "dst": "mahler_radialis:MR-03/04", "type": "contradicts", "evidence": "refutes geometric shortcut to the open arrow", "proved": true}
+{"src": "cohaerentiae:C4", "dst": "B2:selected-coherent-work-target", "type": "contradicts", "evidence": "no B_0 uniform in local data/finite prefix", "proved": true}
