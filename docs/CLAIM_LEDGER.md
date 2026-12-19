@@ -1,5 +1,31 @@
 # Research claim ledger
 
+## Draft donor continuation · PRINCIPIA FROBENII SCALING SITE, 2026-12-16
+
+Continues AF packet (PR #934, remote base `21983222`). [Packet](../research/2026-12-16/principia_frobenii_scaling_site/README.md) · [Manuscript](../research/2026-12-16/principia_frobenii_scaling_site/MANUSCRIPT.md). Original source and completed Gamma/pole transport achieved per fixed compact test; growing-space sign debt unpaid. No earlier status upgraded.
+
+| Reference | Scope and verdict | Proof, control and next test |
+|---|---|---|
+| `principia_frobenii_scaling_site` FS-01–02 | **PROVED LOCAL.** Exact finite cyclic scaling traces at genuine log-prime lengths; subdivision-invariant weights; cofinal marked common-mesh source approximation | 810 direct permutation traces, explicit rounding error and mark-collision guard; composite6, phase, weight, half-density mutants. |
+| FS-03–04 | **PROVED LOCAL.** Actual full signed conductor-one finite Gram compiler, Gamma inverse-Laplacian resolvent ladder and bounded tail, both poles; convergence on fixed compact smooth tests | exact discrete Green recurrence, rational interval receipts; cofinal lower-sign inequality OPEN. |
+| FS-05 | **PROVED LOCAL** formal hyperbolic fiber extension and primitive Hodge Gram identity; signature OPEN | exact congruence H⊕−Q, not a true divisor intersection theorem. Need source-derived index bound. |
+| FS-06–08 | **PROVED LOCAL no-go.** Independent finite scalar place budget diverges; exact scalar pole-balancing positive damped curve limits collapse to δ_0; fixed prime cutoff cannot have global sign | Poisson maxima, harmonic-cylinder density bound, pole-free rescaled smooth tests. Not a negative full Weil witness. |
+| FS-09 | **CLASSICAL FE / PROVED LOCAL.** Genuine matched Euler vs Davenport–Heilbronn squared conductor-25 degree-two contrast | Same completed gamma/pole structure and reciprocity, strictly nonzero log6 difference; no global comparison sign claimed. |
+| FS-10 | **PROVED LOCAL; REFUTED naive finite sign inheritance.** Positive continuum pin with negative authentic discretizations; second-order marked interpolation | independent exact polynomial integrals, 2048-rung tail, source channel intervals; prove uniform vanishing error/sign over expanding spaces. RH_PROVED: NO. |
+
+## Draft donor · PRINCIPIA ASSIMILATIO FROBENII, 2026-12-16
+
+Research branch based at Main XXXI `58fc90ef`. [Packet](../research/2026-12-16/principia_assimilatio_frobenii/README.md) · [Proofs and controls](../research/2026-12-16/principia_assimilatio_frobenii/MANUSCRIPT.md). No earlier statuses altered; no independent characteristic-zero RH proof, π normality or Collatz convergence.
+
+| Reference | Scope and verdict | Proof, control and next test |
+|---|---|---|
+| `principia_assimilatio_frobenii` AF-01–02 | **CLASSICAL / PROVED LOCAL.** Closed-point clock ledger; projected Frobenius graph negative intersection is the exact point-count Gram, Hodge positivity and intrinsic normalized graph shift | Hodge index and graph intersection; AF-04 counterfeit. Find actual source-derived characteristic-zero form. |
+| AF-03 | **PROVED LOCAL.** A degree-D reciprocal polynomial's source Gram of size D has negative index equal to distinct off-circle reciprocal-conjugate pair count; rational graph shift recovers transported adjoint on pure source | Vandermonde congruence and exact finite curves, repeated and complex quartet controls. |
+| AF-04–05 | **REFUTED** orbit data+functional symmetry imply purity; **REFUTED** normalization-blind positivity | Actual symbolic periodic source at q=16 has determinant −36; excessive damping plus artificial reciprocal moments gives +924 and all-size positivity. Authenticate geometry and half-density. |
+| AF-06 | **PROVED LOCAL** native-clock obstructions | Prime atoms log 2, log 3 require mesh→0; zero periodicity and Hurwitz rule out raw locally uniform ξ limit with zero-free normalizers. Deperiodize with genuine source transport. |
+| AF-07 | **PROVED CONDITIONAL; construction OPEN.** Positive lattice distributions transfer sign under actual distribution convergence to completed Weil | Explicit original primes/Gamma/poles and test space, fake-six contact; require new positive source-complete transport and matched non-Euler controls. RH_PROVED: NO. |
+| AF-08–09 | **PROVED LOCAL** normality moment criterion; cycle spectrum blind to escape | Constant pure spectrum not Haar; ray truncation nilpotent and same cycle determinant. BBP selected-source decay and Collatz individual capture OPEN. |
+
 ## Main XXXI · PRINCIPIA SYNTHESIS CUCC, 2026-12-15
 
 Main XXXI integrates three outstanding draft donor packets (#928 NUMMI, #929 PONTIS EX CUCC, #930 RENORMALIZATIONIS) additively onto Main XXX `4830c1ee` ([donor inventory](integration/main_xxxi/DONORS.tsv)). No donor file is edited. The [Main XXXI claim audit](integration/main_xxxi/CLAIM_AUDIT.md) is authoritative for the operative status and wording of donor claims. A per-packet adversarial audit (21 independent reviewers) found all 21 ledgers consistent with their theorems and zero overclaim or caution flags; all 52 donor probes reproduce at rc 0 and all 11 SHA256SUMS manifests verify. The integration round's own research is [PRINCIPIA SYNTHESIS XXXI](../research/2026-12-14/principia_synthesis_xxxi/MANUSCRIPT.md) (prefix SX).
@@ -1543,3 +1569,306 @@ retain source, sign, offset, lock and sample-budget controls. Selected
 chronological cancellation and pi normality remain OPEN; observer refinement
 does not change an existing sample's mean energy. Validation and source scope
 are recorded in the packet; no imported archive or earlier status is rewritten.
+
+## Draft — Principia Observatoris Volumetrici (2026-12-16)
+
+[Scoped manuscript and claims VO-01–07](../research/2026-12-16/principia_observatoris_volumetrici/MANUSCRIPT.md).
+Exact projected volumes, mixed simplex-budget covariance and marginal
+non-identifiability; typed complement/power, Chebyshev, Pisot and native
+prime scale–phase transport; completed arithmetic dilation stress and
+fixed-width Gaussian limit. Directed interval certificates refute energy
+minimality and aperture stationarity of the cubic at (m,R)=(3,1);
+matched-mean joint/independent fibers have different mixed covariances
+despite identical cubic marginals. Dense translated-bump reduction and
+interpolation/truncation controls are conditional proof targets, not
+positivity. The actual native cross-fiber construction and uniform
+cofinal Gram lower bound remain OPEN. [Validation](../research/2026-12-16/principia_observatoris_volumetrici/VALIDATION.md).
+No prior claim status, imported archive, or main branch altered.
+
+## Draft — Principia Causalis Variationalis (2026-12-16)
+
+[Scoped manuscript and claims CV-01–07](../research/2026-12-16/principia_causalis_variationalis/MANUSCRIPT.md).
+Native signed-source incidence factorization M=B*WB, exact mass and pole
+correction, dual current minimum constrained by A=B*, marked-cycle
+covariance including retained parallel-channel contrasts. Native unequal
+prime-port correlations and three-prime cube rank refute automatic
+exchangeable cubic selection. Exact parity capacity tests separate
+mass/pole Hodge debt from positive deformation energy. CV-06 certifies
+a genuine full-continuum lower bound Q≥||f||²/20000 on any interval
+of radius (35/64)log2, including the first prime crossing, via exact
+cell Galerkin entry intervals, verified integer residuals and Schur
+control of all unresolved modes. CV-07 proves fixed-aperture min-max
+convergence and bounded negative index under UV refinement; the
+growing-aperture lower bound and complete native observer geometry
+remain OPEN. [Validation](../research/2026-12-16/principia_causalis_variationalis/VALIDATION.md).
+No imported archives, prior theorem status, or main branch altered.
+
+### AM-01–06 — PRINCIPIA ACTIVATIONIS MULTICLOCK (2026-12-16)
+[Scoped proof and ledger](../research/2026-12-16/principia_activationis_multiclock/MANUSCRIPT.md).
+The factorial fan activates genuine marked translations at their
+exact support-width thresholds. For log3<L<2log2, a new strip of
+width L−log3 joins two prime-2 pairs into a four-site direct-integral
+path, with exact mixed fourth fiber trace 8w2²w3². The contact is
+not norm-small at onset but is continuous on bounded Gamma-energy
+sets. A common Fourier extension carries arbitrary finite
+incommensurate prime phases exactly; periodic Gamma images combine
+the first rung with the two poles and admit an explicit operator
+norm bound. Finite spectral deficit matrices control all modes
+without truncating tests. **PROVED LOCAL:** genuine completed
+conductor-one Q≥10^(-9)||f||² for all smooth tests supported on an
+interval of length ≤111/100 (both prime 2 and prime 3 first windings).
+Two 436-dimensional parity Schur certificates use exact interval
+and integer residual bounds; no nontrivial zero locations.
+Formal Hodge extension has one positive direction on every finite
+test span in this aperture. Uniform growing-aperture coercivity
+and the actual motivic geometry remain OPEN. [Validation and controls](../research/2026-12-16/principia_activationis_multiclock/VALIDATION.md).
+
+### RM-01–06 — PRINCIPIA RENORMALISATIONIS MULTICLOCK (2026-12-16)
+[Scoped manuscript and claim ledger](../research/2026-12-16/principia_renormalisationis_multiclock/MANUSCRIPT.md).
+Fixed-bank parity Schur aperture flow S'=−hh*/A (boundary
+amplitude after positive-bank response), exact inherited
+stress update and relative Schur criterion; at source activation
+the exact signed phase update cancels on the seam, and its cutoff
+error is controlled by Gamma energy. The spectral positive reserve
+must not be silently equated to a physical clipped deficit. At
+L=1.39 the second winding of 2 closes a seven-vertex fiber with
+one flat triangle, mixed fifth fiber trace 20w2²w3²w4. Keeping
+multiple parity-signed Gamma image rungs proves **PROVED LOCAL**
+completed conductor-one Q≥10^-14||f||² on every smooth test
+supported in length ≤139/100 (all three genuine marks).
+Two exact parity certificates of dimensions 337,340 pay all
+unresolved modes. Collatz affine commutator has additive holonomy
+1/4 even when homogeneous clock winding vanishes; adjacent-swap
+numerator offset Δc=2^j3^s is invisible iff h≤j and r≤s on
+the CRT bank 2^h3^r. **REFUTED** fixed h=2,r=3 phase bank with
+equal winding and endpoint residues decides block descent:
+6390→6068 versus 18→20 in eight legal shortcut steps. Bare
+commutator gap vanishes under odd-modulus refinement. Uniform
+cofinal Hodge bounds and source-selected Collatz descent OPEN.
+[Validation](../research/2026-12-16/principia_renormalisationis_multiclock/VALIDATION.md).
+
+### HP-01–07 — PRINCIPIA HODGE PARITATIS (2026-12-16)
+[Scoped manuscript and claim ledger](../research/2026-12-16/principia_hodge_paritatis/MANUSCRIPT.md).
+Native parity-gated integer twisted incidence D_e x=2x_v−3^b x_u,
+forcing b, real Hodge projection versus integral cokernel.
+Spanning-tree affine holonomy over Z[1/6] gives a single chord
+column, free compatibility stress and cyclic torsion; on strong
+graphs with an odd edge integral coker ≅ Z^(r−1)⊕Z/g, no
+2/3-primary factors. Finite rooted directed closed-word test
+(length ≤2V−1) characterizes shared-root compatibility and
+computes winding gcd. Authenticated strong graphs quotient
+to one deterministic rational/integer orbit. For two forward
+words, shared-root closure iff they commute as words/affine
+maps; commutator offset (cD'−c'D)/2^(n+n') and its 2-adic
+valuation identify first parity mismatch. Bouquet counting
+Hodge stress = squared offset numerator divided by
+D² L'+D'² L, native path compliance L=||ell||². Uniform relaxed
+gap refuted by explicit first-bit clash family. Ambient affine
+semidirect group admits genuine Hurwitz braided graded-set
+category, but its native integer rail restriction fails.
+**PROVED LOCAL:** full twist m of any positive rational periodic
+word with original reduced denominator q has intermediate
+lcm denominator q·3^(km) (m>0), q (m=0), q·2^(n|m|) (m<0).
+Thus nonzero full twists are never all-integer on a positive
+integer cycle, including the known trivial cycle; native
+braid-invariance is REFUTED, Collatz cycle and escape closure
+remain OPEN. Single-cycle torsion and original rotation results
+credited to OR-03/04, CY-04, DG and classical antecedents.
+[Validation](../research/2026-12-16/principia_hodge_paritatis/VALIDATION.md).
+
+### PA-01–06 — PRINCIPIA PISOT ADELICI (2026-12-16)
+[Scoped proofs and controls](../research/2026-12-16/principia_pisot_adelici/MANUSCRIPT.md).
+**PROVED LOCAL:** exact denominator LCM for a rational affine image
+of an observed packet via its difference lattice; mixed parity gives
+a four-endpoint integer-linear witness of slope (even for irrational
+real starting slope), primitive integral lattice and identity if
+both edge maps must commute. Generalizes HP full-twist denominators.
+Native gcd wavefront d'=gcd(d,x_new−x_anchor) activates denominator
+depth monotonically at each prime; permanent saturation no later
+than first parity switch, within seed bitlength+1, often earlier.
+Three-place product formula gives a balanced log plane, chosen
+stereographic S² compactification, 60-degree integer S-unit wedge;
+omitted-prime approximate balance and slope-only word resolution
+REFUTED. Native root-of-unity residue circle over the sphere gives
+an injective finite-word Hopf lift (integer seed lift still needed),
+with exact arithmetic carry selecting the new square root.
+**PROVED LOCAL:** compatible residue phases tend to 1 iff the
+2-adic anchor is a signed ordinary integer; all nonordinary anchors
+have limsup chordal phase distance >=sqrt(3), sharp at -2/3.
+Positivity requires orientation. This is a Pisot-type criterion, not a classical Pisot
+theorem and not an orbital convergence criterion. All word bases
+approach the same north pole, so keep inverse history. Cycle and
+escape exclusion, and cofinal RH rigidity, remain OPEN.
+[Validation](../research/2026-12-16/principia_pisot_adelici/VALIDATION.md).
+
+### IT-01–07 — PRINCIPIA TRANSPORTUS INTERFERENTIAE (2026-12-16)
+[Scoped proofs and ledger](../research/2026-12-16/principia_stress_transport/MANUSCRIPT.md).
+**PROVED LOCAL:** equal-weight ranked Green stress = twice squared
+midrank displacement plus cubic tie floor; native impulse work is
+4Cov(kick,rank)+2Var(kick)−nonnegative seam work; centered RMS
+stability of root excess and exact antisymmetric half-winding rank
+current. The literal BBP pole law and cofactor correction give strictly
+ordered late lag shear; after a downward seam crossing there is a
+logarithmic refractory interval. Thus on the B-by-B sliding cone,
+uniform for integer m≤B^(2−epsilon), the cumulative direct rank
+innovation squared is O_epsilon(B/log B+m/B)=o(B), seam work
+O_epsilon(m/(B log B)), and Green work O(m/B+m²/B³)=o(B).
+Exact source-variance constant, adaptive raw/cofactor/completed
+transport. Fresh raw p=1 mod4 pole births in a window must divide
+the reduced denominator of each separated pair difference unless
+masked by m or seed denominator; exact tie classes lie inside
+birth blocks. With classical PNT-AP and polynomial m the total raw
+cubic tie floor is o(B). True inherited rank displacement o(B)
+remains OPEN, equivalent at m=1 to selected normality; local work
+cannot imply it (same-forcing exact rational wrong-root lock).
+Exact sliding Fenwick stress/tent sweep O(B log B) tree operations,
+not bit complexity. No finite receipt is an asymptotic estimate.
+[Validation](../research/2026-12-16/principia_stress_transport/VALIDATION.md).
+
+### 2026-12-16 — PRINCIPIA RIGIDITATIS RADICIS (RR-01–08)
+
+[Proof manuscript](../research/2026-12-16/principia_routing_rigidity/MANUSCRIPT.md).
+RR-01 authentic P/Q pair carries and antisymmetric relative digit
+routing (PROVED LOCAL). RR-02 exact complete-graph gradient/cycle
+mixed Hodge covariance and signed triangle reversal correction;
+cycle contribution cancels in net compensation (PROVED LOCAL).
+RR-03 neutral temporal rank budget, chronological multiplier
+band [b-1,b+1], inherited direct-source innovation o(B)
+(PROVED LOCAL; strict selected stress bound OPEN).
+RR-04 rank-frozen invariant quantile joining is Haar or purely
+atomic, including nonergodic laws; ergodic frozen atomic radix-16
+grids have sizes 3^a 5^d with transitive affine routing
+(PROVED LOCAL). RR-05 genuine selected rank mismatch decay plus
+exclusion of purely atomic subsequential limits implies base-16
+normality; a uniform positive digit entropy rate is sufficient for
+the latter gate; compactness gives a nonquantitative mismatch gap
+away from Haar in positive-entropy invariant laws
+(PROVED CONDITIONAL; both selected-source gates OPEN).
+RR-06 constrained four-field Gram has rank at most three
+(PROVED LOCAL; no physical 3+1 or Lorentz metric identification).
+RR-07 exact finite receipts and atomic/nonatomic/incorrect-origin
+controls, no asymptotic claim. RR-08 same-forcing continuous
+uniform-origin reference covariance (PROVED LOCAL REFERENCE;
+not the selected seed). TARGET PS, pi normality, RH and Collatz
+remain OPEN. See [validation](../research/2026-12-16/principia_routing_rigidity/VALIDATION.md).
+
+### 2026-12-17 — PRINCIPIA RIGIDITATIS ADJUNCTAE (AR-01–08)
+
+[Manuscript](../research/2026-12-17/principia_rigiditatis_adjunctae/MANUSCRIPT.md).
+AR-01 authentic prime delay and half-density define an exact
+lossless two-port feedback colligation; strict modulus axis,
+minimal nonconstant all-pass transfer uniquely fixed by its
+Euler denominator (PROVED LOCAL). AR-02 de-wound phase delay
+equals the signed Mangoldt bank, with exact Chebyshev return
+recursion and uniform individual return cutoff (PROVED LOCAL).
+AR-03 compressed new prime-power shift norm
+2(log p)/sqrt(p^k) cos(pi/(ceil(L/log(p^k))+1)), indefinite
+after arrival (PROVED LOCAL). AR-04 primitive lag reconstruction,
+fake-six, phase/half-density and matched non-Euler mixed-35
+controls (PROVED LOCAL). AR-05 classical Poisson/theta reflection
+as half-density adjoint inversion including poles; positive
+even xi kernel gives exact unitary matrix element, not a
+spectral determinant (CLASSICAL / PROVED LOCAL representation).
+AR-06 exact completed Guinand–Weil form on compact smooth
+autocorrelation tests; elementary bound >=(2/5)||g||² for
+aperture length <=1/200, before first prime arrival (CLASSICAL
+formula / PROVED LOCAL bound). AR-07 raw infinite feedback
+product collapses in the right half-plane, de-wound phase
+ratio loses common zero divisor, positive even unitary
+matrix element alone does not imply zero-line rigidity
+(PROVED LOCAL / inference REFUTED). AR-08 native completed
+cofinal positivity and self-adjoint determinant identification
+OPEN for the SUCC route; RH_PROVED by SUCC: NO.
+[Validation](../research/2026-12-17/principia_rigiditatis_adjunctae/VALIDATION.md).
+
+### 2026-12-17 — PRINCIPIA TRIADIS ADIUNCTAE (TF-01–07)
+
+[Manuscript](../research/2026-12-17/principia_triadis_adjoint/MANUSCRIPT.md).
+TF-01 actual completed theta amplitude as matrix coefficient,
+three operator involutions R,C,J=RC, exact operator unitarity
+axis, projected amplitude contractive (PROVED LOCAL).
+TF-02 parity-block four-state Gram spectrum and two-disk lens,
+adjoint-state defect 1-M(sigma)^-2, off-axis-zero necessary
+window, compensated overlap-square holonomy (PROVED LOCAL).
+An exact positive even unitary-carrier off-axis counterexample
+REFUTES zero-line inference from Gram closure alone.
+TF-03 even polynomial-growth integer comb with a0=1 is
+uniquely the unit comb under conductor-one Gaussian theta
+reciprocity (Hermite Schwartz density and period-one Fourier
+distribution); scalar reflection converse conditional on exact
+poles and vertical contour decay, all defect jets separate
+sources (PROVED LOCAL / CLASSICAL converse-type ingredients).
+TF-04 one-sided modular closure defect sign and adaptive bound
+>=|delta_n| exp(-pi) at u=n^-2; fake-six, deleted-five,
+matched non-Euler mixed-35 distinguishable despite local
+losslessness (PROVED LOCAL). TF-05 exact conserved accessible/
+retained norm, observer motion plus aperture activation with
+signed mixed second-order coefficient ||Q(X-K)Omega||²;
+full coherent feedback versus discarded projection channels
+(PROVED LOCAL, no physical energy identification).
+TF-06 authentic integer-labelled Gaussian prime-bank lift,
+summable activation norm, explicit Gaussian absolute strip tail
+and positive generator-even-moment budget (PROVED LOCAL);
+not a finite Euler product or signed-Weil stress.
+TF-07 cofinal signed completed positivity and native
+self-adjoint determinant remain OPEN for the SUCC route.
+[Validation](../research/2026-12-17/principia_triadis_adjoint/VALIDATION.md).
+
+### 2026-12-17 — PRINCIPIA FILORUM CAUSALIUM (CRST-01–09)
+
+[Manuscript](../research/2026-12-17/principia_filorum_causalium/MANUSCRIPT.md).
+CRST-01 carrier-neutral CT-07 adjoint swap cross pairing gives
+paired split signature, uniquely off-diagonal under reciprocal
+boost, with partial-pair activation from all-radical geometry
+(PROVED LOCAL; positive Hilbert norm distinct). CRST-02
+independent causal quadrant plus positive calibrated joint
+area determines unique time-oriented 1+1 metric (PROVED LOCAL
+conditional on smooth realized product and calibration).
+CRST-03 curvature R=2/k d_u d_v log k, exact corner cross ratio
+equals half integrated scalar curvature and telescopes under
+sewing; flat iff separable factor, native unit overlap mismatch
+curvature (PROVED LOCAL). CRST-04 pure fixed-rail integrability
+gives free wave/characteristic sewing; four-null-edge closure
+and centered lattice variational checkerboard counterexamples
+(PROVED LOCAL). CRST-05 one-time transverse null lift, cross
+distance Gram realizability and finite-dimensional rank
+obstruction (PROVED LOCAL). CRST-06 fixed-calibration mismatch
+equals area action up to constant; metric-only reparameterized
+first-order density selects Nambu–Goto form, not numerical
+tension (PROVED CONDITIONAL). CRST-07 Polyakov metric variation,
+null stress constraints, two classical Witt algebras and
+seam flux; exact rotating open one-time classical example
+E=pi T L, J=pi T L²/2, Regge calibration, integer Fourier labels
+from closed sewing rather than an integer dynamical carrier
+(CLASSICAL / PROVED CONDITIONAL reconstruction). CRST-08
+conventional quantization central term and anomaly obstacle,
+exact cutoff bracket counterexample (CLASSICAL / local control).
+Physical target/area calibration, native tension scale,
+quantization and spectrum OPEN; removing N alone does not
+imply Lorentzian/physical string theory. No change to
+arithmetic conjecture statuses.
+[Validation](../research/2026-12-17/principia_filorum_causalium/VALIDATION.md).
+
+## Draft donor continuation · PRINCIPIA NUMERORUM CAUSALIUM, 2026-12-17
+
+[Manuscript](../research/2026-12-17/principia_numerorum_causalium/MANUSCRIPT.md) · [Validation](../research/2026-12-17/principia_numerorum_causalium/VALIDATION.md). CRST continuation from `3157ae35`, rank-one compact oriented reversible sewing hypothesized, not inferred from compatibility. NC-01–02 CLASSICAL / PROVED CONDITIONAL: rank-one circle endomorphism semiring, prime indecomposable covers, gcd fiber multiplicities, CRT; open, higher-rank and twisted countermodels. NC-03–04 PROVED LOCAL / CLASSICAL: exact Haar cover adjoints, lcm projections, finite Haar covariance and transported CRT phases, primitive root inversion and profinite completion; biased measure counterfeit. NC-05 PROVED CONDITIONAL / CLASSICAL identification: uniform branch entropy and monotone multiplicative cost select log degree up to scale, concrete Bost–Connes representation, trace zeta and separate circle Mellin theta reflection with both poles. Not a new BC theorem or physical tension determination. NC-06 PROVED LOCAL: minimal simultaneous unitary rational-mode dilation, unchanged torsion phase covariance impossible under unitary cover transport, lifted phase repair and divergent full trace; NC-06b partial solenoid localization erases precisely inverted prime degrees and changes quotient partition. NC-07 PROVED LOCAL: exact Gibbs mixed phase/divisibility covariance and conditional phase rescaling; finite Haar TV <= N/(2 zeta(beta)), harmonic cutoff <= N/(2H_X), with hostile growing-aperture no-gos. NC-08 OPEN: authenticate rank-one topology and oriented integer sector ab initio, source-sensitive phase law, physically calibrated tension and signed completed Weil positivity. No transfer of Haar/Gibbs estimates to authentic BBP or Collatz without source proof. RH, pi normality, and Collatz remain OPEN. No previous status promoted. No zeros used as inputs.
+
+## Draft donor continuation · PRINCIPIA PERIODI CAUSALIS, 2026-12-17
+
+[Manuscript](../research/2026-12-17/principia_periodi_causalis/MANUSCRIPT.md) · [Validation](../research/2026-12-17/principia_periodi_causalis/VALIDATION.md). Based on `8cc06862`, actual DG-111 labeled divisor pulses. PC-01–02 PROVED LOCAL / CLASSICAL: future-translate closure gives chronological quotient Z/L_D with L_D=lcm(1..D), profinite completion, unique stationary uniform law and exact consecutive-scan TV r(L-r)/(N L_D); prime-power birth ratio p, log L_D=Chebyshev psi(D), conditional deck entropy Lambda(D). PC-03 PROVED LOCAL: exact cyclic inverse Laplacian trace (L_D^2-1)/12, reducing chronology-preserving pullbacks, new-mode stress and shifted trace increment Delta log(Z+1/12)=2 Lambda(D), Dirichlet source -2 zeta'/zeta only on Re(s)>1. PC-04–05 PROVED CONDITIONAL: different subdivision/time normalization arrows produce circle metric and Bernoulli Green limit, fixed chronological completion is Zhat or chosen continuous solenoid; exact inverse trace and interpolation bound; no one scalar normalization preserves chronological Green intertwiners and bounded response. PC-05b PROVED LOCAL: reciprocal Dirichlet/Green boosts b^-1 J and b J preserve paired norm and cross pairing, exact normalized inherited b^-2 and born (1-b^-2)/12 stress, full chronological phase trace C and deck-restricted packet r_b(t), associative transport; calibrated spaces still chronological, not continuum identification. PC-06–07 PROVED CONDITIONAL / countermodels: nontrivial compact continuous common-clock character hull has primitive circle seam iff complete product phase algebra is uniformly stiff, has positive frequency gap, finite inverse Green trace or strictly contractive finite time average on mean-zero; without gap finite trajectory TV=1 against Haar. Rational refinement doubles log branch cost in Green stress; independent irrational beats destroy gap. Arbitrarily matched finite positive covariance jets, discrete-time aliasing and invariant null equivariance countermodels. PC-08 OPEN: authenticate paired energy norms and time/metric calibration from actual observer and signed completed Weil test domain, not merely a model. No RH or normality/Collatz claim; no input zeros, no earlier status promoted.
+
+## Draft donor continuation · PRINCIPIA CAMPI VIRTUALIS, 2026-12-17
+
+[Manuscript](../research/2026-12-17/principia_campi_virtualis/MANUSCRIPT.md) · [Validation](../research/2026-12-17/principia_campi_virtualis/VALIDATION.md). Parent `29efa423`, normalized rank-one sector retained alongside distinct chronological completion. CVF-01 PROVED CONDITIONAL / CLASSICAL: all-prime transfer eigenlaw classifies mean-zero power-law Fourier fixed points; oriented seam Laplacian selects normalized Bernoulli Green, proper-prime-subset counterfeit. CVF-02–03 PROVED LOCAL: source-constrained inverse derivative gives oriented sawtooth, canonical phase and Green autocorrelation; all-pass same-covariance/all-prime fixed-point counterfeit; exact marked finite cyclic ramp, half-cell phase correction, two inequivalent angular and chronological digit reshapes giving the prior stress and phase packet. CVF-04 PROVED LOCAL: mixed-radix amplitude bands, exact projection/conditional mean equality for ramp (not general functions), orthogonal phase kernels, uniform residual bounds and Haar reference digits (not selected BBP). CVF-05 PROVED LOCAL: seam-phase locking iff coarse grid nested or zero persistent Fourier leakage; exact surplus t(1-t)/M^2 and minimal cumulative inverse-response action selects phase-locked histories within declared source family, endpoint-restored counterfeit. CVF-05b PROVED LOCAL: finer authentic rational seam grid compiler gives exact discrete difference source, phase mask and same leakage with no quadrature error; K=M cannot test off-grid shifts. CVF-06 PROVED LOCAL / CLASSICAL: normalized finite Green spectral alias map incl. zero bucket 1/(12L^2), exact cofinal projective consistency, normalized n^-2 Gibbs signed-label measure, isometric source encoder with explicit readout, not chronology pullback nor physical holography. CVF-07 OPEN: native physical/semantic source and action authentication, actual selected BBP/Collatz law and signed completed Weil test transport. No input zeros, no RH -> normality claim, no earlier status promoted.
+
+## Draft donor continuation · PRINCIPIA AUTOMATORUM CAUSALIUM, 2026-12-17
+
+[Manuscript](../research/2026-12-17/principia_automatorum_causalium/MANUSCRIPT.md) · [Validation](../research/2026-12-17/principia_automatorum_causalium/VALIDATION.md). Parent `21cbd672`. HA-01–02 PROVED LOCAL / CONDITIONAL ensemble: actual CVF relative seam response on nested comparison grids gives finite automaton s'=kappa s+d, cost base+L^-2 chi(d/q), Euclidean endpoint transfer/bridge and full Fourier phase formula, free partition product under complete candidate counting; shifted rivals not automatically native legal and no physical beta inferred. HA-03 PROVED LOCAL: common-grid constrained endpoint minimum uniquely postpones nonzero displacement to final strict aperture; positive Fourier of Euclidean increment kernel gives aligned endpoint preference and rigorous bridge/free-history bounds, not physical synchronization. HA-04 REFUTED unconditional energy dominance: unscaled cumulative surplus <=1/12 on strict birth chain; exponentially many marked compatible endpoint rivals overwhelm fixed beta, also conductor-only normalization at fixed monitor width fails. HA-05 PROVED CONDITIONAL sharp criterion: smallest resolvable weighted gap alpha=beta(q-1)/(L^2 q^2), R comparable to exp(-alpha) for alpha>=1; sum exp(-alpha) controls global history dominance for full ensemble and gives exact summability/eventual-lock threshold in compatible infinite moving banks; endpoint-conditioned bounds stated separately. HA-05b conditional comparison-grid vs conductor scaling and explicit sufficient monitor/stiffness schedules, source action authentication OPEN. HA-06 PROVED CONDITIONAL: continuum phase density / double scaling lambda/q->a yields two-sided geometric law with exact lock tanh(a/2); no atomic dominance from ordinary continuous convergence. HA-07 PROVED LOCAL: complete cut matrix sewing and explicit finite sheet path sum over marked routes, constant-beta 2/3 statistical square is nonflat despite locked maps flat; source schedule labels or effective action needed. HA-08 OPEN: authenticate actual lawful rival multiplicity, phase precision and stiffness from source, signed completed Weil test and actual BBP/Collatz laws. No input zeros, physical path-integral or RH -> normality claim; no prior status promoted.
+
+## Draft donor continuation · PRINCIPIA MEMORIAE CAUSALIS, 2026-12-17
+
+[Manuscript](../research/2026-12-17/principia_memoriae_causalis/MANUSCRIPT.md) · [Validation](../research/2026-12-17/principia_memoriae_causalis/VALIDATION.md). Parent `f96b422e`. HM-01–02 PROVED LOCAL / CONDITIONAL additive marked-source channel: exact inverse-difference chronological sewing forces normalized kernel K_j/K_n, equal exp[-Delta psi] at fixed relative width, conserved raw response, native ramp orthogonal birth memory, invertible full output journal, signed two-time Gram and endpoint aliasing. HM-03–04 PROVED LOCAL: arbitrary-interference normalized stress frame bounds 4/9 and 4 under strict comparison growth, raw lower 1/4 and finite upper N^2, exact signed seam defect energy d(q-d) in raw cell units; REFUTED global energy dominance with bounded beta in growing normalized gauge. HM-05 REFUTED unconditional raw fixed-width concentration: disjoint 2/3-type neutral two-step loops ending at odd births return seam/source sum with cost 1 per loop; entropy wins. HM-06 PROVED CONDITIONAL: sharp-scale exponential product envelope and tail-event bound for fixed beta raw historical action, summably growing width sufficient (not necessary). HM-07/07b PROVED CONDITIONAL: retrospective actual comparison bank K=L_N, q_j=L_N/L_j, double-exponential bulk defect and mean stress confinement with depth, uniform positive all-lock bound, O(1) expected cumulative raw stress and Gibbs history entropy via half-beta moment, large-final-prime all-lock convergence; cofinal probability-one lock REFUTED by binary-birth cost-2 late defect. Fixed-prefix not online law; raw scaling and repeated accumulated response action chosen, not independently physical, actual legal multiplicities and action calibration OPEN as are selected BBP/Collatz transport and signed completed Weil form. No nontrivial-zero inputs, no earlier status promotion, no RH or pi normality or Collatz claim.
+
+## Draft donor continuation · PRINCIPIA METRICAE CAUSALIS, 2026-12-17
+
+[Manuscript](../research/2026-12-17/principia_metricae_causalis/MANUSCRIPT.md) · [Validation](../research/2026-12-17/principia_metricae_causalis/VALIDATION.md). Parent `236be49f`. CM-01 PROVED LOCAL conditional joint sampled law: minimal joint-report Hilbert space, perpendicular commuting marginal decomposition including joint-only interactions, CRT 2/3 authentic reference and nonproduct countermodel. CM-02 PROVED CONDITIONAL uniqueness of scalar gauge K² from norm-preserving normalized sewing with common calibration, non-scalar Fourier weight counterfeit; complete orthogonal local calibrated readout fixes Gram, not minimal quotient alone. CM-03–04 PROVED LOCAL / CONDITIONAL full local source instrument: mixed characteristic operator A=(I-S)D, unique anchored centered response, UC-03 pushed price H=A W^-1 A*, minimum inverse-source action e*H^-1 e and dual discrimination, signed time-space bi-Green kernel, boundary sewing term and floating origin / harmonic obstruction. CM-05 PROVED CONDITIONAL intrinsic monotone multiplicative-cover duration log b; measured action and timing not forced by quotient/reciprocal sewing alone. CM-06 PROVED CONDITIONAL raw retrospective weighted coercivity and entropy/moment estimates. CM-07 PROVED CONDITIONAL full-counting retrospective log-duration right-hold all-lock iff adjacent birth product b_(N-1)b_N -> infinity, restricted-bank sufficient direction; vanishing expected total stress and history entropy. CM-07b PROVED CONDITIONAL affine/nondegenerate endpoint exposure robustness, REFUTED unconditional log-time locking via online left-hold late binary control. CM-08 CLASSICAL INPUTS + PROVED LOCAL arithmetic consequence: Baker–Wüstholz fixed-base logarithmic separation plus strong unconditional PNT proves only finitely many consecutive native births with both bases in any fixed finite prime bank, hence adjacent product -> infinity and full-history lock for the specified right/affine retrospective Gibbs models. This is not a proof of measured log-time exposure, independent evidence, physical action, actual lawful shifted rivals or selected BBP/Collatz/signed completed Weil transport. No nontrivial-zero inputs, no earlier status promotion, no RH/normality/Collatz proof.

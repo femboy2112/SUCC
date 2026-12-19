@@ -1,0 +1,49 @@
+{
+  "alias": {
+    "drop_null_bucket_mutant_mismatches": 1890,
+    "restriction_kernel_cases": 1890,
+    "zero_bucket_cases": 180
+  },
+  "finite": {
+    "autocorr_cases": 2926,
+    "midpoint_cases": 2926,
+    "source_cases": 2926,
+    "wrong_orientation_mismatches": 2923,
+    "zero_bucket_transform_cases": 2926
+  },
+  "finite_phase": {
+    "exact_source_difference_cases": 94080,
+    "false_lock_mutant_failures": 586,
+    "finite_compiler_cases": 980,
+    "finite_leakage_projections": 980,
+    "midpoint_equivalence_cases": 47040
+  },
+  "fixed": {
+    "digit_cases": 1950,
+    "projection_cases": 3900,
+    "ramp_green_autocorr_cases": 150,
+    "single_branch_transfer_mutant_mismatches": 1200,
+    "transfer_cases": 3900
+  },
+  "mismatch": {
+    "exact_mismatch_cases": 768,
+    "locked_cases": 192,
+    "orthogonal_leakage_cases": 768,
+    "restored_endpoint_excess_action": "5/72",
+    "shifted_cases": 576,
+    "tail_projection_cases": 3012
+  },
+  "reshape": {
+    "chronological_phase_cases": 3432,
+    "cross_correlation_cases": 6864,
+    "two_reshape_cases": 3432,
+    "wrong_old_index_cases": 2830
+  },
+  "resolution": {
+    "detail_kernel_cases": 66,
+    "norm_cases": 22,
+    "orthogonal_band_cases": 30,
+    "successive_resolution_cases": 6020
+  },
+  "status": "exact finite probes, not universal computation proof"
+}

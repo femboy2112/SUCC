@@ -1,0 +1,127 @@
+{
+  "loop": {
+    "exact_quadratic_field_cases": 64,
+    "unit_circle_cases": 40,
+    "exact_chebyshev_returns": 480
+  },
+  "sources": {
+    "aperture_N": 256,
+    "primes": 54,
+    "authentic_nonzero_log_coefficients": 70,
+    "fake_6_log_coefficient": "1",
+    "matched_non_euler_35_log_coefficient": "1",
+    "matched_pure_terms": 5,
+    "wrong_phase_odd_returns": true,
+    "wrong_half_density_p5_first_squared": [
+      "1/5",
+      "1/25"
+    ]
+  },
+  "aperture": {
+    "rational_apertures": 8,
+    "independent_determinants": 77,
+    "cases": [
+      {
+        "L_over_delay": "1/2",
+        "chains": [
+          1
+        ],
+        "norm_over_coefficient": "2 cos(pi/2)"
+      },
+      {
+        "L_over_delay": "1",
+        "chains": [
+          1
+        ],
+        "norm_over_coefficient": "2 cos(pi/2)"
+      },
+      {
+        "L_over_delay": "5/4",
+        "chains": [
+          2,
+          1
+        ],
+        "norm_over_coefficient": "2 cos(pi/3)"
+      },
+      {
+        "L_over_delay": "2",
+        "chains": [
+          2
+        ],
+        "norm_over_coefficient": "2 cos(pi/3)"
+      },
+      {
+        "L_over_delay": "9/4",
+        "chains": [
+          3,
+          2
+        ],
+        "norm_over_coefficient": "2 cos(pi/4)"
+      },
+      {
+        "L_over_delay": "3",
+        "chains": [
+          3
+        ],
+        "norm_over_coefficient": "2 cos(pi/4)"
+      },
+      {
+        "L_over_delay": "7/2",
+        "chains": [
+          4,
+          3
+        ],
+        "norm_over_coefficient": "2 cos(pi/5)"
+      },
+      {
+        "L_over_delay": "5",
+        "chains": [
+          5
+        ],
+        "norm_over_coefficient": "2 cos(pi/6)"
+      }
+    ]
+  },
+  "small_aperture": {
+    "digamma_difference_interval": [
+      "7179/1000",
+      "7180/1000"
+    ],
+    "aperture_length_at_most": "1/200",
+    "completed_form_lower_coefficient": "2/5"
+  },
+  "theta": {
+    "status": "observed numerical calibration (not certified)",
+    "digits": 50,
+    "theta_terms": 8,
+    "quadrature_cut": 3,
+    "cases": [
+      {
+        "s": "(2.0 + 0.0j)",
+        "kernel": "(0.52359877559829887308 + 0.0j)",
+        "direct": "(0.52359877559829887308 + 0.0j)",
+        "absolute_difference": "0.0"
+      },
+      {
+        "s": "(1.3 + 0.7j)",
+        "kernel": "(0.49869113205644303276 + 0.012904658937436894825j)",
+        "direct": "(0.49869113205644303276 + 0.012904658937436894825j)",
+        "absolute_difference": "1.0440487e-52"
+      },
+      {
+        "s": "(0.5 + 2.0j)",
+        "kernel": "(0.4530998583129361113 + 0.0j)",
+        "direct": "(0.4530998583129361113 + 2.9277041465411516948e-52j)",
+        "absolute_difference": "7.2951625e-52"
+      },
+      {
+        "s": "(0.3 + 1.1j)",
+        "kernel": "(0.48382651771744596107 - 0.0049281450526493540038j)",
+        "direct": "(0.48382651771744596107 - 0.0049281450526493540038j)",
+        "absolute_difference": "1.3572633e-52"
+      }
+    ]
+  },
+  "nontrivial_zero_inputs": false,
+  "RH_PROVED": false
+}
