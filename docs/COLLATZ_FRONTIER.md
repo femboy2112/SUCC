@@ -698,3 +698,10 @@ Main XXXI adds the Collatz boundary-geometry donor [RENORMALIZATIONIS](../resear
 - **Cycle capacity (OR-01–07).** The universal central-node exact-two descent with sharp `5/6` contraction, and the integer-cycle count `Tr(Pi_0 E_l)` via the `D | c(w)` integrality projector (recovering Knight's 2026 high-cycle exclusion). Rational periodic-word counts are **not** identified with integer-cycle counts.
 
 The remaining obstacle is the selected-source growth/deep-agreement estimate: bound the forward height against the attained shadow depth so the gate fires below the source for every seed. See the [Main XXXI frontier](integration/main_xxxi/FRONTIER.md#a-collatz-and-arithmetic-boundary-geometry-930-rn-929-orcy-synthesis-sx) and [claim audit](integration/main_xxxi/CLAIM_AUDIT.md).
+
+## Main XXXII audit notes (2026-12-19)
+
+- **A.1 is equivalent to Collatz in both directions.** Every orbit from n > 2 passes 8 → 4, and T²(8) = 2 < n, so the exact-capture clause already encodes the conjecture. It is a restatement, not a smaller step.
+- **CP-05 is proved:** Collatz for every positive multiple of three is equivalent to full Collatz (checked to n ≤ 200,000 as a sanity test). Its row is labelled OPEN only because coverage of the multiples of three is open.
+- The SX-02 shares (89.22 / 2.21 / 8.57 %) count events after the orbit has already dropped below n (`exact_gate_probe.py:101-131`), so they do not measure the growth wall.
+- Full frontier: [current frontier](integration/main_xxxii/CURRENT_FRONTIER.md) §3.

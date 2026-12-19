@@ -443,3 +443,18 @@ Record contact, source adequacy, probe access, tool-relative discrimination, com
 ## Main XXXI pointer
 
 Main XXXI changes no part of the CUCC contract or its mathematics; the donors (#928/#929/#930) are additive research under `research/`. The spine `SUCC × FUCC ∼ CUCC` and the Fellowship protocol above are reaffirmed as the organizing architecture, and the new work enters as research applications (Collatz, π, RH, EHHS). PONTIS EX CUCC (#929) makes the CUCC meaning explicit for the resource bridge: "a realized common refinement, not independent contact or physical entanglement." Read Main XXXI donor statuses through the [Main XXXI claim audit](integration/main_xxxi/CLAIM_AUDIT.md); see the [dossier](integration/main_xxxi/README.md) and [frontier](integration/main_xxxi/FRONTIER.md).
+
+## Prior formal results (Bibliotheca audit, 2026-12-19)
+
+The CUCC contract's core facts were proved earlier in this repository, several of them kernel-checked in Lean. They are cited here so the December statements rest on their October proofs; nothing in this contract changes.
+
+| December statement | Earlier proof |
+|---|---|
+| CNJ-01 / CP-03: the realized image of two reports is their coarsest common refinement | `formal/EODCS_CausalDescent.lean:88` `observation_pair_universal` (2026-10-13, PR #46), whose docstring already disclaims a physical sensor for the pair |
+| CNJ-01 dynamics, CP-03, DAEMONIS, UC-01: an action descends through a quotient iff the quotient respects its kernel pair | Observer traps O44–O54 (2026-10-10, PR #6); `EODCS_CausalDescent.lean:56` (2026-10-13); `InstituteCausal.lean:36` (#178) and `FutureSafeForgetting.lean:46` (#179, 2026-10-18); Principia Observatoris PO-Q1 (2026-11-13) |
+| Refinement chains have at most \|R\|−1 strict steps | O582 (2026-10-13): at most n−b strict refinements, sharp; O52 (2026-10-10): \|X\|−1 |
+| Refinement c_(n+1)=(c_n, c_n∘T) stabilizes | `formal/EODCS_NerodePlateau.lean:84` (2026-10-13) |
+| DAEMONIS spanning tree + loops anchor control; UA-02/03 edge memory | `EODCS_CausalDescent.lean:153` `cover_descent_iff_holonomy_fixed` (2026-10-13) |
+| UC-01 arrow faithfulness (postcomposition by continuations and tests) | dual of O212 restricted-Yoneda faithfulness (precomposition by lawful contexts), O210–O222 (2026-10-11, PR #22) |
+
+Source: [genealogy](integration/main_xxxii/MATHEMATICAL_GENEALOGY.md), buried results 1–7.

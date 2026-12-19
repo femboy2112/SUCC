@@ -33,3 +33,7 @@ A common sequence of sparse BBP row edits produces two individually hexadecimal-
 A [source-specific null experiment](../research/2026-12-07/j0_observer_disclosure/TWO_TRIAL_NULL.md) compares the same radial signal at two known clocks. An equality bit selects the genuine quarter-turn within the calibrated quadratic source family. A [deterministic edited run](../research/2026-12-07/j0_observer_disclosure/CLOCKED_NULL_CIRCLE.md) exhibits a complementary case: the aggregate reading stays zero, while its two retained components directly sample a full circle. The periodic path and the signed comparator supply the structure that the respective observer can disclose.
 
 On the four-lane BBP clock a persistent nonzero Fourier mean forces a positive scoring advantage for an explicitly constructed causal digit observer. The same bias can coexist with zero mutual information across a time cut. An omitted rational boundary term on the delayed return gives a separate, exactly repairable loss of coherence. [Observer theorems and BBP replay](../research/2026-12-07/persistent_mode_boundaries/README.md)
+
+## Formal anchor of the mathematical contract (Bibliotheca audit, 2026-12-19)
+
+The decoder-implies-fibre-constancy statement this document relies on was proved as O50 (2026-10-10) and kernel-checked as `exact_decoder_requires_observable_invariance` in `formal/RealityPin.lean:128` (2026-10-22, PR #244). See [genealogy](integration/main_xxxii/MATHEMATICAL_GENEALOGY.md), buried result 6.

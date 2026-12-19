@@ -1,5 +1,14 @@
 # Research claim ledger
 
+## Main XXXII · Bibliotheca Alexandrina integration and audit, 2026-12-19
+
+Main XXXII lands the 41 research PRs #933–#973 (59 Principia packets, PR heads merged unchanged) and records an independent audit of the whole archive. **No status is promoted.** Donor files stay byte-frozen; the audit's corrections are an overlay.
+
+- [Audit packet](integration/main_xxxii/EXECUTIVE_SUMMARY.md) · [Current frontier](integration/main_xxxii/CURRENT_FRONTIER.md) · [Status overlay and identifier collisions](integration/main_xxxii/CLAIM_AUDIT.md) · [Registry](integration/main_xxxii/MASTER_THEOREM_REGISTRY.json) · [Errata](integration/main_xxxii/ERRATA.md).
+- Packets #948–#973, #933 and #944 have no donor ledger entry of their own; their claims are indexed in the registry with donor and audited status.
+- Identifier collisions resolve by packet path (no renumbering). Inside the stack, `AR` is minted by rank_adelici, rigiditatis_acquisitionis and rigiditatis_adjunctae, and `AQ` by quanti_causalis and rigiditatis_quadraticae_adelicae. `principia_triadis_adjoint` (TF) and `principia_triadis_adjunctae` (TA) are independent forks of one packet; both are kept.
+- Frontier (audit verdict): RP-05 (#971), LR-05 (#972) and MR-04 (#973) are one OPEN inequality, the selected coherent work bound E_B,L ≤ B^o(1) on the literal zero-seeded chronology. It is a sufficient condition for relative fixed-harmonic decay, not a step on the TARGET PS spine. π normality, RH on the SUCC route and Collatz remain OPEN. RH proved by SUCC: NO.
+
 ## Draft donor continuation · PRINCIPIA FROBENII SCALING SITE, 2026-12-16
 
 Continues AF packet (PR #934, remote base `21983222`). [Packet](../research/2026-12-16/principia_frobenii_scaling_site/README.md) · [Manuscript](../research/2026-12-16/principia_frobenii_scaling_site/MANUSCRIPT.md). Original source and completed Gamma/pole transport achieved per fixed compact test; growing-space sign debt unpaid. No earlier status upgraded.
