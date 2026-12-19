@@ -2,7 +2,7 @@
 
 ## Current claims by object
 
-[Main XXIX ledger](CLAIM_LEDGER.md) governs the synthesis. [PRINCIPIA source lookup](principia/REGISTRY.md) retrieves original statements by origin and claim. Use [qualified names](CLAIM_NAMESPACE_REGISTRY.json) and [the crosswalk](integration/main_xxix/CONCEPT_CROSSWALK.md) before matching labels from different manuscripts.
+[Claim ledger](CLAIM_LEDGER.md) governs the synthesis (its newest edition is at the head of the file). [PRINCIPIA source lookup](principia/REGISTRY.md) retrieves original statements by origin and claim. Use [qualified names](CLAIM_NAMESPACE_REGISTRY.json) and [the crosswalk](integration/main_xxix/CONCEPT_CROSSWALK.md) before matching labels from different manuscripts.
 
 - [Reciprocity, objective completion and the fellowship](CUCC.md) includes source checks, repair assumptions and the six-cell experiment.
 - [Motion, curvature and uncertainty](GEOMETRY_FRONTIER.md) separates operator, model and physical claims.

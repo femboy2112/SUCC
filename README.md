@@ -34,7 +34,8 @@ The shift from a pair of reports to a joint test has teeth. Even six weights wit
 | Weakest signed rung R0: binary digit changes of π have positive lower shell density (`limsup Re W_(B,1) < 1`) | **OPEN** |
 | Original-zero hexadecimal parity balance and parity words | **OPEN** |
 | π base-16 normality | **OPEN** |
-| Completed Weil positivity / Riemann hypothesis | **OPEN**, a separate prime–Archimedean program |
+| Completed Weil positivity / Riemann hypothesis | **OPEN on the SUCC route** (RH proved by SUCC: NO), a separate prime–Archimedean program. An external machine-checked proof is recorded, not replayed by SUCC, in [RH handoff](docs/RH_HANDOFF.md) |
+| Selected coherent work bound (Main XXXII stack, #959–#973) | **OPEN**. One inequality stated three ways (RP-05, LR-05, MR-04); a sufficient condition for relative fixed-harmonic decay, not on the TARGET PS spine. See [current frontier](docs/integration/main_xxxii/CURRENT_FRONTIER.md) |
 
 The [selected-pair estimate](docs/principia/SELECTED_PAIR_ESTIMATE.md) pays a sharp deficit of at least $12-16\log 2$ in the unnormalized far sum. The saving vanishes after division by the square of the shell length. The [overlapping-shell obstruction](docs/PI_NORMALITY_FRONTIER.md) rules out one way of treating the complement as nearly stationary. The arithmetic correlations themselves remain unresolved.
 

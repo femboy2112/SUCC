@@ -136,7 +136,7 @@ primary sources before altering canonical documentation.
 | Operation caution | Finding |
 |---|---|
 | Universal Collatz OPEN; rational-word counts not integer-cycle counts | Respected (RN-74 OPEN; OR-04 `Pi_0` integrality; `19/5` countermodel). |
-| Local/central descent is not original-source descent; smaller-unit not smaller-root | Respected (RN-71 guard, RN-72 `27/31` controls, OR `31`-off-central). |
+| Local/central descent is not original-source descent; smaller-unit not smaller-root | Respected (RN-20 guard, RN-72 `27/31` controls, OR `31`-off-central). |
 | pi base-16 normality OPEN; no normality from mixing/entropy/affinity | Respected (DI-04/05/07; countermodels retained). |
 | RH stays NO; no completed Weil from a positive auxiliary form; no zero positions as inputs | Respected (PV-10 necessity-only; PA "not rename Weil positivity"; hypothetical-zero witness only). |
 | No physical ER=EPR, traversability, spacetime emergence, mass calibration | Respected (PX-01/09/10 negative results; all OPEN). |
