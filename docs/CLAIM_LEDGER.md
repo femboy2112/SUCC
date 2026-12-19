@@ -2056,3 +2056,18 @@ Stacked on AQ #942 at `d52d05b47463a18d33d3b968a3b6dfae871cc7a3`; PC/CM sibling 
 | RS-05 | PROVED LOCAL / strict sign invariance REFUTED | Actual affine antiunitary and anchored reflection, inverse radix Fourier charge, exact alias count and canonical sign mixing at genuine births. |
 | RS-06 | PROVED LOCAL | Actual affine Green compression d^-1 with constant-alias correction, reciprocal trace sewing distinct from chronological d^-2; normalized limiting half-budget 1/12. |
 | RS-07 | OPEN | Native common-mode selection with endpoint/binary winding and independently calibrated AS–CM exposure, physical action/tension, native RH, RH→BBP, pi normality, Collatz, EHHS. |
+
+### PRINCIPIA TENACITATIS — native joint interaction and historical aperture action (2026-12-17)
+
+Additive child of reciprocal spectral RS #943; see [TD manuscript](../research/2026-12-17/principia_tenacitatis/MANUSCRIPT.md) and [validation](../research/2026-12-17/principia_tenacitatis/VALIDATION.md). Scope is finite uniform-reference digit bank plus the literal AS/TR endpoint transport, not a new headline proof.
+
+| Claim | Status | Boundary |
+|---|---|---|
+| TD-01 | PROVED LOCAL | Commuting full-Haar endpoint projections: common minus differential energy is twice joint energy. |
+| TD-02 | PROVED LOCAL | Cyclic word stationarity gives exact orthogonal interval reconstruction, convex aperture energy and linear amplification of fixed interval defects. |
+| TD-03 | PROVED LOCAL (calibrated instrument) | Nonnegative aperture-history exposures give exact triangular weights under logarithmic radix calibration; not yet identified with CM or AS. |
+| TD-04 | PROVED LOCAL | Native terminal integer winding word transports selected full Green amplitude with explicit O(B^-1) literal sewing error. |
+| TD-05 | PROVED LOCAL / OPEN upper bound | Persistent common Green amplitude implies quadratic calibrated aperture-history cost; existential slow cofinal subquadratic response equivalent to base-16 pi normality. No independent upper bound. |
+| TD-06 | PROVED LOCAL / shortcut REFUTED | Relative endpoint-compensated hard-digit interaction cost with contact term; contact-free mismatch estimate fails at a boundary. |
+| TD-07 | OPEN | Authentic selected upper bound and full CM/AS metric bridge; RH/BBP, Collatz and physical gates unchanged. |
+
