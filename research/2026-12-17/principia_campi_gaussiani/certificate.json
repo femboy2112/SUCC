@@ -1,0 +1,80 @@
+{
+  "factor_and_moments": {
+    "BF_chart_exact_points": 7,
+    "c_moments": [
+      0,
+      -15,
+      -89
+    ],
+    "mean": "7/2",
+    "second": "55/3",
+    "signed_moments": [
+      0,
+      -112
+    ],
+    "variance": "73/12"
+  },
+  "limitations": "Point certificates do not prove universal arithmetic conjectures; proofs in MANUSCRIPT.md. Display decimals only.",
+  "radial": {
+    "mutant_dimensions": [
+      2,
+      4,
+      6
+    ],
+    "radial_coefficient_cases": 126
+  },
+  "resolvent": {
+    "machin_interval_inside_tail_interval": true,
+    "partial_blocks_exact": 128,
+    "rational_points": [
+      {
+        "T_mid_decimal": "0.1963495408493621",
+        "T_rational_width_decimal": "3.25762e-24",
+        "x": "0"
+      },
+      {
+        "T_mid_decimal": "0.1831543895046394",
+        "T_rational_width_decimal": "3.25465e-24",
+        "dimension_mid_decimal": "0.135762349149",
+        "x": "1/17"
+      },
+      {
+        "T_mid_decimal": "0.0810864616286089",
+        "T_rational_width_decimal": "3.2077e-24",
+        "dimension_mid_decimal": "1.34577515315",
+        "x": "1"
+      },
+      {
+        "T_mid_decimal": "0.03685097219079342",
+        "T_rational_width_decimal": "3.13494e-24",
+        "dimension_mid_decimal": "2.10639979818",
+        "x": "5/2"
+      },
+      {
+        "T_mid_decimal": "0.008259320256459906",
+        "T_rational_width_decimal": "2.88828e-24",
+        "dimension_mid_decimal": "2.99813432189",
+        "x": "8"
+      },
+      {
+        "T_mid_decimal": "0.0008029075777807386",
+        "T_rational_width_decimal": "2.09136e-24",
+        "dimension_mid_decimal": "3.64466972135",
+        "x": "32"
+      },
+      {
+        "T_mid_decimal": "3.763327104951725e-06",
+        "T_rational_width_decimal": "1.31936e-25",
+        "dimension_mid_decimal": "3.97310769779",
+        "x": "512"
+      },
+      {
+        "T_mid_decimal": "1.488844046437683e-08",
+        "T_rational_width_decimal": "7.82941e-28",
+        "dimension_mid_decimal": "3.99829283004",
+        "x": "8192"
+      }
+    ]
+  },
+  "status": "exact rational identities and finite interval controls"
+}

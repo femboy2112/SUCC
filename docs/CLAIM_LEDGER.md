@@ -1927,3 +1927,23 @@ moment, no phase selection or physical actualization theorem
 directed arithmetic certificate and explicit countermodels.
 [Validation](../research/2026-12-17/principia_texturae_arithmeticae/VALIDATION.md).
 No SUCC RH proof, physical string/gravity claim, pi or Collatz promotion.
+
+## Draft continuation · PRINCIPIA CAMPI GAUSSIANI, 2026-12-17
+
+Stacked on TEX (#936), parent `6de0ff42db974dcbadd915e0fcbc5eacaa38e444`;
+[packet](../research/2026-12-17/principia_campi_gaussiani/README.md),
+[proofs](../research/2026-12-17/principia_campi_gaussiani/MANUSCRIPT.md),
+[validation](../research/2026-12-17/principia_campi_gaussiani/VALIDATION.md).
+Authentic BF/TD/AR sources retained; TF and CRST read-only at 3157ae35.
+
+| ID | Status | Domain / claim | Crucible / remaining gate |
+|---|---|---|---|
+| GCF-01 | PROVED LOCAL | Same self-adjoint integer-square heat H; genuine unweighted theta and signed BBP traces, subordination, exact reciprocal zeta completion, Euler and BBP readouts; heat scan faithful on even polynomial-growth lattice marks. | Heat positivity does not supply positive completed Weil form; unmarked H does not determine marks. |
+| GCF-02 | PROVED LOCAL | Actual BBP Fourier mark is analytic periodic, not a comb; signed second moment -112, B(u)=112πu+O(u²); completed BBP transform has a pole at -2 and not 3. | Identical conductor-one self-reflection REFUTED; other completions not ruled out. |
+| GCF-03 | PROVED LOCAL | Exact C(z) factor and unique positive Laplace-shift mixture, T(x)=E[(x+a)^(-2)]; four-dimensional radial Gaussian / weighted planar Gaussian representations at every x≥0, T(8N)=T_N. | BF-10 already establishes endpoint Gamma(2); exact mixture is the extension. Native angular readout tends to dimension 2. |
+| GCF-04 | PROVED LOCAL | Mean 7/2, variance 73/12, tail expansion, strict effective dimension bounds and Gamma(2) TV≤7/x. | Effective heat dimension, not a physical or topological dimension; no monotonicity claim. |
+| GCF-05 | PROVED LOCAL | Unitary radial 4D to planar angular m=1 map, intertwining radial multiplication and free differential operators on declared core. | No sewing holonomy or physical Lorentzian metric identification supplied. |
+| GCF-06 | REFUTED (source-blind implications) | Unmarked-mode perturbation, polynomial order controls (2/4/6), wrong seed leaves tail but locks selected phase. | Actual prime signed Weil positivity and selected orbit decay OPEN. |
+| GCF-07 | CONJECTURED / OPEN | Common spectral carrier with boundary-specific signed or phase-sensitive completion; investigate marked joint trace. | Must close the separate signed completed-source and authentic selected phase gates; no equivalence of conjectures established. |
+
+No change to RH_PROVED; no π normality or universal Collatz promotion.
