@@ -12,7 +12,7 @@ Environment: Python 3.13.18, stdlib only (mpmath, numpy, sympy, scipy not instal
 | `scripts/verify_math_memory_graph.py` | PASS (57/66) | PASS | PASS |
 | `scripts/build_math_memory.py --check` | PASS | STALE (expected; refreshed in B6.2) | PASS |
 | `docs/principia/registry.py --check` | PASS (284 origins) | PASS | PASS (325 origins, 13,587 locators) |
-| `unittest discover -s tests` | 14,283 tests, 248 errors, 37 skipped, **0 FAIL** | 14,414 tests, 249 errors, 37 skipped, **0 FAIL** | see `validation/sim_final/` |
+| `unittest discover -s tests` | 14,283 tests, 248 errors, 37 skipped, **0 FAIL** | 14,414 tests, 249 errors, 37 skipped, **0 FAIL** | 14,457 tests, 249 errors, 37 skipped, **0 FAIL** (same environmental causes) |
 
 Every error at both heads is environmental: 204 missing mpmath, 43–44 missing sympy, 10 mpmath-required guards, and one subprocess probe that cannot import `observational_succ` unless the package is installed (it passes in CI, where `pip install -e ".[test]"` runs). **These are not passes.** The executing session reruns everything with the extras installed (B0.6).
 

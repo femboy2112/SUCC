@@ -44,4 +44,2769 @@ OK
   "warnings": []
 }
 STALE/MISSING mathematics catalog: /tmp/tmpqxrlcyqc/docs/math_memory/CLAIM_CATALOG.json
-........................................................................................................................................................................................................E.....E...........................................................................................................................................................................................................................................................................................................................................................................................................................................
+........................................................................................................................................................................................................E.....E...........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................ss......................................................................................................................................................................................................ssss.................................E....E...........................EE.EEE..........EEEEEEEEEEEEE.E....E.....................E.......E.....E..E.........E..................................................................................................................E.EEEEE....s....................................................E....................................................E......................................E......................................................................................EE..................................................................................................................................................s....s..........................................................................................................................................................................................................E.........................................s....................E.............................................................................................................................E.....................................E.....E...E............................................................E...........................................................................................................................................................................................................................E...........................E...E...E...E.E.................................................................................................................................................................EE..EEEEEEEEEE.EEEE.......E..E.E..EE..E.E.E..E..E................................E...........................................................................ss......................................................................................................................................................................................................................................................................................................................................................E..EE...................................E.......................................................................................E......................E..........................................................................................................................................................................................................................................................................................................................................................................................................................................E............E......................E........................................................................................................................................................E............................................................................................................................................................E.............................................................................................................................................E...........................................................................................................................................................................................................E..........................................................................................................................................................................................................................................................................................................................................................................................................E..................................................................................................................E.....................................E...............................................................................................................s..............................................................................................................................................................................................................................................................E...E.E......................EEEE.........E.......................................................................................................s..........................................................................................................................................................................................................................................................................E...........EEE............................................EEEEEE..............................E........................EE.E....................E...E.............E............................................................................Es..................................................................E..EE.......E.....EEEEE.................................................EE..........................................................................E..................................E..........................................................................................................................................................................E.E..............................EE...........................................E....................................................................................................................................................................................................................................................................................................................................................................................E....E....E........................................................................................................................................................................................................................................................................................................................s.........................................................................................................................................................E........E..............E...........................E........................................................
+======================================================================
+ERROR: test_completed_lambda_theta_matches_direct_at_examples (test_adelic_theta_completion.ArchimedeanCompletion.test_completed_lambda_theta_matches_direct_at_examples)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_adelic_theta_completion.py", line 61, in test_completed_lambda_theta_matches_direct_at_examples
+    out=lambda_theta_diagnostic(s,terms=9,digits=48)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/adelic_theta_completion.py", line 121, in lambda_theta_diagnostic
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_pole_inputs_refused_as_function_values (test_adelic_theta_completion.ArchimedeanCompletion.test_pole_inputs_refused_as_function_values)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_adelic_theta_completion.py", line 69, in test_pole_inputs_refused_as_function_values
+    lambda_theta_diagnostic(x)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/adelic_theta_completion.py", line 121, in lambda_theta_diagnostic
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_theta_precision_diagnostic_properly_labeled (test_adelic_theta_completion.ArchimedeanCompletion.test_theta_precision_diagnostic_properly_labeled)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_adelic_theta_completion.py", line 54, in test_theta_precision_diagnostic_properly_labeled
+    out=theta_poisson_diagnostic(t='2',terms=12,digits=40)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/adelic_theta_completion.py", line 98, in theta_poisson_diagnostic
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_exact_replay_receipt (test_affine_parity_hodge.ParityHodge.test_exact_replay_receipt)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_affine_parity_hodge.py", line 54, in test_exact_replay_receipt
+    self.assertEqual(H.graph_checks(),truth["graph_hodge"])
+                     ~~~~~~~~~~~~~~^^
+  File "/home/claude/scratch/sim/wt_val/research/2026-12-16/principia_hodge_paritatis/probe.py", line 294, in graph_checks
+    from sympy import Matrix, ZZ
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_all_places_zeta (unittest.loader._FailedTest.test_all_places_zeta)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_all_places_zeta
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_all_places_zeta.py", line 12, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_ordinary_derivatives_have_one_over_r_and_one_over_r_squared_limits (test_apollo_derivative_jets.ApolloAuthenticSmallScaleDerivatives.test_ordinary_derivatives_have_one_over_r_and_one_over_r_squared_limits)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_apollo_derivative_jets.py", line 166, in test_ordinary_derivatives_have_one_over_r_and_one_over_r_squared_limits
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_real_logarithmic_slope_has_rigorous_linear_error (test_apollo_derivative_jets.ApolloAuthenticSmallScaleDerivatives.test_real_logarithmic_slope_has_rigorous_linear_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_apollo_derivative_jets.py", line 154, in test_real_logarithmic_slope_has_rigorous_linear_error
+    from mpmath import mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_contact_at_origin_delta_prime_detected (test_apollo_derivative_jets.ApolloSourceDistributionalThirdTests.test_contact_at_origin_delta_prime_detected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_apollo_derivative_jets.py", line 126, in test_contact_at_origin_delta_prime_detected
+    from mpmath import mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_full_gamma_slope_identity_and_geometric_tail (test_apollo_derivative_jets.ApolloSourceDistributionalThirdTests.test_full_gamma_slope_identity_and_geometric_tail)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_apollo_derivative_jets.py", line 136, in test_full_gamma_slope_identity_and_geometric_tail
+    from mpmath import mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_third_distribution_weil_vs_suzuki_9_holdouts (test_apollo_derivative_jets.ApolloSourceDistributionalThirdTests.test_third_distribution_weil_vs_suzuki_9_holdouts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_apollo_derivative_jets.py", line 116, in test_third_distribution_weil_vs_suzuki_9_holdouts
+    from mpmath import mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_original_gamma_poles_contact_prime_glue (test_apollo_krein_factor.AuthenticKreinSourceTests.test_original_gamma_poles_contact_prime_glue)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_apollo_krein_factor.py", line 73, in test_original_gamma_poles_contact_prime_glue
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_arithmetic_interactions (unittest.loader._FailedTest.test_arithmetic_interactions)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_arithmetic_interactions
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_arithmetic_interactions.py", line 9, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_balanced_theta_li (unittest.loader._FailedTest.test_balanced_theta_li)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_balanced_theta_li
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_balanced_theta_li.py", line 9, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_gamma_numeric_readout_is_inside_exact_intervals (test_bbp_gamma_boundary.BBPGammaBoundaryTests.test_gamma_numeric_readout_is_inside_exact_intervals)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_gamma_boundary.py", line 101, in test_gamma_numeric_readout_is_inside_exact_intervals
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_conditional_gamma_does_not_control_first_digit (test_bbp_gamma_matrix_deformation.BBPGammaSourceTests.test_conditional_gamma_does_not_control_first_digit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_gamma_matrix_deformation.py", line 136, in test_conditional_gamma_does_not_control_first_digit
+    gam,_=matrix_source_gamma(H)
+          ~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/bbp_gamma_matrix_deformation.py", line 117, in matrix_source_gamma
+    C=float(bbp_gamma_digamma(dps))
+            ~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/bbp_gamma_matrix_deformation.py", line 42, in bbp_gamma_digamma
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_exact_q_gamma_not_same_constant (test_bbp_gamma_matrix_deformation.BBPGammaSourceTests.test_exact_q_gamma_not_same_constant)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_gamma_matrix_deformation.py", line 44, in test_exact_q_gamma_not_same_constant
+    self.assertAlmostEqual(float(q_euler_constant('0.0625')),0.13189581822239802,places=14)
+                                 ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/bbp_gamma_matrix_deformation.py", line 87, in q_euler_constant
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_exact_source_plus_gamma (test_bbp_gamma_matrix_deformation.BBPGammaSourceTests.test_exact_source_plus_gamma)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_gamma_matrix_deformation.py", line 21, in test_exact_source_plus_gamma
+    from mpmath import mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_first_matrix_coefficient (test_bbp_gamma_matrix_deformation.BBPGammaSourceTests.test_first_matrix_coefficient)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_gamma_matrix_deformation.py", line 48, in test_first_matrix_coefficient
+    self.assertAlmostEqual(float(source_gamma_coefficient(1)),27.75159390688817,places=11)
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/bbp_gamma_matrix_deformation.py", line 76, in source_gamma_coefficient
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_gamma_recursion_at_integers (test_bbp_gamma_matrix_deformation.BBPGammaSourceTests.test_gamma_recursion_at_integers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_gamma_matrix_deformation.py", line 30, in test_gamma_recursion_at_integers
+    from mpmath import mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_haar_matrix_identity (test_bbp_gamma_matrix_deformation.BBPGammaSourceTests.test_haar_matrix_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_gamma_matrix_deformation.py", line 69, in test_haar_matrix_identity
+    G, tail=matrix_source_gamma(H,terms=8)
+            ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/bbp_gamma_matrix_deformation.py", line 117, in matrix_source_gamma
+    C=float(bbp_gamma_digamma(dps))
+            ~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/bbp_gamma_matrix_deformation.py", line 42, in bbp_gamma_digamma
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_hurwitz_series_scalar_holdout (test_bbp_gamma_matrix_deformation.BBPGammaSourceTests.test_hurwitz_series_scalar_holdout)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_gamma_matrix_deformation.py", line 59, in test_hurwitz_series_scalar_holdout
+    from mpmath import mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_matched_leading_mutation_finite_shift (test_bbp_gamma_matrix_deformation.BBPGammaSourceTests.test_matched_leading_mutation_finite_shift)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_gamma_matrix_deformation.py", line 124, in test_matched_leading_mutation_finite_shift
+    shift=matched_leading_mutation_shift(65)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/bbp_gamma_matrix_deformation.py", line 165, in matched_leading_mutation_shift
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_mpmath_precision_is_scoped (test_bbp_gamma_matrix_deformation.BBPGammaSourceTests.test_mpmath_precision_is_scoped)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_gamma_matrix_deformation.py", line 51, in test_mpmath_precision_is_scoped
+    from mpmath import mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_nilpotent_hides_in_gamma_jordan (test_bbp_gamma_matrix_deformation.BBPGammaSourceTests.test_nilpotent_hides_in_gamma_jordan)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_gamma_matrix_deformation.py", line 83, in test_nilpotent_hides_in_gamma_jordan
+    M,tail=matrix_source_gamma(P,terms=24)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/bbp_gamma_matrix_deformation.py", line 117, in matrix_source_gamma
+    C=float(bbp_gamma_digamma(dps))
+            ~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/bbp_gamma_matrix_deformation.py", line 42, in bbp_gamma_digamma
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_partial_fin_part_positive_and_converges (test_bbp_gamma_matrix_deformation.BBPGammaSourceTests.test_partial_fin_part_positive_and_converges)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_gamma_matrix_deformation.py", line 41, in test_partial_fin_part_positive_and_converges
+    self.assertLess(abs(float(b)+float(A)*0.5772156649015329-float(bbp_gamma_closed(55))),.002)
+                                                                   ~~~~~~~~~~~~~~~~^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/bbp_gamma_matrix_deformation.py", line 53, in bbp_gamma_closed
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_source_gamma_local_two_sided_haar_bound (test_bbp_gamma_matrix_deformation.BBPGammaSourceTests.test_source_gamma_local_two_sided_haar_bound)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_gamma_matrix_deformation.py", line 98, in test_source_gamma_local_two_sided_haar_bound
+    G,_=matrix_source_gamma(P,terms=24)
+        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/bbp_gamma_matrix_deformation.py", line 117, in matrix_source_gamma
+    C=float(bbp_gamma_digamma(dps))
+            ~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/bbp_gamma_matrix_deformation.py", line 42, in bbp_gamma_digamma
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_mellin_mean_against_density_quadrature (test_bbp_log_mixture.BBPLogMixtureTests.test_mellin_mean_against_density_quadrature)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_log_mixture.py", line 43, in test_mellin_mean_against_density_quadrature
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_source_log_identity_against_separate_quadrature (test_bbp_log_mixture.BBPLogMixtureTests.test_source_log_identity_against_separate_quadrature)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_log_mixture.py", line 64, in test_source_log_identity_against_separate_quadrature
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_gamma_two_boundary_log_moment (test_bbp_quadratic_atoms.ExactBoundary.test_gamma_two_boundary_log_moment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_bbp_quadratic_atoms.py", line 102, in test_gamma_two_boundary_log_moment
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_black_sun_coverage (unittest.loader._FailedTest.test_black_sun_coverage)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_black_sun_coverage
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_coverage.py", line 4, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_R_Lambda_is_additive_not_dirichlet (test_black_sun_goldbach.TestBSG3ConvolutionDistinction.test_R_Lambda_is_additive_not_dirichlet)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_goldbach.py", line 77, in test_R_Lambda_is_additive_not_dirichlet
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_transfer_direction_a_to_s (test_black_sun_tauberian.TestAbelTransferIdentity.test_transfer_direction_a_to_s)
+a(n)=1: A(x)=log x + gamma + O(1/x) (delta=1 limit case);
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_tauberian.py", line 29, in test_transfer_direction_a_to_s
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_DN_matches_weighted_error (test_black_sun_tauberian.TestLambdaDictionary.test_DN_matches_weighted_error)
+D_N - (1-gamma) == [A(N) - log N + gamma] - E_fac(N) with
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_tauberian.py", line 81, in test_DN_matches_weighted_error
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_factorial_prime_identity_exact (test_black_sun_tauberian.TestLambdaDictionary.test_factorial_prime_identity_exact)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_tauberian.py", line 74, in test_factorial_prime_identity_exact
+    _, _, resid = factorial_prime_identity(N)
+                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_tauberian.py", line 137, in factorial_prime_identity
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_transfer_two_way_tracking (test_black_sun_tauberian.TestLambdaDictionary.test_transfer_two_way_tracking)
+E_A(N) and (psi(N)-N)/N track each other (same exponent).
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_tauberian.py", line 96, in test_transfer_two_way_tracking
+    rows = transfer_dictionary_check([2000, 8000], dps=20)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_tauberian.py", line 165, in transfer_dictionary_check
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_spike_mass_grows_like_x_one_minus_delta (test_black_sun_tauberian.TestSpikeSharpness.test_spike_mass_grows_like_x_one_minus_delta)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_tauberian.py", line 57, in test_spike_mass_grows_like_x_one_minus_delta
+    _, _, Sm = spike_cumulative_error(Fraction(1, 2), 12)
+               ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_tauberian.py", line 89, in spike_cumulative_error
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_spike_weighted_error_decays_like_x_delta (test_black_sun_tauberian.TestSpikeSharpness.test_spike_weighted_error_decays_like_x_delta)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_tauberian.py", line 49, in test_spike_weighted_error_decays_like_x_delta
+    w, C_a, Sm = spike_cumulative_error(Fraction(1, 2), 12)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_tauberian.py", line 89, in spike_cumulative_error
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_black_sun_wild (unittest.loader._FailedTest.test_black_sun_wild)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_black_sun_wild
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_wild.py", line 4, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_identity_flat_indicator (test_black_sun_window.TestContactTailTrap.test_identity_flat_indicator)
+Centerpiece: W(1_W autocorr) == Carleman(1_W) at a=1/2, 25 digits.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 69, in test_identity_flat_indicator
+    mp = _mp()
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 30, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_identity_random_piecewise_linear (test_black_sun_window.TestContactTailTrap.test_identity_random_piecewise_linear)
+W == Carleman on random piecewise-linear v (tolerance set by the
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 100, in test_identity_random_piecewise_linear
+    mp = _mp()
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 30, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_tail_value (test_black_sun_window.TestContactTailTrap.test_tail_value)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 57, in test_tail_value
+    mp = _mp()
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 30, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_truncation_without_tail_breaks_identity (test_black_sun_window.TestContactTailTrap.test_truncation_without_tail_breaks_identity)
+The trap: dropping the contact tail changes W by ~0.77 at a=1/2
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 112, in test_truncation_without_tail_breaks_identity
+    mp = _mp()
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 30, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_large_z_asymptotic (test_black_sun_window.TestKbarClosedForm.test_large_z_asymptotic)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 46, in test_large_z_asymptotic
+    mp = _mp()
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 30, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_matches_defining_series (test_black_sun_window.TestKbarClosedForm.test_matches_defining_series)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 38, in test_matches_defining_series
+    mp = _mp()
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 30, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_omega_band_structure (test_black_sun_window.TestWindowSpectrum.test_omega_band_structure)
+Omega(u) = Re psi(1/4+iu/2) - log pi: Omega(0) = -C_G, negative
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 213, in test_omega_band_structure
+    mp = _mp()
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_window.py", line 30, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_measured_above_floor (test_black_sun_zeno.TestArrowTheorem.test_measured_above_floor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_wild.py", line 67, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_zeno.py", line 73, in test_measured_above_floor
+    for (k, d, floor, L) in arrow_measured_vs_floor():
+                            ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_zeno.py", line 253, in arrow_measured_vs_floor
+    rows = bd_distance_sequence(10)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_wild.py", line 150, in bd_distance_sequence
+    mp = _mp()
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_wild.py", line 69, in _mp
+    raise BlackSunWildError("mpmath research extra required") from err
+observational_succ.black_sun_wild.BlackSunWildError: mpmath research extra required
+
+======================================================================
+ERROR: test_budget_is_test_dependent_not_monotone (test_black_sun_zeno.TestBudgetFight.test_budget_is_test_dependent_not_monotone)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_zeno.py", line 98, in test_budget_is_test_dependent_not_monotone
+    b_half, _ = zero_side_budget(0.5, T0=14)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_zeno.py", line 274, in zero_side_budget
+    import mpmath as mp_
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_budget_scale (test_black_sun_zeno.TestBudgetFight.test_budget_scale)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_zeno.py", line 88, in test_budget_scale
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_identity (test_black_sun_zeno.TestZenoIdentityAndParadoxPoint.test_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_zeno.py", line 71, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_zeno.py", line 49, in test_identity
+    closed, s, err = zeno_identity_check(t)
+                     ~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_zeno.py", line 198, in zeno_identity_check
+    mp = _mp()
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_zeno.py", line 73, in _mp
+    raise BlackSunZenoError("mpmath research extra required") from err
+observational_succ.black_sun_zeno.BlackSunZenoError: mpmath research extra required
+
+======================================================================
+ERROR: test_paradox_point_diverges (test_black_sun_zeno.TestZenoIdentityAndParadoxPoint.test_paradox_point_diverges)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_zeno.py", line 53, in test_paradox_point_diverges
+    rows = paradox_point_demo((10, 40, 160))
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_zeno.py", line 210, in paradox_point_demo
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_schedule_monotone_and_finite (test_black_sun_zeno.TestZenoSchedule.test_schedule_monotone_and_finite)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_zeno.py", line 71, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_zeno.py", line 23, in test_schedule_monotone_and_finite
+    J, eps_J = rung_schedule(eps)
+               ~~~~~~~~~~~~~^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_zeno.py", line 92, in rung_schedule
+    mp = _mp()
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_zeno.py", line 73, in _mp
+    raise BlackSunZenoError("mpmath research extra required") from err
+observational_succ.black_sun_zeno.BlackSunZenoError: mpmath research extra required
+
+======================================================================
+ERROR: test_schedule_verification (test_black_sun_zeno.TestZenoSchedule.test_schedule_verification)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_zeno.py", line 71, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_black_sun_zeno.py", line 38, in test_schedule_verification
+    for (eps, J, sched, measured) in rung_schedule_verify(vs, 0.5, (1e-2,)):
+                                     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_zeno.py", line 110, in rung_schedule_verify
+    mp = _mp()
+  File "/home/claude/scratch/sim/wt_val/observational_succ/black_sun_zeno.py", line 73, in _mp
+    raise BlackSunZenoError("mpmath research extra required") from err
+observational_succ.black_sun_zeno.BlackSunZenoError: mpmath research extra required
+
+======================================================================
+ERROR: test_bochner_kernels (unittest.loader._FailedTest.test_bochner_kernels)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_bochner_kernels
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_bochner_kernels.py", line 8, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_carry_safe_hostile (unittest.loader._FailedTest.test_carry_safe_hostile)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_carry_safe_hostile
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_carry_safe_hostile.py", line 11, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_causal_lorentz_independent (unittest.loader._FailedTest.test_causal_lorentz_independent)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_causal_lorentz_independent
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_causal_lorentz_independent.py", line 8, in <module>
+    M=importlib.util.module_from_spec(S);S.loader.exec_module(M)
+                                         ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/claude/scratch/sim/wt_val/research/2026-11-03/causal_lorentz_gluing/independent_symbolic.py", line 8, in <module>
+    from sympy import Matrix, Rational as R, Poly, factor, symbols, eye
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_cloud_ramanujan_transport (unittest.loader._FailedTest.test_cloud_ramanujan_transport)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_cloud_ramanujan_transport
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_cloud_ramanujan_transport.py", line 6, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_completed_weil_transport (unittest.loader._FailedTest.test_completed_weil_transport)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_completed_weil_transport
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_completed_weil_transport.py", line 10, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_dirichlet_cumulants (unittest.loader._FailedTest.test_dirichlet_cumulants)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_dirichlet_cumulants
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_dirichlet_cumulants.py", line 11, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_dirichlet_lambert (unittest.loader._FailedTest.test_dirichlet_lambert)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_dirichlet_lambert
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_dirichlet_lambert.py", line 10, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_finite_laplacian_gauge_conjugacy_exact_rational_phases (test_divisor_observer_spectrum.GaugeAndTypingControls.test_finite_laplacian_gauge_conjugacy_exact_rational_phases)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_divisor_observer_spectrum.py", line 180, in test_finite_laplacian_gauge_conjugacy_exact_rational_phases
+    import sympy as s
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_dual_zero_minimal (unittest.loader._FailedTest.test_dual_zero_minimal)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_dual_zero_minimal
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_dual_zero_minimal.py", line 5, in <module>
+    from sympy import Poly,Symbol,totient
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_abc_residual_bound_and_gcd_independently (test_duck_source_bridge.DuckSourceBridgeTests.test_abc_residual_bound_and_gcd_independently)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_duck_source_bridge.py", line 69, in test_abc_residual_bound_and_gcd_independently
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_prime_power_weights_independent_factorization (test_duck_source_bridge.DuckSourceBridgeTests.test_prime_power_weights_independent_factorization)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_duck_source_bridge.py", line 14, in test_prime_power_weights_independent_factorization
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_exact_probe_receipt_and_independent_count (test_eodcs_meta_choice_descent.TestMetaChoiceDescent.test_exact_probe_receipt_and_independent_count)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_eodcs_meta_choice_descent.py", line 141, in test_exact_probe_receipt_and_independent_count
+    run = subprocess.run(
+        [sys.executable, "scripts/meta_choice_descent_probe.py"],
+        cwd=root, capture_output=True, text=True, check=True,
+    )
+  File "/usr/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', 'scripts/meta_choice_descent_probe.py']' returned non-zero exit status 1.
+
+======================================================================
+ERROR: test_euler_gamma_li_bridge (unittest.loader._FailedTest.test_euler_gamma_li_bridge)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_euler_gamma_li_bridge
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_euler_gamma_li_bridge.py", line 7, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_factorial_gamma_fucc (unittest.loader._FailedTest.test_factorial_gamma_fucc)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_factorial_gamma_fucc
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_factorial_gamma_fucc.py", line 8, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_complex_weyl_difference_checked_against_independent_machin (test_gamma_bbp_signed_coherence.AuthenticGreenTailTests.test_complex_weyl_difference_checked_against_independent_machin)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_gamma_bbp_signed_coherence.py", line 157, in test_complex_weyl_difference_checked_against_independent_machin
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_green_tail_brackets_and_independent_pi_reference (test_gamma_bbp_signed_coherence.AuthenticGreenTailTests.test_green_tail_brackets_and_independent_pi_reference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_gamma_bbp_signed_coherence.py", line 112, in test_green_tail_brackets_and_independent_pi_reference
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_residue_channels_exact_enclosures_match_gamma_identity (test_gamma_bbp_signed_coherence.EightResidueCarrierTests.test_residue_channels_exact_enclosures_match_gamma_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_gamma_bbp_signed_coherence.py", line 229, in test_residue_channels_exact_enclosures_match_gamma_identity
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_signed_memory_excess_follows_same_zero_anchor (test_gamma_bbp_signed_coherence.EightResidueCarrierTests.test_signed_memory_excess_follows_same_zero_anchor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_gamma_bbp_signed_coherence.py", line 250, in test_signed_memory_excess_follows_same_zero_anchor
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_exact_source_unit_anchor_at_zero (test_gamma_bbp_signed_coherence.SignedMomentAnchorTests.test_exact_source_unit_anchor_at_zero)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_gamma_bbp_signed_coherence.py", line 28, in test_exact_source_unit_anchor_at_zero
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_independent_mpmath_determinant_matches_interval (test_gamma_bbp_signed_coherence.SignedMomentAnchorTests.test_independent_mpmath_determinant_matches_interval)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_gamma_bbp_signed_coherence.py", line 54, in test_independent_mpmath_determinant_matches_interval
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_small_parameter_resolvent_has_positive_signed_residual (test_gamma_bbp_signed_coherence.SignedMomentAnchorTests.test_small_parameter_resolvent_has_positive_signed_residual)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_gamma_bbp_signed_coherence.py", line 66, in test_small_parameter_resolvent_has_positive_signed_residual
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_gamma_dilation_seed (unittest.loader._FailedTest.test_gamma_dilation_seed)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_gamma_dilation_seed
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_gamma_dilation_seed.py", line 15, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_gamma_interferometer (unittest.loader._FailedTest.test_gamma_interferometer)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_gamma_interferometer
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_gamma_interferometer.py", line 7, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_gamma_sphere_branchlift (unittest.loader._FailedTest.test_gamma_sphere_branchlift)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_gamma_sphere_branchlift
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_gamma_sphere_branchlift.py", line 3, in <module>
+    import sympy as s
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_gamma_sphere_solenoid (unittest.loader._FailedTest.test_gamma_sphere_solenoid)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_gamma_sphere_solenoid
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_gamma_sphere_solenoid.py", line 9, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_gamma_sphere_torsion_lift (unittest.loader._FailedTest.test_gamma_sphere_torsion_lift)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_gamma_sphere_torsion_lift
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_gamma_sphere_torsion_lift.py", line 4, in <module>
+    import sympy as s
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_gamma_succ_path (unittest.loader._FailedTest.test_gamma_succ_path)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_gamma_succ_path
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_gamma_succ_path.py", line 9, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_gaussian_unit_gluing_symbolic (unittest.loader._FailedTest.test_gaussian_unit_gluing_symbolic)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_gaussian_unit_gluing_symbolic
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_gaussian_unit_gluing_symbolic.py", line 8, in <module>
+    f=importlib.util.module_from_spec(S);S.loader.exec_module(f)
+                                         ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/claude/scratch/sim/wt_val/research/2026-11-03/gaussian_unit_gluing/symbolic_oracle.py", line 6, in <module>
+    import sympy as s
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_gemini_crucible (unittest.loader._FailedTest.test_gemini_crucible)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_gemini_crucible
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_gemini_crucible.py", line 4, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_cofinal_diagonal_has_rigorous_symbolic_cutoff (test_generalized_euler_adelic.GeneralizedEulerAdelicTests.test_cofinal_diagonal_has_rigorous_symbolic_cutoff)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_generalized_euler_adelic.py", line 104, in test_cofinal_diagonal_has_rigorous_symbolic_cutoff
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_hurwitz_gauge_deformation (test_generalized_euler_adelic.GeneralizedEulerAdelicTests.test_hurwitz_gauge_deformation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_generalized_euler_adelic.py", line 70, in test_hurwitz_gauge_deformation
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_original_succ_complex_half_plane_and_one (test_generalized_euler_adelic.GeneralizedEulerAdelicTests.test_original_succ_complex_half_plane_and_one)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_generalized_euler_adelic.py", line 55, in test_original_succ_complex_half_plane_and_one
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_positive_definite_does_not_force_zero_location (test_generalized_euler_adelic.GeneralizedEulerAdelicTests.test_positive_definite_does_not_force_zero_location)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_generalized_euler_adelic.py", line 146, in test_positive_definite_does_not_force_zero_location
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_prime_limit_noncommutes_with_pole_subtraction (test_generalized_euler_adelic.GeneralizedEulerAdelicTests.test_prime_limit_noncommutes_with_pole_subtraction)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_generalized_euler_adelic.py", line 122, in test_prime_limit_noncommutes_with_pole_subtraction
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_prime_source_not_composite_and_exact_tail (test_generalized_euler_adelic.GeneralizedEulerAdelicTests.test_prime_source_not_composite_and_exact_tail)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_generalized_euler_adelic.py", line 92, in test_prime_source_not_composite_and_exact_tail
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_theta_entire_self_dual_completion_diagnostic (test_generalized_euler_adelic.GeneralizedEulerAdelicTests.test_theta_entire_self_dual_completion_diagnostic)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_generalized_euler_adelic.py", line 133, in test_theta_entire_self_dual_completion_diagnostic
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_goldbach_circle (unittest.loader._FailedTest.test_goldbach_circle)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_goldbach_circle
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_goldbach_circle.py", line 11, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_gram_mobius (unittest.loader._FailedTest.test_gram_mobius)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_gram_mobius
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_gram_mobius.py", line 8, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_hasse_theta_seam (unittest.loader._FailedTest.test_hasse_theta_seam)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_hasse_theta_seam
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_hasse_theta_seam.py", line 11, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_infinite_realization (unittest.loader._FailedTest.test_infinite_realization)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_infinite_realization
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_infinite_realization.py", line 8, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_lambda_is_finite_observed (test_ladder_contraction_probe.LadderContractionProbe.test_lambda_is_finite_observed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_ladder_contraction_probe.py", line 23, in test_lambda_is_finite_observed
+    lam = lp.ladder_ratio(states, h)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/ladder_contraction_probe.py", line 59, in ladder_ratio
+    lo = mean_phasor_abs(states, h, precision)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/ladder_contraction_probe.py", line 54, in mean_phasor_abs
+    return abs(complex((s / N).evaluation(precision=precision)))
+                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/succ_internal_matrix_walk.py", line 128, in evaluation
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_report_states_open (test_ladder_contraction_probe.LadderContractionProbe.test_report_states_open)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_ladder_contraction_probe.py", line 33, in test_report_states_open
+    txt = lp.report(N=32)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/ladder_contraction_probe.py", line 74, in report
+    lines.append(f"    h={h}: lambda_N={ladder_ratio(states, h):.4f}")
+                                        ~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/ladder_contraction_probe.py", line 59, in ladder_ratio
+    lo = mean_phasor_abs(states, h, precision)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/ladder_contraction_probe.py", line 54, in mean_phasor_abs
+    return abs(complex((s / N).evaluation(precision=precision)))
+                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/succ_internal_matrix_walk.py", line 128, in evaluation
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_lambert_succ (unittest.loader._FailedTest.test_lambert_succ)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_lambert_succ
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_lambert_succ.py", line 12, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_main_vii_admitted_formal_holdout (unittest.loader._FailedTest.test_main_vii_admitted_formal_holdout)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_main_vii_admitted_formal_holdout
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_main_vii_admitted_formal_holdout.py", line 13, in <module>
+    from observational_succ import proof_authority as pa
+  File "/home/claude/scratch/sim/wt_val/observational_succ/proof_authority.py", line 23, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_main_vii_authority_holdout (unittest.loader._FailedTest.test_main_vii_authority_holdout)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_main_vii_authority_holdout
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_main_vii_authority_holdout.py", line 13, in <module>
+    from observational_succ import proof_authority as pa
+  File "/home/claude/scratch/sim/wt_val/observational_succ/proof_authority.py", line 23, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_main_viii_formal_admission (unittest.loader._FailedTest.test_main_viii_formal_admission)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_main_viii_formal_admission
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_main_viii_formal_admission.py", line 13, in <module>
+    from observational_succ import proof_authority as pa
+  File "/home/claude/scratch/sim/wt_val/observational_succ/proof_authority.py", line 23, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_main_xx_forge (unittest.loader._FailedTest.test_main_xx_forge)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_main_xx_forge.py", line 32, in load_tests
+    suite.addTests(loader.loadTestsFromModule(_load(name, path)))
+                                              ~~~~~^^^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_main_xx_forge.py", line 25, in _load
+    spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1027, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/claude/scratch/sim/wt_val/research/2026-11-05/main_xx_forge/front_a/test_front_a.py", line 10, in <module>
+    from mpmath import iv, mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_main_xxi_ga09_receipt (unittest.loader._FailedTest.test_main_xxi_ga09_receipt)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_main_xxi_ga09_receipt
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_main_xxi_ga09_receipt.py", line 12, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_mason_stothers (unittest.loader._FailedTest.test_mason_stothers)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_mason_stothers
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_mason_stothers.py", line 9, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_mason_stothers_oracle (unittest.loader._FailedTest.test_mason_stothers_oracle)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_mason_stothers_oracle
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_mason_stothers_oracle.py", line 19, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_anova_monotone_and_selected_cross_interference (test_mobius_refined_matrix.MobiusRefinedMatrixTests.test_anova_monotone_and_selected_cross_interference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_mobius_refined_matrix.py", line 68, in test_anova_monotone_and_selected_cross_interference
+    self.assertGreaterEqual(v.evaluation(70).real,-1e-30)
+                            ~~~~~~~~~~~~^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/succ_internal_matrix_walk.py", line 128, in evaluation
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_hostile_conductor_compatible_forcing_rejects_psd_normality (test_mobius_refined_matrix.MobiusRefinedMatrixTests.test_hostile_conductor_compatible_forcing_rejects_psd_normality)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_mobius_refined_matrix.py", line 133, in test_hostile_conductor_compatible_forcing_rejects_psd_normality
+    self.assertLess(authentic_global.evaluation(65).real,10)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/succ_internal_matrix_walk.py", line 128, in evaluation
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_exact_mixed_compensation_law (test_odd_gamma_front.SourceGaussianGamma.test_exact_mixed_compensation_law)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_odd_gamma_front.py", line 48, in test_exact_mixed_compensation_law
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_odd_gamma_symbolic (unittest.loader._FailedTest.test_odd_gamma_symbolic)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_odd_gamma_symbolic
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_odd_gamma_symbolic.py", line 16, in <module>
+    f=load('front',F);sym=load('oracle',S)
+                          ~~~~^^^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_odd_gamma_symbolic.py", line 14, in load
+    m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+                                            ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/claude/scratch/sim/wt_val/research/2026-11-03/split_inert_gamma_lag/symbolic_oracle.py", line 5, in <module>
+    import sympy as S
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_complex_mellin_shadow_limit_and_gold_cumulant (test_oily_macaroni_totient.AuthenticPacketKernelExact.test_complex_mellin_shadow_limit_and_gold_cumulant)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_totient.py", line 189, in test_complex_mellin_shadow_limit_and_gold_cumulant
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_direct_full_source_covariance_asymptotics (test_oily_macaroni_totient.AuthenticPacketKernelExact.test_direct_full_source_covariance_asymptotics)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_totient.py", line 207, in test_direct_full_source_covariance_asymptotics
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_exact_beta_log_moments_independent_quadrature (test_oily_macaroni_totient.AuthenticPacketKernelExact.test_exact_beta_log_moments_independent_quadrature)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_totient.py", line 125, in test_exact_beta_log_moments_independent_quadrature
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_exact_finite_connected_log_shadow (test_oily_macaroni_totient.AuthenticPacketKernelExact.test_exact_finite_connected_log_shadow)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_totient.py", line 140, in test_exact_finite_connected_log_shadow
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_full_complex_primitive_mellin_integral_and_limit (test_oily_macaroni_totient.AuthenticPacketKernelExact.test_full_complex_primitive_mellin_integral_and_limit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_totient.py", line 162, in test_full_complex_primitive_mellin_integral_and_limit
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_char_normalized (test_oily_macaroni_transfer.AnalyticComplex.test_char_normalized)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 136, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 130, in test_char_normalized
+    self.assertAlmostEqual(abs(o.source_oily_character(n,0)-1),0,delta=1e-35)
+                               ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 178, in source_oily_character
+    mp=_mp()
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 138, in _mp
+    raise RuntimeError("mpmath is optional, for analytic observations only") from exc
+RuntimeError: mpmath is optional, for analytic observations only
+
+======================================================================
+ERROR: test_chi2_limit (test_oily_macaroni_transfer.AnalyticComplex.test_chi2_limit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 136, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 151, in test_chi2_limit
+    chi=float(o.chi_square_observed(n))
+              ~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 223, in chi_square_observed
+    mp=_mp()
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 138, in _mp
+    raise RuntimeError("mpmath is optional, for analytic observations only") from exc
+RuntimeError: mpmath is optional, for analytic observations only
+
+======================================================================
+ERROR: test_defect_asymptotic (test_oily_macaroni_transfer.AnalyticComplex.test_defect_asymptotic)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 144, in test_defect_asymptotic
+    import mpmath as m
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_free_energy_gamma_finite_part (test_oily_macaroni_transfer.AnalyticComplex.test_free_energy_gamma_finite_part)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 132, in test_free_energy_gamma_finite_part
+    import mpmath as m
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_gamma2_not_golden_fixed (test_oily_macaroni_transfer.AnalyticComplex.test_gamma2_not_golden_fixed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 215, in test_gamma2_not_golden_fixed
+    import mpmath as m
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_independent_complex_integral_oracle (test_oily_macaroni_transfer.AnalyticComplex.test_independent_complex_integral_oracle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 116, in test_independent_complex_integral_oracle
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_log_kernel_limit (test_oily_macaroni_transfer.AnalyticComplex.test_log_kernel_limit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 136, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 174, in test_log_kernel_limit
+    self.assertAlmostEqual(float(o.limiting_log_scale_kernel(2,0).real),8/9)
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 260, in limiting_log_scale_kernel
+    mp=_mp()
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 138, in _mp
+    raise RuntimeError("mpmath is optional, for analytic observations only") from exc
+RuntimeError: mpmath is optional, for analytic observations only
+
+======================================================================
+ERROR: test_moment_identity (test_oily_macaroni_transfer.AnalyticComplex.test_moment_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 108, in test_moment_identity
+    import mpmath as m
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_overlap_symmetry (test_oily_macaroni_transfer.AnalyticComplex.test_overlap_symmetry)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 136, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 166, in test_overlap_symmetry
+    x=o.complex_time_kernel(n,m,h,t)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 246, in complex_time_kernel
+    mp=_mp()
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 138, in _mp
+    raise RuntimeError("mpmath is optional, for analytic observations only") from exc
+RuntimeError: mpmath is optional, for analytic observations only
+
+======================================================================
+ERROR: test_selected_weyl_projection_numeric_holdout (test_oily_macaroni_transfer.AnalyticComplex.test_selected_weyl_projection_numeric_holdout)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 188, in test_selected_weyl_projection_numeric_holdout
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_signed_complex_correction (test_oily_macaroni_transfer.AnalyticComplex.test_signed_complex_correction)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 136, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 158, in test_signed_complex_correction
+    got=o.source_oily_character(n,t)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 178, in source_oily_character
+    mp=_mp()
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 138, in _mp
+    raise RuntimeError("mpmath is optional, for analytic observations only") from exc
+RuntimeError: mpmath is optional, for analytic observations only
+
+======================================================================
+ERROR: test_source_kernel_unweighted_overlap (test_oily_macaroni_transfer.AnalyticComplex.test_source_kernel_unweighted_overlap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 208, in test_source_kernel_unweighted_overlap
+    import mpmath as m
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_uniform_complex_error (test_oily_macaroni_transfer.AnalyticComplex.test_uniform_complex_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 136, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 183, in test_uniform_complex_error
+    got=o.source_oily_character(n,t)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 178, in source_oily_character
+    mp=_mp()
+  File "/home/claude/scratch/sim/wt_val/observational_succ/oily_macaroni_transfer.py", line 138, in _mp
+    raise RuntimeError("mpmath is optional, for analytic observations only") from exc
+RuntimeError: mpmath is optional, for analytic observations only
+
+======================================================================
+ERROR: test_finite_SUCC_jet (test_oily_macaroni_transfer.ExactSource.test_finite_SUCC_jet)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 43, in test_finite_SUCC_jet
+    import mpmath as m
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_local_hilbert_transport_exact_budget (test_oily_macaroni_transfer.ExactSource.test_local_hilbert_transport_exact_budget)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_macaroni_transfer.py", line 77, in test_local_hilbert_transport_exact_budget
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_completed_pi_interval_vs_high_precision_reference (test_oily_shear.CertifiedPiLagWithoutPiDigits.test_completed_pi_interval_vs_high_precision_reference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_shear.py", line 194, in test_completed_pi_interval_vs_high_precision_reference
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_completed_pi_fractional_phase_without_pi_digits (test_oily_shear.FiniteGlobalShadow.test_completed_pi_fractional_phase_without_pi_digits)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_shear.py", line 220, in test_completed_pi_fractional_phase_without_pi_digits
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_externally_checked_high_precision_pi_identity (test_oily_shear.GammaOilyShear.test_externally_checked_high_precision_pi_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_shear.py", line 59, in test_externally_checked_high_precision_pi_identity
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_oily_digamma_square_difference (test_oily_shear.GammaOilyShear.test_oily_digamma_square_difference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_shear.py", line 72, in test_oily_digamma_square_difference
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_hostile_endpoint_and_precision_holdouts (test_oily_signed_certificate.SignedCertificateTests.test_hostile_endpoint_and_precision_holdouts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_oily_signed_certificate.py", line 59, in test_hostile_endpoint_and_precision_holdouts
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_exact_integration_by_parts_polynomial_witness (test_one_object_transport.SoninMomentDomainTests.test_exact_integration_by_parts_polynomial_witness)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_one_object_transport.py", line 185, in test_exact_integration_by_parts_polynomial_witness
+    from mpmath import mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_contact_mutation_creates_exact_detectable_defect (test_one_object_transport.WeilSuzukiContactTests.test_contact_mutation_creates_exact_detectable_defect)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_one_object_transport.py", line 71, in test_contact_mutation_creates_exact_detectable_defect
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_contact_telescoping_and_rational_majorant (test_one_object_transport.WeilSuzukiContactTests.test_contact_telescoping_and_rational_majorant)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_one_object_transport.py", line 31, in test_contact_telescoping_and_rational_majorant
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_original_prime_pole_gamma_contact_glue_9_holdouts (test_one_object_transport.WeilSuzukiContactTests.test_original_prime_pole_gamma_contact_glue_9_holdouts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_one_object_transport.py", line 65, in test_original_prime_pole_gamma_contact_glue_9_holdouts
+    receipt=stage_identity_bump(radius,J,60)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/one_object_transport.py", line 165, in stage_identity_bump
+    mp=_mp(dps)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/one_object_transport.py", line 107, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_probe_rejects_spurious_source_cutoff (test_one_object_transport.WeilSuzukiContactTests.test_probe_rejects_spurious_source_cutoff)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_one_object_transport.py", line 45, in test_probe_rejects_spurious_source_cutoff
+    self.assertEqual(original_prime_atoms(F(1,2)),())
+                     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/one_object_transport.py", line 88, in original_prime_atoms
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_smooth_compact_bump_law (test_one_object_transport.WeilSuzukiContactTests.test_smooth_compact_bump_law)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_one_object_transport.py", line 53, in test_smooth_compact_bump_law
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_operator_space_dict (unittest.loader._FailedTest.test_operator_space_dict)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_operator_space_dict
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_operator_space_dict.py", line 8, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_ordinal_succ_report (unittest.loader._FailedTest.test_ordinal_succ_report)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_ordinal_succ_report
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_ordinal_succ_report.py", line 18, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_oscillator_prime_depth_telescopes_and_gamma_defect (test_origin_locked_oily_zeta.OriginLockedOilyZetaTests.test_oscillator_prime_depth_telescopes_and_gamma_defect)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_origin_locked_oily_zeta.py", line 158, in test_oscillator_prime_depth_telescopes_and_gamma_defect
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_parity_boundary_certificate (unittest.loader._FailedTest.test_parity_boundary_certificate)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_parity_boundary_certificate
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_parity_boundary_certificate.py", line 6, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_parity_fourier_reconstruction (unittest.loader._FailedTest.test_parity_fourier_reconstruction)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_parity_fourier_reconstruction
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_parity_fourier_reconstruction.py", line 3, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_bounded_gap_on_true_pi (test_pi_frontier_strengthening_audit.TransportEquivalence.test_bounded_gap_on_true_pi)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_pi_frontier_strengthening_audit.py", line 221, in test_bounded_gap_on_true_pi
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_pi_normality_moonshot (unittest.loader._FailedTest.test_pi_normality_moonshot)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_pi_normality_moonshot
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_pi_normality_moonshot.py", line 8, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_pi_proof_forge_integration_audit (unittest.loader._FailedTest.test_pi_proof_forge_integration_audit)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_pi_proof_forge_integration_audit
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_pi_proof_forge_integration_audit.py", line 24, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_actual_pi_value_inside (test_pi_resonant_interferometer.FiniteClicks.test_actual_pi_value_inside)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_pi_resonant_interferometer.py", line 97, in test_actual_pi_value_inside
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_rational_U_click_value_inside (test_pi_resonant_interferometer.FiniteClicks.test_rational_U_click_value_inside)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_pi_resonant_interferometer.py", line 107, in test_rational_U_click_value_inside
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_exact_pair_energy_as_complex (test_pi_resonant_interferometer.UnbiasedProbeChoice.test_exact_pair_energy_as_complex)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_pi_resonant_interferometer.py", line 133, in test_exact_pair_energy_as_complex
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_pi_machin_enclosure_and_monotonicity (test_pi_succ_character_intervals.SpectralFiniteCertificates.test_pi_machin_enclosure_and_monotonicity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_pi_succ_character_intervals.py", line 16, in test_pi_machin_enclosure_and_monotonicity
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_precision_isolation_main_xxi (unittest.loader._FailedTest.test_precision_isolation_main_xxi)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_precision_isolation_main_xxi
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_precision_isolation_main_xxi.py", line 19, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_full_completed_low_entries_against_independent_mpmath (test_prime_active_weil_splines.AuthenticLowLegendreBlock.test_full_completed_low_entries_against_independent_mpmath)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_active_weil_splines.py", line 246, in test_full_completed_low_entries_against_independent_mpmath
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_hidden_positive_fake_non_euler_source_has_offcritical_roots (test_prime_active_weil_splines.FiniteWitnessClosure.test_hidden_positive_fake_non_euler_source_has_offcritical_roots)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_active_weil_splines.py", line 173, in test_hidden_positive_fake_non_euler_source_has_offcritical_roots
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_exp_log_pi_gamma_controls_against_independent_mpmath (test_prime_active_weil_splines.IntervalControls.test_exp_log_pi_gamma_controls_against_independent_mpmath)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_active_weil_splines.py", line 28, in test_exp_log_pi_gamma_controls_against_independent_mpmath
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_raw_analytic_numerical_holdout_inside_rational_enclosures (test_prime_active_weil_splines.OriginalWeilCertificate.test_raw_analytic_numerical_holdout_inside_rational_enclosures)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_active_weil_splines.py", line 139, in test_raw_analytic_numerical_holdout_inside_rational_enclosures
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_exact_pole_laplace_formula_against_independent_quadrature (test_prime_active_weil_splines.SourceGeometry.test_exact_pole_laplace_formula_against_independent_quadrature)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_active_weil_splines.py", line 87, in test_exact_pole_laplace_formula_against_independent_quadrature
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_prime_jet_heat_positive_and_composite_mutation (test_prime_form_heat.TestArithmeticJet.test_prime_jet_heat_positive_and_composite_mutation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 193, in test_prime_jet_heat_positive_and_composite_mutation
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_prime_jet_mellin_matches_log_derivative_with_tail (test_prime_form_heat.TestArithmeticJet.test_prime_jet_mellin_matches_log_derivative_with_tail)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 183, in test_prime_jet_mellin_matches_log_derivative_with_tail
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_actual_mellin_integral_vs_finite_dirichlet_sum (test_prime_form_heat.TestCompletedSourceIndependentRoutes.test_actual_mellin_integral_vs_finite_dirichlet_sum)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 430, in test_actual_mellin_integral_vs_finite_dirichlet_sum
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_source_derived_entire_xi_special_values (test_prime_form_heat.TestCompletedSourceIndependentRoutes.test_source_derived_entire_xi_special_values)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 438, in test_source_derived_entire_xi_special_values
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_theta_continuation_at_negative_trivial_zero_without_zero_oracle (test_prime_form_heat.TestCompletedSourceIndependentRoutes.test_theta_continuation_at_negative_trivial_zero_without_zero_oracle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 448, in test_theta_continuation_at_negative_trivial_zero_without_zero_oracle
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_all_residue_theta_splits_against_lattice_trace (test_prime_form_heat.TestFourierAndCompletion.test_all_residue_theta_splits_against_lattice_trace)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 222, in test_all_residue_theta_splits_against_lattice_trace
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_completed_lambda_zero_independent_theta_split (test_prime_form_heat.TestFourierAndCompletion.test_completed_lambda_zero_independent_theta_split)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 260, in test_completed_lambda_zero_independent_theta_split
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_finite_to_spectral_poisson_residue_dual (test_prime_form_heat.TestFourierAndCompletion.test_finite_to_spectral_poisson_residue_dual)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 230, in test_finite_to_spectral_poisson_residue_dual
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_local_arch_gaussian_mellin_independent_integral (test_prime_form_heat.TestFourierAndCompletion.test_local_arch_gaussian_mellin_independent_integral)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 207, in test_local_arch_gaussian_mellin_independent_integral
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_no_zeros_as_input_works_at_complex_values (test_prime_form_heat.TestFourierAndCompletion.test_no_zeros_as_input_works_at_complex_values)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 275, in test_no_zeros_as_input_works_at_complex_values
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_nonzero_affine_phase_is_essential (test_prime_form_heat.TestFourierAndCompletion.test_nonzero_affine_phase_is_essential)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 237, in test_nonzero_affine_phase_is_essential
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_spectral_depth_heat_measure_changes_trace (test_prime_form_heat.TestFourierAndCompletion.test_spectral_depth_heat_measure_changes_trace)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 281, in test_spectral_depth_heat_measure_changes_trace
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_theta_modular_functional_equation (test_prime_form_heat.TestFourierAndCompletion.test_theta_modular_functional_equation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 244, in test_theta_modular_functional_equation
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_theta_n_tail_enclosure_analytic_bound (test_prime_form_heat.TestFourierAndCompletion.test_theta_n_tail_enclosure_analytic_bound)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 252, in test_theta_n_tail_enclosure_analytic_bound
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_theta_split_tail_certificate_in_critical_strip (test_prime_form_heat.TestFourierAndCompletion.test_theta_split_tail_certificate_in_critical_strip)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 268, in test_theta_split_tail_certificate_in_critical_strip
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_wrong_gaussian_scale_changes_arch_factor (test_prime_form_heat.TestFourierAndCompletion.test_wrong_gaussian_scale_changes_arch_factor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 214, in test_wrong_gaussian_scale_changes_arch_factor
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_euler_finite_prime_to_all_lattice_error_bound (test_prime_form_heat.TestOneGlobalArchimedeanGate.test_euler_finite_prime_to_all_lattice_error_bound)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 503, in test_euler_finite_prime_to_all_lattice_error_bound
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_gamma_only_once_for_multi_prime_carrier (test_prime_form_heat.TestOneGlobalArchimedeanGate.test_gamma_only_once_for_multi_prime_carrier)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 485, in test_gamma_only_once_for_multi_prime_carrier
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_global_gaussian_integral_independent_of_factorized_euler (test_prime_form_heat.TestOneGlobalArchimedeanGate.test_global_gaussian_integral_independent_of_factorized_euler)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 496, in test_global_gaussian_integral_independent_of_factorized_euler
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_centered_uniform_digit_gaussian_limit_prime_blind (test_prime_form_heat.TestPascalInteriorHeatLimit.test_centered_uniform_digit_gaussian_limit_prime_blind)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 412, in test_centered_uniform_digit_gaussian_limit_prime_blind
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_correlated_pascal_source_mutant_not_heat (test_prime_form_heat.TestPascalInteriorHeatLimit.test_correlated_pascal_source_mutant_not_heat)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 392, in test_correlated_pascal_source_mutant_not_heat
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_pascal_heat_char_quantitative_all_n (test_prime_form_heat.TestPascalInteriorHeatLimit.test_pascal_heat_char_quantitative_all_n)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 382, in test_pascal_heat_char_quantitative_all_n
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_actual_fourier_rotation_of_affine_cosets (test_prime_form_heat.TestPrimeFormCosetIsolation.test_actual_fourier_rotation_of_affine_cosets)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 346, in test_actual_fourier_rotation_of_affine_cosets
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_exact_heat_affine_scaling_p_and_b (test_prime_form_heat.TestPrimeFormCosetIsolation.test_exact_heat_affine_scaling_p_and_b)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 336, in test_exact_heat_affine_scaling_p_and_b
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_spectral_exponent_mutation_shifts_gamma_order (test_prime_form_heat.TestPrimeFormCosetIsolation.test_spectral_exponent_mutation_shifts_gamma_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 355, in test_spectral_exponent_mutation_shifts_gamma_order
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_replay_complete_scientific_receipt (test_prime_form_heat.TestScientificReceipt.test_replay_complete_scientific_receipt)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_form_heat.py", line 458, in test_replay_complete_scientific_receipt
+    from scripts.prime_form_heat_probe import receipt
+  File "/home/claude/scratch/sim/wt_val/scripts/prime_form_heat_probe.py", line 11, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_independent_packet_overlap_integral (test_prime_jet_reservoir.TestPrimeJet.test_independent_packet_overlap_integral)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_prime_jet_reservoir.py", line 179, in test_independent_packet_overlap_integral
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_proof_authority (unittest.loader._FailedTest.test_proof_authority)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_proof_authority
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_proof_authority.py", line 11, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_contradictory_source_flags_rejected (test_proof_authority_legacy_boundaries.TestLegacyAuthorityBoundaries.test_contradictory_source_flags_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_proof_authority_legacy_boundaries.py", line 22, in test_contradictory_source_flags_rejected
+    SourceRealizationWitness("source", authentic=False))
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 8, in __init__
+  File "/home/claude/scratch/sim/wt_val/observational_succ/proof_contracts.py", line 224, in __post_init__
+    from observational_succ.proof_authority import _freeze
+  File "/home/claude/scratch/sim/wt_val/observational_succ/proof_authority.py", line 23, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_ducktyped_source_verifier_rejected (test_proof_authority_legacy_boundaries.TestLegacyAuthorityBoundaries.test_ducktyped_source_verifier_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_proof_authority_legacy_boundaries.py", line 67, in test_ducktyped_source_verifier_rejected
+    witness = SourceRealizationWitness("original source", authentic=True, realization=Pretender())
+  File "<string>", line 8, in __init__
+  File "/home/claude/scratch/sim/wt_val/observational_succ/proof_contracts.py", line 224, in __post_init__
+    from observational_succ.proof_authority import _freeze
+  File "/home/claude/scratch/sim/wt_val/observational_succ/proof_authority.py", line 23, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_proof_contracts_witnesses (unittest.loader._FailedTest.test_proof_contracts_witnesses)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_proof_contracts_witnesses
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_proof_contracts_witnesses.py", line 10, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_q_euler_constant_certified_interval_and_independent_oracle (test_qgamma_seam.QGammaSeamTests.test_q_euler_constant_certified_interval_and_independent_oracle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_qgamma_seam.py", line 73, in test_q_euler_constant_certified_interval_and_independent_oracle
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_quantitative_rigidity (unittest.loader._FailedTest.test_quantitative_rigidity)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_quantitative_rigidity
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_quantitative_rigidity.py", line 9, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_relative_zero_scale (unittest.loader._FailedTest.test_relative_zero_scale)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_relative_zero_scale
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_relative_zero_scale.py", line 17, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_renorm_transport (unittest.loader._FailedTest.test_renorm_transport)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_renorm_transport
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_renorm_transport.py", line 11, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_residue_hilbert_defect (unittest.loader._FailedTest.test_residue_hilbert_defect)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_residue_hilbert_defect
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_residue_hilbert_defect.py", line 5, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_20_exact_pi_intervals_meet_independent_decimal_holdout (test_secondary_circle_rigidity.CertifiedPiSourceAdapter.test_20_exact_pi_intervals_meet_independent_decimal_holdout)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_secondary_circle_rigidity.py", line 241, in test_20_exact_pi_intervals_meet_independent_decimal_holdout
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_seinfeld_four_point (unittest.loader._FailedTest.test_seinfeld_four_point)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_seinfeld_four_point
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_seinfeld_four_point.py", line 6, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_selected_orbit (unittest.loader._FailedTest.test_selected_orbit)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_selected_orbit
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_selected_orbit.py", line 11, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_occupancy_baseline_phase_blind_not_gate (test_signed_pushforward.ConservationAndTrap.test_occupancy_baseline_phase_blind_not_gate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_signed_pushforward.py", line 140, in test_occupancy_baseline_phase_blind_not_gate
+    g_auth = sp.weyl_gate_value(auth, H, h)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/signed_pushforward.py", line 252, in weyl_gate_value
+    m = complex((s / N).evaluation(precision=precision))
+                ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/succ_internal_matrix_walk.py", line 128, in evaluation
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_full_polynomial_identity_by_independent_symbolic_expansion (test_source_lag1_autocorrelation.Lag1AutocorrelationTests.test_full_polynomial_identity_by_independent_symbolic_expansion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_source_lag1_autocorrelation.py", line 56, in test_full_polynomial_identity_by_independent_symbolic_expansion
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_source_multipole_jets (unittest.loader._FailedTest.test_source_multipole_jets)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_source_multipole_jets
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_source_multipole_jets.py", line 7, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_source_prime_certificates (unittest.loader._FailedTest.test_source_prime_certificates)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_source_prime_certificates
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_source_prime_certificates.py", line 10, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_finite_frequency_rank_floor (test_succ_internal_matrix_walk.ExactMatrixDifferential.test_finite_frequency_rank_floor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_succ_internal_matrix_walk.py", line 112, in test_finite_frequency_rank_floor
+    self.assertGreaterEqual(cert['spectral_purity'].evaluation(75).real,27-1e-12)
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/succ_internal_matrix_walk.py", line 128, in evaluation
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_purity_is_exact_weighted_weyl_excess (test_succ_internal_matrix_walk.ExactMatrixDifferential.test_purity_is_exact_weighted_weyl_excess)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_succ_internal_matrix_walk.py", line 77, in test_purity_is_exact_weighted_weyl_excess
+    value=cert['spectral_purity'].evaluation(75)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/succ_internal_matrix_walk.py", line 128, in evaluation
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_exact_complex_evaluation_distinguished_from_certificate (test_succ_internal_matrix_walk.FormalGroupAlgebra.test_exact_complex_evaluation_distinguished_from_certificate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_succ_internal_matrix_walk.py", line 47, in test_exact_complex_evaluation_distinguished_from_certificate
+    z=p.evaluation(60)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/succ_internal_matrix_walk.py", line 128, in evaluation
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_succ_shadow_window (unittest.loader._FailedTest.test_succ_shadow_window)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_succ_shadow_window
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_succ_shadow_window.py", line 9, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_completed_arch_against_mpmath_primary_formula (test_suzuki_arch_intervals.SuzukiArchIntervalTests.test_completed_arch_against_mpmath_primary_formula)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_suzuki_arch_intervals.py", line 44, in test_completed_arch_against_mpmath_primary_formula
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_full_source_prime_switch_and_rigorous_bracketing (test_suzuki_arch_intervals.SuzukiArchIntervalTests.test_full_source_prime_switch_and_rigorous_bracketing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_suzuki_arch_intervals.py", line 57, in test_full_source_prime_switch_and_rigorous_bracketing
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_lerch_interval_vs_independent_mpmath (test_suzuki_arch_intervals.SuzukiArchIntervalTests.test_lerch_interval_vs_independent_mpmath)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_suzuki_arch_intervals.py", line 30, in test_lerch_interval_vs_independent_mpmath
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_source_decomposition_against_independent_direct_lerch_formula (test_suzuki_bath_factor.SuzukiBathFactorTests.test_source_decomposition_against_independent_direct_lerch_formula)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_suzuki_bath_factor.py", line 68, in test_source_decomposition_against_independent_direct_lerch_formula
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_independent_numeric_spherical_bessel_holdout_no_proof_status (test_tate_bessel_seven_schur.ExactSphericalBesselFourierProjector.test_independent_numeric_spherical_bessel_holdout_no_proof_status)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_bessel_seven_schur.py", line 76, in test_independent_numeric_spherical_bessel_holdout_no_proof_status
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_high_jet_residual_finite_prime_tail_agrees_with_rational_enclosure (test_tate_central_reflection.IndependentNumericalCalibrationOnly.test_high_jet_residual_finite_prime_tail_agrees_with_rational_enclosure)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_central_reflection.py", line 226, in test_high_jet_residual_finite_prime_tail_agrees_with_rational_enclosure
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_true_local_and_arch_unit_modulus_on_critical_line (test_tate_central_reflection.IndependentNumericalCalibrationOnly.test_true_local_and_arch_unit_modulus_on_critical_line)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_central_reflection.py", line 215, in test_true_local_and_arch_unit_modulus_on_critical_line
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_zeta_central_contact_and_local_p_center_derivatives (test_tate_central_reflection.IndependentNumericalCalibrationOnly.test_zeta_central_contact_and_local_p_center_derivatives)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_central_reflection.py", line 201, in test_zeta_central_contact_and_local_p_center_derivatives
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_classical_theta_poisson_completion_matches_zeta_independently (test_tate_eta_bernoulli.IndependentClassicalNumericHoldouts.test_classical_theta_poisson_completion_matches_zeta_independently)
+Numerical calibration of imported theta identity, not proof/RH.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_eta_bernoulli.py", line 300, in test_classical_theta_poisson_completion_matches_zeta_independently
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_declared_Tate_real_Gaussian_Fourier_character (test_tate_eta_bernoulli.IndependentClassicalNumericHoldouts.test_declared_Tate_real_Gaussian_Fourier_character)
+Numeric holdout of imported Gaussian Fourier identity, not proof.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_eta_bernoulli.py", line 312, in test_declared_Tate_real_Gaussian_Fourier_character
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_eta_S_inversion_and_cusp_are_correct (test_tate_eta_bernoulli.IndependentClassicalNumericHoldouts.test_eta_S_inversion_and_cusp_are_correct)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_eta_bernoulli.py", line 281, in test_eta_S_inversion_and_cusp_are_correct
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_independent_positive_output_of_signed_Mobius_heat_source (test_tate_eta_bernoulli.IndependentClassicalNumericHoldouts.test_independent_positive_output_of_signed_Mobius_heat_source)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_eta_bernoulli.py", line 323, in test_independent_positive_output_of_signed_Mobius_heat_source
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_independent_zeta_product_vs_finite_divisor_source_with_proved_tail (test_tate_eta_bernoulli.IndependentClassicalNumericHoldouts.test_independent_zeta_product_vs_finite_divisor_source_with_proved_tail)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_eta_bernoulli.py", line 347, in test_independent_zeta_product_vs_finite_divisor_source_with_proved_tail
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_selfdual_Lambert_series_exact_modular_value (test_tate_eta_bernoulli.IndependentClassicalNumericHoldouts.test_selfdual_Lambert_series_exact_modular_value)
+This is a numeric holdout; analytical authority is classical eta S.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_eta_bernoulli.py", line 337, in test_selfdual_Lambert_series_exact_modular_value
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_tate_idelic_zeta (unittest.loader._FailedTest.test_tate_idelic_zeta)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_tate_idelic_zeta
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_idelic_zeta.py", line 6, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_completed_chi3_source_vs_independent_hurwitz (test_tate_local_contract.CompletedChi3TateTests.test_completed_chi3_source_vs_independent_hurwitz)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_local_contract.py", line 139, in test_completed_chi3_source_vs_independent_hurwitz
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_non_ramified_mutant_does_not_inherit_chi_completion (test_tate_local_contract.CompletedChi3TateTests.test_non_ramified_mutant_does_not_inherit_chi_completion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_local_contract.py", line 167, in test_non_ramified_mutant_does_not_inherit_chi_completion
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_theta_poisson_odd_character_against_independent_halves (test_tate_local_contract.CompletedChi3TateTests.test_theta_poisson_odd_character_against_independent_halves)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_local_contract.py", line 131, in test_theta_poisson_odd_character_against_independent_halves
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_numerical_convergence_holdouts_not_certified_as_interval (test_tate_mellin_prime_transport.CompletedPositiveSourceInterface.test_numerical_convergence_holdouts_not_certified_as_interval)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_mellin_prime_transport.py", line 162, in test_numerical_convergence_holdouts_not_certified_as_interval
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_zero_frequency_strict_normalization (test_tate_mellin_prime_transport.CompletedPositiveSourceInterface.test_zero_frequency_strict_normalization)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/observational_succ/tate_mellin_prime_transport.py", line 287, in _mp
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_mellin_prime_transport.py", line 185, in test_zero_frequency_strict_normalization
+    z=finite_completed_characteristic(1,0,chart=chart,
+          cutoff=30,mesh=F(1,30),left=-100,right=110,
+          prime_cutoff=13,max_exponent=2)
+  File "/home/claude/scratch/sim/wt_val/observational_succ/tate_mellin_prime_transport.py", line 312, in finite_completed_characteristic
+    mp=_mp()
+  File "/home/claude/scratch/sim/wt_val/observational_succ/tate_mellin_prime_transport.py", line 289, in _mp
+    raise TateMellinSourceError("mpmath required for numerical readout only") from e
+observational_succ.tate_mellin_prime_transport.TateMellinSourceError: mpmath required for numerical readout only
+
+======================================================================
+ERROR: test_two_finite_arithmetic_routes_triangle (test_tate_mellin_prime_transport.HyperbolicCarrierGluing.test_two_finite_arithmetic_routes_triangle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_mellin_prime_transport.py", line 265, in test_two_finite_arithmetic_routes_triangle
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_analytic_probe_domain_checks (test_tate_signed_weil_bridge.SignedWeilSourceAdapterTests.test_analytic_probe_domain_checks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_signed_weil_bridge.py", line 33, in test_analytic_probe_domain_checks
+    compare_signed_weil_tent(**kw)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/observational_succ/tate_signed_weil_bridge.py", line 26, in compare_signed_weil_tent
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_tate_weil_distribution (unittest.loader._FailedTest.test_tate_weil_distribution)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_tate_weil_distribution
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_weil_distribution.py", line 5, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_independent_original_zeta_log_derivative (test_tate_weil_source_bridge.TateWeilProfileTests.test_independent_original_zeta_log_derivative)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_weil_source_bridge.py", line 48, in test_independent_original_zeta_log_derivative
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_independent_primitive_chi3_log_derivative (test_tate_weil_source_bridge.TateWeilProfileTests.test_independent_primitive_chi3_log_derivative)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tate_weil_source_bridge.py", line 59, in test_independent_primitive_chi3_log_derivative
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_tau_angular_response (unittest.loader._FailedTest.test_tau_angular_response)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_tau_angular_response
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_tau_angular_response.py", line 7, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_06_radial_root_polynomial_identity (test_tau_saddle_optimal_observer.TauSaddle.test_06_radial_root_polynomial_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tau_saddle_optimal_observer.py", line 67, in test_06_radial_root_polynomial_identity
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_07_exact_algebraic_saddle_ratio (test_tau_saddle_optimal_observer.TauSaddle.test_07_exact_algebraic_saddle_ratio)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tau_saddle_optimal_observer.py", line 77, in test_07_exact_algebraic_saddle_ratio
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_08_saddle_rho_sign_orientation (test_tau_saddle_optimal_observer.TauSaddle.test_08_saddle_rho_sign_orientation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tau_saddle_optimal_observer.py", line 84, in test_08_saddle_rho_sign_orientation
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_09_b_first_coefficients_independent (test_tau_saddle_optimal_observer.TauSaddle.test_09_b_first_coefficients_independent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tau_saddle_optimal_observer.py", line 92, in test_09_b_first_coefficients_independent
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_10_lambert_w_is_secondary_envelope_not_root (test_tau_saddle_optimal_observer.TauSaddle.test_10_lambert_w_is_secondary_envelope_not_root)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_tau_saddle_optimal_observer.py", line 101, in test_10_lambert_w_is_secondary_envelope_not_root
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_theta_dual_triangle_probe (unittest.loader._FailedTest.test_theta_dual_triangle_probe)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_theta_dual_triangle_probe
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_theta_dual_triangle_probe.py", line 8, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_theta_extruded_interference (unittest.loader._FailedTest.test_theta_extruded_interference)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_theta_extruded_interference
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_theta_extruded_interference.py", line 7, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_triangle_genesis_repair (unittest.loader._FailedTest.test_triangle_genesis_repair)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_triangle_genesis_repair
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_triangle_genesis_repair.py", line 23, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_twisted_digamma_boundary (unittest.loader._FailedTest.test_twisted_digamma_boundary)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_twisted_digamma_boundary
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_twisted_digamma_boundary.py", line 4, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_v4_gamma_clock (unittest.loader._FailedTest.test_v4_gamma_clock)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_v4_gamma_clock
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_v4_gamma_clock.py", line 10, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_exact_log_vacuum_at_one_and_rational_bracket (test_vacuum_parameter_bbp.AdelicVacuumTests.test_exact_log_vacuum_at_one_and_rational_bracket)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_vacuum_parameter_bbp.py", line 193, in test_exact_log_vacuum_at_one_and_rational_bracket
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_vii_exactness (unittest.loader._FailedTest.test_vii_exactness)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_vii_exactness
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_vii_exactness.py", line 6, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_viii_exterior_geometry (unittest.loader._FailedTest.test_viii_exterior_geometry)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_viii_exterior_geometry
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_viii_exterior_geometry.py", line 7, in <module>
+    from sympy import Matrix
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_viii_source_pi_holdouts (unittest.loader._FailedTest.test_viii_source_pi_holdouts)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_viii_source_pi_holdouts
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_viii_source_pi_holdouts.py", line 11, in <module>
+    import sympy as S
+ModuleNotFoundError: No module named 'sympy'
+
+
+======================================================================
+ERROR: test_bound_and_positivity_for_all_m_ge_2 (test_wtf_global_integration_audit.ForcingUpperBoundAllM.test_bound_and_positivity_for_all_m_ge_2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_wtf_global_integration_audit.py", line 97, in test_bound_and_positivity_for_all_m_ge_2
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_independent_numerical_jensen_calibration_without_zeta_zeros (test_xi_cayley_prime_pinbed.ExactMobiusCircleTests.test_independent_numerical_jensen_calibration_without_zeta_zeros)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_xi_cayley_prime_pinbed.py", line 93, in test_independent_numerical_jensen_calibration_without_zeta_zeros
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_convergent_euler_region_completes_gamma_and_pole (test_xi_cayley_prime_pinbed.PrimeEulerGeometryTests.test_convergent_euler_region_completes_gamma_and_pole)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_xi_cayley_prime_pinbed.py", line 148, in test_convergent_euler_region_completes_gamma_and_pole
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_certified_phase_independent_high_precision (test_zero_frame_coupling.ZeroFrameCoupling.test_certified_phase_independent_high_precision)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_zero_frame_coupling.py", line 62, in test_certified_phase_independent_high_precision
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+======================================================================
+ERROR: test_symbolic_polynomial_source_identity (test_zero_frame_coupling.ZeroFrameCoupling.test_symbolic_polynomial_source_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/scratch/sim/wt_val/tests/test_zero_frame_coupling.py", line 26, in test_symbolic_polynomial_source_identity
+    import sympy as s
+ModuleNotFoundError: No module named 'sympy'
+
+======================================================================
+ERROR: test_zero_one_gamma_bridge (unittest.loader._FailedTest.test_zero_one_gamma_bridge)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_zero_one_gamma_bridge
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_zero_one_gamma_bridge.py", line 4, in <module>
+    import mpmath as mp
+ModuleNotFoundError: No module named 'mpmath'
+
+
+======================================================================
+ERROR: test_zero_real_carrier (unittest.loader._FailedTest.test_zero_real_carrier)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_zero_real_carrier
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/claude/scratch/sim/wt_val/tests/test_zero_real_carrier.py", line 11, in <module>
+    from sympy import I, Matrix, Poly, Rational, Symbol, cyclotomic_poly, minimal_polynomial, pi, tan, totient, simplify
+ModuleNotFoundError: No module named 'sympy'
+
+
+----------------------------------------------------------------------
+Ran 14457 tests in 1020.807s
+
+FAILED (errors=249, skipped=37)

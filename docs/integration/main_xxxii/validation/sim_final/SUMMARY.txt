@@ -3,3 +3,7 @@ observer_foundations_probe exit=0
 verify_math_memory_graph exit=0
 catalog_check exit=0
 registry_check exit=0
+unittest exit=1
+Ran 14457 tests in 1020.807s
+
+FAILED (errors=249, skipped=37)
