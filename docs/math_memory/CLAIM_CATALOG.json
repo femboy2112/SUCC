@@ -1653,6 +1653,236 @@
   "claims": [
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-CLK-01",
+      "key": "ABC-CLK-01",
+      "line": 7,
+      "namespace": "ABC_CLOCK_GREEN_TAO",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_CLOCK_GREEN_TAO.md",
+      "raw_table_row": "| ABC-CLK-01 | Each genuine p, integer k>=1; conditional Haar law for primitive (a,b) in Z_p²: no-slot (p-2)/(p+1), each slot exact k (p-1)/((p+1)p^k) | **PROVED LOCAL** | Residue counting and determinant-one Haar transport; exact independent enumeration mod p^(k+1) |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-CLK-02",
+      "key": "ABC-CLK-02",
+      "line": 8,
+      "namespace": "ABC_CLOCK_GREEN_TAO",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_CLOCK_GREEN_TAO.md",
+      "raw_table_row": "| ABC-CLK-02 | Each 0<theta<1; sum_{n<=X} ris(n)^theta <= C_theta X | **PROVED LOCAL** | Nonnegative Dirichlet-convolution coefficients and convergent Euler product |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-CLK-03",
+      "key": "ABC-CLK-03",
+      "line": 9,
+      "namespace": "ABC_CLOCK_GREEN_TAO",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_CLOCK_GREEN_TAO.md",
+      "raw_table_row": "| ABC-CLK-03 | For all eps>=0, eta>0, primitive triple count with X<c<=2X and c>rad(abc)^(1+eps) is O(X^(8/5-eps/[5(1+eps)]+eta)) | **PROVED LOCAL** | Holder + ABC-CLK-02 + optimized balanced/unbalanced split; no uniform K_eps proved |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-CLK-04",
+      "key": "ABC-CLK-04",
+      "line": 10,
+      "namespace": "ABC_CLOCK_GREEN_TAO",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_CLOCK_GREEN_TAO.md",
+      "raw_table_row": "| ABC-CLK-04 | Each odd-prime 3-AP p-d,p,p+d has a primitive linear lift with ris=1 and square lift (p²-d²,d²,p²) with ris>=p but c/rad<1/3 | **PROVED LOCAL**; infinite instances require **EXTERNAL THEOREM Green--Tao** | Exact factorization; composite 7,8,9 mutation is an ABC hit |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-CLK-05",
+      "key": "ABC-CLK-05",
+      "line": 11,
+      "namespace": "ABC_CLOCK_GREEN_TAO",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_CLOCK_GREEN_TAO.md",
+      "raw_table_row": "| ABC-CLK-05 | Exact convex envelope is the supremum of affine log branches; **assuming ABC**, its positive-epsilon restriction is locally finitely piecewise linear | **CLASSICAL REFORMULATION / CONDITIONAL PROOF** | Needs the full ABC bound at a smaller positive epsilon, not obtained from finite census |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-CLK-06",
+      "key": "ABC-CLK-06",
+      "line": 12,
+      "namespace": "ABC_CLOCK_GREEN_TAO",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_CLOCK_GREEN_TAO.md",
+      "raw_table_row": "| ABC-CLK-06 | Unordered c<=1200 finite envelope and held-out c>600 exact rational comparisons | **TESTED MODEL** | `scripts/abc_clock_green_tao_probe.py`; `tests/test_abc_clock_families.py` |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-CLK-07",
+      "key": "ABC-CLK-07",
+      "line": 13,
+      "namespace": "ABC_CLOCK_GREEN_TAO",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_CLOCK_GREEN_TAO.md",
+      "raw_table_row": "| ABC-CLK-07 | W-tricked clock weights automatically yield a family-uniform global ABC bound, positive-density exceptional set, or sufficient high-depth uniformity | **UNVERIFIED** | Missing growing-modulus/sieve majorant, tails and nonlinearity handling |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-CLK-08",
+      "key": "ABC-CLK-08",
+      "line": 14,
+      "namespace": "ABC_CLOCK_GREEN_TAO",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_CLOCK_GREEN_TAO.md",
+      "raw_table_row": "| ABC-CLK-08 | These elementary positive moments identify with the signed completed Weil distribution and prove RH | **REFUTED AS INFERENCE** | The SUCC source-to-Weil identification and Schur sign are still open |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-CLK-09",
+      "key": "ABC-CLK-09",
+      "line": 27,
+      "namespace": "ABC_CLOCK_GREEN_TAO",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_CLOCK_GREEN_TAO.md",
+      "raw_table_row": "| ABC-CLK-09 | Independent conditional-p-adic primitive clocks, random product \\(H_{\\mathrm{loc}}=\\prod_p p^{(v_p(a_pb_pc_p)-1)_+}\\): a.s. finite, \\(\\mathbb EH_{\\mathrm{loc}}^s<\\infty\\) for \\(0\\le s<1\\), infinite for \\(s\\ge1\\) | **PROVED LOCAL** in specified profinite probability model | Closed local geometric moments, convergence of prime factors, Borel–Cantelli, monotone convergence; NOT an integer-box claim |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-CLK-10",
+      "key": "ABC-CLK-10",
+      "line": 28,
+      "namespace": "ABC_CLOCK_GREEN_TAO",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_CLOCK_GREEN_TAO.md",
+      "raw_table_row": "| ABC-CLK-10 | A genuine odd-prime L-AP yields exactly floor((L-1)^2/4) distinct prime-3AP square-completion triples with \\(c/\\operatorname{rad}(abc)<1/3\\) | **PROVED LOCAL**, infinite AP length **EXTERNAL THEOREM** | Exact combinatorial center-distance count; hostile composite AP; prime_ap_shadow_fan |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-CLK-11",
+      "key": "ABC-CLK-11",
+      "line": 29,
+      "namespace": "ABC_CLOCK_GREEN_TAO",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_CLOCK_GREEN_TAO.md",
+      "raw_table_row": "| ABC-CLK-11 | Canonical source-indexed prime-exponent layers reconstruct \\((a,b,c)\\) and the radical exactly | **PROVED LOCAL** (classical factorization) / **TESTED MODEL** | ABCTriple.exponent_layers, tests; bounded-truncation and harmonic estimates still missing |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-CLK-12",
+      "key": "ABC-CLK-12",
+      "line": 30,
+      "namespace": "ABC_CLOCK_GREEN_TAO",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_CLOCK_GREEN_TAO.md",
+      "raw_table_row": "| ABC-CLK-12 | Current elementary exception-set count improves or matches the best 2026 published theorem | **REFUTED** | Primary theorem \\(X^{3/5+\\delta}\\) in 2026 paper dwarfs ABC-CLK-03 exponent; scholarly priority unverified |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-CLK-13",
+      "key": "ABC-CLK-13",
+      "line": 32,
+      "namespace": "ABC_CLOCK_GREEN_TAO",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_CLOCK_GREEN_TAO.md",
+      "raw_table_row": "| ABC-CLK-13 | Any three finite nonempty positive-integer multisets and modulus m: exact group-algebra coefficient equals the discrete Fourier projector and the count of x+y=z mod m; if m exceeds max(max A+max B, max C), no alias occurs | **PROVED LOCAL** (classical Fourier orthogonality) and **TESTED MODEL** | modular_additive_count, independent brute force, exact hostile alias (1,1,5,m=3); no infinite Fourier cancellation or RH claim |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-EFF-01",
+      "key": "ABC-EFF-01",
+      "line": 11,
+      "namespace": "ABC_EFFECTIVE",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_EFFECTIVE.md",
+      "raw_table_row": "| ABC-EFF-01 | Every real X≥2 and pairwise-coprime positive d,e,f: primitive divisor-count discrepancy from X²/(2ζ(2)def)∏_(p∣def)p/(p+1) is at most (3/2)X H_M+X²/(2M), M=floor(X/2) | PROVED LOCAL, uniform lattice slicing and full Möbius proof | Absolute error; no arbitrary moving-modulus relative asymptotic |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-EFF-02",
+      "key": "ABC-EFF-02",
+      "line": 12,
+      "namespace": "ABC_EFFECTIVE",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_EFFECTIVE.md",
+      "raw_table_row": "| ABC-EFF-02 | Every 0≤t<s<2/3, α>t, 2α−t>1, X≥2 and Y≥1: product-cutoff error is at most E(t,α)[3H_M/(2X)+1/(2M)]Y^α+2K_sY^(-(s−t)/2) | PROVED LOCAL, positive divisor expansion and stronger moment | Explicit convergent products E and K are defined in the manuscript |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-EFF-03",
+      "key": "ABC-EFF-03",
+      "line": 13,
+      "namespace": "ABC_EFFECTIVE",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_EFFECTIVE.md",
+      "raw_table_row": "| ABC-EFF-03 | Every fixed 0≤t<2/3 and 0<δ<(2−3t)/5: there is an explicit finite C_(t,δ) with ∣S_t(X)/X²−C_t∣≤C_(t,δ)X^(-δ) for all real X≥2 | PROVED LOCAL, optimized cutoff | Endpoint exponent is not asserted; no optimality claim |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-EFF-04",
+      "key": "ABC-EFF-04",
+      "line": 14,
+      "namespace": "ABC_EFFECTIVE",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_EFFECTIVE.md",
+      "raw_table_row": "| ABC-EFF-04 | Deleting Möbius terms sharing primes with def gives the wrong primitive count: X=4,(d,e,f)=(2,1,1), wrong 2 versus actual 1 | REFUTED proposed truncation, exact counterexample | Full Möbius inversion must reduce each divisor by its gcd with the summation variable |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABC-EFF-05",
+      "key": "ABC-EFF-05",
+      "line": 15,
+      "namespace": "ABC_EFFECTIVE",
+      "path": "docs/CLAIM_SUPPLEMENT_ABC_EFFECTIVE.md",
+      "raw_table_row": "| ABC-EFF-05 | liminf S_1(X)/(X²logX)≥1/(4ζ(2)log2); for every t>1 and X≥8, S_t(X)≥8^(-t−1)X^(t+1) | PROVED LOCAL, positive single-prime divisor strata and explicit dyadic family | Quadratic bounds fail for t≥1; the interval [2/3,1) remains OPEN |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLOUD-ABC-01",
+      "key": "CLOUD-ABC-01",
+      "line": 15,
+      "namespace": "CLOUD_ABC",
+      "path": "docs/CLAIM_SUPPLEMENT_ACADEMIC_MAIN_VII.md",
+      "raw_table_row": "| CLOUD-ABC-01 | Every real X≥2 and 0≤t<2/3: S_t(X)≤K_t X², K_t depends only on t | PROVED LOCAL, complete paper proof | Endpoint 2/3 and integer abc remain open; no Lean proof of the moment theorem |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLOUD-ABC-02",
+      "key": "CLOUD-ABC-02",
+      "line": 16,
+      "namespace": "CLOUD_ABC",
+      "path": "docs/CLAIM_SUPPLEMENT_ACADEMIC_MAIN_VII.md",
+      "raw_table_row": "| CLOUD-ABC-02 | Pairwise-coprime positive d,e,f, primitive triples with d∣a,e∣b,f∣c: count≤1+X²/(def) | PROVED LOCAL, determinant/Farey packing | Singleton cannot be dropped when def>X² |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLOUD-ABC-03",
+      "key": "CLOUD-ABC-03",
+      "line": 17,
+      "namespace": "CLOUD_ABC",
+      "path": "docs/CLAIM_SUPPLEMENT_ACADEMIC_MAIN_VII.md",
+      "raw_table_row": "| CLOUD-ABC-03 | f_t=1*g_t under Dirichlet convolution; compatible divisor CRT and Möbius identities | CLASSICAL, exact independent implementation | Additive convolution is a different operation |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLOUD-ABC-04",
+      "key": "CLOUD-ABC-04",
+      "line": 18,
+      "namespace": "CLOUD_ABC",
+      "path": "docs/CLAIM_SUPPLEMENT_ACADEMIC_MAIN_VII.md",
+      "raw_table_row": "| CLOUD-ABC-04 | Every η>0, X≥2, y>0: #{H>y}≤3B_η X^(2+2η)y^(−2/3) | PROVED LOCAL, convergent radical-pair Rankin product | This majorant does not integrate at t=2/3 |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLOUD-ABC-05",
+      "key": "CLOUD-ABC-05",
+      "line": 19,
+      "namespace": "CLOUD_ABC",
+      "path": "docs/CLAIM_SUPPLEMENT_ACADEMIC_MAIN_VII.md",
+      "raw_table_row": "| CLOUD-ABC-05 | Every fixed 0≤t<2/3: S_t(X)/X²→(2ζ(2))⁻¹∏p(1+3p A_p(t)/(p+1)), A_p=(p^t−1)/(p²(1−p^(t−1))) | PROVED LOCAL, global primitivity and uniform integrability | Wider convergence of the Euler product alone does not extend the theorem |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "AMVII-01",
       "key": "AMVII-01",
       "line": 20,
@@ -2473,6 +2703,66 @@
     },
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "AR-X1",
+      "key": "AR-X1",
+      "line": 31,
+      "namespace": "ARITHMETIC_RESONANCE",
+      "path": "docs/CLAIM_SUPPLEMENT_ARITHMETIC_RESONANCE.md",
+      "raw_table_row": "| AR-X1 | Unitary U_a f(t)=sqrt(2a)f(2at) fixes low subspaces, transports kernel by2a and K by(2a)² | PAPER_PROVED; [continuation dossier](../research/2026-10-16/CROSS_PRIME_WAVEFRONT_CONTINUATION.md) |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "AR-X2",
+      "key": "AR-X2",
+      "line": 32,
+      "namespace": "ARITHMETIC_RESONANCE",
+      "path": "docs/CLAIM_SUPPLEMENT_ARITHMETIC_RESONANCE.md",
+      "raw_table_row": "| AR-X2 | Complete source operators depend continuously in norm on radius; finite Gamma plus uniform kernel-tail modulus supplied | PAPER_PROVED with quantitative finite budgets; no zero-shift-short continuity inferred |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "AR-X3",
+      "key": "AR-X3",
+      "line": 33,
+      "namespace": "ARITHMETIC_RESONANCE",
+      "path": "docs/CLAIM_SUPPLEMENT_ARITHMETIC_RESONANCE.md",
+      "raw_table_row": "| AR-X3 | Genuine completed low source matrices at radii1/2,9/16,11/16,7/10 include active2, then3, then4 with parent prime2 | EXACT_SOURCE_INTERVAL; high coercivity outside1/2 unproved |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "AR-X4",
+      "key": "AR-X4",
+      "line": 34,
+      "namespace": "ARITHMETIC_RESONANCE",
+      "path": "docs/CLAIM_SUPPLEMENT_ARITHMETIC_RESONANCE.md",
+      "raw_table_row": "| AR-X4 | Fixed rational product formula has finite support; no fixed finite prime menu recovers all real absolute values from valuations | PAPER_PROVED classical UFD plus exact counterexample; no spectral rate or Q_p-to-R limiting interpretation |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "AR-LEAN",
+      "key": "AR-LEAN",
+      "line": 36,
+      "namespace": "ARITHMETIC_RESONANCE",
+      "path": "docs/CLAIM_SUPPLEMENT_ARITHMETIC_RESONANCE.md",
+      "raw_table_row": "| AR-LEAN | Finite rational solved-system response, diagonal compatibility, finite spectral sums and clipped formal hinge primitives | LEAN_KERNEL_PROVED:31 theorems,12 definitions, Lean4.29.1, axioms propext/Classical.choice/Quot.sound; [YEAN draft137](https://github.com/femboy2112/YEAN/pull/137), source/analytic application remains separate |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "AR-OPEN",
+      "key": "AR-OPEN",
+      "line": 37,
+      "namespace": "ARITHMETIC_RESONANCE",
+      "path": "docs/CLAIM_SUPPLEMENT_ARITHMETIC_RESONANCE.md",
+      "raw_table_row": "| AR-OPEN | Genuine fractional stiffness, effective weak-spectrum modulus, first-window S0>=0 and all-radius Weil positivity | UNVERIFIED / OPEN_TARGET; none follows from successful finite replay or kernel checking |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "MP-01",
       "key": "MP.BIRTHS-01",
       "line": 20,
@@ -2833,6 +3123,166 @@
     },
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-A0",
+      "key": "BS-A0",
+      "line": 9,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-A0 | Contact constant identity `int_0^inf (e^{-x/2}-e^{-x})/(1-e^{-2x}) = log2/2+pi/4`, giving `C_G = gamma+pi/2+3log2+log pi` | PROVED LOCAL | hand proof + 25-digit check, test_black_sun_window |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-A1",
+      "key": "BS-A1",
+      "line": 10,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-A1 | Windowed Carleman representation of the completed Weil form (independently re-derived; prime cutoff at `n < e^{2a}` exact) | PROVED LOCAL | flat test 25 digits; random-v within documented layer-tail bound |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-A2",
+      "key": "BS-A2",
+      "line": 11,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-A2 | Elementary barrier: `rho_a = Kbar(x+a)+Kbar(a-x)`, `Kbar(z) = 1/2 log((1+e^{-z/2})/(1-e^{-z/2})) + arctan(e^{-z/2})` | PROVED LOCAL | closed form vs series, 24+ digits |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-A3",
+      "key": "BS-A3",
+      "line": 12,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-A3 | Archimedean+pole windowed form has multiplier `Omega(u) = Re psi(1/4+iu/2)-log pi`, `Omega(0)=-C_G`, negative band exactly `\\|u\\| < 2pi`, asymptotic `log(u/2pi)` | PROVED LOCAL (rep) / TESTED MODEL (band edge) | digamma checks |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-A4",
+      "key": "BS-A4",
+      "line": 13,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-A4 | First-window spectrum: `lambda_min(0.36)=+8.5e-4`; `lambda_min in [0.42,1.0]` within `3e-4` of zero (sign uncertified); A-part `-0.43` rescued by prime-2; two near-nulls at Shannon `4a=2` | TESTED MODEL | Rayleigh–Ritz, M≤3200, refinement documented |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-B1",
+      "key": "BS-B1",
+      "line": 17,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-B1 | Transfer `A(x)=log x+C+O(x^{-δ}) ⇒ S(x)=x+O(x^{1-δ})`, explicit constant, no positivity | PROVED LOCAL | exact Abel identity on integers |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-B2",
+      "key": "BS-B2",
+      "line": 18,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-B2 | Sharpness: spike sequences realize the worst case; `θ(δ)=δ` optimal in the nonnegative class | PROVED LOCAL | δ=1/2 constants match (worst scaled error 2.02 < 3, mass 867 vs 871) |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-B3",
+      "key": "BS-B3",
+      "line": 19,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-B3 | Two-way `Λ`-dictionary: `A(x)=log x−γ+O(x^{-δ}) ⟺ ψ(x)=x+O(x^{1−δ})`; classically ⟺ zero-free `Re > 1−δ` | PROVED LOCAL (transfer) + classical imports | E_A vs (ψ−N)/N tracking |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-B4",
+      "key": "BS-B4",
+      "line": 20,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-B4 | `D_N−(1−γ) = [A(N)−logN+γ] − E_fac(N)`, `E_fac = ½log(2πN)/N+O(N^{-2})`: the defect is a zero-detector at the same exponent | PROVED LOCAL | log N! identity 5e−48; residual ≤ 30/N at N=20000 |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-C1",
+      "key": "BS-C1",
+      "line": 21,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-C1 | Collatz defect cocycle: `2^m(word map)(x) = 3^k x + c_ε` as affine maps over ℚ; m-cycles ⟺ `n = c_ε/(2^m−3^k) ∈ ℤ_{>0}` | PROVED LOCAL | exact Fraction checks |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-C2",
+      "key": "BS-C2",
+      "line": 22,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-C2 | Valuation dictionary: no cycle element divisible by 3; `v_p(n)=v_p(c_ε)−v_p(2^m−3^k)`; `p=5` lattice condition `m ≡ 3k (mod 4)` | PROVED LOCAL | exhaustive checks m≤24,k≤12; candidates length≤16 coprime to 3 |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-C3",
+      "key": "BS-C3",
+      "line": 23,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-C3 | No nontrivial positive m-cycle for m ≤ 18 through the exact cycle equation | TESTED MODEL (exact finite certificate) | full enumeration, only trivial cycle found |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-G1",
+      "key": "BS-G1",
+      "line": 52,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-G1 | Goldbach Fourier dichotomy: F_N²-pairing = R_Λ(N); \\|F_N\\|²-pairing ≡ 0 exactly (no support at N); positive-definite routes through \\|F\\|² void | PROVED LOCAL | machine-precision checks |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-G2",
+      "key": "BS-G2",
+      "line": 53,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-G2 | Hyperbola identity mean_G(X) = ∑Λ(n)ψ(X−n) exactly | PROVED LOCAL | 1.5e−11 |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-G3",
+      "key": "BS-G3",
+      "line": 54,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-G3 | Binary mean = zero-detector at matched exponent (Perron/Landau double-pole imports); X^{3/2}-scale oscillation numerics | EXTERNAL THEOREM + TESTED MODEL | tracking test |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "BS-G4",
+      "key": "BS-G4",
+      "line": 55,
+      "namespace": "BLACK_SUN_BS",
+      "path": "docs/CLAIM_SUPPLEMENT_BLACK_SUN.md",
+      "raw_table_row": "| BS-G4 | Exact prime-power bookkeeping of R_Λ(N) (pure-pair vs contamination) | PROVED LOCAL | N=20 hand-check |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "BDW-01",
       "key": "BDW-01",
       "line": 11,
@@ -3063,6 +3513,26 @@
     },
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABR-N1",
+      "key": "ABR-N1",
+      "line": 14,
+      "namespace": "BOUNDARY_REALIZATION",
+      "path": "docs/CLAIM_SUPPLEMENT_BOUNDARY_REALIZATION.md",
+      "raw_table_row": "| ABR-N1 | Every observation of one scalar or a whole static DtN operator forces a unique interior geometry | REFUTED exact network counterexample |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ABR-N2",
+      "key": "ABR-N2",
+      "line": 15,
+      "namespace": "BOUNDARY_REALIZATION",
+      "path": "docs/CLAIM_SUPPLEMENT_BOUNDARY_REALIZATION.md",
+      "raw_table_row": "| ABR-N2 | Post-fitting a free model parameter to measured alpha counts as independent theory corroboration | REFUTED AS AN INFERENCE. Source-typed model priors and held-out prediction required |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "ABR-06",
       "key": "ABR-06",
       "line": 16,
@@ -3279,6 +3749,106 @@
       "namespace": "CARRIER",
       "path": "docs/CLAIM_SUPPLEMENT_CARRIER.md",
       "raw_table_row": "| CAR-21 | Completed swarm branches and WIP sibling PRs may be blindly merged into main if tests passed independently | REFUTED AS INFERENCE | Multiple independent pinned Lean environments, overlapping claim namespaces, concurrent PR49 head and child branches; require integration audit |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLRD-A01",
+      "key": "CLRD-A01",
+      "line": 7,
+      "namespace": "CARRIER_LOCKED_DUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_CARRIER_LOCKED_DUAL.md",
+      "raw_table_row": "| CLRD-A01 | Full integer deterministic map commuting with S and any one V_p (p>=2) is identity. | PROVED LOCAL; classical/easy, source type essential |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLRD-A02",
+      "key": "CLRD-A02",
+      "line": 8,
+      "namespace": "CARRIER_LOCKED_DUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_CARRIER_LOCKED_DUAL.md",
+      "raw_table_row": "| CLRD-A02 | Positive normalized Markov kernel on full N>=1 intertwining unit S and one V_p must be identity. | PROVED LOCAL; physical source not authenticated |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLRD-A03",
+      "key": "CLRD-A03",
+      "line": 9,
+      "namespace": "CARRIER_LOCKED_DUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_CARRIER_LOCKED_DUAL.md",
+      "raw_table_row": "| CLRD-A03 | Total-variation defect delta controls finite unobserved noise by r delta and explicit tail; geometric-chain control saturates inequality. | PROVED LOCAL; exact TESTED; bounded interface |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLRD-A04",
+      "key": "CLRD-A04",
+      "line": 10,
+      "namespace": "CARRIER_LOCKED_DUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_CARRIER_LOCKED_DUAL.md",
+      "raw_table_row": "| CLRD-A04 | On R, Feller Markov kernel commuting with fixed S_1 and V_p is identity. | PROVED LOCAL paper; Feller and real carrier hypotheses |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLRD-A05",
+      "key": "CLRD-A05",
+      "line": 11,
+      "namespace": "CARRIER_LOCKED_DUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_CARRIER_LOCKED_DUAL.md",
+      "raw_table_row": "| CLRD-A05 | Uniform averaging on finite Z/mZ with p invertible is a nonidentity affine-equivariant Markov kernel. | REFUTES full-carrier rigidity on quotients; exact control |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLRD-A06",
+      "key": "CLRD-A06",
+      "line": 12,
+      "namespace": "CARRIER_LOCKED_DUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_CARRIER_LOCKED_DUAL.md",
+      "raw_table_row": "| CLRD-A06 | Positive selfdual Gaussian scale-mixture changes observations; its translator has successor commutator -225/188, but actual integer arithmetic is unchanged. | PROVED LOCAL exact; not a proof tests are illegal |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLRD-D01",
+      "key": "CLRD-D01",
+      "line": 13,
+      "namespace": "CARRIER_LOCKED_DUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_CARRIER_LOCKED_DUAL.md",
+      "raw_table_row": "| CLRD-D01 | Exact reciprocal-cell dilation projections P_n and orthogonal lost-information shells Q_n. | CLASSICAL Wold plus new-to-project exact adapter |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLRD-D02",
+      "key": "CLRD-D02",
+      "line": 14,
+      "namespace": "CARRIER_LOCKED_DUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_CARRIER_LOCKED_DUAL.md",
+      "raw_table_row": "| CLRD-D02 | Dual shells + unresolved boundary P_N glue exactly; squared norms add. | PROVED LOCAL paper + exact tests |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLRD-D03",
+      "key": "CLRD-D03",
+      "line": 15,
+      "namespace": "CARRIER_LOCKED_DUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_CARRIER_LOCKED_DUAL.md",
+      "raw_table_row": "| CLRD-D03 | Strong source reconstruction; arbitrary-depth hidden source means no uniform finite horizon or operator-norm convergence. | PROVED LOCAL paper + exact controls |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CLRD-D04",
+      "key": "CLRD-D04",
+      "line": 16,
+      "namespace": "CARRIER_LOCKED_DUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_CARRIER_LOCKED_DUAL.md",
+      "raw_table_row": "| CLRD-D04 | Successor does not commute with P_1; cell-1 commutator witness 2/3. | REFUTES naive affine gluing; exact test |",
       "registered": true
     },
     {
@@ -5009,6 +5579,106 @@
       "namespace": "CONTEXTUAL_ZERO_BACKBONE",
       "path": "docs/CLAIM_SUPPLEMENT_CONTEXTUAL_ZERO_BACKBONE.md",
       "raw_table_row": "| CZB-12 | Zero as a reference potential is literally quantum-field virtual-particle creation, or finite observer navigation implies π normality/RH. | **UNVERIFIED / NOT CLAIMED.** Vacuum analogy is phenomenological; the signed π-orbit/Weil source and infinite boundary estimates are separate proof gates. |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CBCW-01",
+      "key": "CBCW-01",
+      "line": 7,
+      "namespace": "CYCLOTOMIC_BBP",
+      "path": "docs/CLAIM_SUPPLEMENT_CYCLOTOMIC_BBP.md",
+      "raw_table_row": "| CBCW-01 Prime first birth, exact phase and next p-pole | DISCLOSED (paper), exact independent finite tests | All odd rational primes; original BBP r(n), y0=0 |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CBCW-02",
+      "key": "CBCW-02",
+      "line": 8,
+      "namespace": "CYCLOTOMIC_BBP",
+      "path": "docs/CLAIM_SUPPLEMENT_CYCLOTOMIC_BBP.md",
+      "raw_table_row": "| CBCW-02 p==1 mod8 source window [m+1,4m] and complete cycles | DISCLOSED (paper), exact 1mod8 tests | p=8m+1 prime, p-primary Q/Z summand; other primes NOT erased |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CBCW-03",
+      "key": "CBCW-03",
+      "line": 9,
+      "namespace": "CYCLOTOMIC_BBP",
+      "path": "docs/CLAIM_SUPPLEMENT_CYCLOTOMIC_BBP.md",
+      "raw_table_row": "| CBCW-03 Galois second moment formula | DISCLOSED (paper), exact Ramanujan pair-count checks | Galois average only; not selected source embedding |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CBCW-04",
+      "key": "CBCW-04",
+      "line": 10,
+      "namespace": "CYCLOTOMIC_BBP",
+      "path": "docs/CLAIM_SUPPLEMENT_CYCLOTOMIC_BBP.md",
+      "raw_table_row": "| CBCW-04 Sparse exceptional primes and B–G–K local power saving | CORROBORATED (elementary argument + established external theorem) | Selected p-local first window; for all but O(X^(2/3)) primes up to X; constant non-effective |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CBCW-05",
+      "key": "CBCW-05",
+      "line": 11,
+      "namespace": "CYCLOTOMIC_BBP",
+      "path": "docs/CLAIM_SUPPLEMENT_CYCLOTOMIC_BBP.md",
+      "raw_table_row": "| CBCW-05 Prime-window Weyl equivalence | DISCLOSED (paper, PNT-AP external) | Any bounded complex sequence; pi application requires actual #254 tail transport |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CBCW-06",
+      "key": "CBCW-06",
+      "line": 12,
+      "namespace": "CYCLOTOMIC_BBP",
+      "path": "docs/CLAIM_SUPPLEMENT_CYCLOTOMIC_BBP.md",
+      "raw_table_row": "| CBCW-06 Signed source-block interaction identity and conditional normality equivalence | DISCLOSED identity; interaction decay UNVERIFIED | Complete actual BBP source, all fixed Fourier h, good p==1 mod8 |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CBCW-07",
+      "key": "CBCW-07",
+      "line": 13,
+      "namespace": "CYCLOTOMIC_BBP",
+      "path": "docs/CLAIM_SUPPLEMENT_CYCLOTOMIC_BBP.md",
+      "raw_table_row": "| CBCW-07 Coprime-clock selected-embedding countermodel | DISCLOSED (paper), exact Fraction and numerical sanity probes | Counterfeits local-to-global claim; NOT identical complete BBP source |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CBCW-08",
+      "key": "CBCW-08",
+      "line": 14,
+      "namespace": "CYCLOTOMIC_BBP",
+      "path": "docs/CLAIM_SUPPLEMENT_CYCLOTOMIC_BBP.md",
+      "raw_table_row": "| CBCW-08 Source-faithful finite p-clock self-simulation | DISCLOSED (paper), exact Fraction tests | Unwrapped recurrence U, 1<=k<=m, source carry preserved; fractional alias REFUTED |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CBCW-09",
+      "key": "CBCW-09",
+      "line": 15,
+      "namespace": "CYCLOTOMIC_BBP",
+      "path": "docs/CLAIM_SUPPLEMENT_CYCLOTOMIC_BBP.md",
+      "raw_table_row": "| CBCW-09 First p^2 source event and Witt-style return | DISCLOSED (paper), exact Fraction tests | Requires p=8m+1; no global p-adic or pi-normality conclusion |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "CBCW-10",
+      "key": "CBCW-10",
+      "line": 16,
+      "namespace": "CYCLOTOMIC_BBP",
+      "path": "docs/CLAIM_SUPPLEMENT_CYCLOTOMIC_BBP.md",
+      "raw_table_row": "| CBCW-10 Filtered p²-source echo and Fermat-quotient shear | DISCLOSED (paper + 3 exact tests) | Full BBP lower-p source contributions NOT included; no global cancellation |",
       "registered": true
     },
     {
@@ -6773,6 +7443,156 @@
     },
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-01",
+      "key": "FL-01",
+      "line": 9,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-01 Simple | PROVED LOCAL source law | The specified x_n=1 mod2^n is a coherent 2-adic point with finite code computing any requested finite stage | Exact modular source law, several finite stages | Not materialization of all infinite points |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-02",
+      "key": "FL-02",
+      "line": 10,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-02 IdealHard | CLASSICAL / PROVED | A decidable computably finitely branching binary Kleene tree has arbitrarily long finite nodes and at least one global path, but NO COMPUTABLE path | Explicit Cantor-indexed 2-symbol TM bounded simulation + diagonal proof / König lemma | No infinite path computed by the finite test harness |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-03",
+      "key": "FL-03",
+      "line": 11,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-03 unique effective | CLASSICAL / PROVED under promise | A computable binary tree with ONE global infinite path has a computable path (though no uniform runtime bound supplied) | Level search until surviving nodes share every requested prefix; compactness; source toy zero vs delayed-rival | Requires effective finite branching, decidability AND unique path |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-04",
+      "key": "FL-04",
+      "line": 12,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-04 Fucked/nonexistence | PROVED | X_n={m∈N:m>=n} all nonempty with compatible finite prefixes but inverse limit EMPTY | At horizon n, m=n; an integer m cannot exceed every n | Noncompact source; cannot invoke König |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-05",
+      "key": "FL-05",
+      "line": 13,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-05 Fucked/phantom | PROVED/source-relative | A noninteger x∈Zhat has every finite residue prefix matched by SOME integer, but no ONE integer matches every prefix | Exact original CRT ghost prefixes 1,3,9,105; quantifier order proved | Full source formula can prove noninteger, finite-observer prefix cannot |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-06",
+      "key": "FL-06",
+      "line": 14,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-06 Fucked/nonfaithful | PROVED operational closure | Hidden source tag invariant under all permitted actions and unreadable under all permitted probes | Visible-toggle all-word invariance; lawful extra tag probe would repair | No assertion of intrinsic undecidability |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-07",
+      "key": "FL-07",
+      "line": 15,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-07 compact original-source gluing | CLASSICAL CONDITIONAL | Compact X + closed source fibers with finite-intersection property yields nonempty global intersection; separating probes ensure at most one source | Closed-set/open-cover proof; finite Cantor cylinders reject conflicting prefixes | FIP for ALL finite subsystems remains a mathematical premise |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-08",
+      "key": "FL-08",
+      "line": 16,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-08 real-parameter oracle | CLASSICAL / PROVED | A single exact real Ω4 encoding binary program halts can carry noncomputable information; a finite source channel is not finite effective data | Base-4 digit-gap halting reduction; exact rational lower/upper from bounded universal simulations | Not legitimate finite Turing measurement without independent oracle |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-09",
+      "key": "FL-09",
+      "line": 17,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-09 Hilbert finite→global contraction | CLASSICAL / PROVED CONDITIONAL | One fixed pair H+,H−; every finite feature equation has norm<=1 solution iff ONE global contraction satisfies all equations | WOT operator-unit-ball compactness/FIP or algebraic span norm inequality | Actual Suzuki all finite feasibility unverified |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-10",
+      "key": "FL-10",
+      "line": 18,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-10 finite exact contraction instrument | PROVED LOCAL | Rational features admit an explicit canonical minimal T=W_B(BᵀB)^−1Bᵀ when the signed Gram is PSD | Exact Fraction principal minors, all source equations, and I−TᵀT≥0; inconsistent cross controls | Synthetic Hilbert example, not original arithmetic Wζ |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-11",
+      "key": "FL-11",
+      "line": 19,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-11 no uniform bound | PROVED COUNTERMODEL | Constraints T e_n=(n+1)e_n each finite prefix bounded, but no single globally BOUNDED operator exists | Exact finite optimal norm n+1 →∞ | Does NOT contradict compactness for uniformly contractive families |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-12",
+      "key": "FL-12",
+      "line": 20,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-12 source actual RH application | UNVERIFIED | Genuine APOLLO K_+ source features have all finite differences PSD and coherent all-a contracted map | Missing original Weil 30-low/all-a sign; pinned existing 2x2 source sign only | RH open; cannot infer sign from field trichotomy |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-13",
+      "key": "FL-13",
+      "line": 21,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-13 target-agnostic intrinsic Fucked label for RH | REFUTED AS INFERENCE | No presently known finite source-proof mechanism does NOT prove mathematical impossibility or independence | Distinct effective Kleene, noncompact, phantom, toolkit countermodels | RH remains UNVERIFIED |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-14",
+      "key": "FL-14",
+      "line": 32,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-14 causal-history/object nonfaithfulness | CLASSICAL / PROVED SOURCE LOCAL | SUCC S^N shifts original integer source N times but same endpoint in Z/N; any fixed d detected by sufficiently fine modulus >|d|; on real–profinite solenoid diagonal k≠0 source lift event leaves quotient POINT invariant | Must carry source history/lift/cost labels to claim event faithfulness |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FL-15",
+      "key": "FL-15",
+      "line": 33,
+      "namespace": "FIELD_LIMITS",
+      "path": "docs/CLAIM_SUPPLEMENT_FIELD_LIMITS.md",
+      "raw_table_row": "| FL-15 periodization needs actual lattice lifts | PROVED FINITE exact source | Finite-support phi(0)=1,phi(N)=2,phi(2N)=3 gives true P_N phi(0)=6 but chosen representative phi(0)=1; exact Q arithmetic | Global Tate P_Phi([x])=sum_(q∈Q)Phi(x+q) requires Schwartz/convergence; not proved by finite control |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "FSW-01",
       "key": "FSW-01",
       "line": 7,
@@ -6859,6 +7679,26 @@
       "namespace": "FINITE_SOURCE_WEIL",
       "path": "docs/CLAIM_SUPPLEMENT_FINITE_SOURCE_WEIL.md",
       "raw_table_row": "| FSW-09 | Exact coupled refinement gate \\(E_{J+1,N}-E_{J,N}\\) changes sign at specified N; too many Gamma modes with coarse spatial mesh *worsens certified error* | PROVED LOCAL exact rational instrumentation; this is an error-bound property, not change of true arithmetic sign |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FSW-CACHE",
+      "key": "FSW-CACHE",
+      "line": 16,
+      "namespace": "FINITE_SOURCE_WEIL",
+      "path": "docs/CLAIM_SUPPLEMENT_FINITE_SOURCE_WEIL.md",
+      "raw_table_row": "| FSW-CACHE | Default untyped lru_cache alias \\(0.5=Fraction(1,2)\\) bypassed proof input-type guard after cache warming | OBSERVED CI failure on prior head; FIXED via typed cache, hostile regression |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "FSW-RH",
+      "key": "FSW-RH",
+      "line": 17,
+      "namespace": "FINITE_SOURCE_WEIL",
+      "path": "docs/CLAIM_SUPPLEMENT_FINITE_SOURCE_WEIL.md",
+      "raw_table_row": "| FSW-RH | Negative spectral depth of true signed hierarchy vanishes for every a | UNVERIFIED (RH equivalent). Not inferred from any current finite successes |",
       "registered": true
     },
     {
@@ -6979,6 +7819,66 @@
       "namespace": "GAMMA_FUCC_FREDHOLM",
       "path": "docs/CLAIM_SUPPLEMENT_GAMMA_FUCC_FREDHOLM.md",
       "raw_table_row": "| GB-06 | True original P1 four-channel signed Gamma prefix changes strictly from negative J=18 to positive J=19; **NUMERICAL discovery, pending exact hosted interval/source gate** | Must replay original `authentic_full_low_entry(1,1,J)` and original source SHA; it is a one-direction truncated-sign statement only |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GPK-01",
+      "key": "GPK-01",
+      "line": 5,
+      "namespace": "GAMMA_PACKET_CANCELLATION",
+      "path": "docs/CLAIM_SUPPLEMENT_GAMMA_PACKET_CANCELLATION.md",
+      "raw_table_row": "| GPK-01 signed J64 fifth witness negative, completed same vector positive | INHERITED SOURCE-VERIFIED (#164) | Source SHA, H1 endpoint trace, real Gamma/prime/poles |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GPK-02",
+      "key": "GPK-02",
+      "line": 6,
+      "namespace": "GAMMA_PACKET_CANCELLATION",
+      "path": "docs/CLAIM_SUPPLEMENT_GAMMA_PACKET_CANCELLATION.md",
+      "raw_table_row": "| GPK-02 packet sum T_start-T_stop >= L_start-U_stop | PROVED EXACT ALGEBRA | One fixed u; consecutive authentic PSD Gamma rungs |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GPK-03",
+      "key": "GPK-03",
+      "line": 7,
+      "namespace": "GAMMA_PACKET_CANCELLATION",
+      "path": "docs/CLAIM_SUPPLEMENT_GAMMA_PACKET_CANCELLATION.md",
+      "raw_table_row": "| GPK-03 finite stopping certificate if qlo+L_start>0 | PROVED CONDITIONAL | U_J→0, exact rational bisection, bounded run fails closed |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GPK-04",
+      "key": "GPK-04",
+      "line": 8,
+      "namespace": "GAMMA_PACKET_CANCELLATION",
+      "path": "docs/CLAIM_SUPPLEMENT_GAMMA_PACKET_CANCELLATION.md",
+      "raw_table_row": "| GPK-04 actual finite source packet repairs fixed fifth direction | SOURCE-CONDITIONAL, hosted check | Uses original signed interval and source SHA; no fresh zero inputs |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GPK-05",
+      "key": "GPK-05",
+      "line": 9,
+      "namespace": "GAMMA_PACKET_CANCELLATION",
+      "path": "docs/CLAIM_SUPPLEMENT_GAMMA_PACKET_CANCELLATION.md",
+      "raw_table_row": "| GPK-05 positive individual modes imply positive coupled packet | REFUTED by 2x2 signed matrix | Toy exact control not negative Suzuki |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GPK-06",
+      "key": "GPK-06",
+      "line": 12,
+      "namespace": "GAMMA_PACKET_CANCELLATION",
+      "path": "docs/CLAIM_SUPPLEMENT_GAMMA_PACKET_CANCELLATION.md",
+      "raw_table_row": "| GPK-06 actual prime edge shift vs first Gamma OU noncommutation | PAPER PROVED + SOURCE-EXACT TEST | Center indicator f, x=-3/8 gives commutator >3/16; no common prime-eigenspace Gamma packet |",
       "registered": true
     },
     {
@@ -7199,6 +8099,116 @@
       "namespace": "GAMMA_ZERO_ONE_BRIDGE",
       "path": "docs/CLAIM_SUPPLEMENT_GAMMA_ZERO_ONE_BRIDGE.md",
       "raw_table_row": "| GZB-13 | **OPEN / UNVERIFIED:** zero/one/gamma positive carrier coherence supplies π-selected signed Weyl S_N(h)=o(N), Fourier/Walsh carry cancellation or original signed Weil positivity. | Requires new authentic arithmetic correlation estimate surviving source mutations, basis normalization and all-depth proof. π normality and RH remain OPEN. |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GKR-01",
+      "key": "GKR-01",
+      "line": 5,
+      "namespace": "GAUSSIAN_KRESIDUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_GAUSSIAN_KRESIDUAL.md",
+      "raw_table_row": "| GKR-01 Peano S(S0)=2, Gaussian M_(1+i)^2=2R90, norm2 | CLASSICAL/PAPER + LEAN finite integer kernel | S² additive is NOT Gaussian multiplicative π² |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GKR-02",
+      "key": "GKR-02",
+      "line": 6,
+      "namespace": "GAUSSIAN_KRESIDUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_GAUSSIAN_KRESIDUAL.md",
+      "raw_table_row": "| GKR-02 normalized Gaussian 2D index-two L² amplitude squared 1/2 | CLASSICAL/PAPER + EXACT rational | 3 inert yet Weil p3 half density; no universal equivalence |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GKR-03",
+      "key": "GKR-03",
+      "line": 7,
+      "namespace": "GAUSSIAN_KRESIDUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_GAUSSIAN_KRESIDUAL.md",
+      "raw_table_row": "| GKR-03 source original prime2 / sqrt2 interval | ORIGINAL SHA source-gated | Reject fake composite6 / mutated half density |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GKR-04",
+      "key": "GKR-04",
+      "line": 8,
+      "namespace": "GAUSSIAN_KRESIDUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_GAUSSIAN_KRESIDUAL.md",
+      "raw_table_row": "| GKR-04 coercivity is D4>=κK on derivative L², equivalent to κI ONLY after correct primitive K completion | INHERITED ORIGINAL SOURCE + classical variational forms | Do not invert derivative D4 as bounded operator on original L² |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GKR-05",
+      "key": "GKR-05",
+      "line": 9,
+      "namespace": "GAUSSIAN_KRESIDUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_GAUSSIAN_KRESIDUAL.md",
+      "raw_table_row": "| GKR-05 two clamped Jacobi H²_0 primitives, four low moment null and exact norms | EXACT POLYNOMIAL PAPER + independent Fraction tests | Endpoint-first-derivative mutation, fake Legendre mode |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GKR-06",
+      "key": "GKR-06",
+      "line": 10,
+      "namespace": "GAUSSIAN_KRESIDUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_GAUSSIAN_KRESIDUAL.md",
+      "raw_table_row": "| GKR-06 authentic omitted Gamma ACTION bound τ_J ||F''|| on clamped source trial | PAPER PROVED via Fourier positive rung, exact Fraction finite holdouts | Not valid for nonclamped zero extension H² |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GKR-07",
+      "key": "GKR-07",
+      "line": 11,
+      "namespace": "GAUSSIAN_KRESIDUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_GAUSSIAN_KRESIDUAL.md",
+      "raw_table_row": "| GKR-07 actual source low/high mixed signed matrix intervals + full Gamma-tail bounds | SHA-VERIFIED SOURCE ADAPTER, hosted CI gate | Needs all source prime, contact, two poles; no zeros read |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GKR-08",
+      "key": "GKR-08",
+      "line": 12,
+      "namespace": "GAUSSIAN_KRESIDUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_GAUSSIAN_KRESIDUAL.md",
+      "raw_table_row": "| GKR-08 conditional a posteriori primitive variational high Schur upper | CLASSICAL EXACT IDENTITY/ finite rational model | No actual source residual norm computed yet |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GKR-09",
+      "key": "GKR-09",
+      "line": 19,
+      "namespace": "GAUSSIAN_KRESIDUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_GAUSSIAN_KRESIDUAL.md",
+      "raw_table_row": "| GKR-09 exact complete ramified Gaussian p2 Euler prime-power tower matches rational ζ local p2 tower | CLASSICAL / EXACT SOURCE-GATED | χ_-4(2)=0, coefficients 1 at every depth; Gaussian split/inert negatives mandatory |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GKR-10",
+      "key": "GKR-10",
+      "line": 20,
+      "namespace": "GAUSSIAN_KRESIDUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_GAUSSIAN_KRESIDUAL.md",
+      "raw_table_row": "| GKR-10 split5 vs inert3 local amplitude and source distinction | CLASSICAL / EXACT Fraction | p5 has two norm-p jets, p3 has no norm3 shell; no completed global equality |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "GKR-11",
+      "key": "GKR-11",
+      "line": 23,
+      "namespace": "GAUSSIAN_KRESIDUAL",
+      "path": "docs/CLAIM_SUPPLEMENT_GAUSSIAN_KRESIDUAL.md",
+      "raw_table_row": "| GKR-11 original completed signed Weil/Suzuki q∞ >= (1/2) K on entire 2D clamped high parity trial span | SOURCE-CONDITIONAL PAPER + exact outward authentic J8 matrix, genuine positive omitted Γ | No inference to full high sector, invariance, S4, RH; both parity signs checked |",
       "registered": true
     },
     {
@@ -8019,6 +9029,16 @@
       "namespace": "HILBERT_CARRIER",
       "path": "docs/CLAIM_SUPPLEMENT_HILBERT_CARRIER.md",
       "raw_table_row": "| HC-11 | Hilbert adaptive data can directly certify genuine 30-mode λ→0 Schur positivity | UNVERIFIED. Main's actual signed Legendre low/high, Douglas condition, original source λ→0 are still open |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "HC-RH",
+      "key": "HC-RH",
+      "line": 23,
+      "namespace": "HILBERT_CARRIER",
+      "path": "docs/CLAIM_SUPPLEMENT_HILBERT_CARRIER.md",
+      "raw_table_row": "| HC-RH | Full original completed Weil form positive on all H0¹ tests and all intervals | UNVERIFIED; RH remains open |",
       "registered": true
     },
     {
@@ -8959,6 +9979,76 @@
       "namespace": "HYPOTHESIS_A_JOINT_OBSERVERS",
       "path": "docs/CLAIM_SUPPLEMENT_HYPOTHESIS_A_JOINT.md",
       "raw_table_row": "| HJA-31 | PROVED PAPER / CLASSICAL AND INHERITED INPUTS | The authentic forcing eventually leaves every compact subset of the finite adeles; inherited denominator growth gives the same result for the states. Their occupation laws have no weak probability limit there. A separate CRT proof uses pinned sibling #277. The circle projection remains continuous and its normality remains open. | [PI_JOINT_ADELIC_COMPACTNESS.md](../research/2026-10-24/PI_JOINT_ADELIC_COMPACTNESS.md) |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "IGC-01",
+      "key": "IGC-01",
+      "line": 7,
+      "namespace": "INFINITE_GAMMA_CARLEMAN",
+      "path": "docs/CLAIM_SUPPLEMENT_INFINITE_GAMMA_CARLEMAN.md",
+      "raw_table_row": "| IGC-01 authentic entire real-Gamma OU series K(s)=e^-s/2/(1-e^-2s), leading 1/(2s) | CLASSICAL/PAPER plus exact rational source-oracle | fake rung spacing 4 instead of 2 |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "IGC-02",
+      "key": "IGC-02",
+      "line": 8,
+      "namespace": "INFINITE_GAMMA_CARLEMAN",
+      "path": "docs/CLAIM_SUPPLEMENT_INFINITE_GAMMA_CARLEMAN.md",
+      "raw_table_row": "| IGC-02 bounded skew STRONG limit of finite rank-four boundary commutators | PAPER PROVED using truncated Carleman, source b/log2 and bounded remainder | uncontrolled translated-diagonal singularity |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "IGC-03",
+      "key": "IGC-03",
+      "line": 9,
+      "namespace": "INFINITE_GAMMA_CARLEMAN",
+      "path": "docs/CLAIM_SUPPLEMENT_INFINITE_GAMMA_CARLEMAN.md",
+      "raw_table_row": "| IGC-03 exact essential norm pi/2 in BOTH reflection parities | PAPER PROVED via Mellin + compact cutoffs; independent 3/32 rational counterpacket | false operator-norm convergence of finite rank |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "IGC-04",
+      "key": "IGC-04",
+      "line": 10,
+      "namespace": "INFINITE_GAMMA_CARLEMAN",
+      "path": "docs/CLAIM_SUPPLEMENT_INFINITE_GAMMA_CARLEMAN.md",
+      "raw_table_row": "| IGC-04 source H1_0 x H1_0 boundary-tail O(J^-3/2) | PAPER PROVED with true endpoint zeros; exact Fraction majorant | illegal application to arbitrary L2 |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "IGC-05",
+      "key": "IGC-05",
+      "line": 11,
+      "namespace": "INFINITE_GAMMA_CARLEMAN",
+      "path": "docs/CLAIM_SUPPLEMENT_INFINITE_GAMMA_CARLEMAN.md",
+      "raw_table_row": "| IGC-05 source-index spacing and finite geometric recursion | LEAN KERNEL only; closed-ratio equality checked by exact Fraction, with pinned Lean 4.14; NO formal Carleman proof | false claims of full analytic formalization |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "IGC-06",
+      "key": "IGC-06",
+      "line": 18,
+      "namespace": "INFINITE_GAMMA_CARLEMAN",
+      "path": "docs/CLAIM_SUPPLEMENT_INFINITE_GAMMA_CARLEMAN.md",
+      "raw_table_row": "| IGC-06 exact essential spectrum of i D_inf equals [-pi/2,pi/2] in BOTH parities | PAPER PROVED via Mellin plane-wave Weyl sequences + compact-corner reduction; separate numerical scout NOT proof | incomplete Weyl sequence or missed compact remainder |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "IGC-07",
+      "key": "IGC-07",
+      "line": 19,
+      "namespace": "INFINITE_GAMMA_CARLEMAN",
+      "path": "docs/CLAIM_SUPPLEMENT_INFINITE_GAMMA_CARLEMAN.md",
+      "raw_table_row": "| IGC-07 comparison lag phase threshold: pi/2 for each 1/2<b<1, zero at b>=1 | PAPER PROVED with fixed a=1/2; exact rational dyadic negative/positive controls | invalid extension to genuine modified Weil source, or missing nonempty corners |",
       "registered": true
     },
     {
@@ -10223,6 +11313,66 @@
     },
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "MSN-01",
+      "key": "MSN-01",
+      "line": 5,
+      "namespace": "MAXIMAL_SOURCE_NOVELTY",
+      "path": "docs/CLAIM_SUPPLEMENT_MAXIMAL_SOURCE_NOVELTY.md",
+      "raw_table_row": "| MSN-01 ML randomness implies aperiodic shift orbit | CLASSICAL IMPORT | Levin–Schnorr and short encoding of eventually periodic tapes; finite-prefix claim refuted |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "MSN-02",
+      "key": "MSN-02",
+      "line": 6,
+      "namespace": "MAXIMAL_SOURCE_NOVELTY",
+      "path": "docs/CLAIM_SUPPLEMENT_MAXIMAL_SOURCE_NOVELTY.md",
+      "raw_table_row": "| MSN-02 dense random orbit in full binary shift cannot carry continuous nontrivial cyclic factor | CLASSICAL/PAPER | Density + fixed 0 tape; falsifier would be a fixed point mapping equivariantly to free cycle |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "MSN-03",
+      "key": "MSN-03",
+      "line": 7,
+      "namespace": "MAXIMAL_SOURCE_NOVELTY",
+      "path": "docs/CLAIM_SUPPLEMENT_MAXIMAL_SOURCE_NOVELTY.md",
+      "raw_table_row": "| MSN-03 de Bruijn has all k-blocks once but globally repeats | PROVED EXACT MODEL | FKM generator + brute-force independent blocks, k<=8 |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "MSN-04",
+      "key": "MSN-04",
+      "line": 8,
+      "namespace": "MAXIMAL_SOURCE_NOVELTY",
+      "path": "docs/CLAIM_SUPPLEMENT_MAXIMAL_SOURCE_NOVELTY.md",
+      "raw_table_row": "| MSN-04 exact reconstruction requires report injectivity | PAPER + LEAN KERNEL | formal/MaximalSourceFactor.lean; only whole state exact recovery |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "MSN-05",
+      "key": "MSN-05",
+      "line": 9,
+      "namespace": "MAXIMAL_SOURCE_NOVELTY",
+      "path": "docs/CLAIM_SUPPLEMENT_MAXIMAL_SOURCE_NOVELTY.md",
+      "raw_table_row": "| MSN-05 fixed point obstructs target free cycle | PAPER + LEAN KERNEL | any equivariant map, no topology required |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "MSN-06",
+      "key": "MSN-06",
+      "line": 10,
+      "namespace": "MAXIMAL_SOURCE_NOVELTY",
+      "path": "docs/CLAIM_SUPPLEMENT_MAXIMAL_SOURCE_NOVELTY.md",
+      "raw_table_row": "| MSN-06 short program counting bound | CLASSICAL COMBINATORIAL | NOT an algorithm for true Kolmogorov complexity |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "MCD-01",
       "key": "MCD-01",
       "line": 9,
@@ -10539,6 +11689,16 @@
       "namespace": "MOBIUS_GAMMA_BOUNDARY",
       "path": "docs/CLAIM_SUPPLEMENT_MOBIUS_GAMMA_BOUNDARY.md",
       "raw_table_row": "| MGB-16 | p=8m+1 prime, N=4m: simple sign seam imports p-primary mass before birth and changes first-window numerator4*16^t to2*16^t | PROVED PAPER using inherited first-birth theorem; four exact prime holdouts | Unlike the PRK p-free tuned controls, this seam changes the selected prime clock |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "MGB-OPEN",
+      "key": "MGB-OPEN",
+      "line": 30,
+      "namespace": "MOBIUS_GAMMA_BOUNDARY",
+      "path": "docs/CLAIM_SUPPLEMENT_MOBIUS_GAMMA_BOUNDARY.md",
+      "raw_table_row": "| MGB-OPEN | A source-authenticated time-mixing or other richer transform proves signed cancellation for actual U0=0 | OPEN | Retain full numerator and prove a genuine bound; renamed Weyl sums do not count |",
       "registered": true
     },
     {
@@ -11133,6 +12293,186 @@
     },
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-D",
+      "key": "NG-D",
+      "line": 11,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-D | Complete source-indexed labelled two-event kernel equality iff equality of all finite prior laws, when all Diracs are included; access separately required | CLASSICAL / PROVED LOCAL; abstract mixture core LEAN-KERNEL VERIFIED | Manuscript §2; `CompleteKernel.source_indexed_all_priors_iff_complete_kernel`; C22/CAR credited; excluded-Dirac and forgotten-source controls |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-W",
+      "key": "NG-W",
+      "line": 12,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-W | All full-poset schedules have equal occurrence-labelled law under every legal adjacent diamond AND continuation compatibility in common terminal coordinates | CLASSICAL / PROVED LOCAL paper | §4; C22 ancestor; suffix enabledness counterexample; general adaptive policies excluded |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-H",
+      "key": "NG-H",
+      "line": 13,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-H | Selected lawful private weighted comparisons may fail braid although a coherent family exists | PROVED LOCAL / TESTED MODEL | Genuine independent-bit instruments, all six schedules, exact braid witness; bad maps inadmissible if per-event branch values must be fixed |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-S",
+      "key": "NG-S",
+      "line": 14,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-S | For full linear-extension graph, chosen path transport coherent iff backtracks, disjoint squares and hexagons commute | CLASSICAL / PROVED LOCAL paper | Terminating inversion proof §4; asynchronous cube prior art; subset-of-swaps topology is outside theorem |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-I",
+      "key": "NG-I",
+      "line": 15,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-I | A preserved injective common invariant forces arbitrary authorized comparison paths to agree | PROVED LOCAL / LEAN-KERNEL VERIFIED | `RigidTransport.invariant_transport_path_independent`; no assertion every carrier has this invariant |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-G",
+      "key": "NG-G",
+      "line": 16,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-G | Complete constraint-incidence covers and exact matching assignments have unique lawful glue over given admissible source | CLASSICAL / reconstructed and LEAN-KERNEL VERIFIED generic core | F48 credited; `ConstraintCover.source_supported_constraint_gluing`; source/constraint adequacy assumed |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-Q",
+      "key": "NG-Q",
+      "line": 17,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-Q | Authorized connected schedule charts descend to same sheaf when comparisons coherent and restriction-natural | PROVED LOCAL paper, conditional | §5 and detailed NG-G2; no runtime general site compiler; connectedness correction and red/blue countermodel retained |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-Q0",
+      "key": "NG-Q0",
+      "line": 18,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-Q0 | Coherent existing chart comparisons alone guarantee chart-class gluing | REFUTED | Disconnected red/blue chart cover; `REVIEW_MATHEMATICS.md`; repaired NG-Q explicitly requires accessible common chart |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-N",
+      "key": "NG-N",
+      "line": 19,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-N | A missing original presheaf glue rules out a natural realization retraction splitting sheafification | CLASSICAL / PROVED LOCAL paper | §5; no-go uses naturality and unit splitting, not physical interpretation of a formal section |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-LP",
+      "key": "NG-LP",
+      "line": 20,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-LP | Exact rational source-supported coupling iff feasible marginal equations on complete legal atoms; Farkas dual witnesses infeasibility | CLASSICAL / implementation | `solve_nonnegative`, primal/dual independent checks; odd triangle, forbidden source atoms; normalization explicit |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-P0",
+      "key": "NG-P0",
+      "line": 21,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-P0 | Lawful atom support and correct source marginal imply fixed-kernel/public-policy realization | REFUTED | Fair coin reweighting; blind perfect hidden-bit guessing; exact duals |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-P",
+      "key": "NG-P",
+      "line": 22,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-P | Finite perfect-recall public policies under fixed preparation/kernels are exactly realization-plan solutions (equivalently convex hull of deterministic public policy laws) | CLASSICAL / PROVED LOCAL paper; exact implementation | §6; `no_ghost_policy.py`; reconstructed policy independently replayed; missing/private-state-conditioned access rejected |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-P1",
+      "key": "NG-P1",
+      "line": 23,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-P1 | Premature chance dead ends can be deleted and remaining runs renormalized without a selection contract | REFUTED | Partial chance dead-end test imposes zero controller factor and gives dual, not successful postselection |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-R",
+      "key": "NG-R",
+      "line": 24,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-R | Complete finite declared legal repair menu admits minimum cost when feasible; a universal least repair need not exist | CLASSICAL / PROVED LOCAL paper and bounded implementation | §7; incomparable pair-discrimination sensors; optimization certifies only declared legality/menu/budget |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-R2",
+      "key": "NG-R2",
+      "line": 25,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-R2 | Adding branch labels alone can repair an impossible old marginal request while preserving all old observations | REFUTED | Surjective relabelling leaves old marginal polytope unchanged; detailed repair dossier |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-M",
+      "key": "NG-M",
+      "line": 26,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-M | Zero-error auxiliary memory at least maximum signature count within old fibers; confusability generalizes to chromatic number | CLASSICAL / PROVED LOCAL paper | §7/detailed NG-R4; attainability requires an actually available encoder, not an invented sensor |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-INF",
+      "key": "NG-INF",
+      "line": 27,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-INF | Compatible finite profiles always have an admissible original realizer | REFUTED (prior SUCC result) | VOYAGER eventual-zero example; finite/compact exceptions stated; no new infinite theorem claimed |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "NG-UNIV",
+      "key": "NG-UNIV",
+      "line": 28,
+      "namespace": "NO_GHOST",
+      "path": "docs/CLAIM_SUPPLEMENT_NO_GHOST.md",
+      "raw_table_row": "| NG-UNIV | One universal sheaf, exhaustive independent obstruction taxonomy, or finite tests alone characterize arbitrary real causal experiments | UNVERIFIED / NOT CLAIMED | Explicit complete finite model only; source authentication, infinite contracts, decentralized information and physical costs remain outside scope |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "OPIG-01",
       "key": "OPIG-01",
       "line": 9,
@@ -11199,6 +12539,56 @@
       "namespace": "OBSERVATION_PINNED_GEOMETRY",
       "path": "docs/CLAIM_SUPPLEMENT_OBSERVATION_PINNED_GEOMETRY.md",
       "raw_table_row": "| OPIG-05 | A complete faithful physically calibrated primitive p-cycle selects p uniquely **inside a separately justified rigid prime-clock family**. | CONDITIONAL IDENTIFIABILITY, synthetic exact transcript tests only. No physical run, no universal truth inference. |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OPIG-N1",
+      "key": "OPIG-N1",
+      "line": 16,
+      "namespace": "OBSERVATION_PINNED_GEOMETRY",
+      "path": "docs/CLAIM_SUPPLEMENT_OBSERVATION_PINNED_GEOMETRY.md",
+      "raw_table_row": "| OPIG-N1 | Z/p² and F_p[t]/(t²) share first-shell residue p but differ at level 2: p·1 is nonzero vs zero and multiplier-p image sizes p vs 1. | PROVED COUNTEREXAMPLE; authentic second-level source probe discriminates. |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OPIG-N2",
+      "key": "OPIG-N2",
+      "line": 17,
+      "namespace": "OBSERVATION_PINNED_GEOMETRY",
+      "path": "docs/CLAIM_SUPPLEMENT_OBSERVATION_PINNED_GEOMETRY.md",
+      "raw_table_row": "| OPIG-N2 | Every finite-depth p-power tower can be spoofed through depth K by the compatible cyclic tower with a new prime factor after K. | PROVED FINITE-PROBE NO-GO without p-power homogeneity axiom. |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OPIG-N3",
+      "key": "OPIG-N3",
+      "line": 18,
+      "namespace": "OBSERVATION_PINNED_GEOMETRY",
+      "path": "docs/CLAIM_SUPPLEMENT_OBSERVATION_PINNED_GEOMETRY.md",
+      "raw_table_row": "| OPIG-N3 | A 4-state physical clock observed only via parity mimics a 2-state cycle; observable quotient does not identify its hidden source. | PROVED SOURCE-MAP ALIAS COUNTEREXAMPLE; independent fidelity test required. |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OPIG-N4",
+      "key": "OPIG-N4",
+      "line": 19,
+      "namespace": "OBSERVATION_PINNED_GEOMETRY",
+      "path": "docs/CLAIM_SUPPLEMENT_OBSERVATION_PINNED_GEOMETRY.md",
+      "raw_table_row": "| OPIG-N4 | Metrics d_p and d_p² share exactly the same balls; the mathematical source topology does not fix physically measured proper distance. | CLASSICAL NONUNIQUENESS; Haar metric is a declared convention. |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OPIG-N5",
+      "key": "OPIG-N5",
+      "line": 20,
+      "namespace": "OBSERVATION_PINNED_GEOMETRY",
+      "path": "docs/CLAIM_SUPPLEMENT_OBSERVATION_PINNED_GEOMETRY.md",
+      "raw_table_row": "| OPIG-N5 | Source-derived PGL2 geometry alone determines a unique physical spacetime, EPR quantum state, Einstein gravity or signed Weil positivity. | UNVERIFIED; no claim promoted. |",
       "registered": true
     },
     {
@@ -11289,6 +12679,16 @@
       "namespace": "OBSERVER_SCHUR_OD",
       "path": "docs/CLAIM_SUPPLEMENT_OBSERVER_SCHUR.md",
       "raw_table_row": "| OD-04 | Exhausting a complete finite probe menu's powerset certifies minimum cardinality; indispensable pairs certify irredundancy | PAPER_PROVED + EXACT_FINITE_CHECK; chi4 two-bit menu example; no adaptive optimality claim |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OD-FALSE",
+      "key": "OD-FALSE",
+      "line": 28,
+      "namespace": "OBSERVER_SCHUR_OD",
+      "path": "docs/CLAIM_SUPPLEMENT_OBSERVER_SCHUR.md",
+      "raw_table_row": "| OD-FALSE | Five predeclared false observer/envelope implications have exact bounded-search witnesses | REFUTED; first witness only in the declared finite ordering, no global witness-minimality claim |",
       "registered": true
     },
     {
@@ -11569,6 +12969,136 @@
       "namespace": "ORBIT_CLOCK_GENESIS",
       "path": "docs/CLAIM_SUPPLEMENT_ORBIT_CLOCK_GENESIS.md",
       "raw_table_row": "| OCG-12 | Finite compatible clock evidence certifies a completed universal clock source or signed Weil positivity/RH | REFUTED inference / RH OPEN; physical source validity UNVERIFIED |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OR-01",
+      "key": "OR-01",
+      "line": 7,
+      "namespace": "ORDINAL_RANKED_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_ORDINAL_RANKED_SUCC.md",
+      "raw_table_row": "| OR-01 finite CNF below epsilon_0 | CLASSICAL / PROVED ALGORITHMIC | recursively finite \\(\\sum_i\\omega^{\\alpha_i}c_i\\) descending exponents, exact lex ordinal comparison | OrdinalCNF source guard and exact test order | finite representation is not physical omega-stage |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OR-02",
+      "key": "OR-02",
+      "line": 8,
+      "namespace": "ORDINAL_RANKED_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_ORDINAL_RANKED_SUCC.md",
+      "raw_table_row": "| OR-02 Goodstein all-stage termination | CLASSICAL / PROVED via \\(\\varepsilon_0\\) | hereditary base replacement b→b+1 preserves old ordinal, subtract1 strictly lowers; every starting m eventually reaches0 | GoodsteinStep and hundreds of exact one-step source holdouts, original 4→26 with ω^ω↓ | finite tests not proof of ALL m; termination proof exceeds PA |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OR-03",
+      "key": "OR-03",
+      "line": 9,
+      "namespace": "ORDINAL_RANKED_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_ORDINAL_RANKED_SUCC.md",
+      "raw_table_row": "| OR-03 huge FINITE path | PROVED EXACT synthetic | hierarchical base \\(R=2^{128}\\), starting (1,0,0), ordinal ω² strict decrease, EXACTLY \\(R²=2^{256}\\) transitions | exact natural potential and ordinal source check; full path not run | fixed base countdown also has simpler N-valued rank |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OR-04",
+      "key": "OR-04",
+      "line": 10,
+      "namespace": "ORDINAL_RANKED_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_ORDINAL_RANKED_SUCC.md",
+      "raw_table_row": "| OR-04 recursive model obligation normalizer | PROVED GENERAL for declared syntax | rank ω²H+ωM+L decreases even if discharging higher task spawns arbitrarily many finite *lower* tasks | OrdinalProofObligationQueue; true high→middle+2^256 lower sample; malformed same-priority reset rejected | actual Weil proof steps not shown to obey this syntax |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OR-05",
+      "key": "OR-05",
+      "line": 11,
+      "namespace": "ORDINAL_RANKED_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_ORDINAL_RANKED_SUCC.md",
+      "raw_table_row": "| OR-05 ordinal rank alone implies Weil sign | REFUTED generic inference | rank-descending invertible congruence transforms exact [[1,2],[2,1]] into diag(1,-3), preserving negative signed direction | rational Schur normalizer with negative witness x=-2,y=1 | not actual zeta negative witness |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OR-06",
+      "key": "OR-06",
+      "line": 12,
+      "namespace": "ORDINAL_RANKED_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_ORDINAL_RANKED_SUCC.md",
+      "raw_table_row": "| OR-06 sure pathwise vs a.s. stochastic termination | CLASSICAL / PROVED | independent p-halt or n+1 with p∈(0,1): a.s. halt but exceptional infinite graph path, impossible all-edge strict ordinal rank | rational geometric tails and real ranking-supermartingale drift | requires source conditional laws, not LR evidence martingale |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OR-07",
+      "key": "OR-07",
+      "line": 13,
+      "namespace": "ORDINAL_RANKED_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_ORDINAL_RANKED_SUCC.md",
+      "raw_table_row": "| OR-07 hybrid ordinal epoch theorem | CLASSICAL / PROVED CONDITIONAL | one fixed ordinal well-order; no rank increase; uniform conditional hazard p>0 each nonterminal retry; every genuine progress lowers rank; rank0 terminal => a.s. termination | conditional tail (1-p)^n + transfinite induction, exact finite tails | actual SUCC/Weil stochastic progress source NOT authenticated |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OR-08",
+      "key": "OR-08",
+      "line": 14,
+      "namespace": "ORDINAL_RANKED_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_ORDINAL_RANKED_SUCC.md",
+      "raw_table_row": "| OR-08 positive hazards may not suffice | PROVED COUNTERMODEL | p_n=2^-(n+2) positive each retry but sum1/2; survival forever ≥1/2 | exact Fraction products and finite sum bound | failure of a.s. not a proof target unprovable |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OR-09",
+      "key": "OR-09",
+      "line": 15,
+      "namespace": "ORDINAL_RANKED_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_ORDINAL_RANKED_SUCC.md",
+      "raw_table_row": "| OR-09 ordinal sure termination with infinite expectation | PROVED stochastic source | ω→N (law 1/((N+1)(N+2))), then N→...→0; every path finite but Eτ=∞ | exact tail 1/(h+1), harmonic divergence | infinitely branching ω step, no uniform natural bound |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OR-10",
+      "key": "OR-10",
+      "line": 16,
+      "namespace": "ORDINAL_RANKED_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_ORDINAL_RANKED_SUCC.md",
+      "raw_table_row": "| OR-10 huge stochastic ranked path | PROVED synthetic | base-R normalizer N=2^256 milestones, geometric progress p=1/2; a.s. finite expected 2^257 retry steps | exact rational supermartingale drift p and length arithmetic | no original Weil normalization law |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OR-11",
+      "key": "OR-11",
+      "line": 17,
+      "namespace": "ORDINAL_RANKED_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_ORDINAL_RANKED_SUCC.md",
+      "raw_table_row": "| OR-11 authentic Tate p-adic chart ordinal normalization | CLASSICAL / PROVED ORIGINAL SOURCE-TYPED | fixed chart target (R,S), rank ω(R−r)+(S−s), every legal support/precision SUCC step decreases; two orders yield identical true table and exact local Fourier | inherits actual tate_observer_completion.PadicBruhatChart, exact Haar/naturality/bi-axial diamond; tests on genuine primes | cannot finish ALL cofinal chart targets in one bounded rank descent |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OR-12",
+      "key": "OR-12",
+      "line": 18,
+      "namespace": "ORDINAL_RANKED_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_ORDINAL_RANKED_SUCC.md",
+      "raw_table_row": "| OR-12 old target finished but larger target restarts proof | PROVED NO-GO | finished rank0 for old (R,S), targeting (R+1,S) creates fresh ω obligation | exact p2 finite chart regression | mathematical full Schwartz via separate filtered-colimit topology |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "OR-13",
+      "key": "OR-13",
+      "line": 19,
+      "namespace": "ORDINAL_RANKED_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_ORDINAL_RANKED_SUCC.md",
+      "raw_table_row": "| OR-13 ordinal rank of true Tate→Weil low-Schur proof | **UNVERIFIED / RH-HARD** | need source-correct decreasing rank on actual true prime/Gamma/contact Schur transformations and independently positive terminal source | original PR #116 low Schur and all-a sign still open | neither ordinal well-foundedness nor martingale expectation produces signed Weil positivity |",
       "registered": true
     },
     {
@@ -13293,6 +14823,16 @@
     },
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "SCE-F01",
+      "key": "SCE-F01",
+      "line": 23,
+      "namespace": "PI_SOURCE_COLLISION_ENTROPY",
+      "path": "docs/CLAIM_SUPPLEMENT_PI_SOURCE_COLLISION.md",
+      "raw_table_row": "| SCE-F01 | Selected p=97,M=16 scaled close pairs 80/27 exceed Galois mean 4615/1944 | VERIFIED FINITE in exact Fractions. Refutes selected<=average, not subpower asymptotics |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "PSG-01",
       "key": "PSG-01",
       "line": 14,
@@ -14583,6 +16123,26 @@
     },
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "AEPB-N1",
+      "key": "AEPB-N1",
+      "line": 13,
+      "namespace": "PRIME_BRIDGE_ONE_SHOT",
+      "path": "docs/CLAIM_SUPPLEMENT_PRIME_BRIDGE_ONE_SHOT.md",
+      "raw_table_row": "| AEPB-N1 | Projecting S and V2 separately to {1,2,4} preserves their global affine braid | REFUTED | T B e1=e4, B² T e1=0; intermediate projection erases source paths |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "AEPB-N2",
+      "key": "AEPB-N2",
+      "line": 14,
+      "namespace": "PRIME_BRIDGE_ONE_SHOT",
+      "path": "docs/CLAIM_SUPPLEMENT_PRIME_BRIDGE_ONE_SHOT.md",
+      "raw_table_row": "| AEPB-N2 | A three-qutrit boundary exactly realizes the full infinite arithmetic TFD | REFUTED | Infinite Schmidt rank and a strictly positive finite-rank approximation deficit |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "AEPB-05",
       "key": "AEPB-05",
       "line": 15,
@@ -14719,6 +16279,16 @@
       "namespace": "PRIME_CLOCK_RESONANCE",
       "path": "docs/CLAIM_SUPPLEMENT_PRIME_CLOCK_RESONANCE.md",
       "raw_table_row": "| PRK-11 | Near-maximal coherence forces the starting phase into finitely many exponentially narrow source-defined arcs | PROVED PAPER; exact finite center/radius and shifted-source controls, see adversarial dossier | Requires normalized deficit O(1/D) or smaller; actual selected-phase avoidance remains OPEN |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "PRK-OPEN",
+      "key": "PRK-OPEN",
+      "line": 25,
+      "namespace": "PRIME_CLOCK_RESONANCE",
+      "path": "docs/CLAIM_SUPPLEMENT_PRIME_CLOCK_RESONANCE.md",
+      "raw_table_row": "| PRK-OPEN | All fixed nonzero h: authentic W_p(h)=o(D) on a covering family, or selected J decay / prescribed-scale trimmed collision saving | UNVERIFIED | The next lemma must distinguish true U0=0 and cross-time residues from the passing countercontrols |",
       "registered": true
     },
     {
@@ -17713,12 +19283,72 @@
     },
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "SCF-RH",
+      "key": "SCF-RH",
+      "line": 19,
+      "namespace": "SOURCE_FIELD_INVERSE_LIMIT",
+      "path": "docs/CLAIM_SUPPLEMENT_SOURCE_FIELD_INVERSE_LIMIT.md",
+      "raw_table_row": "| SCF-RH | Genuine Tate/Suzuki high K sign at a=1/2 and some high sector at each finite a; actual ALL-radius low Schur signs remain unknown | INHERITED SOURCE theorem + UNVERIFIED proof gate | Cannot classify RH as Simple, IdealHard or Fucked without a separate suitable proof/probe |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "SCF-10",
       "key": "SCF-10",
       "line": 20,
       "namespace": "SOURCE_FIELD_INVERSE_LIMIT",
       "path": "docs/CLAIM_SUPPLEMENT_SOURCE_FIELD_INVERSE_LIMIT.md",
       "raw_table_row": "| SCF-10 | Fixed source law `G_n=L_n L_n^*` with `L=I+tS, |t|<1` is compatible at all n and satisfies whole Hilbert (Gsucceq(1-|t|)^2I) by one finite recursive proof | PROVED CLASSICAL / exact rational finite calibration (SYNTHETIC) | Demonstrates lawful SimpleField property completion, NOT a source factorization for original Weil |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "SCF-TATE1",
+      "key": "SCF-TATE1",
+      "line": 23,
+      "namespace": "SOURCE_FIELD_INVERSE_LIMIT",
+      "path": "docs/CLAIM_SUPPLEMENT_SOURCE_FIELD_INVERSE_LIMIT.md",
+      "raw_table_row": "| SCF-TATE1 | For genuine p, Bruhat-Schwartz functions supported p^-M Zp and constant on p^N cosets have complex dimension p^(M+N) | CLASSICAL local harmonic analysis, exact source-tested finite chart | Finite dimension does NOT make arbitrary complex scalars computable, or Qp a finite carrier |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "SCF-TATE3",
+      "key": "SCF-TATE3",
+      "line": 24,
+      "namespace": "SOURCE_FIELD_INVERSE_LIMIT",
+      "path": "docs/CLAIM_SUPPLEMENT_SOURCE_FIELD_INVERSE_LIMIT.md",
+      "raw_table_row": "| SCF-TATE3 | Zp is inverse limit of finite residue rings but S(Qp) is filtered direct limit of finite support/constancy charts | CLASSICAL TATE source/type distinction | Inverse/direct limits cannot be silently swapped; global adelic tests still infinite |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "SCF-TATE6",
+      "key": "SCF-TATE6",
+      "line": 26,
+      "namespace": "SOURCE_FIELD_INVERSE_LIMIT",
+      "path": "docs/CLAIM_SUPPLEMENT_SOURCE_FIELD_INVERSE_LIMIT.md",
+      "raw_table_row": "| SCF-TATE6 | Source support/constancy refinements interchange under Fourier; exact cyclic-character sums kill forbidden dual cells | CLASSICAL / source-typed proof and finite oracle | Finite diagrams source-correct, not global Weil all-test positivity |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "SCF-TATE8",
+      "key": "SCF-TATE8",
+      "line": 27,
+      "namespace": "SOURCE_FIELD_INVERSE_LIMIT",
+      "path": "docs/CLAIM_SUPPLEMENT_SOURCE_FIELD_INVERSE_LIMIT.md",
+      "raw_table_row": "| SCF-TATE8 | Genuine ramified chi(-3) p=3 coarse unit report is zero but fine Fourier k=1 is sqrt(-3)/3 with norm² 1/3 | CLASSICAL source-specific PROVED EXACT via PR103 Q(sqrt(-3)) | Repairs sigma/probe gap, does not prove real place/Gamma Weil sign |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "SCF-TATE9",
+      "key": "SCF-TATE9",
+      "line": 28,
+      "namespace": "SOURCE_FIELD_INVERSE_LIMIT",
+      "path": "docs/CLAIM_SUPPLEMENT_SOURCE_FIELD_INVERSE_LIMIT.md",
+      "raw_table_row": "| SCF-TATE9 | Any two distinct f,g in S(Qp) belong to a common finite support/constancy chart and one genuine coset indicator test separates them by (c_j-d_j)p^-N !=0 | PROVED CLASSICAL elementary local Haar; exact real p3 source control | Requires ALL exact conductor/coset probes and source evaluations; coarse observers and physical tools may lack access |",
       "registered": true
     },
     {
@@ -18379,6 +20009,26 @@
       "namespace": "SPECTRAL_BOUNDARY_KRYLOV",
       "path": "docs/CLAIM_SUPPLEMENT_SPECTRAL_BOUNDARY_KRYLOV.md",
       "raw_table_row": "| SBK-07 | The source-boundary moment Hankel matrices H_r=(mu_(i+j)) have exact determinants `prod_(j=1)^(r-1) g_j^(2(r-j))` for r≤n and det H_(n+1)=0. Rank measures minimal observable depth; a connected dark graph can have smaller visible Krylov rank | CLASSICAL GRAM/KRYLOV / PAPER PROVED + exact finite independent tests. Arbitrarily small positive minors defeat uncalibrated noisy-rank claims |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "SBK-N1",
+      "key": "SBK-N1",
+      "line": 14,
+      "namespace": "SPECTRAL_BOUNDARY_KRYLOV",
+      "path": "docs/CLAIM_SUPPLEMENT_SPECTRAL_BOUNDARY_KRYLOV.md",
+      "raw_table_row": "| SBK-N1 | Exact/noiseless injectivity implies uniform topology reconstruction from arbitrarily noisy finite boundary samples on all positive conductance chains | REFUTED. Weak but positive extra coupling eps gives response difference below eps² across every s≥0 while depth differs |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "SBK-N2",
+      "key": "SBK-N2",
+      "line": 15,
+      "namespace": "SPECTRAL_BOUNDARY_KRYLOV",
+      "path": "docs/CLAIM_SUPPLEMENT_SPECTRAL_BOUNDARY_KRYLOV.md",
+      "raw_table_row": "| SBK-N2 | Full boundary response or sum of glued DtN maps uniquely identifies independent hidden subsystems | REFUTED. Dark modes, gauge/similarity and arbitrary parallel splitting of a positive constant remain |",
       "registered": true
     },
     {
@@ -19943,6 +21593,36 @@
     },
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "TRD-K4",
+      "key": "TRD-K4",
+      "line": 15,
+      "namespace": "TATE_REFLECTION_DIODE",
+      "path": "docs/CLAIM_SUPPLEMENT_TATE_REFLECTION_DIODE.md",
+      "raw_table_row": "| TRD-K4 | Source-first low-jet/global-Poisson positive feature contraction on all Weil tests | **UNVERIFIED / RH-HARD** | Do not promote unitary local factors or central contact into original source-derived global sign |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "TRD-PARITY",
+      "key": "TRD-PARITY",
+      "line": 16,
+      "namespace": "TATE_REFLECTION_DIODE",
+      "path": "docs/CLAIM_SUPPLEMENT_TATE_REFLECTION_DIODE.md",
+      "raw_table_row": "| TRD-PARITY | Original Weil OU/contact/true prime2 commute with log-axis parity; negative sinh polar term is ZERO on even f and positive cosh polar ZERO on odd f | CLASSICAL source parity algebra and independently SHA checked | Not all-test signed positivity by itself |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "TRD-P6",
+      "key": "TRD-P6",
+      "line": 19,
+      "namespace": "TATE_REFLECTION_DIODE",
+      "path": "docs/CLAIM_SUPPLEMENT_TATE_REFLECTION_DIODE.md",
+      "raw_table_row": "| TRD-P6 | PR109 gprime source yields zero-shift R0<847/80 I15 given high K/140 | PROVED ANALYTIC using true source and zero-shift variational argument | Coarse norm bound cannot certify low short A-R0; contiguity-based K rank-two boundary formula cannot be reused |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "TSF-01",
       "key": "TSF-01",
       "line": 7,
@@ -19989,6 +21669,26 @@
       "namespace": "TATE_SUZUKI_FOURIER_HIGH",
       "path": "docs/CLAIM_SUPPLEMENT_TATE_SUZUKI_FOURIER_HIGH.md",
       "raw_table_row": "| TSF-11N | Bound-only sufficient matrix \\(A−121/100 I\\prec-187/200 I\\) from \\(\\|G\\|<11/40\\) | PROVED OBSTRUCTION TO THAT SUFFICIENT TEST | Does not show the true \\(A−R_0\\) negative |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "TSF-A",
+      "key": "TSF-A",
+      "line": 15,
+      "namespace": "TATE_SUZUKI_FOURIER_HIGH",
+      "path": "docs/CLAIM_SUPPLEMENT_TATE_SUZUKI_FOURIER_HIGH.md",
+      "raw_table_row": "| TSF-A | For every finite real radius a>0 and target L≥0, finite moment rank r(a,L) exists with genuine original \\(Q_\\zeta(f)>L\\|f\\|²\\) on all first-r-moment-null tests | PROVED ANALYTIC through original finite true-prime upper budget, divergent real Gamma harmonic sum and factorial/Taylor estimate | Only symbolic enormous finite cutoffs for generic a, NOT efficient low sign or RH |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "TSF-A6",
+      "key": "TSF-A6",
+      "line": 16,
+      "namespace": "TATE_SUZUKI_FOURIER_HIGH",
+      "path": "docs/CLAIM_SUPPLEMENT_TATE_SUZUKI_FOURIER_HIGH.md",
+      "raw_table_row": "| TSF-A6 | At every finite radius there exists finite high Suzuki \\(Q_rG_aQ_r\\succeq LQ_rK_aQ_r\\); potential finite low Schur Feshbach after source-local \\(g'\\in L1\\) | PROVED ANALYTIC source bridge; further radius-specific bounds uncomputed | All-radii **low** Schur signs remain RH-hard |",
       "registered": true
     },
     {
@@ -20199,6 +21899,46 @@
       "namespace": "TATE_WEIGHTED_BESSEL_FOUR",
       "path": "docs/CLAIM_SUPPLEMENT_TATE_WEIGHTED_BESSEL_FOUR.md",
       "raw_table_row": "| WB4-14 | True zero-shift response \\(0\\preceq R_0\\prec121/32 I_4\\); low sign remains 4×4, parity 2+2 | PROVED source PR109 variational bound | Crude 3.78125 norm is too weak to prove S0=A−R0 positive |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "WB4-C3",
+      "key": "WB4-C3",
+      "line": 15,
+      "namespace": "TATE_WEIGHTED_BESSEL_FOUR",
+      "path": "docs/CLAIM_SUPPLEMENT_TATE_WEIGHTED_BESSEL_FOUR.md",
+      "raw_table_row": "| WB4-C3 | For ALL genuine source u∈mean-zero derivative H, \\(\\langle u,Gu\\rangle>-(649/160)\\|P_4u\\|²\\) | PROVED analytic source G norm, original high positivity and zero-shift variational inequality | Defect supported only in four LOW moment coordinates |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "WB4-SCAN",
+      "key": "WB4-SCAN",
+      "line": 18,
+      "namespace": "TATE_WEIGHTED_BESSEL_FOUR",
+      "path": "docs/CLAIM_SUPPLEMENT_TATE_WEIGHTED_BESSEL_FOUR.md",
+      "raw_table_row": "| WB4-SCAN | Actual signed original 4×4 Galerkin stage J32/J64 computed as rigorous outward-rational 2×2 parity determinant interval tests | SOURCE EXECUTABLE; any PSD/negative status scoped to finite J and positive omitted Gamma | Finite-J negative determinant cannot be promoted to completed original negative Weil witness |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "WB4-C6",
+      "key": "WB4-C6",
+      "line": 20,
+      "namespace": "TATE_WEIGHTED_BESSEL_FOUR",
+      "path": "docs/CLAIM_SUPPLEMENT_TATE_WEIGHTED_BESSEL_FOUR.md",
+      "raw_table_row": "| WB4-C6 | Original Legendre low P1..P4 correction is exactly a positive Hermitian quadratic of first four moments (pairings −2m0,−12m1,3m0−60m2,30m1−280m3) | PROVED exact integration by parts / complex rational polynomial cross-check | Exposed **added** correction is NOT original unmodified Weil positivity |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "WB4-LOW",
+      "key": "WB4-LOW",
+      "line": 21,
+      "namespace": "TATE_WEIGHTED_BESSEL_FOUR",
+      "path": "docs/CLAIM_SUPPLEMENT_TATE_WEIGHTED_BESSEL_FOUR.md",
+      "raw_table_row": "| WB4-LOW | True original low 4×4 Galerkin matrix A32 has negative (P2,P4) determinant; A64 has both 2×2 parity blocks strictly PD; omitted genuine Gamma modes PSD so **complete unshifted low A∞ is strictly PD** | PROVED rigorous original signed outward-rational intervals / gamma completion | This is **NOT** the shorted A∞−R0, and does not prove first-window all-test positivity or RH |",
       "registered": true
     },
     {
@@ -20743,6 +22483,56 @@
     },
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "TBF-01",
+      "key": "TBF-01",
+      "line": 5,
+      "namespace": "TRANSPORTED_GAMMA_BOUNDARY",
+      "path": "docs/CLAIM_SUPPLEMENT_TRANSPORTED_GAMMA_BOUNDARY.md",
+      "raw_table_row": "| TBF-01 unrestricted Gamma OU convolution and translation commute | CLASSICAL/PAPER PROVED | kernel depends on x-y, so exact translation failure would refute |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "TBF-01B",
+      "key": "TBF-01B",
+      "line": 6,
+      "namespace": "TRANSPORTED_GAMMA_BOUNDARY",
+      "path": "docs/CLAIM_SUPPLEMENT_TRANSPORTED_GAMMA_BOUNDARY.md",
+      "raw_table_row": "| TBF-01B transported-window form naturality | PAPER PROVED; finite Lean difference-form lemma | shift source window and source value independently |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "TBF-02",
+      "key": "TBF-02",
+      "line": 7,
+      "namespace": "TRANSPORTED_GAMMA_BOUNDARY",
+      "path": "docs/CLAIM_SUPPLEMENT_TRANSPORTED_GAMMA_BOUNDARY.md",
+      "raw_table_row": "| TBF-02 first-prime single-Gamma-rung boundary commutator factorizes into rank four | PAPER PROVED + rational two-route control | missed exterior path, wrong exponential, rank not four |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "TBF-03",
+      "key": "TBF-03",
+      "line": 8,
+      "namespace": "TRANSPORTED_GAMMA_BOUNDARY",
+      "path": "docs/CLAIM_SUPPLEMENT_TRANSPORTED_GAMMA_BOUNDARY.md",
+      "raw_table_row": "| TBF-03 exact even/odd boundary parity wedges, rank two each | PAPER PROVED + rational control | parity cross-packet interaction, wrong signs |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "TBF-04",
+      "key": "TBF-04",
+      "line": 9,
+      "namespace": "TRANSPORTED_GAMMA_BOUNDARY",
+      "path": "docs/CLAIM_SUPPLEMENT_TRANSPORTED_GAMMA_BOUNDARY.md",
+      "raw_table_row": "| TBF-04 original n=2, log2, first Gamma source hypotheses | SHA-PINNED GATE | fake composite impulse, altered source |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "TWA-01",
       "key": "TWA-01",
       "line": 13,
@@ -20893,6 +22683,66 @@
     },
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "UPS-01",
+      "key": "UPS-01",
+      "line": 7,
+      "namespace": "UNIT_PRIME_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_UNIT_PRIME_SUCC.md",
+      "raw_table_row": "| UPS-01 Flat edge potential and V_p S=S^p V_p | CLASSICAL, PAPER PROVED | Lawful S and genuine prime V_p; no mixed-path overcount |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "UPS-02",
+      "key": "UPS-02",
+      "line": 8,
+      "namespace": "UNIT_PRIME_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_UNIT_PRIME_SUCC.md",
+      "raw_table_row": "| UPS-02 Two constructions of Psi_s in ell2 | CLASSICAL, PAPER PROVED | Re(s)>1/2, vector convergence, not bounded whole-product convergence |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "UPS-03",
+      "key": "UPS-03",
+      "line": 9,
+      "namespace": "UNIT_PRIME_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_UNIT_PRIME_SUCC.md",
+      "raw_table_row": "| UPS-03 Prime-P squared tail bound and scalar unit-to-nonunit ratio | CLASSICAL, PAPER PROVED / finite EXACT CHECK | Hilbert for Re(s)>1/2; scalar sum for Re(s)>1; integer exponents in code |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "UPS-04",
+      "key": "UPS-04",
+      "line": 10,
+      "namespace": "UNIT_PRIME_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_UNIT_PRIME_SUCC.md",
+      "raw_table_row": "| UPS-04 Logarithmic H has compact [H,S] but noncompact [H,V_p] | CLASSICAL, PAPER PROVED | Proper domain; not unitary equivalence |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "UPS-05",
+      "key": "UPS-05",
+      "line": 11,
+      "namespace": "UNIT_PRIME_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_UNIT_PRIME_SUCC.md",
+      "raw_table_row": "| UPS-05 Bost-Connes partition connection | CLASSICAL REFERENCE | Diagonal Hamiltonian/partition only, not full KMS system |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "UPS-06",
+      "key": "UPS-06",
+      "line": 12,
+      "namespace": "UNIT_PRIME_SUCC",
+      "path": "docs/CLAIM_SUPPLEMENT_UNIT_PRIME_SUCC.md",
+      "raw_table_row": "| UPS-06 Fake composite V_6; wrong S/V commute; false RH upgrade | REFUTED interpretations | Source counterexamples; no signed-Weil conclusion |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "UPT-01",
       "key": "UPT-01",
       "line": 7,
@@ -20979,6 +22829,16 @@
       "namespace": "UNIT_PRIME_TATE_BRIDGE",
       "path": "docs/CLAIM_SUPPLEMENT_UNIT_PRIME_TATE_BRIDGE.md",
       "raw_table_row": "| UPT-09 | Rational diagonal adelic norm-one gauge | CLASSICAL + exact rational product formula | Dirichlet coefficient at unit 1 is a different object |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "UPT-NO",
+      "key": "UPT-NO",
+      "line": 16,
+      "namespace": "UNIT_PRIME_TATE_BRIDGE",
+      "path": "docs/CLAIM_SUPPLEMENT_UNIT_PRIME_TATE_BRIDGE.md",
+      "raw_table_row": "| UPT-NO | Composite V6, wrong Haar, rescaled Gaussian, false Schwartz cutoff, fake chi4 source, pure/Gibbs identity, and RH promotion | REFUTED interpretations, explicit negative controls | Retain falsifiers and provenance |",
       "registered": true
     },
     {
@@ -22033,6 +23893,26 @@
     },
     {
       "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ZSH-SHAPES",
+      "key": "ZSH-SHAPES",
+      "line": 15,
+      "namespace": "ZENO_SHAPES",
+      "path": "docs/CLAIM_SUPPLEMENT_ZENO_SHAPES.md",
+      "raw_table_row": "| ZSH-SHAPES | RESEARCH ARCHITECTURE / parts classical | Atlas of induction, Cauchy, Banach, domain order, inverse limits, compactness, sheaf descent, operator/function topology, measure/Fubini, complex analysis, variational/spectral, Tauberian, formal proof. Not an asserted universal categorical completeness theorem |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
+      "bare_id": "ZSH-RH",
+      "key": "ZSH-RH",
+      "line": 17,
+      "namespace": "ZENO_SHAPES",
+      "path": "docs/CLAIM_SUPPLEMENT_ZENO_SHAPES.md",
+      "raw_table_row": "| ZSH-RH | UNVERIFIED (RH-equivalent) | All-test nonnegative depth of original Suzuki completed Weil; computable structural approximation rate alone does not prove it |",
+      "registered": true
+    },
+    {
+      "authority": "UNCLASSIFIED_RAW; read original text",
       "bare_id": "ZS-01",
       "key": "ZS-01",
       "line": 7,
@@ -22283,9 +24163,9 @@
     }
   ],
   "coverage": {
-    "claim_rows_found": 2063,
+    "claim_rows_found": 2251,
     "claim_supplements_scanned": 216,
-    "registered_claim_rows": 1929,
+    "registered_claim_rows": 2117,
     "registered_namespace_count": 180,
     "source_documents_found": 5430
   },
@@ -55009,6 +56889,15 @@
     "NO EXACT NAMESPACE for WPI-09 at docs/CLAIM_SUPPLEMENT_WAVEFRONT_INFLATION_PRIOR.md:15",
     "NO EXACT NAMESPACE for WPI-10 at docs/CLAIM_SUPPLEMENT_WAVEFRONT_INFLATION_PRIOR.md:16",
     "NO EXACT NAMESPACE for WPI-11 at docs/CLAIM_SUPPLEMENT_WAVEFRONT_INFLATION_PRIOR.md:18",
+    "REGISTERED NAMESPACE UNDER-CATALOGUED: ARITHMETIC_RESONANCE id_count=28 catalogued=6",
+    "REGISTERED NAMESPACE UNDER-CATALOGUED: BLACK_SUN_BS id_count=32 catalogued=16",
+    "REGISTERED NAMESPACE UNDER-CATALOGUED: CLASSICAL_HAAR_CLOCK id_count=8 catalogued=0",
+    "REGISTERED NAMESPACE UNDER-CATALOGUED: CLASSICAL_UNIT_ORIGIN id_count=8 catalogued=0",
+    "REGISTERED NAMESPACE UNDER-CATALOGUED: MINIATURE_CARRIER id_count=10 catalogued=0",
+    "REGISTERED NAMESPACE UNDER-CATALOGUED: NO_GHOST id_count=19 catalogued=18",
+    "REGISTERED NAMESPACE UNDER-CATALOGUED: PRIME_CLOCK_PROJECTION id_count=10 catalogued=0",
+    "REGISTERED NAMESPACE UNDER-CATALOGUED: PRIME_COMPLETION_OBSTRUCTIONS id_count=7 catalogued=0",
+    "REGISTERED NAMESPACE UNDER-CATALOGUED: SUZUKI_MARKOV_GLUING id_count=10 catalogued=0",
     "UNREGISTERED CLAIM SUPPLEMENT: docs/CLAIM_SUPPLEMENT_ACTIVE_BOUNDARY_BARRIERS.md",
     "UNREGISTERED CLAIM SUPPLEMENT: docs/CLAIM_SUPPLEMENT_ALL_RANK_ADELIC.md",
     "UNREGISTERED CLAIM SUPPLEMENT: docs/CLAIM_SUPPLEMENT_APOLLO.md",

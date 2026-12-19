@@ -16,6 +16,10 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 CLAIM_ROW = re.compile(r"^\|\s*([A-Z][A-Z0-9]*-([0-9]{1,4}[A-Z]?))\s*\|")
+# Wider fallback (Bibliotheca audit, Main XXXII): hyphenated or bold registered prefixes, alphanumeric
+# suffixes and IDs followed by a title in the same cell. Used only when CLAIM_ROW fails and only for a
+# prefix registered for that very supplement, so it cannot invent namespaces.
+CLAIM_ROW_WIDE = re.compile(r"^\|\s*(?:\*\*)?([A-Z][A-Z0-9]*(?:-[A-Z][A-Z0-9]*)*)-([0-9A-Z]{1,6})(?:\*\*)?(?=[\s|*])")
 HEADING = re.compile(r"^#{1,2}\s+(.+?)\s*$")
 SOURCE_DIRS = ("research", "handoffs", "formal")
 
@@ -83,14 +87,19 @@ def build(root: Path) -> dict:
             warnings.append(f"UNREGISTERED CLAIM SUPPLEMENT: {rel}")
         for lineno, line in enumerate(content.splitlines(), 1):
             match = CLAIM_ROW.match(line)
-            if not match:
-                continue
-            bare = match.group(1)
-            prefix, suffix = bare.rsplit("-", 1)
+            if match:
+                bare = match.group(1)
+                prefix, suffix = bare.rsplit("-", 1)
+            else:
+                wide = CLAIM_ROW_WIDE.match(line)
+                if not wide or wide.group(1) not in {n.get("bare_prefix") for n in reg}:
+                    continue
+                prefix, suffix = wide.group(1), wide.group(2)
+                bare = f"{prefix}-{suffix}"
             valid = [n for n in reg if n.get("bare_prefix") == prefix]
             if len(valid) == 1:
                 n = valid[0]
-                key = f"{n['fq_prefix']}-{suffix.zfill(2)}"
+                key = f"{n['fq_prefix']}-{suffix.zfill(2) if suffix.isdigit() else suffix}"
                 ns = n["namespace"]
                 recognized = True
             else:
@@ -98,6 +107,8 @@ def build(root: Path) -> dict:
                 ns = None
                 recognized = False
                 warnings.append(f"NO EXACT NAMESPACE for {bare} at {rel}:{lineno}")
+            if key in seen and not match:
+                continue  # wide-fallback variant row (e.g. "HC-04 NEG") of an ID already catalogued
             if key in seen:
                 warnings.append(f"DUPLICATE CLAIM KEY {key} at {rel}:{lineno}")
             seen.add(key)
@@ -105,6 +116,12 @@ def build(root: Path) -> dict:
                            "registered": recognized, "path": rel, "line": lineno,
                            "raw_table_row": line.strip(),
                            "authority": "UNCLASSIFIED_RAW; read original text"})
+    rows_per_ns = Counter(c["namespace"] for c in claims if c["namespace"])
+    for n in registry.get("namespaces", []):
+        expected = n.get("id_count") or 0
+        if expected and rows_per_ns.get(n["namespace"], 0) < expected:
+            warnings.append(f"REGISTERED NAMESPACE UNDER-CATALOGUED: {n['namespace']} "
+                            f"id_count={expected} catalogued={rows_per_ns.get(n['namespace'], 0)}")
     for src in sorted(pathmap):
         if not (root / src).is_file():
             warnings.append(f"REGISTERED SOURCE MISSING IN WORKTREE: {src}")

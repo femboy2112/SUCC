@@ -40,6 +40,10 @@ jobs:
         run: python -m pip install -e ".[test]"
       - name: Verify source Git blob provenance
         run: python scripts/verify_provenance.py
+      - name: Verify mathematics catalog is current (Bibliotheca B8)
+        run: python scripts/build_math_memory.py --check
+      - name: Verify Principia source index (Bibliotheca B8)
+        run: python docs/principia/registry.py --check
       - name: Verify Academic Main VII ancestry, namespaces and admitted propositions
         run: |
           python scripts/academic_main_vii_gate.py > "$RUNNER_TEMP/academic-main-vii.json"
