@@ -1,0 +1,164 @@
+{
+  "windows": [
+    {
+      "clock": 32,
+      "seed_kind": "literal_DU_roundtrip",
+      "decoded_coefficients": [
+        2,
+        1,
+        1
+      ],
+      "real_entries": 10,
+      "noise_budget": "1/179359981764608",
+      "noisy_exact_recovery": true,
+      "holdout_force_clocks": 17,
+      "max_lattice_rounding_error_upper_ppb": 1,
+      "post_gamma_D": "7/16",
+      "C_at_t_3_over_4": "397629/2446096"
+    },
+    {
+      "clock": 64,
+      "seed_kind": "literal_DU_roundtrip",
+      "decoded_coefficients": [
+        2,
+        1,
+        1
+      ],
+      "real_entries": 10,
+      "noise_budget": "1/2546745955319808",
+      "noisy_exact_recovery": true,
+      "holdout_force_clocks": 17,
+      "max_lattice_rounding_error_upper_ppb": 1,
+      "post_gamma_D": "7/16",
+      "C_at_t_3_over_4": "397629/2446096"
+    },
+    {
+      "clock": 128,
+      "seed_kind": "literal_DU_roundtrip",
+      "decoded_coefficients": [
+        2,
+        1,
+        1
+      ],
+      "real_entries": 10,
+      "noise_budget": "1/38333925294080000",
+      "noisy_exact_recovery": true,
+      "holdout_force_clocks": 17,
+      "max_lattice_rounding_error_upper_ppb": 1,
+      "post_gamma_D": "7/16",
+      "C_at_t_3_over_4": "397629/2446096"
+    },
+    {
+      "clock": 32,
+      "seed_kind": "alternative_native_polynomial",
+      "decoded_coefficients": [
+        3,
+        1,
+        1
+      ],
+      "real_entries": 10,
+      "noise_budget": "1/179359981764608",
+      "noisy_exact_recovery": true,
+      "holdout_force_clocks": 17,
+      "max_lattice_rounding_error_upper_ppb": 1,
+      "post_gamma_D": "77/180",
+      "C_at_t_3_over_4": "30213810672650294301/184290709190952816400"
+    },
+    {
+      "clock": 64,
+      "seed_kind": "alternative_native_polynomial",
+      "decoded_coefficients": [
+        3,
+        1,
+        1
+      ],
+      "real_entries": 10,
+      "noise_budget": "1/2546745955319808",
+      "noisy_exact_recovery": true,
+      "holdout_force_clocks": 17,
+      "max_lattice_rounding_error_upper_ppb": 1,
+      "post_gamma_D": "77/180",
+      "C_at_t_3_over_4": "30213810672650294301/184290709190952816400"
+    },
+    {
+      "clock": 128,
+      "seed_kind": "alternative_native_polynomial",
+      "decoded_coefficients": [
+        3,
+        1,
+        1
+      ],
+      "real_entries": 10,
+      "noise_budget": "1/38333925294080000",
+      "noisy_exact_recovery": true,
+      "holdout_force_clocks": 17,
+      "max_lattice_rounding_error_upper_ppb": 1,
+      "post_gamma_D": "77/180",
+      "C_at_t_3_over_4": "30213810672650294301/184290709190952816400"
+    },
+    {
+      "clock": 64,
+      "seed_kind": "same_source_moving_seed",
+      "decoded_coefficients": [
+        2,
+        1,
+        1
+      ],
+      "real_entries": 10,
+      "noise_budget": "1/2546745955319808",
+      "noisy_exact_recovery": true,
+      "holdout_force_clocks": 17,
+      "max_lattice_rounding_error_upper_ppb": 1,
+      "post_gamma_D": "7/16",
+      "C_at_t_3_over_4": "397629/2446096"
+    },
+    {
+      "clock": 64,
+      "seed_kind": "earlier_common_mark",
+      "decoded_coefficients": [
+        2,
+        1,
+        1
+      ],
+      "real_entries": 10,
+      "noise_budget": "1/2546745955319808",
+      "noisy_exact_recovery": true,
+      "holdout_force_clocks": 17,
+      "max_lattice_rounding_error_upper_ppb": 1,
+      "post_gamma_D": "7/16",
+      "C_at_t_3_over_4": "397629/2446096"
+    }
+  ],
+  "aggregate_native_family": {
+    "clock": 32,
+    "unique": 6544,
+    "collisions": 0,
+    "unique_root_energies": 6544,
+    "min_root_gap": "985622677119894005483/158423762469778183846522454400",
+    "nearest_gap_coefficients": [
+      [
+        12,
+        9,
+        10
+      ],
+      [
+        21,
+        3,
+        0
+      ]
+    ],
+    "literal_root_gap": "2376992830097597005915727/158423762469778183846522454400",
+    "seed": 0,
+    "marks": 0,
+    "literal_coefficients": [
+      2,
+      1,
+      1
+    ]
+  },
+  "source_collision_virtual_moment_gap": "75523563922377800859498034457959998607141425935615377384105417702967029867047508214118703238967926300750336/1299598579984154593507822424544262701568882331059669746751159642117183694208871988071077803161692898204834903695312525",
+  "scale_gauge_delta_C": "0",
+  "nontrivial_delta_C_at_t_3_over_4": "31251906/18927429625",
+  "post_gamma_clock_metric_difference": "-7/180",
+  "aggregate_gram_collision": true
+}
