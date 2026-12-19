@@ -1,0 +1,454 @@
+{
+  "actual_source_solenoid": {
+    "carry_checks": 256,
+    "first_two_forcing_vectors": [
+      [
+        "-131/96",
+        "2159/480"
+      ],
+      [
+        "-2249/6720",
+        "121631/262080"
+      ]
+    ],
+    "forcing_vector_determinant": "489731/561600",
+    "limit": "Algebraic transport only; no actual dense orbit certificate.",
+    "noncollinear_forcing": true,
+    "phase_checks": 1024,
+    "selected_identity": true,
+    "source_steps": 64
+  },
+  "atom_lifts": [
+    [
+      1,
+      [
+        "1/2",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "1/2"
+      ]
+    ],
+    [
+      2,
+      [
+        "1/2",
+        "0"
+      ],
+      [
+        "0",
+        "1/2"
+      ]
+    ],
+    [
+      3,
+      [
+        "1/4",
+        "1/4"
+      ],
+      [
+        "-1/4",
+        "1/4"
+      ]
+    ],
+    [
+      4,
+      [
+        "1/4",
+        "0"
+      ],
+      [
+        "-1/4",
+        "0"
+      ]
+    ],
+    [
+      5,
+      [
+        "1/8",
+        "1/8"
+      ],
+      [
+        "-1/8",
+        "-1/8"
+      ]
+    ],
+    [
+      6,
+      [
+        "1/8",
+        "0"
+      ],
+      [
+        "0",
+        "-1/8"
+      ]
+    ],
+    [
+      7,
+      [
+        "1/16",
+        "1/16"
+      ],
+      [
+        "1/16",
+        "-1/16"
+      ]
+    ],
+    [
+      8,
+      [
+        "1/16",
+        "0"
+      ],
+      [
+        "1/16",
+        "0"
+      ]
+    ]
+  ],
+  "coefficient_comparisons": 128,
+  "finite_field_checks": [
+    {
+      "cm_orientations": 0,
+      "homomorphism_pairs": 16,
+      "image": 2,
+      "p": 3,
+      "points": 4
+    },
+    {
+      "cm_orientations": 2,
+      "homomorphism_pairs": 64,
+      "image": 4,
+      "p": 5,
+      "points": 8
+    },
+    {
+      "cm_orientations": 0,
+      "homomorphism_pairs": 64,
+      "image": 4,
+      "p": 7,
+      "points": 8
+    },
+    {
+      "cm_orientations": 2,
+      "homomorphism_pairs": 64,
+      "image": 4,
+      "p": 13,
+      "points": 8
+    },
+    {
+      "cm_orientations": 2,
+      "homomorphism_pairs": 256,
+      "image": 8,
+      "p": 17,
+      "points": 16
+    },
+    {
+      "cm_orientations": 0,
+      "homomorphism_pairs": 400,
+      "image": 10,
+      "p": 19,
+      "points": 20
+    },
+    {
+      "cm_orientations": 2,
+      "homomorphism_pairs": 1600,
+      "image": 20,
+      "p": 29,
+      "points": 40
+    },
+    {
+      "cm_orientations": 2,
+      "homomorphism_pairs": 1600,
+      "image": 20,
+      "p": 37,
+      "points": 40
+    },
+    {
+      "cm_orientations": 2,
+      "homomorphism_pairs": 1024,
+      "image": 16,
+      "p": 41,
+      "points": 32
+    },
+    {
+      "cm_orientations": 0,
+      "homomorphism_pairs": 1936,
+      "image": 22,
+      "p": 43,
+      "points": 44
+    },
+    {
+      "cm_orientations": 2,
+      "homomorphism_pairs": 5184,
+      "image": 36,
+      "p": 61,
+      "points": 72
+    },
+    {
+      "cm_orientations": 2,
+      "homomorphism_pairs": 6400,
+      "image": 40,
+      "p": 73,
+      "points": 80
+    }
+  ],
+  "forcing_comparisons": 128,
+  "gaussian_character_checks": [
+    {
+      "character_orders": {
+        "1": 1,
+        "2": 1
+      },
+      "depth": 1,
+      "kernel": 2
+    },
+    {
+      "character_orders": {
+        "1": 1,
+        "2": 3
+      },
+      "depth": 2,
+      "kernel": 4
+    },
+    {
+      "character_orders": {
+        "1": 1,
+        "2": 3,
+        "4": 4
+      },
+      "depth": 3,
+      "kernel": 8
+    },
+    {
+      "character_orders": {
+        "1": 1,
+        "2": 3,
+        "4": 12
+      },
+      "depth": 4,
+      "kernel": 16
+    },
+    {
+      "character_orders": {
+        "1": 1,
+        "2": 3,
+        "4": 12,
+        "8": 16
+      },
+      "depth": 5,
+      "kernel": 32
+    },
+    {
+      "character_orders": {
+        "1": 1,
+        "2": 3,
+        "4": 12,
+        "8": 48
+      },
+      "depth": 6,
+      "kernel": 64
+    },
+    {
+      "character_orders": {
+        "1": 1,
+        "2": 3,
+        "4": 12,
+        "8": 48,
+        "16": 64
+      },
+      "depth": 7,
+      "kernel": 128
+    },
+    {
+      "character_orders": {
+        "1": 1,
+        "2": 3,
+        "4": 12,
+        "8": 48,
+        "16": 192
+      },
+      "depth": 8,
+      "kernel": 256
+    }
+  ],
+  "limits": "finite exact assertions; no normality, RH, Collatz convergence, or novelty certification",
+  "omega_64_certifies_positive_steps_from": 11,
+  "orientation_mutation_first_mismatch": 2,
+  "orientation_mutation_values": [
+    "0",
+    "-1/8"
+  ],
+  "packet_checks": {
+    "affine_controls": [
+      {
+        "checked_pairs": 16,
+        "mean_scale": "1/3",
+        "multiplier": 1
+      },
+      {
+        "checked_pairs": 16,
+        "mean_scale": "1",
+        "multiplier": 3
+      },
+      {
+        "checked_pairs": 16,
+        "mean_scale": "5/3",
+        "multiplier": 5
+      },
+      {
+        "checked_pairs": 16,
+        "mean_scale": "7/3",
+        "multiplier": 7
+      },
+      {
+        "checked_pairs": 16,
+        "mean_scale": "11/3",
+        "multiplier": 11
+      }
+    ],
+    "censored_prefixes": 13,
+    "complete_run_pairs": 66,
+    "prefix_depth": 12,
+    "prefixes": 4096
+  },
+  "solenoid_carry_checks": {
+    "binary_carry_mutation_rejected": true,
+    "depths": [
+      {
+        "carry_comparisons": 8,
+        "depth": 1,
+        "impulse_orbits": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "joint_seams_orbit": 2,
+        "phase_comparisons": 24,
+        "single_seam_orbit": 2,
+        "states": 2
+      },
+      {
+        "carry_comparisons": 16,
+        "depth": 2,
+        "impulse_orbits": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "joint_seams_orbit": 4,
+        "phase_comparisons": 48,
+        "single_seam_orbit": 2,
+        "states": 4
+      },
+      {
+        "carry_comparisons": 32,
+        "depth": 3,
+        "impulse_orbits": [
+          4,
+          4,
+          2,
+          4
+        ],
+        "joint_seams_orbit": 8,
+        "phase_comparisons": 96,
+        "single_seam_orbit": 4,
+        "states": 8
+      },
+      {
+        "carry_comparisons": 64,
+        "depth": 4,
+        "impulse_orbits": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "joint_seams_orbit": 16,
+        "phase_comparisons": 192,
+        "single_seam_orbit": 4,
+        "states": 16
+      },
+      {
+        "carry_comparisons": 128,
+        "depth": 5,
+        "impulse_orbits": [
+          8,
+          8,
+          4,
+          8
+        ],
+        "joint_seams_orbit": 32,
+        "phase_comparisons": 384,
+        "single_seam_orbit": 8,
+        "states": 32
+      },
+      {
+        "carry_comparisons": 256,
+        "depth": 6,
+        "impulse_orbits": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "joint_seams_orbit": 64,
+        "phase_comparisons": 768,
+        "single_seam_orbit": 8,
+        "states": 64
+      },
+      {
+        "carry_comparisons": 512,
+        "depth": 7,
+        "impulse_orbits": [
+          16,
+          16,
+          8,
+          16
+        ],
+        "joint_seams_orbit": 128,
+        "phase_comparisons": 1536,
+        "single_seam_orbit": 16,
+        "states": 128
+      },
+      {
+        "carry_comparisons": 1024,
+        "depth": 8,
+        "impulse_orbits": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "joint_seams_orbit": 256,
+        "phase_comparisons": 3072,
+        "single_seam_orbit": 16,
+        "states": 256
+      }
+    ],
+    "one_plus_one_depth_3": [
+      0,
+      0,
+      1
+    ],
+    "signed_carry_trace": [
+      [
+        "1",
+        "-1"
+      ],
+      [
+        "0",
+        "-1"
+      ],
+      [
+        "-1",
+        "0"
+      ]
+    ]
+  },
+  "status": "PASS"
+}

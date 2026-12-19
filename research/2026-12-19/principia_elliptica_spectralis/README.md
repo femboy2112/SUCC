@@ -1,0 +1,17 @@
+# PRINCIPIA ELLIPTICA SPECTRALIS — the recursive elliptic solenoid
+
+2026-12-19 · Research draft, additive packet. Base Main XXXI, 58fc90ef24ef75d0dd070b023979db06a1524b5d. **Do not merge automatically.** Main XXXII consolidation is independently staged in #975 (head observed bd8057da3893a0463e8fba99db27d59565ef2a0d); neither that PR nor its donors, historical archives, core, global ledger or registry are modified here. This is a prospective post-consolidation donor, not part of the frozen #933–#973 batch.
+
+## Entry points
+
+- [ELLIPTIC_SOLENOID.md](ELLIPTIC_SOLENOID.md): paper proofs, typed source bridges, controls and surviving obligations.
+- [CLAIMS.md](CLAIMS.md): local ledger for later safe catalog registration.
+- [probe.py](probe.py): exact Gaussian rational arithmetic, finite-field maps, source-compiler comparison, character and carry probes.
+- [RECEIPT.json](RECEIPT.json): reproducible exact finite outputs.
+- [VALIDATION.md](VALIDATION.md): execution record and limitations.
+
+The maintainer's intuition (2026-12-19 chat): preserve the hole while recursively folding the bounded loop into the branch; expose a spectral scalar rather than discard the fold; connect recursive clocks by a solenoid, so a completed coarse cycle transmits an impulse to the next. The model's construction makes that precise with the smooth unit elliptic curve and Gaussian complex multiplication. **The two genuine BBP coefficient atoms are realized as inverse tangent lifts of the SAME degree-two elliptic geometry, one reflected and one holomorphic.** The inverse-limit solenoid carries Gaussian-adic digits; its seam monodromy acts by exact characters. A lone real clock cannot sample its complete two-dimensional kernel. The two Oily source clocks are retained separately, not conflated.
+
+No priority claim for classical elliptic curves, isogenies, complex multiplication, solenoids, Pontryagin duality, p-adic arithmetic or Fourier analysis. No proof of pi normality, RH, Collatz convergence, physical unification or efficient arbitrary computation. A tangent representation of the BBP coefficient generator is not an arithmetic orbit cancellation theorem. All new proposed identifications remain scoped in CLAIMS.md.
+
+**Source-selected extension:** §8 retains both BBP atom outputs in actual rational arithmetic lanes, not an arbitrary extra phase. Their analytic boundary constants are −log(2)/8 and pi/16+log(2)/8. The resulting complex zero-seed recurrence lifts exactly to the solenoid; selected pi arithmetic is the sum character h(1−i). Depth 8k retains an exact delayed forcing history. Full solenoid equidistribution is equivalent to the original pair's joint torus Weyl problem, stronger as a test family than pi-only cancellation. No decay theorem claimed.
