@@ -1,0 +1,27 @@
+PACKET='principia_oleo_chemiae'; PR=960
+DEST='docs/CLAIM_SUPPLEMENT_BBP_* (OC-01..05 arithmetic); OC-06/07 to physical-model appendix'
+R='/home/claude/scratch/A3/chk960.py'
+CLAIMS=[
+dict(local_id='OC-01',kind='theorem',line=36,statement='BBP force r(N)=P(N)/D(N), P=120N^2-89N+16, D=(2N-1)(4N-1)(8N-7)(8N-3); r is a 2-adic isometry (v2(r(x)-r(y))=v2(x-y)) onto Z_2; unique continuous steady chronology F_2(x)=sum_j 16^j r(x-j) on Z_2 with U_N=F_2(N)-16^N F_2(0); with k=2N-1, Collatz t(k)=3N-1 appears in r(N)=4/(4k-3)-1/(4k+1)-t(k)/[k(2k+1)].',
+ domain='2-adic integers; BBP recurrence',quantifiers='all x,y in Z_2 (universal, analytic)',repo_status='DISCLOSED / PROVED',audited='REDISCOVERY',agrees=False,
+ disagree='The 2-adic isometry of r (difference quotient 120(x+y)-89), the steady series F(t)=sum 16^j r(t-j) and U_N=F(N)-16^N F(0) are already on main: DSI-1..4 (inherited by research/2026-11-02/carrier_hbar_bridge HBR-01, commit d43c69f7), research/2026-11-03/causal_lorentz_gluing/PROOFS.md:59-65, research/2026-11-15/bbp_circle_2adic_defect/THEOREMS.md BC-3. OC-01 re-derives them without citation; the Collatz-numerator rewriting is the only new element.',
+ proof='odd unit difference quotient of P, even of D; residue-permutation surjectivity; contraction series.',rechecked=True,recheck=R+': P/D identity N<300; isometry for all pairs x<y<120.',
+ notes='Collatz numerator appearance is an algebraic rewriting, not a dynamical identification (repo says so).',deps=['principia_chemiae:CHM-04']),
+dict(local_id='OC-02',kind='theorem',line=87,statement='In k=2N-1: r=(60k^2+31k+3)/[2k(2k+1)(4k-3)(4k+1)]; numerator is onto isometry of Z_3 with unique 3-adic root rho=6 mod 9; v3(r)=v3(k-rho)-v3(k)-v3(k+1/2)-v3(k-3/4)-v3(k+1/4); no continuous Z_3 interpolation of U_N exists.',
+ domain='3-adic valuation of BBP force',quantifiers='all N without pole',repo_status='DISCLOSED / PROVED',audited='ORIGINAL_PROVED',rechecked=True,recheck=R+': rational form identity N<300 (root location not separately rechecked).',deps=['principia_oleo_chemiae:OC-01']),
+dict(local_id='OC-03',kind='theorem',line=120,statement='First ternary births: N_a=(3^a+7)/8 (a even), (3^a+1)/4 (a odd); v3(U_N)>-a for N<N_a, v3(U_{N_a})=-a, 3^a U_{N_a}=1 mod 3.',
+ domain='zero-seeded BBP clock',quantifiers='all a>=1 (universal, analytical proof)',repo_status='PROVED',audited='ORIGINAL_PROVED',rechecked=True,recheck=R+': exact for a=1..7 (N up to 547).',deps=['principia_oleo_chemiae:OC-02']),
+dict(local_id='OC-04',kind='theorem',line=163,statement='N_{2m}=1+(9^m-1)/8 is a 2-adic isometry in m; for any b and residue s mod 2^b infinitely many even-depth births have U=s mod 2^b with v3=-2m (no finite binary mark suppresses ternary births); accelerated Collatz gaps g_N=1+v2(3N-1) at births: even births cover all g>=1, odd births a=2m+1 have g=2+v2(m+1); U_N mod 2 = N mod 2.',
+ domain='BBP/Collatz common index',quantifiers='universal',repo_status='PROVED',audited='ORIGINAL_PROVED',rechecked=True,recheck=R+': gap formula m<5, isometry m<5, parity N<300.',
+ notes='"Refutes bounded continuous projection binary->ternary" is a correct no-go (REFUTED-in-domain per repo).',deps=['principia_oleo_chemiae:OC-01','principia_oleo_chemiae:OC-03']),
+dict(local_id='OC-05',kind='construction',line=221,statement='At first birth N=N_a, b=(3^a U_N) mod 3^a unit; 16 has order 3^{a-1} mod 3^a, units = {+-b16^j}; unique J mod 3^{a-1} with y_N=(-1)^{g_N} b 16^J mod 3^a (OC-SEAM), compiled digit by digit. OC-05b extends to arbitrary N via historical depth A and active depth d.',
+ domain='(Z/3^a)^*',quantifiers='every a, every N',repo_status='PROVED',audited='ORIGINAL_PROVED',
+ notes='Mathematically: Z_3^* = {+-1} x (1+3Z_3) with 16 a topological generator of 1+3Z_3 — classical structure; the "seam" is a discrete-log readout. Status fine; content is CLASSICAL group structure applied to labels; no dynamical identification.',deps=['principia_oleo_chemiae:OC-03','principia_oleo_chemiae:OC-04']),
+dict(local_id='OC-06',kind='construction',line=310,statement='Declared paired Hilbert model on l2(Z/M)^{x2}, M=3^{a-1}: total-character Haar projector P_0 = diagonal-matching projector; H_c=(2-S-S*)+(1-P_0) has unique ground |B_a>, gap min(1,4sin^2(pi/M)).',
+ hypotheses=['declared Hilbert pairing and unit weights'],repo_status='PROVED CONDITIONAL',audited='CONDITIONAL',deps=['principia_oleo_chemiae:OC-05']),
+dict(local_id='OC-07',kind='theorem',line=367,statement='H_g=(2-T1-T1*)+(2-T2-T2*)-gP_0, g>0: unique positive ground (M>=3); relative eigencondition 1=(g/M)sum_l[4-4cos(2pi l/M)-E]^{-1}; limit E_inf(g)=4-sqrt(16+g^2); l2(Z) bound state phi(r)=Ce^{-kappa|r|}, sinh kappa=g/4.',
+ hypotheses=['attractive sign and coefficient g DECLARED'],repo_status='PROVED CONDITIONAL',audited='CONDITIONAL',agrees=True,
+ notes='Rank-one (Koster-Slater) bound state on discrete Laplacian: classical lattice computation (1D delta-potential tight-binding). Repo labels attraction declared.',rechecked=True,recheck='limit algebra: g/sqrt((4-E)^2-16)=1 => E=4-sqrt(16+g^2) checked by hand.',deps=['principia_oleo_chemiae:OC-06']),
+dict(local_id='OC-08',kind='obligation',line=472,statement='Boundary: common N is an authenticated index, not a continuous map between completions; Collatz, pi normality, physical helium/hydrogen, alpha, ER=EPR open; next: derive sign/size of neutrality interaction; transport estimates surviving unbounded ternary births.',
+ repo_status='OPEN',audited='PHYSICAL_INTERPRETATION'),
+]

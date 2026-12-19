@@ -1,0 +1,15 @@
+PACKET='principia_rigiditatis_cohaerentiae'; PR=970
+DEST='docs/CLAIM_SUPPLEMENT_PI_* (coherence ladder; van der Corput form)'
+CLAIMS=[
+dict(local_id='C1',kind='identity',line=57,statement='Oriented dipole d_i=e(vy_i)-e(vx_i)=2i e(v(x_i+y_i)/2)sin(pi v(y_i-x_i)); F_v=(2B)^{-1}sum d_i=(Phi_B(0,v)-Phi_B(v,0))/2 with Phi_B(a,b)=B^{-1}sum e(ax_i+by_i); C_0=2-2Re Phi_B(-v,v); lag correlator C_h has four signed legs.',
+ repo_status='disclosed',audited='ORIGINAL_PROVED',notes='Elementary identities; correct.',deps=['principia_rigiditatis_originis:O1']),
+dict(local_id='C2',kind='theorem',line=94,statement='|C_h-K_h(v)|<=4h/B+(14|v|/40B)sum_{i<B-h}[(16^{Ah}+1)/N_i^2+(16^{Ch}+1)/M_i^2] with mixed ladder K_h(v)=Phi(0,v(16^{Ch}-1))+Phi(v(16^{Ah}-1),0)-Phi(-v,v16^{Ch})-Phi(v16^{Ah},-v); on log horizon L_B=floor(log_16 B/(2max(A,C))) error O(log B/B+|v|B^{-3/2}); weak limits of the edge measure are invariant joinings of (16^A x,16^C y).',
+ repo_status='disclosed',audited='ORIGINAL_PROVED',notes='u_{n+Dh}=16^{Dh}u_n+R, |R|<=(16^{Dh}+1)/(40n^2). Note: L_B is extremely small in practice (e.g. word (3,2): A=32, L_B>1 needs B>16^64); finite instances vacuous (VALIDATION says so).',deps=['principia_rigiditatis_cohaerentiae:C1','principia_rigiditatis_operis_relativi:R1']),
+dict(local_id='C3',kind='corollary',line=134,statement='Fejér/van der Corput: 4|F_v|^2<=(1+(L-1)/B)[C_0/L+(2/L)sum_{h<L}(1-h/L)Re C_h]; with L=L_B: 4|F_v|^2<=(2-2RePhi(-v,v))/L_B+(2/L_B)sum(1-h/L_B)Re K_h(v)+o(1); if |F_v|>=eps persistently then >=eps^2 L_B/4 lags have Re K_h(v)>=eps^2; no universal continuous coboundary (T-fixed point x=0, y=1/(16^C-1)).',
+ repo_status='disclosed',audited='CLASSICAL',agrees=False,disagree='The ladder inequality is exactly van der Corput\'s inequality (difference lemma) applied to the dipole sequence; correct but classical. The novelty is only the specific two-rate K_h substitution (NEW_COMBINATION).',
+ deps=['principia_rigiditatis_cohaerentiae:C2']),
+dict(local_id='C4',kind='counterexample',line=232,statement='For any finite family of late word-(3,2) windows (B>=8) and any prefix p, cut k, binary precision b: one rational force edit delta in {2^b m/L, gcd(L,6)=1} at clock k preserves prefix, active 3-primary marks, residues mod 2^b and all other forces, yet D_B(xi_delta)>1/2 and Re F_1(xi_delta)>2/5 on every window.',
+ quantifiers='for every finite family there exists an edit (not uniform over infinitely many windows)',repo_status='disclosed',audited='ORIGINAL_PROVED',
+ notes='Valid receipt: no proof from local marks + post-cut recurrence + finite prefix can give selected decay; the full passport (pi) must enter.',deps=['principia_rigiditatis_antifocalis:AF-6','principia_rigiditatis_originis:O3']),
+dict(local_id='COH-OPEN',kind='conjecture',line=288,statement='Source-specific suppression of the positive signed K ladder for the literal zero-seeded history for each fixed v (would imply literal relative-work decay for fixed word).',repo_status='Open',audited='CONJECTURE',deps=['principia_rigiditatis_cohaerentiae:C3','principia_rigiditatis_cohaerentiae:C4']),
+]

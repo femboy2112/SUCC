@@ -1,0 +1,240 @@
+{
+ "agent": "B1",
+ "files_examined": [
+  {
+   "path": "provenance/IMPORT_MANIFEST.json",
+   "commit": "58fc90ef",
+   "level": "read_full+machine"
+  },
+  {
+   "path": "provenance/README.md",
+   "commit": "58fc90ef",
+   "level": "read_full"
+  },
+  {
+   "path": "provenance/cambrian/BUNDLE_MANIFEST.json",
+   "commit": "58fc90ef",
+   "level": "read_full+machine"
+  },
+  {
+   "path": "provenance/cambrian/README.md",
+   "commit": "58fc90ef",
+   "level": "read_full"
+  },
+  {
+   "path": "provenance/cambrian/CAMBRIAN_COMMITS.bundle.base64",
+   "commit": "58fc90ef",
+   "level": "machine_only"
+  },
+  {
+   "path": "scripts/verify_provenance.py",
+   "commit": "58fc90ef",
+   "level": "read_full+run"
+  },
+  {
+   "path": "scripts/build_math_memory.py",
+   "commit": "58fc90ef",
+   "level": "read_full+run"
+  },
+  {
+   "path": "scripts/verify_math_memory_graph.py",
+   "commit": "58fc90ef",
+   "level": "read_full+run"
+  },
+  {
+   "path": "docs/principia/registry.py",
+   "commit": "58fc90ef",
+   "level": "read_full+run"
+  },
+  {
+   "path": "docs/principia/SOURCES.tsv",
+   "commit": "58fc90ef",
+   "level": "machine_only"
+  },
+  {
+   "path": "docs/principia/SOURCE_INDEX.jsonl",
+   "commit": "58fc90ef",
+   "level": "machine_only (via registry.py --check)"
+  },
+  {
+   "path": "docs/principia/REGISTRY.md",
+   "commit": "58fc90ef",
+   "level": "link_check+grep"
+  },
+  {
+   "path": "docs/CLAIM_NAMESPACE_REGISTRY.json",
+   "commit": "58fc90ef",
+   "level": "machine_only (all 180 namespaces, 7 resolved_collisions, principia block)"
+  },
+  {
+   "path": "docs/CLAIM_LEDGER.md",
+   "commit": "58fc90ef",
+   "level": "headings+links+conflict analysis"
+  },
+  {
+   "path": "docs/CLAIM_INDEX.md",
+   "commit": "58fc90ef",
+   "level": "partial (opening, supplement coverage, links)"
+  },
+  {
+   "path": "docs/CLAIM_SUPPLEMENT_*.md (216 files)",
+   "commit": "58fc90ef",
+   "level": "machine_only (row extraction)"
+  },
+  {
+   "path": "docs/math_memory/RELATION_GRAPH.json",
+   "commit": "58fc90ef",
+   "level": "machine_only"
+  },
+  {
+   "path": "docs/math_memory/CLAIM_CATALOG.json",
+   "commit": "58fc90ef",
+   "level": "machine_only (rebuild byte compare)"
+  },
+  {
+   "path": "docs/MAIN_XXVI_PR_DISPOSITIONS.md",
+   "commit": "58fc90ef",
+   "level": "machine_only"
+  },
+  {
+   "path": "docs/BRANCH_ARCHIVE_MANIFEST_2026-10-14.json",
+   "commit": "58fc90ef",
+   "level": "machine_only"
+  },
+  {
+   "path": "docs/ACADEMIC_PR_COVERAGE_MANIFEST_2026-10-15.json",
+   "commit": "58fc90ef",
+   "level": "machine_only"
+  },
+  {
+   "path": "docs/SUCC_MAIN_*_INTEGRATION_MANIFEST_*.json, docs/SUCC_ACADEMIC_MAIN_*_MERGE_COVERAGE.json",
+   "commit": "58fc90ef",
+   "level": "machine_only (pr/head extraction)"
+  },
+  {
+   "path": "docs/integration/main_xxvii/{pr_dispositions.json,PR_DISPOSITIONS.md,check_census.py,path_dispositions.tsv}",
+   "commit": "58fc90ef",
+   "level": "machine_only+run"
+  },
+  {
+   "path": "docs/integration/main_xxviii/{PR_DISPOSITIONS.tsv,OPERATION_PRINCIPIA_ENCYCLOPAEDIA_REPORT.md}",
+   "commit": "58fc90ef",
+   "level": "machine_only + read \u00a72"
+  },
+  {
+   "path": "docs/integration/main_xxix/{PR_DISPOSITIONS.tsv,verify.py}",
+   "commit": "58fc90ef",
+   "level": "machine_only+run"
+  },
+  {
+   "path": "docs/integration/main_xxx/{PR_DISPOSITIONS.tsv,DONORS.tsv,verify.py}",
+   "commit": "58fc90ef",
+   "level": "machine_only+run"
+  },
+  {
+   "path": "docs/integration/main_xxxi/{PR_DISPOSITIONS.tsv,DONORS.tsv,verify.py,CLAIM_AUDIT.md headings}",
+   "commit": "58fc90ef",
+   "level": "machine_only+run"
+  },
+  {
+   "path": "README.md + docs/**/*.md (602 files)",
+   "commit": "58fc90ef",
+   "level": "link_check"
+  },
+  {
+   "path": ".github/workflows/*.yml (143)",
+   "commit": "58fc90ef",
+   "level": "machine_only (trigger/dep classification)"
+  },
+  {
+   "path": "pyproject.toml, lean-toolchain, formal/*/lean-toolchain, formal/*/lake-manifest.json",
+   "commit": "58fc90ef",
+   "level": "read_full"
+  },
+  {
+   "path": "tests/*.py, research/**/test_*.py, scripts/*.py",
+   "commit": "58fc90ef",
+   "level": "static import closure"
+  },
+  {
+   "path": "verify_provenance, verify_math_memory_graph, build_math_memory --check, registry.py --check, 5 registry/namespace test modules",
+   "commit": "c5085e61",
+   "level": "run"
+  },
+  {
+   "path": "all added/modified research/**/*.md (claim-ID extraction), docs/CLAIM_LEDGER.md diff",
+   "commit": "c5085e61",
+   "level": "machine_only"
+  },
+  {
+   "path": "verify_provenance, verify_math_memory_graph, build_math_memory --check, registry.py --check, 5 registry/namespace test modules",
+   "commit": "40399ba0",
+   "level": "run"
+  },
+  {
+   "path": "all added/modified research/**/*.md (claim-ID extraction), docs/CLAIM_LEDGER.md diff",
+   "commit": "40399ba0",
+   "level": "machine_only"
+  },
+  {
+   "path": "verify_provenance, verify_math_memory_graph, build_math_memory --check, registry.py --check, 5 registry/namespace test modules",
+   "commit": "b80f9994",
+   "level": "run"
+  },
+  {
+   "path": "all added/modified research/**/*.md (claim-ID extraction), docs/CLAIM_LEDGER.md diff",
+   "commit": "b80f9994",
+   "level": "machine_only"
+  },
+  {
+   "path": "verify_provenance, verify_math_memory_graph, build_math_memory --check, registry.py --check, 5 registry/namespace test modules",
+   "commit": "677b123a",
+   "level": "run"
+  },
+  {
+   "path": "all added/modified research/**/*.md (claim-ID extraction), docs/CLAIM_LEDGER.md diff",
+   "commit": "677b123a",
+   "level": "machine_only"
+  },
+  {
+   "path": "merged simulation 58fc90ef+40399ba0+c5085e61(resolved)+b80f9994+677b123a: verifiers, 31 namespace tests, 31 new tests/ files, 27 research packet tests, link check",
+   "commit": "scratch tree c07a4a4a",
+   "level": "run"
+  }
+ ],
+ "not_examined": [
+  {
+   "path": "mathematical content of any claim",
+   "reason": "B1 is provenance-only; no statement was audited for truth"
+  },
+  {
+   "path": "full tests/ unittest discover (1080 files)",
+   "reason": "160 files statically need numpy/sympy/mpmath/scipy (not installed); full replay left to the validation lane"
+  },
+  {
+   "path": "Lean builds (formal/**, research/**/*.lean)",
+   "reason": "no Lean toolchain; NOT RUN"
+  },
+  {
+   "path": "research/**/probe.py receipt byte-replays for the 59 off-main packets",
+   "reason": "not in B1 scope; only their unit tests were run"
+  },
+  {
+   "path": "off-main commits other than the four heads: 5a1751c9 (parked note), fa498a61 (atlas WIP), pf3 lanes 35a7ce61 cae35ef9 4862a913 c8fc7ad9, swm audit 343f95e5",
+   "reason": "not in the task list for claim-prefix/verifier runs; counted in the 75-commit tally only"
+  },
+  {
+   "path": "docs/integration/main_xxix/*.tar.gz, wiki.bundle files, pr_deltas.json.gz contents",
+   "reason": "only grepped for 4 dropped blob ids; not unpacked or verified"
+  },
+  {
+   "path": "CLAIM_LEDGER.md body statuses",
+   "reason": "headings, links and the conflict only"
+  },
+  {
+   "path": "external URLs (3292)",
+   "reason": "no network fetch"
+  }
+ ],
+ "notes": "All runs in /home/claude/scratch/B1/wt_* worktrees and the /home/claude/scratch/B1/sim clone; no writes to repo or read-only worktrees."
+}

@@ -1,0 +1,79 @@
+diff --git a/README.md b/README.md
+index 2423fef8..56a10dda 100644
+--- a/README.md
++++ b/README.md
+@@ -34,7 +34,8 @@ The shift from a pair of reports to a joint test has teeth. Even six weights wit
+ | Weakest signed rung R0: binary digit changes of π have positive lower shell density (`limsup Re W_(B,1) < 1`) | **OPEN** |
+ | Original-zero hexadecimal parity balance and parity words | **OPEN** |
+ | π base-16 normality | **OPEN** |
+-| Completed Weil positivity / Riemann hypothesis | **OPEN**, a separate prime–Archimedean program |
++| Completed Weil positivity / Riemann hypothesis | **OPEN on the SUCC route** (RH proved by SUCC: NO), a separate prime–Archimedean program. An external machine-checked proof is recorded, not replayed by SUCC, in [RH handoff](docs/RH_HANDOFF.md) |
++| Selected coherent work bound (Main XXXII stack, #959–#973) | **OPEN**. One inequality stated three ways (RP-05, LR-05, MR-04); a sufficient condition for relative fixed-harmonic decay, not on the TARGET PS spine. See [current frontier](docs/integration/main_xxxii/CURRENT_FRONTIER.md) |
+ 
+ The [selected-pair estimate](docs/principia/SELECTED_PAIR_ESTIMATE.md) pays a sharp deficit of at least $12-16\log 2$ in the unnormalized far sum. The saving vanishes after division by the square of the shell length. The [overlapping-shell obstruction](docs/PI_NORMALITY_FRONTIER.md) rules out one way of treating the complement as nearly stationary. The arithmetic correlations themselves remain unresolved.
+ 
+diff --git a/docs/CLAIM_INDEX.md b/docs/CLAIM_INDEX.md
+index f29713ee..a79fd301 100644
+--- a/docs/CLAIM_INDEX.md
++++ b/docs/CLAIM_INDEX.md
+@@ -2,7 +2,7 @@
+ 
+ ## Current claims by object
+ 
+-[Main XXIX ledger](CLAIM_LEDGER.md) governs the synthesis. [PRINCIPIA source lookup](principia/REGISTRY.md) retrieves original statements by origin and claim. Use [qualified names](CLAIM_NAMESPACE_REGISTRY.json) and [the crosswalk](integration/main_xxix/CONCEPT_CROSSWALK.md) before matching labels from different manuscripts.
++[Claim ledger](CLAIM_LEDGER.md) governs the synthesis (its newest edition is at the head of the file). [PRINCIPIA source lookup](principia/REGISTRY.md) retrieves original statements by origin and claim. Use [qualified names](CLAIM_NAMESPACE_REGISTRY.json) and [the crosswalk](integration/main_xxix/CONCEPT_CROSSWALK.md) before matching labels from different manuscripts.
+ 
+ - [Reciprocity, objective completion and the fellowship](CUCC.md) includes source checks, repair assumptions and the six-cell experiment.
+ - [Motion, curvature and uncertainty](GEOMETRY_FRONTIER.md) separates operator, model and physical claims.
+diff --git a/docs/CLAIM_LEDGER.md b/docs/CLAIM_LEDGER.md
+index af90402e..0db61739 100644
+--- a/docs/CLAIM_LEDGER.md
++++ b/docs/CLAIM_LEDGER.md
+@@ -30,7 +30,7 @@ Research branch based at Main XXXI `58fc90ef`. [Packet](../research/2026-12-16/p
+ 
+ Main XXXI integrates three outstanding draft donor packets (#928 NUMMI, #929 PONTIS EX CUCC, #930 RENORMALIZATIONIS) additively onto Main XXX `4830c1ee` ([donor inventory](integration/main_xxxi/DONORS.tsv)). No donor file is edited. The [Main XXXI claim audit](integration/main_xxxi/CLAIM_AUDIT.md) is authoritative for the operative status and wording of donor claims. A per-packet adversarial audit (21 independent reviewers) found all 21 ledgers consistent with their theorems and zero overclaim or caution flags; all 52 donor probes reproduce at rc 0 and all 11 SHA256SUMS manifests verify. The integration round's own research is [PRINCIPIA SYNTHESIS XXXI](../research/2026-12-14/principia_synthesis_xxxi/MANUSCRIPT.md) (prefix SX).
+ 
+-Identifiers are path-qualified. Sixteen new bare prefixes (PA, CH, MM, PV, FP from #928; CJ, CY, DS, DI, GA, IF, LA, OR, PX, TA, VA from #929) reuse an existing prefix and are cited by packet path ([collisions](integration/main_xxxi/CLAIM_AUDIT.md#identifier-collisions)); NM, MI, PU, PY, RN and SX are collision-free. No earlier row changes status. Universal positive Collatz convergence, nontrivial cycle exclusion, π base-16 normality, R0, the Riemann hypothesis (`RH_PROVED` = NO), self-consistent semiclassical gravity, physical ER=EPR, traversability and quantum gravity remain **OPEN**.
++Identifiers are path-qualified. Sixteen new bare prefixes (PA, CH, MM, PV, FP from #928; CJ, CY, DS, DI, GA, IF, LA, OR, PX, TA, VA from #929) reuse an existing prefix and are cited by packet path ([collisions](integration/main_xxxi/CLAIM_AUDIT.md#identifier-collisions-resolve-by-packet-path-no-renumbering)); NM, MI, PU, PY, RN and SX are collision-free. No earlier row changes status. Universal positive Collatz convergence, nontrivial cycle exclusion, π base-16 normality, R0, the Riemann hypothesis (`RH_PROVED` = NO), self-consistent semiclassical gravity, physical ER=EPR, traversability and quantum gravity remain **OPEN**.
+ 
+ | Reference | Scope and verdict | Proof, control and next test |
+ |---|---|---|
+diff --git a/docs/CLAIM_NAMESPACE_REGISTRY.json b/docs/CLAIM_NAMESPACE_REGISTRY.json
+index d8f89eb6..396bd511 100644
+--- a/docs/CLAIM_NAMESPACE_REGISTRY.json
++++ b/docs/CLAIM_NAMESPACE_REGISTRY.json
+@@ -2636,7 +2636,7 @@
+         "principia (#930 RENORMALIZATIONIS)",
+         "principia (SYNTHESIS_XXXI)"
+       ],
+-      "resolution": "Main XXXI renumbers no identifier. Sixteen new packet prefixes reuse an existing bare prefix: PA, CH, MM, PV, FP (donor #928); CJ, CY, DS, DI, GA, IF, LA, OR, PX, TA, VA (donor #929). Resolve each by packet path and origin via docs/principia/SOURCE_INDEX.jsonl (key: origin, original_path, one_based_line); search within the origin. Six new prefixes are collision-free: NM, MI, PU, PY (#928/#929), RN (#930) and SX (SYNTHESIS_XXXI). The full collision table with earlier sources is in docs/integration/main_xxxi/CLAIM_AUDIT.md#identifier-collisions.",
++      "resolution": "Main XXXI renumbers no identifier. Sixteen new packet prefixes reuse an existing bare prefix: PA, CH, MM, PV, FP (donor #928); CJ, CY, DS, DI, GA, IF, LA, OR, PX, TA, VA (donor #929). Resolve each by packet path and origin via docs/principia/SOURCE_INDEX.jsonl (key: origin, original_path, one_based_line); search within the origin. Six new prefixes are collision-free: NM, MI, PU, PY (#928/#929), RN (#930) and SX (SYNTHESIS_XXXI). The full collision table with earlier sources is in docs/integration/main_xxxi/CLAIM_AUDIT.md#identifier-collisions-resolve-by-packet-path-no-renumbering.",
+       "integrity_note": "Genuine distinct-meaning Principia collisions, not renames. e.g. #929 orbitarum OR (integer Collatz cycle capacity) vs principia_originis OR (prehistory); #929 pontis_ex_cucc PX (arithmetic TFD) vs principia_convolutionis PX; #929 vacui VA (modular obstruction) vs the earlier 2026-12-09 principia_vacui VA. Shared bare IDs denote unrelated claims with different provenance and evidence; never merge identities or assert shared evidence. All four Main XXXI origins are research-only draft families; no headline status (Collatz, pi, RH, ER=EPR) is promoted."
+     }
+   ]
+diff --git a/docs/integration/main_xxxi/CLAIM_AUDIT.md b/docs/integration/main_xxxi/CLAIM_AUDIT.md
+index 92b545ec..7cee4e3e 100644
+--- a/docs/integration/main_xxxi/CLAIM_AUDIT.md
++++ b/docs/integration/main_xxxi/CLAIM_AUDIT.md
+@@ -136,7 +136,7 @@ primary sources before altering canonical documentation.
+ | Operation caution | Finding |
+ |---|---|
+ | Universal Collatz OPEN; rational-word counts not integer-cycle counts | Respected (RN-74 OPEN; OR-04 `Pi_0` integrality; `19/5` countermodel). |
+-| Local/central descent is not original-source descent; smaller-unit not smaller-root | Respected (RN-71 guard, RN-72 `27/31` controls, OR `31`-off-central). |
++| Local/central descent is not original-source descent; smaller-unit not smaller-root | Respected (RN-20 guard, RN-72 `27/31` controls, OR `31`-off-central). |
+ | pi base-16 normality OPEN; no normality from mixing/entropy/affinity | Respected (DI-04/05/07; countermodels retained). |
+ | RH stays NO; no completed Weil from a positive auxiliary form; no zero positions as inputs | Respected (PV-10 necessity-only; PA "not rename Weil positivity"; hypothetical-zero witness only). |
+ | No physical ER=EPR, traversability, spacetime emergence, mass calibration | Respected (PX-01/09/10 negative results; all OPEN). |
+diff --git a/docs/principia/REGISTRY.md b/docs/principia/REGISTRY.md
+index 328b5a59..ccc27cb2 100644
+--- a/docs/principia/REGISTRY.md
++++ b/docs/principia/REGISTRY.md
+@@ -15,7 +15,7 @@ The [frozen source table](SOURCES.tsv) now distinguishes **284 origins**. Main X
+ | Where is the positive Nyman–Beurling reachability form? | `python docs/principia/registry.py --pr 928 PV-03` |
+ | Where is the sharpened exact-transport gate (research round)? | `python docs/principia/registry.py --origin SYNTHESIS_XXXI SX-01` |
+ 
+-**Main XXXI identifier collisions.** Main XXXI renumbers no identifier. Sixteen reused bare prefixes are cited by packet path: **PA, CH, MM, PV, FP** (#928) and **CJ, CY, DS, DI, GA, IF, LA, OR, PX, TA, VA** (#929). Six are collision-free: **NM, MI, PU, PY, RN, SX**. For example `python docs/principia/registry.py --pr 929 OR-01` returns the orbitarum central-descent theorem, not the unrelated `principia_originis` OR. The full table with earlier sources is in the [claim audit](../integration/main_xxxi/CLAIM_AUDIT.md#identifier-collisions) and [namespace contract](../CLAIM_NAMESPACE_REGISTRY.json).
++**Main XXXI identifier collisions.** Main XXXI renumbers no identifier. Sixteen reused bare prefixes are cited by packet path: **PA, CH, MM, PV, FP** (#928) and **CJ, CY, DS, DI, GA, IF, LA, OR, PX, TA, VA** (#929). Six are collision-free: **NM, MI, PU, PY, RN, SX**. For example `python docs/principia/registry.py --pr 929 OR-01` returns the orbitarum central-descent theorem, not the unrelated `principia_originis` OR. The full table with earlier sources is in the [claim audit](../integration/main_xxxi/CLAIM_AUDIT.md#identifier-collisions-resolve-by-packet-path-no-renumbering) and [namespace contract](../CLAIM_NAMESPACE_REGISTRY.json).
+ 
+ ## Finding a source in Main XXX
+ 

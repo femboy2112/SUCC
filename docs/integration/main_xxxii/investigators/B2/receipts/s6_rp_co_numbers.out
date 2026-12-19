@@ -1,0 +1,12 @@
+RP01 |Gamma_L|=5^(L-1): True
+RP01 product frequencies distinct (Parseval exact) j<=3: True
+RP01 2eta t-(19/12)t^2 == 29eta^2/48: True  1/(1-t^2)<=4/3 for t<=1/2: True
+C4: 1/2<a<1/2+1e-8: True
+C4: max other phase a/16 < 1/31: True
+C4: P(1/2)=1,P(0)=4: True True  P(a)= 0.9999999997671694
+C4: min_other P - P(a) > 3/2 : True 1.5624999998981366
+C4: bound 4-46/31-(1+46e-8) > 3/2: True
+C4: floor(B/2)/B>=7/16 for 8<=B<=10^4: True
+C4: (3/2)(7/16)-92/1000>1/2: True   (1.96/2)(7/16)-7/1000>2/5: True
+C4: 1-(7/31)^2/2 > 0.97: True ; cos(2pi a)<-0.99999 (float): -1.0
+LR06 x_N const=256/65535: True  M=3(N+1)/8 ≡1 mod4 phases const 1/65535: True [9, 21, 33, 45, 57, 69]

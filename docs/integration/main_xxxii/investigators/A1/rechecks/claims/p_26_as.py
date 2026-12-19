@@ -1,0 +1,24 @@
+SLUG='stack941/actionis_stressus'; PACKET='research/2026-12-17/principia_actionis_stressus'
+COMMIT='c1b56ef9'; BRANCH='PR#941 (stack)'; PR=941
+PATH=PACKET+'/MANUSCRIPT.md'; DOM='common-null alterations of the BBP P/Q histories, conductor-priced actions sum g_t^2 e_t^2, circle Green/rank stress on prime-birth cuts'
+TESTS=['tests (per README)']; RECEIPTS=[PACKET+'/certificate.json']
+DEST='docs/CLAIM_SUPPLEMENT_* ; AS collides with main AS-* (ravel-prime-ladder, alias_valve, aperturae_spectralis) and is reused by tenacitatis'
+CL=[
+dict(lid='AS-01',kind='lemma',line=7,st='Common-null alterations e_n=j_n/g_n; conductor action A=sum j_t^2 with Delta A^P>=A/10 for t>=4 (TR-05); exact local action must retain integer winding innovations m_t-b m_{t-1} (circle lift alone is inadmissible).',dom='BBP pi',rs='PROVED LOCAL',as_='ORIGINAL_PROVED',dep=['stack940/rigiditatis_transversae:TR-05']),
+dict(lid='AS-02',kind='identity',line=33,st='AS-HODGE: A=D^2/G+||l-(D/G)u||^2 with forward propagator Gram K^+; exact sewing D1^2/G1+D2^2/G2=D^2/G+G/(G1G2)(D1-kappa G1 D/G)^2 (G=kappa^2G1+G2).',rs='PROVED LOCAL, real Hilbert relaxation',as_='ORIGINAL_PROVED',rck=True,rn='sewing identity verified exactly on 200 random rational cases.',note='Standard Schur-complement/Kalman-type completion of squares.'),
+dict(lid='AS-03',kind='lemma',line=51,st='Reverse decomposition delta_n=b^{n-N}delta_N+z_n, backward kernel 0<=K^-_{n,m}<=b^{-|n-m|}/[(b^2-1)(2M+1)^2]; AS-TAIL sum|z_n|^2<=A/[(b-1)^2(2B+1)^2]; winding capacity (N-B)log b nats erased by fractional snapshots.',rs='PROVED LOCAL',as_='ORIGINAL_PROVED'),
+dict(lid='AS-04',kind='theorem',line=71,st='Historical action-stress theorem: sqrt(X_B(v~)^2+L_B)<=X_B(w)+C_B sqrt(A_{B,N}), C_B=sqrt2/[(b-1)(2B+1)sqrt B]; a macroscopic endpoint-compensated stress change eta costs A>=(b-1)^2(2B+1)^2 B eta^2/2 (Omega(B^3)).',dom='BBP pi',rs='PROVED LOCAL',as_='ORIGINAL_PROVED',dep=['frob934/stress_transport:IT-02','frob934/stress_transport:IT-03','stack941/actionis_stressus:AS-03']),
+dict(lid='AS-05',kind='identity',line=111,st='Mixed rail: 2M_t=E^P_t+E^Q_t-D_t with D_t=O(1/B) uniformly; AS-CUCC version of the action-stress inequality for averaged rails.',rs='PROVED LOCAL',as_='ORIGINAL_PROVED',dep=['stack941/actionis_stressus:AS-04','stack939/fibri_nullius:HNR-01']),
+dict(lid='AS-06',kind='theorem',line=131,st='Literal force has finite conductor action; finite relative action iff finitely many edits; a finite edit changes alpha by a rational, and rational translation preserves base-b normality; history count with integer action <=K is <=inf_lambda e^{lambda K}(sum_j e^{-lambda j^2})^N (K=o(N) => o(N) log count).',rs='PROVED LOCAL',as_='ORIGINAL_PROVED',note='Rational-shift invariance of normality is classical (Wall 1949); proof sketch given.'),
+dict(lid='AS-06b',kind='identity',line=143,st='On a prime-birth coset the minimal endpoint-phase action is 9 sum (a_p^*(j))^2; any other lift costs >=9 sum p|h_p| more; uniform average minimum (3/4)sum(p^2-1) ~2B^3/log B.',rs='PROVED LOCAL',as_='ORIGINAL_PROVED',rck=True,rn='centered residue second moment (p^2-1)/12 verified for p=5,7,11,13.'),
+dict(lid='AS-07',kind='counterexample',line=163,st='TR-06 mutant has A_{0,N}=O(N^3/log N)=o(N^3) and sum|e_n|^2=O(N/log N) yet macroscopic selected stress: vanishing normalized action does not imply Green/rank decay.',dom='BBP pi',rs='PROVED LOCAL; shortcut REFUTED',as_='REFUTED',agree=True,dep=['stack940/rigiditatis_transversae:TR-06']),
+dict(lid='AS-08',kind='theorem',line=171,st='TARGET AS: X_B(W)->0 for the literal boundary word W_n={b^{n-2B}C_{2B}} (equivalent to base-16 normality of pi up to O(B^-2)); integer winding screen W_{N-r}=([m_N]_{b^r}+k_N/H_N)/b^r with m_N mod b^B recoverable from (A_N mod b^B, k_N); dropping k_N/H_N costs O(1/B).',
+ dom='BBP pi normality',rs='PROVED identity / OPEN estimate',as_='ORIGINAL_PROVED',agree=True,note='Equivalent reformulation of TARGET PS in terms of the integer endpoint word; the estimate is OPEN.',dep=['stack940/rigiditatis_transversae:TR-04']),
+]
+for c in CL: c['as']=c.pop('as_')
+EDGES=[
+('stack941/actionis_stressus:AS-08','stack940/rigiditatis_transversae:TR-04','equivalent_to','TARGET AS equivalent to TARGET TR / PS',True),
+('stack941/actionis_stressus:AS-04','frob934/stress_transport:IT-02','generalizes','IT work identity applied to compensated histories with winding',True),
+('stack941/actionis_stressus:AS-02','main:research/2026-12-12/principia_actionis:AC','generalizes','upgrades AC finite weighted least-action instrument (MANUSCRIPT.md:47)',False),
+('stack941/actionis_stressus:AS-03','frob934tail/memoriae_causalis:HM-01','equivalent_to','conductor-relative convolution kernel b^{n-t} (HM-01 exponential kernel in log-conductor time) re-derived independently on the stack',False),
+]
