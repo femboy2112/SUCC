@@ -2027,3 +2027,18 @@ Stacked on TR #940 at `61b9c4d2c82a6024544958625f8934e4deeae578`.
 | AS-06b | PROVED LOCAL | Exact prime-birth endpoint-phase coset minimum, strict integer winding lift surcharge, uniform bank action mean (3/4)Σ(p²−1). Not real or global integer minimization outside declared birth bank. |
 | AS-07 | PROVED LOCAL / broader inference REFUTED | TR-06 fixed infinite source has cumulative common conductor action O(N³/log N), raw mean-square edit action O(N/log N) total, zero shell-interior action at witnesses, yet macroscopic selected bias. Unconditioned small-normalized-action⇒decay false on envelope family; literal force gate fails. |
 | AS-08 | PROVED identity and equivalence / OPEN selected bound | Literal action tail O(B^-1); endpoint-compensated stress amplitude error O(B^-2); exact joint binary/odd winding screen, integer word alone error O(B^-1). TARGET AS on the actual winding equivalent to normality. Absolute strict native Hodge sign, TARGET TR/PS, RH-to-BBP and SUCC-native RH remain OPEN. |
+
+## Draft continuation · PRINCIPIA QUANTI CAUSALIS, 2026-12-17
+
+Stacked on AS #941 at `c1b56ef9410d7a02e85afa5ba0dc9001b1908623`; read-only sibling PC/CRST/CM at `40399ba01bef99de29768ad782bfd904f44a6bfa`.
+
+[Packet](../research/2026-12-17/principia_quanti_causalis/README.md) · [proofs](../research/2026-12-17/principia_quanti_causalis/MANUSCRIPT.md) · [validation](../research/2026-12-17/principia_quanti_causalis/VALIDATION.md).
+
+| ID | Status | Scope |
+|---|---|---|
+| AQ-01/02 | PROVED LOCAL | Actual chronological cycle Weyl loop; AS common-null affine radix refinement, inverse character charge and anchor phase; isometries, not surjective at births. |
+| AQ-03 | PROVED CONDITIONAL / stronger inference REFUTED | hbar=1/(2pi) in normalized primitive lifted turn units; loop scale symmetry and integer-winding/sign mutants refute absolute hbar or AS/CM price from holonomy alone. |
+| AQ-04 | PROVED LOCAL / stronger inference REFUTED | Exact fixed-amplitude prime-log wave transport on matched marks independent of RH; composites remain states, unmatched amplitudes cannot be phase-corrected, fake composite changes Euler coefficients. |
+| AQ-05 | PROVED LOCAL | Green-normalized rho is sign tensor exterior b=2 marginal; exact trace C(t)=zeta(2+it)/pi²=(1/6) normalized overlap. Gauge-minimized Green phase Hessian=(1/6) prime occupation covariance; unconstrained high primes give soft modes. No hbar/6 inference. |
+| AQ-06 | PROVED LOCAL | Equal-Haar unit-circumference compliance C_K=(1-K^-2)/6, calibrated point tension 1/C_K, exact birth flow including inherited/born modes. Same phase laws under stiffness rescaling; composite refinement control. |
+| AQ-07 | OPEN | Independently calibrated oriented and positive historical action bridge, selected rigidity, physical units/string dynamics, SUCC-native RH, RH→BBP, π normality, Collatz and EHHS. |
