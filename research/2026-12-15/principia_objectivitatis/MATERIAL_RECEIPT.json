@@ -1,0 +1,517 @@
+{
+  "renormalization": {
+    "N": 1024,
+    "gamma_material_interval": [
+      "591001/200000",
+      "2956119/1000000"
+    ],
+    "extensive_finite_part_interval": [
+      "1921089/1000000",
+      "480761/250000"
+    ],
+    "material_display_interval": [
+      2.955005581022821,
+      2.9561182535753274
+    ],
+    "extensive_display_interval": [
+      1.9210897959039601,
+      1.9230432260797414
+    ]
+  },
+  "graphs": [
+    {
+      "B": 4,
+      "N": 4,
+      "edges": 27,
+      "odd_rails": 12,
+      "local_display": 4.559087537629435,
+      "unsigned_display": 4.5593303865702035,
+      "signed_display": 4.566361781572333,
+      "common_display": 4.559784573527615,
+      "upper_display": 4.571756804187239,
+      "all_odd_primary_same": true,
+      "compliance_ratio_display": 1.3019798571616414,
+      "twist_compliance_ratio_display": 1.478984029801072,
+      "compliance_bound_display": 20.975563614823077
+    },
+    {
+      "B": 8,
+      "N": 8,
+      "edges": 112,
+      "odd_rails": 23,
+      "local_display": 8.495203814409235,
+      "unsigned_display": 8.495237650329878,
+      "signed_display": 8.49770932560263,
+      "common_display": 8.495419148787553,
+      "upper_display": 8.49977712650157,
+      "all_odd_primary_same": true,
+      "compliance_ratio_display": 1.3900840048888565,
+      "twist_compliance_ratio_display": 1.5050224047297498,
+      "compliance_bound_display": 23.73258837035669
+    },
+    {
+      "B": 32,
+      "N": 12,
+      "edges": 505,
+      "odd_rails": 53,
+      "local_display": 12.210470649044012,
+      "unsigned_display": 12.210471137397493,
+      "signed_display": 12.210844072620956,
+      "common_display": 12.210475140408692,
+      "upper_display": 12.210977223299036,
+      "all_odd_primary_same": true,
+      "compliance_ratio_display": 1.4564738677873246,
+      "twist_compliance_ratio_display": 1.594795162407363,
+      "compliance_bound_display": 27.76906648992769
+    }
+  ],
+  "clock": [
+    {
+      "N": 8,
+      "kappa_display": 8.495203814409235,
+      "cases": [
+        {
+          "lambda_": "0",
+          "threshold": "8/3",
+          "stable": true
+        },
+        {
+          "lambda_": "1/8",
+          "threshold": "5",
+          "stable": true
+        },
+        {
+          "lambda_": "1",
+          "threshold": "64/3",
+          "stable": false
+        }
+      ],
+      "lock_log_contrast_display": 3.766831343789874,
+      "equal_grid_log_contrast_display": 0.058856739746716784
+    },
+    {
+      "N": 32,
+      "kappa_display": 33.11117203296861,
+      "cases": [
+        {
+          "lambda_": "0",
+          "threshold": "32/3",
+          "stable": true
+        },
+        {
+          "lambda_": "1/32",
+          "threshold": "21",
+          "stable": true
+        },
+        {
+          "lambda_": "1",
+          "threshold": "1024/3",
+          "stable": false
+        }
+      ],
+      "lock_log_contrast_display": 15.463058797502077,
+      "equal_grid_log_contrast_display": 0.015100643356935622
+    },
+    {
+      "N": 128,
+      "kappa_display": 129.90837371659637,
+      "cases": [
+        {
+          "lambda_": "0",
+          "threshold": "128/3",
+          "stable": true
+        },
+        {
+          "lambda_": "1/128",
+          "threshold": "85",
+          "stable": true
+        },
+        {
+          "lambda_": "1",
+          "threshold": "16384/3",
+          "stable": false
+        }
+      ],
+      "lock_log_contrast_display": 63.05983029139742,
+      "equal_grid_log_contrast_display": 0.0038488665949339244
+    }
+  ],
+  "shells": [
+    {
+      "B": 8,
+      "raw": {
+        "N": 8,
+        "kappa_display": 8.495203814409235,
+        "upper_display": 8.49977712650157,
+        "selected": {
+          "J_display": 0.01676347635512031,
+          "E_display": 1.0728624867277,
+          "gap_display": 6.349478840953835,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.12622242568956396,
+          "gibbs_log_contrast_upper_display": 2.234622584668495,
+          "interior": true,
+          "min_length_display": 0.554174936076947,
+          "uniform_lower_display": 0.554174936076947,
+          "all_rail_stable": true,
+          "all_network_interior_failure": false,
+          "failure_upper_display": 0.5544199565252942
+        },
+        "locked_J_display": 0.16659683768150063,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 1.2544090807242734
+      },
+      "return": {
+        "N": 5,
+        "kappa_display": 5.315426699831514,
+        "upper_display": 5.318303551921523,
+        "selected": {
+          "J_display": 0.019699582365021503,
+          "E_display": 0.4924895591255376,
+          "gap_display": 4.330447581580438,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.09260275467871691,
+          "gibbs_log_contrast_upper_display": 1.6756516827865422,
+          "interior": true,
+          "min_length_display": 0.6640591052917009,
+          "uniform_lower_display": 0.6640591052917009,
+          "all_rail_stable": true,
+          "all_network_interior_failure": false,
+          "failure_upper_display": 0.664240956123545
+        },
+        "locked_J_display": 0.16666537037402598,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 0.7834517564995381
+      }
+    },
+    {
+      "B": 16,
+      "raw": {
+        "N": 16,
+        "kappa_display": 16.468272698681826,
+        "upper_display": 16.470245202048538,
+        "selected": {
+          "J_display": 0.018168740807803306,
+          "E_display": 4.651197646797646,
+          "gap_display": 7.165877405086532,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.28240002439181283,
+          "gibbs_log_contrast_upper_display": 4.263097626815383,
+          "interior": false,
+          "min_length_display": -0.1252686757657214,
+          "uniform_lower_display": -0.1252686757657214,
+          "all_rail_stable": false,
+          "all_network_interior_failure": true,
+          "failure_upper_display": -0.1250905863945134
+        },
+        "locked_J_display": 0.16665076769075765,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 2.590283022837308
+      },
+      "return": {
+        "N": 13,
+        "kappa_display": 13.383606651969801,
+        "upper_display": 13.385211438448527,
+        "selected": {
+          "J_display": 0.009377136245642681,
+          "E_display": 1.5847360255136131,
+          "gap_display": 10.214134600942575,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.11839454556253906,
+          "gibbs_log_contrast_upper_display": 2.7636520341331683,
+          "interior": true,
+          "min_length_display": 0.42200681266586126,
+          "uniform_lower_display": 0.41036054735695343,
+          "all_rail_stable": true,
+          "all_network_interior_failure": false,
+          "failure_upper_display": 0.4220768078647183
+        },
+        "locked_J_display": 0.1666664226125127,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 2.104309338036084
+      }
+    },
+    {
+      "B": 32,
+      "raw": {
+        "N": 32,
+        "kappa_display": 32.455846815282285,
+        "upper_display": 32.456765906799646,
+        "selected": {
+          "J_display": 0.0029485317776650763,
+          "E_display": 3.019296540329038,
+          "gap_display": 26.417253734624207,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.09302518152914611,
+          "gibbs_log_contrast_upper_display": 1.8395477602721808,
+          "interior": true,
+          "min_length_display": 0.5711887444124534,
+          "uniform_lower_display": 0.568221547297531,
+          "all_rail_stable": true,
+          "all_network_interior_failure": false,
+          "failure_upper_display": 0.5712009292478601
+        },
+        "locked_J_display": 0.1666630315434096,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 5.258162344039885
+      },
+      "return": {
+        "N": 29,
+        "kappa_display": 29.414696313770303,
+        "upper_display": 29.415529491541694,
+        "selected": {
+          "J_display": 0.003030455186630748,
+          "E_display": 2.548612811956459,
+          "gap_display": 24.317470689857387,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.0866417452281218,
+          "gibbs_log_contrast_upper_display": 1.9831413801005342,
+          "interior": true,
+          "min_length_display": 0.5431568863406993,
+          "uniform_lower_display": 0.5431568863406993,
+          "all_rail_stable": true,
+          "all_network_interior_failure": false,
+          "failure_upper_display": 0.5431701600874741
+        },
+        "locked_J_display": 0.16666663590039732,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 4.765055846862741
+      }
+    },
+    {
+      "B": 64,
+      "raw": {
+        "N": 64,
+        "kappa_display": 64.44987167715097,
+        "upper_display": 64.45031565303063,
+        "selected": {
+          "J_display": 0.0012016791932181212,
+          "E_display": 4.922077975421424,
+          "gap_display": 54.60571572630812,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.07637011433612699,
+          "gibbs_log_contrast_upper_display": 1.4610207506167499,
+          "interior": true,
+          "min_length_display": 0.6786808540508762,
+          "uniform_lower_display": 0.6786808540508762,
+          "all_rail_stable": true,
+          "all_network_interior_failure": false,
+          "failure_upper_display": 0.6786830982330317
+        },
+        "locked_J_display": 0.16666544121478963,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 10.592060570981511
+      },
+      "return": {
+        "N": 61,
+        "kappa_display": 61.42957850445728,
+        "upper_display": 61.43000169938619,
+        "selected": {
+          "J_display": 0.005253194086554437,
+          "E_display": 19.54713519606906,
+          "gap_display": 22.33530811231916,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.3182017687664231,
+          "gibbs_log_contrast_upper_display": 4.978470148187076,
+          "interior": false,
+          "min_length_display": -0.6744022004101885,
+          "uniform_lower_display": -0.6744022004101885,
+          "all_rail_stable": false,
+          "all_network_interior_failure": true,
+          "failure_upper_display": -0.6743843969825927
+        },
+        "locked_J_display": 0.1666666335682293,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 10.095499370848593
+      }
+    },
+    {
+      "B": 128,
+      "raw": {
+        "N": 128,
+        "kappa_display": 128.44694103043022,
+        "upper_display": 128.4471592674937,
+        "selected": {
+          "J_display": 0.001331778314629609,
+          "E_display": 21.819855906891515,
+          "gap_display": 84.8072292166472,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.16987418041259475,
+          "gibbs_log_contrast_upper_display": 3.311713012331673,
+          "interior": false,
+          "min_length_display": -0.1046856939317206,
+          "uniform_lower_display": -0.1046856939317206,
+          "all_rail_stable": false,
+          "all_network_interior_failure": true,
+          "failure_upper_display": -0.10468347630387151
+        },
+        "locked_J_display": 0.1666663010453361,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 21.259019599181116
+      },
+      "return": {
+        "N": 125,
+        "kappa_display": 125.43686336859669,
+        "upper_display": 125.43707649447026,
+        "selected": {
+          "J_display": 0.0009664520714091874,
+          "E_display": 15.100813615768553,
+          "gap_display": 95.23523613705957,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.12038556731218344,
+          "gibbs_log_contrast_upper_display": 2.193720535821584,
+          "interior": true,
+          "min_length_display": 0.5264861213109855,
+          "uniform_lower_display": 0.5264861213109855,
+          "all_rail_stable": true,
+          "all_network_interior_failure": false,
+          "failure_upper_display": 0.5264869534572776
+        },
+        "locked_J_display": 0.1666666557411376,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 20.76073971693749
+      }
+    },
+    {
+      "B": 256,
+      "raw": {
+        "N": 256,
+        "kappa_display": 256.4454896351166,
+        "upper_display": 256.44559783299195,
+        "selected": {
+          "J_display": 0.0007685659974247811,
+          "E_display": 50.36874120723046,
+          "gap_display": 155.70800722065565,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.19641101907326433,
+          "gibbs_log_contrast_upper_display": 3.5149159932134544,
+          "interior": true,
+          "min_length_display": 0.25278973088038204,
+          "uniform_lower_display": 0.25278973088038204,
+          "all_rail_stable": true,
+          "all_network_interior_failure": false,
+          "failure_upper_display": 0.25279005375250785
+        },
+        "locked_J_display": 0.16666660520609283,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 42.59251369914251
+      },
+      "return": {
+        "N": 253,
+        "kappa_display": 253.44046784172568,
+        "upper_display": 253.44057477212107,
+        "selected": {
+          "J_display": 0.00018011886185937437,
+          "E_display": 11.529228228756693,
+          "gap_display": 230.3820113842123,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.04549085417409229,
+          "gibbs_log_contrast_upper_display": 1.505492905098783,
+          "interior": true,
+          "min_length_display": 0.44262850434684686,
+          "uniform_lower_display": 0.44262850434684686,
+          "all_rail_stable": true,
+          "all_network_interior_failure": false,
+          "failure_upper_display": 0.442628744788606
+        },
+        "locked_J_display": 0.16666666605151942,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 42.093365029983445
+      }
+    },
+    {
+      "B": 512,
+      "raw": {
+        "N": 512,
+        "kappa_display": 512.4447673824646,
+        "upper_display": 512.4448212533327,
+        "selected": {
+          "J_display": 0.00028181756506160944,
+          "E_display": 73.87678377551055,
+          "gap_display": 364.6911998314436,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.1441653436848545,
+          "gibbs_log_contrast_upper_display": 2.164238750331947,
+          "interior": true,
+          "min_length_display": 0.5014613798820884,
+          "uniform_lower_display": 0.5014613798820884,
+          "all_rail_stable": true,
+          "all_network_interior_failure": false,
+          "failure_upper_display": 0.5014614347516975
+        },
+        "locked_J_display": 0.16666664261901754,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 85.25924850964739
+      },
+      "return": {
+        "N": 509,
+        "kappa_display": 509.44226072129914,
+        "upper_display": 509.4423142765753,
+        "selected": {
+          "J_display": 0.00027622224717010444,
+          "E_display": 71.56393601907783,
+          "gap_display": 366.3143886831435,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.14047505284420858,
+          "gibbs_log_contrast_upper_display": 2.8534696653062963,
+          "interior": true,
+          "min_length_display": 0.2563094521664232,
+          "uniform_lower_display": 0.2563094521664232,
+          "all_rail_stable": true,
+          "all_network_interior_failure": false,
+          "failure_upper_display": 0.25630953386926625
+        },
+        "locked_J_display": 0.16666666598407096,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 84.75967794535546
+      }
+    },
+    {
+      "B": 1024,
+      "raw": {
+        "N": 1024,
+        "kappa_display": 1024.4444071128137,
+        "upper_display": 1024.4444339914899,
+        "selected": {
+          "J_display": 0.00027697575697821806,
+          "E_display": 290.430131349192,
+          "gap_display": 443.58414441442983,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.28350013110774985,
+          "gibbs_log_contrast_upper_display": 4.916866575279846,
+          "interior": false,
+          "min_length_display": -0.0011452961332347918,
+          "uniform_lower_display": -0.0011452961332347918,
+          "all_rail_stable": false,
+          "all_network_interior_failure": true,
+          "failure_upper_display": -0.0011452697767002635
+        },
+        "locked_J_display": 0.1666666416226763,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 170.59260083557757
+      },
+      "return": {
+        "N": 1021,
+        "kappa_display": 1021.4431548381534,
+        "upper_display": 1021.4431816380906,
+        "selected": {
+          "J_display": 0.00022774622426023782,
+          "E_display": 237.41200176406656,
+          "gap_display": 546.6191513100204,
+          "hessian_stable": true,
+          "gibbs_log_contrast_lower_display": 0.23242800581754183,
+          "gibbs_log_contrast_upper_display": 4.328836336960147,
+          "interior": false,
+          "min_length_display": -0.02969786903490744,
+          "uniform_lower_display": -0.02969786903490744,
+          "all_rail_stable": false,
+          "all_network_interior_failure": true,
+          "failure_upper_display": -0.029697834222056917
+        },
+        "locked_J_display": 0.16666666531043053,
+        "locked_unstable_all_couplings": true,
+        "locked_gibbs_log_contrast_lower_display": 170.09283372398946
+      }
+    }
+  ]
+}
