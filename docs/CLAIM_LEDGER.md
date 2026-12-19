@@ -1973,3 +1973,24 @@ Formal outside RH/Dirichlet-GRH verification is separately documented (Lean/Math
 joint statement, independent check logs, Rubinstein December 11 outline, Masullo
 December 14 rival status); not SUCC proof credit. No promotion of internal
 RH_PROVED, π normality or universal Collatz. No unverified proof replay asserted.
+
+## Draft continuation · PRINCIPIA FIBRI NULLIUS, 2026-12-17
+
+Stacked on WBT #938 at `68574a105504d3f2fe635bc6969c23e9fa22c3ec`.
+[Packet](../research/2026-12-17/principia_fibri_nullius/README.md) ·
+[proofs](../research/2026-12-17/principia_fibri_nullius/MANUSCRIPT.md) ·
+[archive upgrade map](../research/2026-12-17/principia_fibri_nullius/ARCHIVE_UPGRADE.md) ·
+[validation](../research/2026-12-17/principia_fibri_nullius/VALIDATION.md).
+
+| ID | Status | Claim and scope / gate |
+|---|---|---|
+| HNR-01 | PROVED LOCAL | Literal seven-slot signed null, all p-unit coefficients at odd primes, odd envelope and isolation of p-power≥9 in one octave. |
+| HNR-02 | PROVED LOCAL (universal) | Prefix and EVERY positive integer doubling shell null and joint conductors saturate full E_N=lcm odd≤8N−1 (N=2B−1 for shell). Interior lost conductor K_B exact product of primes whose maximal powers are 8B−3 or 8B−1 (B≥4); instantaneous saturation REFUTED by n=20 missing 13. |
+| HNR-03 | PROVED LOCAL | Galois report equivalence iff congruence modulo null conductor; full shell/prefix labels injective. Distinguish arbitrary additive endpoint fiber G, causal fiber H, source-selected cofactor. |
+| HNR-04 | PROVED LOCAL | Stable temporal innovation decoder, O(log B) precision per report, exact endpoint-anchor recovery, sparse birth protocol Θ(N) observation bits in order (PNT), explicit erasure-capacity bound. No runtime or optimal aperture constant claim. |
+| HNR-05 | PROVED LOCAL | Native nested unit-group resolution ranks, group-average projectors, telescoping prime-birth lock probabilities and information cost; distinct full-fiber conditional expectation/Fourier debt. Uniform reference not selected dynamics. |
+| HNR-06 | PROVED LOCAL | Native authentic-shell null matching Hamiltonian kernel is canonical label, polynomial spectral gap and Green bound; not completed Weil positivity or selected mixing. |
+| HNR-07 | PROVED boundaries / OPEN | Exact and polynomially fine null conditioning collapses Galois ensemble (linear log-mass cost); common-additive/dyadic wrong-source variants not ruled out by null alone. Intermediate joint conditional estimate and selected phase proof OPEN. |
+| HNR-08 | PROVED LOCAL | Genuine null-report plus unit translations generates arithmetic block algebra, rank-one full projectors at saturation; separate equal-fiber erasure code correctable dimension and fidelity. No physical quantum or computational speedup claim. |
+
+The seven previously observed shell equalities are now universally proved within the declared genuine source; no unrelated conjecture promoted. Exact phase reconstruction and finite objective access are not proofs of statistical phase decay.
