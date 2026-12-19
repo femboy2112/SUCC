@@ -1,0 +1,3495 @@
+{
+  "parent": "903d8468c8cb60d8a70e1a307774f1ceeee81634",
+  "active_tables": [
+    {
+      "a": 1,
+      "start": 1,
+      "end": 2,
+      "count": 1,
+      "counts": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "ranges": [
+        {
+          "N": 1,
+          "d": 1,
+          "leading_unit": 1
+        }
+      ],
+      "examples": [
+        {
+          "N": 1,
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "binary_bits": 0,
+          "binary": 0
+        }
+      ]
+    },
+    {
+      "a": 2,
+      "start": 2,
+      "end": 7,
+      "count": 5,
+      "counts": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "ranges": [
+        {
+          "N": 2,
+          "d": 2,
+          "leading_unit": 1
+        },
+        {
+          "N": 5,
+          "d": 2,
+          "leading_unit": 2
+        },
+        {
+          "N": 6,
+          "d": 1,
+          "leading_unit": 2
+        }
+      ],
+      "examples": [
+        {
+          "N": 2,
+          "code": [
+            2,
+            1,
+            -1,
+            2,
+            1
+          ],
+          "binary_bits": 2,
+          "binary": 2
+        },
+        {
+          "N": 5,
+          "code": [
+            2,
+            5,
+            -1,
+            2,
+            2
+          ],
+          "binary_bits": 0,
+          "binary": 0
+        },
+        {
+          "N": 6,
+          "code": [
+            1,
+            2,
+            1,
+            0,
+            1
+          ],
+          "binary_bits": 0,
+          "binary": 0
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "start": 7,
+      "end": 11,
+      "count": 4,
+      "counts": [
+        [
+          0,
+          1,
+          4
+        ]
+      ],
+      "ranges": [
+        {
+          "N": 7,
+          "d": 3,
+          "leading_unit": 1
+        }
+      ],
+      "examples": [
+        {
+          "N": 7,
+          "code": [
+            3,
+            4,
+            -1,
+            3,
+            3
+          ],
+          "binary_bits": 2,
+          "binary": 3
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "start": 11,
+      "end": 61,
+      "count": 50,
+      "counts": [
+        [
+          0,
+          1,
+          30
+        ],
+        [
+          0,
+          2,
+          10
+        ],
+        [
+          1,
+          2,
+          10
+        ]
+      ],
+      "ranges": [
+        {
+          "N": 11,
+          "d": 4,
+          "leading_unit": 1
+        },
+        {
+          "N": 41,
+          "d": 4,
+          "leading_unit": 2
+        },
+        {
+          "N": 51,
+          "d": 3,
+          "leading_unit": 2
+        }
+      ],
+      "examples": [
+        {
+          "N": 11,
+          "code": [
+            4,
+            7,
+            1,
+            23,
+            6
+          ],
+          "binary_bits": 5,
+          "binary": 7
+        },
+        {
+          "N": 41,
+          "code": [
+            4,
+            68,
+            -1,
+            11,
+            2
+          ],
+          "binary_bits": 4,
+          "binary": 9
+        },
+        {
+          "N": 51,
+          "code": [
+            3,
+            11,
+            -1,
+            2,
+            4
+          ],
+          "binary_bits": 4,
+          "binary": 15
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "start": 61,
+      "end": 92,
+      "count": 31,
+      "counts": [
+        [
+          0,
+          1,
+          31
+        ]
+      ],
+      "ranges": [
+        {
+          "N": 61,
+          "d": 5,
+          "leading_unit": 1
+        }
+      ],
+      "examples": [
+        {
+          "N": 61,
+          "code": [
+            5,
+            139,
+            1,
+            37,
+            2
+          ],
+          "binary_bits": 5,
+          "binary": 21
+        }
+      ]
+    },
+    {
+      "a": 6,
+      "start": 92,
+      "end": 547,
+      "count": 455,
+      "counts": [
+        [
+          0,
+          1,
+          273
+        ],
+        [
+          0,
+          2,
+          91
+        ],
+        [
+          1,
+          2,
+          91
+        ]
+      ],
+      "ranges": [
+        {
+          "N": 92,
+          "d": 6,
+          "leading_unit": 1
+        },
+        {
+          "N": 365,
+          "d": 6,
+          "leading_unit": 2
+        },
+        {
+          "N": 456,
+          "d": 5,
+          "leading_unit": 2
+        }
+      ],
+      "examples": [
+        {
+          "N": 92,
+          "code": [
+            6,
+            547,
+            -1,
+            22,
+            1
+          ],
+          "binary_bits": 9,
+          "binary": 84
+        },
+        {
+          "N": 365,
+          "code": [
+            6,
+            473,
+            -1,
+            119,
+            2
+          ],
+          "binary_bits": 7,
+          "binary": 101
+        },
+        {
+          "N": 456,
+          "code": [
+            5,
+            38,
+            1,
+            41,
+            1
+          ],
+          "binary_bits": 7,
+          "binary": 24
+        }
+      ]
+    },
+    {
+      "a": 7,
+      "start": 547,
+      "end": 821,
+      "count": 274,
+      "counts": [
+        [
+          0,
+          1,
+          274
+        ]
+      ],
+      "ranges": [
+        {
+          "N": 547,
+          "d": 7,
+          "leading_unit": 1
+        }
+      ],
+      "examples": [
+        {
+          "N": 547,
+          "code": [
+            7,
+            1840,
+            1,
+            77,
+            4
+          ],
+          "binary_bits": 9,
+          "binary": 143
+        }
+      ]
+    },
+    {
+      "a": 8,
+      "start": 821,
+      "end": 4921,
+      "count": 4100,
+      "counts": [
+        [
+          0,
+          1,
+          2460
+        ],
+        [
+          0,
+          2,
+          820
+        ],
+        [
+          1,
+          2,
+          820
+        ]
+      ],
+      "ranges": [
+        {
+          "N": 821,
+          "d": 8,
+          "leading_unit": 1
+        },
+        {
+          "N": 3281,
+          "d": 8,
+          "leading_unit": 2
+        },
+        {
+          "N": 4101,
+          "d": 7,
+          "leading_unit": 2
+        }
+      ],
+      "examples": [
+        {
+          "N": 821,
+          "code": [
+            8,
+            6136,
+            1,
+            366,
+            2
+          ],
+          "binary_bits": 12,
+          "binary": 2685
+        },
+        {
+          "N": 3281,
+          "code": [
+            8,
+            6305,
+            -1,
+            1091,
+            2
+          ],
+          "binary_bits": 10,
+          "binary": 209
+        },
+        {
+          "N": 4101,
+          "code": [
+            7,
+            1010,
+            -1,
+            142,
+            2
+          ],
+          "binary_bits": 10,
+          "binary": 109
+        }
+      ]
+    },
+    {
+      "a": 9,
+      "start": 4921,
+      "end": 7382,
+      "count": 2461,
+      "counts": [
+        [
+          0,
+          1,
+          2461
+        ]
+      ],
+      "ranges": [
+        {
+          "N": 4921,
+          "d": 9,
+          "leading_unit": 1
+        }
+      ],
+      "examples": [
+        {
+          "N": 4921,
+          "code": [
+            9,
+            6214,
+            1,
+            5545,
+            2
+          ],
+          "binary_bits": 12,
+          "binary": 2249
+        }
+      ]
+    },
+    {
+      "a": 10,
+      "start": 7382,
+      "end": 44287,
+      "count": 36905,
+      "counts": [
+        [
+          0,
+          1,
+          22143
+        ],
+        [
+          0,
+          2,
+          7381
+        ],
+        [
+          1,
+          2,
+          7381
+        ]
+      ],
+      "ranges": [
+        {
+          "N": 7382,
+          "d": 10,
+          "leading_unit": 1
+        },
+        {
+          "N": 29525,
+          "d": 10,
+          "leading_unit": 2
+        },
+        {
+          "N": 36906,
+          "d": 9,
+          "leading_unit": 2
+        }
+      ],
+      "examples": [
+        {
+          "N": 7382,
+          "code": [
+            10,
+            17071,
+            -1,
+            11119,
+            1
+          ],
+          "binary_bits": 15,
+          "binary": 7770
+        },
+        {
+          "N": 29525,
+          "code": [
+            10,
+            39110,
+            -1,
+            16400,
+            2
+          ],
+          "binary_bits": 13,
+          "binary": 4573
+        },
+        {
+          "N": 36906,
+          "code": [
+            9,
+            3197,
+            1,
+            6521,
+            1
+          ],
+          "binary_bits": 13,
+          "binary": 4214
+        }
+      ]
+    }
+  ],
+  "pole_events": [
+    {
+      "a": 2,
+      "events": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "a": 4,
+      "events": [
+        [
+          7,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          14,
+          3
+        ],
+        [
+          24,
+          6
+        ],
+        [
+          34,
+          6
+        ],
+        [
+          38,
+          6
+        ],
+        [
+          41,
+          4
+        ],
+        [
+          51,
+          7
+        ]
+      ]
+    },
+    {
+      "a": 6,
+      "events": [
+        [
+          61,
+          3
+        ],
+        [
+          92,
+          4
+        ],
+        [
+          122,
+          3
+        ],
+        [
+          213,
+          6
+        ],
+        [
+          304,
+          6
+        ],
+        [
+          335,
+          6
+        ],
+        [
+          365,
+          4
+        ],
+        [
+          456,
+          7
+        ]
+      ]
+    },
+    {
+      "a": 8,
+      "events": [
+        [
+          547,
+          3
+        ],
+        [
+          821,
+          4
+        ],
+        [
+          1094,
+          3
+        ],
+        [
+          1914,
+          6
+        ],
+        [
+          2734,
+          6
+        ],
+        [
+          3008,
+          6
+        ],
+        [
+          3281,
+          4
+        ],
+        [
+          4101,
+          7
+        ]
+      ]
+    },
+    {
+      "a": 10,
+      "events": [
+        [
+          4921,
+          3
+        ],
+        [
+          7382,
+          4
+        ],
+        [
+          9842,
+          3
+        ],
+        [
+          17223,
+          6
+        ],
+        [
+          24604,
+          6
+        ],
+        [
+          27065,
+          6
+        ],
+        [
+          29525,
+          4
+        ],
+        [
+          36906,
+          7
+        ]
+      ]
+    },
+    {
+      "a": 20,
+      "events": [
+        [
+          290565367,
+          3
+        ],
+        [
+          435848051,
+          4
+        ],
+        [
+          581130734,
+          3
+        ],
+        [
+          1016978784,
+          6
+        ],
+        [
+          1452826834,
+          6
+        ],
+        [
+          1598109518,
+          6
+        ],
+        [
+          1743392201,
+          4
+        ],
+        [
+          2179240251,
+          7
+        ]
+      ]
+    }
+  ],
+  "frame_permutations": [
+    {
+      "bits": 3,
+      "source_to_gap": [
+        7,
+        2,
+        5,
+        4,
+        3,
+        6,
+        1,
+        0
+      ]
+    },
+    {
+      "bits": 5,
+      "source_to_gap": [
+        31,
+        10,
+        29,
+        28,
+        3,
+        6,
+        9,
+        0,
+        23,
+        2,
+        5,
+        20,
+        11,
+        14,
+        1,
+        8,
+        15,
+        26,
+        13,
+        12,
+        19,
+        22,
+        25,
+        16,
+        7,
+        18,
+        21,
+        4,
+        27,
+        30,
+        17,
+        24
+      ]
+    },
+    {
+      "bits": 8,
+      "source_to_gap": [
+        255,
+        74,
+        253,
+        60,
+        99,
+        38,
+        137,
+        224,
+        215,
+        194,
+        197,
+        20,
+        75,
+        142,
+        65,
+        200,
+        143,
+        26,
+        45,
+        204,
+        115,
+        182,
+        89,
+        240,
+        199,
+        114,
+        21,
+        132,
+        123,
+        190,
+        113,
+        248,
+        95,
+        106,
+        29,
+        28,
+        131,
+        198,
+        41,
+        0,
+        247,
+        162,
+        229,
+        180,
+        43,
+        238,
+        33,
+        168,
+        47,
+        122,
+        13,
+        236,
+        211,
+        150,
+        57,
+        80,
+        167,
+        146,
+        117,
+        228,
+        155,
+        94,
+        145,
+        24,
+        63,
+        138,
+        189,
+        124,
+        35,
+        230,
+        201,
+        160,
+        23,
+        130,
+        5,
+        84,
+        11,
+        78,
+        1,
+        136,
+        207,
+        218,
+        109,
+        12,
+        179,
+        246,
+        25,
+        48,
+        135,
+        50,
+        213,
+        68,
+        59,
+        126,
+        49,
+        184,
+        31,
+        42,
+        93,
+        220,
+        195,
+        6,
+        233,
+        64,
+        183,
+        226,
+        165,
+        116,
+        107,
+        46,
+        97,
+        232,
+        239,
+        186,
+        205,
+        172,
+        147,
+        86,
+        121,
+        16,
+        231,
+        210,
+        181,
+        36,
+        219,
+        158,
+        209,
+        88,
+        127,
+        202,
+        125,
+        188,
+        227,
+        166,
+        9,
+        96,
+        87,
+        66,
+        69,
+        148,
+        203,
+        14,
+        193,
+        72,
+        15,
+        154,
+        173,
+        76,
+        243,
+        54,
+        217,
+        112,
+        71,
+        242,
+        149,
+        4,
+        251,
+        62,
+        241,
+        120,
+        223,
+        234,
+        157,
+        156,
+        3,
+        70,
+        169,
+        128,
+        119,
+        34,
+        101,
+        52,
+        171,
+        110,
+        161,
+        40,
+        175,
+        250,
+        141,
+        108,
+        83,
+        22,
+        185,
+        208,
+        39,
+        18,
+        245,
+        100,
+        27,
+        222,
+        17,
+        152,
+        191,
+        10,
+        61,
+        252,
+        163,
+        102,
+        73,
+        32,
+        151,
+        2,
+        133,
+        212,
+        139,
+        206,
+        129,
+        8,
+        79,
+        90,
+        237,
+        140,
+        51,
+        118,
+        153,
+        176,
+        7,
+        178,
+        85,
+        196,
+        187,
+        254,
+        177,
+        56,
+        159,
+        170,
+        221,
+        92,
+        67,
+        134,
+        105,
+        192,
+        55,
+        98,
+        37,
+        244,
+        235,
+        174,
+        225,
+        104,
+        111,
+        58,
+        77,
+        44,
+        19,
+        214,
+        249,
+        144,
+        103,
+        82,
+        53,
+        164,
+        91,
+        30,
+        81,
+        216
+      ]
+    }
+  ],
+  "payload_norm_min": "1/7",
+  "payload_norm_max": "4",
+  "payload_minima": [
+    "3/14",
+    "11/14"
+  ],
+  "recharge": [
+    {
+      "N": 1,
+      "steps": 12,
+      "lookahead": 1,
+      "rows": [
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        }
+      ],
+      "acquired_bits": 24,
+      "total_signed": "0",
+      "discounted_signed": "0"
+    },
+    {
+      "N": 1,
+      "steps": 12,
+      "lookahead": 3,
+      "rows": [
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        }
+      ],
+      "acquired_bits": 24,
+      "total_signed": "0",
+      "discounted_signed": "0"
+    },
+    {
+      "N": 4,
+      "steps": 12,
+      "lookahead": 1,
+      "rows": [
+        {
+          "N": 4,
+          "K": 6,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 1,
+          "E": "1165/504",
+          "E_new": "122027/120120",
+          "loss": "1165/504",
+          "acquired": "122027/120120",
+          "signed_work": "0",
+          "centered_innovation_sq": "122027/120120",
+          "payload_norm_before": "1165/504",
+          "payload_norm_after": "122027/120120",
+          "code": [
+            2,
+            7,
+            -1,
+            0,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 6,
+          "K": 9,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 1,
+          "E": "122027/120120",
+          "E_new": "55636261/19399380",
+          "loss": "122027/120120",
+          "acquired": "55636261/19399380",
+          "signed_work": "0",
+          "centered_innovation_sq": "55636261/19399380",
+          "payload_norm_before": "122027/120120",
+          "payload_norm_after": "55636261/58198140",
+          "code": [
+            1,
+            2,
+            1,
+            0,
+            1
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 9,
+          "K": 7,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 3,
+          "gap": 2,
+          "E": "55636261/19399380",
+          "E_new": "56063/8580",
+          "loss": "55636261/19399380",
+          "acquired": "56063/8580",
+          "signed_work": "0",
+          "centered_innovation_sq": "56063/8580",
+          "payload_norm_before": "55636261/58198140",
+          "payload_norm_after": "8009/8580",
+          "code": [
+            3,
+            7,
+            1,
+            7,
+            2
+          ],
+          "acquired_bits": 3
+        },
+        {
+          "N": 7,
+          "K": 3,
+          "depth": 3,
+          "predicted": 0,
+          "new_depth": 4,
+          "gap": 3,
+          "E": "56063/8580",
+          "E_new": "50/7",
+          "loss": "56063/8580",
+          "acquired": "50/7",
+          "signed_work": "0",
+          "centered_innovation_sq": "50/7",
+          "payload_norm_before": "8009/8580",
+          "payload_norm_after": "10/21",
+          "code": [
+            3,
+            4,
+            -1,
+            3,
+            3
+          ],
+          "acquired_bits": 4
+        },
+        {
+          "N": 3,
+          "K": 1,
+          "depth": 4,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 4,
+          "E": "50/7",
+          "E_new": "9/4",
+          "loss": "50/7",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "10/21",
+          "payload_norm_after": "3/4",
+          "code": [
+            2,
+            4,
+            1,
+            1,
+            4
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "9/4",
+          "E_new": "9/4",
+          "loss": "9/4",
+          "acquired": "9/4",
+          "signed_work": "0",
+          "centered_innovation_sq": "9/4",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        }
+      ],
+      "acquired_bits": 26,
+      "total_signed": "-31/504",
+      "discounted_signed": "-889047551309/762814660608"
+    },
+    {
+      "N": 4,
+      "steps": 12,
+      "lookahead": 3,
+      "rows": [
+        {
+          "N": 4,
+          "K": 6,
+          "depth": 4,
+          "predicted": 3,
+          "new_depth": 6,
+          "gap": 1,
+          "E": "5825/168",
+          "E_new": "366081/5720",
+          "loss": "1165/63",
+          "acquired": "122027/2145",
+          "signed_work": "-233447/25740",
+          "centered_innovation_sq": "590323/6435",
+          "payload_norm_before": "1165/504",
+          "payload_norm_after": "122027/120120",
+          "code": [
+            2,
+            7,
+            -1,
+            0,
+            1
+          ],
+          "acquired_bits": 3
+        },
+        {
+          "N": 6,
+          "K": 9,
+          "depth": 6,
+          "predicted": 5,
+          "new_depth": 9,
+          "gap": 1,
+          "E": "366081/5720",
+          "E_new": "4061447053/8314020",
+          "loss": "488108/15015",
+          "acquired": "445090088/969969",
+          "signed_work": "-216120871/116396280",
+          "centered_innovation_sq": "7095487431/12932920",
+          "payload_norm_before": "122027/120120",
+          "payload_norm_after": "55636261/58198140",
+          "code": [
+            1,
+            2,
+            1,
+            0,
+            1
+          ],
+          "acquired_bits": 4
+        },
+        {
+          "N": 9,
+          "K": 7,
+          "depth": 9,
+          "predicted": 7,
+          "new_depth": 9,
+          "gap": 2,
+          "E": "4061447053/8314020",
+          "E_new": "4092599/8580",
+          "loss": "1780360352/4849845",
+          "acquired": "256288/715",
+          "signed_work": "-83262089/29099070",
+          "centered_innovation_sq": "3893113453/9699690",
+          "payload_norm_before": "55636261/58198140",
+          "payload_norm_after": "8009/8580",
+          "code": [
+            3,
+            7,
+            1,
+            7,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 7,
+          "K": 3,
+          "depth": 9,
+          "predicted": 6,
+          "new_depth": 8,
+          "gap": 3,
+          "E": "4092599/8580",
+          "E_new": "850/7",
+          "loss": "897008/2145",
+          "acquired": "640/7",
+          "signed_work": "-82389/2860",
+          "centered_innovation_sq": "509783/4004",
+          "payload_norm_before": "8009/8580",
+          "payload_norm_after": "10/21",
+          "code": [
+            3,
+            4,
+            -1,
+            3,
+            3
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 3,
+          "K": 1,
+          "depth": 8,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 4,
+          "E": "850/7",
+          "E_new": "189/4",
+          "loss": "800/7",
+          "acquired": "36",
+          "signed_work": "115/28",
+          "centered_innovation_sq": "1143/28",
+          "payload_norm_before": "10/21",
+          "payload_norm_after": "3/4",
+          "code": [
+            2,
+            4,
+            1,
+            1,
+            4
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 1,
+          "K": 1,
+          "depth": 6,
+          "predicted": 4,
+          "new_depth": 6,
+          "gap": 2,
+          "E": "189/4",
+          "E_new": "189/4",
+          "loss": "36",
+          "acquired": "36",
+          "signed_work": "0",
+          "centered_innovation_sq": "36",
+          "payload_norm_before": "3/4",
+          "payload_norm_after": "3/4",
+          "code": [
+            1,
+            1,
+            1,
+            0,
+            2
+          ],
+          "acquired_bits": 2
+        }
+      ],
+      "acquired_bits": 27,
+      "total_signed": "2113/168",
+      "discounted_signed": "674742815281/12108169216"
+    },
+    {
+      "N": 16,
+      "steps": 12,
+      "lookahead": 1,
+      "rows": [
+        {
+          "N": 16,
+          "K": 24,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 1,
+          "E": "18087993992/33426748355",
+          "E_new": "3053834045454153287/4099265217256609400",
+          "loss": "18087993992/33426748355",
+          "acquired": "3053834045454153287/4099265217256609400",
+          "signed_work": "0",
+          "centered_innovation_sq": "3053834045454153287/4099265217256609400",
+          "payload_norm_before": "18087993992/33426748355",
+          "payload_norm_after": "3053834045454153287/4099265217256609400",
+          "code": [
+            4,
+            22,
+            -1,
+            5,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 24,
+          "K": 36,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 1,
+          "E": "3053834045454153287/4099265217256609400",
+          "E_new": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "loss": "3053834045454153287/4099265217256609400",
+          "acquired": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "signed_work": "0",
+          "centered_innovation_sq": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "payload_norm_before": "3053834045454153287/4099265217256609400",
+          "payload_norm_after": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "code": [
+            4,
+            22,
+            -1,
+            16,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 36,
+          "K": 54,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 1,
+          "E": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "E_new": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "loss": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "acquired": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "signed_work": "0",
+          "centered_innovation_sq": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "payload_norm_before": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "payload_norm_after": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "code": [
+            4,
+            46,
+            -1,
+            6,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 54,
+          "K": 81,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 1,
+          "E": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "E_new": "1871231077620948569452908318378290162314144347605658603740352808919/931455358611499883380740236477375541829792802520979943976749577000",
+          "loss": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "acquired": "1871231077620948569452908318378290162314144347605658603740352808919/931455358611499883380740236477375541829792802520979943976749577000",
+          "signed_work": "0",
+          "centered_innovation_sq": "1871231077620948569452908318378290162314144347605658603740352808919/931455358611499883380740236477375541829792802520979943976749577000",
+          "payload_norm_before": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "payload_norm_after": "1871231077620948569452908318378290162314144347605658603740352808919/2794366075834499650142220709432126625489378407562939831930248731000",
+          "code": [
+            3,
+            17,
+            1,
+            3,
+            1
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 81,
+          "K": 61,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "1871231077620948569452908318378290162314144347605658603740352808919/931455358611499883380740236477375541829792802520979943976749577000",
+          "E_new": "63007978023733145507460497930042348449293076603459/29207690487745869596246170613386344143785810778760",
+          "loss": "1871231077620948569452908318378290162314144347605658603740352808919/931455358611499883380740236477375541829792802520979943976749577000",
+          "acquired": "63007978023733145507460497930042348449293076603459/29207690487745869596246170613386344143785810778760",
+          "signed_work": "0",
+          "centered_innovation_sq": "63007978023733145507460497930042348449293076603459/29207690487745869596246170613386344143785810778760",
+          "payload_norm_before": "1871231077620948569452908318378290162314144347605658603740352808919/2794366075834499650142220709432126625489378407562939831930248731000",
+          "payload_norm_after": "63007978023733145507460497930042348449293076603459/87623071463237608788738511840159032431357432336280",
+          "code": [
+            5,
+            61,
+            1,
+            61,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 61,
+          "K": 46,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 2,
+          "E": "63007978023733145507460497930042348449293076603459/29207690487745869596246170613386344143785810778760",
+          "E_new": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "loss": "63007978023733145507460497930042348449293076603459/29207690487745869596246170613386344143785810778760",
+          "acquired": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "signed_work": "0",
+          "centered_innovation_sq": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "payload_norm_before": "63007978023733145507460497930042348449293076603459/87623071463237608788738511840159032431357432336280",
+          "payload_norm_after": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "code": [
+            5,
+            139,
+            1,
+            37,
+            2
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 46,
+          "K": 69,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 1,
+          "E": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "E_new": "57616945981925693101673588922809906408392799962235808927631/21030757966258299141769389576464874120469302771720909489000",
+          "loss": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "acquired": "57616945981925693101673588922809906408392799962235808927631/21030757966258299141769389576464874120469302771720909489000",
+          "signed_work": "0",
+          "centered_innovation_sq": "57616945981925693101673588922809906408392799962235808927631/21030757966258299141769389576464874120469302771720909489000",
+          "payload_norm_before": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "payload_norm_after": "57616945981925693101673588922809906408392799962235808927631/63092273898774897425308168729394622361407908315162728467000",
+          "code": [
+            4,
+            29,
+            1,
+            9,
+            1
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 69,
+          "K": 52,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 2,
+          "E": "57616945981925693101673588922809906408392799962235808927631/21030757966258299141769389576464874120469302771720909489000",
+          "E_new": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "loss": "57616945981925693101673588922809906408392799962235808927631/21030757966258299141769389576464874120469302771720909489000",
+          "acquired": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "signed_work": "0",
+          "centered_innovation_sq": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "payload_norm_before": "57616945981925693101673588922809906408392799962235808927631/63092273898774897425308168729394622361407908315162728467000",
+          "payload_norm_after": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "code": [
+            5,
+            7,
+            1,
+            67,
+            2
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 52,
+          "K": 78,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 1,
+          "E": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "E_new": "1809865208512499326362028603361848126409172666289688814421768858/10815437085285098790247317614095834737774660202494597509004661725",
+          "loss": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "acquired": "1809865208512499326362028603361848126409172666289688814421768858/10815437085285098790247317614095834737774660202494597509004661725",
+          "signed_work": "0",
+          "centered_innovation_sq": "1809865208512499326362028603361848126409172666289688814421768858/10815437085285098790247317614095834737774660202494597509004661725",
+          "payload_norm_before": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "payload_norm_after": "1809865208512499326362028603361848126409172666289688814421768858/10815437085285098790247317614095834737774660202494597509004661725",
+          "code": [
+            3,
+            11,
+            1,
+            3,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 78,
+          "K": 117,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 1,
+          "E": "1809865208512499326362028603361848126409172666289688814421768858/10815437085285098790247317614095834737774660202494597509004661725",
+          "E_new": "39223754298187438573238535607721385986186355631096117032291713647010027692901640905043287960187373/12960237149876090165846825344909525834921324850591973765540226864493779408494408935628528622527000",
+          "loss": "1809865208512499326362028603361848126409172666289688814421768858/10815437085285098790247317614095834737774660202494597509004661725",
+          "acquired": "39223754298187438573238535607721385986186355631096117032291713647010027692901640905043287960187373/12960237149876090165846825344909525834921324850591973765540226864493779408494408935628528622527000",
+          "signed_work": "0",
+          "centered_innovation_sq": "39223754298187438573238535607721385986186355631096117032291713647010027692901640905043287960187373/12960237149876090165846825344909525834921324850591973765540226864493779408494408935628528622527000",
+          "payload_norm_before": "1809865208512499326362028603361848126409172666289688814421768858/10815437085285098790247317614095834737774660202494597509004661725",
+          "payload_norm_after": "39223754298187438573238535607721385986186355631096117032291713647010027692901640905043287960187373/38880711449628270497540476034728577504763974551775921296620680593481338225483226806885585867581000",
+          "code": [
+            5,
+            16,
+            -1,
+            5,
+            1
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 117,
+          "K": 88,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 2,
+          "E": "39223754298187438573238535607721385986186355631096117032291713647010027692901640905043287960187373/12960237149876090165846825344909525834921324850591973765540226864493779408494408935628528622527000",
+          "E_new": "16827348466891523482476333208088225751291597549432971575594907778769787159/9787881151434866748274519065757985038467935288740614992485290072151939500",
+          "loss": "39223754298187438573238535607721385986186355631096117032291713647010027692901640905043287960187373/12960237149876090165846825344909525834921324850591973765540226864493779408494408935628528622527000",
+          "acquired": "16827348466891523482476333208088225751291597549432971575594907778769787159/9787881151434866748274519065757985038467935288740614992485290072151939500",
+          "signed_work": "0",
+          "centered_innovation_sq": "16827348466891523482476333208088225751291597549432971575594907778769787159/9787881151434866748274519065757985038467935288740614992485290072151939500",
+          "payload_norm_before": "39223754298187438573238535607721385986186355631096117032291713647010027692901640905043287960187373/38880711449628270497540476034728577504763974551775921296620680593481338225483226806885585867581000",
+          "payload_norm_after": "16827348466891523482476333208088225751291597549432971575594907778769787159/9787881151434866748274519065757985038467935288740614992485290072151939500",
+          "code": [
+            6,
+            364,
+            1,
+            171,
+            2
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 88,
+          "K": 132,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 1,
+          "E": "16827348466891523482476333208088225751291597549432971575594907778769787159/9787881151434866748274519065757985038467935288740614992485290072151939500",
+          "E_new": "159719710548137417476889026493576429822575776026966513645512103023702725982408721939373343431407810759412330641/195667622939044601045156954955089871911479427757241714963600533066806436077862301412510092842572714495866316850",
+          "loss": "16827348466891523482476333208088225751291597549432971575594907778769787159/9787881151434866748274519065757985038467935288740614992485290072151939500",
+          "acquired": "159719710548137417476889026493576429822575776026966513645512103023702725982408721939373343431407810759412330641/195667622939044601045156954955089871911479427757241714963600533066806436077862301412510092842572714495866316850",
+          "signed_work": "0",
+          "centered_innovation_sq": "159719710548137417476889026493576429822575776026966513645512103023702725982408721939373343431407810759412330641/195667622939044601045156954955089871911479427757241714963600533066806436077862301412510092842572714495866316850",
+          "payload_norm_before": "16827348466891523482476333208088225751291597549432971575594907778769787159/9787881151434866748274519065757985038467935288740614992485290072151939500",
+          "payload_norm_after": "159719710548137417476889026493576429822575776026966513645512103023702725982408721939373343431407810759412330641/195667622939044601045156954955089871911479427757241714963600533066806436077862301412510092842572714495866316850",
+          "code": [
+            5,
+            211,
+            -1,
+            5,
+            1
+          ],
+          "acquired_bits": 1
+        }
+      ],
+      "acquired_bits": 16,
+      "total_signed": "1736754557200027973009002668599750678653352215250979826723227573271786692310561130414808778852765746198310271/6311858804485309711134095321131931351983207347007797256890339776348594712189106497177744930405571435350526350",
+      "discounted_signed": "1403653420209120196829825141181953915190243456341542079535543159758153215713279564478185886802605337660391760877567167359293/6884442451224624848685601101570507969336386758198458719728583638467381052348277507342544519403712391263772328417064858419200"
+    },
+    {
+      "N": 16,
+      "steps": 12,
+      "lookahead": 3,
+      "rows": [
+        {
+          "N": 16,
+          "K": 24,
+          "depth": 3,
+          "predicted": 2,
+          "new_depth": 3,
+          "gap": 1,
+          "E": "18087993992/4775249765",
+          "E_new": "3053834045454153287/585609316750944200",
+          "loss": "72351975968/33426748355",
+          "acquired": "3053834045454153287/1024816304314152350",
+          "signed_work": "2506877776802722581/4099265217256609400",
+          "centered_innovation_sq": "45461991362516101/5289374473879496",
+          "payload_norm_before": "18087993992/33426748355",
+          "payload_norm_after": "3053834045454153287/4099265217256609400",
+          "code": [
+            4,
+            22,
+            -1,
+            5,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 24,
+          "K": 36,
+          "depth": 3,
+          "predicted": 2,
+          "new_depth": 4,
+          "gap": 1,
+          "E": "3053834045454153287/585609316750944200",
+          "E_new": "1221208799533511452351014633961/114043105677897267621739705716",
+          "loss": "3053834045454153287/1024816304314152350",
+          "acquired": "1221208799533511452351014633961/142553882097371584527174632145",
+          "signed_work": "-531734384187467867709085490717/5702155283894863381086985285800",
+          "centered_innovation_sq": "266214621003506980643000814101371/17106465851684590143260955857400",
+          "payload_norm_before": "3053834045454153287/4099265217256609400",
+          "payload_norm_after": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "code": [
+            4,
+            22,
+            -1,
+            16,
+            1
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 36,
+          "K": 54,
+          "depth": 4,
+          "predicted": 3,
+          "new_depth": 5,
+          "gap": 1,
+          "E": "1221208799533511452351014633961/114043105677897267621739705716",
+          "E_new": "9291651546407523185285312882348078208669253357/256463324756607241997061336860639418038197800",
+          "loss": "2442417599067022904702029267922/427661646292114753581523896435",
+          "acquired": "9291651546407523185285312882348078208669253357/331265127810617687579537560111659248299338825",
+          "signed_work": "480926491604157816887290273257352711825651226071/151056898281641665536269127410916617224498504200",
+          "centered_innovation_sq": "553376566821830132779058537856774952163124575161/16784099809071296170696569712324068580499833800",
+          "payload_norm_before": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "payload_norm_after": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "code": [
+            4,
+            46,
+            -1,
+            6,
+            1
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 54,
+          "K": 81,
+          "depth": 5,
+          "predicted": 4,
+          "new_depth": 5,
+          "gap": 1,
+          "E": "9291651546407523185285312882348078208669253357/256463324756607241997061336860639418038197800",
+          "E_new": "1871231077620948569452908318378290162314144347605658603740352808919/90140841155951601617490990626842794370625109921385155868717701000",
+          "loss": "18583303092815046370570625764696156417338506714/993795383431853062738612680334977744898016475",
+          "acquired": "3742462155241897138905816636756580324628288695211317207480705617838/349295759479312456267777588679015828186172300945367478991281091375",
+          "signed_work": "-160765965335682961517538439055743480097615264526781540680814999/21475681179670768743001229196418417723222123934141409147395100",
+          "centered_innovation_sq": "2694489859373338249270391823161579452121929979018866552375393715849/55207840404025069075758159912792775275626017170696379658196403500",
+          "payload_norm_before": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "payload_norm_after": "1871231077620948569452908318378290162314144347605658603740352808919/2794366075834499650142220709432126625489378407562939831930248731000",
+          "code": [
+            3,
+            17,
+            1,
+            3,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 81,
+          "K": 61,
+          "depth": 5,
+          "predicted": 3,
+          "new_depth": 5,
+          "gap": 2,
+          "E": "1871231077620948569452908318378290162314144347605658603740352808919/90140841155951601617490990626842794370625109921385155868717701000",
+          "E_new": "63007978023733145507460497930042348449293076603459/2826550692362503509314145543230936530043788139880",
+          "loss": "1871231077620948569452908318378290162314144347605658603740352808919/116431919826437485422592529559671942728724100315122492997093697125",
+          "acquired": "63007978023733145507460497930042348449293076603459/3650961310968233699530771326673293017973226347345",
+          "signed_work": "2469271016133696852752987269648719669261154770063868201596607138451/7135613372220240178041742168728466204374662719312507070821885152375",
+          "centered_innovation_sq": "223286940049423527766769413998613130282585664390606242795850452409812/7886730569296054933625083449647252120624627216082244657224188852625",
+          "payload_norm_before": "1871231077620948569452908318378290162314144347605658603740352808919/2794366075834499650142220709432126625489378407562939831930248731000",
+          "payload_norm_after": "63007978023733145507460497930042348449293076603459/87623071463237608788738511840159032431357432336280",
+          "code": [
+            5,
+            61,
+            1,
+            61,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 61,
+          "K": 46,
+          "depth": 5,
+          "predicted": 3,
+          "new_depth": 4,
+          "gap": 2,
+          "E": "63007978023733145507460497930042348449293076603459/2826550692362503509314145543230936530043788139880",
+          "E_new": "10178511755715930060512750931001295107/998287159646513132367322579257049020",
+          "loss": "63007978023733145507460497930042348449293076603459/3650961310968233699530771326673293017973226347345",
+          "acquired": "20357023511431860121025501862002590214/3743576848674424246377459672213933825",
+          "signed_work": "-820903986764331407685369414114380285426566579649/2980376580382231591453690878916973892223041916200",
+          "centered_innovation_sq": "144840055194425600795078382292817365337373251662939/6740236266402892983749116295396848648565956333560",
+          "payload_norm_before": "63007978023733145507460497930042348449293076603459/87623071463237608788738511840159032431357432336280",
+          "payload_norm_after": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "code": [
+            5,
+            139,
+            1,
+            37,
+            2
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 46,
+          "K": 69,
+          "depth": 4,
+          "predicted": 3,
+          "new_depth": 4,
+          "gap": 1,
+          "E": "10178511755715930060512750931001295107/998287159646513132367322579257049020",
+          "E_new": "57616945981925693101673588922809906408392799962235808927631/4206151593251659828353877915292974824093860554344181897800",
+          "loss": "20357023511431860121025501862002590214/3743576848674424246377459672213933825",
+          "acquired": "57616945981925693101673588922809906408392799962235808927631/7886534237346862178163521091174327795175988539395341058375",
+          "signed_work": "177483445549394447900963020763058602423015053959336323047/108592554042641820009136262873312603031683146841932407000",
+          "centered_innovation_sq": "139519973314573653589574926162038712777942124952339326355583/15197409041310741715585179328978266700193145798542847003000",
+          "payload_norm_before": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "payload_norm_after": "57616945981925693101673588922809906408392799962235808927631/63092273898774897425308168729394622361407908315162728467000",
+          "code": [
+            4,
+            29,
+            1,
+            9,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 69,
+          "K": 52,
+          "depth": 4,
+          "predicted": 2,
+          "new_depth": 4,
+          "gap": 2,
+          "E": "57616945981925693101673588922809906408392799962235808927631/4206151593251659828353877915292974824093860554344181897800",
+          "E_new": "524419295991182921407989265187345726273044/32848780050484551627837192679078527803505",
+          "loss": "57616945981925693101673588922809906408392799962235808927631/5257689491564574785442347394116218530117325692930227372250",
+          "acquired": "2097677183964731685631957060749382905092176/164243900252422758139185963395392639017525",
+          "signed_work": "60977363895279002980029960358397368218160650046924266983/134525104261780165085944922663954418681040316237020743000",
+          "centered_innovation_sq": "15837616125180363227869299802853373847467490899453149971360753/694015012886523871678389856023340845975486991466790013137000",
+          "payload_norm_before": "57616945981925693101673588922809906408392799962235808927631/63092273898774897425308168729394622361407908315162728467000",
+          "payload_norm_after": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "code": [
+            5,
+            7,
+            1,
+            67,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 52,
+          "K": 78,
+          "depth": 4,
+          "predicted": 3,
+          "new_depth": 4,
+          "gap": 1,
+          "E": "524419295991182921407989265187345726273044/32848780050484551627837192679078527803505",
+          "E_new": "1809865208512499326362028603361848126409172666289688814421768858/721029139019006586016487840939722315851644013499639833933644115",
+          "loss": "4195354367929463371263914121498765810184352/492731700757268274417557890186177917052575",
+          "acquired": "14478921668099994610896228826894785011273381330317510515374150864/10815437085285098790247317614095834737774660202494597509004661725",
+          "signed_work": "-54972974035165210481888997184475032600570104331113148692302176406/8755353830945079973057352354268056692484248735352769412051392825",
+          "centered_innovation_sq": "2380837507236029643473177589917174581017340685410568520881689144358/306437384083077799057007332399381984236948705737346929421798748875",
+          "payload_norm_before": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "payload_norm_after": "1809865208512499326362028603361848126409172666289688814421768858/10815437085285098790247317614095834737774660202494597509004661725",
+          "code": [
+            3,
+            11,
+            1,
+            3,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 78,
+          "K": 117,
+          "depth": 4,
+          "predicted": 3,
+          "new_depth": 4,
+          "gap": 1,
+          "E": "1809865208512499326362028603361848126409172666289688814421768858/721029139019006586016487840939722315851644013499639833933644115",
+          "E_new": "39223754298187438573238535607721385986186355631096117032291713647010027692901640905043287960187373/2592047429975218033169365068981905166984264970118394753108045372898755881698881787125705724505400",
+          "loss": "14478921668099994610896228826894785011273381330317510515374150864/10815437085285098790247317614095834737774660202494597509004661725",
+          "acquired": "39223754298187438573238535607721385986186355631096117032291713647010027692901640905043287960187373/4860088931203533812192559504341072188095496818971990162077585074185167278185403350860698233447625",
+          "signed_work": "9564506004132697683384605953788847340185801465483780706145477817745113639525153006654367403473441/1623751836455620432996351817101112373154759850858056450960371712851160090779067047347972162871000",
+          "centered_innovation_sq": "179259640942709376100956936921415605054927350845690923634951963781869703463361283962556472132298681519/12014139837935135583740007094731130448972068136498759680655790303385733511674317083327646033082529000",
+          "payload_norm_before": "1809865208512499326362028603361848126409172666289688814421768858/10815437085285098790247317614095834737774660202494597509004661725",
+          "payload_norm_after": "39223754298187438573238535607721385986186355631096117032291713647010027692901640905043287960187373/38880711449628270497540476034728577504763974551775921296620680593481338225483226806885585867581000",
+          "code": [
+            5,
+            16,
+            -1,
+            5,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 117,
+          "K": 88,
+          "depth": 4,
+          "predicted": 2,
+          "new_depth": 3,
+          "gap": 2,
+          "E": "39223754298187438573238535607721385986186355631096117032291713647010027692901640905043287960187373/2592047429975218033169365068981905166984264970118394753108045372898755881698881787125705724505400",
+          "E_new": "16827348466891523482476333208088225751291597549432971575594907778769787159/1398268735919266678324931295108283576923990755534373570355041438878848500",
+          "loss": "39223754298187438573238535607721385986186355631096117032291713647010027692901640905043287960187373/3240059287469022541461706336227381458730331212647993441385056716123444852123602233907132155631750",
+          "acquired": "16827348466891523482476333208088225751291597549432971575594907778769787159/2446970287858716687068629766439496259616983822185153748121322518037984875",
+          "signed_work": "8534597597466347283837552245057764204062991554212497820150653348992570879721338812627185350522969361/4004713279311711861246669031577043482990689378832919893551930101128577837224772361109215344360843000",
+          "centered_innovation_sq": "137915321114645052491567669933090531998702634885582509499025223566369424498086110924446706221335114361/12014139837935135583740007094731130448972068136498759680655790303385733511674317083327646033082529000",
+          "payload_norm_before": "39223754298187438573238535607721385986186355631096117032291713647010027692901640905043287960187373/38880711449628270497540476034728577504763974551775921296620680593481338225483226806885585867581000",
+          "payload_norm_after": "16827348466891523482476333208088225751291597549432971575594907778769787159/9787881151434866748274519065757985038467935288740614992485290072151939500",
+          "code": [
+            6,
+            364,
+            1,
+            171,
+            2
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 88,
+          "K": 132,
+          "depth": 3,
+          "predicted": 2,
+          "new_depth": 4,
+          "gap": 1,
+          "E": "16827348466891523482476333208088225751291597549432971575594907778769787159/1398268735919266678324931295108283576923990755534373570355041438878848500",
+          "E_new": "159719710548137417476889026493576429822575776026966513645512103023702725982408721939373343431407810759412330641/13044508195936306736343796997005991460765295183816114330906702204453762405190820094167339522838180966391087790",
+          "loss": "16827348466891523482476333208088225751291597549432971575594907778769787159/2446970287858716687068629766439496259616983822185153748121322518037984875",
+          "acquired": "319439421096274834953778052987152859645151552053933027291024206047405451964817443878746686862815621518824661282/32611270489840766840859492492514978651913237959540285827266755511134406012977050235418348807095452415977719475",
+          "signed_work": "-16109957181366238866479796245978951303399670052073769129474305891713939311010797050271963600197811113118423469/5947344162280990913226655165808202793661988685630447263331323193519952464372714328647723186704337826622076500",
+          "centered_innovation_sq": "35214757605103372758159804146662065347692465162981629927479791877086084463207449725185078243562582617715643952101/1956676229390446010451569549550898719114794277572417149636005330668064360778623014125100928425727144958663168500",
+          "payload_norm_before": "16827348466891523482476333208088225751291597549432971575594907778769787159/9787881151434866748274519065757985038467935288740614992485290072151939500",
+          "payload_norm_after": "159719710548137417476889026493576429822575776026966513645512103023702725982408721939373343431407810759412330641/195667622939044601045156954955089871911479427757241714963600533066806436077862301412510092842572714495866316850",
+          "code": [
+            5,
+            211,
+            -1,
+            5,
+            1
+          ],
+          "acquired_bits": 2
+        }
+      ],
+      "acquired_bits": 17,
+      "total_signed": "110308894886500360663871052735650489056558909261679648770869147172639968006044102721000016830820843533355464929/13044508195936306736343796997005991460765295183816114330906702204453762405190820094167339522838180966391087790",
+      "discounted_signed": "4282599254581118883800012362818584576327682156355988748532625308729306740257088741742745240493075720257392107654629942458553/2294814150408208282895200367190169323112128919399486239909527879489127017449425835780848173134570797087924109472354952806400"
+    },
+    {
+      "N": 49,
+      "steps": 12,
+      "lookahead": 1,
+      "rows": [
+        {
+          "N": 49,
+          "K": 37,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "68462998884277935661000885709509243921/9021787685004202531642573619993828100",
+          "E_new": "11566743110232077334846945361/20007562399631099582761351880",
+          "loss": "68462998884277935661000885709509243921/9021787685004202531642573619993828100",
+          "acquired": "11566743110232077334846945361/20007562399631099582761351880",
+          "signed_work": "0",
+          "centered_innovation_sq": "11566743110232077334846945361/20007562399631099582761351880",
+          "payload_norm_before": "68462998884277935661000885709509243921/27065363055012607594927720859981484300",
+          "payload_norm_after": "11566743110232077334846945361/60022687198893298748284055640",
+          "code": [
+            4,
+            56,
+            -1,
+            23,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 37,
+          "K": 28,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 2,
+          "E": "11566743110232077334846945361/20007562399631099582761351880",
+          "E_new": "23111227145424975031/8542196730031091400",
+          "loss": "11566743110232077334846945361/20007562399631099582761351880",
+          "acquired": "23111227145424975031/8542196730031091400",
+          "signed_work": "0",
+          "centered_innovation_sq": "23111227145424975031/8542196730031091400",
+          "payload_norm_before": "11566743110232077334846945361/60022687198893298748284055640",
+          "payload_norm_after": "23111227145424975031/8542196730031091400",
+          "code": [
+            4,
+            34,
+            1,
+            14,
+            2
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 28,
+          "K": 42,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 1,
+          "E": "23111227145424975031/8542196730031091400",
+          "E_new": "65921935128466482974989394178053653/168250644884243786354043131335457700",
+          "loss": "23111227145424975031/8542196730031091400",
+          "acquired": "65921935128466482974989394178053653/168250644884243786354043131335457700",
+          "signed_work": "0",
+          "centered_innovation_sq": "65921935128466482974989394178053653/168250644884243786354043131335457700",
+          "payload_norm_before": "23111227145424975031/8542196730031091400",
+          "payload_norm_after": "65921935128466482974989394178053653/168250644884243786354043131335457700",
+          "code": [
+            4,
+            64,
+            -1,
+            19,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 42,
+          "K": 63,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 3,
+          "gap": 1,
+          "E": "65921935128466482974989394178053653/168250644884243786354043131335457700",
+          "E_new": "207941232454691881020674555819535335526458659982917/32025239080900127535886356059917684812888206247000",
+          "loss": "65921935128466482974989394178053653/168250644884243786354043131335457700",
+          "acquired": "207941232454691881020674555819535335526458659982917/32025239080900127535886356059917684812888206247000",
+          "signed_work": "0",
+          "centered_innovation_sq": "207941232454691881020674555819535335526458659982917/32025239080900127535886356059917684812888206247000",
+          "payload_norm_before": "65921935128466482974989394178053653/168250644884243786354043131335457700",
+          "payload_norm_after": "207941232454691881020674555819535335526458659982917/224176673566300892751204492419423793690217443729000",
+          "code": [
+            4,
+            26,
+            1,
+            15,
+            1
+          ],
+          "acquired_bits": 3
+        },
+        {
+          "N": 63,
+          "K": 24,
+          "depth": 3,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 3,
+          "E": "207941232454691881020674555819535335526458659982917/32025239080900127535886356059917684812888206247000",
+          "E_new": "3053834045454153287/4099265217256609400",
+          "loss": "207941232454691881020674555819535335526458659982917/32025239080900127535886356059917684812888206247000",
+          "acquired": "3053834045454153287/4099265217256609400",
+          "signed_work": "0",
+          "centered_innovation_sq": "3053834045454153287/4099265217256609400",
+          "payload_norm_before": "207941232454691881020674555819535335526458659982917/224176673566300892751204492419423793690217443729000",
+          "payload_norm_after": "3053834045454153287/4099265217256609400",
+          "code": [
+            5,
+            187,
+            -1,
+            78,
+            3
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 24,
+          "K": 36,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 1,
+          "E": "3053834045454153287/4099265217256609400",
+          "E_new": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "loss": "3053834045454153287/4099265217256609400",
+          "acquired": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "signed_work": "0",
+          "centered_innovation_sq": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "payload_norm_before": "3053834045454153287/4099265217256609400",
+          "payload_norm_after": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "code": [
+            4,
+            22,
+            -1,
+            16,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 36,
+          "K": 54,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 1,
+          "E": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "E_new": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "loss": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "acquired": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "signed_work": "0",
+          "centered_innovation_sq": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "payload_norm_before": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "payload_norm_after": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "code": [
+            4,
+            46,
+            -1,
+            6,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 54,
+          "K": 81,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 1,
+          "E": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "E_new": "1871231077620948569452908318378290162314144347605658603740352808919/931455358611499883380740236477375541829792802520979943976749577000",
+          "loss": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "acquired": "1871231077620948569452908318378290162314144347605658603740352808919/931455358611499883380740236477375541829792802520979943976749577000",
+          "signed_work": "0",
+          "centered_innovation_sq": "1871231077620948569452908318378290162314144347605658603740352808919/931455358611499883380740236477375541829792802520979943976749577000",
+          "payload_norm_before": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "payload_norm_after": "1871231077620948569452908318378290162314144347605658603740352808919/2794366075834499650142220709432126625489378407562939831930248731000",
+          "code": [
+            3,
+            17,
+            1,
+            3,
+            1
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 81,
+          "K": 61,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 2,
+          "E": "1871231077620948569452908318378290162314144347605658603740352808919/931455358611499883380740236477375541829792802520979943976749577000",
+          "E_new": "63007978023733145507460497930042348449293076603459/29207690487745869596246170613386344143785810778760",
+          "loss": "1871231077620948569452908318378290162314144347605658603740352808919/931455358611499883380740236477375541829792802520979943976749577000",
+          "acquired": "63007978023733145507460497930042348449293076603459/29207690487745869596246170613386344143785810778760",
+          "signed_work": "0",
+          "centered_innovation_sq": "63007978023733145507460497930042348449293076603459/29207690487745869596246170613386344143785810778760",
+          "payload_norm_before": "1871231077620948569452908318378290162314144347605658603740352808919/2794366075834499650142220709432126625489378407562939831930248731000",
+          "payload_norm_after": "63007978023733145507460497930042348449293076603459/87623071463237608788738511840159032431357432336280",
+          "code": [
+            5,
+            61,
+            1,
+            61,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 61,
+          "K": 46,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 2,
+          "E": "63007978023733145507460497930042348449293076603459/29207690487745869596246170613386344143785810778760",
+          "E_new": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "loss": "63007978023733145507460497930042348449293076603459/29207690487745869596246170613386344143785810778760",
+          "acquired": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "signed_work": "0",
+          "centered_innovation_sq": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "payload_norm_before": "63007978023733145507460497930042348449293076603459/87623071463237608788738511840159032431357432336280",
+          "payload_norm_after": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "code": [
+            5,
+            139,
+            1,
+            37,
+            2
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 46,
+          "K": 69,
+          "depth": 1,
+          "predicted": 0,
+          "new_depth": 2,
+          "gap": 1,
+          "E": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "E_new": "57616945981925693101673588922809906408392799962235808927631/21030757966258299141769389576464874120469302771720909489000",
+          "loss": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "acquired": "57616945981925693101673588922809906408392799962235808927631/21030757966258299141769389576464874120469302771720909489000",
+          "signed_work": "0",
+          "centered_innovation_sq": "57616945981925693101673588922809906408392799962235808927631/21030757966258299141769389576464874120469302771720909489000",
+          "payload_norm_before": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "payload_norm_after": "57616945981925693101673588922809906408392799962235808927631/63092273898774897425308168729394622361407908315162728467000",
+          "code": [
+            4,
+            29,
+            1,
+            9,
+            1
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 69,
+          "K": 52,
+          "depth": 2,
+          "predicted": 0,
+          "new_depth": 1,
+          "gap": 2,
+          "E": "57616945981925693101673588922809906408392799962235808927631/21030757966258299141769389576464874120469302771720909489000",
+          "E_new": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "loss": "57616945981925693101673588922809906408392799962235808927631/21030757966258299141769389576464874120469302771720909489000",
+          "acquired": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "signed_work": "0",
+          "centered_innovation_sq": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "payload_norm_before": "57616945981925693101673588922809906408392799962235808927631/63092273898774897425308168729394622361407908315162728467000",
+          "payload_norm_after": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "code": [
+            5,
+            7,
+            1,
+            67,
+            2
+          ],
+          "acquired_bits": 1
+        }
+      ],
+      "acquired_bits": 18,
+      "total_signed": "-1168995903753752633879752675818830459056477/179175163911733917970021050976791969837300",
+      "discounted_signed": "-29040619529215544447348937230615962735100199875651783523556823315137929847718066813/4217842876300069017701872426605677125911438942011592244801855841769164873977036800"
+    },
+    {
+      "N": 49,
+      "steps": 12,
+      "lookahead": 3,
+      "rows": [
+        {
+          "N": 49,
+          "K": 37,
+          "depth": 5,
+          "predicted": 3,
+          "new_depth": 4,
+          "gap": 2,
+          "E": "68462998884277935661000885709509243921/873076227581051857900894221289725300",
+          "E_new": "11566743110232077334846945361/4001512479926219916552270376",
+          "loss": "136925997768555871322001771419018487842/2255446921251050632910643404998457025",
+          "acquired": "11566743110232077334846945361/7502835899861662343535506955",
+          "signed_work": "-656956199775749189863536380894362043287/40161506468728385463441134179327363800",
+          "centered_innovation_sq": "200986787002870095728908508997671053962067/8715046903714059645566726116914037944600",
+          "payload_norm_before": "68462998884277935661000885709509243921/27065363055012607594927720859981484300",
+          "payload_norm_after": "11566743110232077334846945361/60022687198893298748284055640",
+          "code": [
+            4,
+            56,
+            -1,
+            23,
+            2
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 37,
+          "K": 28,
+          "depth": 4,
+          "predicted": 2,
+          "new_depth": 5,
+          "gap": 2,
+          "E": "11566743110232077334846945361/4001512479926219916552270376",
+          "E_new": "23111227145424975031/275554733226809400",
+          "loss": "11566743110232077334846945361/5001890599907774895690337970",
+          "acquired": "23111227145424975031/305078454643967550",
+          "signed_work": "242400282919411521830837128519/32155010999407124329437886950",
+          "centered_innovation_sq": "5227552531003597376668355293091/61386839180686328265290511450",
+          "payload_norm_before": "11566743110232077334846945361/60022687198893298748284055640",
+          "payload_norm_after": "23111227145424975031/8542196730031091400",
+          "code": [
+            4,
+            34,
+            1,
+            14,
+            2
+          ],
+          "acquired_bits": 3
+        },
+        {
+          "N": 28,
+          "K": 42,
+          "depth": 5,
+          "predicted": 4,
+          "new_depth": 5,
+          "gap": 1,
+          "E": "23111227145424975031/275554733226809400",
+          "E_new": "65921935128466482974989394178053653/5427440157556251172711068752756700",
+          "loss": "46222454290849950062/1067774591253886425",
+          "acquired": "263687740513865931899957576712214612/42062661221060946588510782833864425",
+          "signed_work": "-17301616318182938702363999374971793/498520429286648255863831500253208",
+          "centered_innovation_sq": "23381405325492977580310044411050776751/336501289768487572708086262670915400",
+          "payload_norm_before": "23111227145424975031/8542196730031091400",
+          "payload_norm_after": "65921935128466482974989394178053653/168250644884243786354043131335457700",
+          "code": [
+            4,
+            64,
+            -1,
+            19,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 42,
+          "K": 63,
+          "depth": 5,
+          "predicted": 4,
+          "new_depth": 5,
+          "gap": 1,
+          "E": "65921935128466482974989394178053653/5427440157556251172711068752756700",
+          "E_new": "207941232454691881020674555819535335526458659982917/7231505598912932024232402981271735280329594959000",
+          "loss": "263687740513865931899957576712214612/42062661221060946588510782833864425",
+          "acquired": "415882464909383762041349111639070671052917319965834/28022084195787611593900561552427974211277180466125",
+          "signed_work": "49684277383271457384033658627881505806678189240821929/6182294486572875731205439446500109510434663281504200",
+          "centered_innovation_sq": "10487025943114258676590879333455902231864961351971158997/278203251895779407904244775092504927969559847667689000",
+          "payload_norm_before": "65921935128466482974989394178053653/168250644884243786354043131335457700",
+          "payload_norm_after": "207941232454691881020674555819535335526458659982917/224176673566300892751204492419423793690217443729000",
+          "code": [
+            4,
+            26,
+            1,
+            15,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 63,
+          "K": 24,
+          "depth": 5,
+          "predicted": 2,
+          "new_depth": 3,
+          "gap": 3,
+          "E": "207941232454691881020674555819535335526458659982917/7231505598912932024232402981271735280329594959000",
+          "E_new": "3053834045454153287/585609316750944200",
+          "loss": "207941232454691881020674555819535335526458659982917/8006309770225031883971589014979421203222051561750",
+          "acquired": "3053834045454153287/1024816304314152350",
+          "signed_work": "-4578378858826644616727421198839519511169725990262/8357463707515603457829992041952202834942316981125",
+          "centered_innovation_sq": "48239152861160233964436930326800198659311735169389/4151419880857423939837120229989329512781804513500",
+          "payload_norm_before": "207941232454691881020674555819535335526458659982917/224176673566300892751204492419423793690217443729000",
+          "payload_norm_after": "3053834045454153287/4099265217256609400",
+          "code": [
+            5,
+            187,
+            -1,
+            78,
+            3
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 24,
+          "K": 36,
+          "depth": 3,
+          "predicted": 2,
+          "new_depth": 4,
+          "gap": 1,
+          "E": "3053834045454153287/585609316750944200",
+          "E_new": "1221208799533511452351014633961/114043105677897267621739705716",
+          "loss": "3053834045454153287/1024816304314152350",
+          "acquired": "1221208799533511452351014633961/142553882097371584527174632145",
+          "signed_work": "-531734384187467867709085490717/5702155283894863381086985285800",
+          "centered_innovation_sq": "266214621003506980643000814101371/17106465851684590143260955857400",
+          "payload_norm_before": "3053834045454153287/4099265217256609400",
+          "payload_norm_after": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "code": [
+            4,
+            22,
+            -1,
+            16,
+            1
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 36,
+          "K": 54,
+          "depth": 4,
+          "predicted": 3,
+          "new_depth": 5,
+          "gap": 1,
+          "E": "1221208799533511452351014633961/114043105677897267621739705716",
+          "E_new": "9291651546407523185285312882348078208669253357/256463324756607241997061336860639418038197800",
+          "loss": "2442417599067022904702029267922/427661646292114753581523896435",
+          "acquired": "9291651546407523185285312882348078208669253357/331265127810617687579537560111659248299338825",
+          "signed_work": "480926491604157816887290273257352711825651226071/151056898281641665536269127410916617224498504200",
+          "centered_innovation_sq": "553376566821830132779058537856774952163124575161/16784099809071296170696569712324068580499833800",
+          "payload_norm_before": "1221208799533511452351014633961/1710646585168459014326095585740",
+          "payload_norm_after": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "code": [
+            4,
+            46,
+            -1,
+            6,
+            1
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 54,
+          "K": 81,
+          "depth": 5,
+          "predicted": 4,
+          "new_depth": 5,
+          "gap": 1,
+          "E": "9291651546407523185285312882348078208669253357/256463324756607241997061336860639418038197800",
+          "E_new": "1871231077620948569452908318378290162314144347605658603740352808919/90140841155951601617490990626842794370625109921385155868717701000",
+          "loss": "18583303092815046370570625764696156417338506714/993795383431853062738612680334977744898016475",
+          "acquired": "3742462155241897138905816636756580324628288695211317207480705617838/349295759479312456267777588679015828186172300945367478991281091375",
+          "signed_work": "-160765965335682961517538439055743480097615264526781540680814999/21475681179670768743001229196418417723222123934141409147395100",
+          "centered_innovation_sq": "2694489859373338249270391823161579452121929979018866552375393715849/55207840404025069075758159912792775275626017170696379658196403500",
+          "payload_norm_before": "9291651546407523185285312882348078208669253357/7950363067454824501908901442679821959184131800",
+          "payload_norm_after": "1871231077620948569452908318378290162314144347605658603740352808919/2794366075834499650142220709432126625489378407562939831930248731000",
+          "code": [
+            3,
+            17,
+            1,
+            3,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 81,
+          "K": 61,
+          "depth": 5,
+          "predicted": 3,
+          "new_depth": 5,
+          "gap": 2,
+          "E": "1871231077620948569452908318378290162314144347605658603740352808919/90140841155951601617490990626842794370625109921385155868717701000",
+          "E_new": "63007978023733145507460497930042348449293076603459/2826550692362503509314145543230936530043788139880",
+          "loss": "1871231077620948569452908318378290162314144347605658603740352808919/116431919826437485422592529559671942728724100315122492997093697125",
+          "acquired": "63007978023733145507460497930042348449293076603459/3650961310968233699530771326673293017973226347345",
+          "signed_work": "2469271016133696852752987269648719669261154770063868201596607138451/7135613372220240178041742168728466204374662719312507070821885152375",
+          "centered_innovation_sq": "223286940049423527766769413998613130282585664390606242795850452409812/7886730569296054933625083449647252120624627216082244657224188852625",
+          "payload_norm_before": "1871231077620948569452908318378290162314144347605658603740352808919/2794366075834499650142220709432126625489378407562939831930248731000",
+          "payload_norm_after": "63007978023733145507460497930042348449293076603459/87623071463237608788738511840159032431357432336280",
+          "code": [
+            5,
+            61,
+            1,
+            61,
+            2
+          ],
+          "acquired_bits": 2
+        },
+        {
+          "N": 61,
+          "K": 46,
+          "depth": 5,
+          "predicted": 3,
+          "new_depth": 4,
+          "gap": 2,
+          "E": "63007978023733145507460497930042348449293076603459/2826550692362503509314145543230936530043788139880",
+          "E_new": "10178511755715930060512750931001295107/998287159646513132367322579257049020",
+          "loss": "63007978023733145507460497930042348449293076603459/3650961310968233699530771326673293017973226347345",
+          "acquired": "20357023511431860121025501862002590214/3743576848674424246377459672213933825",
+          "signed_work": "-820903986764331407685369414114380285426566579649/2980376580382231591453690878916973892223041916200",
+          "centered_innovation_sq": "144840055194425600795078382292817365337373251662939/6740236266402892983749116295396848648565956333560",
+          "payload_norm_before": "63007978023733145507460497930042348449293076603459/87623071463237608788738511840159032431357432336280",
+          "payload_norm_after": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "code": [
+            5,
+            139,
+            1,
+            37,
+            2
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 46,
+          "K": 69,
+          "depth": 4,
+          "predicted": 3,
+          "new_depth": 4,
+          "gap": 1,
+          "E": "10178511755715930060512750931001295107/998287159646513132367322579257049020",
+          "E_new": "57616945981925693101673588922809906408392799962235808927631/4206151593251659828353877915292974824093860554344181897800",
+          "loss": "20357023511431860121025501862002590214/3743576848674424246377459672213933825",
+          "acquired": "57616945981925693101673588922809906408392799962235808927631/7886534237346862178163521091174327795175988539395341058375",
+          "signed_work": "177483445549394447900963020763058602423015053959336323047/108592554042641820009136262873312603031683146841932407000",
+          "centered_innovation_sq": "139519973314573653589574926162038712777942124952339326355583/15197409041310741715585179328978266700193145798542847003000",
+          "payload_norm_before": "10178511755715930060512750931001295107/14974307394697696985509838688855735300",
+          "payload_norm_after": "57616945981925693101673588922809906408392799962235808927631/63092273898774897425308168729394622361407908315162728467000",
+          "code": [
+            4,
+            29,
+            1,
+            9,
+            1
+          ],
+          "acquired_bits": 1
+        },
+        {
+          "N": 69,
+          "K": 52,
+          "depth": 4,
+          "predicted": 2,
+          "new_depth": 4,
+          "gap": 2,
+          "E": "57616945981925693101673588922809906408392799962235808927631/4206151593251659828353877915292974824093860554344181897800",
+          "E_new": "524419295991182921407989265187345726273044/32848780050484551627837192679078527803505",
+          "loss": "57616945981925693101673588922809906408392799962235808927631/5257689491564574785442347394116218530117325692930227372250",
+          "acquired": "2097677183964731685631957060749382905092176/164243900252422758139185963395392639017525",
+          "signed_work": "60977363895279002980029960358397368218160650046924266983/134525104261780165085944922663954418681040316237020743000",
+          "centered_innovation_sq": "15837616125180363227869299802853373847467490899453149971360753/694015012886523871678389856023340845975486991466790013137000",
+          "payload_norm_before": "57616945981925693101673588922809906408392799962235808927631/63092273898774897425308168729394622361407908315162728467000",
+          "payload_norm_after": "524419295991182921407989265187345726273044/492731700757268274417557890186177917052575",
+          "code": [
+            5,
+            7,
+            1,
+            67,
+            2
+          ],
+          "acquired_bits": 2
+        }
+      ],
+      "acquired_bits": 18,
+      "total_signed": "-6478247764991638676388566028135610980122249/103732989633109110403696397933932193063700",
+      "discounted_signed": "-3776859374983940204822768436274073956311579266104408222968208855993311082369660223/53390416155697076173441423121590849695081505595083446136732352427457783214899200"
+    }
+  ],
+  "scope": "Exact native seam decoder and declared marked-lookahead recharge budget; no physical action or Collatz descent."
+}
