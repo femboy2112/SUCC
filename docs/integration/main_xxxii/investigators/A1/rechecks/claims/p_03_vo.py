@@ -1,0 +1,37 @@
+SLUG='frob934/observatoris_volumetrici'; PACKET='research/2026-12-16/principia_observatoris_volumetrici'
+COMMIT='75f0212a'; BRANCH='PR#934 (shared with #935 stack)'; PR=934
+PATH=PACKET+'/MANUSCRIPT.md'; DOM='volumetric windows b_{m,R}=(1-x^2/R^2)_+^m; completed conductor-one Weil form Q evaluated on them'
+TESTS=['tests/test_volumetric_observer.py','tests/test_volumetric_shrinkwrap.py']; RECEIPTS=[PACKET+'/certificate.json',PACKET+'/sweep.json']
+DEST='docs/CLAIM_SUPPLEMENT_* (VO unregistered on main)'
+W='/home/claude/scratch/A1/rechecks/weil.py'
+CL=[
+dict(lid='VO-01',kind='theorem',line=25,st='Projection of uniform B^{d+1}(R) to x has density V_d(R^2-x^2)_+^{d/2}; joint 6-ball fiber and three independent disk fibers give identical normalized cubic marginals (marginal-blind); with slack coordinate the simplex covariance is Sigma_m = s^2/((m+1)(m+2))(I-11^T/(m+1)), rank m, pair correlation -1/m, while box fibers have zero covariance.',
+ q='all positive integers m; exact',rs='PROVED LOCAL exact volume; conditional cubic; REFUTED reconstruction of joint fiber from marginal',as_='ORIGINAL_PROVED',rck=True,rn='Dirichlet(1,..,1) moments rederived; m=3 covariance -s^2/80 exact; volumes pi^3 s^3/6 vs /8.',note='Elementary classical geometry; cubic selection only conditional (C^2 regularity or stipulated 3 planes).'),
+dict(lid='VO-01S',kind='conjecture',line=94,st='Conditional cubic selection: m=3 follows if three complex fibers sharing slack are structural inputs, or is minimal among integer m with C^2 zero extension; not forced by RH/SUCC.',rs='conditional selection only',as_='CONDITIONAL'),
+dict(lid='VO-02',kind='identity',line=103,st='Effect complement, polar powers for normal operators, Chebyshev expansion (1-u^2)^3=(10-15T2+6T4-T6)/32, Fourier transform b^(t)=R sqrt(pi)Gamma(m+1)(2/|Rt|)^{m+1/2}J_{m+1/2}(|Rt|), Pisot trace bound |alpha^n-Tr alpha^n|<=([K:Q]-1)rho^n; prime clock z_p(t)^k=p^{-k/2}e^{ikt log p}; local reflection moduli equal iff sigma=1/2 (not RH).',
+ rs='CLASSICAL / PROVED LOCAL identities',as_='CLASSICAL',note='Collection of classical identities; Chebyshev expansion checked by hand.'),
+dict(lid='VO-03',kind='identity',line=200,st='For L2-normalized f_{m,R}: E(m,R)=Q(f,f)=4 int cosh(u/2)c(u)du + c0 + int K(u)(1-c(u))du - 2 sum log p p^{-k/2} c(k log p), K(u)=2e^{-u/2}/(1-e^{-2u}), c(u)=C_m(u/2R) (closed 2F1 overlap polynomial); tail int_{2R}^inf K = 2[atanh(e^-R)+arctan(e^-R)]; aperture stress S_R=R dE/dR has pole(+), Gamma(-), prime(-) components.',
+ q='all m>0, R>0',rs='PROVED LOCAL full signed E and stress formulas',as_='ORIGINAL_PROVED',rck=True,rn='Ladder sum -> K(u) kernel rederived (sum_n e^{-a_n u}); tail integral via w=e^{-u/2}; formula implemented in '+W+' and reproduces packet values.',dep=['frob934/frobenii_scaling_site:FS-03']),
+dict(lid='VO-04',kind='lemma',line=264,st='L1 var R^2/(2m+3), L2 var R^2/(4m+3), E1=||f\'||^2=m(4m+1)/(2(2m-1)R^2); interpolation contact error <=(h^2/4)E1 sum log p/p^{k/2}; fixed-width family R_m=sigma sqrt(4m+3) converges in H^1 to the Gaussian and E(m,R_m)->Gaussian Weil value.',
+ q='m>1/2',rs='PROVED LOCAL analytic bounds',as_='ORIGINAL_PROVED',rck=True,rn='E1 and both variances checked exactly in Fractions for m=1..8.',dep=['frob934/frobenii_scaling_site:FS-10']),
+dict(lid='VO-05',kind='certificate',line=304,st='Rigorous enclosures: E(2,1)=8.17905e-5, E(3,1)=3.58834e-6, E(6,1)=1.29e-8..1.32e-8, E(3,39/40)=4.2744e-7, E(6,sqrt(9/5))=5.563e-8; S_R(3,1)=+1.69027e-4 (not stationary). Refutes minimization of E or |E| as a selector of the cubic.',
+ q='five specific points',rs='PROVED LOCAL interval witnesses; REFUTED minimum/stationary criterion for cubic',as_='EXACT_FINITE_CERTIFICATE',rck=True,
+ rn=W+': independent 60-digit Decimal evaluation: E(2,1)=8.179067e-5, E(3,1)=3.588376e-6, E(6,1)=1.310471e-8, E(3,.975)=4.275969e-7, E(6,sqrt(9/5))=5.590303e-8, S_R(3,1)~1.690274e-4 (central difference); all inside packet intervals. Float, not interval.',
+ note='Positive E values at five points are RH-consistent computations, not evidence of global sign.',dep=['frob934/observatoris_volumetrici:VO-03']),
+dict(lid='VO-05R',kind='refutation',line=320,st='The cubic window (m=3,R=1) is neither minimizer nor stationary point of E or |E| within the tested families.',rs='REFUTED candidate energy criteria',as_='REFUTED',rck=True,rn='follows from rechecked VO-05 values',dep=['frob934/observatoris_volumetrici:VO-05']),
+dict(lid='VO-06',kind='identity',line=377,st='Fake atom at log6 changes E by -2 log6/sqrt6 C_m(log6/2R), exponentially invisible as m->inf; certified fake6 deltas R=1: m=3 -1.2070255e-5, m=6 -7.31e-10; matched conductor-25 M-E difference on cubic in [-0.148687295754,-0.148687295753] with log coefficients (2k,-2k,-1-k^2,0,2(1+k^2),2k) at n=2..7.',
+ rs='PROVED LOCAL contact statements',as_='ORIGINAL_PROVED',rck=True,rn=W+': fake6 m=3 -1.20702558e-5, m=6 -7.318e-10; matched difference -0.1486872957532 (log-coefficients rederived by hand from F coefficients c2=k,c3=-k,c4=-1,c6=1,c7=k).',dep=['frob934/frobenii_scaling_site:FS-09']),
+dict(lid='VO-07',kind='theorem',line=405,st='Translates of a fixed mass-normalized k_R (any m>1/2) span a dense set: Riemann sums g_{R,h}->g in H^1 with h=o(R^{5/2}); Weil positivity is equivalent to Gram lower bounds sum a_i a_j Q(T_i k_R,T_j k_R)>=-eps_R(sum|a_j|)^2 with eps_R->0 on cofinal grids; diagonal values alone never suffice.',
+ hyp=['RH clause requires the unproved uniform lower bound'],rs='PROVED LOCAL density/lower-bound sufficiency; HYPOTHESIS actual lower bound',as_='CONDITIONAL',agree=True,note='Density reduction proved; target lower bound open. Same contract shape as FS-04C.',dep=['frob934/frobenii_scaling_site:FS-04C']),
+dict(lid='VO-08a',kind='lemma',line=10,path=PACKET+'/SHRINKWRAP.md',commit='c2d50cd9',st='Min <x,Mx> s.t. Ax=b: x*=M^-1A*(AM^-1A*)^-1 b, J*=b*(AM^-1A*)^-1 b; residual susceptibility K PSD with AK=0; adding contact vx=d costs exactly |d-vx*|^2/(vKv*).',
+ rs='PROVED LOCAL',as_='CLASSICAL',agree=False,dis='Constrained least-norm / Schur-complement update is classical (Gauss-Markov, Lagrange multipliers); correct but not original.',rck=True,rn='hostile example M=[[2,1],[1,2]] recomputed: x*=(1,-1/2), J*=3/2, K=diag(0,1/2), dJ=2, J_new=7/2.'),
+dict(lid='VO-08b',kind='no_go',line=60,path=PACKET+'/SHRINKWRAP.md',commit='c2d50cd9',st='Constrained minimization of an indefinite W on Ax=b is finite iff W|kerA PSD and linear residual vanishes on its null space; removing negative directions by constraints can fake positivity (W=diag(1,-1), x2=0): a completeness gate is required.',rs='verdict OPEN',as_='CLASSICAL',agree=True,note='Elementary.'),
+]
+for c in CL: c['as']=c.pop('as_')
+EDGES=[
+('frob934/observatoris_volumetrici:VO-03','frob934/frobenii_scaling_site:FS-03','requires','ladder kernel K(u)',True),
+('frob934/observatoris_volumetrici:VO-05','frob934/frobenii_scaling_site:FS-10','generalizes','FS-10 pin = VO cubic m=3,R=1 (unnormalized); E(3,1)=Q_FS10*3003/2048 matches',True),
+('frob934/observatoris_volumetrici:VO-06','frob934/frobenii_scaling_site:FS-09','requires','matched conductor-25 contrast',True),
+('frob934/observatoris_volumetrici:VO-07','frob934/frobenii_scaling_site:FS-04C','equivalent_to','same cofinal uniform lower bound contract, in translated-bump frame',True),
+('frob934/observatoris_volumetrici:VO-05R','frob934/observatoris_volumetrici:VO-01S','contradicts','energy selection of cubic refuted; only conditional selection survives',True),
+]

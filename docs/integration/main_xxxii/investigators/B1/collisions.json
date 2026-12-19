@@ -1,0 +1,1441 @@
+{
+ "universe": {
+  "main": "58fc90ef24ef75d0dd070b023979db06a1524b5d",
+  "heads": {
+   "tip": {
+    "sha": "c5085e61ec250089f642516a840d388ec24e04dc",
+    "role": "#935..#973 stack tip (includes #934 up to 3e93efce)"
+   },
+   "frob": {
+    "sha": "40399ba01bef99de29768ad782bfd904f44a6bfa",
+    "role": "#934 head"
+   },
+   "obj": {
+    "sha": "b80f9994628d516ad526d6f60eb47f75947f5eaf",
+    "role": "#933"
+   },
+   "gram": {
+    "sha": "677b123a87348d706720347348fc00f452ee45e1",
+    "role": "#944"
+   }
+  }
+ },
+ "method": "IDs extracted from added/modified research .md files at each head (table rows beginning with an ID, bold/heading-labelled IDs; regex in /home/claude/scratch/B1/mint.py). Primary prefix = prefix with most distinct IDs in the packet; secondary prefixes are usually cross-references to other packets. Main-side prefixes are from the same extractor over research/, docs/CLAIM_SUPPLEMENT_*, docs/principia, handoffs at 58fc90ef (709 prefixes). Registry = docs/CLAIM_NAMESPACE_REGISTRY.json bare_prefix.",
+ "packets": [
+  {
+   "packet": "research/2026-12-15/principia_objectivitatis",
+   "heads": [
+    "obj"
+   ],
+   "primary_prefix": "OB",
+   "ids": [
+    "OB-01",
+    "OB-02",
+    "OB-03",
+    "OB-04",
+    "OB-05",
+    "OB-06",
+    "OB-07",
+    "OB-08",
+    "OB-09",
+    "OB-10",
+    "OB-11",
+    "OB-12",
+    "OB-13",
+    "OB-14",
+    "OB-15",
+    "OB-16",
+    "OB-17",
+    "OB-18",
+    "OB-19",
+    "OB-20",
+    "OB-21",
+    "OB-22",
+    "OB-23",
+    "OB-24",
+    "OB-25",
+    "OB-26",
+    "OB-27",
+    "OB-28",
+    "OB-29",
+    "OB-30",
+    "OB-31",
+    "OB-32",
+    "OB-33",
+    "OB-34",
+    "OB-35",
+    "OB-36",
+    "OB-37",
+    "OB-38",
+    "OB-39",
+    "OB-40",
+    "OB-41",
+    "OB-42",
+    "OB-43",
+    "OB-44",
+    "OB-45",
+    "OB-46",
+    "OB-47",
+    "OB-48",
+    "OB-49",
+    "OB-50",
+    "OB-51",
+    "OB-52",
+    "OB-53",
+    "OB-54",
+    "OB-55",
+    "OB-56",
+    "OB-57",
+    "OB-58"
+   ],
+   "first_locator": "research/2026-12-15/principia_objectivitatis/ATTRACTOR.md:63",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-11-13/leah_gamma_twist"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-16/principia_activationis_multiclock",
+   "heads": [
+    "frob",
+    "tip"
+   ],
+   "primary_prefix": "AM",
+   "ids": [
+    "AM-01",
+    "AM-02",
+    "AM-03",
+    "AM-04",
+    "AM-05",
+    "AM-06"
+   ],
+   "first_locator": "research/2026-12-16/principia_activationis_multiclock/MANUSCRIPT.md:19",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-16/principia_assimilatio_frobenii",
+   "heads": [
+    "frob",
+    "tip"
+   ],
+   "primary_prefix": "AF",
+   "ids": [
+    "AF-01",
+    "AF-02",
+    "AF-03",
+    "AF-04",
+    "AF-05",
+    "AF-06",
+    "AF-07",
+    "AF-08",
+    "AF-09"
+   ],
+   "first_locator": "research/2026-12-16/principia_assimilatio_frobenii/MANUSCRIPT.md:6",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-12-12/principia_activationis_foliorum"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-16/principia_causalis_variationalis",
+   "heads": [
+    "frob",
+    "tip"
+   ],
+   "primary_prefix": "CV",
+   "ids": [
+    "CV-01",
+    "CV-02",
+    "CV-03",
+    "CV-04",
+    "CV-05",
+    "CV-06",
+    "CV-07"
+   ],
+   "first_locator": "research/2026-12-16/principia_causalis_variationalis/MANUSCRIPT.md:26",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-11-14/causal_volume_rewrite",
+    "research/2026-12-09/operation_causal_vacuum",
+    "research/2026-12-09/principia_conversionis",
+    "research/2026-12-11/principia_curvaturae",
+    "research/2026-12-12/principia_curvaturae"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-16/principia_frobenii_scaling_site",
+   "heads": [
+    "frob",
+    "tip"
+   ],
+   "primary_prefix": "FS",
+   "ids": [
+    "FS-01",
+    "FS-02",
+    "FS-03",
+    "FS-04",
+    "FS-05",
+    "FS-06",
+    "FS-07",
+    "FS-08",
+    "FS-09",
+    "FS-10"
+   ],
+   "first_locator": "research/2026-12-16/principia_frobenii_scaling_site/MANUSCRIPT.md:11",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-10-17/FOUR_SOURCE_ARITHMETIC_SCHUR.md",
+    "research/2026-12-12/principia_quadraturae"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-16/principia_hodge_paritatis",
+   "heads": [
+    "frob",
+    "tip"
+   ],
+   "primary_prefix": "HP",
+   "ids": [
+    "HP-01",
+    "HP-02",
+    "HP-03",
+    "HP-04",
+    "HP-05",
+    "HP-06",
+    "HP-07"
+   ],
+   "first_locator": "research/2026-12-16/principia_hodge_paritatis/MANUSCRIPT.md:43",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-10-31/half_power_horizon",
+    "research/2026-10-31/main_xviii"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-16/principia_observatoris_volumetrici",
+   "heads": [
+    "frob",
+    "tip"
+   ],
+   "primary_prefix": "VO",
+   "ids": [
+    "VO-01",
+    "VO-02",
+    "VO-03",
+    "VO-04",
+    "VO-05",
+    "VO-06",
+    "VO-07",
+    "VO-08a",
+    "VO-08b"
+   ],
+   "first_locator": "research/2026-12-16/principia_observatoris_volumetrici/MANUSCRIPT.md:25",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-16/principia_pisot_adelici",
+   "heads": [
+    "frob",
+    "tip"
+   ],
+   "primary_prefix": "PA",
+   "ids": [
+    "PA-01",
+    "PA-02",
+    "PA-03",
+    "PA-04",
+    "PA-05",
+    "PA-06"
+   ],
+   "first_locator": "research/2026-12-16/principia_pisot_adelici/MANUSCRIPT.md:12",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-11-13/principia_observatoris",
+    "research/2026-11-14/tenacious_d",
+    "research/2026-12-14/principia_acuum"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-16/principia_renormalisationis_multiclock",
+   "heads": [
+    "frob",
+    "tip"
+   ],
+   "primary_prefix": "RM",
+   "ids": [
+    "RM-01",
+    "RM-02",
+    "RM-03",
+    "RM-04",
+    "RM-05",
+    "RM-06"
+   ],
+   "first_locator": "research/2026-12-16/principia_renormalisationis_multiclock/MANUSCRIPT.md:38",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-10-23/SOURCE_FAITHFUL_RESOLVENT_MEMORY.md",
+    "research/2026-10-31/seed_superposition"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-16/principia_routing_rigidity",
+   "heads": [
+    "frob",
+    "tip"
+   ],
+   "primary_prefix": "RR",
+   "ids": [
+    "RR-01",
+    "RR-02",
+    "RR-03",
+    "RR-04",
+    "RR-05",
+    "RR-06",
+    "RR-07",
+    "RR-08"
+   ],
+   "first_locator": "research/2026-12-16/principia_routing_rigidity/MANUSCRIPT.md:25",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-12-12/principia_quadraturae"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-16/principia_stress_transport",
+   "heads": [
+    "frob",
+    "tip"
+   ],
+   "primary_prefix": "IT",
+   "ids": [
+    "IT-01",
+    "IT-02",
+    "IT-03",
+    "IT-04",
+    "IT-05",
+    "IT-06",
+    "IT-07"
+   ],
+   "first_locator": "research/2026-12-16/principia_stress_transport/MANUSCRIPT.md:40",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-11-06/infinity_thread",
+    "research/2026-12-11/principia_interioris"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_actionis_stressus",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "AS",
+   "ids": [
+    "AS-01",
+    "AS-02",
+    "AS-03",
+    "AS-04",
+    "AS-05",
+    "AS-06",
+    "AS-06b",
+    "AS-07",
+    "AS-08"
+   ],
+   "first_locator": "research/2026-12-17/principia_actionis_stressus/MANUSCRIPT.md:8",
+   "secondary_prefixes_seen": {
+    "TR": [
+     "TR-01"
+    ],
+    "IT": [
+     "IT-01"
+    ],
+    "RR": [
+     "RR-02"
+    ]
+   },
+   "registry_bare_prefix_collision": [
+    "ADELIC_SOLENOID_POISSON"
+   ],
+   "main_packets_using_prefix": [
+    "research/2026-10-15/ADELIC_SOLENOID_POISSON_RECONSTRUCTION.md",
+    "research/2026-11-04/alias_valve",
+    "research/2026-12-09/principia_aperturae_spectralis"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_automatorum_causalium",
+   "heads": [
+    "frob"
+   ],
+   "primary_prefix": "HA",
+   "ids": [
+    "HA-01",
+    "HA-02",
+    "HA-03",
+    "HA-04",
+    "HA-05",
+    "HA-05b",
+    "HA-06",
+    "HA-07",
+    "HA-08"
+   ],
+   "first_locator": "research/2026-12-17/principia_automatorum_causalium/MANUSCRIPT.md:39",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-12-06/interferentia_harmonica"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_campi_gaussiani",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "GCF",
+   "ids": [
+    "GCF-01",
+    "GCF-02",
+    "GCF-03",
+    "GCF-04",
+    "GCF-05",
+    "GCF-06",
+    "GCF-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_campi_gaussiani/MANUSCRIPT.md:43",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_campi_virtualis",
+   "heads": [
+    "frob"
+   ],
+   "primary_prefix": "CVF",
+   "ids": [
+    "CVF-01",
+    "CVF-02",
+    "CVF-03",
+    "CVF-04",
+    "CVF-05",
+    "CVF-05b",
+    "CVF-06",
+    "CVF-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_campi_virtualis/MANUSCRIPT.md:45",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_chemiae",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "CHM",
+   "ids": [
+    "CHM-01",
+    "CHM-02",
+    "CHM-03",
+    "CHM-04",
+    "CHM-05",
+    "CHM-06",
+    "CHM-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_chemiae/MANUSCRIPT.md:30",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_clausurae_holographicae",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "WC",
+   "ids": [
+    "WC-01",
+    "WC-02",
+    "WC-03",
+    "WC-04",
+    "WC-05",
+    "WC-06",
+    "WC-07",
+    "WC-08"
+   ],
+   "first_locator": "research/2026-12-17/principia_clausurae_holographicae/MANUSCRIPT.md:28",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-12-09/triangle_action_current"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_dualitatis_causalis",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "DU",
+   "ids": [
+    "DU-01",
+    "DU-02",
+    "DU-02b",
+    "DU-03",
+    "DU-04",
+    "DU-05",
+    "DU-06"
+   ],
+   "first_locator": "research/2026-12-17/principia_dualitatis_causalis/MANUSCRIPT.md:19",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-12-09/principia_duorum",
+    "research/2026-12-09/principia_duplicis"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_dynamica_causalis",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "DY",
+   "ids": [
+    "DY-01",
+    "DY-02",
+    "DY-03",
+    "DY-04",
+    "DY-05",
+    "DY-06",
+    "DY-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_dynamica_causalis/MANUSCRIPT.md:27",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-10-30/dyadic_zeta_prime_exposure",
+    "research/2026-12-11/principia_dyadis"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_einsteini_causalis",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "EI",
+   "ids": [
+    "EI-01",
+    "EI-02",
+    "EI-03",
+    "EI-03b",
+    "EI-04",
+    "EI-04b",
+    "EI-05",
+    "EI-06"
+   ],
+   "first_locator": "research/2026-12-17/principia_einsteini_causalis/MANUSCRIPT.md:27",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_fibri_nullius",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "HNR",
+   "ids": [
+    "HNR-01",
+    "HNR-02",
+    "HNR-03",
+    "HNR-04",
+    "HNR-05",
+    "HNR-06",
+    "HNR-07",
+    "HNR-08"
+   ],
+   "first_locator": "research/2026-12-17/principia_fibri_nullius/MANUSCRIPT.md:27",
+   "secondary_prefixes_seen": {
+    "CC": [
+     "CC-03"
+    ],
+    "LC": [
+     "LC-01",
+     "LC-09"
+    ],
+    "TF": [
+     "TF-01"
+    ],
+    "SOR": [
+     "SOR-04"
+    ],
+    "HB": [
+     "HB-03"
+    ],
+    "DM": [
+     "DM-02"
+    ],
+    "TA": [
+     "TA-04"
+    ]
+   },
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_filorum_causalium",
+   "heads": [
+    "frob"
+   ],
+   "primary_prefix": "CRST",
+   "ids": [
+    "CRST-01",
+    "CRST-02",
+    "CRST-03",
+    "CRST-04",
+    "CRST-05",
+    "CRST-06",
+    "CRST-07",
+    "CRST-08",
+    "CRST-09"
+   ],
+   "first_locator": "research/2026-12-17/principia_filorum_causalium/MANUSCRIPT.md:33",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_grammatica",
+   "heads": [
+    "gram"
+   ],
+   "primary_prefix": "GRAT",
+   "ids": [
+    "GRAT-01",
+    "GRAT-02",
+    "GRAT-03",
+    "GRAT-04",
+    "GRAT-05",
+    "GRAT-06",
+    "GRAT-07",
+    "GRAT-08",
+    "GRAT-09",
+    "GRAT-10",
+    "GRAT-11",
+    "GRAT-12",
+    "GRAT-13",
+    "GRAT-14"
+   ],
+   "first_locator": "research/2026-12-17/principia_grammatica/CLAIM_LEDGER.md:7",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_interferentiae_holographicae",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "HI",
+   "ids": [
+    "HI-01",
+    "HI-02",
+    "HI-03",
+    "HI-04",
+    "HI-05",
+    "HI-06"
+   ],
+   "first_locator": "research/2026-12-17/principia_interferentiae_holographicae/MANUSCRIPT.md:23",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_interpolationis",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "IP",
+   "ids": [
+    "IP-01",
+    "IP-02",
+    "IP-03",
+    "IP-04",
+    "IP-05",
+    "IP-06",
+    "IP-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_interpolationis/MANUSCRIPT.md:27",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_materiae",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "MA",
+   "ids": [
+    "MA-01",
+    "MA-02",
+    "MA-03",
+    "MA-03a",
+    "MA-04",
+    "MA-05",
+    "MA-06",
+    "MA-07",
+    "MA-08"
+   ],
+   "first_locator": "research/2026-12-17/principia_materiae/MANUSCRIPT.md:26",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-10-30/observer_carrier_model",
+    "research/2026-12-11/principia_massae"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_memoriae_causalis",
+   "heads": [
+    "frob"
+   ],
+   "primary_prefix": "HM",
+   "ids": [
+    "HM-01",
+    "HM-02",
+    "HM-03",
+    "HM-04",
+    "HM-05",
+    "HM-06",
+    "HM-07",
+    "HM-07b",
+    "HM-08"
+   ],
+   "first_locator": "research/2026-12-17/principia_memoriae_causalis/MANUSCRIPT.md:43",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [
+    "HIDDEN_MEMORY_SCHUR"
+   ],
+   "main_packets_using_prefix": [
+    "research/2026-10-17/HIDDEN_MEMORY_SCHUR_AND_TEMPORAL_OBSERVERS.md",
+    "research/2026-12-12/principia_quadraturae"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_metricae_causalis",
+   "heads": [
+    "frob"
+   ],
+   "primary_prefix": "CM",
+   "ids": [
+    "CM-01",
+    "CM-02",
+    "CM-03",
+    "CM-04",
+    "CM-05",
+    "CM-06",
+    "CM-07",
+    "CM-07b",
+    "CM-08",
+    "CM-09"
+   ],
+   "first_locator": "research/2026-12-17/principia_metricae_causalis/MANUSCRIPT.md:34",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-11-05/main_xx_forge",
+    "research/2026-11-14/tenacious_d",
+    "research/2026-11-15/bbp_circle_2adic_defect",
+    "research/2026-11-18/two_three_causal_transport",
+    "research/2026-12-09/principia_communionis",
+    "research/2026-12-09/principia_transversalis",
+    "research/2026-12-12/principia_quadraturae"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_numerorum_causalium",
+   "heads": [
+    "frob"
+   ],
+   "primary_prefix": "NC",
+   "ids": [
+    "NC-01",
+    "NC-02",
+    "NC-03",
+    "NC-04",
+    "NC-05",
+    "NC-06",
+    "NC-06b",
+    "NC-07",
+    "NC-08"
+   ],
+   "first_locator": "research/2026-12-17/principia_numerorum_causalium/MANUSCRIPT.md:33",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-11-20/collatz_parity_dual_category",
+    "research/2026-12-12/principia_normae_cycli"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_oleo_chemiae",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "OC",
+   "ids": [
+    "OC-01",
+    "OC-02",
+    "OC-03",
+    "OC-04",
+    "OC-05",
+    "OC-05b",
+    "OC-06",
+    "OC-07",
+    "OC-08"
+   ],
+   "first_locator": "research/2026-12-17/principia_oleo_chemiae/MANUSCRIPT.md:36",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-11-14/observer_choice_action"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_pascalis_long_range",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "PL",
+   "ids": [
+    "PL-01",
+    "PL-02",
+    "PL-03",
+    "PL-04",
+    "PL-05",
+    "PL-06",
+    "PL-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md:16",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_periodi_causalis",
+   "heads": [
+    "frob"
+   ],
+   "primary_prefix": "PC",
+   "ids": [
+    "PC-01",
+    "PC-02",
+    "PC-03",
+    "PC-04",
+    "PC-05",
+    "PC-05b",
+    "PC-06",
+    "PC-07",
+    "PC-08"
+   ],
+   "first_locator": "research/2026-12-17/principia_periodi_causalis/MANUSCRIPT.md:36",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [
+    "PRIME_COMPLETION_OBSTRUCTIONS"
+   ],
+   "main_packets_using_prefix": [
+    "research/2026-10-27/POINTED_CIRCLE_SOLENOID_TWO_ADIC_CLOCK.md",
+    "research/2026-11-12/prime_fixedpoint_cylinder",
+    "research/2026-11-15/pi_carrier_collision",
+    "research/2026-12-02/principia_curvatura",
+    "research/2026-12-12/principia_quadraturae"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_quanti_causalis",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "AQ",
+   "ids": [
+    "AQ-01",
+    "AQ-02",
+    "AQ-03",
+    "AQ-04",
+    "AQ-05",
+    "AQ-06",
+    "AQ-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_quanti_causalis/MANUSCRIPT.md:30",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-10-30/selected_finiteband"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_rank_adelici",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "AR",
+   "ids": [
+    "AR-01",
+    "AR-02",
+    "AR-03",
+    "AR-04",
+    "AR-04b",
+    "AR-05",
+    "AR-06",
+    "AR-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_rank_adelici/MANUSCRIPT.md:19",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [
+    "ARITHMETIC_RESONANCE"
+   ],
+   "main_packets_using_prefix": [
+    "research/2026-10-25/SPECTRAL_PURITY_ARITHMETIC.md",
+    "research/2026-10-27/PI_ALL_RANK_ADELIC_SUCC_THREAD.md",
+    "research/2026-10-27/PI_ODD_PRIME_ADELIC_CHARACTER_THREAD.md",
+    "research/2026-10-28/pisot_relativistic_geometry",
+    "research/2026-11-01/arctan_reciprocity",
+    "research/2026-11-05/tau_saddle",
+    "research/2026-11-07/learning_yoneda",
+    "research/2026-12-09/principia_interferentiae"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_reciprocitatis_convolutionalis",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "CR",
+   "ids": [
+    "CR-01",
+    "CR-02",
+    "CR-03",
+    "CR-04",
+    "CR-05",
+    "CR-06",
+    "CR-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_reciprocitatis_convolutionalis/MANUSCRIPT.md:33",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [
+    "TATE_CARRIER_WEIL_CR"
+   ],
+   "main_packets_using_prefix": [
+    "research/2026-11-02/causal_response_rotation",
+    "research/2026-12-09/operation_causal_vacuum",
+    "research/2026-12-09/principia_circuitus",
+    "research/2026-12-12/principia_quadraturae"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_recursionis_holographicae",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "HR",
+   "ids": [
+    "HR-01",
+    "HR-02",
+    "HR-03",
+    "HR-04",
+    "HR-04b",
+    "HR-05",
+    "HR-06",
+    "HR-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_recursionis_holographicae/MANUSCRIPT.md:25",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-12-09/principia_incrementi"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_rigiditatis_acquisitionis",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "AR",
+   "ids": [
+    "AR-01",
+    "AR-02",
+    "AR-02b",
+    "AR-03",
+    "AR-03b",
+    "AR-04",
+    "AR-04b",
+    "AR-05",
+    "AR-06",
+    "AR-06b",
+    "AR-06c",
+    "AR-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_rigiditatis_acquisitionis/MANUSCRIPT.md:46",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [
+    "ARITHMETIC_RESONANCE"
+   ],
+   "main_packets_using_prefix": [
+    "research/2026-10-25/SPECTRAL_PURITY_ARITHMETIC.md",
+    "research/2026-10-27/PI_ALL_RANK_ADELIC_SUCC_THREAD.md",
+    "research/2026-10-27/PI_ODD_PRIME_ADELIC_CHARACTER_THREAD.md",
+    "research/2026-10-28/pisot_relativistic_geometry",
+    "research/2026-11-01/arctan_reciprocity",
+    "research/2026-11-05/tau_saddle",
+    "research/2026-11-07/learning_yoneda",
+    "research/2026-12-09/principia_interferentiae"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_rigiditatis_adjunctae",
+   "heads": [
+    "frob",
+    "tip"
+   ],
+   "primary_prefix": "AR",
+   "ids": [
+    "AR-01",
+    "AR-02",
+    "AR-03",
+    "AR-04",
+    "AR-05",
+    "AR-06",
+    "AR-07",
+    "AR-08"
+   ],
+   "first_locator": "research/2026-12-17/principia_rigiditatis_adjunctae/MANUSCRIPT.md:21",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [
+    "ARITHMETIC_RESONANCE"
+   ],
+   "main_packets_using_prefix": [
+    "research/2026-10-25/SPECTRAL_PURITY_ARITHMETIC.md",
+    "research/2026-10-27/PI_ALL_RANK_ADELIC_SUCC_THREAD.md",
+    "research/2026-10-27/PI_ODD_PRIME_ADELIC_CHARACTER_THREAD.md",
+    "research/2026-10-28/pisot_relativistic_geometry",
+    "research/2026-11-01/arctan_reciprocity",
+    "research/2026-11-05/tau_saddle",
+    "research/2026-11-07/learning_yoneda",
+    "research/2026-12-09/principia_interferentiae"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_rigiditatis_lorentz_radialis",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "LR",
+   "ids": [
+    "LR-01",
+    "LR-02",
+    "LR-03",
+    "LR-04",
+    "LR-05",
+    "LR-06"
+   ],
+   "first_locator": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md:26",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_rigiditatis_mahler_radialis",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "MR",
+   "ids": [
+    "MR-01",
+    "MR-02",
+    "MR-03",
+    "MR-04",
+    "MR-05"
+   ],
+   "first_locator": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md:30",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_rigiditatis_quadraticae_adelicae",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "AQ",
+   "ids": [
+    "AQ-01",
+    "AQ-02",
+    "AQ-03",
+    "AQ-04",
+    "AQ-05",
+    "AQ-06",
+    "AQ-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_rigiditatis_quadraticae_adelicae/MANUSCRIPT.md:30",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-10-30/selected_finiteband"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_rigiditatis_reciprocae",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "RS",
+   "ids": [
+    "RS-01",
+    "RS-02",
+    "RS-03",
+    "RS-04",
+    "RS-05",
+    "RS-06",
+    "RS-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_rigiditatis_reciprocae/MANUSCRIPT.md:32",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-10-30/carrier_realization_quotient",
+    "research/2026-11-06/adelic_return_bridge",
+    "research/2026-11-11/innovation_arithmetic_decoupling",
+    "research/2026-12-12/principia_restitutionis"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_rigiditatis_riesz_pascalis",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "RP",
+   "ids": [
+    "RP-01",
+    "RP-02",
+    "RP-03",
+    "RP-04",
+    "RP-05",
+    "RP-06"
+   ],
+   "first_locator": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md:29",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [
+    "REALITY_PIN"
+   ],
+   "main_packets_using_prefix": [
+    "research/2026-10-31/realized_path_dynamics",
+    "research/2026-12-09/principia_reparationis",
+    "research/2026-12-12/principia_quadraturae"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_rigiditatis_transversae",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "TR",
+   "ids": [
+    "TR-01",
+    "TR-02",
+    "TR-03",
+    "TR-04",
+    "TR-04b",
+    "TR-05",
+    "TR-06",
+    "TR-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_rigiditatis_transversae/MANUSCRIPT.md:7",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-10-17/DIRECT_QUOTIENT_AND_AFFINE_PONTRYAGIN_TRANSFER.md",
+    "research/2026-10-27/BBP_PRIMAL_RECURSION_2ADIC_3ADIC.md",
+    "research/2026-10-30/arithmetic_barrier",
+    "research/2026-12-09/principia_transductionis",
+    "research/2026-12-09/principia_trinitatis_embedded_observer"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_rigoris_obscuri",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "DO",
+   "ids": [
+    "DO-01",
+    "DO-02",
+    "DO-03",
+    "DO-04",
+    "DO-05",
+    "DO-06"
+   ],
+   "first_locator": "research/2026-12-17/principia_rigoris_obscuri/MANUSCRIPT.md:23",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_tenacitatis",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "TD",
+   "ids": [
+    "TD-01",
+    "TD-02",
+    "TD-03",
+    "TD-04",
+    "TD-05",
+    "TD-06",
+    "TD-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_tenacitatis/MANUSCRIPT.md:32",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-10-31/main_xviii",
+    "research/2026-10-31/multiplace_bbp_difference",
+    "research/2026-12-12/principia_transductionis_bbp"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_texturae_arithmeticae",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "TEX",
+   "ids": [
+    "TEX-01",
+    "TEX-02",
+    "TEX-03",
+    "TEX-04",
+    "TEX-05",
+    "TEX-06",
+    "TEX-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_texturae_arithmeticae/MANUSCRIPT.md:33",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_transportus_weil_bbp",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "WBT",
+   "ids": [
+    "WBT-01",
+    "WBT-02",
+    "WBT-03",
+    "WBT-03b",
+    "WBT-03c",
+    "WBT-04",
+    "WBT-05",
+    "WBT-05b",
+    "WBT-06",
+    "WBT-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_transportus_weil_bbp/MANUSCRIPT.md:45",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [],
+   "collides": false
+  },
+  {
+   "packet": "research/2026-12-17/principia_triadis_adjoint",
+   "heads": [
+    "frob"
+   ],
+   "primary_prefix": "TF",
+   "ids": [
+    "TF-01",
+    "TF-02",
+    "TF-03",
+    "TF-04",
+    "TF-05",
+    "TF-06",
+    "TF-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_triadis_adjoint/MANUSCRIPT.md:22",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [
+    "TATE_CARRIER_WEIL_TF"
+   ],
+   "main_packets_using_prefix": [
+    "research/2026-12-07/interferentia_talisman"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_triadis_adjunctae",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "TA",
+   "ids": [
+    "TA-01",
+    "TA-02",
+    "TA-03",
+    "TA-04",
+    "TA-05",
+    "TA-06",
+    "TA-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_triadis_adjunctae/MANUSCRIPT.md:29",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-12-06/interferentia_tack_anchor",
+    "research/2026-12-07/principia_talisman",
+    "research/2026-12-09/principia_talismanis_airgap",
+    "research/2026-12-14/principia_tangentis"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_vacui_adelici",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "VA",
+   "ids": [
+    "VA-01",
+    "VA-02",
+    "VA-03",
+    "VA-03b",
+    "VA-04",
+    "VA-05",
+    "VA-06",
+    "VA-07"
+   ],
+   "first_locator": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md:21",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-11-15/bbp_volume_algebra",
+    "research/2026-12-09/principia_vacui",
+    "research/2026-12-09/principia_vacui_observer_steering",
+    "research/2026-12-09/principia_vacui_prime_cuts",
+    "research/2026-12-12/principia_vacui",
+    "research/2026-12-14/principia_vacui"
+   ],
+   "collides": true
+  },
+  {
+   "packet": "research/2026-12-17/principia_vacui_conjugationis",
+   "heads": [
+    "tip"
+   ],
+   "primary_prefix": "VC",
+   "ids": [
+    "VC-01",
+    "VC-02",
+    "VC-03",
+    "VC-04",
+    "VC-05",
+    "VC-06",
+    "VC-07",
+    "VC-08"
+   ],
+   "first_locator": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md:36",
+   "secondary_prefixes_seen": {},
+   "registry_bare_prefix_collision": [],
+   "main_packets_using_prefix": [
+    "research/2026-12-11/principia_vacui_compressi",
+    "research/2026-12-12/principia_quadraturae"
+   ],
+   "collides": true
+  }
+ ],
+ "offmain_internal_collisions": [
+  {
+   "prefix": "AQ",
+   "packets": [
+    "research/2026-12-17/principia_quanti_causalis",
+    "research/2026-12-17/principia_rigiditatis_quadraticae_adelicae"
+   ]
+  },
+  {
+   "prefix": "AR",
+   "packets": [
+    "research/2026-12-17/principia_rank_adelici",
+    "research/2026-12-17/principia_rigiditatis_acquisitionis",
+    "research/2026-12-17/principia_rigiditatis_adjunctae"
+   ]
+  }
+ ],
+ "packets_minting_no_ids": [
+  "research/2026-12-17/principia_pascalis",
+  "research/2026-12-17/principia_rigiditatis_antifocalis",
+  "research/2026-12-17/principia_rigiditatis_cohaerentiae",
+  "research/2026-12-17/principia_rigiditatis_inclusionis",
+  "research/2026-12-17/principia_rigiditatis_mangoldtianae",
+  "research/2026-12-17/principia_rigiditatis_operis_relativi",
+  "research/2026-12-17/principia_rigiditatis_originis"
+ ]
+}

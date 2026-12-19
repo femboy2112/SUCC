@@ -1,0 +1,8 @@
+CO_C3_Fejer_identity True
+CO_C3_CS_bound True
+MR04_U(2r)-U(r)=adjacent_cross True
+MR04_M(r,q)=sibling_cross True
+MR04/LR04_terminal_E=2U(2r,0)-U(r,0),r>=D True
+MR04_telescoping_with_corners True
+LR04_overlap_count_and_second_difference True
+LR02_proj(AA*=pI,PlPl'=P0,minpoly,signature trace) p=3,5 [(True, True, True, True), (True, True, True, True)]

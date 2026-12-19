@@ -1,0 +1,96 @@
+diff --git a/AGENTS.md b/AGENTS.md
+index 2c04a247..d1e894d8 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -16,6 +16,10 @@
+ 10. Public repository does not imply unlimited redistribution rights. Do not add a license absent the maintainer's explicit choice.
+ 11. Develop proposals through the steelman–crucible–verdict method in docs/METHOD.md: reconstruct the strongest faithful reading, test it adversarially with a receipt (a counterexample, a cited theorem, a ledger REFUTED entry, or a typed contradiction), and record a labeled verdict. A refutation without a receipt, or a status promotion without an independent proof, is not permitted.
+ 
++## Where to look
++
++Start at the routing table in [README.md](README.md). For "what have we already proved about X", read docs/integration/main_xxxii/CURRENT_FRONTIER.md, then query docs/integration/main_xxxii/MASTER_THEOREM_REGISTRY.json and open the cited source line; check docs/integration/main_xxxii/CLAIM_AUDIT.md before quoting a status. Retrieve original statements with `python docs/principia/registry.py --pr <origin> <ID>`.
++
+ ## Required validation
+ 
+ ~~~sh
+diff --git a/docs/AXIOM_OF_INFORMATION_CONSERVATION.md b/docs/AXIOM_OF_INFORMATION_CONSERVATION.md
+index 56e0d494..d8fd264c 100644
+--- a/docs/AXIOM_OF_INFORMATION_CONSERVATION.md
++++ b/docs/AXIOM_OF_INFORMATION_CONSERVATION.md
+@@ -33,3 +33,7 @@ A common sequence of sparse BBP row edits produces two individually hexadecimal-
+ A [source-specific null experiment](../research/2026-12-07/j0_observer_disclosure/TWO_TRIAL_NULL.md) compares the same radial signal at two known clocks. An equality bit selects the genuine quarter-turn within the calibrated quadratic source family. A [deterministic edited run](../research/2026-12-07/j0_observer_disclosure/CLOCKED_NULL_CIRCLE.md) exhibits a complementary case: the aggregate reading stays zero, while its two retained components directly sample a full circle. The periodic path and the signed comparator supply the structure that the respective observer can disclose.
+ 
+ On the four-lane BBP clock a persistent nonzero Fourier mean forces a positive scoring advantage for an explicitly constructed causal digit observer. The same bias can coexist with zero mutual information across a time cut. An omitted rational boundary term on the delayed return gives a separate, exactly repairable loss of coherence. [Observer theorems and BBP replay](../research/2026-12-07/persistent_mode_boundaries/README.md)
++
++## Formal anchor of the mathematical contract (Bibliotheca audit, 2026-12-19)
++
++The decoder-implies-fibre-constancy statement this document relies on was proved as O50 (2026-10-10) and kernel-checked as `exact_decoder_requires_observable_invariance` in `formal/RealityPin.lean:128` (2026-10-22, PR #244). See [genealogy](integration/main_xxxii/MATHEMATICAL_GENEALOGY.md), buried result 6.
+diff --git a/docs/CLAIM_LEDGER.md b/docs/CLAIM_LEDGER.md
+index 0db61739..b4223f82 100644
+--- a/docs/CLAIM_LEDGER.md
++++ b/docs/CLAIM_LEDGER.md
+@@ -1,5 +1,14 @@
+ # Research claim ledger
+ 
++## Main XXXII · Bibliotheca Alexandrina integration and audit, 2026-12-19
++
++Main XXXII lands the 41 research PRs #933–#973 (59 Principia packets, PR heads merged unchanged) and records an independent audit of the whole archive. **No status is promoted.** Donor files stay byte-frozen; the audit's corrections are an overlay.
++
++- [Audit packet](integration/main_xxxii/EXECUTIVE_SUMMARY.md) · [Current frontier](integration/main_xxxii/CURRENT_FRONTIER.md) · [Status overlay and identifier collisions](integration/main_xxxii/CLAIM_AUDIT.md) · [Registry](integration/main_xxxii/MASTER_THEOREM_REGISTRY.json) · [Errata](integration/main_xxxii/ERRATA.md).
++- Packets #948–#973, #933 and #944 have no donor ledger entry of their own; their claims are indexed in the registry with donor and audited status.
++- Identifier collisions resolve by packet path (no renumbering). Inside the stack, `AR` is minted by rank_adelici, rigiditatis_acquisitionis and rigiditatis_adjunctae, and `AQ` by quanti_causalis and rigiditatis_quadraticae_adelicae. `principia_triadis_adjoint` (TF) and `principia_triadis_adjunctae` (TA) are independent forks of one packet; both are kept.
++- Frontier (audit verdict): RP-05 (#971), LR-05 (#972) and MR-04 (#973) are one OPEN inequality, the selected coherent work bound E_B,L ≤ B^o(1) on the literal zero-seeded chronology. It is a sufficient condition for relative fixed-harmonic decay, not a step on the TARGET PS spine. π normality, RH on the SUCC route and Collatz remain OPEN. RH proved by SUCC: NO.
++
+ ## Draft donor continuation · PRINCIPIA FROBENII SCALING SITE, 2026-12-16
+ 
+ Continues AF packet (PR #934, remote base `21983222`). [Packet](../research/2026-12-16/principia_frobenii_scaling_site/README.md) · [Manuscript](../research/2026-12-16/principia_frobenii_scaling_site/MANUSCRIPT.md). Original source and completed Gamma/pole transport achieved per fixed compact test; growing-space sign debt unpaid. No earlier status upgraded.
+diff --git a/docs/COLLATZ_FRONTIER.md b/docs/COLLATZ_FRONTIER.md
+index fd4e4a81..e7541110 100644
+--- a/docs/COLLATZ_FRONTIER.md
++++ b/docs/COLLATZ_FRONTIER.md
+@@ -698,3 +698,10 @@ Main XXXI adds the Collatz boundary-geometry donor [RENORMALIZATIONIS](../resear
+ - **Cycle capacity (OR-01–07).** The universal central-node exact-two descent with sharp `5/6` contraction, and the integer-cycle count `Tr(Pi_0 E_l)` via the `D | c(w)` integrality projector (recovering Knight's 2026 high-cycle exclusion). Rational periodic-word counts are **not** identified with integer-cycle counts.
+ 
+ The remaining obstacle is the selected-source growth/deep-agreement estimate: bound the forward height against the attained shadow depth so the gate fires below the source for every seed. See the [Main XXXI frontier](integration/main_xxxi/FRONTIER.md#a-collatz-and-arithmetic-boundary-geometry-930-rn-929-orcy-synthesis-sx) and [claim audit](integration/main_xxxi/CLAIM_AUDIT.md).
++
++## Main XXXII audit notes (2026-12-19)
++
++- **A.1 is equivalent to Collatz in both directions.** Every orbit from n > 2 passes 8 → 4, and T²(8) = 2 < n, so the exact-capture clause already encodes the conjecture. It is a restatement, not a smaller step.
++- **CP-05 is proved:** Collatz for every positive multiple of three is equivalent to full Collatz (checked to n ≤ 200,000 as a sanity test). Its row is labelled OPEN only because coverage of the multiples of three is open.
++- The SX-02 shares (89.22 / 2.21 / 8.57 %) count events after the orbit has already dropped below n (`exact_gate_probe.py:101-131`), so they do not measure the growth wall.
++- Full frontier: [current frontier](integration/main_xxxii/CURRENT_FRONTIER.md) §3.
+diff --git a/docs/CUCC.md b/docs/CUCC.md
+index 152601bd..22f21fe7 100644
+--- a/docs/CUCC.md
++++ b/docs/CUCC.md
+@@ -443,3 +443,18 @@ Record contact, source adequacy, probe access, tool-relative discrimination, com
+ ## Main XXXI pointer
+ 
+ Main XXXI changes no part of the CUCC contract or its mathematics; the donors (#928/#929/#930) are additive research under `research/`. The spine `SUCC × FUCC ∼ CUCC` and the Fellowship protocol above are reaffirmed as the organizing architecture, and the new work enters as research applications (Collatz, π, RH, EHHS). PONTIS EX CUCC (#929) makes the CUCC meaning explicit for the resource bridge: "a realized common refinement, not independent contact or physical entanglement." Read Main XXXI donor statuses through the [Main XXXI claim audit](integration/main_xxxi/CLAIM_AUDIT.md); see the [dossier](integration/main_xxxi/README.md) and [frontier](integration/main_xxxi/FRONTIER.md).
++
++## Prior formal results (Bibliotheca audit, 2026-12-19)
++
++The CUCC contract's core facts were proved earlier in this repository, several of them kernel-checked in Lean. They are cited here so the December statements rest on their October proofs; nothing in this contract changes.
++
++| December statement | Earlier proof |
++|---|---|
++| CNJ-01 / CP-03: the realized image of two reports is their coarsest common refinement | `formal/EODCS_CausalDescent.lean:88` `observation_pair_universal` (2026-10-13, PR #46), whose docstring already disclaims a physical sensor for the pair |
++| CNJ-01 dynamics, CP-03, DAEMONIS, UC-01: an action descends through a quotient iff the quotient respects its kernel pair | Observer traps O44–O54 (2026-10-10, PR #6); `EODCS_CausalDescent.lean:56` (2026-10-13); `InstituteCausal.lean:36` (#178) and `FutureSafeForgetting.lean:46` (#179, 2026-10-18); Principia Observatoris PO-Q1 (2026-11-13) |
++| Refinement chains have at most \|R\|−1 strict steps | O582 (2026-10-13): at most n−b strict refinements, sharp; O52 (2026-10-10): \|X\|−1 |
++| Refinement c_(n+1)=(c_n, c_n∘T) stabilizes | `formal/EODCS_NerodePlateau.lean:84` (2026-10-13) |
++| DAEMONIS spanning tree + loops anchor control; UA-02/03 edge memory | `EODCS_CausalDescent.lean:153` `cover_descent_iff_holonomy_fixed` (2026-10-13) |
++| UC-01 arrow faithfulness (postcomposition by continuations and tests) | dual of O212 restricted-Yoneda faithfulness (precomposition by lawful contexts), O210–O222 (2026-10-11, PR #22) |
++
++Source: [genealogy](integration/main_xxxii/MATHEMATICAL_GENEALOGY.md), buried results 1–7.
+diff --git a/docs/PI_NORMALITY_FRONTIER.md b/docs/PI_NORMALITY_FRONTIER.md
+index 68f4d42d..79421c01 100644
+--- a/docs/PI_NORMALITY_FRONTIER.md
++++ b/docs/PI_NORMALITY_FRONTIER.md
+@@ -793,3 +793,7 @@ signed estimate; the dimension statement itself does not perform it.
+ ## Main XXXI — source-faithful BBP criteria
+ 
+ Main XXXI adds the BBP strand of [PONTIS EX CUCC](../research/2026-12-14/principia_discriminis/THEOREMS.md) (#929, DI/DS/PU/LA/CJ). DI-05 derives the genuine four-pole BBP source orbit and proves it equidistribution-equivalent to the true pi base-16 digit orbit (no zero positions, no random digits); DI-04 gives the exact normality criterion as a cofinal `D_{N,L}/L -> 0`. The required Weil decay / source-matched entropy debt — the (CH) digit-change density input — remains **OPEN**, and the `a*Haar + (1-a)*delta_0` countermodel shows affinity does not imply normality. No normality is claimed from marginal mixing or reference entropy; base-16 normality implies base-2 only. See the [Main XXXI frontier](integration/main_xxxi/FRONTIER.md#b-pi-base-16-normality-929-didspulacj).
++
++## Main XXXII: the Rigiditatis frontier (2026-12-19)
++
++PRs #959–#973 reduce their open problem to one inequality, stated three times: RP-05 (#971), LR-05 (#972) and MR-04 (#973) are equivalent up to already-bounded terms. The open statement is the selected coherent work bound E_B,L ≤ B^o(1) for the literal zero-seeded chronology; its missing implication is "uniqueness of the selected point (LC-03, RP-04) ⇒ typicality". It would give relative fixed-harmonic decay and is **not** on the TARGET PS spine, which is proved equivalent to normality. Details, hostile controls and candidate bridges: [current frontier](integration/main_xxxii/CURRENT_FRONTIER.md) and [composition atlas](integration/main_xxxii/THEOREM_COMPOSITION_ATLAS.md).
