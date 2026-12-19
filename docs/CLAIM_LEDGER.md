@@ -1897,3 +1897,33 @@ rail/bordism sewing comparison is a research direction, not
 derived physical string theory, Witten TQFT or spacetime.
 [Validation](../research/2026-12-17/principia_triadis_adjunctae/VALIDATION.md).
 RH_PROVED by SUCC: NO; pi normality and Collatz remain OPEN.
+
+### 2026-12-17 — PRINCIPIA TEXTURAE ARITHMETICAE (TEX-01–07)
+
+[Manuscript](../research/2026-12-17/principia_texturae_arithmeticae/MANUSCRIPT.md).
+TEX-01 actual same-integer marked paired phase/tilt preparation on
+the NM/TA carrier; mere inverse/forward clocks have rank one
+(PROVED LOCAL / dimension inference REFUTED). TEX-02 induced
+Fubini–Study metric V(da²/4+dt²), V=log-partition second derivative,
+phase curvature F=V da∧dt and saturation of local metric-curvature
+inequality (PROVED LOCAL; dimensionless, no physical energy).
+TEX-03 genuine exterior V from prime powers, K=-2 Var_q(lag)/V<0,
+one-prime disk K=-4, exact shared-clock mixing and full-metric
+source identifiability with normalization (PROVED LOCAL).
+TEX-04 completed Xi sheet smooth through the Euler divergence by
+exact Gamma/pole correction; directed rational interval certificate
+K_Xi(0) in [0.324814329,0.5129845767], K_Xi(27/2) in
+[-0.2581969682,-0.0384307157]; at least one curvature zero each
+side, eventual negative tails (PROVED LOCAL; not zeta zeros).
+TEX-05 exact matched integer fusion, conditional success paid and
+association telescope, finite special commutative dagger Frobenius
+sewing (PROVED LOCAL; classical 2Cob presentation); infinite unit
+and closed trace obstruction. TEX-06 continuous prior-corrected
+fusion on stated domain, unbounded full multiplication and
+divergent genus-one cutoff (PROVED LOCAL / free sewing REFUTED).
+TEX-07 unique max-relative-entropy law at prescribed matched
+moment, no phase selection or physical actualization theorem
+(PROVED LOCAL / HYPOTHESIS for virtual field). Four packet tests,
+directed arithmetic certificate and explicit countermodels.
+[Validation](../research/2026-12-17/principia_texturae_arithmeticae/VALIDATION.md).
+No SUCC RH proof, physical string/gravity claim, pi or Collatz promotion.

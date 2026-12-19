@@ -1,0 +1,66 @@
+{
+  "frobenius": {
+    "basis_cells": 2025,
+    "closed_genus_checks": 45,
+    "prior_counterexample": [
+      "1/82",
+      "81/82"
+    ]
+  },
+  "metric_covariance_cases": 256,
+  "native_prime_covariance_cases": 135,
+  "nontrivial_zero_inputs": false,
+  "numeric": {
+    "center_K": "0.4177942836581452",
+    "center_V": "0.04620998623083794",
+    "center_moments": [
+      "0.4971207781883141",
+      "0.02297194431514544",
+      "0.002962848433687632"
+    ],
+    "dps": 40,
+    "exterior_completed_comparisons": [
+      {
+        "K_Euler": "-4.0049409821991",
+        "K_Xi": "0.41382137836602",
+        "V_Euler": "24.831493070581",
+        "V_Xi": "0.046101043861803",
+        "b": "1.2"
+      },
+      {
+        "K_Euler": "-4.2668457112448",
+        "K_Xi": "0.39979220965833",
+        "V_Euler": "0.88448183396352",
+        "V_Xi": "0.04571535067558",
+        "b": "2"
+      },
+      {
+        "K_Euler": "-6.4442430026163",
+        "K_Xi": "0.32681760864794",
+        "V_Euler": "0.056055894741783",
+        "V_Xi": "0.043678300342728",
+        "b": "4"
+      },
+      {
+        "K_Euler": "-18.550464581445",
+        "K_Xi": "0.10978905581379",
+        "V_Euler": "0.0020828571180993",
+        "V_Xi": "0.037005432787072",
+        "b": "8"
+      },
+      {
+        "K_Euler": "-98.733844884165",
+        "K_Xi": "-0.091038695621718",
+        "V_Euler": "2.958087790041e-5",
+        "V_Xi": "0.027396674788095",
+        "b": "14"
+      }
+    ],
+    "mpmath": "1.3.0",
+    "status": "numerical only; not a certificate"
+  },
+  "sewing": {
+    "pair_fusions": 189,
+    "triple_reassociations": 189
+  }
+}
