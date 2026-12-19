@@ -49,3 +49,5 @@ New exact finite replay:
 No prior full-suite pass claimed. Earlier baseline full discovery log stayed incomplete (no Ran/OK footer) after the preceding turn; full discovery on final remote integration is still owed. No hosted CI or Lean proof claimed.
 
 Round II final focused suite: **26 tests, 4.807s, OK**. The three required provenance, foundations and ordinal scripts were rerun on this additive working tree, all exit 0. The final full test discovery was launched with an explicit 60-second budget to avoid the previously unfinished ~full-repository run; it is not used as a passing gate. A complete run remains required before integration.
+
+Final bounded full discovery returned exit **124** (60-second timeout); no full-suite result. This is a budget limitation, not an observed assertion failure.
