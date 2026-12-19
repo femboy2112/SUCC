@@ -1872,3 +1872,28 @@ arithmetic conjecture statuses.
 ## Draft donor continuation · PRINCIPIA METRICAE CAUSALIS, 2026-12-17
 
 [Manuscript](../research/2026-12-17/principia_metricae_causalis/MANUSCRIPT.md) · [Validation](../research/2026-12-17/principia_metricae_causalis/VALIDATION.md). Parent `236be49f`. CM-01 PROVED LOCAL conditional joint sampled law: minimal joint-report Hilbert space, perpendicular commuting marginal decomposition including joint-only interactions, CRT 2/3 authentic reference and nonproduct countermodel. CM-02 PROVED CONDITIONAL uniqueness of scalar gauge K² from norm-preserving normalized sewing with common calibration, non-scalar Fourier weight counterfeit; complete orthogonal local calibrated readout fixes Gram, not minimal quotient alone. CM-03–04 PROVED LOCAL / CONDITIONAL full local source instrument: mixed characteristic operator A=(I-S)D, unique anchored centered response, UC-03 pushed price H=A W^-1 A*, minimum inverse-source action e*H^-1 e and dual discrimination, signed time-space bi-Green kernel, boundary sewing term and floating origin / harmonic obstruction. CM-05 PROVED CONDITIONAL intrinsic monotone multiplicative-cover duration log b; measured action and timing not forced by quotient/reciprocal sewing alone. CM-06 PROVED CONDITIONAL raw retrospective weighted coercivity and entropy/moment estimates. CM-07 PROVED CONDITIONAL full-counting retrospective log-duration right-hold all-lock iff adjacent birth product b_(N-1)b_N -> infinity, restricted-bank sufficient direction; vanishing expected total stress and history entropy. CM-07b PROVED CONDITIONAL affine/nondegenerate endpoint exposure robustness, REFUTED unconditional log-time locking via online left-hold late binary control. CM-08 CLASSICAL INPUTS + PROVED LOCAL arithmetic consequence: Baker–Wüstholz fixed-base logarithmic separation plus strong unconditional PNT proves only finitely many consecutive native births with both bases in any fixed finite prime bank, hence adjacent product -> infinity and full-history lock for the specified right/affine retrospective Gibbs models. This is not a proof of measured log-time exposure, independent evidence, physical action, actual lawful shifted rivals or selected BBP/Collatz/signed completed Weil transport. No nontrivial-zero inputs, no earlier status promotion, no RH/normality/Collatz proof.
+
+### 2026-12-17 — PRINCIPIA TRIADIS ADJUNCTAE (TA-01–07)
+
+[Manuscript](../research/2026-12-17/principia_triadis_adjunctae/MANUSCRIPT.md).
+TA-01 reflection, conjugation and inverse-adjoint twist form a Klein
+four action; fixed loci and orbit degeneracy exact (PROVED LOCAL).
+TA-02 authentic marked character inverse/conjugation mismatch
+4 sinh²(k log(p) (Re(s)-1/2)), weighted finite-bank coercivity and
+Chebyshev even/odd transport (PROVED LOCAL kinematics, not Weil sign).
+TA-03 injectivity of the two true prime clocks 2 and 3 and explicit
+finite-window stability bound (PROVED LOCAL). TA-04 unique diagonal
+metric W(q)=W(1)q for the declared reversible multiplicative lift,
+coordinate-level unitary inversion and antiunitary conjugation,
+formal characters not Hilbert vectors, integer compression boundary
+defect (PROVED LOCAL). TA-05 actual prime/Gamma/pole completion
+retains scalar reflection and adjoint compatibility; constraining
+the zero divisor to the fixed locus is OPEN for SUCC (CLASSICAL
+completion; equivalent target, no advance of headline status).
+TA-06 stationary positive Gram iff cyclic unitary realization;
+trace/determinant alone do not fix unitarity (REFUTED inference,
+exact all-signed-winding Jordan counterfeit). TA-07 causal
+rail/bordism sewing comparison is a research direction, not
+derived physical string theory, Witten TQFT or spacetime.
+[Validation](../research/2026-12-17/principia_triadis_adjunctae/VALIDATION.md).
+RH_PROVED by SUCC: NO; pi normality and Collatz remain OPEN.
