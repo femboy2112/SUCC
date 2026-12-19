@@ -1,0 +1,385 @@
+{
+  "adjacent_determinant": [
+    {
+      "n": 16,
+      "scaled_lane_determinant_1e8": 11378113
+    },
+    {
+      "n": 32,
+      "scaled_lane_determinant_1e8": 11172754
+    },
+    {
+      "n": 64,
+      "scaled_lane_determinant_1e8": 11077255
+    },
+    {
+      "n": 128,
+      "scaled_lane_determinant_1e8": 11031229
+    },
+    {
+      "n": 256,
+      "scaled_lane_determinant_1e8": 11008639
+    }
+  ],
+  "authentic_forcing_shells": [
+    {
+      "N": 8,
+      "correlation_squared_1e8": [
+        95990724,
+        95990725
+      ],
+      "scaled_det_1e8": [
+        59156,
+        59157
+      ],
+      "scaled_schur_1e8": [
+        103471,
+        103472
+      ]
+    },
+    {
+      "N": 16,
+      "correlation_squared_1e8": [
+        96184983,
+        96184984
+      ],
+      "scaled_det_1e8": [
+        38494,
+        38495
+      ],
+      "scaled_schur_1e8": [
+        77122,
+        77123
+      ]
+    },
+    {
+      "N": 32,
+      "correlation_squared_1e8": [
+        96301945,
+        96301946
+      ],
+      "scaled_det_1e8": [
+        31094,
+        31095
+      ],
+      "scaled_schur_1e8": [
+        66458,
+        66459
+      ]
+    },
+    {
+      "N": 64,
+      "correlation_squared_1e8": [
+        96364205,
+        96364206
+      ],
+      "scaled_det_1e8": [
+        27958,
+        27959
+      ],
+      "scaled_schur_1e8": [
+        61672,
+        61673
+      ]
+    },
+    {
+      "N": 128,
+      "correlation_squared_1e8": [
+        96396143,
+        96396144
+      ],
+      "scaled_det_1e8": [
+        26513,
+        26514
+      ],
+      "scaled_schur_1e8": [
+        59405,
+        59406
+      ]
+    },
+    {
+      "N": 256,
+      "correlation_squared_1e8": [
+        96412298,
+        96412299
+      ],
+      "scaled_det_1e8": [
+        25820,
+        25821
+      ],
+      "scaled_schur_1e8": [
+        58303,
+        58304
+      ]
+    }
+  ],
+  "canonical_orbit_checks": 128,
+  "critical_resolution_exact": [
+    {
+      "M": 16,
+      "N": 4,
+      "amplification": "9",
+      "delta_alpha_normalized_1e8": [
+        97031288,
+        97031289
+      ],
+      "shift": -2
+    },
+    {
+      "M": 18,
+      "N": 4,
+      "amplification": "5/2",
+      "delta_alpha_normalized_1e8": [
+        97460369,
+        97460370
+      ],
+      "shift": 0
+    },
+    {
+      "M": 20,
+      "N": 4,
+      "amplification": "11/16",
+      "delta_alpha_normalized_1e8": [
+        97798385,
+        97798386
+      ],
+      "shift": 2
+    },
+    {
+      "M": 33,
+      "N": 8,
+      "amplification": "35/4",
+      "delta_alpha_normalized_1e8": [
+        98905573,
+        98905574
+      ],
+      "shift": -2
+    },
+    {
+      "M": 35,
+      "N": 8,
+      "amplification": "37/16",
+      "delta_alpha_normalized_1e8": [
+        98993354,
+        98993355
+      ],
+      "shift": 0
+    },
+    {
+      "M": 37,
+      "N": 8,
+      "amplification": "39/64",
+      "delta_alpha_normalized_1e8": [
+        99069996,
+        99069997
+      ],
+      "shift": 2
+    },
+    {
+      "M": 66,
+      "N": 16,
+      "amplification": "17/2",
+      "delta_alpha_normalized_1e8": [
+        99596736,
+        99596737
+      ],
+      "shift": -2
+    },
+    {
+      "M": 68,
+      "N": 16,
+      "amplification": "35/16",
+      "delta_alpha_normalized_1e8": [
+        99613919,
+        99613920
+      ],
+      "shift": 0
+    },
+    {
+      "M": 70,
+      "N": 16,
+      "amplification": "9/16",
+      "delta_alpha_normalized_1e8": [
+        99629914,
+        99629915
+      ],
+      "shift": 2
+    },
+    {
+      "M": 131,
+      "N": 32,
+      "amplification": "133/16",
+      "delta_alpha_normalized_1e8": [
+        99852723,
+        99852724
+      ],
+      "shift": -2
+    },
+    {
+      "M": 133,
+      "N": 32,
+      "amplification": "135/64",
+      "delta_alpha_normalized_1e8": [
+        99855986,
+        99855987
+      ],
+      "shift": 0
+    },
+    {
+      "M": 135,
+      "N": 32,
+      "amplification": "137/256",
+      "delta_alpha_normalized_1e8": [
+        99859130,
+        99859131
+      ],
+      "shift": 2
+    }
+  ],
+  "matched_angle_rational_controls": [
+    {
+      "M": 1,
+      "finite_transport_steps": 64,
+      "pointwise_angle_checks": 65,
+      "resonant_frequency": "2",
+      "rho": "3/4",
+      "seed": "1/2",
+      "shell": {
+        "N": 32,
+        "correlation_squared_1e8": [
+          96265384,
+          96265385
+        ],
+        "scaled_det_1e8": [
+          32609,
+          32610
+        ],
+        "scaled_schur_1e8": [
+          68860,
+          68861
+        ]
+      }
+    },
+    {
+      "M": 2,
+      "finite_transport_steps": 64,
+      "pointwise_angle_checks": 65,
+      "resonant_frequency": "3",
+      "rho": "1/2",
+      "seed": "1/3",
+      "shell": {
+        "N": 32,
+        "correlation_squared_1e8": [
+          96274865,
+          96274866
+        ],
+        "scaled_det_1e8": [
+          32216,
+          32217
+        ],
+        "scaled_schur_1e8": [
+          68239,
+          68240
+        ]
+      }
+    },
+    {
+      "M": 4,
+      "finite_transport_steps": 64,
+      "pointwise_angle_checks": 65,
+      "resonant_frequency": "273",
+      "rho": "3/16",
+      "seed": "64/273",
+      "shell": {
+        "N": 32,
+        "correlation_squared_1e8": [
+          96288431,
+          96288432
+        ],
+        "scaled_det_1e8": [
+          31657,
+          31658
+        ],
+        "scaled_schur_1e8": [
+          67352,
+          67353
+        ]
+      }
+    },
+    {
+      "M": 8,
+      "finite_transport_steps": 64,
+      "pointwise_angle_checks": 65,
+      "resonant_frequency": "3768765",
+      "rho": "5/256",
+      "seed": "753664/3768765",
+      "shell": {
+        "N": 32,
+        "correlation_squared_1e8": [
+          96299575,
+          96299576
+        ],
+        "scaled_det_1e8": [
+          31195,
+          31196
+        ],
+        "scaled_schur_1e8": [
+          66618,
+          66619
+        ]
+      }
+    },
+    {
+      "M": 12,
+      "finite_transport_steps": 64,
+      "pointwise_angle_checks": 65,
+      "resonant_frequency": "105256932165",
+      "rho": "7/4096",
+      "seed": "20700987392/105256932165",
+      "shell": {
+        "N": 32,
+        "correlation_squared_1e8": [
+          96301649,
+          96301650
+        ],
+        "scaled_det_1e8": [
+          31107,
+          31108
+        ],
+        "scaled_schur_1e8": [
+          66479,
+          66480
+        ]
+      }
+    },
+    {
+      "M": 16,
+      "finite_transport_steps": 64,
+      "pointwise_angle_checks": 65,
+      "resonant_frequency": "17393991930990675",
+      "rho": "9/65536",
+      "seed": "3415757425737728/17393991930990675",
+      "shell": {
+        "N": 32,
+        "correlation_squared_1e8": [
+          96301915,
+          96301916
+        ],
+        "scaled_det_1e8": [
+          31095,
+          31096
+        ],
+        "scaled_schur_1e8": [
+          66460,
+          66461
+        ]
+      }
+    }
+  ],
+  "moment_bounds_checks": 40,
+  "note": "Finite exact identities and rational intervals; the asymptotic laws are proved in the paper. No Weyl decay inferred.",
+  "rank_one_mutation_rejected": true,
+  "source_times": 512,
+  "status": "PASS",
+  "strict_orientation_pairs": 130816
+}
