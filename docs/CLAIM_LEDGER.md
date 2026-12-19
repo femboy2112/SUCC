@@ -1947,3 +1947,29 @@ Authentic BF/TD/AR sources retained; TF and CRST read-only at 3157ae35.
 | GCF-07 | CONJECTURED / OPEN | Common spectral carrier with boundary-specific signed or phase-sensitive completion; investigate marked joint trace. | Must close the separate signed completed-source and authentic selected phase gates; no equivalence of conjectures established. |
 
 No change to RH_PROVED; no π normality or universal Collatz promotion.
+
+## Draft continuation · PRINCIPIA TRANSPORTUS WEIL–BBP, 2026-12-17
+
+Stacked on GCF #937, parent `18f3c33bed00a7caf41f7b3f95256555fe2a020f`.
+[Packet](../research/2026-12-17/principia_transportus_weil_bbp/README.md) ·
+[proofs](../research/2026-12-17/principia_transportus_weil_bbp/MANUSCRIPT.md) ·
+[external triangulation](../research/2026-12-17/principia_transportus_weil_bbp/TRIANGULATION.md) ·
+[validation](../research/2026-12-17/principia_transportus_weil_bbp/VALIDATION.md).
+
+| ID | Status | Claim, domain and boundary |
+|---|---|---|
+| WBT-01 | PROVED LOCAL (classical inputs) | Genuine Riesz-smoothed prime stress has native one-sided RH criterion; analytic reduction, no new prime bound. |
+| WBT-02 | PROVED LOCAL | Exact fresh p-primary phase births on literal BBP rational chronology; uniform auxiliary CRT unit law, not selected digit randomness. |
+| WBT-03 | PROVED LOCAL | Complex martingale concentration conditional on arbitrary complement, exponent B/M_B. PNT gives vanishing Galois exceptional mass, mod-4 GRH sharpens spacing. |
+| WBT-03b | PROVED LOCAL; CONDITIONAL RATE | Authentic mixed P/Q characters activate all prime births; classical Weil positivity gives exp[-c sqrt(B)/log²B] exceptional Galois mass. This is not a selected estimate. |
+| WBT-03c | PROVED LOCAL | Exact P-Q null integral derivative, selected null mean tends to 1 while ensemble cancels; Y=2P-Q is BBP-equivalent at canonical embedding and uses both rails on Galois ensemble. Generic ensemble-to-selected coherence inference REFUTED on literal source. |
+| WBT-04 | PROVED LOCAL | Explicit positive pair-sewn log determinant (P or Y) is weighted squared Fourier means, selected log-det lower bound -o(B²) iff π base-16 normality. Exact averaged cyclotomic norm is not selected lower bound. |
+| WBT-05 | PROVED CONDITIONAL | Small KL o(B/M_B) plus determinant fidelity suffices for selected decay. Neither premise is furnished by RH/actual sewing. |
+| WBT-05b | PROVED obstruction / OPEN ratio | Preserving actual null forces KL Ω(B/M_joint) against unconditioned Galois law; exact all-clock null fixes fresh coordinates. Null-conditioned joint transverse-bias ratio and residual selected transport OPEN. |
+| WBT-06 | PROVED LOCAL | Fixed zero-seeded dyadic law mutant with literal finite prefix, small force errors and complete odd rail and null agreement retains concentration but locks actual phase; fails literal force passport. |
+| WBT-07 | PROVED LOCAL algebra / OPEN applications | Two-sided common-baseline Gram volume bounds plus uniform rank and lift budget would yield native smoothed RH bound; independent arithmetic volume lower bound and mixed transfer are not proved. |
+
+Formal outside RH/Dirichlet-GRH verification is separately documented (Lean/Mathlib
+joint statement, independent check logs, Rubinstein December 11 outline, Masullo
+December 14 rival status); not SUCC proof credit. No promotion of internal
+RH_PROVED, π normality or universal Collatz. No unverified proof replay asserted.
