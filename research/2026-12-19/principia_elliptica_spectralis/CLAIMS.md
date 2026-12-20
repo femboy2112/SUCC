@@ -68,3 +68,16 @@ RADIAL_RECEIPT.json is finite exact arithmetic with rational interval certificat
 | LL-X | Exact authentic global radial/angle history excludes a temporal zero atom and forces selected fixed-character Weyl decay | OPEN | Need actual source-specific signed spectral anti-concentration, not finite history, near-collision, frequency mean, or endpoint geometry. |
 
 All checks in LAG_RECEIPT.json are finite arithmetic / certified trigonometric intervals, not normality. Round IV corrects the narrow RAD-06 implication sentence in RADIAL_ANGULAR.md while preserving the prior commit and local ledger.
+
+## Round V — temporal zero-mode
+
+| ID | Claim | Status | Boundary / certificate |
+|---|---|---|---|
+| TZ-01 | Complete endpoint-anchored radial/angle history reconstructs the two-lane root clock and all exact digit/winding transport, including cross-lane seams | PROVED LOCAL | RAD-03 plus floor identities (1)-(2); no stability or equidistribution claim. |
+| TZ-02 | Reverse carry innovation orthogonality and signed predictable drift bound | PROVED LOCAL | Exact finite word law; cross phases retained; no independence assumption. |
+| TZ-03 | Finite native spectral transport, entropy coercivity μ({0})≤min(1,2ρ) for every temporal cluster, ρ=log16−H(ν) for corresponding stationary digit cluster | PROVED LOCAL | (5)-(7); h divisible by 16 handled by fixed time shift; declared iterated limits. |
+| TZ-04 | Joint-projection energy increment, sample entropy aperture and finite overconditioning saturation | PROVED LOCAL | (8)-(9); extra retained coordinates are not implicitly target conditioning. |
+| TZ-05 | Exact finite native digits, carries, signed energies, refinement and controls | OBSERVED | Receipt with rational interval or exact cyclotomic arithmetic; no asymptotic inference. |
+| TZ-X | Authentic global radial-angular action forces subextensive selected conditional carry entropy or vanishing coherent drift; excludes the actual zero atom | OPEN | Need source-specific bound on P_L in (5a), or on I_B; maximal entropy itself is equivalent to selected normality. |
+
+The entropy action is a declared mathematical diagnostic; no identification with a unique physical or canonical CUCC historical-action gauge is certified. LL-X and the other major conjectures remain open.

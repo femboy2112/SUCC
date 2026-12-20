@@ -94,3 +94,19 @@ SHA-256:
 - LAG_RECEIPT.json: 859ab203095e8b6bf8093c6192ab0a5d37471d0226fb6597c92727d320878430
 
 Universal identities and bounds derive from the paper proofs, not the finite computations. The missing signed temporal zero-atom bound is OPEN. No pi normality, RH, Collatz or canonical historical action promotion.
+
+## Round V — TEMPORAL_ZERO_MODE
+
+Parent c9d49e636ef37ee2ec2306eb97faa4b2a19fb0b7, tree 543807c2c4c96eb4e786ad04dd52412ff5e02347, live draft #976 as verified before the research. Main 58fc90ef and Claude #975 bd8057da were observed unchanged at the beginning of this round. Additive leased fast-forward of #976 only, no core/main/Claude writes. Reused a copy of the pinned reconstructed validation tree; no complete clone or full-suite/hosted-CI claim.
+
+- All three prescribed baseline probes completed exit 0 on this tree: 72 verified source provenance items, 17 immutable byte-identical archives, 55 migrations; formal foundations and ordinal probes completed.
+- Targeted old/new receipt plus atom/Farey/log-mixture regression: **29 tests in 54.748s, OK**. New exact receipt reproduced byte-for-byte. Run complete repository suite after consolidation, before merge.
+- 528 clock transitions in four channels, 2,112 digit/boundary checks, 1,056 cross-lane seam checks, 528 source times plus tail enclosure forcing. All floor enclosures resolved at J=4. Source-generated full selected/contrast/C/D digit strings, winding carries, signed boundary corrections and both cross-lane seam tracks retained. Exact rational source history hash and forcing replay preserve the unwrapped lifts, not merely phases.
+- Twelve actual signed drift cases (N=64,128,256; L=2,4,8; k=2; h=1,8), three calibrated finite-law controls and six nested future-resolution probes, two joint root-law controls. All orthogonality residuals vanish identically in the corresponding cyclotomic field (no float), display-only trigonometric and entropy values are interval-enclosed. The initial alternating control mistakenly omitted its final conditioning digit and therefore failed the anticipated signed-drift assertion; corrected the control by explicitly recording one extra suffix digit, distinct from character evaluation resolution. This exposes the intended distinction rather than changing the theorem. All final tests passed.
+- At N=256, selected h=1, L=8,k=2: A/L in [0.83013786,0.83013787], signed P_L in [0.09321319,0.09321320], truncated E_L in [0.10643283,0.10643284]. At selected future depth five, all 256 sample classes distinct and action exactly 1; the joint conditioning reaches this ceiling at depth three. These are empirical aperture effects, not universal bounds or estimates of the limiting zero atom.
+- No inference of pi normality from these finite probes. TZ-03 is a rigorously derived conditional entropy-rate bound; authenticity-to-subextensive-entropy or vanishing signed drift (TZ-X) remains open.
+
+SHA-256:
+- TEMPORAL_ZERO_MODE.md: f7b57dc77610f48dc191c25fadea865d3d8e88613fee4518acb28abfdba277eb
+- zero_mode_probe.py: f16f8b247f294b33e2b7819410234f7b033470f745dd3193c3a899336aebbabd
+- ZERO_MODE_RECEIPT.json: 987ac22a2c9b111bf3ba4ab90e42a551b3fa6840a328f20cd41528e26e3f78fb
