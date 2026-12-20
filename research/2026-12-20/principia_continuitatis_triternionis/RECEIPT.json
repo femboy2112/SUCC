@@ -1,0 +1,1262 @@
+{
+  "discrete_half": {
+    "K": 256,
+    "checks": [
+      {
+        "contrast_rail": {
+          "half_difference_1e8": [
+            536312084,
+            536324933
+          ],
+          "half_sum_1e8": [
+            699791435,
+            724791436
+          ]
+        },
+        "n": 1,
+        "sum_rail": {
+          "half_difference_1e8": [
+            306098814,
+            306098828
+          ],
+          "half_sum_1e8": [
+            323192717,
+            323196787
+          ]
+        }
+      },
+      {
+        "contrast_rail": {
+          "half_difference_1e8": [
+            13173024,
+            13185724
+          ],
+          "half_sum_1e8": [
+            90342528,
+            115342529
+          ]
+        },
+        "n": 4,
+        "sum_rail": {
+          "half_difference_1e8": [
+            1276523,
+            1276536
+          ],
+          "half_sum_1e8": [
+            3752559,
+            3756629
+          ]
+        }
+      },
+      {
+        "contrast_rail": {
+          "half_difference_1e8": [
+            1888444,
+            1900720
+          ],
+          "half_sum_1e8": [
+            41597221,
+            66597222
+          ]
+        },
+        "n": 13,
+        "sum_rail": {
+          "half_difference_1e8": [
+            55148,
+            55161
+          ],
+          "half_sum_1e8": [
+            490078,
+            494148
+          ]
+        }
+      },
+      {
+        "contrast_rail": {
+          "half_difference_1e8": [
+            464042,
+            475509
+          ],
+          "half_sum_1e8": [
+            23522031,
+            48522032
+          ]
+        },
+        "n": 32,
+        "sum_rail": {
+          "half_difference_1e8": [
+            5535,
+            5546
+          ],
+          "half_sum_1e8": [
+            117769,
+            121839
+          ]
+        }
+      }
+    ],
+    "coefficient_tail_mass_1e8": [
+      3524463,
+      3524464
+    ]
+  },
+  "fractional": {
+    "compiler_enclosure_depth": 20,
+    "finite_diagnostics": [
+      {
+        "force": {
+          "angle_ratios_1e8": [
+            [
+              32700884,
+              32701571
+            ],
+            [
+              53446526,
+              53447649
+            ],
+            [
+              67188473,
+              67189884
+            ],
+            [
+              76637000,
+              76638609
+            ],
+            [
+              88050289,
+              88052138
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            41414704,
+            41415139
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "s": 0,
+        "tail": {
+          "angle_ratios_1e8": [
+            [
+              32122935,
+              32123610
+            ],
+            [
+              53119134,
+              53120249
+            ],
+            [
+              67049352,
+              67050760
+            ],
+            [
+              76584315,
+              76585922
+            ],
+            [
+              88043881,
+              88045729
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            2670909,
+            2670938
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      {
+        "force": {
+          "angle_ratios_1e8": [
+            [
+              8641838,
+              8642020
+            ],
+            [
+              16203013,
+              16203354
+            ],
+            [
+              22828973,
+              22829453
+            ],
+            [
+              28652267,
+              28652869
+            ],
+            [
+              38343637,
+              38344443
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            20111855,
+            20112067
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              8641838,
+              8642020
+            ],
+            [
+              16203013,
+              16203354
+            ],
+            [
+              22828973,
+              22829453
+            ],
+            [
+              28652267,
+              28652869
+            ],
+            [
+              38343637,
+              38344443
+            ]
+          ]
+        },
+        "s": 1,
+        "tail": {
+          "angle_ratios_1e8": [
+            [
+              8474267,
+              8474445
+            ],
+            [
+              15981096,
+              15981432
+            ],
+            [
+              22608608,
+              22609083
+            ],
+            [
+              28457535,
+              28458133
+            ],
+            [
+              38214447,
+              38215250
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            1319843,
+            1319858
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              8474267,
+              8474445
+            ],
+            [
+              15981096,
+              15981432
+            ],
+            [
+              22608608,
+              22609083
+            ],
+            [
+              28457535,
+              28458133
+            ],
+            [
+              38214447,
+              38215250
+            ]
+          ]
+        }
+      },
+      {
+        "force": {
+          "angle_ratios_1e8": [
+            [
+              2803210,
+              2803269
+            ],
+            [
+              5489023,
+              5489139
+            ],
+            [
+              8061962,
+              8062132
+            ],
+            [
+              10526600,
+              10526821
+            ],
+            [
+              15149246,
+              15149565
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            11215730,
+            11215849
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              11212840,
+              11213076
+            ],
+            [
+              21956093,
+              21956555
+            ],
+            [
+              32247848,
+              32248526
+            ],
+            [
+              42106400,
+              42107284
+            ],
+            [
+              60596987,
+              60598259
+            ]
+          ]
+        },
+        "s": 4,
+        "tail": {
+          "angle_ratios_1e8": [
+            [
+              2773133,
+              2773192
+            ],
+            [
+              5437162,
+              5437277
+            ],
+            [
+              7994898,
+              7995067
+            ],
+            [
+              10449512,
+              10449732
+            ],
+            [
+              15063280,
+              15063597
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            742907,
+            742916
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              11092533,
+              11092767
+            ],
+            [
+              21748649,
+              21749106
+            ],
+            [
+              31979593,
+              31980265
+            ],
+            [
+              41798048,
+              41798926
+            ],
+            [
+              60253121,
+              60254386
+            ]
+          ]
+        }
+      },
+      {
+        "force": {
+          "angle_ratios_1e8": [
+            [
+              759264,
+              759281
+            ],
+            [
+              1509882,
+              1509914
+            ],
+            [
+              2251934,
+              2251982
+            ],
+            [
+              2985504,
+              2985567
+            ],
+            [
+              4427526,
+              4427620
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            5792767,
+            5792829
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              12148226,
+              12148482
+            ],
+            [
+              24158112,
+              24158620
+            ],
+            [
+              36030955,
+              36031712
+            ],
+            [
+              47768068,
+              47769071
+            ],
+            [
+              70840423,
+              70841910
+            ]
+          ]
+        },
+        "s": 16,
+        "tail": {
+          "angle_ratios_1e8": [
+            [
+              756475,
+              756492
+            ],
+            [
+              1504536,
+              1504569
+            ],
+            [
+              2244250,
+              2244299
+            ],
+            [
+              2975685,
+              2975749
+            ],
+            [
+              4413998,
+              4414092
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            385436,
+            385441
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              12103606,
+              12103861
+            ],
+            [
+              24072590,
+              24073096
+            ],
+            [
+              35908014,
+              35908769
+            ],
+            [
+              47610971,
+              47611971
+            ],
+            [
+              70623979,
+              70625462
+            ]
+          ]
+        }
+      },
+      {
+        "force": {
+          "angle_ratios_1e8": [
+            [
+              333650,
+              333658
+            ],
+            [
+              665631,
+              665646
+            ],
+            [
+              995948,
+              995970
+            ],
+            [
+              1324609,
+              1324638
+            ],
+            [
+              1976989,
+              1977031
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            3833921,
+            3833963
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              12345075,
+              12345335
+            ],
+            [
+              24628363,
+              24628881
+            ],
+            [
+              36850111,
+              36850885
+            ],
+            [
+              49010566,
+              49011595
+            ],
+            [
+              73148603,
+              73150138
+            ]
+          ]
+        },
+        "s": 37,
+        "tail": {
+          "angle_ratios_1e8": [
+            [
+              333082,
+              333090
+            ],
+            [
+              664516,
+              664531
+            ],
+            [
+              994307,
+              994329
+            ],
+            [
+              1322462,
+              1322491
+            ],
+            [
+              1973888,
+              1973930
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            255371,
+            255375
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              12324048,
+              12324307
+            ],
+            [
+              24587099,
+              24587616
+            ],
+            [
+              36789378,
+              36790151
+            ],
+            [
+              48931112,
+              48932140
+            ],
+            [
+              73033859,
+              73035392
+            ]
+          ]
+        }
+      },
+      {
+        "force": {
+          "angle_ratios_1e8": [
+            [
+              193904,
+              193909
+            ],
+            [
+              387244,
+              387253
+            ],
+            [
+              580021,
+              580034
+            ],
+            [
+              772237,
+              772254
+            ],
+            [
+              1154990,
+              1155015
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            2921212,
+            2921244
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              12409858,
+              12410120
+            ],
+            [
+              24783620,
+              24784141
+            ],
+            [
+              37121368,
+              37122148
+            ],
+            [
+              49423186,
+              49424224
+            ],
+            [
+              73919364,
+              73920916
+            ]
+          ]
+        },
+        "s": 64,
+        "tail": {
+          "angle_ratios_1e8": [
+            [
+              193708,
+              193713
+            ],
+            [
+              386857,
+              386866
+            ],
+            [
+              579447,
+              579461
+            ],
+            [
+              771481,
+              771498
+            ],
+            [
+              1153880,
+              1153905
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            194647,
+            194651
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              12397349,
+              12397610
+            ],
+            [
+              24758877,
+              24759398
+            ],
+            [
+              37084664,
+              37085443
+            ],
+            [
+              49374786,
+              49375823
+            ],
+            [
+              73848356,
+              73849906
+            ]
+          ]
+        }
+      },
+      {
+        "force": {
+          "angle_ratios_1e8": [
+            [
+              110165,
+              110168
+            ],
+            [
+              220149,
+              220154
+            ],
+            [
+              329950,
+              329958
+            ],
+            [
+              439571,
+              439581
+            ],
+            [
+              658267,
+              658282
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            2201184,
+            2201208
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              12448712,
+              12448975
+            ],
+            [
+              24876853,
+              24877376
+            ],
+            [
+              37284449,
+              37285232
+            ],
+            [
+              49671525,
+              49672568
+            ],
+            [
+              74384229,
+              74385791
+            ]
+          ]
+        },
+        "s": 113,
+        "tail": {
+          "angle_ratios_1e8": [
+            [
+              110101,
+              110105
+            ],
+            [
+              220022,
+              220027
+            ],
+            [
+              329761,
+              329769
+            ],
+            [
+              439320,
+              439330
+            ],
+            [
+              657896,
+              657911
+            ]
+          ],
+          "sum_only_order_minus_3over2_over_gamma_half_1e8": [
+            146702,
+            146705
+          ],
+          "time_scaled_angle_1e8": [
+            [
+              12441504,
+              12441766
+            ],
+            [
+              24862528,
+              24863050
+            ],
+            [
+              37263096,
+              37263878
+            ],
+            [
+              49643234,
+              49644277
+            ],
+            [
+              74342326,
+              74343886
+            ]
+          ]
+        }
+      }
+    ],
+    "integer_source_oracle_comparisons": 28,
+    "matched_angle_radial_controls": [
+      {
+        "M": 1,
+        "positive_contrast_radial_gaps_at_s4_1e8": [
+          [
+            88125,
+            88157
+          ],
+          [
+            85353,
+            85369
+          ],
+          [
+            62060,
+            62068
+          ]
+        ]
+      },
+      {
+        "M": 2,
+        "positive_contrast_radial_gaps_at_s4_1e8": [
+          [
+            64282,
+            64315
+          ],
+          [
+            61703,
+            61720
+          ],
+          [
+            44469,
+            44477
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "positive_contrast_radial_gaps_at_s4_1e8": [
+          [
+            31281,
+            31314
+          ],
+          [
+            29534,
+            29551
+          ],
+          [
+            20946,
+            20954
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "positive_contrast_radial_gaps_at_s4_1e8": [
+          [
+            5303,
+            5336
+          ],
+          [
+            4867,
+            4884
+          ],
+          [
+            3360,
+            3368
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "positive_contrast_radial_gaps_at_s4_1e8": [
+          [
+            59,
+            92
+          ],
+          [
+            52,
+            69
+          ],
+          [
+            34,
+            43
+          ]
+        ]
+      }
+    ],
+    "normalization": "For rho>-1 divide by Gamma(1+rho); sum-only rho=-3/2 divide by Gamma(1/2).",
+    "order_comparisons": 56,
+    "signed_orders": [
+      "-1/2",
+      "0",
+      "1/2",
+      "1",
+      "2"
+    ],
+    "source_fractional_forcing_seams": 70,
+    "source_relative_error_bound": "11/1048576",
+    "sum_only_orders_beyond_contrast_boundary": 14,
+    "time_comparisons": 60
+  },
+  "lattice": {
+    "commutator_arithmetic_checks": 289,
+    "power_dilation_distinct": true,
+    "weighted_lattice": [
+      {
+        "N": 1,
+        "coset_count": 1,
+        "negative_holdout_points": 2057
+      },
+      {
+        "N": 2,
+        "coset_count": 16,
+        "negative_holdout_points": 2057
+      },
+      {
+        "N": 3,
+        "coset_count": 81,
+        "negative_holdout_points": 2057
+      },
+      {
+        "N": 5,
+        "coset_count": 625,
+        "negative_holdout_points": 2057
+      },
+      {
+        "N": 7,
+        "coset_count": 2401,
+        "negative_holdout_points": 2057
+      },
+      {
+        "N": 9,
+        "coset_count": 6561,
+        "negative_holdout_points": 2057
+      }
+    ],
+    "zero_divisor_control": true
+  },
+  "note": "Finite exact algebra and interval witnesses only; analytical thresholds, asymptotics and completeness proved in CONTINUUM.md.",
+  "quaternion": {
+    "bracket_checks": 12,
+    "chronological_source_times": 128,
+    "local_formal_products": 729,
+    "quaternion_word_prefixes": [
+      {
+        "N": 1,
+        "area_1e8": [
+          0,
+          0
+        ],
+        "scaled_fourth_coefficient_1e8": [
+          0,
+          0
+        ]
+      },
+      {
+        "N": 2,
+        "area_1e8": [
+          87202813,
+          87202814
+        ],
+        "scaled_fourth_coefficient_1e8": [
+          36976408,
+          36976409
+        ]
+      },
+      {
+        "N": 4,
+        "area_1e8": [
+          184795908,
+          184795909
+        ],
+        "scaled_fourth_coefficient_1e8": [
+          137991141,
+          137991142
+        ]
+      },
+      {
+        "N": 8,
+        "area_1e8": [
+          287951743,
+          287951744
+        ],
+        "scaled_fourth_coefficient_1e8": [
+          303598945,
+          303598946
+        ]
+      },
+      {
+        "N": 16,
+        "area_1e8": [
+          394153730,
+          394153731
+        ],
+        "scaled_fourth_coefficient_1e8": [
+          536380723,
+          536380724
+        ]
+      },
+      {
+        "N": 32,
+        "area_1e8": [
+          502051562,
+          502051563
+        ],
+        "scaled_fourth_coefficient_1e8": [
+          839249305,
+          839249306
+        ]
+      },
+      {
+        "N": 64,
+        "area_1e8": [
+          610897368,
+          610897369
+        ],
+        "scaled_fourth_coefficient_1e8": [
+          1214590378,
+          1214590379
+        ]
+      },
+      {
+        "N": 128,
+        "area_1e8": [
+          720271314,
+          720271315
+        ],
+        "scaled_fourth_coefficient_1e8": [
+          1664102447,
+          1664102448
+        ]
+      }
+    ],
+    "sign_and_rank_one_controls": 3
+  },
+  "relative_orders": [
+    {
+      "M": 1,
+      "source_enclosure_depth": 24,
+      "tail_relative_readings": [
+        {
+          "contrast_order_minus_3over2_1e8": [
+            3381045,
+            3381177
+          ],
+          "s": 0,
+          "sum_order_minus_5over2_1e8": [
+            630009,
+            630024
+          ]
+        },
+        {
+          "contrast_order_minus_3over2_1e8": [
+            754039,
+            754067
+          ],
+          "s": 4,
+          "sum_order_minus_5over2_1e8": [
+            184527,
+            184531
+          ]
+        },
+        {
+          "contrast_order_minus_3over2_1e8": [
+            255801,
+            255811
+          ],
+          "s": 37,
+          "sum_order_minus_5over2_1e8": [
+            63790,
+            63792
+          ]
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "source_enclosure_depth": 24,
+      "tail_relative_readings": [
+        {
+          "contrast_order_minus_3over2_1e8": [
+            2213000,
+            2213132
+          ],
+          "s": 0,
+          "sum_order_minus_5over2_1e8": [
+            431394,
+            431409
+          ]
+        },
+        {
+          "contrast_order_minus_3over2_1e8": [
+            560246,
+            560274
+          ],
+          "s": 4,
+          "sum_order_minus_5over2_1e8": [
+            137154,
+            137159
+          ]
+        },
+        {
+          "contrast_order_minus_3over2_1e8": [
+            191637,
+            191647
+          ],
+          "s": 37,
+          "sum_order_minus_5over2_1e8": [
+            47789,
+            47791
+          ]
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "source_enclosure_depth": 24,
+      "tail_relative_readings": [
+        {
+          "contrast_order_minus_3over2_1e8": [
+            949913,
+            950045
+          ],
+          "s": 0,
+          "sum_order_minus_5over2_1e8": [
+            194415,
+            194430
+          ]
+        },
+        {
+          "contrast_order_minus_3over2_1e8": [
+            282202,
+            282230
+          ],
+          "s": 4,
+          "sum_order_minus_5over2_1e8": [
+            69134,
+            69138
+          ]
+        },
+        {
+          "contrast_order_minus_3over2_1e8": [
+            98057,
+            98067
+          ],
+          "s": 37,
+          "sum_order_minus_5over2_1e8": [
+            24453,
+            24455
+          ]
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "source_enclosure_depth": 24,
+      "tail_relative_readings": [
+        {
+          "contrast_order_minus_3over2_1e8": [
+            142896,
+            143027
+          ],
+          "s": 0,
+          "sum_order_minus_5over2_1e8": [
+            30616,
+            30632
+          ]
+        },
+        {
+          "contrast_order_minus_3over2_1e8": [
+            50909,
+            50938
+          ],
+          "s": 4,
+          "sum_order_minus_5over2_1e8": [
+            12486,
+            12491
+          ]
+        },
+        {
+          "contrast_order_minus_3over2_1e8": [
+            18201,
+            18211
+          ],
+          "s": 37,
+          "sum_order_minus_5over2_1e8": [
+            4539,
+            4541
+          ]
+        }
+      ]
+    },
+    {
+      "M": 16,
+      "source_enclosure_depth": 24,
+      "tail_relative_readings": [
+        {
+          "contrast_order_minus_3over2_1e8": [
+            1606,
+            1738
+          ],
+          "s": 0,
+          "sum_order_minus_5over2_1e8": [
+            357,
+            373
+          ]
+        },
+        {
+          "contrast_order_minus_3over2_1e8": [
+            690,
+            718
+          ],
+          "s": 4,
+          "sum_order_minus_5over2_1e8": [
+            169,
+            173
+          ]
+        },
+        {
+          "contrast_order_minus_3over2_1e8": [
+            258,
+            269
+          ],
+          "s": 37,
+          "sum_order_minus_5over2_1e8": [
+            64,
+            66
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "PASS"
+}
