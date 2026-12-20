@@ -51,3 +51,25 @@ No prior full-suite pass claimed. Earlier baseline full discovery log stayed inc
 Round II final focused suite: **26 tests, 4.807s, OK**. The three required provenance, foundations and ordinal scripts were rerun on this additive working tree, all exit 0. The final full test discovery was launched with an explicit 60-second budget to avoid the previously unfinished ~full-repository run; it is not used as a passing gate. A complete run remains required before integration.
 
 Final bounded full discovery returned exit **124** (60-second timeout); no full-suite result. This is a budget limitation, not an observed assertion failure.
+
+## Round III — RADIAL_ANGULAR
+
+Parent verified directly by GitHub connector: fc7d169b44699622322016c003dfef0fd7e019fe, tree 29c88bc218c9f1f354ad8479416970e72e59422f. PR #976 draft open. Main 58fc90ef, #975 head bd8057da, neither edited. Publication is an additive leased fast-forward to #976 only.
+
+Execution environment: Python 3.12.16. Unlike the earlier round, no complete pinned Git checkout was available in this turn. Reconstructed an isolated validation tree from exact connector-fetched parent research/source/test blobs plus the 72 immutable imported files recovered byte-for-byte against the parent manifest. The manifest check (all 72 hashes) and pinned scripts pass:
+
+- scripts/verify_provenance.py — SOURCE_PROVENANCE_VERIFIED, 72 items, 17 archives, 55 namespace migrations.
+- scripts/observer_foundations_probe.py — OBSERVATIONAL_SUCC_FORMAL_FOUNDATIONS.
+- scripts/ordinal_succ_report_probe.py — FINITE_ORDINAL_SUCC_SECOND_ORDER_WEIL_PROBE.
+- Old ES and SS receipts independently replay byte-for-byte on pinned source subset.
+- Final targeted regression on reconstructed package, including old/new receipt replay and atomic, Farey and log mixture tests: **27 tests, 22.083s, OK**. The earlier staged copy placed the packet at the wrong directory level, yielding three missing-file errors; corrected layout and reran all 27 successfully. This was a staging issue, not a theorem or test change.
+- Full discovery of the reconstructed subset was attempted, not equivalent to full repository discovery; no complete exact-head suite or hosted CI claim. Run the prescribed complete suite on the eventual consolidation commit before accepting into main.
+
+New exact receipt: 256 pointwise cone checks, 11 adjacent-tail rows, six fixed-depth compilers × 65 exact angle-weight monotonicity samples and × 17 certified ratio comparisons, four growing-depth holdout schedules, 513 canonical state comparisons including zero, 512 one-prime markers with exact modular residues, 130,333 p-adically separated pairs, 35 preserved lag identities, seven exact prefix-energy counts and M=1 negative control. At N=512 all fractional states in the sample are distinct, full-period mean-square =1/512, upper certificate 739/131072; do not extrapolate exact collision freedom to all n. M=1 achieves the same sample average and indeed all N by proof while every fixed h resonates.
+
+SHA-256:
+- RADIAL_ANGULAR.md: 545cddbd3eecc19b0c31eef388182d7b6345b88b3cfa77f2564f609ef811275b
+- radial_probe.py: 8173d1e1bdbd5cf22c9c31e21a455a65709de50c44430266ef7c33a66bc72b66
+- RADIAL_RECEIPT.json: dab7de02f5f950119fffbd15d73518750a855d3b529d57baf2a295db6fa42796
+
+All finite interval computations are exact rational enclosures. The fixed-frequency ladder is OPEN; no proof of pi normality, RH, Collatz or native CUCC historical action is claimed.

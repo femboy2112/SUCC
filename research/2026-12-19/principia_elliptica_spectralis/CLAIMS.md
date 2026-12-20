@@ -39,3 +39,18 @@ All finite measurements in RECEIPT.json are OBSERVED exact finite tests, not ind
 | SS-06 | Actual affine solenoid Koopman transports characters unitarily; Haar correlations mix, selected point not guaranteed; actual tail removes forcing by moving translation | PROVED LOCAL | All SS-05 controls also have Haar mixing; REFUTED ensemble mixing as selected-point proof. |
 | SS-X | Native source-relative action rejects all angular counterfeits and forces actual selected decay | OPEN | Need authentic radial/joint-history dependence with signed estimates, not just a new representation. |
 | SS-07 | Endpoint-matched compiler has alpha_M−alpha~rho_M alpha and unwrapped history error ~alpha 16^N rho_M for any M,N→infinity; sharp threshold M=4N+log₂N+O(1); liminf M_N/N≥4 suffices for fixed-character mean transport | PROVED LOCAL | Exact source zero seed and rational hull checks on 12 critical schedules. Wrap aliasing can hide diverging unwrapped error; transport not selected cancellation. |
+
+## Third-round radial–angular ledger
+
+| ID | Assertion / domain | Verdict/status | Crucible / boundary |
+|---|---|---|---|
+| RAD-01 | For authentic tail and forcing weights (also any positive continuous common weight), exact adjacent tilt covariances; ΔQ>0 and −ΔA>ΔQ/4; sharp 1/4 for smooth endpoint weights | PROVED LOCAL | Rank-one angular mutation fails strict cone; exact slope and covariance proof. |
+| RAD-02 | Every fixed M≥1 inherited endpoint-normalized compiler is strictly decreasing in radial likelihood ratio; A_M−A>(Q−Q_M)/4>0 at every n; sharp fixed-depth limits λ_M/32 and λ_M/8 | PROVED LOCAL | Decreasing criterion is essential; constant scale invisible, increasing resize reverses signs. Nonmonotone generalizations unproved. |
+| RAD-03 | Complete ratio sequences and one endpoint anchor recover all moments and both kernels; exact seed log ratio = angular scalar + sum of radial log ratios; finite product tail bound | PROVED LOCAL | Identifiability not finite-resolution stability or fixed-frequency cancellation. |
+| RAD-04 | For M/n→c∈(0,∞), n/rho_M times radial deficit → C(c), angular surplus → C(c)/4; C(4)=log2−1/2 | PROVED LOCAL | Geometric-tail conditional limit plus dominated convergence; finite holdouts recorded; no uniform c→0/∞ claim. |
+| RAD-05 | Actual BBP selected full-period frequency-mean-square E_N equals exact fractional collision count/N² and is O(1/log N), using fixed-modulus prime bound | PROVED LOCAL, classical external PNT input | Fresh one-pole certificate specializes inherited prime survival. Period exponential. Not selected fixed-frequency decay. |
+| RAD-X1 | Full-period mean square decay or pairwise distinctness suffices for fixed-character cancellation | REFUTED | Exact inherited M=1 has E_N=1/N but W_N(h)→1 at every fixed integer h. |
+| RAD-06 | Actual lag correlation transport and inequality (13); logarithmic ladder inside o(N²) aperture suffices for fixed-character cancellation with stated conditional rate | PROVED LOCAL reduction; PROVED_CONDITIONAL decay | M=1 obeys slope and averaged spectral laws but uniformly resonates at all k=o(N²). |
+| RAD-X2 | Authentic source-weighted radial–angular coupling entails LADDER anti-concentration and fixed-character Weyl decay | OPEN | Need actual signed phase bound within polynomial aperture, reject M=1 and matched-angle controls. No normality, RH or Collatz promotion. |
+
+RADIAL_RECEIPT.json is finite exact arithmetic with rational interval certificates. The analytic limits and universal inequalities rely on the paper proofs, not finite samples.
