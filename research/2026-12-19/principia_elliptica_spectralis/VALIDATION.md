@@ -73,3 +73,24 @@ SHA-256:
 - RADIAL_RECEIPT.json: dab7de02f5f950119fffbd15d73518750a855d3b529d57baf2a295db6fa42796
 
 All finite interval computations are exact rational enclosures. The fixed-frequency ladder is OPEN; no proof of pi normality, RH, Collatz or native CUCC historical action is claimed.
+
+## Round IV — LAG_LADDER
+
+Live connector head confirmed f1c475bb75786b2eefbdf73b24d7f99cc4504e92, tree d8baeaf90eaf31a6726dd6436c7f71b669c33346, draft #976; main 58fc90ef and Claude's draft #975 bd8057da unchanged. Continued the prior isolated reconstructed validation tree with immutable imported files and exact pinned research/source/test blobs. This is not a complete Git checkout; no full-suite/hosted-CI claim. No core or consolidation edits. Explicit Round III quantifier erratum in its active donor paper (historical hash in preceding validation is the parent, not the corrected file).
+
+Python 3.12.16, standard library Fraction, existing pinned Machin rational pi interval only for trig phase evaluation, no floating-point phase generation. Executed:
+- scripts/verify_provenance.py — SOURCE_PROVENANCE_VERIFIED; 72 exact imported hashes, 17 archives, 55 migrations.
+- scripts/observer_foundations_probe.py — OBSERVATIONAL_SUCC_FORMAL_FOUNDATIONS.
+- scripts/ordinal_succ_report_probe.py — FINITE_ORDINAL_SUCC_SECOND_ORDER_WEIL_PROBE.
+- Targeted tests of ES, SS, RAD and LL receipt replays, BBP atom, Farey and log mixtures: **28 tests, 53.672 s, OK**. Earlier receipts replay byte-for-byte. Full suite on exact integrated tree remains required before merge.
+
+Round IV certificate: 86,800 exact shell-pair comparisons (two channels), 60 exact collision-injection repeat exclusions, 18 positive-definite short-to-long block checks, 48 certified coordinatewise lag transport comparisons and 8 independent finite selected-ladder shell/h records. Actual near-pair count zero for the tested small ε_d thresholds (do not infer emptiness universally). Four monotone dyadic controls matched the prescribed L=1,2,4,8 jets and strict radial likelihood sign at 65 grid points each. Two exact prefix controls match T=1 and T=3 original sum and contrast states; at T=3 the rational uniform kernel-error certificate is ≤13×10^−8. The proof extends to any finite L and T; these are finite corroborations.
+
+At N=256 the analytic-kernel finite upper certificate for H=16N² selected mean-square is ≤0.00781265; for H=16N contrast ≤0.00858791. These are conservative upper bounds, not estimates at a fixed h and not an asymptotic fit. The rigorous finite trig ladder data at h=1,3 are not monotone in N; no power law inferred. Negative controls are dyadic boundary seeds with all fixed h resonant by proof despite finite matching (LL-04/05), and M=1 already refutes using polynomial dephasing to claim fixed h.
+
+SHA-256:
+- LAG_LADDER.md: 6383b8376927cc9737a62fa270b883b7f71ad6d32b0a2bcb7fe228bebbffdfbf
+- lag_probe.py: 532c87daac378b284b6f8688f808e412b3f4ae7aa46d7f307a25d2a48b053ead
+- LAG_RECEIPT.json: 859ab203095e8b6bf8093c6192ab0a5d37471d0226fb6597c92727d320878430
+
+Universal identities and bounds derive from the paper proofs, not the finite computations. The missing signed temporal zero-atom bound is OPEN. No pi normality, RH, Collatz or canonical historical action promotion.

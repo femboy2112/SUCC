@@ -54,3 +54,17 @@ All finite measurements in RECEIPT.json are OBSERVED exact finite tests, not ind
 | RAD-X2 | Authentic source-weighted radial–angular coupling entails LADDER anti-concentration and fixed-character Weyl decay | OPEN | Need actual signed phase bound within polynomial aperture, reject M=1 and matched-angle controls. No normality, RH or Collatz promotion. |
 
 RADIAL_RECEIPT.json is finite exact arithmetic with rational interval certificates. The analytic limits and universal inequalities rely on the paper proofs, not finite samples.
+
+## Fourth-round lag-ladder ledger
+
+| ID | Assertion / domain | Verdict/status | Crucible / boundary |
+|---|---|---|---|
+| LL-01 | Positive-definite correlation spectral measure yields block inequality (1)–(3); ordinary normality implies the averaged explicit log-ladder for every fixed h and conversely via RAD-06 | PROVED LOCAL, classical norm identities | Round III implication sentence corrected; this equivalence is not normality or uniform moving-mode control. |
+| LL-01b | Fixed-character shell bias forces positive temporal spectral mass at zero in a subsequential measure; absence for all h suffices for normality, and conversely; (4b) gives conditional small-ball decay rate | PROVED LOCAL reduction / PROVED_CONDITIONAL rate | Actual source-specific μ_N small-ball estimate unproved; dyadic controls converge to atom at zero. |
+| LL-02 | For literal authentic sum/contrast tails, any close pair at fixed displacement d is expelled from ε_d neighborhood for floor(log_16 N^r) successive common shifts, r=2 and r=1 respectively | PROVED LOCAL, lifted identity and beta bounds | Holds for arbitrary real seed with same tail; positive collision injection and zero-tail negative control. |
+| LL-03 | Selected frequency-mean-square on first H integer modes O(1/log N+N²/H), contrast O(1/log N+N/H), explicit (6), no exponential period or PNT | PROVED LOCAL absolute *averaged* decay | Bounds via positive Fejér kernel; subcritical and bounded critical H/N^r scales fail uniformly in M=1. No restriction to fixed or logarithmic sparse ladder. |
+| LL-04 | For any prescribed finite L and tolerance choose rational polynomial angle-matched positive strictly monotone radial resize, endpoint jets through L−1, dyadic seed, rational forcing, zero initial state | PROVED LOCAL; REFUTED sufficiency of arbitrary finite jet accuracy plus cone | Explicit rational geometric-tail polynomial and dyadic selection; every fixed h resonates. One counterfeit cannot match the entire analytic germ; all-time exact ratio authentication not refuted. |
+| LL-05 | For any finite T,L, positive rational polynomial source matching exact first T two-lane forcing/state histories, endpoint jets through L−1, pointwise angle and arbitrarily small uniform radial error, with dyadic selected seed | PROVED LOCAL | Rational positive-definite Gram interpolation; no monotone-resize claim (exact moment matching forbids it). Fixed-h averages still resonate. |
+| LL-X | Exact authentic global radial/angle history excludes a temporal zero atom and forces selected fixed-character Weyl decay | OPEN | Need actual source-specific signed spectral anti-concentration, not finite history, near-collision, frequency mean, or endpoint geometry. |
+
+All checks in LAG_RECEIPT.json are finite arithmetic / certified trigonometric intervals, not normality. Round IV corrects the narrow RAD-06 implication sentence in RADIAL_ANGULAR.md while preserving the prior commit and local ledger.
