@@ -1,0 +1,390 @@
+{
+  "complex_gram": [
+    {
+      "complex_span": 1,
+      "gram": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "real_span": 2,
+      "realification_rank": 2
+    },
+    {
+      "complex_span": 2,
+      "gram": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      ],
+      "real_span": 3,
+      "realification_rank": 4
+    },
+    {
+      "complex_span": 2,
+      "gram": [
+        [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            7,
+            0
+          ]
+        ]
+      ],
+      "real_span": 3,
+      "realification_rank": 4
+    }
+  ],
+  "full_product_observer_rank_ladder": [
+    1,
+    7,
+    18,
+    24
+  ],
+  "marginal_graphs": [
+    {
+      "invisible_cycle_rank": 2,
+      "marginal_rank": 4,
+      "support": 6
+    },
+    {
+      "invisible_cycle_rank": 0,
+      "marginal_rank": 4,
+      "support": 4
+    },
+    {
+      "invisible_cycle_rank": 0,
+      "marginal_rank": 3,
+      "support": 3
+    }
+  ],
+  "native": [
+    {
+      "L": 3,
+      "M": 16,
+      "best_translation_circle_distance_diagnostic": "0.1869310045",
+      "common_shift_dimension": 3,
+      "exact_carry_match_obstructed": true,
+      "fresh_q": 841,
+      "full_fourier_rank_each": 3,
+      "h": 1,
+      "hidden_axis_dimension": 4,
+      "leading_carry_units": [
+        22,
+        4
+      ],
+      "qs": [
+        9
+      ],
+      "residue": 10,
+      "start": 64,
+      "terminal_times": [
+        106,
+        107
+      ],
+      "two_sided_CUCC_dimension": 9
+    },
+    {
+      "L": 3,
+      "M": 16,
+      "best_translation_circle_distance_diagnostic": "0.2060544541",
+      "common_shift_dimension": 3,
+      "exact_carry_match_obstructed": true,
+      "fresh_q": 1369,
+      "full_fourier_rank_each": 3,
+      "h": 1,
+      "hidden_axis_dimension": 4,
+      "leading_carry_units": [
+        28,
+        4
+      ],
+      "qs": [
+        9
+      ],
+      "residue": 12,
+      "start": 128,
+      "terminal_times": [
+        172,
+        173
+      ],
+      "two_sided_CUCC_dimension": 9
+    },
+    {
+      "L": 15,
+      "M": 16,
+      "best_translation_circle_distance_diagnostic": "0.1958464229",
+      "common_shift_dimension": 15,
+      "exact_carry_match_obstructed": true,
+      "fresh_q": 2809,
+      "full_fourier_rank_each": 15,
+      "h": 1,
+      "hidden_axis_dimension": 196,
+      "leading_carry_units": [
+        40,
+        4
+      ],
+      "qs": [
+        9,
+        25
+      ],
+      "residue": 0,
+      "start": 128,
+      "terminal_times": [
+        352,
+        353
+      ],
+      "two_sided_CUCC_dimension": 225
+    },
+    {
+      "L": 15,
+      "M": 16,
+      "best_translation_circle_distance_diagnostic": "0.1762384531",
+      "common_shift_dimension": 15,
+      "exact_carry_match_obstructed": true,
+      "fresh_q": 3481,
+      "full_fourier_rank_each": 15,
+      "h": 7,
+      "hidden_axis_dimension": 196,
+      "leading_carry_units": [
+        15,
+        4
+      ],
+      "qs": [
+        9,
+        25
+      ],
+      "residue": 4,
+      "start": 208,
+      "terminal_times": [
+        436,
+        437
+      ],
+      "two_sided_CUCC_dimension": 225
+    }
+  ],
+  "operator_axes": [
+    {
+      "axis_rank": 3,
+      "d": 2,
+      "mixed_rank": 1,
+      "orthogonal_operator_rank": 4
+    },
+    {
+      "axis_rank": 7,
+      "d": 4,
+      "mixed_rank": 9,
+      "orthogonal_operator_rank": 16
+    },
+    {
+      "axis_rank": 15,
+      "d": 8,
+      "mixed_rank": 49,
+      "orthogonal_operator_rank": 64
+    }
+  ],
+  "orbit_ranks": [
+    {
+      "common_shift_rank": 1,
+      "d": 4,
+      "rA": 1,
+      "rB": 1,
+      "two_sided_rank": 1
+    },
+    {
+      "common_shift_rank": 4,
+      "d": 4,
+      "rA": 3,
+      "rB": 3,
+      "two_sided_rank": 9
+    },
+    {
+      "common_shift_rank": 8,
+      "d": 8,
+      "rA": 4,
+      "rB": 6,
+      "two_sided_rank": 24
+    }
+  ],
+  "parity": [
+    {
+      "full_product_rank": 8,
+      "k": 3,
+      "ranks": [
+        1,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "full_product_rank": 16,
+      "k": 4,
+      "ranks": [
+        1,
+        5,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "full_product_rank": 32,
+      "k": 5,
+      "ranks": [
+        1,
+        6,
+        16,
+        16,
+        16,
+        16
+      ]
+    }
+  ],
+  "pauli": {
+    "axial_rank": 3,
+    "imaginary_commutator": "Y",
+    "jordan_lie_rank": 4
+  },
+  "phase_holonomy_control": {
+    "cross": [
+      -1,
+      -1,
+      -5,
+      3,
+      3,
+      -1,
+      3
+    ],
+    "equal_histograms": true,
+    "equal_power_spectra": true,
+    "min_chord_squared": "8/7"
+  },
+  "relative_phase_loop": {
+    "phase_cocycle_and_reverse_checks": 128
+  },
+  "schur_volume": {
+    "complex_gram_det": 10,
+    "joint_volume_squared": "16",
+    "new_volume_squared": "4",
+    "previous_volume_squared": "4",
+    "realified_det": 100,
+    "redundant_rank": 2
+  },
+  "shared_clock_rank_progression": [
+    {
+      "L": 8,
+      "algebra_dimension": 8,
+      "center_commutant_dimension": 8,
+      "dual_subgroup_order": 1
+    },
+    {
+      "L": 8,
+      "algebra_dimension": 16,
+      "center_commutant_dimension": 4,
+      "dual_subgroup_order": 2
+    },
+    {
+      "L": 8,
+      "algebra_dimension": 32,
+      "center_commutant_dimension": 2,
+      "dual_subgroup_order": 4
+    },
+    {
+      "L": 8,
+      "algebra_dimension": 64,
+      "center_commutant_dimension": 1,
+      "dual_subgroup_order": 8
+    }
+  ]
+}
