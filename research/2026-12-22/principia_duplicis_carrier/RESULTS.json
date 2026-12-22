@@ -1,0 +1,176 @@
+{
+  "charts": [
+    {
+      "M": 16,
+      "mean_zero": 2,
+      "orthogonal_pairs": 1,
+      "periods": [
+        3,
+        5
+      ],
+      "qs": [
+        9,
+        25
+      ],
+      "steps": [
+        3,
+        5
+      ],
+      "window": [
+        16,
+        256
+      ]
+    },
+    {
+      "M": 48,
+      "mean_zero": 3,
+      "orthogonal_pairs": 3,
+      "periods": [
+        9,
+        5,
+        7
+      ],
+      "qs": [
+        81,
+        25,
+        49
+      ],
+      "steps": [
+        9,
+        5,
+        7
+      ],
+      "window": [
+        48,
+        15168
+      ]
+    }
+  ],
+  "controls": {
+    "biased": {
+      "endpoint_counts": {
+        "0": 375,
+        "1": 250
+      },
+      "full_support": 250,
+      "proper_counts": [
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      "proper_support": [
+        125,
+        125,
+        125,
+        125
+      ]
+    },
+    "collapsed": {
+      "endpoint_counts": {
+        "0": 625
+      },
+      "full_support": 125,
+      "proper_counts": [
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      "proper_support": [
+        125,
+        125,
+        125,
+        125
+      ]
+    },
+    "uniform": {
+      "endpoint_counts": {
+        "0": 125,
+        "1": 125,
+        "2": 125,
+        "3": 125,
+        "4": 125
+      },
+      "full_support": 625,
+      "proper_counts": [
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      "proper_support": [
+        125,
+        125,
+        125,
+        125
+      ]
+    }
+  },
+  "example_stage": {
+    "K": 3600,
+    "M": 3600,
+    "groups": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "length": 935550000,
+    "periods": [
+      27,
+      125,
+      7,
+      11
+    ],
+    "qs": [
+      729,
+      15625,
+      49,
+      121
+    ],
+    "steps": [
+      27,
+      125,
+      7,
+      11
+    ]
+  },
+  "finite_duplication": {
+    "duplicate_arrivals": 0,
+    "inside": 100,
+    "outside": 100,
+    "source_sheets": 200,
+    "uncovered": 0
+  },
+  "native_copy_rows": 480,
+  "native_ticks": 240
+}
