@@ -1,0 +1,313 @@
+{
+  "duration_ancillary": {
+    "duration_green_gain": 0.0,
+    "duration_green_gain_exact": "0",
+    "duration_information_nats": 0.0,
+    "mark_and_duration": {
+      "bayes_error": 0.25,
+      "bayes_error_exact": "1/4",
+      "entropy_nats": 0.5606417296428975,
+      "green_dispersion": 0.09343434343434344,
+      "green_dispersion_exact": "37/396"
+    },
+    "mark_only": {
+      "bayes_error": 0.25,
+      "bayes_error_exact": "1/4",
+      "entropy_nats": 0.5606417296428975,
+      "green_dispersion": 0.09343434343434344,
+      "green_dispersion_exact": "37/396"
+    }
+  },
+  "duration_informative": {
+    "duration_green_gain": 0.01869173736181409,
+    "duration_green_gain_exact": "9406/503217",
+    "duration_information_nats": 0.09889104078594751,
+    "mark_and_duration": {
+      "bayes_error": 0.2375,
+      "bayes_error_exact": "19/80",
+      "entropy_nats": 0.46175068885695,
+      "green_dispersion": 0.07474260607252935,
+      "green_dispersion_exact": "4559/60996"
+    },
+    "mark_only": {
+      "bayes_error": 0.25,
+      "bayes_error_exact": "1/4",
+      "entropy_nats": 0.5606417296428975,
+      "green_dispersion": 0.09343434343434344,
+      "green_dispersion_exact": "37/396"
+    }
+  },
+  "freshness": [
+    {
+      "error": 0.0,
+      "error_exact": "0",
+      "event_gap": 0
+    },
+    {
+      "error": 0.1,
+      "error_exact": "1/10",
+      "event_gap": 1
+    },
+    {
+      "error": 0.18,
+      "error_exact": "9/50",
+      "event_gap": 2
+    },
+    {
+      "error": 0.2952,
+      "error_exact": "369/1250",
+      "event_gap": 4
+    },
+    {
+      "error": 0.41611392,
+      "error_exact": "325089/781250",
+      "event_gap": 8
+    },
+    {
+      "error": 0.4859262511644672,
+      "error_exact": "148292923329/305175781250",
+      "event_gap": 16
+    }
+  ],
+  "indistinguishable_sensor": {
+    "bayes_error": 0.5,
+    "bayes_error_exact": "1/2",
+    "entropy_nats": 0.6931471805599453,
+    "green_dispersion": 0.125,
+    "green_dispersion_exact": "1/8"
+  },
+  "inspection_clocks": [
+    {
+      "full_archive": {
+        "bayes_error": 0.5,
+        "bayes_error_exact": "1/2",
+        "entropy_nats": 0.6931471805599453,
+        "green_dispersion": 0.125,
+        "green_dispersion_exact": "1/8"
+      },
+      "ticks": 0,
+      "transient_missing": {
+        "bayes_error": 0.5,
+        "bayes_error_exact": "1/2",
+        "entropy_nats": 0.6931471805599453,
+        "green_dispersion": 0.125,
+        "green_dispersion_exact": "1/8"
+      }
+    },
+    {
+      "full_archive": {
+        "bayes_error": 0.226390625,
+        "bayes_error_exact": "14489/64000",
+        "entropy_nats": 0.47093135661751645,
+        "green_dispersion": 0.07703875727394655,
+        "green_dispersion_exact": "85183766380839712967815951256231/1105726122734948392738672636472448"
+      },
+      "ticks": 4,
+      "transient_missing": {
+        "bayes_error": 0.3191494140625,
+        "bayes_error_exact": "326809/1024000",
+        "entropy_nats": 0.5719920278295139,
+        "green_dispersion": 0.09764765570597166,
+        "green_dispersion_exact": "575848339935579743625514745070557/5897205987919724761272920727853056"
+      }
+    },
+    {
+      "full_archive": {
+        "bayes_error": 0.14168376806640626,
+        "bayes_error_exact": "290168357/2048000000",
+        "entropy_nats": 0.3282959127440099,
+        "green_dispersion": 0.05120034360786297,
+        "green_dispersion_exact": "758522437359512954663208647788930978970911569064239898732753588211978987531737255545645850347509073880437119927829543923728130964679848902135246980599308623979741/14814791931260100354303405182007254604581846301755590854177163637570479032189023746379120083480729257247203968398068732236409664360682172781346642529160276922800128"
+      },
+      "ticks": 8,
+      "transient_missing": {
+        "bayes_error": 0.2344470410861969,
+        "bayes_error_exact": "122917770277/524288000000",
+        "entropy_nats": 0.475743163894183,
+        "green_dispersion": 0.07829695825043699,
+        "green_dispersion_exact": "42096077366180751264109660742053529866793954955026386600342794119624396204425008549030836809098928922788054675743676073061540284867380462695414146670217838964100957/537646395298450845041999440168477837603828537050685657359257065038573093459365643393498181726932825764925348615580486711660047282852036553965193095924161467481849856"
+      }
+    },
+    {
+      "full_archive": {
+        "bayes_error": 0.09557361315775025,
+        "bayes_error_exact": "78293903898829/819200000000000",
+        "entropy_nats": 0.23205720604140256,
+        "green_dispersion": 0.03508842944243503,
+        "green_dispersion_exact": {
+          "denominator_bits": 1607,
+          "numerator_bits": 1602,
+          "sha256": "a5840c6229200f12f9327b201d55c30cd238ca910e7241fe696953125a906fb0"
+        }
+      },
+      "ticks": 12,
+      "transient_missing": {
+        "bayes_error": 0.18255737346294165,
+        "bayes_error_exact": "612560897396088029/3355443200000000000",
+        "entropy_nats": 0.39784640935795584,
+        "green_dispersion": 0.06373598116865468,
+        "green_dispersion_exact": {
+          "denominator_bits": 1614,
+          "numerator_bits": 1610,
+          "sha256": "10d9320ce7c3002f1258fd93c69c8aef9ff0d94ac712f6d3e0a9bc26ccc8220c"
+        }
+      }
+    },
+    {
+      "full_archive": {
+        "bayes_error": 0.06639568566764083,
+        "bayes_error_exact": "3481046124731607749/52428800000000000000",
+        "entropy_nats": 0.16554005087082532,
+        "green_dispersion": 0.024478408973744304,
+        "green_dispersion_exact": {
+          "denominator_bits": 3574,
+          "numerator_bits": 3568,
+          "sha256": "a5c3ac096b4380e11fba1317b90598c801bdfbd085616c0a40b562177bf906fa"
+        }
+      },
+      "ticks": 16,
+      "transient_missing": {
+        "bayes_error": 0.14640396407877232,
+        "bayes_error_exact": "503040190178468713770629/3435973836800000000000000",
+        "entropy_nats": 0.33405657575496306,
+        "green_dispersion": 0.05240108315168797,
+        "green_dispersion_exact": {
+          "denominator_bits": 3574,
+          "numerator_bits": 3570,
+          "sha256": "6f5487f58da83763e7c92d1a99a6fef301e85165466349871191edb6ece6c7eb"
+        }
+      }
+    },
+    {
+      "full_archive": {
+        "bayes_error": 0.03273731127477133,
+        "bayes_error_exact": "109848188503214783389602206141/3355443200000000000000000000000",
+        "entropy_nats": 0.08580305635621158,
+        "green_dispersion": 0.012303955716285118,
+        "green_dispersion_exact": {
+          "denominator_bits": 11346,
+          "numerator_bits": 11339,
+          "sha256": "f281a2f03f2661c80f8e430eadf56f84f5b55533a0630596e8161e4fbed59fb3"
+        }
+      },
+      "ticks": 24,
+      "transient_missing": {
+        "bayes_error": 0.09877267383890344,
+        "bayes_error_exact": "5560407213690912958400381228684196061/56294995342131200000000000000000000000",
+        "entropy_nats": 0.23764095630961818,
+        "green_dispersion": 0.03612369596554828,
+        "green_dispersion_exact": {
+          "denominator_bits": 11364,
+          "numerator_bits": 11359,
+          "sha256": "f23efdd5488c7bf28f7d114a789f51c9ee1fefd0fdefdf481a2ad2e56fec9d05"
+        }
+      }
+    }
+  ],
+  "mark_sensor_warning_probabilities": [
+    "1/5",
+    "7/10"
+  ],
+  "one_shot_loss": {
+    "bayes_error": 0.25,
+    "bayes_error_exact": "1/4",
+    "entropy_nats": 0.34657359027997264,
+    "green_dispersion": 0.0625,
+    "green_dispersion_exact": "1/16"
+  },
+  "poset_control": {
+    "A_then_B": 6,
+    "B_then_A": 5
+  },
+  "record_count_tower": [
+    {
+      "bayes_error": 0.5,
+      "bayes_error_exact": "1/2",
+      "entropy_nats": 0.6931471805599453,
+      "green_dispersion": 0.125,
+      "green_dispersion_exact": "1/8",
+      "records": 0
+    },
+    {
+      "bayes_error": 0.25,
+      "bayes_error_exact": "1/4",
+      "entropy_nats": 0.5606417296428975,
+      "green_dispersion": 0.09343434343434344,
+      "green_dispersion_exact": "37/396",
+      "records": 1
+    },
+    {
+      "bayes_error": 0.225,
+      "bayes_error_exact": "9/40",
+      "entropy_nats": 0.46028122039382807,
+      "green_dispersion": 0.0743767158215336,
+      "green_dispersion_exact": "42589/572612",
+      "records": 2
+    },
+    {
+      "bayes_error": 0.13225,
+      "bayes_error_exact": "529/4000",
+      "entropy_nats": 0.3159780284284744,
+      "green_dispersion": 0.04865961384643444,
+      "green_dispersion_exact": "1815864825086041/37317699043333028",
+      "records": 4
+    },
+    {
+      "bayes_error": 0.057124625,
+      "bayes_error_exact": "456997/8000000",
+      "entropy_nats": 0.15519483888449903,
+      "green_dispersion": 0.022692047076442286,
+      "green_dispersion_exact": "261674971658808080594699557670897407334381141584505633/11531571866447674977765423232945610002617475326141509764",
+      "records": 8
+    },
+    {
+      "bayes_error": 0.029003061145,
+      "bayes_error_exact": "5800612229/200000000000",
+      "entropy_nats": 0.07852537459793515,
+      "green_dispersion": 0.011164141185244229,
+      "green_dispersion_exact": "8671763455222522040588384565273398263937245959058780024049066393094155124220174438870036587775067728130052156834179/776751503884964272837524146704665774966121156132010608168984984365384425315220661288345724847425082977395509679736332",
+      "records": 12
+    },
+    {
+      "bayes_error": 0.01633854560988625,
+      "bayes_error_exact": "13070836487909/800000000000000",
+      "entropy_nats": 0.040431408154210265,
+      "green_dispersion": 0.0056426911723168275,
+      "green_dispersion_exact": "11014613739705980217515549845396508031913013185082017055769390791106533715219094943146416400451694627018824653924097727655986217747616236720541410359424944714325502294469270827180929155977419350416626523/1952014278885920151121487595296319848704870865957979577777229099014258569234189837047377254059334378157308903107501970889887199988932482570463306232522773293279425356035007446096674726959760699608886431084",
+      "records": 16
+    },
+    {
+      "bayes_error": 0.003710819696795676,
+      "bayes_error_exact": "742163939359135233181/200000000000000000000000",
+      "entropy_nats": 0.011066790233664914,
+      "green_dispersion": 0.001504391109441092,
+      "green_dispersion_exact": {
+        "denominator_bits": 1451,
+        "numerator_bits": 1441,
+        "sha256": "38bd40a6304d76acdf279185ac7e8551fe5f19bd082f8fdd04e59e316016e0aa"
+      },
+      "records": 24
+    }
+  ],
+  "risk_bounds": [
+    {
+      "actual_error": 0.2344470410861969,
+      "fewer_than_four_records": 0.8861846923828125,
+      "ticks": 8,
+      "upper_bound": 0.4581444206237793
+    },
+    {
+      "actual_error": 0.14640396407877232,
+      "fewer_than_four_records": 0.4049871100578457,
+      "ticks": 16,
+      "upper_bound": 0.2811840097237728
+    },
+    {
+      "actual_error": 0.09877267383890344,
+      "fewer_than_four_records": 0.11501837051953956,
+      "ticks": 24,
+      "upper_bound": 0.17454800575856066
+    }
+  ],
+  "scope": "fixed-condition synthetic sensor inference; no communications or network mechanism"
+}
