@@ -1,0 +1,604 @@
+{
+  "clock": {
+    "deletion_signature": [
+      [
+        [
+          "a",
+          "A"
+        ]
+      ],
+      [
+        [
+          "c",
+          "C"
+        ]
+      ]
+    ],
+    "original_signature": [
+      [
+        [
+          "a",
+          "A"
+        ]
+      ],
+      [
+        [
+          "b",
+          "B"
+        ]
+      ],
+      [
+        [
+          "c",
+          "C"
+        ]
+      ]
+    ],
+    "ties_signature": [
+      [
+        [
+          "a",
+          "A"
+        ],
+        [
+          "b",
+          "B"
+        ]
+      ],
+      [
+        [
+          "c",
+          "C"
+        ]
+      ]
+    ],
+    "warped_signatures": [
+      [
+        [
+          [
+            "a",
+            "A"
+          ]
+        ],
+        [
+          [
+            "b",
+            "B"
+          ]
+        ],
+        [
+          [
+            "c",
+            "C"
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "a",
+            "A"
+          ]
+        ],
+        [
+          [
+            "b",
+            "B"
+          ]
+        ],
+        [
+          [
+            "c",
+            "C"
+          ]
+        ]
+      ]
+    ]
+  },
+  "observed_example": {
+    "joint_endpoint": {
+      "distinct_endpoints": [
+        5
+      ],
+      "distinct_histories": 1,
+      "marked_count": 1,
+      "marked_rows": [
+        {
+          "missing_index": 1,
+          "state_history": [
+            2,
+            3,
+            6,
+            5
+          ],
+          "word": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ],
+      "unique_endpoint": true,
+      "unique_history": true
+    },
+    "marked_missing_index": {
+      "distinct_endpoints": [
+        1,
+        3,
+        5
+      ],
+      "distinct_histories": 3,
+      "marked_count": 3,
+      "marked_rows": [
+        {
+          "missing_index": 1,
+          "state_history": [
+            2,
+            3,
+            4,
+            3
+          ],
+          "word": [
+            "A",
+            "A",
+            "C"
+          ]
+        },
+        {
+          "missing_index": 1,
+          "state_history": [
+            2,
+            3,
+            6,
+            5
+          ],
+          "word": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "missing_index": 1,
+          "state_history": [
+            2,
+            3,
+            2,
+            1
+          ],
+          "word": [
+            "A",
+            "C",
+            "C"
+          ]
+        }
+      ],
+      "unique_endpoint": false,
+      "unique_history": false
+    },
+    "unmarked_missing_index": {
+      "distinct_endpoints": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "distinct_histories": 7,
+      "marked_count": 9,
+      "marked_rows": [
+        {
+          "missing_index": 0,
+          "state_history": [
+            2,
+            3,
+            4,
+            3
+          ],
+          "word": [
+            "A",
+            "A",
+            "C"
+          ]
+        },
+        {
+          "missing_index": 1,
+          "state_history": [
+            2,
+            3,
+            4,
+            3
+          ],
+          "word": [
+            "A",
+            "A",
+            "C"
+          ]
+        },
+        {
+          "missing_index": 1,
+          "state_history": [
+            2,
+            3,
+            6,
+            5
+          ],
+          "word": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "missing_index": 2,
+          "state_history": [
+            2,
+            3,
+            2,
+            3
+          ],
+          "word": [
+            "A",
+            "C",
+            "A"
+          ]
+        },
+        {
+          "missing_index": 2,
+          "state_history": [
+            2,
+            3,
+            2,
+            4
+          ],
+          "word": [
+            "A",
+            "C",
+            "B"
+          ]
+        },
+        {
+          "missing_index": 1,
+          "state_history": [
+            2,
+            3,
+            2,
+            1
+          ],
+          "word": [
+            "A",
+            "C",
+            "C"
+          ]
+        },
+        {
+          "missing_index": 2,
+          "state_history": [
+            2,
+            3,
+            2,
+            1
+          ],
+          "word": [
+            "A",
+            "C",
+            "C"
+          ]
+        },
+        {
+          "missing_index": 0,
+          "state_history": [
+            2,
+            4,
+            5,
+            4
+          ],
+          "word": [
+            "B",
+            "A",
+            "C"
+          ]
+        },
+        {
+          "missing_index": 0,
+          "state_history": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "word": [
+            "C",
+            "A",
+            "C"
+          ]
+        }
+      ],
+      "unique_endpoint": false,
+      "unique_history": false
+    }
+  },
+  "poset_cases": {
+    "commuting": {
+      "distinct_endpoints": [
+        2
+      ],
+      "distinct_state_histories": 2,
+      "extensions": [
+        {
+          "extension": [
+            "u",
+            "v"
+          ],
+          "legal": true,
+          "operation_word": [
+            "A",
+            "C"
+          ],
+          "state_history": [
+            2,
+            3,
+            2
+          ]
+        },
+        {
+          "extension": [
+            "v",
+            "u"
+          ],
+          "legal": true,
+          "operation_word": [
+            "C",
+            "A"
+          ],
+          "state_history": [
+            2,
+            1,
+            2
+          ]
+        }
+      ],
+      "legal_count": 2,
+      "linear_extensions_connected": true,
+      "swap_edges": 1
+    },
+    "larger_order_bank": {
+      "distinct_endpoints": [
+        5
+      ],
+      "distinct_state_histories": 2,
+      "extensions": [
+        {
+          "extension": [
+            "u",
+            "v",
+            "w",
+            "z"
+          ],
+          "legal": true,
+          "operation_word": [
+            "A",
+            "C",
+            "B",
+            "A"
+          ],
+          "state_history": [
+            2,
+            3,
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "extension": [
+            "v",
+            "u",
+            "w",
+            "z"
+          ],
+          "legal": true,
+          "operation_word": [
+            "C",
+            "A",
+            "B",
+            "A"
+          ],
+          "state_history": [
+            2,
+            1,
+            2,
+            4,
+            5
+          ]
+        }
+      ],
+      "legal_count": 2,
+      "linear_extensions_connected": true,
+      "swap_edges": 1
+    },
+    "noncommuting": {
+      "distinct_endpoints": [
+        5,
+        6
+      ],
+      "distinct_state_histories": 2,
+      "extensions": [
+        {
+          "extension": [
+            "u",
+            "v"
+          ],
+          "legal": true,
+          "operation_word": [
+            "A",
+            "B"
+          ],
+          "state_history": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "extension": [
+            "v",
+            "u"
+          ],
+          "legal": true,
+          "operation_word": [
+            "B",
+            "A"
+          ],
+          "state_history": [
+            2,
+            4,
+            5
+          ]
+        }
+      ],
+      "legal_count": 2,
+      "linear_extensions_connected": true,
+      "swap_edges": 1
+    },
+    "partial_legal_domain": {
+      "distinct_endpoints": [
+        0
+      ],
+      "distinct_state_histories": 1,
+      "extensions": [
+        {
+          "extension": [
+            "u",
+            "v"
+          ],
+          "legal": true,
+          "operation_word": [
+            "credit",
+            "debit"
+          ],
+          "state_history": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "extension": [
+            "v",
+            "u"
+          ],
+          "legal": false,
+          "operation_word": [
+            "debit",
+            "credit"
+          ],
+          "state_history": null
+        }
+      ],
+      "legal_count": 1,
+      "linear_extensions_connected": true,
+      "swap_edges": 1
+    },
+    "reset_masks_different_prefixes": {
+      "distinct_endpoints": [
+        0
+      ],
+      "distinct_state_histories": 2,
+      "extensions": [
+        {
+          "extension": [
+            "u",
+            "v",
+            "z"
+          ],
+          "legal": true,
+          "operation_word": [
+            "A",
+            "B",
+            "R"
+          ],
+          "state_history": [
+            2,
+            3,
+            6,
+            0
+          ]
+        },
+        {
+          "extension": [
+            "v",
+            "u",
+            "z"
+          ],
+          "legal": true,
+          "operation_word": [
+            "B",
+            "A",
+            "R"
+          ],
+          "state_history": [
+            2,
+            4,
+            5,
+            0
+          ]
+        }
+      ],
+      "legal_count": 2,
+      "linear_extensions_connected": true,
+      "swap_edges": 1
+    }
+  },
+  "scope": "finite synthetic marked integer-ledger histories; no network encoding/decoding",
+  "source_marked_rows": 81,
+  "uniform_prior_tower": [
+    {
+      "cells": 1,
+      "green_residual": 0.09865290637860083,
+      "green_residual_exact": "6137/62208",
+      "report": "none",
+      "scalar_residual_exact": "10346/729",
+      "shannon_residual_nats": 2.4330062165787996
+    },
+    {
+      "cells": 9,
+      "entropy_gain_nats": 0.9313609321920577,
+      "green_gain_exact": "3343/93312",
+      "green_residual": 0.06282686042524005,
+      "green_residual_exact": "11725/186624",
+      "report": "unmarked_missing_index",
+      "scalar_residual_exact": "146/27",
+      "shannon_residual_nats": 1.5016452843867418
+    },
+    {
+      "cells": 27,
+      "entropy_gain_nats": 0.4543772313156653,
+      "green_gain_exact": "407/93312",
+      "green_residual": 0.05846514917695473,
+      "green_residual_exact": "3637/62208",
+      "report": "marked_missing_index",
+      "scalar_residual_exact": "434/81",
+      "shannon_residual_nats": 1.0472680530710765
+    },
+    {
+      "cells": 78,
+      "entropy_gain_nats": 1.0472680530710765,
+      "green_gain_exact": "3637/62208",
+      "green_residual": 0.0,
+      "green_residual_exact": "0",
+      "report": "joint_endpoint",
+      "scalar_residual_exact": "0",
+      "shannon_residual_nats": 0.0
+    },
+    {
+      "cells": 81,
+      "entropy_gain_nats": 0.0,
+      "green_gain_exact": "0",
+      "green_residual": 0.0,
+      "green_residual_exact": "0",
+      "report": "full_marked_source",
+      "scalar_residual_exact": "0",
+      "shannon_residual_nats": 0.0
+    }
+  ]
+}
