@@ -1,0 +1,160 @@
+{
+  "certified_close_rival": {
+    "certified_weighted_error": 0.0014671210190423994,
+    "degree": 457,
+    "error_fraction_sha256": "cba1739b15e4deee4419a3345920ad8959feec17284fe0f132f2e66d010f9a8a",
+    "history": 2,
+    "lower_jet": 2,
+    "target": "6908435304715/35184372088832",
+    "target_bits": 45,
+    "terms": 113,
+    "upper_jet": 2
+  },
+  "nonnormal_rivals": [
+    {
+      "coefficient_sha256": "bb289c0755edf511fa37c4f8210dff8b65387fa1881091beb2da769a7b6c1985",
+      "degree": 1,
+      "history": 0,
+      "lower_jet": -1,
+      "next_pulse_equal": false,
+      "phase_distance": 2.581722581358977e-06,
+      "tail_distance": 2.581722581358977e-06,
+      "target": "12867/65536",
+      "upper_jet": 0,
+      "verification_tick": 12
+    },
+    {
+      "coefficient_sha256": "ded57c2a5a8306b6a03047a75bf73c1e4feba3a18f4d79684ecf5258a085e246",
+      "degree": 10,
+      "history": 1,
+      "lower_jet": -1,
+      "next_pulse_equal": false,
+      "phase_distance": 6.0624037234228505e-06,
+      "tail_distance": 6.0624037234228505e-06,
+      "target": "12867/65536",
+      "upper_jet": 1,
+      "verification_tick": 12
+    },
+    {
+      "coefficient_sha256": "199251257045b5d92f3bcefe829c5d08421029783fe6a5744788b47e058b7d5e",
+      "degree": 28,
+      "history": 3,
+      "lower_jet": -1,
+      "next_pulse_equal": false,
+      "phase_distance": 0.0002002952230124631,
+      "tail_distance": 0.0002002952230124631,
+      "target": "12867/65536",
+      "upper_jet": 3,
+      "verification_tick": 12
+    },
+    {
+      "coefficient_sha256": "20a4de9a8270aaa3a4d9eeae01ca7fcf2b5de13af6e7b192d60cc0254e233bab",
+      "degree": 53,
+      "history": 6,
+      "lower_jet": -1,
+      "next_pulse_equal": false,
+      "phase_distance": 0.10220403000722963,
+      "tail_distance": 0.10220403000722963,
+      "target": "12867/65536",
+      "upper_jet": 4,
+      "verification_tick": 12
+    },
+    {
+      "coefficient_sha256": "59a35bdcdf24846b0ba3e0eb6914cdf46b80e7b0fbc1d10a88a61a491cd265be",
+      "degree": 72,
+      "history": 8,
+      "lower_jet": -1,
+      "next_pulse_equal": false,
+      "phase_distance": 0.017300510495647767,
+      "tail_distance": 0.017300510495647767,
+      "target": "12867/65536",
+      "upper_jet": 7,
+      "verification_tick": 12
+    }
+  ],
+  "precision_horizon": {
+    "first_binary64_overflow": 258,
+    "first_guaranteed_grid_integer": 15,
+    "first_observed_integer": 14,
+    "nonzero_native_binary_labels_erased": 227,
+    "selected": [
+      {
+        "circle_error": 0.002149005202397871,
+        "exact_binary_label": 5,
+        "exact_exponent": 45,
+        "finite": true,
+        "n": 13,
+        "rounded_integer": false
+      },
+      {
+        "circle_error": 0.034466051898316245,
+        "exact_binary_label": 2,
+        "exact_exponent": 49,
+        "finite": true,
+        "n": 14,
+        "rounded_integer": true
+      },
+      {
+        "circle_error": 0.44847221550444283,
+        "exact_binary_label": 3,
+        "exact_exponent": 53,
+        "finite": true,
+        "n": 15,
+        "rounded_integer": true
+      },
+      {
+        "circle_error": 0.1754934286307669,
+        "exact_binary_label": 0,
+        "exact_exponent": 57,
+        "finite": true,
+        "n": 16,
+        "rounded_integer": true
+      },
+      {
+        "circle_error": 0.19215981398440646,
+        "exact_binary_label": 1,
+        "exact_exponent": 61,
+        "finite": true,
+        "n": 17,
+        "rounded_integer": true
+      },
+      {
+        "circle_error": 0.45026507055093973,
+        "exact_binary_label": 2,
+        "exact_exponent": 113,
+        "finite": true,
+        "n": 30,
+        "rounded_integer": true
+      },
+      {
+        "circle_error": 0.3973760802858321,
+        "exact_binary_label": 1,
+        "exact_exponent": 1021,
+        "finite": true,
+        "n": 257,
+        "rounded_integer": true
+      },
+      {
+        "circle_error": 0.3580170634303552,
+        "exact_binary_label": 14,
+        "exact_exponent": 1025,
+        "finite": false,
+        "n": 258,
+        "rounded_integer": true
+      }
+    ]
+  },
+  "scope": "Exact finite controls; no claim of native residual cancellation or pi normality",
+  "two_endpoint_rival": {
+    "coefficient_sha256": "03da6620fb68b569443fb69bce1324597896dcb69e80254721b04a32734b1d08",
+    "degree": 49,
+    "history": 5,
+    "lower_jet": 3,
+    "next_pulse_equal": false,
+    "phase_distance": 0.08966052865726826,
+    "tail_distance": 0.08966052865726826,
+    "target": "12867/65536",
+    "upper_jet": 4,
+    "verification_tick": 12
+  }
+}
