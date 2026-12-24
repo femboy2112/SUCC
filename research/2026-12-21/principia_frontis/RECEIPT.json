@@ -1,0 +1,323 @@
+{
+  "all_proper_marginal_controls": [
+    {
+      "green": "1/5",
+      "primes": [
+        3,
+        5
+      ]
+    },
+    {
+      "green": "31/420",
+      "primes": [
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "green": "631/80080",
+      "primes": [
+        3,
+        5,
+        7,
+        11,
+        13
+      ]
+    }
+  ],
+  "birth_rotor_seams": [
+    {
+      "M": 16,
+      "best_constant_t_diagnostic": 2,
+      "best_exact_sha256": "0d01bdda27750bf15c09011cade1dc4590b97ec5de19f9d38b9983a7bd6dbcb7",
+      "best_joint_error_approx": "0.157535465968",
+      "complete_latin_bank": true,
+      "native_edges": 9,
+      "q": 9,
+      "size": 3,
+      "start": 16
+    },
+    {
+      "M": 16,
+      "best_constant_t_diagnostic": 26,
+      "best_exact_sha256": "112483743ec1bbecc182bd7cb6139acad64e9f4d0862078e0e00adfed9e03d9d",
+      "best_joint_error_approx": "0.190014487452",
+      "complete_latin_bank": true,
+      "native_edges": 729,
+      "q": 81,
+      "size": 27,
+      "start": 16
+    },
+    {
+      "M": 80,
+      "complete_latin_bank": true,
+      "native_edges": 729,
+      "q": 81,
+      "size": 27,
+      "start": 80
+    },
+    {
+      "M": 16,
+      "complete_latin_bank": false,
+      "native_edges": 972,
+      "q": 729,
+      "size": 243,
+      "start": 96
+    }
+  ],
+  "birth_sha256": "daf9a796d21187ee00432909595c80967bd727eedd8c9bf7cb171f6af1f0867c",
+  "births": 833,
+  "chronological_rows": 1025,
+  "folded_complete_birth_history": {
+    "clock_period": 16,
+    "fold_checks": 126,
+    "folded_conductors": [
+      9,
+      25
+    ],
+    "tiled_all_even_odd_pairs": 120,
+    "window": [
+      16,
+      256
+    ]
+  },
+  "horizon": 1024,
+  "joint_birth_bank": {
+    "banks": [
+      {
+        "M": 16,
+        "principal_steps": [
+          3,
+          5
+        ],
+        "qs": [
+          9,
+          25
+        ],
+        "size": 15,
+        "start": 16,
+        "translations": [
+          {
+            "pair_sha256": "a48dcebc3690b0c32c2d39b423ceb72602525d6e1bd49d9a28b5087742358d66",
+            "shifts": [
+              3,
+              20
+            ]
+          },
+          {
+            "pair_sha256": "2f1161e8bfc1fef8842d2e82ae3102dda62a97ec6e49c065b3a8a8d4674ac09d",
+            "shifts": [
+              3,
+              15
+            ]
+          },
+          {
+            "pair_sha256": "c8e8cc678683c940e8ad996c2c5f8036a324590bb57b2feb128e8d26252dd3b9",
+            "shifts": [
+              6,
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "M": 16,
+        "principal_steps": [
+          3,
+          5
+        ],
+        "qs": [
+          81,
+          25
+        ],
+        "size": 135,
+        "start": 16,
+        "translations": [
+          {
+            "pair_sha256": "2a429c1dd3c2eb8f531ef30b3b00d3ac103818519352b37771943b3ebfd5edd7",
+            "shifts": [
+              24,
+              20
+            ]
+          },
+          {
+            "pair_sha256": "bac5ddf1f0f95ef8d26a8fd639c0e468c845528a6fccc33c98678ee70a24c731",
+            "shifts": [
+              36,
+              15
+            ]
+          },
+          {
+            "pair_sha256": "18ff32dc2080b37ecdb017304e497c9b886bc53a38adbe7df9d3c591e0788899",
+            "shifts": [
+              45,
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "M": 48,
+        "principal_steps": [
+          9,
+          5,
+          7
+        ],
+        "qs": [
+          9,
+          25,
+          49
+        ],
+        "size": 35,
+        "start": 48,
+        "translations": [
+          {
+            "pair_sha256": "9c8dc2a6ef0dd22c12c74c6896164d82a587ac2f1ec19baa8031976d72492f0f",
+            "shifts": [
+              6,
+              20,
+              8
+            ]
+          },
+          {
+            "pair_sha256": "f2cd7788168495596b7f411077a41f921f570c636f0686b03b392d9d7a280a66",
+            "shifts": [
+              6,
+              15,
+              15
+            ]
+          },
+          {
+            "pair_sha256": "401ef432e6f607bd6d57b9e556c1af2095531251c6f4f544b7079a95aff27d94",
+            "shifts": [
+              6,
+              15,
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "M": 48,
+        "principal_steps": [
+          9,
+          7,
+          17
+        ],
+        "qs": [
+          81,
+          49,
+          289
+        ],
+        "size": 1071,
+        "start": 48,
+        "translations": [
+          {
+            "pair_sha256": "921147c46c60989b514e780b1e035b950c1c2425405e9b265d84406f4920e9db",
+            "shifts": [
+              24,
+              36,
+              60
+            ]
+          },
+          {
+            "pair_sha256": "15ef701531edf76338819e6d5f6c64762d95e76523dfd947bb7cc92e62edeec4",
+            "shifts": [
+              33,
+              29,
+              94
+            ]
+          },
+          {
+            "pair_sha256": "5ec002f773a5405d2630d9125e4cf91715f816058b277248632017a8c9289ac2",
+            "shifts": [
+              42,
+              22,
+              128
+            ]
+          }
+        ]
+      }
+    ],
+    "tower_checks": 72
+  },
+  "old_grid_rational_endpoint_controls": [
+    {
+      "horizon": 80,
+      "old_grid_changes": 67,
+      "positive_decreasing_on_tested_tail": true,
+      "prefix": 12,
+      "rational_endpoint_sha256": "2eb749016a0c1715c9ad16f0ef12a49fb6f1e96eaf1c7ecdd3c5c07299f147a2",
+      "same_historical_conductor": true
+    },
+    {
+      "horizon": 110,
+      "old_grid_changes": 88,
+      "positive_decreasing_on_tested_tail": true,
+      "prefix": 21,
+      "rational_endpoint_sha256": "8ec9c8d4472f8f276dbef22474e2a36978d88f3227bd17ef0db54668d3a4cab3",
+      "same_historical_conductor": true
+    }
+  ],
+  "precision": "exact rational; displayed decimals diagnostic only",
+  "primary_checks": 434902,
+  "protected_stripe_checks": 251104,
+  "seams": [
+    {
+      "a": 0,
+      "cost_exact_sha256": "4d42b461734e969808deee64f85a4c1bd193e666bd73d6c62bc44b45dd9a6505",
+      "diagnostic_circular_sorted_cost_approx": "0.100808319485",
+      "green_approx": "0.0283343891063",
+      "green_exact_sha256": "a168579cf61f2f956733716526132b5435a76eed0886db690091747150989302",
+      "horizon": 256,
+      "modulus": 16,
+      "pair_sha256": "8635f84fbac3b9675773697191c5f4436cb33aa2ba323e22c0ace41c3ebba81f",
+      "size": 16
+    },
+    {
+      "a": 10,
+      "cost_exact_sha256": "9d225ebf28edd42ba8d16e5a158c77022d3b4379b5659f0ada50831485c83e5e",
+      "diagnostic_circular_sorted_cost_approx": "0.0534139135734",
+      "green_approx": "0.00856319383125",
+      "green_exact_sha256": "485d536873a7660a516069d51a41686f4c5dcf347a2942c6dedec27c8eb4195b",
+      "horizon": 512,
+      "modulus": 16,
+      "pair_sha256": "c113f9511fc98ec7ea7ddea420ad951c6d0ba25650a0bf19b720e8d66dc20f64",
+      "size": 32
+    },
+    {
+      "a": 0,
+      "cost_exact_sha256": "441741da5a661ed7c5677949b6c0b44422460a2ef6df9ee58570dac7bf738489",
+      "diagnostic_circular_sorted_cost_approx": "0.0432123271009",
+      "green_approx": "0.00640899208318",
+      "green_exact_sha256": "02295cab0be06800105f3d97d1362b98525846cecb804788066638cecbed1c73",
+      "horizon": 1024,
+      "modulus": 16,
+      "pair_sha256": "40dd99d942a6fa3c34237be18b8a0376352b90d97fcce56b5933e1dae8d3ed97",
+      "size": 64
+    },
+    {
+      "a": 16,
+      "cost_exact_sha256": "72c77aa5a92eb39a91c29c659f9982abfe93d1462791a95eaccb5364ce78faa3",
+      "diagnostic_circular_sorted_cost_approx": "0.0670644904149",
+      "green_approx": "0.0126608969426",
+      "green_exact_sha256": "eca72aca8296e9706cbb9cc0527d6c4edfa0dcd0c2433e3803516cab9fd91847",
+      "horizon": 1008,
+      "modulus": 48,
+      "pair_sha256": "f506a2a98ffcd091fbcadb13fad21da6c804974041130f52b2bbed02eaa2e82e",
+      "size": 21
+    },
+    {
+      "a": 32,
+      "cost_exact_sha256": "c11a0a1e44b587af6cabac6aec0d740a2b0e086fd3920154c71a2e8e69ecfa6d",
+      "diagnostic_circular_sorted_cost_approx": "0.13289787287",
+      "green_approx": "0.0489540714992",
+      "green_exact_sha256": "099533abb925155a89325154b6eed5c4e5806979aafd0bdbbccdb8c171f892b4",
+      "horizon": 960,
+      "modulus": 80,
+      "pair_sha256": "f8fd0196d4f63b1df6a85bcae96415f0b90f9989a15b94739d680fecb5de0eff",
+      "size": 12
+    }
+  ]
+}
