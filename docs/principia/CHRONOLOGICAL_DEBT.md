@@ -264,6 +264,149 @@ seven observed positions and every binary assignment on its distinct free
 bits for a weighted four-clock control. They also check repeated reports,
 pooling, a nested window and $10^{20}$-digit compression.
 
+## CD-06 · Deterministic adaptive digit budgets
+
+Take the $N$ consecutive clocks $0,\ldots,N-1$ of equal weight in CD-05.
+The only oracle returns one requested positive-index digit of the **same**
+unknown $x\in[0,1)$, with the floor convention. Reading a digit costs one
+unit, independent of its address. The number of queries is at most $m$ on
+every run. Fix the policy in advance. Choices, stopping and output use
+only the transcript. A free advice tape depending on the seed would change
+the question.
+
+With $h=\min(N,m)$ define
+
+$$
+ W_* = \frac{N-1}{N^2}\left(N-h+\frac{16^h-1}{15\cdot16^m}\right).
+$$
+
+The optimal deterministic worst-case absolute error lies between
+$15 W_*/256$ and $2W_*$. Thus along $N\to\infty$ this error vanishes
+exactly when $(N-m)_+=o(N)$. The all-zero path alone forces the lower
+bound. The statement is about uniform estimation from digits. The seed
+could be completely specified under a different observation contract.
+
+**Proof.** Write $r_i$ for the length of the observed run starting at
+position $i+1$. For every $j\ge1$, at most $\min(N,(m-j+1)_+)$ clocks
+have $r_i\ge j$. The first digit of such a run must precede at least
+$j-1$ more observed positions. Taking positions $1,\ldots,m$ attains every
+bound simultaneously. It therefore minimizes $\sum 16^{-r_i}$, and the
+geometric sum gives exactly $W_*$. Read that prefix and return the energy
+of its zero extension. CD-05 bounds the error above. Now run any
+deterministic policy on zero and call its set of probed positions $S_0$.
+Every seed zero on $S_0$ generates the same transcript by induction.
+The lower proof of CD-05 constructs the required pair **in this very
+fiber**, with separation at least $15W(S_0)/128$. A common answer must
+err by half that separation on at least one input. The lower bound uses
+neither independent clock tails nor a uniform lower bound on every fiber.
+
+## CD-07 · Randomized estimation at a hard query cap
+
+Keep precisely this oracle. Supply fresh independent randomness, with
+no access to unqueried digits. Change the loss to
+$R=\sup_x E_{\rm coins}|\widehat J-J(x)|$. For $m\ge4$, put
+$k=\lfloor m/4\rfloor$. There is an estimator with
+
+$$
+ R\le\frac1{4\sqrt{k}}+2^{-k-4} .
+$$
+
+For $1\le m\le N/2^{20}$ every randomized policy has
+$R\ge 1/(1024\sqrt m)$. These constants are sufficient, without any
+claim to optimality. In particular for $m\to\infty$ with $m=o(N)$ the
+minimax rate is $m^{-1/2}$, while the deterministic worst-case error
+stays bounded away from zero.
+
+**Upper bound.** In an ideal trial draw two independent uniform clock
+indices with replacement. Draw two independent uniform points on $[0,1)$.
+If exactly one point lies between the two phases, return $1/6-1/2$,
+otherwise $1/6$. At absolute phase difference $v$ the event has probability
+$2v(1-v)$. The conditional mean is $B_2(v)$, also valid for equal phases.
+Averaging $k$ independent trials is unbiased with variance at most
+$1/(16k)$ by the range bound. Cauchy–Schwarz gives the first term.
+
+Resolve the four phase versus random point comparisons by successive
+digits. Their XOR gives the event, even when the two phases coincide.
+Read both phases at each level and charge repeated positions. For the
+maximum depth $T$ in one trial, the union bound gives
+$P(T>l)\le4\cdot16^{-l}$ for $l\ge1$. This holds conditional on any
+fixed seed and chosen clocks, since each random point must match a fixed
+prefix to cause a tie. Hence
+$E4^T=1+3\sum_{l\ge0}4^lP(T>l)\le4+12\sum_{l\ge1}4^{-l}=8$.
+Couple to the capped computation, which aborts before exceeding $m$
+and returns $1/6$ with an explicit failure flag. Independence of ideal
+trials, integer depths and Markov's inequality give
+$P(2\sum T>m)\le P(\sum T\ge2k+1)\le8^k/4^{2k+1}=2^{-k-2}$.
+On failure the absolute error is at most $1/4$ by the kernel range.
+This proves the upper bound counting **all** trials, including aborts.
+
+**Refuted shortcut.** Even conditioning on a completed estimate need not
+restore unbiasedness. For $x=1/2,N=2,m=4$ the energy is $1/24$. Among
+$4\cdot256^2$ equally likely index pairs and two-digit coin prefixes,
+$2(256^2-255^2)+2(256^2-254^2)=3062$ overflow. The two equal-phase
+pairs have a single forbidden prefix, and the unequal pairs have two.
+The event occurs $4\cdot127^2$ times. The mean exceeds the target by
+$255/131072$ including fallback and by $509/1036328$ after discarding
+failures. No particular return value is a certified interval. A predictable or correlated coin tape voids the risk
+guarantee.
+
+**Lower bound.** Use two input distributions only as adversarial test
+families. The first $N$ digits are eight times independent Bernoulli bits
+with parameter $t$, and later digits are zero. Compare $p=1/8$ with
+$q=p+\delta$, $\delta=1/(16\sqrt m)$. Write $\mu_t=E_t J$.
+Three estimates suffice.
+
+1. **Separation.** Drop all but each phase's leading digit. For distinct
+   clocks the expected loss $v(1-v)$ is then $t(1-t)/2$. Its increase
+   from $p$ to $q$ is at least $11\delta/32$. Couple the bits by the
+   same independent uniforms at each position. Each phase tail lies in
+   $[0,1/30]$ and increases by at most $\delta/30$ in expectation.
+   The correction to a pair loss has modulus at most $1/30$ by Lipschitz
+   continuity. On unchanged leading bits its absolute change is at most
+   the sum of the two tail increments. On a change of either leading bit
+   (probability at most $2\delta$), use $2/30$. Thus the change in the
+   expected correction costs at most $6\delta/30$, even with shared
+   digits. The off-diagonal fraction is at least $1/2$, giving
+   $\mu_p-\mu_q\ge\delta/16$.
+2. **Concentration.** Flipping a single bit moves the phases by a total
+   distance at most $\sum_{j\ge1}8/16^j=8/15$. The change in $J$ is
+   at most $16/(15N)$ by the pair sum. Reveal the bits in order. Each
+   increment of the conditional expectation has conditional variance
+   at most one quarter of this squared bound, since its two possible
+   values differ by at most the bound. The increments are orthogonal
+   by conditioning. Hence $E_t|J-\mu_t|\le8/(15\sqrt N)$.
+3. **Indistinguishability.** Simulate the policy by supplying a fresh
+   bit on each new query in range, caching repeats and returning zero
+   out of range. Use the same law of independent algorithm coins.
+   The output distance in total variation is bounded by that of $m$
+   independent bits. For the likelihood ratio $L$ of the $q$ product
+   against the $p$ product,
+   $E_p(L-1)^2=(1+\delta^2/[p(1-p)])^m-1\le e^{1/28}-1\le1/27$
+   by multiplying the one-bit second moments. Thus total variation
+   is at most $E_p|L-1|/2<1/10$ by Cauchy–Schwarz.
+
+The two output laws share mass at least $9/10$. Integrating the triangle
+inequality on their common part, the sum of the expected distances from
+the respective means is at least $0.9|\mu_p-\mu_q|$. Subtract the two
+concentration errors and divide by two. Worst-case risk dominates this
+average over seeds, giving $R\ge0.9/(512\sqrt m)-8/(15\sqrt N)$ and
+the asserted bound.
+
+**Boundary.** Digit probes, random bits and the cost of computing distant
+digits of a specified BBP source have different accounting. This result
+counts only the first. The priors give no hypothesis on $\pi$. The
+estimator resolves a finite scalar in expectation. It does not prove
+energy decay, fixed-character cancellation or normality.
+
+Run `python -m unittest discover -s tests -p 'test_green_budget.py' -v`.
+The exact controls include all masks on nine positions at seven clock
+counts, adaptive replays, all 65,536 two-digit coin pairs at one fixed
+phase pair, permanent ties and finite two-prior calculations. The
+fixed-width estimator in the tests is a separate comparator with
+truncation bias. The [calculator](../../scripts/chronological_debt.py)
+caps exact powers in `prefix_budget` at 4,096 probes. The mathematical
+formula has no such cap.
+
 ## Local claim ledger
 
 | ID | Verdict | Receipt and next falsifier |
@@ -271,8 +414,10 @@ pooling, a nested window and $10^{20}$-digit compression.
 | CD-01 | DISCLOSED · PROVED LOCAL for completed chronology | Affine common tail and piecewise quadratics above. Check simultaneous crossings and endpoint aliases against direct ordered-pair sums. |
 | CD-02 | DISCLOSED · PROVED LOCAL uniformly over reports | Upper and lower rates above. REFUTED as a normality test by the zero stream. See CD-04 for the exact gapped threshold. |
 | CD-03 | REFUTED for histogram sufficiency · DISCLOSED for the endpoint equivalence | Disjoint exact intervals and Weyl above. A source-specific bound on the actual endpoint is OPEN. |
-| CD-04 | DISCLOSED · PROVED LOCAL for exact words and common-seed clocks | Component upper bound and two zero-report rivals above. CD-05 covers unequal widths. Adaptive schedules remain open. |
+| CD-04 | DISCLOSED · PROVED LOCAL for exact words and common-seed clocks | Component upper bound and two zero-report rivals above. CD-05 covers unequal widths. CD-06 treats deterministic adaptive prefix estimation. |
 | CD-05 | DISCLOSED · PROVED LOCAL for fixed weighted clocks and digit scopes | Two-point circle bound and complementary reports above. Falsify an adaptive extension with schedules encoding unreported digits. |
+| CD-06 | DISCLOSED · PROVED LOCAL for digit-only adaptive deterministic queries | A policy beating the zero path bound under the stated oracle would refute it. |
+| CD-07 | DISCLOSED · PROVED LOCAL for independent coins and a hard cap | Test the lower bound when the budget approaches the number of clocks. Worst-input certification from a single sample remains unsupported. |
 
 Run `python -m scripts.chronological_debt` and
 `python -m unittest discover -s tests -p 'test_chronological_debt.py' -v`.

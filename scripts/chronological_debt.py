@@ -178,6 +178,74 @@ def coverage_certificate(clocks, windows, *, depth_cap=4096):
     return CoverageCertificate(tuple(free), Q(15, 128)*low, 2*high)
 
 
+def prefix_budget(count, budget):
+    """Minimum CD-05 W on count equal consecutive clocks with budget digit probes.
+
+    This is a coverage weight. Deterministic worst-case energy diameter is
+    between 15/128 and 2 times this number at its optimum. Cap exact powers.
+    """
+    _natural(count, 1)
+    _natural(budget)
+    if budget > 4096:
+        raise ValueError("budget exceeds exact arithmetic cap")
+    used = min(count, budget)
+    lengths = Q(16**used - 1, 15 * 16**budget)
+    return Q(count - 1, count**2) * (count - used + lengths)
+
+
+class Estimate(NamedTuple):
+    value: Q
+    probes: int
+    complete: bool
+
+
+def sample_energy(count, budget, digit, randbelow):
+    """CD-07. A hard-budget estimate with a disclosed overflow flag.
+
+    digit(d) reads position d>=1 of ONE seed with the floor convention.
+    The risk guarantee assumes independent uniform randbelow draws.
+    Charge both readings on each comparison level, including repeats.
+    """
+    _natural(count, 1)
+    _natural(budget)
+    trials = budget // 4
+    if not trials:
+        return Estimate(Q(1, 6), 0, False)
+
+    def draw(n):
+        value = randbelow(n)
+        _natural(value)
+        if value >= n:
+            raise ValueError("random draw outside range")
+        return value
+
+    probes = events = 0
+    for _ in range(trials):
+        a, b = draw(count), draw(count)
+        # Parity of the four strict comparisons. Resolve only at the
+        # first unequal digit of each pair. Never compare phases directly.
+        live = {(i, j) for i in range(2) for j in range(2)}
+        parity = False
+        depth = 0
+        while live:
+            if probes + 2 > budget:
+                return Estimate(Q(1, 6), probes, False)
+            depth += 1
+            phases = (digit(a + depth), digit(b + depth))
+            probes += 2
+            for v in phases:
+                _natural(v)
+                if v >= 16:
+                    raise ValueError("invalid radix-16 digit")
+            coins = draw(16), draw(16)
+            for i, j in tuple(live):
+                if phases[i] != coins[j]:
+                    parity ^= phases[i] > coins[j]
+                    live.remove((i, j))
+        events += parity
+    return Estimate(Q(1, 6) - Q(events, 2*trials), probes, True)
+
+
 if __name__ == "__main__":
     for n, width in [(8, 1), (8, 3), (32, 1), (32, 4)]:
         digits = n + width - 1
