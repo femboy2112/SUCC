@@ -1,0 +1,210 @@
+{
+  "method": "partial swarm audit at wave-2 integration time (2026-12-24)",
+  "coverage": "5 of 45 packets returned with real findings; 7 returned null (safety classifier refusal); 33 had no auditor return at all (5 of 8 workflow agents died with cryptanalysis-classifier refusals)",
+  "no_promotion": "donor files unchanged; status overlay unchanged; findings are observations against donor labels, not verdicts",
+  "findings": [
+    {
+      "pr": 976,
+      "path": "research/2026-12-19/principia_elliptica_spectralis",
+      "prefix": "ES (rounds II-V add SS, RAD, LL, TZ)",
+      "ids": "ES-01..11, ES-X1..X3; SS-00..07, SS-X; RAD-01..06, RAD-X1, RAD-X2; LL-01, LL-01b, LL-02..05, LL-X; TZ-01..05, TZ-X",
+      "headline": "Exact identities and inequalities for the two-lane BBP tail: a sharp radial-angular cone, a refractory spacing law for near-collisions, and frequency-averaged mean-square decay O(1/log N + N^2/H), which holds for any real seed with the same tail and so is not specific to pi. It also proves that rational-seed counterfeits matching any finite history or any finite endpoint jet are nonnormal, and that a temporal zero atom is at most twice the entropy-rate deficit.",
+      "open_target": "Show that for every fixed nonzero integer h the actual orbit e(hU_n) has no temporal spectral atom at zero (LL-X / TZ-X), equivalently the averaged lag LADDER for all h.",
+      "zero_positions_used": false,
+      "overclaims_flagship": false,
+      "flags": [
+        {
+          "id": "ES-01..11",
+          "donor_label": "local IDs ES-01..ES-11",
+          "audit_label": "UNREGISTERED_COLLISION",
+          "reason": "ES-01 and ES-02 already label a different result on source-conditional Loewner inequalities, and the in-stack packet principia_rigiditatis_selectionis_endpoint mints its own ES-01..05. Bare ES citations in later packets are ambiguous; cite by packet path. ES is not a bare prefix in the namespace registry.",
+          "evidence": "research/2026-10-17/PRIME_TWO_ARITHMETIC_HIGH_SURPLUS.md:5; research/2026-12-20/principia_rigiditatis_selectionis_endpoint/CLAIMS.md:5; research/2026-12-19/principia_elliptica_spectralis/CLAIMS.md:7"
+        },
+        {
+          "id": "SS-00..07",
+          "donor_label": "local IDs SS-00..SS-07",
+          "audit_label": "UNREGISTERED_COLLISION",
+          "reason": "SS is a registered bare prefix (SEINFELD_SUCC_NULL_PROVENANCE), and SS-01..12 are also used by the seed_superposition packet on the same BBP orbit.",
+          "evidence": "docs/CLAIM_NAMESPACE_REGISTRY.json:195; research/2026-10-31/seed_superposition/CLAIMS.md:5; research/2026-12-19/principia_elliptica_spectralis/CLAIMS.md:33"
+        },
+        {
+          "id": "LL-01..05",
+          "donor_label": "local IDs LL-01..LL-05",
+          "audit_label": "UNREGISTERED_COLLISION",
+          "reason": "LL-01..05 already label different long-lag results about the same pi base-16 target, and innovation_arithmetic_decoupling cites that older LL-02.",
+          "evidence": "research/2026-11-10/gaussian_circle_long_lag/LONG_LAG.md:5; research/2026-11-11/innovation_arithmetic_decoupling/THEOREMS.md:170; research/2026-12-19/principia_elliptica_spectralis/CLAIMS.md:62"
+        },
+        {
+          "id": "TZ-01..05",
+          "donor_label": "local IDs TZ-01..TZ-05",
+          "audit_label": "UNREGISTERED_COLLISION",
+          "reason": "TZ-01..03 already label steps of the Tate idelic zeta reconstruction.",
+          "evidence": "research/2026-10-15/TATE_IDELIC_ZETA_RECONSTRUCTION.md:69; research/2026-12-19/principia_elliptica_spectralis/CLAIMS.md:76"
+        },
+        {
+          "id": "SS-06",
+          "donor_label": "PROVED LOCAL",
+          "audit_label": "CLASSICAL",
+          "reason": "The proof is character orthogonality for an automorphism plus translations on a compact abelian group, i.e. textbook mixing under Haar measure. It is correct, and the row itself says it gives nothing for the selected point.",
+          "evidence": "research/2026-12-19/principia_elliptica_spectralis/CLAIMS.md:39; SIGNED_SHEAR.md:113-121 (same folder)"
+        }
+      ],
+      "relation_to_frontier": "The stated targets are EQUIVALENT to base-16 normality of pi, not smaller steps: the packet says so for the LADDER family (LAG_LADDER.md:57), for absence of the zero atom over all h (LAG_LADDER.md:65) and for maximal entropy (TEMPORAL_ZERO_MODE.md:209-215), so they are equivalent to TARGET PS as well. The averaged bounds RAD-05 and LL-03 do not imply normality, since the nonnormal M=1 control has exact full-period energy 1/N and satisfies the LL-03 bound; there is no RH or Collatz consequence.",
+      "not_checked": "I read all five manuscripts, CLAIMS, README and VALIDATION, and re-derived most load-bearing steps by hand. My own probe found: LL-02 with 780 forced collisions at N=40 (sum channel only) and 0 violations; the RAD-01/02 cone at n=0,1,3,8 and M=1,2,3 (floating quadrature) with 0 failures; the TZ-03 entropy inequality on 20000 random digit laws with 0 violations; and a nonsingular LL-05 Gram matrix for T=L=1. I did not run or read the packet's probe scripts, receipts or tests, did not check the pinned #309 asymptotic behind ES-05, the inherited CG-01 denominator growth or the cited prime-progression theorem in RAD-05, and did not build a full LL-04 or LL-05 counterfeit."
+    },
+    {
+      "pr": 978,
+      "path": "research/2026-12-20/principia_phase_space",
+      "prefix": "PHAS",
+      "ids": "PHAS-01..09",
+      "headline": "On the repository's fixed native 2D metric, horizon regularity plus an empty incoming end select one stationary chiral state with flux hbar*c/(12*pi), and bounded horizon stress needs a quadratically decaying clock residual, not mere convergence. In the declared 2D dilaton model it proves local characteristic existence with propagated constraints and an exact signed dilaton response along one ray; nothing 4D, global or evaporating is proved.",
+      "open_target": "Solve the self-consistent regular-horizon and outer-end matching problem for the same 2D dilaton potential, and separately derive a calibrated 4D stress response.",
+      "zero_positions_used": false,
+      "overclaims_flagship": false,
+      "flags": [
+        {
+          "id": "PHAS-02",
+          "donor_label": "PROVED LOCAL (classical anomaly formula imported)",
+          "audit_label": "CLASSICAL",
+          "reason": "With independent chiral constants this is the standard Christensen-Fulling / Davies-Fulling-Unruh analysis distinguishing Boulware, Hartle-Hawking and Unruh states, and the horizon condition is already the QS-01 lemma. The substitution of the native metric is correct; only that specialization is new.",
+          "evidence": "research/2026-12-20/principia_phase_space/MANUSCRIPT.md:43-65; research/2026-12-11/principia_caloris/THEOREMS.md:13-30"
+        },
+        {
+          "id": "PHAS-03",
+          "donor_label": "PROVED LOCAL",
+          "audit_label": "REDISCOVERY",
+          "reason": "The flux value hbar*c/(12*pi) and its mass-family version hbar*c/(48*pi*D_H) are already in CALORIS QS-03 and QS-09 as the asymptotic flux of the horizon-regular state. What is added is the Unruh-type reading with b=1 and the negative ingoing component.",
+          "evidence": "research/2026-12-20/principia_phase_space/MANUSCRIPT.md:67-82; research/2026-12-11/principia_caloris/THEOREMS.md:58-66 and 141-154"
+        },
+        {
+          "id": "PHAS-08",
+          "donor_label": "PROVED CONDITIONAL",
+          "audit_label": "CLASSICAL",
+          "reason": "The proved content is the standard Volterra iterate bound (CT)^n/n!, which the manuscript itself calls a standard theorem. Its kernel hypothesis is not verified for any native 4D object, so it says nothing yet about the physical model.",
+          "evidence": "research/2026-12-20/principia_phase_space/MANUSCRIPT.md:164; research/2026-12-20/principia_phase_space/CLAIMS.md:16"
+        },
+        {
+          "id": "PHAS-09",
+          "donor_label": "PROVED LOCAL",
+          "audit_label": "CONDITIONAL",
+          "reason": "The existence step is a classical Goursat contraction argument, and the result holds only for the declared QS-05 dilaton action, coupling G_2 and chosen characteristic data. The same kind of claim, DY-06, was already audited CONDITIONAL for this reason. The constraint propagation and the ray formula are correct; I re-derived both by hand.",
+          "evidence": "research/2026-12-20/principia_phase_space/MANUSCRIPT.md:170-197; docs/integration/main_xxxii/CLAIM_AUDIT.md:91"
+        }
+      ],
+      "relation_to_frontier": "Unrelated to TARGET PS, normality, RH and Collatz; the packet disclaims all of them and does not use the W_E weight. It bears only on the EHHS/PONTIS 2D model line and leaves 4D backreaction, ER=EPR and quantum gravity open, as docs/CLAIM_LEDGER.md:2108 and docs/GEOMETRY_FRONTIER.md:303 also say.",
+      "not_checked": "I read the manuscript, CLAIMS, README, VALIDATION and the PHASIUM rows in CLAIM_LEDGER and GEOMETRY_FRONTIER, and found those rows consistent with the packet's scope. I confirmed symbolically only the T_uu closed form (plus two numerical points) and the conservation identity, and re-derived by hand the PHAS-06 limits, PHAS-07 clock, PHAS-09 equations and ray response. I did not run the packet's scripts, tests or numerical grid, did not open the receipts, did not check the Hadamard-extension statement in PHAS-02 beyond reading it, and did not check external citations. PHAS had no other user in my prefix search, but the title PRINCIPIA PHASIUM is also used by the RN-24..29 and RN-55..60 notes in research/2026-12-14/principia_renormalizationis, so cite by path."
+    },
+    {
+      "pr": 1009,
+      "path": "research/2026-12-23/principia_nexus_geometrici",
+      "prefix": "NG",
+      "ids": "NG-01..07 (plus F1-F5 refuted, O1-O3 open)",
+      "headline": "For lag phases Z_i of the completed BBP orbit, the transverse Bernoulli-kernel (Green) energy T obeys exact identities: T'=256*E16 under one x16 step, a piecewise-constant signed force, and an entropy gap equal to a harmonic variance. Certified rational intervals show that one-step energy change is positive on four finite charts and negative on one; the Einstein-scalar model (NG-06) is a consistent chosen toy with T inserted as its potential, not something derived from pi.",
+      "open_target": "Show that the transverse energy T is asymptotically suppressed along the actual pi orbit (O3), and derive rather than choose the kinetic normalization and physical metric (O1-O2).",
+      "zero_positions_used": false,
+      "overclaims_flagship": false,
+      "flags": [
+        {
+          "id": "NG-01..07",
+          "donor_label": "NEXUS.md: PROVED LOCAL / PROVED / PROVED CONDITIONAL; CLAIMS.md: DISCLOSED",
+          "audit_label": "UNREGISTERED_COLLISION",
+          "reason": "Bare prefix NG is already registered to the NO_GHOST namespace. That supplement uses letter suffixes (NG-D, NG-W, ...), so no exact ID clash was found, but the prefix needs a packet-qualified name.",
+          "evidence": "docs/CLAIM_NAMESPACE_REGISTRY.json:2434; research/2026-12-23/principia_nexus_geometrici/CLAIMS.md:7"
+        },
+        {
+          "id": "NG-01",
+          "donor_label": "PROVED LOCAL",
+          "audit_label": "CLASSICAL",
+          "reason": "The proof is correct, but the content is the 2x2 Gram determinant, the linear entropy of a pure two-branch state, and character orthogonality on a finite group (E|chi(s)-1|^2=2). The section does not say this is standard.",
+          "evidence": "research/2026-12-23/principia_nexus_geometrici/NEXUS.md:74-127"
+        },
+        {
+          "id": "NG-06",
+          "donor_label": "PROVED CONDITIONAL",
+          "audit_label": "CONDITIONAL",
+          "reason": "The label is fair and the equations check. For the PR text: action, couplings, FLRW ansatz and initial velocities are all declared, and the constraint propagates for any smooth potential, so the model does not test or select a link between pi and gravity.",
+          "evidence": "research/2026-12-23/principia_nexus_geometrici/NEXUS.md:313-323,352-355,383-388"
+        }
+      ],
+      "relation_to_frontier": "Unrelated to RH and Collatz, and no progress on TARGET PS: the exact energy law holds for any phases under multiplication by 16, so it cannot distinguish pi from a non-normal seed. Normality would give decay of these fixed-lag averages along the full orbit, but the packet claims neither that nor the converse.",
+      "not_checked": "I did not run the unit tests or audit the inherited helper modules (MOBILIUM, UMBRA, Bernoulli) line by line. I did not verify the external PR links or the Aphex/#573-#574 provenance. The chart receipts were replayed byte-identically, which confirms reproducibility, not independence."
+    },
+    {
+      "pr": 1011,
+      "path": "research/2026-12-23/principia_interstitii_gamma",
+      "prefix": "IG",
+      "ids": "IG-01..05, IG-06a..06d",
+      "headline": "Exact two-sided bounds of order k/(8n+1)^3 are proved for the lagged BBP forcing over a block, and the all-mode Green distance is shown to be exactly linear, not quadratic, for small phase displacements. The rescaled energy balance is realized as a unitary shift that remembers discarded modes, which is bookkeeping and shows no decay.",
+      "open_target": "Find a clock and conserved stress form selected by the source that reproduces the unscaled signed work and has a general-relativity limit (IG-06d, labelled conjectured).",
+      "zero_positions_used": false,
+      "overclaims_flagship": false,
+      "flags": [
+        {
+          "id": "IG-01..05",
+          "donor_label": "DISCLOSED",
+          "audit_label": "UNREGISTERED_COLLISION",
+          "reason": "Prefix IG is not in the registry (only IGC, OPIG and PIG are) and is already used for IG-1..IG-5 in principia_focalia with different meanings. Zero-padding is the only difference.",
+          "evidence": "research/2026-12-11/principia_focalia/GEOMETRY.md:3,9; research/2026-12-23/principia_interstitii_gamma/CLAIMS.md:5-9"
+        },
+        {
+          "id": "IG-02",
+          "donor_label": "DISCLOSED conditional",
+          "audit_label": "CONDITIONAL",
+          "reason": "Correct, but the Gamma grade does no work in the phase result: the factorial ratio cancels against its reciprocal and the X and H twists cancel because the forcing enters with opposite signs. The product mark is chosen, as the packet itself says.",
+          "evidence": "research/2026-12-23/principia_interstitii_gamma/INTERSTITIUM.md:100-110,124-125"
+        },
+        {
+          "id": "IG-03",
+          "donor_label": "DISCLOSED",
+          "audit_label": "CLASSICAL",
+          "reason": "The operator content is the standard minimal unitary (bilateral shift) extension of a backward shift, applied to the parent's energy law; no classical citation is given. The packet correctly notes that the rescaled readout vanishes even for a perfectly coherent orbit.",
+          "evidence": "research/2026-12-23/principia_interstitii_gamma/INTERSTITIUM.md:148-177"
+        },
+        {
+          "id": "IG-04",
+          "donor_label": "DISCLOSED",
+          "audit_label": "CLASSICAL",
+          "reason": "This is the standard constant-roof suspension of a unitary, with the usual twisted-boundary generator. It holds for any unitary U and uses nothing specific to pi; no classical citation is given.",
+          "evidence": "research/2026-12-23/principia_interstitii_gamma/INTERSTITIUM.md:190-225"
+        }
+      ],
+      "relation_to_frontier": "Not equivalent to, and not shown to imply, any known target. IG-06b explicitly refutes the inference from decay of the rescaled energy to normality, which is the correct firewall.",
+      "not_checked": "I did not run the unit tests or audit the inherited PX-03/04, GM16-06 and CJ-07 proofs. IG-03's and IG-04's operator arguments were read, not machine-checked. pack.py --check replayed all receipts byte-identically."
+    },
+    {
+      "pr": 1013,
+      "path": "research/2026-12-23/principia_reciprocitatis_geometricae",
+      "prefix": "RG",
+      "ids": "RG-01..05, RG-03b, RG-06a, RG-06b",
+      "headline": "The lagged BBP forcing is written exactly as a mixture of Gamma(3) densities, with an explicit uniform error bound for the first correction to its Mellin transform (leading coefficient built from 59/30). If the full family of averaged operators is given, it determines the self-adjoint generator; the common action (RG-05) is the standard cotangent lift of a chosen invertible map.",
+      "open_target": "Find a positive-energy, source-selected physical coupling with absolute normalization and an Einstein-matter stress (RG-06b, labelled OPEN).",
+      "zero_positions_used": false,
+      "overclaims_flagship": false,
+      "flags": [
+        {
+          "id": "RG-01..05",
+          "donor_label": "DISCLOSED",
+          "audit_label": "UNREGISTERED_COLLISION",
+          "reason": "Exact ID reuse: RG-01..RG-05 already label unrelated claims in the realization_gyroscope ledger, and RG-01.. label registration results in principia_transversalis. RG is not in the namespace registry.",
+          "evidence": "research/2026-11-06/realization_gyroscope/CLAIM_LEDGER.md:5-9; research/2026-12-09/principia_transversalis/REGISTRATION.md:15; research/2026-12-23/principia_reciprocitatis_geometricae/CLAIMS.md:5"
+        },
+        {
+          "id": "RG-03",
+          "donor_label": "DISCLOSED conditional operator identification",
+          "audit_label": "CONDITIONAL",
+          "reason": "The proof is sound, but R_a(D) is defined as an explicit function of D, so recovering D is functional calculus once the entire operator family is assumed known. The BBP input is the nonzero coefficient mu; no instrument or state supplying the family is given, as the packet says.",
+          "evidence": "research/2026-12-23/principia_reciprocitatis_geometricae/MANUSCRIPT.md:178-213"
+        },
+        {
+          "id": "RG-05",
+          "donor_label": "DISCLOSED model",
+          "audit_label": "CLASSICAL",
+          "reason": "Any smooth invertible configuration map has this type-II generating function and preserves the canonical one-form. The packet's own cited source calls the cotangent lift classical, so 'genuine common discrete action' should not be read as evidence of a physical coupling; the unit gains are declared.",
+          "evidence": "research/2026-12-23/principia_reciprocitatis_geometricae/MANUSCRIPT.md:293-299,323-354,368-375; research/2026-12-09/principia_embedding/symplectic/PROTECTED_READOUT.md:15"
+        }
+      ],
+      "relation_to_frontier": "Unrelated to TARGET PS, RH and Collatz: the results concern the smooth decaying forcing and a chosen operator model, not the distribution of the orbit. The Mellin transform is of the BBP forcing density, not of zeta, and no RH statement is made.",
+      "not_checked": "I did not run the unit tests or diagnostic.py, and did not audit the sister packets it cites (#952, #978, HM-03/08). The unbounded-operator closure argument in RG-03 was checked by reading only. My 50-digit test of the RG-02 bounds (162 cases, worst ratio 0.488 of the bound) is floating point, not a certificate; probe.py replayed byte-identically."
+    }
+  ]
+}
