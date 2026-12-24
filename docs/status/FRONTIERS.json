@@ -1,0 +1,78 @@
+{
+  "flagships": {
+    "PI_BASE_16_NORMALITY": {
+      "title": "Base-16 normality of π",
+      "page": "PI_NORMALITY",
+      "status": "OPEN",
+      "source": "docs/PI_NORMALITY_FRONTIER.md",
+      "anchor": "**OPEN** for the literal zero seed. π base-16 normality,",
+      "obligation": "Bound the selected distant carry pairs at fixed width 1/16 for every sufficiently large integer shell. TARGET PS is equivalent to normality. The coherent work bound alone does not supply it.",
+      "references": ["docs/principia/PROOF_SPINE.md", "docs/principia/CHRONOLOGICAL_DEBT.md", "docs/integration/main_xxxii/CURRENT_FRONTIER.md"],
+      "claims": [
+        "research/2026-12-13/principia_gandalf/CUCC_RESONANCE.md GA-19",
+        "research/2026-12-13/principia_gandalf/CUCC_RESONANCE.md GA-22",
+        "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-05",
+        "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md LR-05",
+        "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-04",
+        "docs/principia/CHRONOLOGICAL_DEBT.md CD-03"
+      ]
+    },
+    "COLLATZ": {
+      "title": "Collatz",
+      "page": "COLLATZ",
+      "status": "OPEN",
+      "source": "docs/COLLATZ_FRONTIER.md",
+      "anchor": "Universal termination OPEN",
+      "obligation": "Prove coverage on each actual positive integer. Representatives of every finite residue class need not certify the same integer.",
+      "references": ["docs/integration/main_xxxi/FRONTIER.md", "docs/integration/main_xxx/CLAIM_AUDIT.md"],
+      "claims": ["docs/COLLATZ_FRONTIER.md RO-22"]
+    },
+    "CUCC_OBJECTIVE": {
+      "title": "CUCC and the objective observer",
+      "page": "CUCC_OBJECTIVE",
+      "status": "OPEN_FOR_PHYSICAL_REALIZATION",
+      "source": "docs/CUCC.md",
+      "anchor": "Physical realization and the ability of any finite implementation to observe every distinction remain open.",
+      "obligation": "Specify which observations a finite implementation can perform and check joint availability on one carrier.",
+      "references": ["docs/integration/main_xxx/CLAIM_AUDIT.md"],
+      "claims": []
+    },
+    "ER_EPR_PHYSICAL": {
+      "title": "Geometry and EHHS",
+      "page": "GEOMETRY_EHHS",
+      "status": "NOT_CLAIMED",
+      "source": "docs/EHHS_PONTIS_FRONTIER.md",
+      "anchor": "physical ER=EPR, traversability and quantum gravity are **not claimed**",
+      "obligation": "Distinguish the fixed-background model from physical identification. A source calibration and self-consistent response remain due.",
+      "references": ["docs/GEOMETRY_FRONTIER.md"],
+      "claims": ["research/2026-12-13/principia_pontis_dynamica/README.md PD-02"]
+    },
+    "RH_PROVED_BY_SUCC": {
+      "title": "Riemann hypothesis",
+      "page": "RH",
+      "status": "NO",
+      "source": "docs/RH_HANDOFF.md",
+      "anchor": "No SUCC result proves RH",
+      "obligation": "The SUCC approach still requires source-derived completed Weil positivity.",
+      "references": ["docs/integration/main_xxxii/CURRENT_FRONTIER.md"],
+      "claims": []
+    },
+    "RH_EXTERNAL": {
+      "title": "Riemann hypothesis",
+      "page": "RH",
+      "status": "EXTERNAL_LEAN_PROOF_NOT_REPLAYED",
+      "source": "docs/RH_HANDOFF.md",
+      "anchor": "Main XXX did not replay the Lean proof",
+      "obligation": "The handoff records an external report. No independent replay is supplied by this index.",
+      "references": [],
+      "claims": []
+    }
+  },
+  "readings": [
+    {"claim": "research/2026-12-13/principia_gandalf/CUCC_RESONANCE.md GA-19", "source": "docs/integration/main_xxx/CLAIM_AUDIT.md", "key": "GANDALF GA-19–22"},
+    {"claim": "research/2026-12-13/principia_gandalf/CUCC_RESONANCE.md GA-20", "source": "docs/integration/main_xxx/CLAIM_AUDIT.md", "key": "GANDALF GA-19–22"},
+    {"claim": "research/2026-12-13/principia_gandalf/CUCC_RESONANCE.md GA-21", "source": "docs/integration/main_xxx/CLAIM_AUDIT.md", "key": "GANDALF GA-19–22"},
+    {"claim": "research/2026-12-13/principia_gandalf/CUCC_RESONANCE.md GA-22", "source": "docs/integration/main_xxx/CLAIM_AUDIT.md", "key": "GANDALF GA-19–22"},
+    {"claim": "research/2026-12-13/principia_pontis_dynamica/README.md PD-02", "source": "docs/integration/main_xxx/CLAIM_AUDIT.md", "key": "PONTIS PD-02 ledger row"}
+  ]
+}
