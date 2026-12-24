@@ -7,9 +7,19 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
+if __package__:
+    from .verify_math_memory_graph import validate as validate_memory
+else:
+    from verify_math_memory_graph import validate as validate_memory
+
+
 DOSSIER = "docs/integration/main_xxxii"
 REGISTRY = f"{DOSSIER}/MASTER_THEOREM_REGISTRY.json"
 GRAPH = f"{DOSSIER}/MATHEMATICAL_DEPENDENCY_GRAPH.json"
+# Graph offsets, destinations, relation types and proof flags refer to this
+# frozen edition. A changed edition needs a new mapping review.
+GRAPH_SHA256 = "ebdc36b40a3dfb3fe0ed61ecc04ba549bc002d5523cd210587ad1c931bcf52c7"
+MEMORY = "docs/math_memory/RELATION_GRAPH.json"
 OVERLAY = f"{DOSSIER}/CLAIM_AUDIT.md"
 CONFIG = "docs/status/FRONTIERS.json"
 # These corrections carry authorial force. Main XXXII's status overlay
@@ -98,18 +108,83 @@ def apply_readings(rows, readings, root):
         row.update(operative_status=verdict, operative_source=ref, correction_ref=ref)
 
 
+def audit_edges(raw):
+    if hashlib.sha256(raw).hexdigest() != GRAPH_SHA256:
+        raise ValueError("changed Main XXXII dependency graph")
+    return json.loads(raw)["edges"]
+
+
+def path_location(root, destination, index):
+    """Strict numeric claim fragments on exact current Principia blobs only."""
+    match = re.fullmatch(r"main:((?:research|docs)/[A-Za-z0-9_/-]+[.]md)#([A-Z]+-[0-9]+)", destination)
+    if not match:
+        return None  # shorthand, composite, external or a different naming grammar
+    path, label = match.groups()
+    raw = (root/path).read_bytes()
+    blob = hashlib.sha1(b"blob %d\0" % len(raw) + raw).hexdigest()
+    hits = [(line, text, origin) for origin, locators in index.get((path, blob), ())
+            for line, text in locators if re.match(re.escape(label) + r"[. ]", text)]
+    origins = sorted(origin for _, _, origin in hits)
+    if len({n for n, _, _ in hits}) != 1 or len(set(origins)) != len(origins):
+        raise ValueError(f"missing, changed or ambiguous source locator {destination}")
+    number = hits[0][0]
+    lines = raw.decode("utf-8").splitlines()
+    if type(number) is not int or not 1 <= number <= len(lines):
+        raise ValueError(f"invalid source line for {destination}")
+    text = lines[number-1].strip()
+    if text.startswith("|"):
+        actual = text.strip("| ").strip()
+        valid = actual.split("|", 1)[0].strip() == label
+    else:
+        actual = re.sub(r"^#{1,6} +", "", text)
+        valid = actual != text
+    if not valid or any(loc != actual for _, loc, _ in hits):
+        raise ValueError(f"source text disagrees with index for {destination}")
+    return {"path": path, "blob": blob, "line": number, "label": label, "origins": origins}
+
+
+def concept_links(memory, edges):
+    """Check both directions of the typed crosswalk, including multiplicities."""
+    errors = validate_memory(memory)
+    if errors:
+        raise ValueError(f"invalid memory graph: {errors[0]}")
+    expected = defaultdict(list)
+    for i, edge in enumerate(memory["edges"]):
+        key = ("math_memory:" + edge["source"], "math_memory:" + edge["target"],
+               "main_relation:" + edge["relation"])
+        expected[key].append(i)
+    result = []
+    for index, edge in enumerate(edges):
+        if not edge["type"].startswith("main_relation:"):
+            continue
+        key = edge["src"], edge["dst"], edge["type"]
+        if not expected[key] or edge["proved"] is not None or edge["evidence"] != MEMORY:
+            raise ValueError(f"unmatched or promoted memory relation {index}")
+        result.append({"source": edge["src"], "target": edge["dst"], "type": edge["type"],
+                       "graph_index": index, "memory_index": expected[key].pop(),
+                       "reported_proved": None})
+    if any(expected.values()):
+        raise ValueError("memory relations missing from Main XXXII")
+    return result
+
+
 def build_status(root: Path, catalog):
     def read(path):
         return json.loads((root/path).read_text(encoding="utf-8"))
 
     config = read(CONFIG)
     entries = read(REGISTRY)["claims"]
-    edges = read(GRAPH)["edges"]
+    edges = audit_edges((root/GRAPH).read_bytes())
+    concepts = concept_links(read(MEMORY), edges)
+    route_paths = {e["dst"][5:].split("#", 1)[0] for e in edges if e["dst"].startswith("main:")}
+    locators = defaultdict(list)
     rows, aliases, unresolved, conflicts = {}, {}, [], []
     sources, origin_prs = {}, defaultdict(set)
     for line in (root/"docs/principia/SOURCE_INDEX.jsonl").read_text(encoding="utf-8").splitlines():
         item = json.loads(line)
         origin_prs[item["path"], item["blob"]].add(item["origin"])
+        if item["path"] in route_paths:
+            locators[item["path"], item["blob"]].append((item["origin"], item.get("locators", [])))
 
     def register(path, local, line):
         fqid = f"{path} {local}"
@@ -199,15 +274,26 @@ def build_status(root: Path, catalog):
     # Preserve relation type, scope and provenance. A relation reported by an
     # audit is neither transitive proof nor authority to override a label.
     unresolved_edges = []
+    path_links = locator_links = 0
     for index, edge in enumerate(edges):
+        if edge["type"].startswith("main_relation:"):
+            continue  # validated separately, never a theorem dependency
         src, dst = aliases.get(edge["src"]), aliases.get(edge["dst"])
+        link = {"type": edge["type"], "graph_index": index, "reported_proved": edge["proved"]}
+        if src and not dst:
+            loc = path_location(root, edge["dst"], locators)
+            if loc:
+                link.update(location=loc, evidence=edge["evidence"])
+                dst = f"{loc['path']} {loc['label']}"
+                if dst not in rows:
+                    rows[src].setdefault("locator_relations", []).append(link)
+                    locator_links += 1
+                    continue  # a source location does not create a claim
+                path_links += 1
         if not src or not dst:
             unresolved_edges.append(index)
             continue
-        rows[src].setdefault("relations", []).append({
-            "type": edge["type"], "target": dst, "graph_index": index,
-            "reported_proved": edge["proved"],
-        })
+        rows[src].setdefault("relations", []).append(dict(link, target=dst))
         if edge["type"] == "supersedes" and edge["proved"]:
             rows[src]["supersedes"].append(dst)
 
@@ -257,14 +343,17 @@ def build_status(root: Path, catalog):
         del source["lines"]
     counts = Counter(k.rsplit(" ", 1)[1] for k in rows)
     return {
-        "schema_version": "0.2", "generated_by": "python scripts/build_math_memory.py --status --write",
+        "schema_version": "0.3", "generated_by": "python scripts/build_math_memory.py --status --write",
         "not_a_proof_checker": True, "registry": REGISTRY, "graph": GRAPH,
         "coverage": {"rows": len(rows), "registry_entries": len(entries),
                      "supplements": len(catalog["claims"]), "source_files": len(sources),
                      "unresolved_registry": len(unresolved), "ambiguous_bare_ids": sum(v > 1 for v in counts.values()),
                      "table_labels": sum(r["donor_status"] is not None for r in rows.values()),
                      "operative_readings": sum(bool(r["operative_source"]) for r in rows.values()),
-                     "resolved_edges": len(edges)-len(unresolved_edges)},
+                     "resolved_edges": sum(len(r.get("relations", ())) for r in rows.values()),
+                     "path_edges": path_links, "locator_only_edges": locator_links,
+                     "concept_edges": len(concepts), "unresolved_edges": len(unresolved_edges)},
+        "memory_graph": MEMORY, "concept_relations": concepts,
         "unresolved_registry": unresolved, "unresolved_graph_indices": unresolved_edges,
         "repeated_table_ids": sorted(set(conflicts)), "sources": sources,
         "flagships": config["flagships"], "rows": [rows[k] for k in sorted(rows)],
@@ -281,6 +370,21 @@ def render_status(status):
 
 def lookup(root, data, reference):
     rows = {r["fqid"]: r for r in data["rows"]}
+    if reference.startswith("math_memory:"):
+        memory = json.loads((root/MEMORY).read_text(encoding="utf-8"))
+        for node in memory["nodes"]:
+            if "math_memory:" + node["id"] == reference:
+                return {"kind": "memory_concept", "node": node,
+                        "incoming": [e for e in data["concept_relations"] if e["target"] == reference],
+                        "outgoing": [e for e in data["concept_relations"] if e["source"] == reference]}
+        raise ValueError(f"unknown memory node {reference}")
+    if reference not in rows and " " in reference:
+        citations = [dict(edge, source=r["fqid"]) for r in rows.values()
+                     for edge in r.get("locator_relations", [])
+                     if reference == edge["location"]["path"] + " " + edge["location"]["label"]]
+        if citations:
+            return {"kind": "source_locator", "location": citations[0]["location"],
+                    "incoming": citations}
     key = resolve(rows, reference)
     row = rows[key]
     incoming = [dict(edge, source=r["fqid"]) for r in rows.values()

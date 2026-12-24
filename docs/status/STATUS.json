@@ -1,13 +1,547 @@
 {
+  "concept_relations": [
+    {
+      "graph_index": 228,
+      "memory_index": 39,
+      "reported_proved": null,
+      "source": "math_memory:MM-C-043",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:candidate_bridge"
+    },
+    {
+      "graph_index": 229,
+      "memory_index": 40,
+      "reported_proved": null,
+      "source": "math_memory:MM-C-043",
+      "target": "math_memory:MM-T-048",
+      "type": "main_relation:depends_on"
+    },
+    {
+      "graph_index": 230,
+      "memory_index": 56,
+      "reported_proved": null,
+      "source": "math_memory:MM-CPS-1",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:constrains"
+    },
+    {
+      "graph_index": 231,
+      "memory_index": 58,
+      "reported_proved": null,
+      "source": "math_memory:MM-CPS-2",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:constrains"
+    },
+    {
+      "graph_index": 232,
+      "memory_index": 57,
+      "reported_proved": null,
+      "source": "math_memory:MM-CPS-2",
+      "target": "math_memory:MM-T-017",
+      "type": "main_relation:shares_source_with"
+    },
+    {
+      "graph_index": 233,
+      "memory_index": 59,
+      "reported_proved": null,
+      "source": "math_memory:MM-CPS-3",
+      "target": "math_memory:MM-T-010",
+      "type": "main_relation:complements"
+    },
+    {
+      "graph_index": 234,
+      "memory_index": 7,
+      "reported_proved": null,
+      "source": "math_memory:MM-D-007",
+      "target": "math_memory:MM-I-008",
+      "type": "main_relation:motivates"
+    },
+    {
+      "graph_index": 235,
+      "memory_index": 5,
+      "reported_proved": null,
+      "source": "math_memory:MM-D-007",
+      "target": "math_memory:MM-T-004",
+      "type": "main_relation:depends_on"
+    },
+    {
+      "graph_index": 236,
+      "memory_index": 6,
+      "reported_proved": null,
+      "source": "math_memory:MM-D-007",
+      "target": "math_memory:MM-T-006",
+      "type": "main_relation:depends_on"
+    },
+    {
+      "graph_index": 237,
+      "memory_index": 12,
+      "reported_proved": null,
+      "source": "math_memory:MM-D-007",
+      "target": "math_memory:MM-T-010",
+      "type": "main_relation:shares_value_with"
+    },
+    {
+      "graph_index": 238,
+      "memory_index": 38,
+      "reported_proved": null,
+      "source": "math_memory:MM-D-042",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:reduces_to"
+    },
+    {
+      "graph_index": 239,
+      "memory_index": 0,
+      "reported_proved": null,
+      "source": "math_memory:MM-I-001",
+      "target": "math_memory:MM-T-002",
+      "type": "main_relation:formalizes"
+    },
+    {
+      "graph_index": 240,
+      "memory_index": 1,
+      "reported_proved": null,
+      "source": "math_memory:MM-I-001",
+      "target": "math_memory:MM-T-003",
+      "type": "main_relation:candidate_bridge"
+    },
+    {
+      "graph_index": 241,
+      "memory_index": 13,
+      "reported_proved": null,
+      "source": "math_memory:MM-I-016",
+      "target": "math_memory:MM-T-013",
+      "type": "main_relation:candidate_bridge"
+    },
+    {
+      "graph_index": 242,
+      "memory_index": 23,
+      "reported_proved": null,
+      "source": "math_memory:MM-N-021",
+      "target": "math_memory:MM-T-020",
+      "type": "main_relation:constrains"
+    },
+    {
+      "graph_index": 243,
+      "memory_index": 32,
+      "reported_proved": null,
+      "source": "math_memory:MM-N-037",
+      "target": "math_memory:MM-T-034",
+      "type": "main_relation:does_not_imply"
+    },
+    {
+      "graph_index": 244,
+      "memory_index": 55,
+      "reported_proved": null,
+      "source": "math_memory:MM-N-038",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:does_not_imply"
+    },
+    {
+      "graph_index": 245,
+      "memory_index": 33,
+      "reported_proved": null,
+      "source": "math_memory:MM-N-038",
+      "target": "math_memory:MM-T-033",
+      "type": "main_relation:constrains"
+    },
+    {
+      "graph_index": 246,
+      "memory_index": 34,
+      "reported_proved": null,
+      "source": "math_memory:MM-N-039",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:does_not_imply"
+    },
+    {
+      "graph_index": 247,
+      "memory_index": 36,
+      "reported_proved": null,
+      "source": "math_memory:MM-N-041",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:does_not_imply"
+    },
+    {
+      "graph_index": 248,
+      "memory_index": 37,
+      "reported_proved": null,
+      "source": "math_memory:MM-N-041",
+      "target": "math_memory:MM-T-040",
+      "type": "main_relation:complements"
+    },
+    {
+      "graph_index": 249,
+      "memory_index": 49,
+      "reported_proved": null,
+      "source": "math_memory:MM-N-049",
+      "target": "math_memory:MM-C-043",
+      "type": "main_relation:constrains"
+    },
+    {
+      "graph_index": 250,
+      "memory_index": 50,
+      "reported_proved": null,
+      "source": "math_memory:MM-N-051",
+      "target": "math_memory:MM-N-021",
+      "type": "main_relation:specializes"
+    },
+    {
+      "graph_index": 251,
+      "memory_index": 51,
+      "reported_proved": null,
+      "source": "math_memory:MM-N-051",
+      "target": "math_memory:MM-T-052",
+      "type": "main_relation:does_not_imply"
+    },
+    {
+      "graph_index": 252,
+      "memory_index": 47,
+      "reported_proved": null,
+      "source": "math_memory:MM-O-050",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:complements"
+    },
+    {
+      "graph_index": 253,
+      "memory_index": 2,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-003",
+      "target": "math_memory:MM-T-004",
+      "type": "main_relation:specializes"
+    },
+    {
+      "graph_index": 254,
+      "memory_index": 3,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-003",
+      "target": "math_memory:MM-T-005",
+      "type": "main_relation:shares_source_with"
+    },
+    {
+      "graph_index": 255,
+      "memory_index": 8,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-003",
+      "target": "math_memory:MM-T-009",
+      "type": "main_relation:shares_source_with"
+    },
+    {
+      "graph_index": 256,
+      "memory_index": 4,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-006",
+      "target": "math_memory:MM-T-005",
+      "type": "main_relation:depends_on"
+    },
+    {
+      "graph_index": 257,
+      "memory_index": 9,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-009",
+      "target": "math_memory:MM-T-010",
+      "type": "main_relation:candidate_bridge"
+    },
+    {
+      "graph_index": 258,
+      "memory_index": 10,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-011",
+      "target": "math_memory:MM-T-010",
+      "type": "main_relation:depends_on"
+    },
+    {
+      "graph_index": 259,
+      "memory_index": 22,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-012",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:does_not_imply"
+    },
+    {
+      "graph_index": 260,
+      "memory_index": 11,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-012",
+      "target": "math_memory:MM-T-011",
+      "type": "main_relation:depends_on"
+    },
+    {
+      "graph_index": 261,
+      "memory_index": 14,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-013",
+      "target": "math_memory:MM-T-014",
+      "type": "main_relation:complements"
+    },
+    {
+      "graph_index": 262,
+      "memory_index": 24,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-014",
+      "target": "math_memory:MM-O-023",
+      "type": "main_relation:does_not_imply"
+    },
+    {
+      "graph_index": 263,
+      "memory_index": 15,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-014",
+      "target": "math_memory:MM-T-015",
+      "type": "main_relation:complements"
+    },
+    {
+      "graph_index": 264,
+      "memory_index": 16,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-015",
+      "target": "math_memory:MM-I-016",
+      "type": "main_relation:constrains"
+    },
+    {
+      "graph_index": 265,
+      "memory_index": 19,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-018",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:reduces_to"
+    },
+    {
+      "graph_index": 266,
+      "memory_index": 17,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-018",
+      "target": "math_memory:MM-T-017",
+      "type": "main_relation:depends_on"
+    },
+    {
+      "graph_index": 267,
+      "memory_index": 20,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-019",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:does_not_imply"
+    },
+    {
+      "graph_index": 268,
+      "memory_index": 18,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-019",
+      "target": "math_memory:MM-T-017",
+      "type": "main_relation:depends_on"
+    },
+    {
+      "graph_index": 269,
+      "memory_index": 21,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-020",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:does_not_imply"
+    },
+    {
+      "graph_index": 270,
+      "memory_index": 25,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-030",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:reduces_to"
+    },
+    {
+      "graph_index": 271,
+      "memory_index": 26,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-031",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:constrains"
+    },
+    {
+      "graph_index": 272,
+      "memory_index": 27,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-032",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:does_not_imply"
+    },
+    {
+      "graph_index": 273,
+      "memory_index": 28,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-033",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:reduces_to"
+    },
+    {
+      "graph_index": 274,
+      "memory_index": 29,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-033",
+      "target": "math_memory:MM-T-036",
+      "type": "main_relation:depends_on"
+    },
+    {
+      "graph_index": 275,
+      "memory_index": 30,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-034",
+      "target": "math_memory:MM-T-019",
+      "type": "main_relation:specializes"
+    },
+    {
+      "graph_index": 276,
+      "memory_index": 31,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-036",
+      "target": "math_memory:MM-T-034",
+      "type": "main_relation:complements"
+    },
+    {
+      "graph_index": 277,
+      "memory_index": 35,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-040",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:constrains"
+    },
+    {
+      "graph_index": 278,
+      "memory_index": 41,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-044",
+      "target": "math_memory:MM-T-017",
+      "type": "main_relation:specializes"
+    },
+    {
+      "graph_index": 279,
+      "memory_index": 43,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-045",
+      "target": "math_memory:MM-T-004",
+      "type": "main_relation:does_not_imply"
+    },
+    {
+      "graph_index": 280,
+      "memory_index": 42,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-045",
+      "target": "math_memory:MM-T-010",
+      "type": "main_relation:specializes"
+    },
+    {
+      "graph_index": 281,
+      "memory_index": 44,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-046",
+      "target": "math_memory:MM-D-007",
+      "type": "main_relation:shares_value_with"
+    },
+    {
+      "graph_index": 282,
+      "memory_index": 45,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-046",
+      "target": "math_memory:MM-T-011",
+      "type": "main_relation:specializes"
+    },
+    {
+      "graph_index": 283,
+      "memory_index": 46,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-047",
+      "target": "math_memory:MM-O-050",
+      "type": "main_relation:does_not_imply"
+    },
+    {
+      "graph_index": 284,
+      "memory_index": 48,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-048",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:constrains"
+    },
+    {
+      "graph_index": 285,
+      "memory_index": 52,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-052",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:reduces_to"
+    },
+    {
+      "graph_index": 286,
+      "memory_index": 53,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-053",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:constrains"
+    },
+    {
+      "graph_index": 287,
+      "memory_index": 54,
+      "reported_proved": null,
+      "source": "math_memory:MM-T-054",
+      "target": "math_memory:MM-T-017",
+      "type": "main_relation:specializes"
+    },
+    {
+      "graph_index": 288,
+      "memory_index": 64,
+      "reported_proved": null,
+      "source": "math_memory:MM-XXVI-2",
+      "target": "math_memory:MM-O-022",
+      "type": "main_relation:does_not_imply"
+    },
+    {
+      "graph_index": 289,
+      "memory_index": 60,
+      "reported_proved": null,
+      "source": "math_memory:MM-XXVI-2",
+      "target": "math_memory:MM-XXVI-1",
+      "type": "main_relation:shares_source_with"
+    },
+    {
+      "graph_index": 290,
+      "memory_index": 61,
+      "reported_proved": null,
+      "source": "math_memory:MM-XXVI-3",
+      "target": "math_memory:MM-XXVI-2",
+      "type": "main_relation:complements"
+    },
+    {
+      "graph_index": 291,
+      "memory_index": 62,
+      "reported_proved": null,
+      "source": "math_memory:MM-XXVI-3",
+      "target": "math_memory:MM-XXVI-4",
+      "type": "main_relation:complements"
+    },
+    {
+      "graph_index": 292,
+      "memory_index": 63,
+      "reported_proved": null,
+      "source": "math_memory:MM-XXVI-5",
+      "target": "math_memory:MM-XXVI-3",
+      "type": "main_relation:constrains"
+    },
+    {
+      "graph_index": 293,
+      "memory_index": 65,
+      "reported_proved": null,
+      "source": "math_memory:MM-XXVI-6",
+      "target": "math_memory:MM-XXVI-2",
+      "type": "main_relation:complements"
+    }
+  ],
   "coverage": {
     "ambiguous_bare_ids": 939,
+    "concept_edges": 66,
+    "locator_only_edges": 16,
     "operative_readings": 5,
+    "path_edges": 7,
     "registry_entries": 2881,
-    "resolved_edges": 533,
+    "resolved_edges": 540,
     "rows": 7747,
     "source_files": 812,
     "supplements": 2251,
     "table_labels": 6724,
+    "unresolved_edges": 28,
     "unresolved_registry": 4
   },
   "flagships": {
@@ -104,6 +638,7 @@
   },
   "generated_by": "python scripts/build_math_memory.py --status --write",
   "graph": "docs/integration/main_xxxii/MATHEMATICAL_DEPENDENCY_GRAPH.json",
+  "memory_graph": "docs/math_memory/RELATION_GRAPH.json",
   "not_a_proof_checker": true,
   "registry": "docs/integration/main_xxxii/MASTER_THEOREM_REGISTRY.json",
   "repeated_table_ids": [
@@ -111,7 +646,7 @@
     "research/2026-11-06/triangle_signed_return/CLAIM_LEDGER.md TS-10",
     "research/2026-11-06/triangle_signed_return/CLAIM_LEDGER.md TS-11"
   ],
-  "schema_version": "0.2",
+  "schema_version": "0.3",
   "sources": {
     "docs/AXIOM_OF_INFORMATION_CONSERVATION.md": {
       "matching_origins": [],
@@ -3989,7 +4524,6 @@
     8,
     26,
     35,
-    143,
     144,
     165,
     174,
@@ -4000,108 +4534,20 @@
     202,
     210,
     217,
-    228,
-    229,
-    230,
-    231,
-    232,
-    233,
-    234,
-    235,
-    236,
-    237,
-    238,
-    239,
-    240,
-    241,
-    242,
-    243,
-    244,
-    245,
-    246,
-    247,
-    248,
-    249,
-    250,
-    251,
-    252,
-    253,
-    254,
-    255,
-    256,
-    257,
-    258,
-    259,
-    260,
-    261,
-    262,
-    263,
-    264,
-    265,
-    266,
-    267,
-    268,
-    269,
-    270,
-    271,
-    272,
-    273,
-    274,
-    275,
-    276,
-    277,
-    278,
-    279,
-    280,
-    281,
-    282,
-    283,
-    284,
-    285,
-    286,
-    287,
-    288,
-    289,
-    290,
-    291,
-    292,
-    293,
-    310,
     319,
     328,
-    340,
-    343,
-    344,
-    348,
-    350,
     353,
-    354,
     357,
     374,
-    389,
     409,
     426,
     457,
-    488,
-    489,
-    498,
-    499,
     515,
     539,
     557,
-    558,
-    561,
-    562,
-    566,
-    567,
-    570,
-    574,
     587,
     597,
-    629,
-    631,
-    632,
-    638
+    632
   ],
   "unresolved_registry": [
     {
@@ -11081,7 +11527,7 @@
     {"audit": [{"id": "objectivitatis:OB-38", "level": "read_statement", "origin_line": 370, "reported_status": "PROVED LOCAL conditional", "verdict": "CONDITIONAL"}], "correction_ref": null, "donor_status": "PROVED LOCAL conditional", "fqid": "research/2026-12-15/principia_objectivitatis/RENORMALIZATION.md OB-38", "frontiers": [], "heading_line": 370, "line": 469, "locator": "table", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-15/principia_objectivitatis/RENORMALIZATION.md", "registry_ids": ["objectivitatis:OB-38"], "sha256": "699827a50c82dc92c7f183b10fa8fc3dc8d7ea456c8677324054e2c6991bd91d", "statement_excerpt": "| OB-38 | PROVED LOCAL conditional | product scale/contrast bound; actual RG and Gibbs identification open |", "supersedes": [], "table_lines": [469]},
     {"audit": [{"id": "objectivitatis:OB-39", "level": "read_statement", "origin_line": 392, "reported_status": "PROVED LOCAL conditional", "verdict": "CONDITIONAL"}], "correction_ref": null, "donor_status": "PROVED LOCAL conditional", "fqid": "research/2026-12-15/principia_objectivitatis/RENORMALIZATION.md OB-39", "frontiers": [], "heading_line": 392, "line": 470, "locator": "table", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-15/principia_objectivitatis/RENORMALIZATION.md", "registry_ids": ["objectivitatis:OB-39"], "sha256": "699827a50c82dc92c7f183b10fa8fc3dc8d7ea456c8677324054e2c6991bd91d", "statement_excerpt": "| OB-39 | PROVED LOCAL conditional | reverse-KL gate with exact finite flux-volume floor; averaged intertwiner open |", "supersedes": [], "table_lines": [470]},
     {"audit": [{"id": "objectivitatis:OB-01", "level": "read_full", "origin_line": 3, "reported_status": "PROVED LOCAL; criterion, decay OPEN", "verdict": "CLASSICAL"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-15/principia_objectivitatis/THEOREMS.md OB-01", "frontiers": [], "heading_line": 3, "line": 3, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-15/principia_objectivitatis/THEOREMS.md", "registry_ids": ["objectivitatis:OB-01"], "relations": [{"graph_index": 309, "reported_proved": true, "target": "research/2026-12-17/principia_interpolationis/MANUSCRIPT.md IP-03", "type": "equivalent_to"}], "sha256": "3f6c634116143de8a9568d112de0dee51e36614448b157959c751a12c9f63056", "statement_excerpt": "E(mu)=||mu-RT_*mu||_{-1}^2+b^-2 E(T_*mu) (E=J/2); k-step band telescoping; (1-b^-2)E(mu_B)=||mu_B-RT_*mu_B||^2+O(1/B) on completed shells; D=0 iff predecessor digit conditional is uniform (entropy-deficit = expected KL).", "supersedes": []},
-    {"audit": [{"id": "objectivitatis:OB-02", "level": "read_full", "origin_line": 28, "reported_status": "PROVED LOCAL conditional on UK-1 bank and PNT-AP", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-15/principia_objectivitatis/THEOREMS.md OB-02", "frontiers": [], "heading_line": 28, "line": 28, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-15/principia_objectivitatis/THEOREMS.md", "registry_ids": ["objectivitatis:OB-02"], "sha256": "3f6c634116143de8a9568d112de0dee51e36614448b157959c751a12c9f63056", "statement_excerpt": "For the UK-1 bank P_B (p in (4B,8B-7], p=1 mod 4, ord_p(16)^3>=p), character field F_h(k) has E_K|F_h|^2=1/B exactly for large B (clock addresses distinguished), for arbitrary complements.", "supersedes": []},
+    {"audit": [{"id": "objectivitatis:OB-02", "level": "read_full", "origin_line": 28, "reported_status": "PROVED LOCAL conditional on UK-1 bank and PNT-AP", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-15/principia_objectivitatis/THEOREMS.md OB-02", "frontiers": [], "heading_line": 28, "line": 28, "locator": "label_on_line", "locator_relations": [{"evidence": "UK-1 literal prime bank", "graph_index": 310, "location": {"blob": "aa4ec7baf594fe3bddae4a53f12195c5e00c9042", "label": "UK-1", "line": 27, "origins": ["926"], "path": "research/2026-12-14/principia_unitatis_cucc/BBP_AND_WEIL.md"}, "reported_proved": true, "type": "requires"}], "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-15/principia_objectivitatis/THEOREMS.md", "registry_ids": ["objectivitatis:OB-02"], "sha256": "3f6c634116143de8a9568d112de0dee51e36614448b157959c751a12c9f63056", "statement_excerpt": "For the UK-1 bank P_B (p in (4B,8B-7], p=1 mod 4, ord_p(16)^3>=p), character field F_h(k) has E_K|F_h|^2=1/B exactly for large B (clock addresses distinguished), for arbitrary complements.", "supersedes": []},
     {"audit": [{"id": "objectivitatis:OB-03", "level": "read_full", "origin_line": 38, "reported_status": "PROVED LOCAL under same bank hypothesis", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-15/principia_objectivitatis/THEOREMS.md OB-03", "frontiers": [], "heading_line": 38, "line": 38, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-15/principia_objectivitatis/THEOREMS.md", "registry_ids": ["objectivitatis:OB-03"], "sha256": "3f6c634116143de8a9568d112de0dee51e36614448b157959c751a12c9f63056", "statement_excerpt": "Lacunary moment bound E|F|^{2k}<=k!(2d/L)^k (d=ceil(log_16(k+1))) for the CRT character field when log M>=(log4+delta)B; Pr(|F|>=eps)<=exp(-c eps^2 L/log B).", "supersedes": []},
     {"audit": [{"id": "objectivitatis:OB-04", "level": "read_full", "origin_line": 68, "reported_status": "PROVED LOCAL criterion and ensemble lower bound; selected OPEN", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-15/principia_objectivitatis/THEOREMS.md OB-04", "frontiers": [], "heading_line": 68, "line": 68, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-15/principia_objectivitatis/THEOREMS.md", "registry_ids": ["objectivitatis:OB-04"], "sha256": "3f6c634116143de8a9568d112de0dee51e36614448b157959c751a12c9f63056", "statement_excerpt": "R1 readout: p-primary character of Y_n=(U_{n+2}-U_n)/16 is (b^2-1)b^{-1}A_p(n); middle-half fraction >=1/4-(1/2)Re W_Y(1)+(1/4)Re W_Y(2) for any law (minorant f=(cos^2-cos)/2); ensemble fraction>=5/32 off exp-small set; selected sufficient condition 2Re W_Y(1)", "supersedes": []},
     {"audit": [{"id": "objectivitatis:OB-05", "level": "read_full", "origin_line": 90, "reported_status": "PROVED LOCAL / REFUTED shortcut", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-15/principia_objectivitatis/THEOREMS.md OB-05", "frontiers": [], "heading_line": 90, "line": 90, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-15/principia_objectivitatis/THEOREMS.md", "registry_ids": ["objectivitatis:OB-05"], "relations": [{"graph_index": 311, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-06", "type": "equivalent_to"}], "sha256": "3f6c634116143de8a9568d112de0dee51e36614448b157959c751a12c9f63056", "statement_excerpt": "Dyadic wrong-origin lock s_d=16^-J floor(16^J s), s=-16^-N U_N: keeps every odd-prime component (UK-1 rails, OB-03 moments) while |W_h(s_d)-1|<=2pi|h|[(8B+1)^-2+16^-L0] and all R1 returns leave the middle half.", "supersedes": []},
@@ -11228,7 +11674,7 @@
     {"audit": [{"id": "clausurae_holographicae:WC-07", "level": "read_full", "origin_line": 341, "reported_status": "PROVED reference and selected low interactions", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_clausurae_holographicae/MANUSCRIPT.md WC-07", "frontiers": [], "heading_line": 341, "line": 341, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_clausurae_holographicae/MANUSCRIPT.md", "registry_ids": ["clausurae_holographicae:WC-07"], "sha256": "8bace90d97cb1d2e0ca0f8c8026e8bc863c80314ec641bb16ae01404d2eeb9f2", "statement_excerpt": "WC-TRACE: for a uniform word, E F_B(v)=(B+1)/(2B^2) exactly (L odd-harmonic, even-order grids); WC-PASCAL: low-order ANOVA part of the centered winding action is <=exp(-(4eta-log16)B+o(B)) pointwise at every label (eta>log16/4); WC-POLY finite version; referen", "supersedes": []},
     {"audit": [{"id": "clausurae_holographicae:WC-08", "level": "read_full", "origin_line": 407, "reported_status": "PROVED obstruction / TARGET OPEN", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_clausurae_holographicae/MANUSCRIPT.md WC-08", "frontiers": [], "heading_line": 407, "line": 407, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_clausurae_holographicae/MANUSCRIPT.md", "registry_ids": ["clausurae_holographicae:WC-08"], "sha256": "8bace90d97cb1d2e0ca0f8c8026e8bc863c80314ec641bb16ae01404d2eeb9f2", "statement_excerpt": "The AR-06 common-force shadow leaves the recent binary report a and every isolated late P-only mark (WC-BIRTH) identical to the literal history while having liminf full action>=4/(3(log16)^3); so these global screens alone cannot close the target. TARGET WC: F", "supersedes": []},
     {"audit": [{"id": "clausurae_holographicae:WC-TARGET", "level": "read_full", "origin_line": 440, "reported_status": "OPEN", "verdict": "CONJECTURE"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_clausurae_holographicae/MANUSCRIPT.md WC-TARGET", "frontiers": [], "line": 440, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_clausurae_holographicae/MANUSCRIPT.md", "registry_ids": ["clausurae_holographicae:WC-TARGET"], "relations": [{"graph_index": 96, "reported_proved": false, "target": "research/2026-12-17/principia_interpolationis/MANUSCRIPT.md IP-07", "type": "equivalent_to"}, {"graph_index": 97, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-07", "type": "equivalent_to"}], "sha256": "8bace90d97cb1d2e0ca0f8c8026e8bc863c80314ec641bb16ae01404d2eeb9f2", "statement_excerpt": "TARGET WC: F_B([(a-k)D_N^{-1}]_R)->0 for the literal zero-seeded global odd residue k with fixed native marks (equivalently base-16 normality of pi along shells).", "supersedes": []},
-    {"audit": [{"id": "dualitatis_causalis:DU-01", "level": "read_full", "origin_line": 19, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L84", "reported_status": "PROVED", "verdict": "CLASSICAL"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_dualitatis_causalis/MANUSCRIPT.md DU-01", "frontiers": [], "heading_line": 19, "line": 19, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_dualitatis_causalis/MANUSCRIPT.md", "registry_ids": ["dualitatis_causalis:DU-01"], "relations": [{"graph_index": 142, "reported_proved": true, "target": "research/2026-12-17/principia_clausurae_holographicae/MANUSCRIPT.md WC-02", "type": "equivalent_to"}], "sha256": "213ad0c7bbc8d0f4ce668c0714d23c9d4b860d82d9cd4cd36788caa3287d99fe", "statement_excerpt": "r(n)=int_0^1 t^{8(n-1)}P(t)dt, P=4-2t^3-t^4-t^5=(1-t)(4+4t+4t^2+2t^3+t^4); T_n=int x^n dnu, dnu=dmu/(16-x); Pascal rows A_{L,k}, V_{L,k} positive with sums r(1)=47/15 and pi/16; DU-FLUX A_{L,k}=16(L+1-k)/(L+1)V_{L+1,k}+15(k+1)/(L+1)V_{L+1,k+1}.", "supersedes": []},
+    {"audit": [{"id": "dualitatis_causalis:DU-01", "level": "read_full", "origin_line": 19, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L84", "reported_status": "PROVED", "verdict": "CLASSICAL"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_dualitatis_causalis/MANUSCRIPT.md DU-01", "frontiers": [], "heading_line": 19, "line": 19, "locator": "label_on_line", "locator_relations": [{"evidence": "same P(t)=4-2t^3-t^4-t^5 integral representation of the tail (MH-02 uses R(t)=P/(16-t^8))", "graph_index": 143, "location": {"blob": "137b3438ef22475bb842122113db3698502eafc5", "label": "MH-02", "line": 40, "origins": ["744"], "path": "research/2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md"}, "reported_proved": true, "type": "equivalent_to"}], "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_dualitatis_causalis/MANUSCRIPT.md", "registry_ids": ["dualitatis_causalis:DU-01"], "relations": [{"graph_index": 142, "reported_proved": true, "target": "research/2026-12-17/principia_clausurae_holographicae/MANUSCRIPT.md WC-02", "type": "equivalent_to"}], "sha256": "213ad0c7bbc8d0f4ce668c0714d23c9d4b860d82d9cd4cd36788caa3287d99fe", "statement_excerpt": "r(n)=int_0^1 t^{8(n-1)}P(t)dt, P=4-2t^3-t^4-t^5=(1-t)(4+4t+4t^2+2t^3+t^4); T_n=int x^n dnu, dnu=dmu/(16-x); Pascal rows A_{L,k}, V_{L,k} positive with sums r(1)=47/15 and pi/16; DU-FLUX A_{L,k}=16(L+1-k)/(L+1)V_{L+1,k}+15(k+1)/(L+1)V_{L+1,k+1}.", "supersedes": []},
     {"audit": [{"id": "dualitatis_causalis:DU-02", "level": "read_full", "origin_line": 72, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L85", "reported_status": "PROVED", "verdict": "CLASSICAL"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_dualitatis_causalis/MANUSCRIPT.md DU-02", "frontiers": [], "heading_line": 72, "line": 72, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_dualitatis_causalis/MANUSCRIPT.md", "registry_ids": ["dualitatis_causalis:DU-02"], "sha256": "213ad0c7bbc8d0f4ce668c0714d23c9d4b860d82d9cd4cd36788caa3287d99fe", "statement_excerpt": "DU-INV: sum_k (k)_j/(L)_j B_{L,k}(x)=x^j, so m_j=sum_k f_{L,j}(k)A_{L,k}, T_j=sum_k f_{L,j}(k)V_{L,k} (inverse norm 1 in l1->sup); Bernstein atomic measures converge weakly with Lipschitz error Lip(f)mass/(2sqrt L).", "supersedes": []},
     {"audit": [{"id": "dualitatis_causalis:DU-02b", "level": "read_full", "origin_line": 115, "reported_status": "PROVED CONDITIONAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_dualitatis_causalis/MANUSCRIPT.md DU-02b", "frontiers": [], "heading_line": 115, "line": 115, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_dualitatis_causalis/MANUSCRIPT.md", "registry_ids": ["dualitatis_causalis:DU-02b"], "sha256": "213ad0c7bbc8d0f4ce668c0714d23c9d4b860d82d9cd4cd36788caa3287d99fe", "statement_excerpt": "DU-METRIC: for a finite positive measure on [0,inf) with finite first moment and inf supp=0, log(Z(s)/Z(0))=-int_0^s int_v^inf A(w)dw dv with A=(log Z)''=tilted variance; given A, support endpoint and mass, Z and every T_n are reconstructed; without boundary d", "supersedes": []},
     {"audit": [{"id": "dualitatis_causalis:DU-03", "level": "read_full", "origin_line": 168, "reported_status": "PROVED selected on the stated domain", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_dualitatis_causalis/MANUSCRIPT.md DU-03", "frontiers": [], "heading_line": 168, "line": 168, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_dualitatis_causalis/MANUSCRIPT.md", "registry_ids": ["dualitatis_causalis:DU-03"], "relations": [{"graph_index": 145, "reported_proved": true, "target": "research/2026-12-17/principia_dualitatis_causalis/MANUSCRIPT.md DU-02", "type": "requires"}], "sha256": "213ad0c7bbc8d0f4ce668c0714d23c9d4b860d82d9cd4cd36788caa3287d99fe", "statement_excerpt": "DU-SOURCE r(n)=sum_k[16f_{L,n-1}(k)-f_{L,n}(k)]V_{L,k} with coefficients in [0,16]; any row with l1 error <1/(32(8N)^4) decodes every force exactly by lattice rounding on D_n^{-1}Z, then reconstructs U_n, H_n, C_n, a_n, z_n exactly; a certified finite row V^J ", "supersedes": []},
@@ -11359,19 +11805,19 @@
     {"audit": [{"id": "oleo_chemiae:OC-07", "level": "read_full", "origin_line": 367, "reported_status": "PROVED CONDITIONAL", "verdict": "CONDITIONAL"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_oleo_chemiae/MANUSCRIPT.md OC-07", "frontiers": [], "heading_line": 367, "line": 367, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_oleo_chemiae/MANUSCRIPT.md", "registry_ids": ["oleo_chemiae:OC-07"], "relations": [{"graph_index": 336, "reported_proved": true, "target": "research/2026-12-17/principia_oleo_chemiae/MANUSCRIPT.md OC-06", "type": "requires"}], "sha256": "79ab939ec76297782ead6a3111b07ba64427fc4ab23ee11a467edcb1bb9780a8", "statement_excerpt": "H_g=(2-T1-T1*)+(2-T2-T2*)-gP_0, g>0: unique positive ground (M>=3); relative eigencondition 1=(g/M)sum_l[4-4cos(2pi l/M)-E]^{-1}; limit E_inf(g)=4-sqrt(16+g^2); l2(Z) bound state phi(r)=Ce^{-kappa|r|}, sinh kappa=g/4.", "supersedes": []},
     {"audit": [{"id": "oleo_chemiae:OC-08", "level": "read_full", "origin_line": 472, "reported_status": "OPEN", "verdict": "PHYSICAL_INTERPRETATION"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_oleo_chemiae/MANUSCRIPT.md OC-08", "frontiers": [], "heading_line": 472, "line": 472, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_oleo_chemiae/MANUSCRIPT.md", "registry_ids": ["oleo_chemiae:OC-08"], "sha256": "79ab939ec76297782ead6a3111b07ba64427fc4ab23ee11a467edcb1bb9780a8", "statement_excerpt": "Boundary: common N is an authenticated index, not a continuous map between completions; Collatz, pi normality, physical helium/hydrogen, alpha, ER=EPR open; next: derive sign/size of neutrality interaction; transport estimates surviving unbounded ternary birth", "supersedes": []},
     {"audit": [{"id": "pascalis:PA1", "level": "read_full", "origin_line": 13, "reported_status": "proved", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis/README.md PA1", "frontiers": [], "heading_line": 13, "line": 13, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis/README.md", "registry_ids": ["pascalis:PA1"], "relations": [{"graph_index": 339, "reported_proved": true, "target": "research/2026-12-17/principia_interpolationis/MANUSCRIPT.md IP-03", "type": "requires"}], "sha256": "7b48e9055196d5c28df36cd181c1115071a2eb3c3fa4d9158bb401e2f468569f", "statement_excerpt": "Authentic lift: with w=W mod 16, y=v_{n+1}, z=(w+y)/16={v_n+q/16}, mu,lambda the shell laws of v and z: dG(mu,lambda)<=sqrt(Q/8)=a, dG(T lambda,lambda)<=a+1/(sqrt2 B)=e (T=x->16x); for xi=e(r/16), C_r(t)=mean_n xi^w(1[y<=t]+xi/(1-xi)), beta(lambda)=J(lambda)-J", "supersedes": []},
-    {"audit": [{"id": "pascalis:PA2", "level": "read_full", "origin_line": 51, "reported_status": "proved", "verdict": "CLASSICAL"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis/README.md PA2", "frontiers": [], "heading_line": 51, "line": 51, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis/README.md", "registry_ids": ["pascalis:PA2"], "sha256": "7b48e9055196d5c28df36cd181c1115071a2eb3c3fa4d9158bb401e2f468569f", "statement_excerpt": "Pascal transport: over F2 with S|j>=|j+1 mod16>, Delta=S-I, Delta^16=0 and affine maps j->uj+t (u odd) preserve the Delta-adic flag (fix leading coefficient at each depth); bits b_i(w)=binom(w,2^i) mod 2; xi^w=prod_i (1+(xi^{2^i}-1) b_i(w)). Over C the maps ar", "supersedes": []},
+    {"audit": [{"id": "pascalis:PA2", "level": "read_full", "origin_line": 51, "reported_status": "proved", "verdict": "CLASSICAL"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis/README.md PA2", "frontiers": [], "heading_line": 51, "line": 51, "locator": "label_on_line", "locator_relations": [{"evidence": "Both are binary (2-adic) Pascal/valuation structures on the literal source: PA2 on digit bits, MH-01 on lag indices. Different variables; not equivalent.", "graph_index": 340, "location": {"blob": "137b3438ef22475bb842122113db3698502eafc5", "label": "MH-01", "line": 5, "origins": ["744"], "path": "research/2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md"}, "reported_proved": false, "type": "suggests_connection"}], "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis/README.md", "registry_ids": ["pascalis:PA2"], "sha256": "7b48e9055196d5c28df36cd181c1115071a2eb3c3fa4d9158bb401e2f468569f", "statement_excerpt": "Pascal transport: over F2 with S|j>=|j+1 mod16>, Delta=S-I, Delta^16=0 and affine maps j->uj+t (u odd) preserve the Delta-adic flag (fix leading coefficient at each depth); bits b_i(w)=binom(w,2^i) mod 2; xi^w=prod_i (1+(xi^{2^i}-1) b_i(w)). Over C the maps ar", "supersedes": []},
     {"audit": [{"id": "pascalis:PA3", "level": "read_full", "origin_line": 71, "reported_status": "proved", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis/README.md PA3", "frontiers": [], "heading_line": 71, "line": 71, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis/README.md", "registry_ids": ["pascalis:PA3"], "relations": [{"graph_index": 341, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis/README.md PA1", "type": "specializes"}], "sha256": "7b48e9055196d5c28df36cd181c1115071a2eb3c3fa4d9158bb401e2f468569f", "statement_excerpt": "Four binary cuts: t_i=((w mod 2^i)+y)/2^i, s_i=(-1)^{b_i(w)}, g_n=sum_i s_i h_{t_i} (h_t=1[t<=x]-1/2), nu=(lambda+D lambda+D^2 lambda+D^3 lambda)/4 (D=x->2x): K_B=||sum_n g_n||^2/(32B^2)=J(nu)-J(D nu)/4; and sqrt J(nu)<=2 sqrt K_B + e/4.", "supersedes": []},
     {"audit": [{"id": "pascalis:PA3-U", "level": "read_full", "origin_line": 89, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L125", "reported_status": "proved", "verdict": "CONDITIONAL"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis/README.md PA3-U", "frontiers": [], "line": 89, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis/README.md", "registry_ids": ["pascalis:PA3-U"], "relations": [{"graph_index": 342, "reported_proved": false, "target": "research/2026-12-17/principia_interpolationis/MANUSCRIPT.md IP-04", "type": "requires"}], "sha256": "7b48e9055196d5c28df36cd181c1115071a2eb3c3fa4d9158bb401e2f468569f", "statement_excerpt": "Quantitative unfolding: for every L>=1, sqrt J(mu)<=a+(e/L) sum_{j<L}(16^j-1)/15 + 2 sqrt(1/(6L)+16^{L-1} sqrt(J(nu)/6)); conversely sqrt J(nu)<=(15/4)(sqrt J(mu)+a). Hence K_B->0 iff all fifteen currents vanish iff (via IP-04/TR-04) base-16 pi normality.", "supersedes": []},
     {"audit": [{"id": "pascalis:PA3-X", "level": "read_full", "origin_line": 111, "reported_status": "proved", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis/README.md PA3-X", "frontiers": [], "line": 111, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis/README.md", "registry_ids": ["pascalis:PA3-X"], "sha256": "7b48e9055196d5c28df36cd181c1115071a2eb3c3fa4d9158bb401e2f468569f", "statement_excerpt": "Crucible: i.i.d. uniform hex digits in {0,1} give a T-invariant law supported in [0,1/15] with C_8=0 but J>0, hence K>0: one unfurled parity test (C_8) can vanish without normality. The zero orbit has K=1/8 and satisfies all Pascal identities.", "supersedes": []},
-    {"audit": [{"id": "pascalis:PA4", "level": "read_full", "origin_line": 118, "reported_status": "proved", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis/README.md PA4", "frontiers": [], "heading_line": 118, "line": 118, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis/README.md", "registry_ids": ["pascalis:PA4"], "relations": [{"graph_index": 345, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis/README.md PA3", "type": "requires"}], "sha256": "7b48e9055196d5c28df36cd181c1115071a2eb3c3fa4d9158bb401e2f468569f", "statement_excerpt": "Mixed history action: with unit exposure per clock and raw L^2 history, the unique antiperiodic solution X_j of d_x(X_j-X_{j-1})=source_{B+j-1}, X_0=0, is X_j=sum_{n=B}^{B+j-1} g_n, and A_B=sum_{j=1}^B ||X_j||^2=sum_{n,m in I_B}(2B-max(n,m))<g_n|g_m>, <g_n|g_m", "supersedes": []},
+    {"audit": [{"id": "pascalis:PA4", "level": "read_full", "origin_line": 118, "reported_status": "proved", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis/README.md PA4", "frontiers": [], "heading_line": 118, "line": 118, "locator": "label_on_line", "locator_relations": [{"evidence": "Name collision of \"mixed\": PA4 mixed = temporal x spatial inverse difference; MH mixed = iterated finite differences of the carry series.", "graph_index": 343, "location": {"blob": "137b3438ef22475bb842122113db3698502eafc5", "label": "MH-01", "line": 5, "origins": ["744"], "path": "research/2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md"}, "reported_proved": false, "type": "suggests_connection"}, {"evidence": "MH-02 gives exact signed analytic remainder of mixed differences of U_n; PA4 is a quadratic action of the phases; MH-02 is a candidate input to bound PA4 far terms", "graph_index": 344, "location": {"blob": "137b3438ef22475bb842122113db3698502eafc5", "label": "MH-02", "line": 40, "origins": ["744"], "path": "research/2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md"}, "reported_proved": false, "type": "suggests_connection"}], "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis/README.md", "registry_ids": ["pascalis:PA4"], "relations": [{"graph_index": 345, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis/README.md PA3", "type": "requires"}], "sha256": "7b48e9055196d5c28df36cd181c1115071a2eb3c3fa4d9158bb401e2f468569f", "statement_excerpt": "Mixed history action: with unit exposure per clock and raw L^2 history, the unique antiperiodic solution X_j of d_x(X_j-X_{j-1})=source_{B+j-1}, X_0=0, is X_j=sum_{n=B}^{B+j-1} g_n, and A_B=sum_{j=1}^B ||X_j||^2=sum_{n,m in I_B}(2B-max(n,m))<g_n|g_m>, <g_n|g_m", "supersedes": []},
     {"audit": [{"id": "pascalis:PA4-B", "level": "read_full", "origin_line": 138, "reported_status": "proved (reduction); selected bound obtained for sublinear lags", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis/README.md PA4-B", "frontiers": [], "line": 138, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis/README.md", "registry_ids": ["pascalis:PA4-B"], "relations": [{"graph_index": 346, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis/README.md PA4", "type": "requires"}], "sha256": "7b48e9055196d5c28df36cd181c1115071a2eb3c3fa4d9158bb401e2f468569f", "statement_excerpt": "A_B>=R^3/16 with R=||X_B||, so K_B<=(16 A_B)^{2/3}/(32B^2); conversely K_B->0 on all integer shells gives all prefixes o(B) and A_B=o(B^3). Thus K_B->0 iff A_B=o(B^3). For every 0<=h<B the absolute contribution of |n-m|<=h to A_B/B^3 is <=4(2h+1)/B (so every s", "supersedes": []},
     {"audit": [{"id": "pascalis:PA4-OPEN", "level": "read_full", "origin_line": 152, "reported_status": "OPEN", "verdict": "CONJECTURE"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis/README.md PA4-OPEN", "frontiers": [], "line": 152, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis/README.md", "registry_ids": ["pascalis:PA4-OPEN"], "relations": [{"graph_index": 347, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis/README.md PA4-B", "type": "requires"}], "sha256": "7b48e9055196d5c28df36cd181c1115071a2eb3c3fa4d9158bb401e2f468569f", "statement_excerpt": "For h=floor(sqrt B), limsup of the remaining (|n-m|>h) signed sum of A_B divided by B^3 is <=0 on the literal four-pole source. Equivalent to base-16 normality (via PA3-U, PA4-B).", "supersedes": []},
-    {"audit": [{"id": "pascalis_long_range:PL-01", "level": "read_full", "origin_line": 16, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-01", "frontiers": [], "heading_line": 16, "line": 16, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md", "registry_ids": ["pascalis_long_range:PL-01"], "relations": [{"graph_index": 349, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis/README.md PA4", "type": "equivalent_to"}], "sha256": "3b0c90d7f1b94fda97d2cd3e044d16756d33ecbf912a8ab9b59bb8c075b5e864", "statement_excerpt": "L(t)=2[G(t)-G(2t)/4]=1/4-||t|| (Fourier weights 1/(pi^2h^2) on odd h, total 1/4); (-1)^{b+d}(1/4-|y-w|/2)=L(u-v) for u=(b+y)/2,v=(d+w)/2; hence A_B/B^3=B^-3 sum_{n,m}(2B-max) sum_{s,t in {1,2,4,8}} L(s z_n - t z_m) (PL-A). Replacing z by x costs <=120 max||z_n", "supersedes": []},
-    {"audit": [{"id": "pascalis_long_range:PL-02", "level": "read_full", "origin_line": 90, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-02", "frontiers": [], "heading_line": 90, "line": 90, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md", "registry_ids": ["pascalis_long_range:PL-02"], "sha256": "3b0c90d7f1b94fda97d2cd3e044d16756d33ecbf912a8ab9b59bb8c075b5e864", "statement_excerpt": "PL-PULSE: for n<m in I_B and each prime p in P_(n,m) (p=8j-7 or 8j-3, n<j<=m), p U_l mod p = 0 (l<j_p), c_p 16^{l-j_p} (l>=j_p), c_p in {4,-1}; so alpha_p=p theta mod p=-t c_p 16^{m-j_p} != 0 for raw theta=s x_n - t x_m. For h=m-n>=eps B: sum_{p in P} log p=4h", "supersedes": []},
+    {"audit": [{"id": "pascalis_long_range:PL-01", "level": "read_full", "origin_line": 16, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-01", "frontiers": [], "heading_line": 16, "line": 16, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md", "registry_ids": ["pascalis_long_range:PL-01"], "relations": [{"evidence": "MANUSCRIPT.md:83-85 (Chebyshev phase mechanism reused on BBP pair)", "graph_index": 348, "location": {"blob": "0885193a0006fc9ea3a0470b5695d8fab19984b4", "label": "CH-02", "line": 23, "origins": ["928", "SYNTHESIS_XXXI"], "path": "research/2026-12-14/principia_chebyshevi/THEOREMS.md"}, "reported_proved": false, "target": "research/2026-12-14/principia_chebyshevi/THEOREMS.md CH-02", "type": "suggests_connection"}, {"graph_index": 349, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis/README.md PA4", "type": "equivalent_to"}], "sha256": "3b0c90d7f1b94fda97d2cd3e044d16756d33ecbf912a8ab9b59bb8c075b5e864", "statement_excerpt": "L(t)=2[G(t)-G(2t)/4]=1/4-||t|| (Fourier weights 1/(pi^2h^2) on odd h, total 1/4); (-1)^{b+d}(1/4-|y-w|/2)=L(u-v) for u=(b+y)/2,v=(d+w)/2; hence A_B/B^3=B^-3 sum_{n,m}(2B-max) sum_{s,t in {1,2,4,8}} L(s z_n - t z_m) (PL-A). Replacing z by x costs <=120 max||z_n", "supersedes": []},
+    {"audit": [{"id": "pascalis_long_range:PL-02", "level": "read_full", "origin_line": 90, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-02", "frontiers": [], "heading_line": 90, "line": 90, "locator": "label_on_line", "locator_relations": [{"evidence": "MANUSCRIPT.md:130-132 (moving macroscopic lag vs fixed-lag births)", "graph_index": 350, "location": {"blob": "8b8a281b100cf2c66107859189538c39f2f2a100", "label": "BC-02", "line": 18, "origins": ["700"], "path": "research/2026-12-03/curvatura_prime_birth_cancellation/CANCELLATION.md"}, "reported_proved": true, "type": "generalizes"}], "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md", "registry_ids": ["pascalis_long_range:PL-02"], "sha256": "3b0c90d7f1b94fda97d2cd3e044d16756d33ecbf912a8ab9b59bb8c075b5e864", "statement_excerpt": "PL-PULSE: for n<m in I_B and each prime p in P_(n,m) (p=8j-7 or 8j-3, n<j<=m), p U_l mod p = 0 (l<j_p), c_p 16^{l-j_p} (l>=j_p), c_p in {4,-1}; so alpha_p=p theta mod p=-t c_p 16^{m-j_p} != 0 for raw theta=s x_n - t x_m. For h=m-n>=eps B: sum_{p in P} log p=4h", "supersedes": []},
     {"audit": [{"id": "pascalis_long_range:PL-03", "level": "read_full", "origin_line": 134, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-03", "frontiers": [], "heading_line": 134, "line": 134, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md", "registry_ids": ["pascalis_long_range:PL-03"], "relations": [{"graph_index": 351, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-02", "type": "requires"}], "sha256": "3b0c90d7f1b94fda97d2cd3e044d16756d33ecbf912a8ab9b59bb8c075b5e864", "statement_excerpt": "PL-PROJ: averaging over Galois units of the p-primary registers, ||P_S L(theta(u))||_inf <= (1/4) prod_{p in S}(p+2)/p^2 uniformly in frozen labels; for the full bank |P_P L(theta)|<=(1/4)exp(-4h+o(B)). Exact quadrature P_{S0}L(theta)=[sum_{S subset S0}(-1)^{|", "supersedes": []},
     {"audit": [{"id": "pascalis_long_range:PL-04", "level": "read_full", "origin_line": 193, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-04", "frontiers": [], "heading_line": 193, "line": 193, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md", "registry_ids": ["pascalis_long_range:PL-04"], "relations": [{"graph_index": 352, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-03", "type": "requires"}], "sha256": "3b0c90d7f1b94fda97d2cd3e044d16756d33ecbf912a8ab9b59bb8c075b5e864", "statement_excerpt": "PL-LOW: Boolean (ANOVA) decomposition f=sum_A f_A over the commuting projections P_p; ||sum_{|A|<=d} f_A||_inf<=(1/4) sum_{|A|<=d} 2^{|A|} prod_{p not in A}(p+2)/p^2; with d=floor((1-eta)m), this is <=exp(-4 eta h+o(B)) at ALL labels including the literal one.", "supersedes": []},
     {"audit": [{"id": "pascalis_long_range:PL-05", "level": "read_full", "origin_line": 243, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-05", "frontiers": [], "heading_line": 243, "line": 243, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md", "registry_ids": ["pascalis_long_range:PL-05"], "sha256": "3b0c90d7f1b94fda97d2cd3e044d16756d33ecbf912a8ab9b59bb8c075b5e864", "statement_excerpt": "PL-CONTACT: with F_B all rationals of denominator<=B^{1/3}, B^-2 #{(n,m,s,t): ||s z_n - t z_m - f||<=c B^{-9/4} for some f in F_B} = O(1/log B + B^{-1/4}).", "supersedes": []},
-    {"audit": [{"id": "pascalis_long_range:PL-06", "level": "read_full", "origin_line": 311, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-06", "frontiers": [], "heading_line": 311, "line": 311, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md", "registry_ids": ["pascalis_long_range:PL-06"], "relations": [{"graph_index": 355, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-07", "type": "contradicts"}], "sha256": "3b0c90d7f1b94fda97d2cd3e044d16756d33ecbf912a8ab9b59bb8c075b5e864", "statement_excerpt": "Changed rational seed s_B (0<s_B<2*16^-B, denominator Q=1+M D 16^N coprime to D) keeps the entire four-pole force and all p-primary jets (PL-PULSE marks) in the shell, yet z_n=O(B^-2) and A_far/B^3 -> (4/3)(1-eps)^3 for |n-m|>=eps B.", "supersedes": []},
+    {"audit": [{"id": "pascalis_long_range:PL-06", "level": "read_full", "origin_line": 311, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-06", "frontiers": [], "heading_line": 311, "line": 311, "locator": "label_on_line", "locator_relations": [{"evidence": "MANUSCRIPT.md:317-319", "graph_index": 354, "location": {"blob": "44d6a16660c673e327ea39e2852e60e16d71bd2d", "label": "BC-09", "line": 3, "origins": ["700"], "path": "research/2026-12-03/curvatura_prime_birth_cancellation/SHADOWS.md"}, "reported_proved": true, "type": "generalizes"}], "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md", "registry_ids": ["pascalis_long_range:PL-06"], "relations": [{"graph_index": 355, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-07", "type": "contradicts"}], "sha256": "3b0c90d7f1b94fda97d2cd3e044d16756d33ecbf912a8ab9b59bb8c075b5e864", "statement_excerpt": "Changed rational seed s_B (0<s_B<2*16^-B, denominator Q=1+M D 16^N coprime to D) keeps the entire four-pole force and all p-primary jets (PL-PULSE marks) in the shell, yet z_n=O(B^-2) and A_far/B^3 -> (4/3)(1-eps)^3 for |n-m|>=eps B.", "supersedes": []},
     {"audit": [{"id": "pascalis_long_range:PL-07", "level": "read_full", "origin_line": 366, "reported_status": "OPEN", "verdict": "CONJECTURE"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-07", "frontiers": [], "heading_line": 366, "line": 366, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md", "registry_ids": ["pascalis_long_range:PL-07"], "relations": [{"graph_index": 356, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-04", "type": "requires"}], "sha256": "3b0c90d7f1b94fda97d2cd3e044d16756d33ecbf912a8ab9b59bb8c075b5e864", "statement_excerpt": "Nonpositive limsup, for each eps>0, of the selected macroscopic high-interaction residual B^-3 sum_{|n-m|>=eps B}(2B-max) sum_{s,t} sum_{|A|>floor((1-eta)|P|)} f_A(1); proved equivalent (for all fixed eps) to whole-action decay, i.e. to base-16 normality.", "supersedes": []},
     {"audit": [{"id": "pascalis_long_range:PL-OBS", "level": "read_full", "origin_line": null, "reported_status": "finite exact observation", "verdict": "EXACT_FINITE_CERTIFICATE"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_pascalis_long_range/VALIDATION.md PL-OBS", "frontiers": [], "line": null, "locator": "file_only", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_pascalis_long_range/VALIDATION.md", "registry_ids": ["pascalis_long_range:PL-OBS"], "sha256": "48e6e9435a94f10b0fe6fe9a51b89a479dd37a6a225ec85154a84a121347d2ac", "statement_excerpt": "At B=32 and B=64 the exact selected raw macroscopic sum (|n-m|>=B/4) exceeds the entire low-half-order upper bound, so its high-order contribution is strictly positive there; the rule \"high-order action is nonpositive at every B\" is refuted.", "supersedes": []},
     {"audit": [{"id": "periodi_causalis:PC-01", "level": "read_full", "origin_line": 27, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_periodi_causalis/MANUSCRIPT.md PC-01", "frontiers": [], "heading_line": 36, "line": 27, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_periodi_causalis/MANUSCRIPT.md", "registry_ids": ["periodi_causalis:PC-01"], "sha256": "728d78fee2ffb3b59b6a5bb996a9d0083e7527ff23a9168ea1c8f3b0f6c9d2c4", "statement_excerpt": "Translated-report closure of divisor pulses I_d (2<=d<=D) has exact quotient C_D=Z/L_DZ; inverse limit is Zhat; consecutive-sample residue TV is exactly r(L-r)/(NL)<=L/(4N) (N=qL+r), =1-N/L for N<L.", "supersedes": []},
@@ -11390,7 +11836,7 @@
     {"audit": [{"id": "quanti_causalis:AQ-05", "level": "read_full", "origin_line": 173, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": "PROVED LOCAL", "fqid": "research/2026-12-17/principia_quanti_causalis/MANUSCRIPT.md AQ-05", "frontiers": [], "heading_line": 177, "line": 338, "locator": "table", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_quanti_causalis/MANUSCRIPT.md", "registry_ids": ["quanti_causalis:AQ-05"], "relations": [{"graph_index": 385, "reported_proved": true, "target": "research/2026-12-17/principia_texturae_arithmeticae/MANUSCRIPT.md TEX-02", "type": "specializes"}], "sha256": "739b28501fbbbaa0e41e7e34034528fde78051362e0ddfaa11b1842a545e90e9", "statement_excerpt": "| AQ-05 | PROVED LOCAL | Green trace/purified exterior overlap identity, exact 1/6 phase Hessian, no uniform all-prime stiffness in raw unweighted phase coordinates. |", "supersedes": [], "table_lines": [338]},
     {"audit": [{"id": "quanti_causalis:AQ-06", "level": "read_full", "origin_line": 245, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": "PROVED LOCAL", "fqid": "research/2026-12-17/principia_quanti_causalis/MANUSCRIPT.md AQ-06", "frontiers": [], "heading_line": 248, "line": 339, "locator": "table", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_quanti_causalis/MANUSCRIPT.md", "registry_ids": ["quanti_causalis:AQ-06"], "relations": [{"graph_index": 386, "reported_proved": true, "target": "research/2026-12-17/principia_metricae_causalis/MANUSCRIPT.md CM-02", "type": "requires"}, {"graph_index": 387, "reported_proved": true, "target": "research/2026-12-17/principia_periodi_causalis/MANUSCRIPT.md PC-05b", "type": "equivalent_to"}], "sha256": "739b28501fbbbaa0e41e7e34034528fde78051362e0ddfaa11b1842a545e90e9", "statement_excerpt": "| AQ-06 | PROVED LOCAL | Fixed circumference equal Haar cycle, exact compliance, point tension, and birth flow; adjustable Hessian or composite ratio controls preserve holonomy. |", "supersedes": [], "table_lines": [339]},
     {"audit": [{"id": "quanti_causalis:AQ-07", "level": "read_full", "origin_line": 303, "reported_status": "OPEN", "verdict": "PROPOSED_ROUTE"}], "correction_ref": null, "donor_status": "OPEN", "fqid": "research/2026-12-17/principia_quanti_causalis/MANUSCRIPT.md AQ-07", "frontiers": [], "heading_line": 299, "line": 340, "locator": "table", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_quanti_causalis/MANUSCRIPT.md", "registry_ids": ["quanti_causalis:AQ-07"], "relations": [{"graph_index": 388, "reported_proved": true, "target": "research/2026-12-17/principia_metricae_causalis/MANUSCRIPT.md CM-03", "type": "requires"}], "sha256": "739b28501fbbbaa0e41e7e34034528fde78051362e0ddfaa11b1842a545e90e9", "statement_excerpt": "| AQ-07 | OPEN | Authentic AS↔CM response transport, absolute calibration, literal chosen winding stress, native RH, RH→BBP, Collatz, physical EHHS/string theory. |", "supersedes": [], "table_lines": [340]},
-    {"audit": [{"id": "rank_adelici:AR-01", "level": "read_full", "origin_line": 19, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rank_adelici/MANUSCRIPT.md AR-01", "frontiers": [], "heading_line": 19, "line": 19, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rank_adelici/MANUSCRIPT.md", "registry_ids": ["rank_adelici:AR-01"], "sha256": "947a226a0b5f7e1babababd566f7dbe341509eeb2b07e134aadc023e7b2e4b4d", "statement_excerpt": "AR-CHART: choosing common force changes j_p/p at clocks t_p=(p+1)/2 with j_p=[y(16^{B-t_p}M/p)^{-1}]_p leaves the exact P-Q null and all anchors a_n unchanged and gives theta_n(y)={theta_n+16^{n-B}y/M} for theta in {x,v,z}; only y=0 satisfies the literal small", "supersedes": []},
+    {"audit": [{"id": "rank_adelici:AR-01", "level": "read_full", "origin_line": 19, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rank_adelici/MANUSCRIPT.md AR-01", "frontiers": [], "heading_line": 19, "line": 19, "locator": "label_on_line", "locator_relations": [{"evidence": "MANUSCRIPT.md:21-28", "graph_index": 389, "location": {"blob": "c6c6dfe0c9b0f77a40fe2ffdeee89357cf4486e9", "label": "LC-01", "line": 5, "origins": ["747"], "path": "research/2026-12-07/principia_talisman_conductor/LOCAL_CONDUCTOR.md"}, "reported_proved": true, "type": "requires"}], "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rank_adelici/MANUSCRIPT.md", "registry_ids": ["rank_adelici:AR-01"], "sha256": "947a226a0b5f7e1babababd566f7dbe341509eeb2b07e134aadc023e7b2e4b4d", "statement_excerpt": "AR-CHART: choosing common force changes j_p/p at clocks t_p=(p+1)/2 with j_p=[y(16^{B-t_p}M/p)^{-1}]_p leaves the exact P-Q null and all anchors a_n unchanged and gives theta_n(y)={theta_n+16^{n-B}y/M} for theta in {x,v,z}; only y=0 satisfies the literal small", "supersedes": []},
     {"audit": [{"id": "rank_adelici:AR-02", "level": "read_full", "origin_line": 82, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rank_adelici/MANUSCRIPT.md AR-02", "frontiers": [], "heading_line": 82, "line": 82, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rank_adelici/MANUSCRIPT.md", "registry_ids": ["rank_adelici:AR-02"], "sha256": "947a226a0b5f7e1babababd566f7dbe341509eeb2b07e134aadc023e7b2e4b4d", "statement_excerpt": "AR-MAT/AR-OFF: <chi_u|R_n(tau)|chi_v>=e(-h_n j_n/M)(1/M)sum_{k<N_n}e(h_n k/M)-tau 1_{u=v}, |.|<=1/(2|H(h_n)|) for r!=0; time average |<chi_u|mean_n R_n|chi_v>|<=(8/15)J/B+1/(2K) (u!=v), <=1/M (u=v), for every character pair, anchor sequence and cutoffs.", "supersedes": []},
     {"audit": [{"id": "rank_adelici:AR-03", "level": "read_full", "origin_line": 161, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rank_adelici/MANUSCRIPT.md AR-03", "frontiers": [], "heading_line": 161, "line": 161, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rank_adelici/MANUSCRIPT.md", "registry_ids": ["rank_adelici:AR-03"], "sha256": "947a226a0b5f7e1babababd566f7dbe341509eeb2b07e134aadc023e7b2e4b4d", "statement_excerpt": "AR-COUNT exact floor-sum pair rank count; AR-RMS ||mean_n R_n||_{L^2(y)}<=sqrt(19J/(15B))+2sqrt((K+1)/M); ||P_S R_n||_inf<=1/M_S and low-order ANOVA sum <=exp(-eta B+o(B)) pointwise including y=0.", "supersedes": []},
     {"audit": [{"id": "rank_adelici:AR-04", "level": "read_full", "origin_line": 250, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rank_adelici/MANUSCRIPT.md AR-04", "frontiers": [], "heading_line": 250, "line": 250, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rank_adelici/MANUSCRIPT.md", "registry_ids": ["rank_adelici:AR-04"], "relations": [{"graph_index": 390, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis/README.md PA4", "type": "implements"}, {"graph_index": 391, "reported_proved": false, "target": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-05", "type": "equivalent_to"}], "sha256": "947a226a0b5f7e1babababd566f7dbe341509eeb2b07e134aadc023e7b2e4b4d", "statement_excerpt": "AR-GREEN E_y G(theta_n(y)-theta_m(y))=(g/M)^2 G((M/g)(theta_n-theta_m)), g=gcd(M,16^{m-n}-1); AR-FOLD analogous for L with g=gcd(M,s-t16^{m-n}); AR-ACTION E_y[A_B(y)/B^3]=O(1/B); AR-POS |<chi_u|A^op_B|chi_v>|<=E_y A_B/B^3; ||proj_hi(A_B/B^3)||^2_{L^2}<=4E_y A_", "supersedes": []},
@@ -11458,11 +11904,11 @@
     {"audit": [{"id": "rigiditatis_lorentz_radialis:LR-05", "level": "read_full", "origin_line": 203, "reported_status": "PROVED LOCAL (identity); OPEN (bound)", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md LR-05", "frontiers": ["PI_BASE_16_NORMALITY"], "heading_line": 203, "line": 203, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_lorentz_radialis:LR-05"], "relations": [{"graph_index": 482, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md LR-04", "type": "requires"}, {"graph_index": 483, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-05", "type": "requires"}], "sha256": "7a904fa78651b9b4c67188b016ad6f4654b27ed10a3cc9f51cc8b42cbabd4e24", "statement_excerpt": "Parallelogram: U(2r)=2U(r)-D_U(r), T(2r)=2T(r)-D_T(r); E^raw_{B,L}(0)=sum_{j<J}Delta^U_j+2Delta^U_J+O(B^{delta-11/40}+B^{delta-1/2})+O(e^{-cB}), Delta^U_j=U(r_j)-D_U(r_j). OPEN: signed sum <=B^{o(1)}, e.g. via potential V(r) in [0,B^{o(1)}] with Delta^U_j<=V(r", "supersedes": []},
     {"audit": [{"id": "rigiditatis_lorentz_radialis:LR-06", "level": "read_full", "origin_line": 250, "reported_status": "REFUTED geometric shortcut", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md LR-06", "frontiers": [], "heading_line": 250, "line": 250, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_lorentz_radialis:LR-06"], "relations": [{"graph_index": 484, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md LR-05", "type": "requires"}, {"graph_index": 485, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-03/04", "type": "contradicts"}], "sha256": "7a904fa78651b9b4c67188b016ad6f4654b27ed10a3cc9f51cc8b42cbabd4e24", "statement_excerpt": "Rational comparator x_n={16^{n-1}/(16^4-1)} on genuine word-(3,2) edges (N=23 mod 32 => N=3 mod 4, M=1 mod 4): constant nonzero dipole, E=|Gamma_L||d|^2 ~ B^{delta+o(1)}; satisfies all geometric/transverse/near bounds; refutes inference from Lorentz covariance", "supersedes": []},
     {"audit": [{"id": "rigiditatis_lorentz_radialis:LR-OPEN", "level": "read_full", "origin_line": 283, "reported_status": "OPEN", "verdict": "CONJECTURE"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md LR-OPEN", "frontiers": [], "line": 283, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_lorentz_radialis:LR-OPEN"], "relations": [{"graph_index": 486, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md LR-05", "type": "requires"}, {"graph_index": 487, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-OPEN", "type": "equivalent_to"}], "sha256": "7a904fa78651b9b4c67188b016ad6f4654b27ed10a3cc9f51cc8b42cbabd4e24", "statement_excerpt": "Coherent radial deficit bound (multiscale discrete Ward potential from Mahler numerator/height and P/Q carry chronology).", "supersedes": []},
-    {"audit": [{"id": "rigiditatis_mahler_radialis:MR-01", "level": "read_full", "origin_line": 30, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L145", "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-01", "frontiers": [], "heading_line": 30, "line": 30, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_mahler_radialis:MR-01"], "relations": [{"graph_index": 490, "reported_proved": true, "target": "research/2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md TF-01/MH-01", "type": "requires"}, {"graph_index": 491, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-01", "type": "requires"}], "sha256": "6cc0808975d84a260faa928265a7bd78cd0ffb35db65187bf7309497d765e8a6", "statement_excerpt": "Spaced bank Gamma_L^{(k)} (frequencies v*16^{kAj}, v*16^{kCj}) keeps RP-01 lower bound with R=16^{k max(A,C)}; per arm, s_{alpha,m}=m-1+v2(m!)+min{v2(a)+m a2, v2(b)+m c2} (resonance only at multiples of d0=4kC/gcd(4kC,h)); Z_{gamma,alpha,m}(i)=(nabla^{m-1}omeg", "supersedes": []},
+    {"audit": [{"id": "rigiditatis_mahler_radialis:MR-01", "level": "read_full", "origin_line": 30, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L145", "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-01", "frontiers": [], "heading_line": 30, "line": 30, "locator": "label_on_line", "locator_relations": [{"evidence": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md", "graph_index": 489, "location": {"blob": "137b3438ef22475bb842122113db3698502eafc5", "label": "MH-01", "line": 5, "origins": ["744"], "path": "research/2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md"}, "reported_proved": true, "type": "requires"}], "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_mahler_radialis:MR-01"], "relations": [{"evidence": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md", "graph_index": 488, "location": {"blob": "cdac52f77e3b1452ca2439acc0ce6624c953fb96", "label": "BC-0", "line": 336, "origins": ["646"], "path": "research/2026-11-15/bbp_circle_2adic_defect/THEOREMS.md"}, "reported_proved": true, "target": "research/2026-11-15/bbp_circle_2adic_defect/THEOREMS.md BC-0", "type": "requires"}, {"graph_index": 490, "reported_proved": true, "target": "research/2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md TF-01/MH-01", "type": "requires"}, {"graph_index": 491, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-01", "type": "requires"}], "sha256": "6cc0808975d84a260faa928265a7bd78cd0ffb35db65187bf7309497d765e8a6", "statement_excerpt": "Spaced bank Gamma_L^{(k)} (frequencies v*16^{kAj}, v*16^{kCj}) keeps RP-01 lower bound with R=16^{k max(A,C)}; per arm, s_{alpha,m}=m-1+v2(m!)+min{v2(a)+m a2, v2(b)+m c2} (resonance only at multiples of d0=4kC/gcd(4kC,h)); Z_{gamma,alpha,m}(i)=(nabla^{m-1}omeg", "supersedes": []},
     {"audit": [{"id": "rigiditatis_mahler_radialis:MR-02", "level": "read_full", "origin_line": 130, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-02", "frontiers": [], "heading_line": 130, "line": 130, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_mahler_radialis:MR-02"], "relations": [{"graph_index": 492, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md LR-03", "type": "requires"}, {"graph_index": 493, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-01", "type": "requires"}], "sha256": "6cc0808975d84a260faa928265a7bd78cd0ffb35db65187bf7309497d765e8a6", "statement_excerpt": "Joint (binary label, prime bin) occupancy <=2d(1+B/lcm(D_p,Q)); E_p(1/d_p)=O(B^{-1/3}(log B)^{2/3}) for odd part d_p of ord_p16; joint reference O(B^{delta-1}+B^delta min[B^{-1/2},B^{-1/3}(log B)^{2/3}/Q]).", "supersedes": []},
     {"audit": [{"id": "rigiditatis_mahler_radialis:MR-03", "level": "read_full", "origin_line": 187, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-03", "frontiers": [], "heading_line": 187, "line": 187, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_mahler_radialis:MR-03"], "relations": [{"graph_index": 494, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-01", "type": "requires"}, {"graph_index": 495, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-05", "type": "requires"}], "sha256": "6cc0808975d84a260faa928265a7bd78cd0ffb35db65187bf7309497d765e8a6", "statement_excerpt": "C_{a,r,q,gamma,beta}=sum_{i: a<=b(i)<a+r} sum_{alpha: beta_{i,alpha}=beta mod 2^q} s_alpha e(omega_{i,alpha}); U(r,q)=(rB^2)^{-1}sum_{a,gamma,beta}|C|^2; 0<=U(r,q)<=4|Gamma_L|min(rM_B/B,1/2^q+1/B); U(r0,q)=O(B^{delta-11/40}), U(r,q*)=O(B^{delta-1}).", "supersedes": []},
     {"audit": [{"id": "rigiditatis_mahler_radialis:MR-03/04", "level": "read_full", "origin_line": 187, "reported_status": "PROVED LOCAL; arrow OPEN", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-03/04", "frontiers": [], "line": 187, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_mahler_radialis:MR-03/04"], "relations": [{"graph_index": 496, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md LR-04/05", "type": "equivalent_to"}], "sha256": "6cc0808975d84a260faa928265a7bd78cd0ffb35db65187bf7309497d765e8a6", "statement_excerpt": "U(2r,q)-U(r,q)=(1/(rB^2))Re sum C_{a}conj(C_{a+r}); M(r,q)=U(2r,q)-U(r,q)-U(2r,q+1)+U(r,q+1)=(1/(rB^2))Re sum_{beta<2^q}[C_{a,beta}conj(C_{a+r,beta+2^q})+C_{a,beta+2^q}conj(C_{a+r,beta})]; E_B=sum_{q<q*}[sum_{j<J}M(r_j,q)+2M(r_J,q)]+O(B^{delta-11/40}+B^{delta-", "supersedes": []},
-    {"audit": [{"id": "manuscript:MR-04", "level": "read_statement", "origin_line": 244, "reported_status": "PROVED LOCAL / DISCLOSED (off-main, PR #973)", "verdict": "ORIGINAL_PROVED"}, {"id": "rigiditatis_mahler_radialis:MR-04", "level": "read_full", "origin_line": 229, "reported_status": "PROVED LOCAL (identity); OPEN (bound)", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-04", "frontiers": ["PI_BASE_16_NORMALITY"], "heading_line": 229, "line": 244, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md", "registry_ids": ["manuscript:MR-04", "rigiditatis_mahler_radialis:MR-04"], "relations": [{"graph_index": 497, "reported_proved": false, "target": "research/2026-12-17/principia_dynamica_causalis/MANUSCRIPT.md DY-01", "type": "suggests_connection"}, {"graph_index": 500, "reported_proved": false, "target": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-04", "type": "suggests_connection"}, {"graph_index": 501, "reported_proved": true, "target": "research/2026-12-17/principia_recursionis_holographicae/MANUSCRIPT.md HR-03", "type": "suggests_connection"}, {"graph_index": 502, "reported_proved": true, "target": "research/2026-12-17/principia_recursionis_holographicae/MANUSCRIPT.md HR-05", "type": "requires"}, {"graph_index": 503, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md LR-05", "type": "requires"}, {"graph_index": 504, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-03", "type": "requires"}, {"graph_index": 505, "reported_proved": true, "target": "research/2026-12-17/principia_rigoris_obscuri/MANUSCRIPT.md DO-03", "type": "suggests_connection"}], "sha256": "6cc0808975d84a260faa928265a7bd78cd0ffb35db65187bf7309497d765e8a6", "statement_excerpt": "M(r,q)=U(2r,q)-U(r,q)-U(2r,q+1)+U(r,q+1)=(1/(rB^2))Re sum_{a,gamma,beta<2^q}[C_{a,beta}conj C_{a+r,beta+2^q}+C_{a,beta+2^q}conj C_{a+r,beta}]; E_B=sum_q[sum_{j<J}M(r_j,q)+2M(r_J,q)]+O(B^{delta-11/40}+B^{delta-1}).", "supersedes": []},
+    {"audit": [{"id": "manuscript:MR-04", "level": "read_statement", "origin_line": 244, "reported_status": "PROVED LOCAL / DISCLOSED (off-main, PR #973)", "verdict": "ORIGINAL_PROVED"}, {"id": "rigiditatis_mahler_radialis:MR-04", "level": "read_full", "origin_line": 229, "reported_status": "PROVED LOCAL (identity); OPEN (bound)", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-04", "frontiers": ["PI_BASE_16_NORMALITY"], "heading_line": 229, "line": 244, "locator": "indirect", "locator_relations": [{"evidence": "B3 (2-adic half): MH-1 valuation v2(Delta...F)=V gives an exact Z_2 isometry of normalized even lags; sibling-bin structure of MR is exactly this binary lag clock. Real-phase distribution is NOT implied (MH-04 rivals on main).", "graph_index": 498, "location": {"blob": "137b3438ef22475bb842122113db3698502eafc5", "label": "MH-01", "line": 5, "origins": ["744"], "path": "research/2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md"}, "reported_proved": false, "type": "suggests_connection"}, {"evidence": "B3: same-arm sibling pairs have v2(i-k)=q (MR-03), so their phase difference is a*Delta_{A(i-k)}U_{N_k}=a[16^{N_k}x(16^{A(i-k)}-1)+J], 0<J<=2*8A(i-k)/prod_{j=1}^3(8N_k+j)=O(B^-2) (MH-02, m=1). Hence M(r,q)=Re sum (completed-orbit correlations at lag multipliers 16^l-1 with 2-adic lag constraint v2(l)=v2(A)+q) + O(per-pair B^-2). This is the \"genuine analytic finite-difference remainder\" MR-05 asks for; MH-01 supplies the exact 2-adic isometry of such lags. Turns M into a 2-adically filtered autocorrelation of the pi digit orbit; no sign/size bound follows.", "graph_index": 499, "location": {"blob": "137b3438ef22475bb842122113db3698502eafc5", "label": "MH-02", "line": 40, "origins": ["744"], "path": "research/2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md"}, "reported_proved": false, "type": "suggests_connection"}], "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md", "registry_ids": ["manuscript:MR-04", "rigiditatis_mahler_radialis:MR-04"], "relations": [{"graph_index": 497, "reported_proved": false, "target": "research/2026-12-17/principia_dynamica_causalis/MANUSCRIPT.md DY-01", "type": "suggests_connection"}, {"graph_index": 500, "reported_proved": false, "target": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-04", "type": "suggests_connection"}, {"graph_index": 501, "reported_proved": true, "target": "research/2026-12-17/principia_recursionis_holographicae/MANUSCRIPT.md HR-03", "type": "suggests_connection"}, {"graph_index": 502, "reported_proved": true, "target": "research/2026-12-17/principia_recursionis_holographicae/MANUSCRIPT.md HR-05", "type": "requires"}, {"graph_index": 503, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md LR-05", "type": "requires"}, {"graph_index": 504, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-03", "type": "requires"}, {"graph_index": 505, "reported_proved": true, "target": "research/2026-12-17/principia_rigoris_obscuri/MANUSCRIPT.md DO-03", "type": "suggests_connection"}], "sha256": "6cc0808975d84a260faa928265a7bd78cd0ffb35db65187bf7309497d765e8a6", "statement_excerpt": "M(r,q)=U(2r,q)-U(r,q)-U(2r,q+1)+U(r,q+1)=(1/(rB^2))Re sum_{a,gamma,beta<2^q}[C_{a,beta}conj C_{a+r,beta+2^q}+C_{a,beta+2^q}conj C_{a+r,beta}]; E_B=sum_q[sum_{j<J}M(r_j,q)+2M(r_J,q)]+O(B^{delta-11/40}+B^{delta-1}).", "supersedes": []},
     {"audit": [{"id": "rigiditatis_mahler_radialis:MR-05", "level": "read_full", "origin_line": 285, "reported_status": "REFUTED (shortcut)", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-05", "frontiers": [], "heading_line": 285, "line": 285, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_mahler_radialis:MR-05"], "relations": [{"graph_index": 506, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-04", "type": "requires"}], "sha256": "6cc0808975d84a260faa928265a7bd78cd0ffb35db65187bf7309497d765e8a6", "statement_excerpt": "Decoupled phase comparator (plus-arm phase +1, minus-arm -1) keeps all authentic labels and occupancy/reference bounds but E_B=4|Gamma_L| (polynomial growth): label/transport geometry without phase registration cannot prove the bound.", "supersedes": []},
     {"audit": [{"id": "rigiditatis_mahler_radialis:MR-OPEN", "level": "read_full", "origin_line": 274, "reported_status": "OPEN", "verdict": "CONJECTURE"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-OPEN", "frontiers": [], "line": 274, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_mahler_radialis:MR-OPEN"], "relations": [{"graph_index": 507, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md LR-OPEN", "type": "equivalent_to"}, {"graph_index": 508, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-04", "type": "requires"}], "sha256": "6cc0808975d84a260faa928265a7bd78cd0ffb35db65187bf7309497d765e8a6", "statement_excerpt": "Selected signed mixed radial-binary work bound: sum_{q<q*}[sum_j M(r_j,q)+2M(r_J,q)]<=B^{o(1)} on literal zero-origin P/Q history (the \"selected coherent work bound\").", "supersedes": []},
     {"audit": [{"id": "(a6 audit observation on off_main mr_04):MR-SWAP-FORM", "level": "read_full", "origin_line": 244, "reported_status": "not stated in repo", "verdict": "NEW_COMBINATION"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-SWAP-FORM", "frontiers": [], "line": 244, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md", "registry_ids": ["(a6 audit observation on off_main mr_04):MR-SWAP-FORM"], "relations": [{"graph_index": 0, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-04", "type": "equivalent_to"}], "sha256": "6cc0808975d84a260faa928265a7bd78cd0ffb35db65187bf7309497d765e8a6", "statement_excerpt": "With MR-03 notation and sliding windows at all integer a, M(r,q)=U~_sigma(2r,q+1)-U(r,q+1)=(U~_sigma^+ - U~_sigma^-)/2, where U~_sigma^{+-}(2r,q+1)=(1/(2rB^2))sum_{a,gamma,beta<2^{q+1}}|C_{a,r,q+1,gamma,beta} +- C_{a+r,r,q+1,gamma,beta XOR 2^q}|^2 (second half", "supersedes": []},
@@ -11503,13 +11949,13 @@
     {"audit": [{"id": "rigiditatis_reciprocae:RS-05", "level": "read_full", "origin_line": 283, "reported_status": "PROVED LOCAL / fixed sign intertwiner REFUTED", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": "PROVED LOCAL / fixed sign intertwiner REFUTED", "fqid": "research/2026-12-17/principia_rigiditatis_reciprocae/MANUSCRIPT.md RS-05", "frontiers": [], "heading_line": 257, "line": 390, "locator": "table", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_reciprocae/MANUSCRIPT.md", "registry_ids": ["rigiditatis_reciprocae:RS-05"], "sha256": "ee409dbe15ab9ebb16d0aca7c92cd06e28ff80789bde2b97e735319c1fdbbd24", "statement_excerpt": "| RS-05 | PROVED LOCAL / fixed sign intertwiner REFUTED | Actual affine anchored reflection and conjugation, exact Fourier aliasing and sign leakage at genuine births. |", "supersedes": [], "table_lines": [390]},
     {"audit": [{"id": "rigiditatis_reciprocae:RS-06", "level": "read_full", "origin_line": 330, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": "PROVED LOCAL", "fqid": "research/2026-12-17/principia_rigiditatis_reciprocae/MANUSCRIPT.md RS-06", "frontiers": [], "heading_line": 300, "line": 391, "locator": "table", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_reciprocae/MANUSCRIPT.md", "registry_ids": ["rigiditatis_reciprocae:RS-06"], "relations": [{"graph_index": 555, "reported_proved": true, "target": "research/2026-12-17/principia_periodi_causalis/MANUSCRIPT.md PC-05", "type": "suggests_connection"}], "sha256": "ee409dbe15ab9ebb16d0aca7c92cd06e28ff80789bde2b97e735319c1fdbbd24", "statement_excerpt": "| RS-06 | PROVED LOCAL | Actual affine 1/d compressed Green law plus constant-alias correction; trace sewing in positive form, distinct from PC 1/d². |", "supersedes": [], "table_lines": [391]},
     {"audit": [{"id": "rigiditatis_reciprocae:RS-07", "level": "read_full", "origin_line": 378, "reported_status": "OPEN", "verdict": "PROPOSED_ROUTE"}], "correction_ref": null, "donor_status": "OPEN", "fqid": "research/2026-12-17/principia_rigiditatis_reciprocae/MANUSCRIPT.md RS-07", "frontiers": [], "heading_line": 358, "line": 392, "locator": "table", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_reciprocae/MANUSCRIPT.md", "registry_ids": ["rigiditatis_reciprocae:RS-07"], "relations": [{"graph_index": 556, "reported_proved": false, "target": "research/2026-12-17/principia_metricae_causalis/MANUSCRIPT.md CM-02", "type": "requires"}], "sha256": "ee409dbe15ab9ebb16d0aca7c92cd06e28ff80789bde2b97e735319c1fdbbd24", "statement_excerpt": "| RS-07 | OPEN | Authentic AS/CM common-sector/winding selection, energy/action calibration, native RH, RH→BBP, Collatz, physical EHHS/ER=EPR. |", "supersedes": [], "table_lines": [392]},
-    {"audit": [{"id": "rigiditatis_riesz_pascalis:RP-01", "level": "read_full", "origin_line": 29, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L154", "reported_status": "DISCLOSED", "verdict": "NEW_COMBINATION"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-01", "frontiers": [], "heading_line": 29, "line": 29, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_riesz_pascalis:RP-01"], "relations": [{"graph_index": 559, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_cohaerentiae/MANUSCRIPT.md C1", "type": "requires"}, {"graph_index": 560, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_originis/MANUSCRIPT.md O3", "type": "requires"}], "sha256": "e30bea0a9d1e2a59ef6ae238044ab138fed5c2994a061ffbd9520446b2773089", "statement_excerpt": "Signed two-rate Riesz bank Gamma_L={v sum_{j=1}^{L-1}(alpha_j R_A^j, beta_j R_C^j)}, |Gamma_L|=5^{L-1}; E_{B,L}=sum_gamma |Phi_B(gamma+(0,v))-Phi_B(gamma+(v,0))|^2. With L=floor(log B/(2log R)): if |F_v|>=eps along expanding native windows then E_{B,L}>=B^{eps", "supersedes": []},
-    {"audit": [{"id": "rigiditatis_riesz_pascalis:RP-02", "level": "read_full", "origin_line": 124, "reported_status": "DISCLOSED", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-02", "frontiers": [], "heading_line": 124, "line": 124, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_riesz_pascalis:RP-02"], "relations": [{"graph_index": 563, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-01", "type": "requires"}], "sha256": "e30bea0a9d1e2a59ef6ae238044ab138fed5c2994a061ffbd9520446b2773089", "statement_excerpt": "E_{B,L}=B^{-2}sum_{i,k}d_i conj(d_k) K_L(x_i-x_k,y_i-y_k), K_L=prod_{j<L}[1+2cos(2pi vR_A^jDx)+2cos(2pi vR_C^jDy)]; P/Q carry reconstruction (LC-01..04 on main): gamma_n CRT anchor from null d_n=r_P-r_Q recovers r_P (n>=2), V_n phase = U_n mod 1, k_n=[16(H_n/H", "supersedes": []},
+    {"audit": [{"id": "rigiditatis_riesz_pascalis:RP-01", "level": "read_full", "origin_line": 29, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L154", "reported_status": "DISCLOSED", "verdict": "NEW_COMBINATION"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-01", "frontiers": [], "heading_line": 29, "line": 29, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_riesz_pascalis:RP-01"], "relations": [{"evidence": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "graph_index": 558, "location": {"blob": "173cb85817da2970fb1f5ca6f786e5aaa9bd4d54", "label": "LC-07", "line": 33, "origins": ["747"], "path": "research/2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md"}, "reported_proved": true, "target": "research/2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md LC-07", "type": "requires"}, {"graph_index": 559, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_cohaerentiae/MANUSCRIPT.md C1", "type": "requires"}, {"graph_index": 560, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_originis/MANUSCRIPT.md O3", "type": "requires"}], "sha256": "e30bea0a9d1e2a59ef6ae238044ab138fed5c2994a061ffbd9520446b2773089", "statement_excerpt": "Signed two-rate Riesz bank Gamma_L={v sum_{j=1}^{L-1}(alpha_j R_A^j, beta_j R_C^j)}, |Gamma_L|=5^{L-1}; E_{B,L}=sum_gamma |Phi_B(gamma+(0,v))-Phi_B(gamma+(v,0))|^2. With L=floor(log B/(2log R)): if |F_v|>=eps along expanding native windows then E_{B,L}>=B^{eps", "supersedes": []},
+    {"audit": [{"id": "rigiditatis_riesz_pascalis:RP-02", "level": "read_full", "origin_line": 124, "reported_status": "DISCLOSED", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-02", "frontiers": [], "heading_line": 124, "line": 124, "locator": "label_on_line", "locator_relations": [{"evidence": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "graph_index": 561, "location": {"blob": "c6c6dfe0c9b0f77a40fe2ffdeee89357cf4486e9", "label": "LC-01", "line": 5, "origins": ["747"], "path": "research/2026-12-07/principia_talisman_conductor/LOCAL_CONDUCTOR.md"}, "reported_proved": true, "type": "requires"}, {"evidence": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "graph_index": 562, "location": {"blob": "c6c6dfe0c9b0f77a40fe2ffdeee89357cf4486e9", "label": "LC-04", "line": 52, "origins": ["747"], "path": "research/2026-12-07/principia_talisman_conductor/LOCAL_CONDUCTOR.md"}, "reported_proved": true, "type": "requires"}], "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_riesz_pascalis:RP-02"], "relations": [{"graph_index": 563, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-01", "type": "requires"}], "sha256": "e30bea0a9d1e2a59ef6ae238044ab138fed5c2994a061ffbd9520446b2773089", "statement_excerpt": "E_{B,L}=B^{-2}sum_{i,k}d_i conj(d_k) K_L(x_i-x_k,y_i-y_k), K_L=prod_{j<L}[1+2cos(2pi vR_A^jDx)+2cos(2pi vR_C^jDy)]; P/Q carry reconstruction (LC-01..04 on main): gamma_n CRT anchor from null d_n=r_P-r_Q recovers r_P (n>=2), V_n phase = U_n mod 1, k_n=[16(H_n/H", "supersedes": []},
     {"audit": [{"id": "rigiditatis_riesz_pascalis:RP-03", "level": "read_full", "origin_line": 171, "reported_status": "DISCLOSED (transverse)", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-03", "frontiers": [], "heading_line": 171, "line": 171, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_riesz_pascalis:RP-03"], "relations": [{"graph_index": 564, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-02", "type": "requires"}, {"graph_index": 565, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_transversae/MANUSCRIPT.md TR-03", "type": "requires"}], "sha256": "e30bea0a9d1e2a59ef6ae238044ab138fed5c2994a061ffbd9520446b2773089", "statement_excerpt": "Transverse prime-direction average: for primes p in [m_B,2m_B), common variation j/p at birth t_p=(p+1)/2, mean over p and j of E^cof_{B,L}(p,j) is O(B^{delta-1/2}), delta=log5/(2log R); via one-variable polynomial a16^{n0-t}z^A+b16^{m0-t}z^C (<=max(A,C) roots", "supersedes": []},
-    {"audit": [{"id": "rigiditatis_riesz_pascalis:RP-04", "level": "read_full", "origin_line": 243, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L155", "reported_status": "DISCLOSED", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-04", "frontiers": [], "heading_line": 243, "line": 243, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_riesz_pascalis:RP-04"], "relations": [{"graph_index": 568, "reported_proved": true, "target": "research/2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md TF-01/MH-01", "type": "requires"}, {"graph_index": 569, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-03", "type": "requires"}], "sha256": "e30bea0a9d1e2a59ef6ae238044ab138fed5c2994a061ffbd9520446b2773089", "statement_excerpt": "Small-force passport selects j=0 uniquely at each prime cut (LC-03 interval [0,1/g_t)); MH-01/TF-01 high-order Mahler signature rejects every nonzero j at first changed clock; thin-section Markov bound for persistent bias.", "supersedes": []},
-    {"audit": [{"id": "rigiditatis_riesz_pascalis:RP-05", "level": "read_full", "origin_line": 285, "reported_status": "DISCLOSED (identity); OPEN (upper bound)", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-05", "frontiers": ["PI_BASE_16_NORMALITY"], "heading_line": 285, "line": 285, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_riesz_pascalis:RP-05"], "relations": [{"graph_index": 571, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-01", "type": "equivalent_to"}, {"graph_index": 572, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-03", "type": "requires"}], "sha256": "e30bea0a9d1e2a59ef6ae238044ab138fed5c2994a061ffbd9520446b2773089", "statement_excerpt": "Near-block pairs (block distance <=K=B^{1/5}) contribute O(B^{delta-11/40}) (Baker-Harman-Pintz gaps); E^raw_{B,L}(0)=S_B^far+O(B^{delta-11/40}+B^{delta-1/2})+O(e^{-cB}) with S_B^far the mean-subtracted mismatched-bin distant signed stress. OPEN: S_B^far<=B^{o", "supersedes": []},
+    {"audit": [{"id": "rigiditatis_riesz_pascalis:RP-04", "level": "read_full", "origin_line": 243, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L155", "reported_status": "DISCLOSED", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-04", "frontiers": [], "heading_line": 243, "line": 243, "locator": "label_on_line", "locator_relations": [{"evidence": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "graph_index": 566, "location": {"blob": "137b3438ef22475bb842122113db3698502eafc5", "label": "MH-01", "line": 5, "origins": ["744"], "path": "research/2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md"}, "reported_proved": true, "type": "requires"}, {"evidence": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "graph_index": 567, "location": {"blob": "86610af93425a725cd95ea73daefa5d04b09e2eb", "label": "TF-01", "line": 5, "origins": ["748"], "path": "research/2026-12-07/interferentia_talisman/FRESH_RIGIDITY.md"}, "reported_proved": true, "type": "requires"}], "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_riesz_pascalis:RP-04"], "relations": [{"graph_index": 568, "reported_proved": true, "target": "research/2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md TF-01/MH-01", "type": "requires"}, {"graph_index": 569, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-03", "type": "requires"}], "sha256": "e30bea0a9d1e2a59ef6ae238044ab138fed5c2994a061ffbd9520446b2773089", "statement_excerpt": "Small-force passport selects j=0 uniquely at each prime cut (LC-03 interval [0,1/g_t)); MH-01/TF-01 high-order Mahler signature rejects every nonzero j at first changed clock; thin-section Markov bound for persistent bias.", "supersedes": []},
+    {"audit": [{"id": "rigiditatis_riesz_pascalis:RP-05", "level": "read_full", "origin_line": 285, "reported_status": "DISCLOSED (identity); OPEN (upper bound)", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-05", "frontiers": ["PI_BASE_16_NORMALITY"], "heading_line": 285, "line": 285, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_riesz_pascalis:RP-05"], "relations": [{"evidence": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "graph_index": 570, "location": {"blob": "173cb85817da2970fb1f5ca6f786e5aaa9bd4d54", "label": "LC-06", "line": 15, "origins": ["747"], "path": "research/2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md"}, "reported_proved": true, "target": "research/2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md LC-06", "type": "requires"}, {"graph_index": 571, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-01", "type": "equivalent_to"}, {"graph_index": 572, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-03", "type": "requires"}], "sha256": "e30bea0a9d1e2a59ef6ae238044ab138fed5c2994a061ffbd9520446b2773089", "statement_excerpt": "Near-block pairs (block distance <=K=B^{1/5}) contribute O(B^{delta-11/40}) (Baker-Harman-Pintz gaps); E^raw_{B,L}(0)=S_B^far+O(B^{delta-11/40}+B^{delta-1/2})+O(e^{-cB}) with S_B^far the mean-subtracted mismatched-bin distant signed stress. OPEN: S_B^far<=B^{o", "supersedes": []},
     {"audit": [{"id": "rigiditatis_riesz_pascalis:RP-06", "level": "read_full", "origin_line": 347, "reported_status": "DISCLOSED; REFUTED (shortcut)", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-06", "frontiers": [], "heading_line": 347, "line": 347, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_riesz_pascalis:RP-06"], "relations": [{"graph_index": 573, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_cohaerentiae/MANUSCRIPT.md C3", "type": "requires"}], "sha256": "e30bea0a9d1e2a59ef6ae238044ab138fed5c2994a061ffbd9520446b2773089", "statement_excerpt": "Signed Green seam transport Delta J=4sum a_j f_j rho_j-2(sum a_j f_j)^2-sum a_ia_jL (IT-02); period-five comparator on word (3,2) has F_1->0 but positive-part ladder stays positive: the positive-part ladder gate of CO is stronger than necessary; signed aggrega", "supersedes": []},
-    {"audit": [{"id": "rigiditatis_riesz_pascalis:RP-OPEN", "level": "read_full", "origin_line": 406, "reported_status": "OPEN", "verdict": "CONJECTURE"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-OPEN", "frontiers": [], "line": 406, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_riesz_pascalis:RP-OPEN"], "relations": [{"graph_index": 575, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-05", "type": "requires"}, {"graph_index": 576, "reported_proved": false, "target": "research/2026-12-17/principia_rigiditatis_transversae/MANUSCRIPT.md TR-07", "type": "equivalent_to"}], "sha256": "e30bea0a9d1e2a59ef6ae238044ab138fed5c2994a061ffbd9520446b2773089", "statement_excerpt": "Upper bound S_B^far<=B^{o(1)} at the original zero-origin carry (selected distant signed stress).", "supersedes": []},
+    {"audit": [{"id": "rigiditatis_riesz_pascalis:RP-OPEN", "level": "read_full", "origin_line": 406, "reported_status": "OPEN", "verdict": "CONJECTURE"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-OPEN", "frontiers": [], "line": 406, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md", "registry_ids": ["rigiditatis_riesz_pascalis:RP-OPEN"], "relations": [{"evidence": "RP-05 is the two-rate paired-arm analog of LC-07 one-rate F_B<=B^{o(1)} target", "graph_index": 574, "location": {"blob": "173cb85817da2970fb1f5ca6f786e5aaa9bd4d54", "label": "LC-07", "line": 33, "origins": ["747"], "path": "research/2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md"}, "reported_proved": false, "target": "research/2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md LC-07", "type": "generalizes"}, {"graph_index": 575, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md RP-05", "type": "requires"}, {"graph_index": 576, "reported_proved": false, "target": "research/2026-12-17/principia_rigiditatis_transversae/MANUSCRIPT.md TR-07", "type": "equivalent_to"}], "sha256": "e30bea0a9d1e2a59ef6ae238044ab138fed5c2994a061ffbd9520446b2773089", "statement_excerpt": "Upper bound S_B^far<=B^{o(1)} at the original zero-origin carry (selected distant signed stress).", "supersedes": []},
     {"audit": [{"id": "rigiditatis_transversae:TR-01", "level": "read_full", "origin_line": 6, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_transversae/MANUSCRIPT.md TR-01", "frontiers": [], "heading_line": 7, "line": 6, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_transversae/MANUSCRIPT.md", "registry_ids": ["rigiditatis_transversae:TR-01"], "sha256": "bbda05fa75699cc6a9fb372a34fccdb323ba618a6414ec1a0fecb394607f05b7", "statement_excerpt": "Selected cofactor transducer S_n|k>=|[b d_n k+c_n]_{H_n}> is an isometry (coset image); Fourier pullback mu_new(h)=e(hc_n/H_n)mu_old(bh): a delta stays a delta; prime-birth common force variation j/p transports v_n(j)=v_n+1_{n>=t}b^{n-t}j/p, preserving the nul", "supersedes": []},
     {"audit": [{"id": "rigiditatis_transversae:TR-02", "level": "read_full", "origin_line": 14, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_transversae/MANUSCRIPT.md TR-02", "frontiers": [], "heading_line": 25, "line": 14, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_transversae/MANUSCRIPT.md", "registry_ids": ["rigiditatis_transversae:TR-02"], "sha256": "bbda05fa75699cc6a9fb372a34fccdb323ba618a6414ec1a0fecb394607f05b7", "statement_excerpt": "For one birth p (h not divisible by p, D_p=ord_p 16): p^-1 sum_j |S_{t,h}(j)|^2 = B^-2 sum_{D_p|n-l} e(h(v_n-v_l)) <= 1/B+1/D_p, for any base phase cloud.", "supersedes": []},
     {"audit": [{"id": "rigiditatis_transversae:TR-03", "level": "read_full", "origin_line": 26, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_rigiditatis_transversae/MANUSCRIPT.md TR-03", "frontiers": [], "heading_line": 39, "line": 26, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_rigiditatis_transversae/MANUSCRIPT.md", "registry_ids": ["rigiditatis_transversae:TR-03"], "sha256": "bbda05fa75699cc6a9fb372a34fccdb323ba618a6414ec1a0fecb394607f05b7", "statement_excerpt": "TR-GREEN: averaged over prime births p in [2B-1,4B-3], the transverse inverse-Hamiltonian stress R_B=O(B^{-1/2}) unconditionally (PNT + #{p: ord_p 16<=X}=O(X^2/log B)); exact rational Green kernel via Bernoulli multiplication.", "supersedes": []},
@@ -11564,15 +12010,15 @@
     {"audit": [{"id": "triadis_adjunctae:TA-05", "level": "read_full", "origin_line": 201, "reported_status": "CLASSICAL recovery", "verdict": "CLASSICAL"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_triadis_adjunctae/MANUSCRIPT.md TA-05", "frontiers": [], "heading_line": 201, "line": 201, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_triadis_adjunctae/MANUSCRIPT.md", "registry_ids": ["triadis_adjunctae:TA-05"], "relations": [{"graph_index": 625, "reported_proved": true, "target": "research/2026-12-17/principia_rigiditatis_adjunctae/MANUSCRIPT.md AR-05", "type": "equivalent_to"}], "sha256": "b89636c6f867f3c6ff0e889bf523948fd753dc1ea3e6ba549aaffccde75c7914", "statement_excerpt": "Theta completion Lambda(s)=1/(s(s-1))+1/2 int_1^inf(theta-1)(t^{s/2}+t^{(1-s)/2})dt/t; xi(Rs)=xi(s), xi(Cs)=xi(Js)=conj xi(s); off-axis quartet polynomial control.", "supersedes": []},
     {"audit": [{"id": "triadis_adjunctae:TA-06", "level": "read_full", "origin_line": 238, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L165", "reported_status": "PROVED LOCAL; trace-only inference REFUTED", "verdict": "CLASSICAL"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_triadis_adjunctae/MANUSCRIPT.md TA-06", "frontiers": [], "heading_line": 243, "line": 238, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_triadis_adjunctae/MANUSCRIPT.md", "registry_ids": ["triadis_adjunctae:TA-06"], "relations": [{"graph_index": 626, "reported_proved": true, "target": "research/2026-12-16/principia_assimilatio_frobenii/MANUSCRIPT.md AF-09", "type": "suggests_connection"}], "sha256": "b89636c6f867f3c6ff0e889bf523948fd753dc1ea3e6ba549aaffccde75c7914", "statement_excerpt": "Positive-definite Toeplitz sequences k_n are exactly <v,U^n v> for a unitary U (GNS/Herglotz); complete trace and determinant data cannot certify unitarity: I_2 vs Jordan block [[1,1],[0,1]] have identical Tr A^n for all n but the latter is unitary for no posi", "supersedes": []},
     {"audit": [{"id": "triadis_adjunctae:TA-07", "level": "read_full", "origin_line": 280, "reported_status": "CONJECTURED model direction", "verdict": "PHYSICAL_INTERPRETATION"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_triadis_adjunctae/MANUSCRIPT.md TA-07", "frontiers": [], "heading_line": 285, "line": 280, "locator": "indirect", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_triadis_adjunctae/MANUSCRIPT.md", "registry_ids": ["triadis_adjunctae:TA-07"], "sha256": "b89636c6f867f3c6ff0e889bf523948fd753dc1ea3e6ba549aaffccde75c7914", "statement_excerpt": "Causal-string interpretation requires a source-marked oriented bordism/rail dagger category with sewing identities; Witten Wilson-loop analogy only; no physics derived.", "supersedes": []},
-    {"audit": [{"id": "vacui_adelici:VA-01", "level": "read_full", "origin_line": 21, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-01", "frontiers": [], "heading_line": 21, "line": 21, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md", "registry_ids": ["vacui_adelici:VA-01"], "relations": [{"graph_index": 630, "reported_proved": true, "target": "research/2026-12-17/principia_quanti_causalis/MANUSCRIPT.md AQ-02", "type": "generalizes"}], "sha256": "15fa4eaf8361e853763cb4bdde55786092241f1dac5f342494373f2c718229bb", "statement_excerpt": "VA-SEW: V_n|x,j,l>=|[16 d x+c+lambda j+K l]_{16RK}> (0<=x<RH, 0<=j<d, 0<=l<16, d=K/H in {1,p}, lambda=K/g_n with gcd(lambda,d)=1) is a permutation of basis kets; the literal enlarged trajectory is the j=l=0 path.", "supersedes": []},
+    {"audit": [{"id": "vacui_adelici:VA-01", "level": "read_full", "origin_line": 21, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-01", "frontiers": [], "heading_line": 21, "line": 21, "locator": "label_on_line", "locator_relations": [{"evidence": "MANUSCRIPT.md:23-37", "graph_index": 629, "location": {"blob": "c6c6dfe0c9b0f77a40fe2ffdeee89357cf4486e9", "label": "LC-01", "line": 5, "origins": ["747"], "path": "research/2026-12-07/principia_talisman_conductor/LOCAL_CONDUCTOR.md"}, "reported_proved": true, "type": "requires"}], "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md", "registry_ids": ["vacui_adelici:VA-01"], "relations": [{"graph_index": 630, "reported_proved": true, "target": "research/2026-12-17/principia_quanti_causalis/MANUSCRIPT.md AQ-02", "type": "generalizes"}], "sha256": "15fa4eaf8361e853763cb4bdde55786092241f1dac5f342494373f2c718229bb", "statement_excerpt": "VA-SEW: V_n|x,j,l>=|[16 d x+c+lambda j+K l]_{16RK}> (0<=x<RH, 0<=j<d, 0<=l<16, d=K/H in {1,p}, lambda=K/g_n with gcd(lambda,d)=1) is a permutation of basis kets; the literal enlarged trajectory is the j=l=0 path.", "supersedes": []},
     {"audit": [{"id": "vacui_adelici:VA-02", "level": "read_full", "origin_line": 84, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-02", "frontiers": [], "heading_line": 84, "line": 84, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md", "registry_ids": ["vacui_adelici:VA-02"], "sha256": "15fa4eaf8361e853763cb4bdde55786092241f1dac5f342494373f2c718229bb", "statement_excerpt": "VA-VAC: V_n maps the uniform vacuum to the uniform vacuum; VA-GAUGE: V_n(J_{H,R}|k> x |j> x Omega_16)=J_{K,16R} S_j|k>; dyadic integer-lift gauge modes have zero expectation for any phase observable; VA-WIND: W mod 16=[-H^{-1}((k'-c-lambda j)/d)]_16; <Omega_K|", "supersedes": []},
-    {"audit": [{"id": "vacui_adelici:VA-03", "level": "read_full", "origin_line": 156, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-03", "frontiers": [], "heading_line": 156, "line": 156, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md", "registry_ids": ["vacui_adelici:VA-03"], "relations": [{"graph_index": 633, "reported_proved": true, "target": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-02", "type": "requires"}], "sha256": "15fa4eaf8361e853763cb4bdde55786092241f1dac5f342494373f2c718229bb", "statement_excerpt": "VA-DIM: sector dimension polynomial D_n(T)=(1+T)^{4n} prod_p(1+(p-1)T)^{e_p(n)}, D_n(1)=16^n H_n; dyadic/ternary part (1+T)^{4n}(1+2T)^{b_n}, b_n=max(1,floor(log_3(2n-1))) with weighted Pascal laws; selected ket odd-detail mass E_n(T)=H_n^{-1}prod(1+(p-1)T)^{e", "supersedes": []},
+    {"audit": [{"id": "vacui_adelici:VA-03", "level": "read_full", "origin_line": 156, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-03", "frontiers": [], "heading_line": 156, "line": 156, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md", "registry_ids": ["vacui_adelici:VA-03"], "relations": [{"evidence": "RH-side: only via PL-01 Chebyshev phase law; no Weil-form or zero information; AGENTS.md item 6/7 firewall untouched.", "graph_index": 631, "location": {"blob": "0885193a0006fc9ea3a0470b5695d8fab19984b4", "label": "CH-02", "line": 23, "origins": ["928", "SYNTHESIS_XXXI"], "path": "research/2026-12-14/principia_chebyshevi/THEOREMS.md"}, "reported_proved": false, "target": "research/2026-12-14/principia_chebyshevi/THEOREMS.md CH-02", "type": "suggests_connection"}, {"graph_index": 633, "reported_proved": true, "target": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-02", "type": "requires"}], "sha256": "15fa4eaf8361e853763cb4bdde55786092241f1dac5f342494373f2c718229bb", "statement_excerpt": "VA-DIM: sector dimension polynomial D_n(T)=(1+T)^{4n} prod_p(1+(p-1)T)^{e_p(n)}, D_n(1)=16^n H_n; dyadic/ternary part (1+T)^{4n}(1+2T)^{b_n}, b_n=max(1,floor(log_3(2n-1))) with weighted Pascal laws; selected ket odd-detail mass E_n(T)=H_n^{-1}prod(1+(p-1)T)^{e", "supersedes": []},
     {"audit": [{"id": "vacui_adelici:VA-03b", "level": "read_full", "origin_line": 233, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-03b", "frontiers": [], "heading_line": 233, "line": 233, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md", "registry_ids": ["vacui_adelici:VA-03b"], "sha256": "15fa4eaf8361e853763cb4bdde55786092241f1dac5f342494373f2c718229bb", "statement_excerpt": "VA-PRICE: at a d=p birth with a=g_n rP(n), 0<2a<9/10, the normalized force cost E(j)=j^2+2aj >= j^2/10; the least mean cost of a uniform coset fill is exactly (d^2-1)/12 (balanced representatives unique minimisers); any unit psi with vacuum overlap F has F<=10", "supersedes": []},
     {"audit": [{"id": "vacui_adelici:VA-04", "level": "read_full", "origin_line": 289, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-04", "frontiers": [], "heading_line": 289, "line": 289, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md", "registry_ids": ["vacui_adelici:VA-04"], "relations": [{"graph_index": 634, "reported_proved": true, "target": "research/2026-12-17/principia_transportus_weil_bbp/MANUSCRIPT.md WBT-05b", "type": "proves"}, {"graph_index": 635, "reported_proved": true, "target": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-05", "type": "contradicts"}], "sha256": "15fa4eaf8361e853763cb4bdde55786092241f1dac5f342494373f2c718229bb", "statement_excerpt": "For raw pole primes p>8B of P, p(U^P_l-U^Q_l) mod p=c_p 16^{l-t}!=0, so changing any unit u_p!=1 makes |Delta N|_p=p; enforcing the exact null on the intervening bank forces every unit label to 1. VA-COST: Prob_ref(C(u)<=L)<=min(1,exp(L-4h+o(B))) for C(u)=sum_", "supersedes": []},
     {"audit": [{"id": "vacui_adelici:VA-05", "level": "read_full", "origin_line": 363, "reported_status": "PROVED LOCAL (ensemble)", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-05", "frontiers": [], "heading_line": 363, "line": 363, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md", "registry_ids": ["vacui_adelici:VA-05"], "relations": [{"graph_index": 636, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-04", "type": "requires"}], "sha256": "15fa4eaf8361e853763cb4bdde55786092241f1dac5f342494373f2c718229bb", "statement_excerpt": "VA-HI2: in the raw Galois reference ensemble (uniform units, other components frozen), the high-order residual A_hi of the macroscopic PA action satisfies ||A_hi||_2 <= C_B sqrt(sum_good w_j^2)+sum_good (b_{p_j}+ell_B)w_j + C_B sum_bad w_j -> 0, mean exactly 0", "supersedes": []},
     {"audit": [{"id": "vacui_adelici:VA-06", "level": "read_full", "origin_line": 464, "reported_status": "PROVED LOCAL", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-06", "frontiers": [], "heading_line": 464, "line": 464, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md", "registry_ids": ["vacui_adelici:VA-06"], "relations": [{"graph_index": 637, "reported_proved": true, "target": "research/2026-12-17/principia_pascalis_long_range/MANUSCRIPT.md PL-06", "type": "supplies_bound_for"}], "sha256": "15fa4eaf8361e853763cb4bdde55786092241f1dac5f342494373f2c718229bb", "statement_excerpt": "VA-HEIGHT: a common rational seed change s=a/q (gcd(q,6)=1) with v2(s)>=A, v3(s)>=C has q|s|>=2^A 3^C; PL-06 locking shadows (|s|<2*16^-B) have q>2^A3^C 16^B/2, larger than H_B (log H_B=2B+o(B)).", "supersedes": []},
     {"audit": [{"id": "vacui_adelici:VA-07", "level": "read_full", "origin_line": 504, "reported_status": "OPEN / REFUTED inference", "verdict": "CONJECTURE"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md VA-07", "frontiers": [], "heading_line": 504, "line": 504, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_adelici/MANUSCRIPT.md", "registry_ids": ["vacui_adelici:VA-07"], "sha256": "15fa4eaf8361e853763cb4bdde55786092241f1dac5f342494373f2c718229bb", "statement_excerpt": "Selected near-full-order residual bound transferred to the literal null-conditioned labels via a source-derived coupling (open); vacuum-invariance-only selected cancellation REFUTED as an inference.", "supersedes": []},
-    {"audit": [{"id": "vacui_conjugationis:VC-01", "level": "read_full", "origin_line": 36, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L166", "reported_status": "DISCLOSED / PROVED (manuscript calls it \"New theorem\")", "verdict": "REDISCOVERY"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md VC-01", "frontiers": [], "heading_line": 36, "line": 36, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md", "registry_ids": ["vacui_conjugationis:VC-01"], "relations": [{"graph_index": 639, "reported_proved": true, "target": "research/2026-12-17/principia_oleo_chemiae/MANUSCRIPT.md OC-01", "type": "requires"}], "sha256": "104abfdedf5bd43acedf4120f024bdd5098c76f3eabc5931c95f592d0e60104b", "statement_excerpt": "F_2(0)=sum_{j>=0}16^j r(-j)=0 exactly in Q_2; hence U_N=F_2(N) in Z_2 for every N>=0, v2(U_N-U_M)=v2(N-M), v2(U_N)=v2(N); every complete block of 2^b addresses permutes binary residues; mutated source r+c shifts origin by -c/15.", "supersedes": []},
+    {"audit": [{"id": "vacui_conjugationis:VC-01", "level": "read_full", "origin_line": 36, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L166", "reported_status": "DISCLOSED / PROVED (manuscript calls it \"New theorem\")", "verdict": "REDISCOVERY"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md VC-01", "frontiers": [], "heading_line": 36, "line": 36, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md", "registry_ids": ["vacui_conjugationis:VC-01"], "relations": [{"evidence": "identical statement F(0)=0 in Z_2 and same proof; BC-0 lines 115-162", "graph_index": 638, "location": {"blob": "cdac52f77e3b1452ca2439acc0ce6624c953fb96", "label": "BC-0", "line": 336, "origins": ["646"], "path": "research/2026-11-15/bbp_circle_2adic_defect/THEOREMS.md"}, "reported_proved": true, "target": "research/2026-11-15/bbp_circle_2adic_defect/THEOREMS.md BC-0", "type": "equivalent_to"}, {"graph_index": 639, "reported_proved": true, "target": "research/2026-12-17/principia_oleo_chemiae/MANUSCRIPT.md OC-01", "type": "requires"}], "sha256": "104abfdedf5bd43acedf4120f024bdd5098c76f3eabc5931c95f592d0e60104b", "statement_excerpt": "F_2(0)=sum_{j>=0}16^j r(-j)=0 exactly in Q_2; hence U_N=F_2(N) in Z_2 for every N>=0, v2(U_N-U_M)=v2(N-M), v2(U_N)=v2(N); every complete block of 2^b addresses permutes binary residues; mutated source r+c shifts origin by -c/15.", "supersedes": []},
     {"audit": [{"id": "vacui_conjugationis:VC-02", "level": "read_full", "origin_line": 137, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L167", "reported_status": "DISCLOSED", "verdict": "REDISCOVERY"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md VC-02", "frontiers": [], "heading_line": 137, "line": 137, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md", "registry_ids": ["vacui_conjugationis:VC-02"], "relations": [{"graph_index": 640, "reported_proved": true, "target": "research/2026-12-17/principia_reciprocitatis_convolutionalis/MANUSCRIPT.md CR-03", "type": "requires"}, {"graph_index": 641, "reported_proved": true, "target": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md VC-01", "type": "requires"}], "sha256": "104abfdedf5bd43acedf4120f024bdd5098c76f3eabc5931c95f592d0e60104b", "statement_excerpt": "Accelerated Collatz map C on Z_2 (address coordinate x=(k+1)/2) preserves Haar measure; U f=f∘C is an isometry with adjoint transfer L=sum_h 2^{-h}f∘phi_h, LU=I; Lip(Lf)<=Lip(f)/3 sharp; L^b f exact mean for f factoring mod 2^b; strong convergence, no uniform ", "supersedes": []},
     {"audit": [{"id": "vacui_conjugationis:VC-03", "level": "read_full", "origin_line": 218, "reported_status": "DISCLOSED / PROVED", "verdict": "ORIGINAL_PROVED"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md VC-03", "frontiers": [], "heading_line": 218, "line": 218, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md", "registry_ids": ["vacui_conjugationis:VC-03"], "relations": [{"graph_index": 642, "reported_proved": true, "target": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md VC-02", "type": "requires"}], "sha256": "104abfdedf5bd43acedf4120f024bdd5098c76f3eabc5931c95f592d0e60104b", "statement_excerpt": "L rho_{b,x}=rho_{(b-h)_+,C(x)}; along a selected path L^t rho_{b,N_0}=rho_{(b-H_t)_+,N_t}; E_t=2^{(b-H_t)_+}-1, D_KL=(b-H_t)_+ log2; renewed aperture budget E_{t+1}-E_t=-(2^{b_t}-2^{d_t})+(2^{b_{t+1}}-2^{d_t}).", "supersedes": []},
     {"audit": [{"id": "vacui_conjugationis:VC-04", "level": "read_full", "origin_line": 303, "recommendation": "docs/integration/main_xxxii/CLAIM_AUDIT.md#L168", "reported_status": "PROVED", "verdict": "CLASSICAL"}], "correction_ref": null, "donor_status": null, "fqid": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md VC-04", "frontiers": [], "heading_line": 303, "line": 303, "locator": "label_on_line", "operative_source": null, "operative_status": "UNREVIEWED", "path": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md", "registry_ids": ["vacui_conjugationis:VC-04"], "relations": [{"graph_index": 643, "reported_proved": true, "target": "research/2026-12-17/principia_vacui_conjugationis/MANUSCRIPT.md VC-02", "type": "requires"}], "sha256": "104abfdedf5bd43acedf4120f024bdd5098c76f3eabc5931c95f592d0e60104b", "statement_excerpt": "||f||^2-||Lf||^2=||Qf||^2, Q=I-UL; Wold-type decomposition H=C1 ⊕ ⊕_j U^j ker L; ||f-mean||^2=sum_j||QL^j f||^2.", "supersedes": []},
