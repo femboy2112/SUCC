@@ -2095,3 +2095,14 @@ Additive child of TD #945. [IP manuscript](../research/2026-12-17/principia_inte
 | IP-06 | REFUTED shortcut / PROVED LOCAL family | Dense, distinct, reflection-symmetric, exactly stationary cyclic phase banks can retain nonzero bulk Green energy; off literal passport. |
 | IP-07 | OPEN | Selected marked inverse-chart current upper bound, RH/BBP, Collatz and physical gates unchanged. |
 
+
+## PRINCIPIA PHASIUM (2026-12-20; additive research)
+
+[Manuscript](../research/2026-12-20/principia_phase_space/MANUSCRIPT.md) · [Scoped claim ledger and controls](../research/2026-12-20/principia_phase_space/CLAIMS.md) · [Exact receipt](../research/2026-12-20/principia_phase_space/receipt.json). Based on Main XXXI `58fc90ef`; no donor or integration-edition status is changed. The claims concern the existing native 2D PONTIS/CALORIS metric and the declared 2D conformal derivative scalar; PHAS-09 uses the parent QS-05 dilaton action, not the 4D parent Einstein–scalar–Maxwell system.
+
+| Reference | Scope and verdict |
+|---|---|
+| `principia_phase_space` PHAS-01–03 | **PROVED LOCAL.** In the independent chiral squared-rate family, future horizon regularity and native end incoming-vacuum test select `(4h^2,1)` and normalized outward Killing flux `hbar*c/(12*pi)`. Same-flux shifted controls fail regularity. Not global astrophysical evaporation. |
+| PHAS-04–05 | **PROVED LOCAL.** Exact transported Schwarzian seam (quadratic decay required), and absolute 2D conformal stress variation with exact quadratic remainder. **CONDITIONAL** effective spherical optical response; quantum fluctuations and 4D absolute RSET open. |
+| PHAS-06–07 | **PROVED LOCAL; REFUTED-scoped.** On the formal native 2D interior, different flux preparations share the leading curvature-dependent stress; E=0 local negative density refutes universal positive temperature. E>0 reaching the singular boundary has only finite remaining advanced time. Does not solve a dynamical evaporation endpoint. |
+| PHAS-08–09 | **PROVED CONDITIONAL** abstract causal Volterra closure; native 4D kernel hypothesis OPEN. **PROVED LOCAL** nonlinear semiclassical characteristic existence, constraint propagation and exact signed dilaton response in HO-04/QS-05 2D model, independent of `W_E>0`. Numerical dilaton grid only **NUMERICAL**. Global self-consistent evaporation, all physical 4D semiclassical/gravitational and holographic identifications remain OPEN. |
