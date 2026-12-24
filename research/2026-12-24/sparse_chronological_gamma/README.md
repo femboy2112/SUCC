@@ -28,8 +28,14 @@ With \(x=\mathrm i\omega,\ z_n=(8n+1)^{-1}\), write
 \]
 
 The observation is the complete complex scalar \(R_n\). Assume \(s,B\)
-are positive integers. Each competing measure has at most \(s\) distinct
-atoms in \([-B,B]\). The uniqueness statement permits complex weights.
+are positive integers. Each competing measure is supported on
+at most \(s\) points, all lying in \([-B,B]\), with no other component.
+Merely counting atoms inside the band would allow a continuous component.
+For any finite list of \(M\) samples, take \(2M+2\) disjoint subintervals
+inside the band with normalized uniform densities. Their mass and complex
+responses give \(2M+1\) real constraints. A nonzero real null vector has
+both signs by the mass row. Normalizing its two parts yields distinct
+absolutely continuous probabilities with identical samples. The uniqueness statement permits complex weights.
 A prepared spectral probability has nonnegative weights even when its
 frequencies have both signs. Sparsity is a hypothesis to be checked separately.
 In particular the regular translation model can have continuous spectral type.
@@ -152,7 +158,13 @@ probabilities. Alternating partial sums give \(W_1=t\) and their total
 variation distance (supremum over sets) is 1. Every fixed observed response
 difference is an order-\(r\) finite difference of a smooth multiplier and is
 \(O(t^r)\) by repeated integration of its bounded derivative on the band.
-For any fixed finite design this rules out a uniform exponent larger than
+The estimate is uniform over **all** \(n\). Indeed \(0<z_n\le1\), and
+\(A(z_n,\mathrm i\omega)/L(z_n)\) averages
+\(\exp(-\mathrm i\omega\log(1+cz_n))\) under a probability law tilted by
+\((1+cz_n)^{-3}\), independent of frequency. Derivatives of order \(j\)
+have modulus at most \(\log(1+C)^j\). Apply the product rule with the
+bounded derivatives of \(G\) on this compact band. Thus even sup-norm
+errors over the entire sequence rule out a uniform exponent larger than
 \(1/(2s-1)\) and any modulus tending to zero for total variation distance.
 Removing phase also fails. Opposite point masses give conjugate responses,
 hence identical magnitudes and identical real parts.
