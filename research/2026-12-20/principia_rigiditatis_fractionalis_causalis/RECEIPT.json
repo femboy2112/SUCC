@@ -1,0 +1,965 @@
+{
+  "controls": [
+    {
+      "N": 16,
+      "alternating_moment_1e8": [
+        104667968,
+        104667969
+      ],
+      "balanced_mean_exact_zero": true,
+      "balanced_run_moment_1e8": [
+        305214843,
+        305214844
+      ],
+      "coherent_block_length": 4,
+      "coherent_block_moment_1e8": [
+        194316406,
+        194316407
+      ],
+      "constant_moment_1e8": [
+        896972656,
+        896972657
+      ]
+    },
+    {
+      "N": 32,
+      "alternating_moment_1e8": [
+        102531738,
+        102531739
+      ],
+      "balanced_mean_exact_zero": true,
+      "balanced_run_moment_1e8": [
+        451018066,
+        451018067
+      ],
+      "coherent_block_length": 4,
+      "coherent_block_moment_1e8": [
+        182145996,
+        182145997
+      ],
+      "constant_moment_1e8": [
+        1342927246,
+        1342927247
+      ]
+    },
+    {
+      "N": 64,
+      "alternating_moment_1e8": [
+        101340026,
+        101340027
+      ],
+      "balanced_mean_exact_zero": true,
+      "balanced_run_moment_1e8": [
+        672803649,
+        672803650
+      ],
+      "coherent_block_length": 8,
+      "coherent_block_moment_1e8": [
+        259232482,
+        259232483
+      ],
+      "constant_moment_1e8": [
+        2013050842,
+        2013050843
+      ]
+    },
+    {
+      "N": 128,
+      "alternating_moment_1e8": [
+        100697822,
+        100697823
+      ],
+      "balanced_mean_exact_zero": true,
+      "balanced_run_moment_1e8": [
+        1007223243,
+        1007223244
+      ],
+      "coherent_block_length": 8,
+      "coherent_block_moment_1e8": [
+        247804222,
+        247804223
+      ],
+      "constant_moment_1e8": [
+        3018878440,
+        3018878441
+      ]
+    },
+    {
+      "N": 256,
+      "alternating_moment_1e8": [
+        100359339,
+        100359340
+      ],
+      "balanced_mean_exact_zero": true,
+      "balanced_run_moment_1e8": [
+        1509798560,
+        1509798561
+      ],
+      "coherent_block_length": 16,
+      "coherent_block_moment_1e8": [
+        363336129,
+        363336130
+      ],
+      "constant_moment_1e8": [
+        4527958321,
+        4527958322
+      ]
+    }
+  ],
+  "log_average_bounds": [
+    {
+      "Hf": 18821096,
+      "N": 16,
+      "analytic_upper_1e8": [
+        1125386257,
+        1125386258
+      ],
+      "channel": "sum",
+      "near_pairs": 0,
+      "pairwise_upper_1e8": [
+        200000158,
+        200000159
+      ],
+      "refractory_displacements": 15
+    },
+    {
+      "Hf": 283024,
+      "N": 16,
+      "analytic_upper_1e8": [
+        1346601523,
+        1346601524
+      ],
+      "channel": "contrast",
+      "near_pairs": 0,
+      "pairwise_upper_1e8": [
+        200007188,
+        200007189
+      ],
+      "refractory_displacements": 15
+    },
+    {
+      "Hf": 142236648,
+      "N": 32,
+      "analytic_upper_1e8": [
+        1187306591,
+        1187306592
+      ],
+      "channel": "sum",
+      "near_pairs": 0,
+      "pairwise_upper_1e8": [
+        200000022,
+        200000023
+      ],
+      "refractory_displacements": 31
+    },
+    {
+      "Hf": 1089936,
+      "N": 32,
+      "analytic_upper_1e8": [
+        1455789604,
+        1455789605
+      ],
+      "channel": "contrast",
+      "near_pairs": 0,
+      "pairwise_upper_1e8": [
+        200002630,
+        200002631
+      ],
+      "refractory_displacements": 31
+    },
+    {
+      "Hf": 1105507304,
+      "N": 64,
+      "analytic_upper_1e8": [
+        1102378252,
+        1102378253
+      ],
+      "channel": "sum",
+      "near_pairs": 0,
+      "pairwise_upper_1e8": [
+        200000007,
+        200000008
+      ],
+      "refractory_displacements": 63
+    },
+    {
+      "Hf": 4276624,
+      "N": 64,
+      "analytic_upper_1e8": [
+        1575204842,
+        1575204843
+      ],
+      "channel": "contrast",
+      "near_pairs": 0,
+      "pairwise_upper_1e8": [
+        200000948,
+        200000949
+      ],
+      "refractory_displacements": 63
+    },
+    {
+      "Hf": 8716379112,
+      "N": 128,
+      "analytic_upper_1e8": [
+        1159487629,
+        1159487630
+      ],
+      "channel": "sum",
+      "near_pairs": 0,
+      "pairwise_upper_1e8": [
+        200000000,
+        200000001
+      ],
+      "refractory_displacements": 127
+    },
+    {
+      "Hf": 16941456,
+      "N": 128,
+      "analytic_upper_1e8": [
+        1702021089,
+        1702021090
+      ],
+      "channel": "contrast",
+      "near_pairs": 0,
+      "pairwise_upper_1e8": [
+        200000278,
+        200000279
+      ],
+      "refractory_displacements": 127
+    }
+  ],
+  "note": "Exact finite folds, rational interval phase displays and relative moments; no asymptotic source cancellation inferred.",
+  "relative_source": [
+    {
+      "M": 1,
+      "contrast_relative_cost_over_gamma_half_1e8": [
+        3381045,
+        3381177
+      ],
+      "relative_transport_checks": [
+        {
+          "contrast_tail_1e8": [
+            5879,
+            5880
+          ],
+          "n": 16,
+          "positive_tail_defect_squared_bound": true,
+          "sum_tail_1e8": [
+            174,
+            175
+          ]
+        },
+        {
+          "contrast_tail_1e8": [
+            1122,
+            1123
+          ],
+          "n": 37,
+          "positive_tail_defect_squared_bound": true,
+          "sum_tail_1e8": [
+            14,
+            15
+          ]
+        },
+        {
+          "contrast_tail_1e8": [
+            94,
+            95
+          ],
+          "n": 128,
+          "positive_tail_defect_squared_bound": true,
+          "sum_tail_1e8": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sum_relative_cost_over_gamma_half_1e8": [
+        630009,
+        630024
+      ]
+    },
+    {
+      "M": 4,
+      "contrast_relative_cost_over_gamma_half_1e8": [
+        949913,
+        950045
+      ],
+      "relative_transport_checks": [
+        {
+          "contrast_tail_1e8": [
+            2195,
+            2196
+          ],
+          "n": 16,
+          "positive_tail_defect_squared_bound": true,
+          "sum_tail_1e8": [
+            64,
+            65
+          ]
+        },
+        {
+          "contrast_tail_1e8": [
+            426,
+            427
+          ],
+          "n": 37,
+          "positive_tail_defect_squared_bound": true,
+          "sum_tail_1e8": [
+            5,
+            6
+          ]
+        },
+        {
+          "contrast_tail_1e8": [
+            36,
+            37
+          ],
+          "n": 128,
+          "positive_tail_defect_squared_bound": true,
+          "sum_tail_1e8": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sum_relative_cost_over_gamma_half_1e8": [
+        194415,
+        194430
+      ]
+    },
+    {
+      "M": 16,
+      "contrast_relative_cost_over_gamma_half_1e8": [
+        1606,
+        1738
+      ],
+      "relative_transport_checks": [
+        {
+          "contrast_tail_1e8": [
+            5,
+            6
+          ],
+          "n": 16,
+          "positive_tail_defect_squared_bound": true,
+          "sum_tail_1e8": [
+            0,
+            1
+          ]
+        },
+        {
+          "contrast_tail_1e8": [
+            1,
+            2
+          ],
+          "n": 37,
+          "positive_tail_defect_squared_bound": true,
+          "sum_tail_1e8": [
+            0,
+            1
+          ]
+        },
+        {
+          "contrast_tail_1e8": [
+            0,
+            1
+          ],
+          "n": 128,
+          "positive_tail_defect_squared_bound": true,
+          "sum_tail_1e8": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sum_relative_cost_over_gamma_half_1e8": [
+        357,
+        373
+      ]
+    }
+  ],
+  "source": {
+    "actual": [
+      {
+        "N": 32,
+        "center_1e8": [
+          -1346705,
+          -1346704
+        ],
+        "h": 1,
+        "k": 1,
+        "q": "3/2",
+        "scales": [
+          {
+            "E_1e8": [
+              55325861,
+              55325862
+            ],
+            "L": 1,
+            "remaining_energy_1e8": [
+              100000000,
+              100000000
+            ]
+          },
+          {
+            "E_1e8": [
+              24078452,
+              24078453
+            ],
+            "L": 2,
+            "remaining_energy_1e8": [
+              44674138,
+              44674139
+            ]
+          },
+          {
+            "E_1e8": [
+              8753342,
+              8753343
+            ],
+            "L": 4,
+            "remaining_energy_1e8": [
+              20595685,
+              20595686
+            ]
+          },
+          {
+            "E_1e8": [
+              5299227,
+              5299228
+            ],
+            "L": 8,
+            "remaining_energy_1e8": [
+              11842343,
+              11842344
+            ]
+          },
+          {
+            "E_1e8": [
+              4448493,
+              4448495
+            ],
+            "L": 16,
+            "remaining_energy_1e8": [
+              6543115,
+              6543116
+            ]
+          },
+          {
+            "E_1e8": [
+              1468103,
+              1468104
+            ],
+            "L": 32,
+            "remaining_energy_1e8": [
+              2094621,
+              2094622
+            ]
+          }
+        ],
+        "terminal_L": 64,
+        "terminal_mass_1e8": [
+          626518,
+          626519
+        ],
+        "weighted_moment_1e8": [
+          173130766,
+          173130768
+        ]
+      },
+      {
+        "N": 64,
+        "center_1e8": [
+          -46968,
+          -46967
+        ],
+        "h": 1,
+        "k": 2,
+        "q": "3/2",
+        "scales": [
+          {
+            "E_1e8": [
+              53718114,
+              53718115
+            ],
+            "L": 1,
+            "remaining_energy_1e8": [
+              100000000,
+              100000000
+            ]
+          },
+          {
+            "E_1e8": [
+              24039280,
+              24039281
+            ],
+            "L": 2,
+            "remaining_energy_1e8": [
+              46281885,
+              46281886
+            ]
+          },
+          {
+            "E_1e8": [
+              10190519,
+              10190520
+            ],
+            "L": 4,
+            "remaining_energy_1e8": [
+              22242604,
+              22242606
+            ]
+          },
+          {
+            "E_1e8": [
+              6120924,
+              6120925
+            ],
+            "L": 8,
+            "remaining_energy_1e8": [
+              12052085,
+              12052086
+            ]
+          },
+          {
+            "E_1e8": [
+              3234066,
+              3234067
+            ],
+            "L": 16,
+            "remaining_energy_1e8": [
+              5931160,
+              5931161
+            ]
+          },
+          {
+            "E_1e8": [
+              1991752,
+              1991754
+            ],
+            "L": 32,
+            "remaining_energy_1e8": [
+              2697094,
+              2697095
+            ]
+          },
+          {
+            "E_1e8": [
+              430781,
+              430782
+            ],
+            "L": 64,
+            "remaining_energy_1e8": [
+              705341,
+              705342
+            ]
+          }
+        ],
+        "terminal_L": 128,
+        "terminal_mass_1e8": [
+          274560,
+          274561
+        ],
+        "weighted_moment_1e8": [
+          178082595,
+          178082599
+        ]
+      },
+      {
+        "N": 128,
+        "center_1e8": [
+          -93910,
+          -93909
+        ],
+        "h": 1,
+        "k": 2,
+        "q": "3/2",
+        "scales": [
+          {
+            "E_1e8": [
+              50602370,
+              50602371
+            ],
+            "L": 1,
+            "remaining_energy_1e8": [
+              100000000,
+              100000000
+            ]
+          },
+          {
+            "E_1e8": [
+              23468435,
+              23468436
+            ],
+            "L": 2,
+            "remaining_energy_1e8": [
+              49397629,
+              49397630
+            ]
+          },
+          {
+            "E_1e8": [
+              12957422,
+              12957423
+            ],
+            "L": 4,
+            "remaining_energy_1e8": [
+              25929193,
+              25929194
+            ]
+          },
+          {
+            "E_1e8": [
+              5881813,
+              5881815
+            ],
+            "L": 8,
+            "remaining_energy_1e8": [
+              12971771,
+              12971772
+            ]
+          },
+          {
+            "E_1e8": [
+              2573404,
+              2573405
+            ],
+            "L": 16,
+            "remaining_energy_1e8": [
+              7089957,
+              7089958
+            ]
+          },
+          {
+            "E_1e8": [
+              2044146,
+              2044147
+            ],
+            "L": 32,
+            "remaining_energy_1e8": [
+              4516552,
+              4516553
+            ]
+          },
+          {
+            "E_1e8": [
+              1510137,
+              1510139
+            ],
+            "L": 64,
+            "remaining_energy_1e8": [
+              2472405,
+              2472406
+            ]
+          },
+          {
+            "E_1e8": [
+              613907,
+              613908
+            ],
+            "L": 128,
+            "remaining_energy_1e8": [
+              962267,
+              962268
+            ]
+          }
+        ],
+        "terminal_L": 256,
+        "terminal_mass_1e8": [
+          348360,
+          348361
+        ],
+        "weighted_moment_1e8": [
+          206185472,
+          206185475
+        ]
+      },
+      {
+        "N": 128,
+        "center_1e8": [
+          -206380,
+          -206379
+        ],
+        "h": 8,
+        "k": 2,
+        "q": "3/2",
+        "scales": [
+          {
+            "E_1e8": [
+              51686483,
+              51686484
+            ],
+            "L": 1,
+            "remaining_energy_1e8": [
+              100000000,
+              100000000
+            ]
+          },
+          {
+            "E_1e8": [
+              24957656,
+              24957658
+            ],
+            "L": 2,
+            "remaining_energy_1e8": [
+              48313516,
+              48313517
+            ]
+          },
+          {
+            "E_1e8": [
+              10812813,
+              10812814
+            ],
+            "L": 4,
+            "remaining_energy_1e8": [
+              23355859,
+              23355860
+            ]
+          },
+          {
+            "E_1e8": [
+              5678659,
+              5678660
+            ],
+            "L": 8,
+            "remaining_energy_1e8": [
+              12543046,
+              12543047
+            ]
+          },
+          {
+            "E_1e8": [
+              3304058,
+              3304059
+            ],
+            "L": 16,
+            "remaining_energy_1e8": [
+              6864386,
+              6864387
+            ]
+          },
+          {
+            "E_1e8": [
+              1318921,
+              1318922
+            ],
+            "L": 32,
+            "remaining_energy_1e8": [
+              3560328,
+              3560329
+            ]
+          },
+          {
+            "E_1e8": [
+              1020492,
+              1020493
+            ],
+            "L": 64,
+            "remaining_energy_1e8": [
+              2241407,
+              2241408
+            ]
+          },
+          {
+            "E_1e8": [
+              581734,
+              581735
+            ],
+            "L": 128,
+            "remaining_energy_1e8": [
+              1220914,
+              1220915
+            ]
+          }
+        ],
+        "terminal_L": 256,
+        "terminal_mass_1e8": [
+          639179,
+          639180
+        ],
+        "weighted_moment_1e8": [
+          214275030,
+          214275031
+        ]
+      }
+    ],
+    "cross_lane_checks": 546,
+    "four_lane_digit_carry_boundary_replays": 1088,
+    "lossless_tree_pair_restores": 348,
+    "max_tail_depth": 4,
+    "signed_projected_folds": [
+      {
+        "L": 1,
+        "N": 32,
+        "exact_innovation_identity": true,
+        "fold_energy_1e8": [
+          55325861,
+          55325862
+        ],
+        "h": 1,
+        "innovation_1e8": [
+          41585603,
+          41585604
+        ],
+        "k": 1,
+        "signed_predictable_energy_1e8": [
+          8099104,
+          8099105
+        ],
+        "starts": 33,
+        "terminal_mask": false
+      },
+      {
+        "L": 2,
+        "N": 32,
+        "exact_innovation_identity": true,
+        "fold_energy_1e8": [
+          24078452,
+          24078453
+        ],
+        "h": 1,
+        "innovation_1e8": [
+          10102848,
+          10102849
+        ],
+        "k": 1,
+        "signed_predictable_energy_1e8": [
+          11945203,
+          11945204
+        ],
+        "starts": 35,
+        "terminal_mask": false
+      },
+      {
+        "L": 4,
+        "N": 32,
+        "exact_innovation_identity": true,
+        "fold_energy_1e8": [
+          8753342,
+          8753343
+        ],
+        "h": 1,
+        "innovation_1e8": [
+          2011583,
+          2011584
+        ],
+        "k": 1,
+        "signed_predictable_energy_1e8": [
+          8671424,
+          8671425
+        ],
+        "starts": 39,
+        "terminal_mask": false
+      },
+      {
+        "L": 8,
+        "N": 32,
+        "exact_innovation_identity": true,
+        "fold_energy_1e8": [
+          5299227,
+          5299228
+        ],
+        "h": 1,
+        "innovation_1e8": [
+          280154,
+          280155
+        ],
+        "k": 1,
+        "signed_predictable_energy_1e8": [
+          4890852,
+          4890853
+        ],
+        "starts": 47,
+        "terminal_mask": false
+      },
+      {
+        "L": 4,
+        "N": 64,
+        "exact_innovation_identity": true,
+        "fold_energy_1e8": [
+          10190519,
+          10190520
+        ],
+        "h": 1,
+        "innovation_1e8": [
+          1050066,
+          1050067
+        ],
+        "k": 2,
+        "signed_predictable_energy_1e8": [
+          10307255,
+          10307256
+        ],
+        "starts": 71,
+        "terminal_mask": false
+      },
+      {
+        "L": 8,
+        "N": 64,
+        "exact_innovation_identity": true,
+        "fold_energy_1e8": [
+          8796597,
+          8796598
+        ],
+        "h": 8,
+        "innovation_1e8": [
+          173223,
+          173224
+        ],
+        "k": 2,
+        "signed_predictable_energy_1e8": [
+          8612887,
+          8612888
+        ],
+        "starts": 79,
+        "terminal_mask": false
+      },
+      {
+        "L": 32,
+        "N": 32,
+        "exact_innovation_identity": true,
+        "fold_energy_1e8": [
+          1468103,
+          1468104
+        ],
+        "h": 1,
+        "innovation_1e8": [
+          0,
+          0
+        ],
+        "k": 1,
+        "signed_predictable_energy_1e8": [
+          1468103,
+          1468104
+        ],
+        "starts": 95,
+        "terminal_mask": true
+      },
+      {
+        "L": 64,
+        "N": 32,
+        "exact_innovation_identity": true,
+        "fold_energy_1e8": [
+          418457,
+          418458
+        ],
+        "h": 1,
+        "innovation_1e8": [
+          0,
+          0
+        ],
+        "k": 1,
+        "signed_predictable_energy_1e8": [
+          418457,
+          418458
+        ],
+        "starts": 159,
+        "terminal_mask": true
+      }
+    ],
+    "source_history_sha256": "c792e996cef17f55ad4d318f011798b0cba4eb6a2e6ea720ce0e889c2a6ec177",
+    "source_times": 272
+  },
+  "status": "PASS"
+}
