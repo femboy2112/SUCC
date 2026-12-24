@@ -48,8 +48,8 @@ returned, 1 returned null placeholders citing the same refusal mid-run.
   #997–#1008, #1010, #1012.
 
 Across the 5 audited packets, 19 observations against donor labels were recorded, broken
-down as: `UNREGISTERED_COLLISION` (9: ES, SS, RAD, LL, TZ, NG, IG, RG, …), `CLASSICAL` (4),
-`REDISCOVERY` (3), `CONDITIONAL` (3). **No finding at `REFUTED`. None flagged
+down as: `UNREGISTERED_COLLISION` (7; prefixes ES, SS, RAD, LL, TZ, NG, IG, RG), `CLASSICAL` (7),
+`CONDITIONAL` (4), `REDISCOVERY` (1). **No finding at `REFUTED`. None flagged
 `overclaims_flagship=True`. None flagged `zero_positions_used=True`.** Raw auditor
 findings archived at `investigators/wave2/partial_audit.json`; they are observations, not
 status changes.
