@@ -6,6 +6,7 @@ python -m scripts.chronological_debt
 from collections import defaultdict
 from fractions import Fraction as Q
 from itertools import combinations
+from math import isqrt
 from typing import NamedTuple
 
 from observational_succ.duck_bbp import lifted_orbit, source_tail_budget
@@ -208,6 +209,20 @@ def sample_energy(count, budget, digit, randbelow):
     """
     _natural(count, 1)
     _natural(budget)
+    return _sample_pairs(count, budget, digit, randbelow, 0)
+
+
+def _outside_pair(count, prefix, index):
+    """Unrank ordered pairs outside the prefix square, including the diagonal."""
+    width = count - prefix
+    if index < prefix * width:
+        a, offset = divmod(index, width)
+        return a, prefix + offset
+    offset, b = divmod(index - prefix * width, count)
+    return prefix + offset, b
+
+
+def _sample_pairs(count, budget, digit, randbelow, prefix):
     trials = budget // 4
     if not trials:
         return Estimate(Q(1, 6), 0, False)
@@ -221,7 +236,10 @@ def sample_energy(count, budget, digit, randbelow):
 
     probes = events = 0
     for _ in range(trials):
-        a, b = draw(count), draw(count)
+        if prefix:
+            a, b = _outside_pair(count, prefix, draw(count**2 - prefix**2))
+        else:
+            a, b = draw(count), draw(count)
         # Parity of the four strict comparisons. Resolve only at the
         # first unequal digit of each pair. Never compare phases directly.
         live = {(i, j) for i in range(2) for j in range(2)}
@@ -244,6 +262,85 @@ def sample_energy(count, budget, digit, randbelow):
                     live.remove((i, j))
         events += parity
     return Estimate(Q(1, 6) - Q(events, 2*trials), probes, True)
+
+
+class GreenPlan(NamedTuple):
+    prefix: int
+    sample_cap: int
+
+
+def green_plan(count, budget, *, positional=False):
+    """CD-08. Reserve a prefix, then sample only outside its clock square."""
+    _natural(count, 1)
+    _natural(budget)
+    if type(positional) is not bool:
+        raise ValueError("expected boolean positional flag")
+
+    def cost(t):
+        return t*(t+1)//2 if positional else t
+
+    unit = count if positional else 1
+    total = cost(count)
+    if budget >= total:
+        length = (isqrt(8*budget + 1) - 1)//2 if positional else budget
+        return GreenPlan(length, 0)
+    missing = (total - budget + unit - 1)//unit
+    prefix = max(0, count - 4*missing)
+    return GreenPlan(prefix, (budget - cost(prefix))//(2*unit))
+
+
+class GreenResult(NamedTuple):
+    value: Q
+    probes: int
+    spent: int
+    complete: bool
+
+
+def _truncated_energy(digits, count):
+    # Scaled phase numerators with a common denominator. Sum distances
+    # by sorted rank and squared distances by the second moment.
+    prefix = 0
+    for d in digits:
+        prefix = 16*prefix + d
+    den = 16**len(digits)
+    phases = []
+    for _ in range(count):
+        phases.append(prefix)
+        prefix = 16*prefix % den
+    absolute = sum((2*i+1-count)*v for i, v in enumerate(sorted(phases)))
+    squared = count * sum(v*v for v in phases) - sum(phases)**2
+    return Q(1, 6) + Q(2*(squared-den*absolute), count**2 * den**2)
+
+
+def estimate_green(count, budget, digit, randbelow, *, positional=False):
+    """Worst-input risk counts aborts. Complete only says the plan finished.
+
+    Position d costs d for positional=True, one otherwise. No free repeats.
+    A successful randomized output is not a certified enclosure.
+    """
+    prefix, cap = green_plan(count, budget, positional=positional)
+    probes = spent = 0
+
+    def read(d):
+        nonlocal probes, spent
+        spent += d if positional else 1
+        if spent > budget:
+            raise RuntimeError("digit budget exceeded")
+        probes += 1
+        value = digit(d)
+        _natural(value)
+        if value >= 16:
+            raise ValueError("invalid radix-16 digit")
+        return value
+
+    size = min(count, prefix)
+    digits = [read(j+1) for j in range(prefix)]
+    mass = Q(size**2, count**2)
+    fixed = mass * _truncated_energy(digits, size) if size else Q()
+    if size == count:
+        return GreenResult(fixed, probes, spent, True)
+    sample = _sample_pairs(count, cap, read, randbelow, size)
+    return GreenResult(fixed + (1-mass)*sample.value, probes, spent, sample.complete)
 
 
 if __name__ == "__main__":

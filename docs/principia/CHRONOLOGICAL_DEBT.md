@@ -407,6 +407,171 @@ truncation bias. The [calculator](../../scripts/chronological_debt.py)
 caps exact powers in `prefix_budget` at 4,096 probes. The mathematical
 formula has no such cap.
 
+## CD-08 · The entire randomized digit budget curve
+
+Does the sampling advantage of CD-07 persist as the budget approaches
+the cost of reading the whole prefix? What if distant digits cost more?
+Keep the CD-06 seed, clock set and single-digit oracle, and the CD-07
+worst-input expected absolute loss, counting **every** run. Charge
+$c_j=1$ or $c_j=j$ for a call at position $j$, including repeated reads.
+Allow arbitrary computation and independent coins. Bound the sum of
+charges by an integer $B$ for every run. Set
+
+$$
+ C(t)=\sum_{j=1}^t c_j,\quad T=C(N),\quad u=c_N,\quad
+ s=\max\{t:C(t)\le B\},\qquad K=\lceil(T-B)/u\rceil.
+$$
+
+For $N\ge64$ the infimum risk over all adaptive randomized policies
+is bounded above and below by universal positive constants times
+
+$$
+\begin{cases}
+ (1+B/u)^{-1/2} & 0\le B\le T/2,\\
+ \sqrt K/N & T/2<B<T,\\
+ 16^{N-s}/N & B\ge T .
+\end{cases}
+$$
+
+In particular, missing $K$ unit-price digits near the threshold costs
+order $\sqrt K/N$ with randomization versus order $K/N$ deterministically.
+For either price, deterministic risk is of order the CD-06 expression
+at $m=s$. Indeed $s$ is the largest possible number of distinct probes
+and the first $s$ digits are affordable. When $c_j=j$ and $B=N$, even
+randomized risk stays bounded below as $N$ grows. With unit charges at
+the same budget it is of order $1/N$.
+
+### A prefix with a sampled correction
+
+Above or at threshold, use the first $s$ digits followed by zeros and
+CD-02. Otherwise let $L=\max(0,N-4K)$, read the first $L$ digits
+and return the contribution from the first $L$ clocks against each
+other using this zero extension. Sample the remaining ordered pairs
+uniformly **outside** that square, including any remaining self-pairs.
+Weight the sampled average by $\alpha=1-(L/N)^2$. Use the CD-07
+comparison procedure with a cap of $b=\lfloor(B-C(L))/(2u)\rfloor$
+calls. If $b<4$ return $1/6$ for the sampled average and flag that the
+sampling plan did not complete. Otherwise the same fallback applies on
+overflow. No query exceeds position $N+b\le2N$, so each sampled
+digit costs at most $2u$.
+
+The deterministic contribution has error at most
+$(L/N)^2\,2/(15L)$ for $L>0$ and zero for $L=0$. CD-07 bounds
+expected error on the other contribution by $O(\alpha/\sqrt{1+b})$.
+Its proof worked conditionally on the pair and needs only independent
+draws of pairs with the desired law. If $B\le T/2$, then $L=0$ and
+$1+b$ is comparable to $1+B/u$. Otherwise $\alpha\le8K/N$.
+If $L>0$ the saved $4K$ positions cost at least $2Ku$ in total, hence
+$B-C(L)\ge Ku$. If $L=0$ then $B>T/2\ge Nu/4$. In both cases
+$1+b\ge K/8$. This proves all upper bounds. The sample and prefix can
+refer to the same digits. Their errors need no independence.
+
+### Lower bound below threshold, including one missing digit
+
+Use independent bits of probability $p=1/64$ in the first $N$ positions,
+encoded as 0 or 8, and zeros thereafter. Two ingredients are essential.
+
+**One-bit slope.** With at most $3N/16$ nonzero digits, turning one
+additional zero into eight decreases $J$ by at least $1/(10N)$.
+To see this, move the phase led by that digit first. It moves by $1/2$.
+Every other zero-led phase initially differs from it by at most $1/30$
+in absolute value. Its pair loss $v(1-v)$ increases by at least
+$1/4-1/30^2-1/30>1/5$. At least $3N/4$ such other phases exist.
+The other partners can each cost at most $1/4$. The preceding phases
+also move, by at most $1/30$ in total. By Lipschitz continuity this
+last correction costs at most $2/(30N)$ in $J$. Thus the net decrease
+is at least $(2/N)(3/20-1/16-1/30)>1/(10N)$. The same calculation
+works with one extra fixed leading digit 4 among the other partners
+when the number of eights is at most $N/8$.
+
+**Posterior spread.** Fix all policy coins and condition on a transcript.
+Unqueried bits are still independent with the original law. Their number
+$r$ is at least $K$ since every missing position saves at most $u$.
+With probability at least $3/4$ the revealed ones number at most $N/16$,
+by Markov applied to all ones in the input. On each such transcript
+couple two completions by a common uniform permutation of the $r$
+remaining positions. Use independent counts $U,V$ of law
+$\operatorname{Bin}(r,p)$ and set the first $U$ or $V$ positions to
+eight. Each marginal is correct. On $\max(U,V)\le N/8$ the supports
+are nested and the slope gives energy separation at least $|U-V|/(10N)$.
+
+Here $E[|U-V|\,;\,\max(U,V)\le N/8]\ge\sqrt r/512$.
+For $r<64$ use counts 0 and 1 in either order, of probability
+$2rp(1-p)^{2r-1}\ge r/512$ by $(1-p)^{32}\ge1/2$.
+For $r\ge64$ put $D=U-V$ and $v=2rp(1-p)>1$. Expanding the fourth
+moment of the sum of independent centered bit differences gives
+$ED^4\le v+3v^2$. Hölder then gives $E|D|\ge\sqrt v/2$.
+The discarded event has probability at most $128/(49N)$ by Chebyshev
+on each count, since $N/8-rp\ge7N/64$. Cauchy–Schwarz bounds its
+contribution by $\sqrt{128/(49N)}\sqrt v$, leaving at least
+$\sqrt v/4\ge\sqrt r/24$.
+
+A single output has average error at least half the expected separation
+of the coupled completions. Average over transcripts and policy coins.
+Worst-input risk dominates this prior average, proving the lower bound
+of order $\sqrt K/N$ for all $B<T$.
+
+### Small budgets with expensive far digits
+
+When $B\le T/2$ we still need a stronger lower bound for small $B/u$.
+Vary only the last $\lceil N/2\rceil$ of the first $N$ positions,
+using the two CD-07 priors with $m$ there replaced by
+$h=\max(1,\lfloor 2B/u\rfloor)$. The remaining digits are zero.
+The policy can see at most $h$ distinct bits because each costs at
+least $u/2$. The same product comparison gives total variation below
+$1/10$, and the same concentration bound applies.
+
+For clarity, let $\delta=1/(16\sqrt h)$. A pair of distinct variable
+leaders gains at least $(11/32-6/30)\delta$ in expected loss by CD-07.
+For one variable leader and one fixed zero, its leading-digit loss gains
+$\delta/4$. The correction costs at most $(2/30+2/30)\delta$ because
+only one leader can change. For two fixed zeros, both tails may move,
+costing at most $2\delta/30$. The ordered fractions of these three
+classes, excluding the diagonal, are at least $1/4-1/(2N)$, at least
+$0.49$, and at most $1/4$, respectively. Thus the energy means are
+separated by at least $\delta/16$. For $h\le N/2^{20}$ the CD-07
+risk argument now applies directly. Otherwise $K\ge N/4$ and
+$h>N/2^{20}$ make the preceding posterior bound sufficient, since
+$h\le 2(1+B/u)$.
+
+### More probes than clocks
+
+Take $B\ge T$. Fix digit $N$ to 4. At all other positions through
+$s+2$ place independent 0 or 8 digits with eight probability $1/64$.
+Later digits are zero. Reading all variable positions would cost
+$C(s+2)-u\ge C(s+1)>B$. Fix policy coins and a transcript, select
+the least unqueried variable position $j$, then reveal all remaining
+bits except this one. Its posterior is unchanged. The event of at most
+$N/8$ eights among the other first $N$ positions has unconditional
+probability at least $7/8$ by Markov.
+
+On this event, if $j<N$ the one-bit slope applies. For $j>N$ the
+last phase moves by $d=8\cdot16^{N-1-j}\ge16^{N-s}/512$.
+It stays in $[1/4,1/4+1/30]$. At least $4N/5$ other phases start
+with zero and are at most $1/30$. Holding partners fixed, pair loss
+against each of these increases by at least $13d/30$, by the derivative
+of $v(1-v)$ on that interval of distances. Remaining partners can cost
+at most $d$ each and the total motion of earlier phases is at most
+$d/15$. The net decrease is at least
+$(2d/N)((4/5)(13/30)-1/5-1/15)>d/(10N)$.
+The same output serves both bit values and incurs conditional mean
+error at least $1/64$ times the gap. This completes the lower bound.
+The fixed digit 4 prevents flat or cancelling sensitivity of the
+last phase to a deep tail. An all-zero adaptive path alone need not
+supply one hard seed for all random tapes.
+
+### What the bound measures
+
+This is a query theorem under two hypothetical prices. A BBP computation
+may reuse work across positions. Its actual running time and the literal
+zero-origin energy remain separate obligations. The controls in
+[the tests](../../tests/test_green_prices.py) use direct ordered pairs
+and exact rational arithmetic. Run
+`python -m unittest tests.test_green_budget tests.test_green_prices -v`.
+The [estimator](../../scripts/chronological_debt.py) reports actual cost
+and completion, including fallback runs. Its exact arithmetic is intended
+for finite probes. Neither minimax rate certifies an individual output.
+
 ## Local claim ledger
 
 | ID | Verdict | Receipt and next falsifier |
@@ -418,6 +583,7 @@ formula has no such cap.
 | CD-05 | DISCLOSED · PROVED LOCAL for fixed weighted clocks and digit scopes | Two-point circle bound and complementary reports above. Falsify an adaptive extension with schedules encoding unreported digits. |
 | CD-06 | DISCLOSED · PROVED LOCAL for digit-only adaptive deterministic queries | A policy beating the zero path bound under the stated oracle would refute it. |
 | CD-07 | DISCLOSED · PROVED LOCAL for independent coins and a hard cap | Test the lower bound when the budget approaches the number of clocks. Worst-input certification from a single sample remains unsupported. |
+| CD-08 | DISCLOSED · PROVED LOCAL under the two specified digit prices | A cheaper policy with uniformly smaller order would refute the bounds. Check the nested posterior coupling and the marked last digit. Shared extraction cost remains open. |
 
 Run `python -m scripts.chronological_debt` and
 `python -m unittest discover -s tests -p 'test_chronological_debt.py' -v`.
