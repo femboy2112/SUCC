@@ -1,0 +1,108 @@
+{
+  "CRT_pole_bank": {
+    "bank": [
+      17,
+      257,
+      65537
+    ],
+    "binary_bits": 8,
+    "binary_tag": 73,
+    "depths": [
+      2,
+      1,
+      1
+    ],
+    "progression": 356801022984002547968,
+    "time": 65370578324266155081
+  },
+  "counterfeit": {
+    "alpha_rational_denominator_bits": 503,
+    "alpha_sha256": "afc8f3738519e27c8814aaba951dbe571f1c384b51dbda9ebf23ae9990ff9869",
+    "endpoint_matches": 8,
+    "geometric_order": 32,
+    "jet_order": 3,
+    "later_force_changed": true,
+    "polynomial_degree": 140,
+    "positive_H_lower_gt_0": true,
+    "prefix": 4
+  },
+  "coupled_endpoint_pairs": 6,
+  "endpoint_fold": [
+    {
+      "binary_increment": 1,
+      "error_lt_1": false,
+      "error_lt_1_16": false,
+      "error_lt_1_256": false,
+      "n": 3,
+      "target": 15,
+      "z_before": 15,
+      "z_moved": 0
+    },
+    {
+      "binary_increment": 8,
+      "error_lt_1": true,
+      "error_lt_1_16": true,
+      "error_lt_1_256": true,
+      "n": 8,
+      "target": 15,
+      "z_before": 8,
+      "z_moved": 0
+    },
+    {
+      "binary_increment": 1,
+      "error_lt_1": true,
+      "error_lt_1_16": true,
+      "error_lt_1_256": true,
+      "n": 19,
+      "target": 15,
+      "z_before": 15,
+      "z_moved": 0
+    }
+  ],
+  "jet_recurrence_checks": 550,
+  "prime_seam": {
+    "count": 136,
+    "exact_17_primary_retaining_pairs": 1,
+    "nonintegral_17_states": 134,
+    "odd_lag_binary_deck_pairs": 333,
+    "required_leading_twist_verified": 1,
+    "witnesses": [
+      {
+        "depth": 1,
+        "endpoint_primary": "10/17",
+        "local_z": [
+          6,
+          7
+        ],
+        "m": 11,
+        "n": 10,
+        "old_primary": "5/17",
+        "real_error_between_3_and_4": true
+      }
+    ]
+  },
+  "scope": "Exact finite coefficient, rational interval and conductor probes; proofs in LIMINA.md; no normality proof.",
+  "two_endpoint_fold": [
+    {
+      "first_force_changed": true,
+      "joint_loss_near_5": true,
+      "lower_loss_near_3": true,
+      "n": 6,
+      "upper_loss_near_2": true
+    },
+    {
+      "first_force_changed": true,
+      "joint_loss_near_5": true,
+      "lower_loss_near_3": true,
+      "n": 10,
+      "upper_loss_near_2": true
+    },
+    {
+      "first_force_changed": true,
+      "joint_loss_near_5": true,
+      "lower_loss_near_3": true,
+      "n": 17,
+      "upper_loss_near_2": true
+    }
+  ]
+}
