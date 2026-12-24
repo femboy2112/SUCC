@@ -129,3 +129,50 @@ class GappedDebt(TestCase):
                 gap_certificate(clocks, 1)
         with self.assertRaises(ValueError):
             gap_certificate([0, 1], 0)
+
+
+class PooledReports(TestCase):
+    def test_weighted_average_over_all_free_bits(self):
+        from scripts.chronological_debt import coverage_certificate
+        clocks = [(4, Q(2, 7)), (0, 2), (1, 3), (6, 5)]
+        total = sum(w for a, w in clocks)
+        for mask in range(128):
+            observed = {i+1 for i in range(7) if mask & (1 << i)}
+            result = coverage_certificate(clocks, [(i-1, 1) for i in observed])
+            free = set(result.first_free)
+            self.assertFalse(free & observed)
+            for a, pos in zip(sorted(a for a, w in clocks), result.first_free):
+                self.assertTrue(pos > a and set(range(a+1, pos)) <= observed)
+            # All zero report. Direct pair sums for every independent choice
+            # of 0 or 8 at the DISTINCT free positions, including shared tails.
+            losses = []
+            for bits in product((0, 8), repeat=len(free)):
+                seed = sum(Q(b, 16**f) for b, f in zip(bits, sorted(free)))
+                points = [((seed*16**a) % 1, w/total) for a, w in clocks]
+                loss = sum(p*q*abs(x-y)*(1-abs(x-y))
+                           for x, p in points for y, q in points)
+                losses.append(loss)
+            self.assertLessEqual(result.lower, sum(losses)/len(losses))
+            self.assertLessEqual(max(losses), result.upper)
+
+    def test_pooling_unequal_windows_and_precision(self):
+        from scripts.chronological_debt import coverage_certificate as cert
+        for n in (16, 80):
+            clocks = [(i, 1) for i in range(n)]
+            a = [(i, 1) for i in range(0, n, 2)]
+            b = [(i, 1) for i in range(1, n, 2)]
+            for alone in (a, b):
+                self.assertGreater(cert(clocks, alone).lower, Q(1, 20))
+            both = cert(clocks, a+b)
+            self.assertLess(both.upper, Q(2, 15*n))
+            self.assertEqual(both, cert(clocks, [(0, 3), (2, n-2), (4, 1)]))
+            self.assertEqual(both, cert(clocks, b+a+b))
+        long = cert([(0, 1), (9, 1)], [(0, 10**20)], depth_cap=8)
+        self.assertEqual(long.first_free, (10**20+1,)*2)
+        self.assertEqual((long.lower, long.upper), (0, Q(1, 16**8)))
+        self.assertEqual(cert([(0, 2)], []).upper, 0)
+        for bad in ([], [(1, 0)], [(0, 1.0)], [(0, True)], [(0, 1), (0, 2)]):
+            with self.assertRaises(ValueError):
+                cert(bad, [])
+        with self.assertRaises(ValueError):
+            cert([(0, 1)], [(0, 0)])

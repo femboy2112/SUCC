@@ -201,6 +201,69 @@ It checks all 762 combinations of a nonempty proper subschedule of clocks
 0 through 7 with width 1, 2 or 3, plus imbalanced and widely separated
 components. The rank formula and the proof share the kernel definition.
 
+## CD-05 · Pooling reports with different scopes
+
+The [CT report model](../../research/2026-12-24/principia_consensus_tomographiae/README.md)
+distinguishes access to the source from access to a finite report. Here the
+target and the reports may use different clocks. Fix distinct nonnegative
+integer target clocks $a_i$ and positive weights $p_i$ summing to one.
+Use $J=\sum_{i,j}p_i p_j B_2(\{z_i-z_j\})$, $z_i=\{16^{a_i}x\}$.
+Let $S$ be any finite union of observed digit positions of one common seed
+with the floor convention. The windows may overlap, have unequal widths,
+or miss the target clocks altogether. The schedule is fixed before observing.
+Let $D$ be the supremum of the absolute difference in $J$ over two seeds
+agreeing on $S$. Define
+
+$$
+ f_i=\min\{d>a_i:d\notin S\},\qquad b_i=16^{-(f_i-a_i-1)},\qquad
+ W=\sum_i p_i(1-p_i)b_i.
+$$
+
+Then $\frac{15}{128}W\le D\le2W$. Thus $W\to0$ is necessary and
+sufficient for vanishing **worst-case** ambiguity across varying finite
+schedules. The number of distinct reports alone has no such implication.
+
+**Upper.** The two phases at clock $i$ differ by at most $b_i$. Apply
+the 1-Lipschitz bound to each off-diagonal pair and sum. Self-pairs cost zero.
+
+**Lower.** Compare zero to a terminating seed with independent equiprobable
+digits 0 or 8 at the *distinct* positions in $\{f_i\}$ and zero elsewhere.
+This is an average over finitely many explicit rivals, with no random-digit
+hypothesis. Both reports are zero. For a pair of distinct clocks choose
+$i$ so $b_i\ge b_j$. Condition on every free bit except that at $f_i$.
+Flipping it increases $z_i$ by $b_i/2$. If $a_j<a_i$ the increase at
+$j$ is at most $b_i/32$. If $a_j>a_i$ then necessarily $a_j\ge f_i$,
+since otherwise $f_i$ is free after $a_j$ and $b_j>b_i$. In this case
+$z_j$ does not change. The two possible pair differences therefore have
+circle distance between $15b_i/32$ and $b_i/2\le1/2$. This argument includes
+pairs sharing the same first free digit.
+
+By the circle triangle inequality their distances to zero sum to at least
+$15b_i/32$. At distance $v\in[0,1/2]$ the loss from zero energy is
+$B_2(0)-B_2(v)=v(1-v)\ge v/2$. The mean loss for this pair is at least
+$15\max(b_i,b_j)/128$. Sum the weighted inequalities and use
+$\sum_{i\ne j}p_i p_j\max(b_i,b_j)\ge W$. At least one seed attains
+the mean or better. This also explains why replacing shared tails with
+independent per-clock noise is unnecessary.
+
+**Complementary observers.** For even $N$ take clocks $0,\ldots,N-1$
+of equal weight. One observer retains the odd digit positions in $1,\ldots,N$
+and the other the even ones. Each alone leaves at least half the clocks
+with $b_i=1$, so $D\ge(15/256)(1-1/N)$. Their union gives
+$\sum b_i<1/15$ and $D<2/(15N)$. A second copy of either report leaves
+$S$ unchanged. Pooling presumes the same marked seed and compatible
+reports. It establishes a gain in resolving this scalar, independently of
+whether its value approaches zero. The locked zero source still has $J=1/6$.
+
+The calculator's `coverage_certificate` merges overlapping or adjacent intervals
+and returns first free positions in sorted clock order. It normalizes exact
+positive rational weights. When the known run exceeds the arithmetic cap
+$t$ it encloses $b_i$ in $[0,16^{-t}]$, preserving validity with weaker
+bounds. The theorem uses the uncapped $W$. Tests enumerate every subset of
+seven observed positions and every binary assignment on its distinct free
+bits for a weighted four-clock control. They also check repeated reports,
+pooling, a nested window and $10^{20}$-digit compression.
+
 ## Local claim ledger
 
 | ID | Verdict | Receipt and next falsifier |
@@ -208,7 +271,8 @@ components. The rank formula and the proof share the kernel definition.
 | CD-01 | DISCLOSED · PROVED LOCAL for completed chronology | Affine common tail and piecewise quadratics above. Check simultaneous crossings and endpoint aliases against direct ordered-pair sums. |
 | CD-02 | DISCLOSED · PROVED LOCAL uniformly over reports | Upper and lower rates above. REFUTED as a normality test by the zero stream. See CD-04 for the exact gapped threshold. |
 | CD-03 | REFUTED for histogram sufficiency · DISCLOSED for the endpoint equivalence | Disjoint exact intervals and Weyl above. A source-specific bound on the actual endpoint is OPEN. |
-| CD-04 | DISCLOSED · PROVED LOCAL for exact words and common-seed clocks | Component upper bound and two zero-report rivals above. Test unequal word widths or adaptive schedules before extending the theorem. |
+| CD-04 | DISCLOSED · PROVED LOCAL for exact words and common-seed clocks | Component upper bound and two zero-report rivals above. CD-05 covers unequal widths. Adaptive schedules remain open. |
+| CD-05 | DISCLOSED · PROVED LOCAL for fixed weighted clocks and digit scopes | Two-point circle bound and complementary reports above. Falsify an adaptive extension with schedules encoding unreported digits. |
 
 Run `python -m scripts.chronological_debt` and
 `python -m unittest discover -s tests -p 'test_chronological_debt.py' -v`.

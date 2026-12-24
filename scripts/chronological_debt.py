@@ -129,6 +129,55 @@ def gap_certificate(addresses, width):
     return GapCertificate(count, high, lower, upper)
 
 
+class CoverageCertificate(NamedTuple):
+    first_free: tuple[int, ...]
+    lower: Q
+    upper: Q
+
+
+def coverage_certificate(clocks, windows, *, depth_cap=4096):
+    """CD-05. Fixed energy clocks with positive exact weights and independent
+    report windows (zero-based clock, positive width). Normalize weights.
+    Cap only the arithmetic precision, preserving enclosure on huge windows.
+    """
+    _natural(depth_cap, 1)
+    weights = {}
+    for a, weight in clocks:
+        _natural(a)
+        if a in weights or type(weight) not in (int, Q) or weight <= 0:
+            raise ValueError("distinct clocks and positive rational weights required")
+        weights[a] = Q(weight)
+    if not weights:
+        raise ValueError("empty clocks")
+    total = sum(weights.values())
+    intervals = []
+    for a, length in windows:
+        _natural(a)
+        _natural(length, 1)
+        intervals.append((a, a+length))  # digit positions (a, a+length]
+    merged = []
+    for a, end in sorted(intervals):
+        if not merged or a > merged[-1][1]:
+            merged.append((a, end))
+        else:
+            merged[-1] = (merged[-1][0], max(end, merged[-1][1]))
+
+    j = 0
+    free = []
+    low = high = Q(0)
+    for a, weight in sorted(weights.items()):
+        while j < len(merged) and merged[j][1] <= a:
+            j += 1
+        known = merged[j][1]-a if j < len(merged) and merged[j][0] <= a else 0
+        free.append(a + known + 1)
+        p = weight/total
+        contribution = p*(1-p) / 16**min(known, depth_cap)
+        high += contribution
+        if known <= depth_cap:
+            low += contribution
+    return CoverageCertificate(tuple(free), Q(15, 128)*low, 2*high)
+
+
 if __name__ == "__main__":
     for n, width in [(8, 1), (8, 3), (32, 1), (32, 4)]:
         digits = n + width - 1
