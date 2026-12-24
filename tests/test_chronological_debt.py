@@ -73,3 +73,59 @@ class ChronologicalDebt(TestCase):
                 energy_interval(bad, 2)
         with self.assertRaises(ValueError):
             word_trace(0x100, 1, 2)
+
+
+class GappedDebt(TestCase):
+    def check_schedule(self, clocks, width):
+        from scripts.chronological_debt import gap_certificate
+        cert = gap_certificate(iter(clocks), width)
+        covered = {n+d for n in clocks for d in range(1, width+1)}
+        self.assertEqual(cert.components, sum(j-1 not in covered for j in covered))
+        self.assertFalse(covered.intersection(cert.high_digits))
+        n = len(clocks)
+        if n == 1:
+            self.assertEqual((cert.lower, cert.upper), (0, 0))
+        else:
+            scale = Q(cert.components, n*16**width)
+            self.assertGreaterEqual(cert.lower, Q(35, 96)*scale)
+            self.assertLess(cert.upper, Q(32, 15)*scale)
+
+        def observe(digits):
+            seed = sum((Q(d, 16**i) for i, d in digits.items()), Q())
+            phases = [(seed*16**i) % 1 for i in clocks]
+            words = tuple(int(16**width*x) for x in phases)
+            # Exact rank formula for the Bernoulli energy, independent
+            # of the component count and high/low-pair proof.
+            errors = [x-Q(i, n) for i, x in enumerate(sorted(phases))]
+            center = sum(errors)/n
+            return words, Q(1, 6*n*n) + 2*sum((x-center)**2 for x in errors)/n
+
+        zero, high = observe({}), observe(dict.fromkeys(cert.high_digits, 15))
+        self.assertEqual(zero[0], high[0])
+        self.assertLessEqual(cert.lower, zero[1]-high[1])
+        self.assertLessEqual(zero[1]-high[1], cert.upper)
+        # Nonzero matched report, two unrelated fillings of its gaps.
+        other = {i: (3*i + 5) % 16 for i in covered}
+        left = observe(other)
+        right = observe({**other, **{i: (7*i + 1) % 16
+                                    for i in range(1, max(covered)+4) if i not in covered}})
+        self.assertEqual(left[0], right[0])
+        self.assertLessEqual(abs(left[1]-right[1]), cert.upper)
+
+    def test_singletons_one_digit_gaps_and_unequal_components(self):
+        from itertools import combinations
+        for n in range(1, 8):
+            for clocks in combinations(range(8), n):
+                for width in (1, 2, 3):
+                    self.check_schedule(clocks, width)
+        self.check_schedule([0, *range(4, 105), 108], 3)
+        self.check_schedule([8, 9, 44, 63, 70, 71, 72], 6)
+
+    def test_sparse_certificate_and_invalid_schedules(self):
+        from scripts.chronological_debt import gap_certificate
+        self.assertEqual(gap_certificate([0, 10**20, 10**20+1], 2).high_digits, (3,))
+        for clocks in ([], [1, 1], [2, 1], [-1], [True], [0.0]):
+            with self.assertRaises(ValueError):
+                gap_certificate(clocks, 1)
+        with self.assertRaises(ValueError):
+            gap_certificate([0, 1], 0)

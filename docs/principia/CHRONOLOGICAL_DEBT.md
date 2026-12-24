@@ -124,13 +124,91 @@ remain equivalent arithmetic obligations. The [parallel CT-03/04 draft](https://
 uses a histogram and an all-width criterion. No result or executable code
 from that branch is required here.
 
+## CD-04 · The exact threshold for gaps in the clock schedule
+
+Let $A=\{a_1<\cdots<a_N\}$ be **any** finite set of nonnegative integer
+clocks. Read the exact $L$-digit word at each of the $N$ clocks from a common
+seed $x\in[0,1)$ using the floor convention. Average $J$ over those same
+clocks, with $z_i=\{16^{a_i}x\}$. The positions observed in the fractional
+digit string are
+
+$$
+S=\bigcup_{i=1}^N\{a_i+1,\ldots,a_i+L\}.
+$$
+
+Let $C$ count the maximal consecutive components of $S$. Touching blocks
+belong to the same component. There is a break precisely when
+$a_{i+1}-a_i>L$. Write $D(A,L)$ for the supremum of $|J(x)-J(y)|$ over
+**pairs agreeing at all reported words**, with no arithmetic seed promise.
+
+For $N=1$ every energy is $1/6$ and $D=0$. For $N\ge2$,
+
+$$
+\frac{35}{96}\frac{C}{N16^L}
+\ \le\ D(A,L)\ \le\
+\frac{32}{15}\left(1-\frac1N\right)\frac{C}{N16^L}.
+$$
+
+These bounds are uniform in clock positions, component sizes, gaps and
+width. They give the sharp order, without claiming optimal constants.
+
+**Upper bound.** Within a component ending at digit position $e$, the two
+phases at clock $a_i$ share $e-a_i$ initial digits. Their distance on
+the line is at most $16^{-(e-a_i)}$. Within each component these exponents
+are distinct integers at least $L$, so the sum of the phase errors across
+all clocks is at most $C(16/15)16^{-L}$. Each phase occurs in $2(N-1)$
+off-diagonal terms. The periodic Bernoulli kernel is 1-Lipschitz. This gives
+the stated upper bound without assuming independent component tails.
+
+**Lower bound.** Put $s=\min(C,\lfloor N/2\rfloor)$. Choose any $s$
+different components. Compare the all-zero seed to one with digit 15
+immediately after the end of each chosen component and zero everywhere
+else. These positions are free, even with just one missing digit between
+components. Both reports are entirely zero. At the final clock of each
+chosen component the new phase is at least $(15/16)16^{-L}$. At every
+other clock its first $L+1$ digits are zero, so it is at most
+$(1/16)16^{-L}$. Every phase is below $16^{-L}$. Each of the $2s(N-s)$
+ordered cross pairs loses at least
+
+$$
+\frac{14}{16}16^{-L}(1-16^{-L})
+$$
+
+from the zero-seed energy since the loss at line distance $d$ is $d(1-d)$.
+The remaining pair losses are nonnegative. For $C\le N/2$ the cross
+fraction $2s(N-s)/N^2$ is at least $C/N$. Otherwise it is at least $4/9$
+(the worst odd case is $N=3$), hence at least $(4/9)C/N$. Multiplication
+by $(14/16)(15/16)$ gives $35/96$. The witnesses are terminating rationals.
+An arbitrarily small positive irrational continuation beyond the free digits
+preserves each word and approaches the same energy, so restricting to
+irrational rivals gives the same lower bound.
+
+**Consequence.** Along schedules with $N\to\infty$, fixed $L$, uniform
+identifiability of this scalar to vanishing error holds **if and only if**
+$C=o(N)$. A stride of $L$ leaves a single component. A stride of $L+1$
+can keep the uncertainty bounded below. Those conclusions describe the
+measurement contract. They say nothing about the energy of omitted clocks,
+the diameter for every individual report, or a lower bound for the specific
+BBP report. An authenticated ledger could bind the schedule, but cannot
+supply its unobserved digits.
+
+The calculator's `gap_certificate` returns the component count, the
+one-based free digit positions of a witnessing seed and rational bounds.
+It stores one end clock per component. The test independently rebuilds
+the digit union and uses the sorted-rank energy formula from
+[the earlier Bernoulli calculation](../../research/2026-12-08/opposed_green_reflection/BERNOULLI_GAPS.md).
+It checks all 762 combinations of a nonempty proper subschedule of clocks
+0 through 7 with width 1, 2 or 3, plus imbalanced and widely separated
+components. The rank formula and the proof share the kernel definition.
+
 ## Local claim ledger
 
 | ID | Verdict | Receipt and next falsifier |
 |---|---|---|
 | CD-01 | DISCLOSED · PROVED LOCAL for completed chronology | Affine common tail and piecewise quadratics above. Check simultaneous crossings and endpoint aliases against direct ordered-pair sums. |
-| CD-02 | DISCLOSED · PROVED LOCAL uniformly over reports | Upper and lower rates above. REFUTED as a normality test by the zero stream. Try irregular, gapped address sets, where one-tail cancellation can fail. |
+| CD-02 | DISCLOSED · PROVED LOCAL uniformly over reports | Upper and lower rates above. REFUTED as a normality test by the zero stream. See CD-04 for the exact gapped threshold. |
 | CD-03 | REFUTED for histogram sufficiency · DISCLOSED for the endpoint equivalence | Disjoint exact intervals and Weyl above. A source-specific bound on the actual endpoint is OPEN. |
+| CD-04 | DISCLOSED · PROVED LOCAL for exact words and common-seed clocks | Component upper bound and two zero-report rivals above. Test unequal word widths or adaptive schedules before extending the theorem. |
 
 Run `python -m scripts.chronological_debt` and
 `python -m unittest discover -s tests -p 'test_chronological_debt.py' -v`.

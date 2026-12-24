@@ -73,8 +73,8 @@ No workflow changes, moves, archive rewrites or status promotions are required.
 
 At the B14 pilot cut, 2,881 registry records include four without a
 current file. They remain listed under `unresolved_registry`. All 2,251
-supplement records enter the scan. The result has 7,731 file-qualified
-records from 810 files, 6,708 parsed donor cells, 934 ambiguous bare IDs,
+supplement records enter the scan. The result has 7,732 file-qualified
+records from 810 files, 6,709 parsed donor cells, 935 ambiguous bare IDs,
 112 recommendations, five selected operative readings and 533 of 650
 graph edges matched at both endpoints. Unresolved edge indices are
 preserved. The frozen [triangle ledger](../../research/2026-11-06/triangle_signed_return/CLAIM_LEDGER.md)

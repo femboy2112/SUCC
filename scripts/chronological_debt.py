@@ -6,6 +6,7 @@ python -m scripts.chronological_debt
 from collections import defaultdict
 from fractions import Fraction as Q
 from itertools import combinations
+from typing import NamedTuple
 
 from observational_succ.duck_bbp import lifted_orbit, source_tail_budget
 
@@ -89,6 +90,43 @@ def energy_interval(words, width):
         constant += right*jump
         left = right
     return min(candidates), max(candidates)
+
+
+class GapCertificate(NamedTuple):
+    components: int
+    high_digits: tuple[int, ...]
+    lower: Q
+    upper: Q
+
+
+def gap_certificate(addresses, width):
+    """Bound the worst energy diameter over reports on a fixed sampling schedule.
+
+    Clocks are increasing and zero-based. high_digits encodes a witness seed:
+    put digit 15 at these one-based fractional positions and zero elsewhere.
+    No allocation scales with the largest clock or with the gap lengths.
+    """
+    _natural(width, 1)
+    ends = []
+    n = 0
+    for clock in addresses:
+        _natural(clock)
+        if ends and clock <= ends[-1]:
+            raise ValueError("expected strictly increasing clocks")
+        if not ends or clock - ends[-1] > width:
+            ends.append(clock)
+        else:
+            ends[-1] = clock
+        n += 1
+    if not n:
+        raise ValueError("empty schedule")
+    count = len(ends)
+    selected = min(count, n//2)
+    high = tuple(clock + width + 1 for clock in ends[:selected])
+    unit = Q(1, 16**width)
+    lower = Q(2*selected*(n-selected), n*n) * Q(14, 16) * unit * (1-unit)
+    upper = Q(2*(n-1)*count, n*n) * Q(16, 15) * unit
+    return GapCertificate(count, high, lower, upper)
 
 
 if __name__ == "__main__":
