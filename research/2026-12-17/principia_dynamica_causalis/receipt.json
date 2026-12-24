@@ -1,0 +1,233 @@
+{
+  "corner": {
+    "grade": [
+      2,
+      2
+    ],
+    "volume": 6,
+    "volume_slopes": [
+      4,
+      4
+    ],
+    "Lambda": 1,
+    "kappa": 1
+  },
+  "cases": [
+    {
+      "B": 8,
+      "kind": "literal_DU",
+      "degree": 5,
+      "gram_floor_ppb": [
+        47189277,
+        43052057,
+        38729477
+      ],
+      "curvature_floor_ppb": 1922541045,
+      "phi_uu_floor_ppb": -283135665,
+      "phi_vv_floor_ppb": -258312343,
+      "phi_uv": "6",
+      "charge_corner": "-4",
+      "charge_u_floor_ppb": -2265085317,
+      "charge_v_floor_ppb": -2066498744,
+      "constraints_and_charge_verified_through_degree": 3
+    },
+    {
+      "B": 8,
+      "kind": "moving_seed_same_force",
+      "degree": 5,
+      "gram_floor_ppb": [
+        999895484,
+        999942246,
+        999899700
+      ],
+      "curvature_floor_ppb": 200599,
+      "phi_uu_floor_ppb": -5999372908,
+      "phi_vv_floor_ppb": -5999653480,
+      "phi_uv": "6",
+      "charge_corner": "-4",
+      "charge_u_floor_ppb": -47994983261,
+      "charge_v_floor_ppb": -47997227833,
+      "constraints_and_charge_verified_through_degree": 3
+    },
+    {
+      "B": 8,
+      "kind": "common_mark_same_anchor",
+      "degree": 5,
+      "gram_floor_ppb": [
+        188685060,
+        54965621,
+        -15362515
+      ],
+      "curvature_floor_ppb": 2030725029,
+      "phi_uu_floor_ppb": -1132110363,
+      "phi_vv_floor_ppb": -329793728,
+      "phi_uv": "6",
+      "charge_corner": "-4",
+      "charge_u_floor_ppb": -9056882904,
+      "charge_v_floor_ppb": -2638349821,
+      "constraints_and_charge_verified_through_degree": 3
+    },
+    {
+      "B": 16,
+      "kind": "literal_DU",
+      "degree": 5,
+      "gram_floor_ppb": [
+        67976395,
+        26877011,
+        -16807358
+      ],
+      "curvature_floor_ppb": 2033614714,
+      "phi_uu_floor_ppb": -407858372,
+      "phi_vv_floor_ppb": -161262070,
+      "phi_uv": "6",
+      "charge_corner": "-4",
+      "charge_u_floor_ppb": -3262866975,
+      "charge_v_floor_ppb": -1290096560,
+      "constraints_and_charge_verified_through_degree": 3
+    },
+    {
+      "B": 16,
+      "kind": "moving_seed_same_force",
+      "degree": 5,
+      "gram_floor_ppb": [
+        999971220,
+        999984677,
+        999973681
+      ],
+      "curvature_floor_ppb": 52636,
+      "phi_uu_floor_ppb": -5999827325,
+      "phi_vv_floor_ppb": -5999908063,
+      "phi_uv": "6",
+      "charge_corner": "-4",
+      "charge_u_floor_ppb": -47998618598,
+      "charge_v_floor_ppb": -47999264499,
+      "constraints_and_charge_verified_through_degree": 3
+    },
+    {
+      "B": 16,
+      "kind": "common_mark_same_anchor",
+      "degree": 5,
+      "gram_floor_ppb": [
+        463609208,
+        41400263,
+        -69009823
+      ],
+      "curvature_floor_ppb": 2138019645,
+      "phi_uu_floor_ppb": -2781655251,
+      "phi_vv_floor_ppb": -248401579,
+      "phi_uv": "6",
+      "charge_corner": "-4",
+      "charge_u_floor_ppb": -22253242007,
+      "charge_v_floor_ppb": -1987212630,
+      "constraints_and_charge_verified_through_degree": 3
+    },
+    {
+      "B": 32,
+      "kind": "literal_DU",
+      "degree": 5,
+      "gram_floor_ppb": [
+        30889505,
+        7881265,
+        5876946
+      ],
+      "curvature_floor_ppb": 1988246106,
+      "phi_uu_floor_ppb": -185337035,
+      "phi_vv_floor_ppb": -47287594,
+      "phi_uv": "6",
+      "charge_corner": "-4",
+      "charge_u_floor_ppb": -1482696273,
+      "charge_v_floor_ppb": -378300748,
+      "constraints_and_charge_verified_through_degree": 3
+    },
+    {
+      "B": 32,
+      "kind": "moving_seed_same_force",
+      "degree": 5,
+      "gram_floor_ppb": [
+        999992437,
+        999996120,
+        999993247
+      ],
+      "curvature_floor_ppb": 13504,
+      "phi_uu_floor_ppb": -5999954623,
+      "phi_vv_floor_ppb": -5999976725,
+      "phi_uv": "6",
+      "charge_corner": "-4",
+      "charge_u_floor_ppb": -47999636981,
+      "charge_v_floor_ppb": -47999813794,
+      "constraints_and_charge_verified_through_degree": 3
+    },
+    {
+      "B": 32,
+      "kind": "common_mark_same_anchor",
+      "degree": 5,
+      "gram_floor_ppb": [
+        378482222,
+        11941664,
+        30728786
+      ],
+      "curvature_floor_ppb": 1938542427,
+      "phi_uu_floor_ppb": -2270893336,
+      "phi_vv_floor_ppb": -71649987,
+      "phi_uv": "6",
+      "charge_corner": "-4",
+      "charge_u_floor_ppb": -18167146686,
+      "charge_v_floor_ppb": -573199895,
+      "constraints_and_charge_verified_through_degree": 3
+    },
+    {
+      "B": 64,
+      "kind": "literal_DU",
+      "degree": 5,
+      "gram_floor_ppb": [
+        4607633,
+        2405890,
+        -648291
+      ],
+      "curvature_floor_ppb": 2001296580,
+      "phi_uu_floor_ppb": -27645803,
+      "phi_vv_floor_ppb": -14435341,
+      "phi_uv": "6",
+      "charge_corner": "-4",
+      "charge_u_floor_ppb": -221166418,
+      "charge_v_floor_ppb": -115482722,
+      "constraints_and_charge_verified_through_degree": 3
+    },
+    {
+      "B": 64,
+      "kind": "moving_seed_same_force",
+      "degree": 5,
+      "gram_floor_ppb": [
+        999998061,
+        999999028,
+        999998289
+      ],
+      "curvature_floor_ppb": 3421,
+      "phi_uu_floor_ppb": -5999988367,
+      "phi_vv_floor_ppb": -5999994170,
+      "phi_uv": "6",
+      "charge_corner": "-4",
+      "charge_u_floor_ppb": -47999906930,
+      "charge_v_floor_ppb": -47999953354,
+      "constraints_and_charge_verified_through_degree": 3
+    },
+    {
+      "B": 64,
+      "kind": "common_mark_same_anchor",
+      "degree": 5,
+      "gram_floor_ppb": [
+        371266651,
+        4975471,
+        2401994
+      ],
+      "curvature_floor_ppb": 1995196011,
+      "phi_uu_floor_ppb": -2227599909,
+      "phi_vv_floor_ppb": -29852828,
+      "phi_uv": "6",
+      "charge_corner": "-4",
+      "charge_u_floor_ppb": -17820799265,
+      "charge_v_floor_ppb": -238822623,
+      "constraints_and_charge_verified_through_degree": 3
+    }
+  ]
+}

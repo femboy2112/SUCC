@@ -1,0 +1,310 @@
+{
+  "cone": {
+    "adjacent_rows": [
+      {
+        "n": 0,
+        "slope_1e8": [
+          91814897,
+          91814898
+        ]
+      },
+      {
+        "n": 1,
+        "slope_1e8": [
+          43790904,
+          43790905
+        ]
+      },
+      {
+        "n": 2,
+        "slope_1e8": [
+          36482281,
+          36482282
+        ]
+      },
+      {
+        "n": 4,
+        "slope_1e8": [
+          31543738,
+          31543739
+        ]
+      },
+      {
+        "n": 8,
+        "slope_1e8": [
+          28543655,
+          28543656
+        ]
+      },
+      {
+        "n": 16,
+        "slope_1e8": [
+          26854794,
+          26854795
+        ]
+      },
+      {
+        "n": 32,
+        "slope_1e8": [
+          25950821,
+          25950822
+        ]
+      },
+      {
+        "n": 64,
+        "slope_1e8": [
+          25481684,
+          25481685
+        ]
+      },
+      {
+        "n": 128,
+        "slope_1e8": [
+          25242470,
+          25242471
+        ]
+      },
+      {
+        "n": 256,
+        "slope_1e8": [
+          25121649,
+          25121650
+        ]
+      },
+      {
+        "n": 512,
+        "slope_1e8": [
+          25060929,
+          25060930
+        ]
+      }
+    ],
+    "pointwise_checks": 256
+  },
+  "radial": {
+    "critical_depth_rows": [
+      {
+        "M": 16,
+        "N": 4,
+        "ratio_1e8": [
+          31055441,
+          31055442
+        ],
+        "scaled_angular_1e8": [
+          3838143,
+          3838144
+        ],
+        "scaled_radial_1e8": [
+          12359005,
+          12359006
+        ]
+      },
+      {
+        "M": 32,
+        "N": 8,
+        "ratio_1e8": [
+          28111011,
+          28111012
+        ],
+        "scaled_angular_1e8": [
+          4277289,
+          4277290
+        ],
+        "scaled_radial_1e8": [
+          15215708,
+          15215709
+        ]
+      },
+      {
+        "M": 64,
+        "N": 16,
+        "ratio_1e8": [
+          26580040,
+          26580041
+        ],
+        "scaled_angular_1e8": [
+          4535883,
+          4535884
+        ],
+        "scaled_radial_1e8": [
+          17064999,
+          17065000
+        ]
+      },
+      {
+        "M": 128,
+        "N": 32,
+        "ratio_1e8": [
+          25796846,
+          25796847
+        ],
+        "scaled_angular_1e8": [
+          4677475,
+          4677476
+        ],
+        "scaled_radial_1e8": [
+          18131964,
+          18131965
+        ]
+      }
+    ],
+    "fixed_compilers": [
+      {
+        "M": 1,
+        "complete_radial_defect_1e8": [
+          214174470,
+          214174471
+        ],
+        "endpoint_derivative": "-2",
+        "pointwise_checks": 65,
+        "radial_product_1e8": [
+          210950711,
+          210950712
+        ],
+        "ratio_pairs": 17
+      },
+      {
+        "M": 2,
+        "complete_radial_defect_1e8": [
+          154431065,
+          154431066
+        ],
+        "endpoint_derivative": "-3/2",
+        "pointwise_checks": 65,
+        "radial_product_1e8": [
+          152698410,
+          152698411
+        ],
+        "ratio_pairs": 17
+      },
+      {
+        "M": 4,
+        "complete_radial_defect_1e8": [
+          116088591,
+          116088592
+        ],
+        "endpoint_derivative": "-10/13",
+        "pointwise_checks": 65,
+        "radial_product_1e8": [
+          115430037,
+          115430038
+        ],
+        "ratio_pairs": 17
+      },
+      {
+        "M": 8,
+        "complete_radial_defect_1e8": [
+          101622327,
+          101622328
+        ],
+        "endpoint_derivative": "-36/251",
+        "pointwise_checks": 65,
+        "radial_product_1e8": [
+          101518370,
+          101518371
+        ],
+        "ratio_pairs": 17
+      },
+      {
+        "M": 16,
+        "complete_radial_defect_1e8": [
+          100012252,
+          100012253
+        ],
+        "endpoint_derivative": "-136/65527",
+        "pointwise_checks": 65,
+        "radial_product_1e8": [
+          100010871,
+          100010872
+        ],
+        "ratio_pairs": 17
+      },
+      {
+        "M": 32,
+        "complete_radial_defect_1e8": [
+          100000000,
+          100000001
+        ],
+        "endpoint_derivative": "-528/4294967279",
+        "pointwise_checks": 65,
+        "radial_product_1e8": [
+          100000000,
+          100000001
+        ],
+        "ratio_pairs": 17
+      }
+    ]
+  },
+  "scope": "Exact finite rational checks and tail enclosures only; full-period spectral average is not a fixed-frequency normality theorem.",
+  "spectral": {
+    "M1_negative_control": {
+      "N": 512,
+      "all_fixed_h_resonant_by_proof": true,
+      "full_period_mean_square": "1/512",
+      "seed": "1/2"
+    },
+    "lag_checks": 35,
+    "marker_pairs": 130333,
+    "markers": 512,
+    "prefixes": [
+      {
+        "N": 8,
+        "distinct": 8,
+        "full_period_mean_square": "1/8",
+        "marker_bound": "1/8",
+        "ordered_collisions": 8,
+        "period_bit_length": 68
+      },
+      {
+        "N": 16,
+        "distinct": 16,
+        "full_period_mean_square": "1/16",
+        "marker_bound": "11/128",
+        "ordered_collisions": 16,
+        "period_bit_length": 131
+      },
+      {
+        "N": 32,
+        "distinct": 32,
+        "full_period_mean_square": "1/32",
+        "marker_bound": "15/256",
+        "ordered_collisions": 32,
+        "period_bit_length": 256
+      },
+      {
+        "N": 64,
+        "distinct": 64,
+        "full_period_mean_square": "1/64",
+        "marker_bound": "71/2048",
+        "ordered_collisions": 64,
+        "period_bit_length": 542
+      },
+      {
+        "N": 128,
+        "distinct": 128,
+        "full_period_mean_square": "1/128",
+        "marker_bound": "75/4096",
+        "ordered_collisions": 128,
+        "period_bit_length": 1116
+      },
+      {
+        "N": 256,
+        "distinct": 256,
+        "full_period_mean_square": "1/256",
+        "marker_bound": "341/32768",
+        "ordered_collisions": 256,
+        "period_bit_length": 2181
+      },
+      {
+        "N": 512,
+        "distinct": 512,
+        "full_period_mean_square": "1/512",
+        "marker_bound": "739/131072",
+        "ordered_collisions": 512,
+        "period_bit_length": 4431
+      }
+    ],
+    "source_states": 513
+  },
+  "status": "PASS"
+}

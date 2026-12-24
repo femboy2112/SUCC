@@ -1,0 +1,181 @@
+{
+  "gram": {
+    "exact_gram_cases": 25,
+    "strict_block_cases": 12,
+    "offaxis_control": {
+      "sigma": "log 4",
+      "t": "pi",
+      "central_mass_relative": "17/4",
+      "amplitude": "0",
+      "adjoint_defect": "531/1156"
+    }
+  },
+  "motion_activation": {
+    "moving_apertures": [
+      {
+        "motion": 1,
+        "activation": 0,
+        "activation_axis": 1,
+        "exact_quadratic_coefficient": 1,
+        "finite_ratio": "1600000000/1600080001"
+      },
+      {
+        "motion": 0,
+        "activation": 1,
+        "activation_axis": 1,
+        "exact_quadratic_coefficient": 1,
+        "finite_ratio": "1600000000/1600080001"
+      },
+      {
+        "motion": 1,
+        "activation": 1,
+        "activation_axis": 1,
+        "exact_quadratic_coefficient": 0,
+        "finite_ratio": "0"
+      },
+      {
+        "motion": 1,
+        "activation": -1,
+        "activation_axis": 1,
+        "exact_quadratic_coefficient": 4,
+        "finite_ratio": "10239488006400000000/2560256009600160001"
+      },
+      {
+        "motion": 2,
+        "activation": 1,
+        "activation_axis": 1,
+        "exact_quadratic_coefficient": 1,
+        "finite_ratio": "160016000400000000/160040003300100001"
+      },
+      {
+        "motion": 1,
+        "activation": 1,
+        "activation_axis": 2,
+        "exact_quadratic_coefficient": 2,
+        "finite_ratio": "5120000003200000000/2560256009600160001"
+      },
+      {
+        "motion": 0,
+        "activation": 0,
+        "activation_axis": 2,
+        "exact_quadratic_coefficient": 0,
+        "finite_ratio": "0"
+      },
+      {
+        "motion": 3,
+        "activation": -2,
+        "activation_axis": 2,
+        "exact_quadratic_coefficient": 13,
+        "finite_ratio": "2080000046800000000/160104024102340081"
+      }
+    ],
+    "retained_return_norm_squared": "1",
+    "compressed_return_norm_squared": "81/625",
+    "compressed_losses": [
+      "16/25",
+      "144/625"
+    ]
+  },
+  "source": {
+    "integer_bound": 256,
+    "genuine_primes": 54,
+    "coefficients_checked": 256,
+    "fake6_increment": 1,
+    "deleted5_increment": -1,
+    "non_euler35_increment": 1,
+    "adaptive_apertures": [
+      "1/36",
+      "1/25",
+      "1/1225"
+    ],
+    "exact_symbolic_sign_bound": "|E| >= exp(-pi) at respective adapted aperture",
+    "even_Hermite_degrees_checked": 9
+  },
+  "calibration": {
+    "status": "numerical observations only; no rigorous interval arithmetic",
+    "xi_center": "0.49712077818831410991",
+    "offaxis_absolute_window_limit": "0.00287922181169",
+    "authentic_gram": [
+      {
+        "sigma": "0.15",
+        "t": "0.8",
+        "lens_margins": [
+          "1.36947080551e-5",
+          "2.87881518614e-8"
+        ],
+        "adjoint_defect": "0.00103916556578"
+      },
+      {
+        "sigma": "0.35",
+        "t": "2.2",
+        "lens_margins": [
+          "0.0005436963081",
+          "8.57366005332e-6"
+        ],
+        "adjoint_defect": "0.00564417711106"
+      },
+      {
+        "sigma": "0.45",
+        "t": "6.1",
+        "lens_margins": [
+          "0.00499674419279",
+          "0.000622351880535"
+        ],
+        "adjoint_defect": "0.00931236752168"
+      },
+      {
+        "sigma": "0.49",
+        "t": "13.0",
+        "lens_margins": [
+          "0.00631910910592",
+          "0.00478928010573"
+        ],
+        "adjoint_defect": "0.0110315770173"
+      }
+    ],
+    "weighted_theta_integrals": [
+      {
+        "n": 1,
+        "weighted_integral": "0.543042112601186771",
+        "closed_form": "0.543042112601186771",
+        "absolute_difference": "0.0"
+      },
+      {
+        "n": 2,
+        "weighted_integral": "0.000175292946029099202",
+        "closed_form": "0.000175292946029099202",
+        "absolute_difference": "2.8978e-70"
+      },
+      {
+        "n": 3,
+        "weighted_integral": "5.9438137031970913e-11",
+        "closed_form": "5.9438137031970913e-11",
+        "absolute_difference": "0.0"
+      }
+    ],
+    "formula_tail_values": [
+      {
+        "prime_bank": 1,
+        "absolute_tail_bound": "0.000352616626357",
+        "generator_square_tail_bound": "0.000763543536032"
+      },
+      {
+        "prime_bank": 2,
+        "absolute_tail_bound": "1.1956478125e-10",
+        "generator_square_tail_bound": "2.58901336569e-10"
+      },
+      {
+        "prime_bank": 3,
+        "absolute_tail_bound": "5.98199808213e-20",
+        "generator_square_tail_bound": "1.29532064763e-19"
+      },
+      {
+        "prime_bank": 4,
+        "absolute_tail_bound": "4.91223472554e-32",
+        "generator_square_tail_bound": "1.06367788465e-31"
+      }
+    ]
+  },
+  "nontrivial_zero_inputs": false,
+  "RH_PROVED": false
+}

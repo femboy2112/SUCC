@@ -1,0 +1,14 @@
+{
+  "gate_00":{"class":"+Inf","invalid":false,"overflow":false,"divide_by_zero":false},
+  "gate_01":{"class":"+Inf","invalid":false,"overflow":false,"divide_by_zero":false},
+  "gate_10":{"class":"+Inf","invalid":false,"overflow":false,"divide_by_zero":false},
+  "gate_11":{"class":"NaN","invalid":true,"overflow":false,"divide_by_zero":false},
+  "infinity_cancel":{"class":"NaN","invalid":true,"overflow":false,"divide_by_zero":false},
+  "zero_over_zero":{"class":"NaN","invalid":true,"overflow":false,"divide_by_zero":false},
+  "quiet_nan_propagated":{"class":"NaN","invalid":false,"overflow":false,"divide_by_zero":false},
+  "finite_overflow":{"class":"+Inf","invalid":false,"overflow":true,"divide_by_zero":false},
+  "division_by_zero":{"class":"+Inf","invalid":false,"overflow":false,"divide_by_zero":true},
+  "nan_ignored_by_fmax":{"class":"finite","invalid":false,"overflow":false,"divide_by_zero":false},
+  "finite_inputs_gate_overflow":{"class":"NaN","invalid":true,"overflow":true,"divide_by_zero":false},
+  "opposite_inf_hidden_invalid":{"class":"+Inf","invalid":true,"overflow":false,"divide_by_zero":false}
+}

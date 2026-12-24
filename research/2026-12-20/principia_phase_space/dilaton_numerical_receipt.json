@@ -1,0 +1,169 @@
+{
+  "G2": 0.25,
+  "hbar": 1.0,
+  "rows": [
+    {
+      "delta_corner_phi": 6.306733216013272e-07,
+      "delta_corner_sigma": -2.4086602993383943e-08,
+      "equilibrium": {
+        "L": 0.00969901682751162,
+        "corner_phi": -0.005008438059371534,
+        "corner_sigma": 0.01594234151604825,
+        "incoming_squared_rate": 9.0,
+        "max_constraint_u": 2.1763460783214293e-05,
+        "max_constraint_v": 3.1121272904208186e-07,
+        "min_phi": -0.005008438059371534,
+        "n": 16,
+        "ray_phi_end": 0.0
+      },
+      "grade": 2,
+      "unruh": {
+        "L": 0.00969901682751162,
+        "corner_phi": -0.005007807386049933,
+        "corner_sigma": 0.015942317429445258,
+        "incoming_squared_rate": 1.0,
+        "max_constraint_u": 2.176253980364754e-05,
+        "max_constraint_v": 3.068725419998544e-07,
+        "min_phi": -0.005007807386049933,
+        "n": 16,
+        "ray_phi_end": 6.299219935197362e-07
+      }
+    },
+    {
+      "delta_corner_phi": 6.306722936614412e-07,
+      "delta_corner_sigma": -2.405485935094709e-08,
+      "equilibrium": {
+        "L": 0.00969901682751162,
+        "corner_phi": -0.005008439787635143,
+        "corner_sigma": 0.015942405416688614,
+        "incoming_squared_rate": 9.0,
+        "max_constraint_u": 5.834718791298291e-06,
+        "max_constraint_v": 8.193671399356339e-08,
+        "min_phi": -0.005008439787635143,
+        "n": 32,
+        "ray_phi_end": 0.0
+      },
+      "grade": 2,
+      "unruh": {
+        "L": 0.00969901682751162,
+        "corner_phi": -0.005007809115341481,
+        "corner_sigma": 0.015942381361829263,
+        "incoming_squared_rate": 1.0,
+        "max_constraint_u": 5.8344965920360185e-06,
+        "max_constraint_v": 8.075146102921177e-08,
+        "min_phi": -0.005007809115341481,
+        "n": 32,
+        "ray_phi_end": 6.299219935197362e-07
+      }
+    },
+    {
+      "delta_corner_phi": 6.306720367020568e-07,
+      "delta_corner_sigma": -2.40469224151163e-08,
+      "equilibrium": {
+        "L": 0.00969901682751162,
+        "corner_phi": -0.005008440219741097,
+        "corner_sigma": 0.015942421394185176,
+        "incoming_squared_rate": 9.0,
+        "max_constraint_u": 1.5105375113644694e-06,
+        "max_constraint_v": 2.128465374784394e-08,
+        "min_phi": -0.005008440219741097,
+        "n": 64,
+        "ray_phi_end": 0.0
+      },
+      "grade": 2,
+      "unruh": {
+        "L": 0.00969901682751162,
+        "corner_phi": -0.005007809547704395,
+        "corner_sigma": 0.01594239734726276,
+        "incoming_squared_rate": 1.0,
+        "max_constraint_u": 1.510505792076222e-06,
+        "max_constraint_v": 2.1107142628325193e-08,
+        "min_phi": -0.005007809547704395,
+        "n": 64,
+        "ray_phi_end": 6.299219935197362e-07
+      }
+    },
+    {
+      "delta_corner_phi": 2.29871319592026e-07,
+      "delta_corner_sigma": -1.495170340488905e-08,
+      "equilibrium": {
+        "L": 0.0033879191979685197,
+        "corner_phi": -0.001729841184367176,
+        "corner_sigma": 0.009311759505579232,
+        "incoming_squared_rate": 25.0,
+        "max_constraint_u": 3.45451862034502e-05,
+        "max_constraint_v": 1.886515261714794e-07,
+        "min_phi": -0.001729841184367176,
+        "n": 16,
+        "ray_phi_end": -6.776263578034403e-21
+      },
+      "grade": 3,
+      "unruh": {
+        "L": 0.0033879191979685197,
+        "corner_phi": -0.001729611313047584,
+        "corner_sigma": 0.009311744553875827,
+        "incoming_squared_rate": 1.0,
+        "max_constraint_u": 3.454364802852759e-05,
+        "max_constraint_v": 1.8425794134305923e-07,
+        "min_phi": -0.001729611313047584,
+        "n": 16,
+        "ray_phi_end": 2.2964233509942413e-07
+      }
+    },
+    {
+      "delta_corner_phi": 2.2987100467292826e-07,
+      "delta_corner_sigma": -1.493163997133562e-08,
+      "equilibrium": {
+        "L": 0.0033879191979685197,
+        "corner_phi": -0.0017298416303822939,
+        "corner_sigma": 0.009311793671980482,
+        "incoming_squared_rate": 25.0,
+        "max_constraint_u": 9.252090787468322e-06,
+        "max_constraint_v": 4.9729379766882964e-08,
+        "min_phi": -0.0017298416303822939,
+        "n": 32,
+        "ray_phi_end": -6.776263578034403e-21
+      },
+      "grade": 3,
+      "unruh": {
+        "L": 0.0033879191979685197,
+        "corner_phi": -0.001729611759377621,
+        "corner_sigma": 0.00931177874034051,
+        "incoming_squared_rate": 1.0,
+        "max_constraint_u": 9.2519251364664e-06,
+        "max_constraint_v": 4.857344112433465e-08,
+        "min_phi": -0.001729611759377621,
+        "n": 32,
+        "ray_phi_end": 2.2964233509942413e-07
+      }
+    },
+    {
+      "delta_corner_phi": 2.298709259323118e-07,
+      "delta_corner_sigma": -1.4926623544825324e-08,
+      "equilibrium": {
+        "L": 0.0033879191979685197,
+        "corner_phi": -0.0017298417418981774,
+        "corner_sigma": 0.009311802214798102,
+        "incoming_squared_rate": 25.0,
+        "max_constraint_u": 2.3937008864081044e-06,
+        "max_constraint_v": 1.4009018743654789e-08,
+        "min_phi": -0.0017298417418981774,
+        "n": 64,
+        "ray_phi_end": -6.776263578034403e-21
+      },
+      "grade": 3,
+      "unruh": {
+        "L": 0.0033879191979685197,
+        "corner_phi": -0.001729611870972245,
+        "corner_sigma": 0.009311787288174557,
+        "incoming_squared_rate": 1.0,
+        "max_constraint_u": 2.3934010770484742e-06,
+        "max_constraint_v": 1.3278582109733927e-08,
+        "min_phi": -0.001729611870972245,
+        "n": 64,
+        "ray_phi_end": 2.2964233509942413e-07
+      }
+    }
+  ],
+  "scope": "NUMERICAL finite characteristic grid, noncertified floating-point residuals; no physical 4D solution"
+}

@@ -1,0 +1,127 @@
+{
+ "files_examined": [
+  {
+   "path": "research/2026-12-17/principia_rigiditatis_cohaerentiae/MANUSCRIPT.md",
+   "commit": "c5085e61",
+   "level": "read_full"
+  },
+  {
+   "path": "research/2026-12-17/principia_rigiditatis_riesz_pascalis/MANUSCRIPT.md",
+   "commit": "c5085e61",
+   "level": "read_full"
+  },
+  {
+   "path": "research/2026-12-17/principia_rigiditatis_lorentz_radialis/MANUSCRIPT.md",
+   "commit": "c5085e61",
+   "level": "read_full"
+  },
+  {
+   "path": "research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md",
+   "commit": "c5085e61",
+   "level": "read_full"
+  },
+  {
+   "path": "research/2026-12-17/principia_rigiditatis_operis_relativi/MANUSCRIPT.md",
+   "commit": "c5085e61",
+   "level": "read_statement"
+  },
+  {
+   "path": "research/2026-12-17/principia_rigiditatis_originis/MANUSCRIPT.md",
+   "commit": "c5085e61",
+   "level": "read_statement"
+  },
+  {
+   "path": "AGENTS.md",
+   "commit": "58fc90ef",
+   "level": "read_full"
+  },
+  {
+   "path": "docs/METHOD.md",
+   "commit": "58fc90ef",
+   "level": "read_full"
+  },
+  {
+   "path": "docs/principia/PROOF_SPINE.md",
+   "commit": "58fc90ef",
+   "level": "read_full"
+  },
+  {
+   "path": "docs/COLLATZ_FRONTIER.md",
+   "commit": "58fc90ef",
+   "level": "read_statement"
+  },
+  {
+   "path": "docs/PI_NORMALITY_FRONTIER.md",
+   "commit": "58fc90ef",
+   "level": "read_statement"
+  },
+  {
+   "path": "docs/integration/main_xxxi/FRONTIER.md",
+   "commit": "58fc90ef",
+   "level": "read_full"
+  },
+  {
+   "path": "research/2026-12-14/principia_acuum/THEOREMS.md",
+   "commit": "58fc90ef",
+   "level": "read_full"
+  },
+  {
+   "path": "research/2026-12-14/principia_acuum/CLAIMS.md",
+   "commit": "58fc90ef",
+   "level": "read_full"
+  },
+  {
+   "path": "research/2026-12-14/principia_synthesis_xxxi/MANUSCRIPT.md",
+   "commit": "58fc90ef",
+   "level": "read_full"
+  },
+  {
+   "path": "research/2026-12-06/interferentia_complementary_conductor/CONDUCTOR.md",
+   "commit": "58fc90ef",
+   "level": "read_statement"
+  }
+ ],
+ "not_examined": [
+  {
+   "path": "research/2026-12-17/*/probe.py, test_*.py, receipt.json (four anchors)",
+   "reason": "repo receipts not replayed; B2 wrote independent receipts instead"
+  },
+  {
+   "path": "research/2026-12-07/interferentia_mixed_history/MIXED_CLOCK.md (MH-01/02)",
+   "reason": "paper proof not read; MH-01 tested exactly on finite cases only"
+  },
+  {
+   "path": "research/2026-12-07/interferentia_talisman/FRESH_RIGIDITY.md (TF-01..05)",
+   "reason": "only the signature was tested numerically"
+  },
+  {
+   "path": "AF/RW/IN/OR/CR/TR donor packets of 2026-12-17",
+   "reason": "folded-lift anchor (C2 folded case) and TR-0x not rechecked"
+  },
+  {
+   "path": "docs/principia/SELECTED_PAIR_ESTIMATE.md (SP2/SP3), MC-01/02",
+   "reason": "time; not load-bearing for the equivalence"
+  },
+  {
+   "path": "PROOF_SPINE l.100 dyadic-shell variant (#741 ARC_DISCREPANCY)",
+   "reason": "not examined"
+  },
+  {
+   "path": "PROOF_SPINE l.102 moving-resolution alternative / SINGLE_RESIDUE_ENERGY / HB-06",
+   "reason": "not examined"
+  },
+  {
+   "path": "research/2026-12-14/principia_acuum PA-01..03, PA-06",
+   "reason": "PA-02 explicit-formula normalization read but imported; not re-derived"
+  },
+  {
+   "path": "RN-68..74 renormalizationis",
+   "reason": "only SX-01 closed form and gate (6) dominance rechecked"
+  },
+  {
+   "path": "other agents' work dirs",
+   "reason": "excluded by brief (independence)"
+  }
+ ],
+ "notes": "B2 independent recheck; receipts in receipts/. Read-only use of /home/claude/wt/main and /home/claude/wt/tip973."
+}

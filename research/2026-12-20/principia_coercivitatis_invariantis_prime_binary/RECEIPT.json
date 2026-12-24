@@ -1,0 +1,149 @@
+{
+  "asymptotic_zero_atom_proved": false,
+  "binary_checks": 9491,
+  "controls": "integer lock; nonprimitive conductor; dropped binary bit",
+  "crt_component_checks": 13060,
+  "history_times": 640,
+  "holdout_checks": 72,
+  "isolated_native_pairs": [
+    {
+      "c": 3,
+      "m": 0,
+      "n": 11,
+      "orbit": 3,
+      "p": 3,
+      "step": "90090",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 10,
+      "n": 11,
+      "orbit": 3,
+      "p": 3,
+      "step": "45045",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 0,
+      "n": 12,
+      "orbit": 3,
+      "p": 3,
+      "step": "2072070",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 0,
+      "n": 13,
+      "orbit": 3,
+      "p": 3,
+      "step": "20720700",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 0,
+      "n": 14,
+      "orbit": 3,
+      "p": 3,
+      "step": "20720700",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 0,
+      "n": 15,
+      "orbit": 3,
+      "p": 3,
+      "step": "600900300",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 0,
+      "n": 16,
+      "orbit": 3,
+      "p": 3,
+      "step": "600900300",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 0,
+      "n": 17,
+      "orbit": 3,
+      "p": 3,
+      "step": "600900300",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 0,
+      "n": 18,
+      "orbit": 3,
+      "p": 3,
+      "step": "10215305100",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 0,
+      "n": 19,
+      "orbit": 3,
+      "p": 3,
+      "step": "377966288700",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 0,
+      "n": 20,
+      "orbit": 3,
+      "p": 3,
+      "step": "377966288700",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 0,
+      "n": 21,
+      "orbit": 3,
+      "p": 3,
+      "step": "15496617836700",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 0,
+      "n": 22,
+      "orbit": 3,
+      "p": 3,
+      "step": "666354566978100",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 0,
+      "n": 23,
+      "orbit": 3,
+      "p": 3,
+      "step": "666354566978100",
+      "v": 4
+    },
+    {
+      "c": 3,
+      "m": 0,
+      "n": 24,
+      "orbit": 3,
+      "p": 3,
+      "step": "666354566978100",
+      "v": 4
+    }
+  ],
+  "no_isolation_pairs": 31,
+  "rational_origin_checks": 20,
+  "signed_filter_terms": 360,
+  "status": "PASS"
+}

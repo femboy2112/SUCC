@@ -1,0 +1,224 @@
+{
+  "algebra": {
+    "associativity_checks": 39366,
+    "commutator_checks": 729,
+    "group_inverse_checks": 27,
+    "lost_history_controls": 2,
+    "matrix_pair_checks": 1458,
+    "nonzero_diagonal_inverse_and_ratio_checks": 12,
+    "singular_rejections": 15
+  },
+  "matched_radial_controls": [
+    {
+      "M": 1,
+      "exact_resonance_frequency": "2",
+      "finite_coefficient_separation_certified": true,
+      "forcing_bound_checks": 512,
+      "log_coefficient_lower_minus_authentic_upper_1e8": [
+        230386849,
+        230386850
+      ],
+      "pointwise_angle_checks": 65,
+      "resonance_identity_checks": 256,
+      "rho": "3/4",
+      "scaled_window_area_1e8": [
+        450396,
+        450397
+      ],
+      "seed": "1/2"
+    },
+    {
+      "M": 2,
+      "exact_resonance_frequency": "3",
+      "finite_coefficient_separation_certified": true,
+      "forcing_bound_checks": 512,
+      "log_coefficient_lower_minus_authentic_upper_1e8": [
+        104467613,
+        104467614
+      ],
+      "pointwise_angle_checks": 65,
+      "resonance_identity_checks": 256,
+      "rho": "1/2",
+      "scaled_window_area_1e8": [
+        449747,
+        449748
+      ],
+      "seed": "1/3"
+    },
+    {
+      "M": 4,
+      "exact_resonance_frequency": "273",
+      "finite_coefficient_separation_certified": true,
+      "forcing_bound_checks": 512,
+      "log_coefficient_lower_minus_authentic_upper_1e8": [
+        29251874,
+        29251875
+      ],
+      "pointwise_angle_checks": 65,
+      "resonance_identity_checks": 256,
+      "rho": "3/16",
+      "scaled_window_area_1e8": [
+        448802,
+        448803
+      ],
+      "seed": "64/273"
+    },
+    {
+      "M": 8,
+      "exact_resonance_frequency": "3768765",
+      "finite_coefficient_separation_certified": true,
+      "forcing_bound_checks": 512,
+      "log_coefficient_lower_minus_authentic_upper_1e8": [
+        2774104,
+        2774105
+      ],
+      "pointwise_angle_checks": 65,
+      "resonance_identity_checks": 256,
+      "rho": "5/256",
+      "scaled_window_area_1e8": [
+        447999,
+        448000
+      ],
+      "seed": "753664/3768765"
+    },
+    {
+      "M": 16,
+      "exact_resonance_frequency": "17393991930990675",
+      "finite_coefficient_separation_certified": false,
+      "forcing_bound_checks": 512,
+      "log_coefficient_lower_minus_authentic_upper_1e8": [
+        -25386,
+        -25385
+      ],
+      "pointwise_angle_checks": 65,
+      "resonance_identity_checks": 256,
+      "rho": "9/65536",
+      "scaled_window_area_1e8": [
+        447819,
+        447820
+      ],
+      "seed": "3415757425737728/17393991930990675"
+    }
+  ],
+  "note": "Exact rational finite replay; limits and no-go claims are proved separately.",
+  "source": {
+    "actual_coupling_ratio_checks": 256,
+    "actual_ratio_transition_checks": 255,
+    "affine_matrix_checks": 256,
+    "canonical_prefix_checks": 256,
+    "global_log_coefficient_enclosure_1e8": [
+      158678045,
+      158724002
+    ],
+    "last_area_1e8": [
+      829937597,
+      829937598
+    ],
+    "orientation_pair_checks": 32640,
+    "permutation_checks": 720,
+    "reversal_rank_one_rail_swap_sign_mutations": 4,
+    "reversed_affine_product_rejected": true,
+    "second_oracle_checks": 64,
+    "shell_diagnostics": [
+      {
+        "N": 4,
+        "cross_seam_1e8": [
+          124127572,
+          124127573
+        ],
+        "cross_seam_identity": true,
+        "global_increment_1e8": [
+          124376567,
+          124376568
+        ],
+        "scaled_local_area_1e8": [
+          995977,
+          995978
+        ]
+      },
+      {
+        "N": 8,
+        "cross_seam_1e8": [
+          116310250,
+          116310251
+        ],
+        "cross_seam_identity": true,
+        "global_increment_1e8": [
+          116392739,
+          116392740
+        ],
+        "scaled_local_area_1e8": [
+          659909,
+          659910
+        ]
+      },
+      {
+        "N": 16,
+        "cross_seam_1e8": [
+          112872476,
+          112872477
+        ],
+        "cross_seam_identity": true,
+        "global_increment_1e8": [
+          112906017,
+          112906018
+        ],
+        "scaled_local_area_1e8": [
+          536664,
+          536665
+        ]
+      },
+      {
+        "N": 32,
+        "cross_seam_1e8": [
+          111317690,
+          111317691
+        ],
+        "cross_seam_identity": true,
+        "global_increment_1e8": [
+          111332813,
+          111332814
+        ],
+        "scaled_local_area_1e8": [
+          483937,
+          483938
+        ]
+      },
+      {
+        "N": 64,
+        "cross_seam_1e8": [
+          110607219,
+          110607220
+        ],
+        "cross_seam_identity": true,
+        "global_increment_1e8": [
+          110614400,
+          110614401
+        ],
+        "scaled_local_area_1e8": [
+          459547,
+          459548
+        ]
+      },
+      {
+        "N": 128,
+        "cross_seam_1e8": [
+          110282566,
+          110282567
+        ],
+        "cross_seam_identity": true,
+        "global_increment_1e8": [
+          110286064,
+          110286065
+        ],
+        "scaled_local_area_1e8": [
+          447816,
+          447817
+        ]
+      }
+    ],
+    "source_prefix_matrix_area_and_quotients": 256,
+    "source_times": 256
+  },
+  "status": "PASS"
+}

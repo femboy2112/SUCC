@@ -1,0 +1,1045 @@
+{
+ "commit": "58fc90ef24ef75d0dd070b023979db06a1524b5d",
+ "scope": "README.md + every docs/**/*.md (relative links and images; inline code and fenced code stripped; anchors checked against GitHub-style heading slugs; #Lnn line anchors not checked; external URLs not fetched)",
+ "checker": "/home/claude/scratch/B1/linkcheck.py",
+ "files_checked": 602,
+ "links_checked": 11320,
+ "external_links_not_fetched": 3292,
+ "broken_relative_file_links": 2579,
+ "broken_by_class": {
+  "live": 1,
+  "archive_copy": 1119,
+  "frozen_variant_copy": 1459
+ },
+ "broken_anchor_links": [
+  {
+   "src": "docs/CLAIM_LEDGER.md",
+   "line": 7,
+   "link": "integration/main_xxxi/CLAIM_AUDIT.md#identifier-collisions"
+  },
+  {
+   "src": "docs/principia/REGISTRY.md",
+   "line": 18,
+   "link": "../integration/main_xxxi/CLAIM_AUDIT.md#identifier-collisions"
+  }
+ ],
+ "live_broken_file_links": [
+  {
+   "src": "docs/CARRIER_ATLAS.md",
+   "line": 44,
+   "link": "\u03be",
+   "note": "false positive in a math table cell: markdown parses F[...](\u03be) as a link; GitHub renders a dead link"
+  }
+ ],
+ "interpretation": "All 2578 non-live broken links are inside frozen archive copies (docs/archive/** and docs/integration/main_xxvii/{historical,source_variants}/**) whose relative links were written for their original location; they are expected and must NOT be rewritten (archives are byte-preserved). Live docs have 0 broken file links and 2 broken anchors.",
+ "repair": {
+  "docs/CLAIM_LEDGER.md:7 and docs/principia/REGISTRY.md:18": "change #identifier-collisions to #identifier-collisions-resolve-by-packet-path-no-renumbering (GitHub slug of docs/integration/main_xxxi/CLAIM_AUDIT.md:156 heading), or rename that heading to \"## Identifier collisions\" as main_xxx/CLAIM_AUDIT.md does. The same stale anchor text also appears in docs/CLAIM_NAMESPACE_REGISTRY.json resolved_collisions[MAIN_XXXI_PRINCIPIA].resolution."
+ },
+ "post_merge_simulation": {
+  "tree": "58fc90ef + #934 (40399ba0) + stack tip c5085e61 (ledger resolved) + #933 + #944",
+  "links_checked": 11391,
+  "new_broken_links": 0
+ },
+ "broken_file_links_sample": [
+  {
+   "src": "docs/CARRIER_ATLAS.md",
+   "line": 44,
+   "link": "\u03be"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 5,
+   "link": "SUCC_MAIN_XXIII_INTEGRATION_AUDIT_2026-11-10.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 6,
+   "link": "MAIN_XXIII_TOOL_ATLAS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 7,
+   "link": "archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 25,
+   "link": "../observational_succ/duck_bbp.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 26,
+   "link": "../observational_succ/integer_bbp_carrier.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 27,
+   "link": "../observational_succ/selected_orbit.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 29,
+   "link": "../provenance/IMPORT_MANIFEST.json"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 36,
+   "link": "PI_FRONTIER_CONTRACT.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 37,
+   "link": "../research/2026-10-25/PI_SELECTED_PHASE_FORGE.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 38,
+   "link": "../research/2026-11-08/chronology_carry/crucible/EXPLICIT_INNOVATION.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 39,
+   "link": "../research/2026-11-08/three_channel_prime_tomography/BALANCED_EPOCH.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 41,
+   "link": "../research/2026-11-09/tenacious_d_haar/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 42,
+   "link": "../research/2026-11-09/pi_parity_pressure/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 43,
+   "link": "../research/2026-11-09/aphex_two_fiber_haar/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 44,
+   "link": "../research/2026-11-08/lambert_entropy_forge/THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 60,
+   "link": "archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 109,
+   "link": "../research/2026-11-09/aphex_haar_feedback/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 110,
+   "link": "../research/2026-11-09/aphex_two_fiber_haar/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 137,
+   "link": "../research/2026-11-09/pi_parity_pressure/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 151,
+   "link": "archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 153,
+   "link": "MAIN_XXII_GAMMA_OBSERVABLES.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 170,
+   "link": "../research/2026-11-10/main_xxiii/PARITY_BOUNDARY.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 177,
+   "link": "../research/2026-11-10/main_xxiii/MELLIN_AUTHENTICATION.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 183,
+   "link": "../research/2026-11-09/cayley_source_observer/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 185,
+   "link": "../research/2026-11-09/cayley_source_observer/ERRATA.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 193,
+   "link": "../research/2026-11-09/cayley_source_observer/AFFINE_SOURCE_ACTION.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 201,
+   "link": "../research/2026-11-09/cayley_source_observer/CAYLEY_PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 211,
+   "link": "../research/2026-11-09/cayley_source_observer/BOUNDARY_PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 231,
+   "link": "../research/2026-11-09/cayley_source_observer/NEXT.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 238,
+   "link": "../research/2026-11-10/omega_bbp_operational_completion/INVERSE_BETA_BBP_ROOT.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 242,
+   "link": "../research/2026-11-10/omega_bbp_operational_completion/OMEGA_HAAR_WAVELET.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 248,
+   "link": "../research/2026-11-10/omega_bbp_operational_completion/quantum_bridge/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 250,
+   "link": "../research/2026-11-10/main_xxiii/REVERSIBLE_BBP_ORACLE.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 257,
+   "link": "../research/2026-11-10/omega_bbp_operational_completion/intrinsic_carrier/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 259,
+   "link": "../research/2026-11-10/main_xxiii/HAMILTONIAN_ENDPOINT.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 263,
+   "link": "../research/2026-11-08/xi_cayley_prime_pinbed/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 265,
+   "link": "../research/2026-11-08/theta_extruded_interference/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 270,
+   "link": "RH_HANDOFF.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 272,
+   "link": "RESEARCH_HISTORY.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 273,
+   "link": "SUCC_MAIN_XXI_INTEGRATION_AUDIT_2026-11-07.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md",
+   "line": 274,
+   "link": "SUCC_MAIN_XXII_INTEGRATION_AUDIT_2026-11-09.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 5,
+   "link": "archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 6,
+   "link": "SUCC_MAIN_XXII_INTEGRATION_AUDIT_2026-11-09.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 7,
+   "link": "CLAIM_SUPPLEMENT_MAIN_XXII.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 25,
+   "link": "../observational_succ/duck_bbp.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 26,
+   "link": "../observational_succ/integer_bbp_carrier.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 27,
+   "link": "../observational_succ/selected_orbit.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 29,
+   "link": "../provenance/IMPORT_MANIFEST.json"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 36,
+   "link": "PI_FRONTIER_CONTRACT.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 37,
+   "link": "../research/2026-10-25/PI_SELECTED_PHASE_FORGE.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 38,
+   "link": "../research/2026-11-08/chronology_carry/crucible/EXPLICIT_INNOVATION.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 39,
+   "link": "../research/2026-11-08/three_channel_prime_tomography/BALANCED_EPOCH.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 41,
+   "link": "../research/2026-11-09/tenacious_d_haar/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 42,
+   "link": "../research/2026-11-09/pi_parity_pressure/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 43,
+   "link": "../research/2026-11-09/aphex_two_fiber_haar/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 44,
+   "link": "../research/2026-11-08/lambert_entropy_forge/THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 60,
+   "link": "archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 101,
+   "link": "../research/2026-11-09/aphex_haar_feedback/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 102,
+   "link": "../research/2026-11-09/aphex_two_fiber_haar/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 129,
+   "link": "../research/2026-11-09/pi_parity_pressure/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 143,
+   "link": "archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 145,
+   "link": "MAIN_XXII_GAMMA_OBSERVABLES.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 156,
+   "link": "MAIN_XXII_NEXT_ROUND.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 162,
+   "link": "../research/2026-11-08/xi_cayley_prime_pinbed/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 164,
+   "link": "../research/2026-11-08/theta_extruded_interference/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 169,
+   "link": "RH_HANDOFF.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 171,
+   "link": "RESEARCH_HISTORY.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 172,
+   "link": "SUCC_MAIN_XXI_INTEGRATION_AUDIT_2026-11-07.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXII_2026-11-09.md",
+   "line": 173,
+   "link": "SUCC_MAIN_XXII_INTEGRATION_AUDIT_2026-11-09.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 7,
+   "link": "SUCC_MAIN_XXIV_INTEGRATION_AUDIT_2026-11-11.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 8,
+   "link": "SUCC_MAIN_XXIV_INTEGRATION_MANIFEST_2026-11-11.json"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 9,
+   "link": "CLAIM_SUPPLEMENT_MAIN_XXIV.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 10,
+   "link": "archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 30,
+   "link": "../observational_succ/duck_bbp.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 31,
+   "link": "../observational_succ/integer_bbp_carrier.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 32,
+   "link": "../observational_succ/selected_orbit.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 36,
+   "link": "../provenance/IMPORT_MANIFEST.json"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 45,
+   "link": "../research/2026-11-10/circle_line_lr_observer/zero_anchor_identity/THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 57,
+   "link": "PI_FRONTIER_CONTRACT.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 84,
+   "link": "../research/2026-11-10/cursed_categories_dedekind_yoneda/CUT_YONEDA_THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 86,
+   "link": "../research/2026-11-10/cursed_categorical_computation/round_iii_dedekind/DEDEKIND_YONEDA.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 93,
+   "link": "../research/2026-11-10/circle_line_lr_observer/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 101,
+   "link": "../research/2026-11-10/aperiodic_circle_observer/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 105,
+   "link": "../research/2026-11-10/circle_line_lr_observer/height_shield/HEIGHT_SHIELD_THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 111,
+   "link": "../research/2026-11-10/zero_anchored_lambda_haar/COMPILER.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 112,
+   "link": "../research/2026-11-10/zero_anchored_lambda_haar/README_ALTERNATIVE_589.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 129,
+   "link": "../research/2026-11-10/basel_crt_omega_phasebridge/SIGNED_BASEL_TAUBERIAN.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 150,
+   "link": "MAIN_XXIV_HANDOFF.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 153,
+   "link": "../research/2026-11-10/zero_seed_microscope/MICROSCOPE_THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 178,
+   "link": "../research/2026-11-10/zero_anchored_lambda_haar/CONSTRUCTION.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 200,
+   "link": "../research/2026-11-10/zero_anchored_lambda_haar/BACKEND_PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 203,
+   "link": "../research/2026-11-10/circle_line_lr_observer/zero_anchor_identity/THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 230,
+   "link": "../research/2026-11-09/aphex_two_fiber_haar/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 242,
+   "link": "../research/2026-11-09/cayley_source_observer/BOUNDARY_PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 246,
+   "link": "../research/2026-11-10/basel_crt_omega_phasebridge/prime_archimedean/RATIO_FIBER_TORUS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 248,
+   "link": "../research/2026-11-10/basel_crt_omega_phasebridge/ratio_fiber_joinings/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 269,
+   "link": "archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 272,
+   "link": "../research/2026-11-10/gaussian_circle_long_lag/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 278,
+   "link": "../research/2026-11-10/basel_crt_omega_phasebridge/prime_archimedean/WEIL_PACKET_PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 285,
+   "link": "RH_HANDOFF.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 286,
+   "link": "MAIN_XXII_GAMMA_OBSERVABLES.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 287,
+   "link": "MAIN_XXIII_TOOL_ATLAS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md",
+   "line": 289,
+   "link": "MAIN_XXIV_HANDOFF.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 3,
+   "link": "CLAIM_SUPPLEMENT_MAIN_XXI.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 10,
+   "link": "../provenance/IMPORT_MANIFEST.json"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 11,
+   "link": "../observational_succ/duck_bbp.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 11,
+   "link": "../formal/duck_pi"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 12,
+   "link": "../research/2026-11-05/critical_carry_jets/CRITICAL_CARRY.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 14,
+   "link": "../observational_succ/selected_orbit.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 38,
+   "link": "../research/2026-11-05/critical_carry_jets/CRITICAL_CARRY.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 39,
+   "link": "../research/2026-11-03/renorm_transport/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 40,
+   "link": "../research/2026-11-05/history_shell/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 41,
+   "link": "../research/2026-11-05/main_xx_forge/front_b/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 42,
+   "link": "../research/2026-11-05/main_xx_forge/front_a/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 44,
+   "link": "../research/2026-11-05/main_xx_forge/front_c/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 45,
+   "link": "../research/2026-11-05/selected_orbit_final_pin/SELECTED_CARRY.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 46,
+   "link": "../research/2026-11-06/prime_frobenius_spectral/THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 47,
+   "link": "../research/2026-11-06/epoch_critical_transfer/THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 48,
+   "link": "../research/2026-11-07/golden_aperture_fejer/THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 49,
+   "link": "../research/2026-11-06/fejer_gamma_split/THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 50,
+   "link": "../research/2026-11-06/adelic_return_bridge/THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 81,
+   "link": "../research/2026-11-07/main_xxi_receipts/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 89,
+   "link": "../research/2026-11-05/prime_jet_reservoir"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 89,
+   "link": "../research/2026-11-05/prime_jet_volterra"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 90,
+   "link": "../research/2026-11-04/gamma_prybar"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 90,
+   "link": "../research/2026-11-04/critical_chirp_source"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 90,
+   "link": "../research/2026-11-04/gamma_pigeonhole"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 91,
+   "link": "../research/2026-11-04/operational_foundations"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 91,
+   "link": "../research/2026-11-04/source_sound_calculus"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 99,
+   "link": "../research/2026-11-05/zero_object_casimir"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 99,
+   "link": "../research/2026-11-05/unit_pair_bell"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 99,
+   "link": "../research/2026-11-05/infinite_qubit_field"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 99,
+   "link": "../research/2026-11-05/gamma_sphere_solenoid"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 99,
+   "link": "../research/2026-11-05/gauge_sphere_tower"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 99,
+   "link": "../research/2026-11-05/tau_saddle"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 116,
+   "link": "../research/2026-11-05/main_xx_forge/README.md#next-moonshot-three-experiments-ranked-by-how-sharply-they-separate-genuine-zero-seed-cancellation-from-coherent-wrong-seed-and-virtual-ensemble-effects"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 120,
+   "link": "PI_BRANCH_CURRENT_FRONTIER_2026-11-03.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 121,
+   "link": "PI_SELECTED_CATEGORICAL_FRONTIER.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 122,
+   "link": "PI_FRONTIER_CONTRACT.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 123,
+   "link": "PI_GEARBOX_ATLAS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 124,
+   "link": "../research/2026-11-03/selected_current_front/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 126,
+   "link": "SUCC_MAIN_XXI_INTEGRATION_AUDIT_2026-11-07.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXI_2026-11-09.md",
+   "line": 126,
+   "link": "SUCC_MAIN_XX_INTEGRATION_AUDIT_2026-11-05.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 10,
+   "link": "SUCC_MAIN_XXV_INTEGRATION_AUDIT_2026-11-12.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 11,
+   "link": "SUCC_MAIN_XXV_INTEGRATION_MANIFEST_2026-11-12.json"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 12,
+   "link": "CLAIM_SUPPLEMENT_MAIN_XXV.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 13,
+   "link": "archive/PI_NORMALITY_FRONTIER_MAIN_XXIV_2026-11-12.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 15,
+   "link": "SUCC_MAIN_XXIV_INTEGRATION_AUDIT_2026-11-11.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 16,
+   "link": "SUCC_MAIN_XXIV_INTEGRATION_MANIFEST_2026-11-11.json"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 17,
+   "link": "CLAIM_SUPPLEMENT_MAIN_XXIV.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 18,
+   "link": "archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 38,
+   "link": "../observational_succ/duck_bbp.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 39,
+   "link": "../observational_succ/integer_bbp_carrier.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 40,
+   "link": "../observational_succ/selected_orbit.py"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 44,
+   "link": "../provenance/IMPORT_MANIFEST.json"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 53,
+   "link": "../research/2026-11-10/circle_line_lr_observer/zero_anchor_identity/THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 65,
+   "link": "PI_FRONTIER_CONTRACT.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 94,
+   "link": "../research/2026-11-10/cursed_categories_dedekind_yoneda/CUT_YONEDA_THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 96,
+   "link": "../research/2026-11-10/cursed_categorical_computation/round_iii_dedekind/DEDEKIND_YONEDA.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 103,
+   "link": "../research/2026-11-10/circle_line_lr_observer/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 111,
+   "link": "../research/2026-11-10/aperiodic_circle_observer/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 115,
+   "link": "../research/2026-11-10/circle_line_lr_observer/height_shield/HEIGHT_SHIELD_THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 121,
+   "link": "../research/2026-11-10/zero_anchored_lambda_haar/COMPILER.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 122,
+   "link": "../research/2026-11-10/zero_anchored_lambda_haar/README_ALTERNATIVE_589.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 139,
+   "link": "../research/2026-11-10/basel_crt_omega_phasebridge/SIGNED_BASEL_TAUBERIAN.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 160,
+   "link": "MAIN_XXIV_HANDOFF.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 163,
+   "link": "../research/2026-11-10/zero_seed_microscope/MICROSCOPE_THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 188,
+   "link": "../research/2026-11-10/zero_anchored_lambda_haar/CONSTRUCTION.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 210,
+   "link": "../research/2026-11-10/zero_anchored_lambda_haar/BACKEND_PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 213,
+   "link": "../research/2026-11-10/circle_line_lr_observer/zero_anchor_identity/THEOREMS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 240,
+   "link": "../research/2026-11-09/aphex_two_fiber_haar/PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 252,
+   "link": "../research/2026-11-09/cayley_source_observer/BOUNDARY_PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 256,
+   "link": "../research/2026-11-10/basel_crt_omega_phasebridge/prime_archimedean/RATIO_FIBER_TORUS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 258,
+   "link": "../research/2026-11-10/basel_crt_omega_phasebridge/ratio_fiber_joinings/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 279,
+   "link": "archive/PI_NORMALITY_FRONTIER_MAIN_XXIII_2026-11-11.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 282,
+   "link": "../research/2026-11-10/gaussian_circle_long_lag/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 288,
+   "link": "../research/2026-11-10/basel_crt_omega_phasebridge/prime_archimedean/WEIL_PACKET_PROOFS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 295,
+   "link": "RH_HANDOFF.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 296,
+   "link": "MAIN_XXII_GAMMA_OBSERVABLES.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 297,
+   "link": "MAIN_XXIII_TOOL_ATLAS.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 303,
+   "link": "../research/2026-11-11/innovation_arithmetic_decoupling/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 304,
+   "link": "../research/2026-11-12/frontier_rungs/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 388,
+   "link": "MAIN_XXV_HANDOFF.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 389,
+   "link": "MAIN_XXIV_HANDOFF.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 394,
+   "link": "../research/2026-11-15/carry_quadrature_assault/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 411,
+   "link": "../research/2026-11-15/floor_volume_weaving/README.md"
+  },
+  {
+   "src": "docs/archive/PI_NORMALITY_FRONTIER_MAIN_XXV_2026-11-16.md",
+   "line": 428,
+   "link": "../research/2026-11-15/three_count_hail_mary/README.md"
+  },
+  {
+   "src": "docs/archive/README_POST_547_2026-11-09.md",
+   "line": 14,
+   "link": "docs/PI_NORMALITY_FRONTIER.md"
+  },
+  {
+   "src": "docs/archive/README_POST_547_2026-11-09.md",
+   "line": 17,
+   "link": "docs/CLAIM_SUPPLEMENT_MAIN_XXI.md"
+  },
+  {
+   "src": "docs/archive/README_POST_547_2026-11-09.md",
+   "line": 19,
+   "link": "docs/PI_BRANCH_CURRENT_FRONTIER_2026-11-03.md"
+  },
+  {
+   "src": "docs/archive/README_POST_547_2026-11-09.md",
+   "line": 22,
+   "link": "docs/PI_SELECTED_CATEGORICAL_FRONTIER.md"
+  },
+  {
+   "src": "docs/archive/README_POST_547_2026-11-09.md",
+   "line": 25,
+   "link": "docs/CLAIM_LEDGER.md"
+  },
+  {
+   "src": "docs/archive/README_POST_547_2026-11-09.md",
+   "line": 25,
+   "link": "docs/ARCHITECTURE.md"
+  },
+  {
+   "src": "docs/archive/README_POST_547_2026-11-09.md",
+   "line": 28,
+   "link": "docs/math_memory/INDEX.md"
+  },
+  {
+   "src": "docs/archive/README_POST_547_2026-11-09.md",
+   "line": 29,
+   "link": "docs/math_memory/RELATION_GRAPH.json"
+  },
+  {
+   "src": "docs/archive/README_POST_547_2026-11-09.md",
+   "line": 30,
+   "link": "docs/math_memory/CLAIM_CATALOG.json"
+  },
+  {
+   "src": "docs/archive/README_POST_547_2026-11-09.md",
+   "line": 31,
+   "link": "docs/math_memory/TOPIC_ATLAS.md"
+  },
+  {
+   "src": "docs/archive/README_POST_547_2026-11-09.md",
+   "line": 43,
+   "link": "research/2026-10-26/SELECTED_BRANCH_SYNTHESIS.md"
+  },
+  {
+   "src": "docs/archive/README_POST_547_2026-11-09.md",
+   "line": 44,
+   "link": "docs/CLAIM_SUPPLEMENT_SELECTED_BRANCH.md"
+  }
+ ]
+}

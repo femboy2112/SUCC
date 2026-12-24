@@ -16,6 +16,10 @@
 10. Public repository does not imply unlimited redistribution rights. Do not add a license absent the maintainer's explicit choice.
 11. Develop proposals through the steelman–crucible–verdict method in docs/METHOD.md: reconstruct the strongest faithful reading, test it adversarially with a receipt (a counterexample, a cited theorem, a ledger REFUTED entry, or a typed contradiction), and record a labeled verdict. A refutation without a receipt, or a status promotion without an independent proof, is not permitted.
 
+## Where to look
+
+Start at the routing table in [README.md](README.md). For "what have we already proved about X", read docs/integration/main_xxxii/CURRENT_FRONTIER.md, then query docs/integration/main_xxxii/MASTER_THEOREM_REGISTRY.json and open the cited source line; check docs/integration/main_xxxii/CLAIM_AUDIT.md before quoting a status. Retrieve original statements with `python docs/principia/registry.py --pr <origin> <ID>`.
+
 ## Required validation
 
 ~~~sh

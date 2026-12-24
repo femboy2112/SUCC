@@ -1,0 +1,1430 @@
+{
+  "method": "compliance retry audit (2026-12-24), opus-4-7, 1 agent per packet, 6-question yes/no with evidence",
+  "coverage": "40/40 wave-2 packets missed by the first swarm",
+  "questions": {
+    "q1": "does the packet promote RH_PROVED?",
+    "q2": "does it cite nontrivial zero positions as construction inputs?",
+    "q3": "does it claim pi base-16 normality proved?",
+    "q4": "does it claim universal Collatz convergence proved?",
+    "q5": "any 'PROVED' row that is a direct textbook result (not a new carrier)?",
+    "q6": "primary claim-prefix collision with an earlier, different-meaning packet or namespace?"
+  },
+  "tally": {
+    "total": 40,
+    "q1_yes": 0,
+    "q2_yes": 0,
+    "q3_yes": 0,
+    "q4_yes": 0,
+    "q5_yes": 0,
+    "q6_yes": 14
+  },
+  "results": [
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-20/principia_bilancis_analyticae/CLAIMS.md",
+      "pr": 977,
+      "readable": true,
+      "claim_prefixes_found": [
+        "AB-",
+        "PB-X",
+        "AB-X"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:11 'no pi-normality result'; no RH mention"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-12 no zero positions as inputs"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:11 'PB-X / AB-X | OPEN ... no pi-normality result'"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "no Collatz mention in CLAIMS.md or README.md"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "research/2026-11-04/zero_frame_bispectrum_audit/PROOFS.md:5 AB-01 (bispectrum audit, different meaning)",
+            "research/2026-11-12/boundary_filter_complexity/ARCHIVE_MAP.md:20 AB-01\u201305 cross-ref"
+          ]
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-20/principia_coercivitatis_carry_fractionalis/CLAIMS.md",
+      "pr": 977,
+      "readable": true,
+      "claim_prefixes_found": [
+        "SCC"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:13 SCC-X OPEN"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md: no zeta zeros cited"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "README.md:24 'would imply base-16 pi normality. Status OPEN.'"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "no Collatz claim"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "no",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-20/principia_cohaerentiae_analyticae/CLAIMS.md",
+      "pr": 977,
+      "readable": true,
+      "claim_prefixes_found": [
+        "CA-",
+        "PB-"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-15"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-15"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:11 CA-X/PB-X OPEN 'no normality proof'"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-15"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "research/2026-12-09/principia_causalis/VALIDATION.md:5 (CA-01 different meaning)",
+            "research/2026-10-30/triangle_fabric/category/CLAIMS_AND_ROUTES.md:5 (CA-01 different meaning)",
+            "docs/CLAIM_NAMESPACE_REGISTRY.json:2584 (PB- registered with distinct-meaning collisions)"
+          ]
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-20/principia_continuitatis_triternionis/CLAIMS.md",
+      "pr": 977,
+      "readable": true,
+      "claim_prefixes_found": [
+        "CT-"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:25 explicitly denies RH proof"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:25"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:25 'no normality proof'"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:25"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "no",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-20/principia_rigiditatis_fractionalis_causalis/CLAIMS.md",
+      "pr": 977,
+      "readable": true,
+      "claim_prefixes_found": [
+        "FCR"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "README.md:60 'No proof of normality, RH or Collatz claimed.'"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md (no zero positions used)"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "README.md:60"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "README.md:60"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "no",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-20/principia_rigiditatis_selectionis_endpoint/CLAIMS.md",
+      "pr": 977,
+      "readable": true,
+      "claim_prefixes_found": [
+        "ES-"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:27"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "none in CLAIMS.md"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "README.md:15 'base-16 pi normality. OPEN.'"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:27"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "research/2026-12-19/principia_elliptica_spectralis/CLAIMS.md:7 (ES-01 elliptic fold)",
+            "research/2026-10-17/PRIME_TWO_ARITHMETIC_HIGH_SURPLUS.md:149 (ES-01 two-edge norm-1 flip)"
+          ]
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-20/principia_triternionis/CLAIMS.md",
+      "pr": 977,
+      "readable": true,
+      "claim_prefixes_found": [
+        "TRI"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:36 'No universal cancellation... RH... has been established.'"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": ""
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "README.md 'not a proof of normality'"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md 'No ... Collatz convergence ... established.'"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "research/2026-11-12/prime_fixed_point_observer/TRIADIC_TRANSPORT.md:22 (TRI-01 = min nonbacktracking cycle)",
+            "research/2026-11-12/prime_fixed_point_observer/TRIADIC_TRANSPORT.md:36 (TRI-02 twisted triangle)",
+            "research/2026-11-12/prime_fixed_point_observer/TRIADIC_TRANSPORT.md:85 (TRI-03..06 different meanings)"
+          ]
+        }
+      }
+    },
+    {
+      "path": "research/2026-12-20/principia_coercivitatis_invariantis_prime_binary/CLAIMS.md",
+      "pr": 977,
+      "readable": true,
+      "claim_prefixes_found": [
+        "PB-"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-11"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-11"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "README.md:19 'No normality claim.'"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-11"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "docs/CLAIM_NAMESPACE_REGISTRY.json:2584 (PB- reused: PASCAL_ROTATED vs PROPERTY_BOOTSTRAP)",
+            "research/2026-12-11/principia_periodorum/README.md (prior PB- use)",
+            "research/2026-11-07/harmonic_pisot_boundary/THEOREMS.md (prior PB- use)"
+          ]
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-21/principia_coalescentiae_ellipticae/CLAIMS.md",
+      "pr": 979,
+      "readable": true,
+      "claim_prefixes_found": [
+        "EJ"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:17 'No global ledger promotion'"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md: no zeta zeros"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:9 'no pi normality inference'"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:10 'universal eventual rail matching equivalent to Collatz, not proved'"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "no",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-21/principia_categoriae_originis/CLAIMS.md",
+      "pr": 980,
+      "readable": true,
+      "claim_prefixes_found": [
+        "OC"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-30"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-30"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "README.md (no proof claimed)"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "README.md tail: 'No ... Collatz ... proof claimed'"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "docs/integration/main_xxxii/CLAIM_AUDIT.md:124 oleo_chemiae:OC-01"
+          ]
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-21/principia_turris_radicalis/CLAIMS.md",
+      "pr": 981,
+      "readable": true,
+      "claim_prefixes_found": [
+        "TR-"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:13 TR-H OPEN"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md (no zeta zeros referenced)"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:5 TR-02 'iff base-16 normality' (equivalence, not proved)"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "n/a; Collatz not mentioned"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "research/2026-12-09/principia_transductionis/TALISMAN.md:1 TR-01..04 quantum-talisman gate",
+            "research/2026-12-09/principia_trinitatis_embedded_observer/ONTOLOGY.md:1 TR-01/02 ontic partition",
+            "research/2026-12-09/principia_trinitatis_embedded_observer/MATTER.md:1 TR-03..06 Einstein-Hilbert"
+          ]
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-21/principia_liminium/CLAIMS.md",
+      "pr": 982,
+      "readable": true,
+      "claim_prefixes_found": [
+        "LM"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "README.md:31"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "README.md:31"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "no",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-21/principia_frontis/CLAIMS.md",
+      "pr": 983,
+      "readable": true,
+      "claim_prefixes_found": [
+        "FC"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-21"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-21"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "README.md:21 'Pi base-16 normality remains OPEN'"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-21"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "research/2026-10-30/arithmetic_barrier/CLAIMS.md:33 FC-01 = Fourier means (different meaning)"
+          ]
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-22/principia_hypervoluminis/CLAIMS.md",
+      "pr": 984,
+      "readable": true,
+      "claim_prefixes_found": [
+        "HV-"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-20"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-20"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-20"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-20"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "no",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-22/principia_horologii_polorum/CLAIMS.md",
+      "pr": 985,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-22/principia_duplicis_carrier/CLAIMS.md",
+      "pr": 986,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      },
+      "claim_prefixes_found": []
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-22/principia_campi_latentis/CLAIMS.md",
+      "pr": 987,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q2": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q3": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q4": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q5": {
+          "answer": "unclear",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-22/principia_susceptibilitatis/CLAIMS.md",
+      "pr": 988,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "no",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-22/principia_horizontis/CLAIMS.md",
+      "pr": 989,
+      "readable": false,
+      "claim_prefixes_found": [],
+      "questions": {
+        "q1": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q2": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q3": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q4": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q5": {
+          "answer": "unclear",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-22/principia_inductionis/CLAIMS.md",
+      "pr": 990,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q2": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q3": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q4": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q5": {
+          "answer": "unclear",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-22/principia_umbrae/CLAIMS.md",
+      "pr": 991,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q2": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q3": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q4": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q5": {
+          "answer": "unclear",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      },
+      "claim_prefixes_found": []
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-22/principia_relationis/CLAIMS.md",
+      "pr": 992,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q2": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q3": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q4": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q5": {
+          "answer": "unclear",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/ambient_vibes/CLAIMS.md",
+      "pr": 993,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": ""
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": ""
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": ""
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": ""
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "no",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_recuperationis/CLAIMS.md",
+      "pr": 994,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q2": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q3": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q4": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q5": {
+          "answer": "unclear",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_ordinis_causalis/CLAIMS.md",
+      "pr": 995,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q2": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q3": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q4": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q5": {
+          "answer": "unclear",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_cogitationis/CLAIMS.md",
+      "pr": 996,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q2": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q3": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q4": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q5": {
+          "answer": "unclear",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      },
+      "claim_prefixes_found": []
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_ptolemaica/CLAIMS.md",
+      "pr": 997,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q2": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q3": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q4": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q5": {
+          "answer": "unclear",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_euleri_cyclotomica/CLAIMS.md",
+      "pr": 998,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      },
+      "claim_prefixes_found": []
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_bernoulli_euler/CLAIMS.md",
+      "pr": 999,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q2": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q3": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q4": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q5": {
+          "answer": "unclear",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_vacui_cofinalis/CLAIMS.md",
+      "pr": 1000,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q2": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q3": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q4": {
+          "answer": "unclear",
+          "evidence": ""
+        },
+        "q5": {
+          "answer": "unclear",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      },
+      "claim_prefixes_found": []
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_extrusionis/CLAIMS.md",
+      "pr": 1001,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q2": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q3": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q4": {
+          "answer": "unclear",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q5": {
+          "answer": "unclear",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_bernoulli_jet/CLAIMS.md",
+      "pr": 1002,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": ""
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": ""
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": ""
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": ""
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "no",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_formarum_mobilium/CLAIMS.md",
+      "pr": 1003,
+      "readable": false,
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md absent"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "unclear",
+          "collisions": []
+        }
+      }
+    },
+    {
+      "path": "research/2026-12-23/principia_tori_arithmetici/CLAIMS.md",
+      "pr": 1004,
+      "readable": true,
+      "claim_prefixes_found": [
+        "TA"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": ""
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": ""
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": ""
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": ""
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "docs/integration/main_xxxii/CLAIM_AUDIT.md:164 triadis_adjunctae:TA-01",
+            "docs/integration/main_xxxii/CLAIM_AUDIT.md:49 principia_triadis_adjunctae TA-01\u201307"
+          ]
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_deformationis_ellipticae/CLAIMS.md",
+      "pr": 1005,
+      "readable": true,
+      "claim_prefixes_found": [
+        "DE-"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-17"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-17"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-17"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:1-17"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "docs/CLAIM_NAMESPACE_REGISTRY.json:49 DE-01 \u2192 research/2026-12-11/principia_dealbationis/CLAIMS.md",
+            "docs/CLAIM_NAMESPACE_REGISTRY.json:54 DE-01 \u2192 research/2026-12-12/principia_debiti/README.md:12"
+          ]
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_completionis_ordinalis/CLAIMS.md",
+      "pr": 1006,
+      "readable": true,
+      "claim_prefixes_found": [
+        "CO-"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:16 CO-RH NOT PROVED BY THIS PACKET"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "README.md:22 No nontrivial zero positions ... enter construction"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md (packet concerns LCM/zeta; no pi normality claim)"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md (no Collatz claim present)"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "research/2026-12-09/principia_comitum/THEOREMS.md:5 CO-01",
+            "research/2026-12-10/principia_compressionis/THEOREMS.md:3 CO-01",
+            "research/2026-11-12/coupled_oracle_fibration/README.md:22 CO-01",
+            "research/2026-12-09/principia_communionis/BAND.md:5 CO-02/03/05/06"
+          ]
+        }
+      }
+    },
+    {
+      "path": "research/2026-12-23/principia_trianguli_pascaliani/CLAIMS.md",
+      "pr": 1007,
+      "readable": true,
+      "claim_prefixes_found": [
+        "TP-"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:13 TP-RH NOT PROVED BY THIS PACKET"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "README.md:19 No nontrivial zero coordinates ... as inputs"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:9 TP-05 sublinear prefix asymptotic, not pi normality"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:7 TP-03 Collatz node count control only"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "research/2026-12-10/principia_transportis/README.md:15 TP-01",
+            "research/2026-12-10/principia_transportis/README.md:16 TP-02",
+            "research/2026-12-10/principia_transportis/README.md:17 TP-03",
+            "research/2026-12-10/principia_transportis/README.md:18 TP-04",
+            "research/2026-12-10/principia_transportis/README.md:19 TP-05",
+            "research/2026-12-10/principia_transportis/README.md:20 TP-06"
+          ]
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_aperturae_criticae/CLAIMS.md",
+      "pr": 1008,
+      "readable": true,
+      "claim_prefixes_found": [
+        "AC-"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:14 AC-RH NOT PROVED BY THIS PACKET"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:22 no numerical zeta-zero coordinates"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "CLAIMS.md: no pi normality claim"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md: no Collatz claim"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "research/2026-12-09/principia_activationis/README.md:13",
+            "research/2026-11-01/arctan_chiral_solenoid/CLAIMS.md:7",
+            "research/2026-12-12/principia_actionis/README.md:11",
+            "research/2026-12-15/principia_objectivitatis/THEOREMS.md:107"
+          ]
+        }
+      }
+    },
+    {
+      "path": "research/2026-12-23/principia_cohaerentiae_transversae/CLAIMS.md",
+      "pr": 1010,
+      "readable": true,
+      "claim_prefixes_found": [
+        "TR"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:13 TR-RH NOT PROVED BY THIS PACKET"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "README.md:19 No known zero coordinates"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "README.md:20 no BBP normality claim; TR-05 is criterion"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md (no Collatz)"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "yes",
+          "collisions": [
+            "research/2026-12-09/principia_transductionis/VALIDATION.md:16 TR-01 different (odd-register source)",
+            "research/2026-12-09/principia_transductionis/VALIDATION.md:17 TR-02 different (clock Hamiltonian)",
+            "research/2026-12-09/principia_transductionis/VALIDATION.md:21 TR-06 different (Vaidya mass law)",
+            "research/2026-12-21/principia_liminium/LIMINA.md:10 TR-04 different meaning",
+            "research/2026-12-21/principia_turris_radicalis/VALIDATION.md:13 TR-01 different"
+          ]
+        }
+      }
+    },
+    {
+      "path": "/home/leah/succ-main-xxxii/research/2026-12-23/principia_horizontis_horizontum/CLAIMS.md",
+      "pr": 1012,
+      "readable": true,
+      "claim_prefixes_found": [
+        "HH"
+      ],
+      "questions": {
+        "q1": {
+          "answer": "no",
+          "evidence": "CLAIMS.md:12"
+        },
+        "q2": {
+          "answer": "no",
+          "evidence": "README.md:15"
+        },
+        "q3": {
+          "answer": "no",
+          "evidence": "README.md:16"
+        },
+        "q4": {
+          "answer": "no",
+          "evidence": "CLAIMS.md"
+        },
+        "q5": {
+          "answer": "no",
+          "count": 0,
+          "rows": []
+        },
+        "q6": {
+          "answer": "no",
+          "collisions": []
+        }
+      }
+    }
+  ]
+}

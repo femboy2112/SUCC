@@ -1,0 +1,969 @@
+{
+  "BBP_gauge": {
+    "denominator_odd": true,
+    "distinct_fixed_readouts": 40,
+    "mutated_final_state": 0,
+    "origin": 0,
+    "steps": 40
+  },
+  "interpretation": "Finite controls and exact identities; no universal coverage, pi normality or Collatz claim.",
+  "singleton": {
+    "boundary": {
+      "2": 1,
+      "3": -1
+    },
+    "fiber": [
+      "point",
+      0
+    ],
+    "left": [
+      9,
+      2
+    ],
+    "right": [
+      8,
+      2
+    ]
+  },
+  "statistical_controls": {
+    "debruijn": {
+      "nonzero_defects": 0,
+      "transport": {
+        "count": 256,
+        "matched": 256,
+        "omitted": 0
+      }
+    },
+    "periodic": {
+      "nonzero_defects": 30,
+      "transport": {
+        "count": 256,
+        "matched": 0,
+        "omitted": 256
+      }
+    },
+    "zero": {
+      "nonzero_defects": 2,
+      "transport": {
+        "count": 256,
+        "matched": 0,
+        "omitted": 256
+      }
+    }
+  },
+  "whole_chart": {
+    "left": [
+      [
+        32,
+        5
+      ],
+      [
+        48,
+        8
+      ],
+      [
+        24,
+        4
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        9,
+        2
+      ]
+    ],
+    "right": [
+      [
+        16,
+        3
+      ],
+      [
+        24,
+        5
+      ],
+      [
+        36,
+        8
+      ],
+      [
+        18,
+        4
+      ],
+      [
+        9,
+        2
+      ]
+    ]
+  },
+  "whole_cylinder_search": [
+    {
+      "covered": 0,
+      "depth": 1,
+      "examples": [],
+      "modulus": 2,
+      "new": 0
+    },
+    {
+      "covered": 0,
+      "depth": 2,
+      "examples": [],
+      "modulus": 4,
+      "new": 0
+    },
+    {
+      "covered": 0,
+      "depth": 3,
+      "examples": [],
+      "modulus": 8,
+      "new": 0
+    },
+    {
+      "covered": 1,
+      "depth": 4,
+      "examples": [
+        {
+          "endpoint": [
+            9,
+            2
+          ],
+          "left_word": [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "residue": 3,
+          "right_word": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "modulus": 16,
+      "new": 1
+    },
+    {
+      "covered": 3,
+      "depth": 5,
+      "examples": [
+        {
+          "endpoint": [
+            27,
+            20
+          ],
+          "left_word": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "residue": 23,
+          "right_word": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "modulus": 32,
+      "new": 1
+    },
+    {
+      "covered": 8,
+      "depth": 6,
+      "examples": [
+        {
+          "endpoint": [
+            81,
+            20
+          ],
+          "left_word": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "residue": 15,
+          "right_word": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            27,
+            11
+          ],
+          "left_word": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "residue": 25,
+          "right_word": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "modulus": 64,
+      "new": 2
+    },
+    {
+      "covered": 19,
+      "depth": 7,
+      "examples": [
+        {
+          "endpoint": [
+            27,
+            11
+          ],
+          "left_word": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "residue": 50,
+          "right_word": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            81,
+            47
+          ],
+          "left_word": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "residue": 73,
+          "right_word": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            243,
+            182
+          ],
+          "left_word": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "residue": 95,
+          "right_word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "modulus": 128,
+      "new": 3
+    },
+    {
+      "covered": 42,
+      "depth": 8,
+      "examples": [
+        {
+          "endpoint": [
+            81,
+            11
+          ],
+          "left_word": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "residue": 33,
+          "right_word": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            729,
+            182
+          ],
+          "left_word": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "residue": 63,
+          "right_word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            243,
+            101
+          ],
+          "left_word": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "residue": 105,
+          "right_word": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "modulus": 256,
+      "new": 4
+    },
+    {
+      "covered": 91,
+      "depth": 9,
+      "examples": [
+        {
+          "endpoint": [
+            81,
+            11
+          ],
+          "left_word": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "residue": 66,
+          "right_word": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            243,
+            47
+          ],
+          "left_word": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "residue": 97,
+          "right_word": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            243,
+            101
+          ],
+          "left_word": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "residue": 210,
+          "right_word": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "modulus": 512,
+      "new": 7
+    },
+    {
+      "covered": 194,
+      "depth": 10,
+      "examples": [
+        {
+          "endpoint": [
+            243,
+            38
+          ],
+          "left_word": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "residue": 158,
+          "right_word": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            243,
+            47
+          ],
+          "left_word": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "residue": 194,
+          "right_word": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            6561,
+            1640
+          ],
+          "left_word": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "residue": 255,
+          "right_word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "modulus": 1024,
+      "new": 12
+    },
+    {
+      "covered": 409,
+      "depth": 11,
+      "examples": [
+        {
+          "endpoint": [
+            729,
+            47
+          ],
+          "left_word": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "residue": 129,
+          "right_word": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            243,
+            38
+          ],
+          "left_word": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "residue": 315,
+          "right_word": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "endpoint": [
+            243,
+            38
+          ],
+          "left_word": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "residue": 316,
+          "right_word": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "modulus": 2048,
+      "new": 21
+    },
+    {
+      "covered": 855,
+      "depth": 12,
+      "examples": [
+        {
+          "endpoint": [
+            729,
+            47
+          ],
+          "left_word": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "residue": 258,
+          "right_word": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            729,
+            92
+          ],
+          "left_word": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "residue": 513,
+          "right_word": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            2187,
+            344
+          ],
+          "left_word": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "residue": 641,
+          "right_word": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "modulus": 4096,
+      "new": 37
+    },
+    {
+      "covered": 1776,
+      "depth": 13,
+      "examples": [
+        {
+          "endpoint": [
+            729,
+            38
+          ],
+          "left_word": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "residue": 421,
+          "right_word": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            729,
+            47
+          ],
+          "left_word": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "residue": 518,
+          "right_word": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "endpoint": [
+            729,
+            47
+          ],
+          "left_word": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "residue": 521,
+          "right_word": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "modulus": 8192,
+      "new": 66
+    }
+  ]
+}

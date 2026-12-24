@@ -1,0 +1,80 @@
+{
+  "conditional_green": [
+    {
+      "J": "64253/445638",
+      "M": 1,
+      "deck1": "64253/114083328",
+      "deck2": "64253/29205331968",
+      "mixed_kick_loss": "38815/2236928"
+    },
+    {
+      "J": "233/1542",
+      "M": 2,
+      "deck1": "233/394752",
+      "deck2": "233/101056512",
+      "mixed_kick_loss": "2767/131584"
+    },
+    {
+      "J": "1/6",
+      "M": 4,
+      "deck1": "1/1536",
+      "deck2": "1/393216",
+      "mixed_kick_loss": "15/512"
+    }
+  ],
+  "finite_subdeck_prefix_controls": 4,
+  "graph_clock_period": 4,
+  "kicked": [
+    {
+      "carry_equal": true,
+      "j": 1,
+      "n": 1,
+      "z": 1,
+      "zp": 2
+    },
+    {
+      "carry_equal": true,
+      "j": -7,
+      "n": 3,
+      "z": 15,
+      "zp": 8
+    },
+    {
+      "carry_equal": true,
+      "j": 8,
+      "n": 17,
+      "z": 1,
+      "zp": 9
+    },
+    {
+      "carry_equal": true,
+      "j": 3,
+      "n": 18,
+      "z": 14,
+      "zp": 1
+    },
+    {
+      "carry_equal": true,
+      "j": 16,
+      "n": 55,
+      "z": 11,
+      "zp": 11
+    },
+    {
+      "carry_equal": true,
+      "j": 15,
+      "n": 97,
+      "z": 1,
+      "zp": 0
+    },
+    {
+      "carry_equal": true,
+      "j": -2,
+      "n": 180,
+      "z": 12,
+      "zp": 10
+    }
+  ],
+  "max_green": "1/6",
+  "native_impulse_rows": 180
+}

@@ -1,0 +1,1000 @@
+{
+  "controls": {
+    "coherent": {
+      "center_folded": "1/1350",
+      "center_green": "1/6",
+      "center_transverse": "112/675"
+    },
+    "constant": {
+      "center_folded": "1/1350",
+      "center_green": "1/1350",
+      "center_transverse": "0"
+    },
+    "product": {
+      "center_folded": "19/66150",
+      "center_green": "19/66150",
+      "center_transverse": "0"
+    },
+    "reinforce": {
+      "center_folded": "1/1350",
+      "center_green": "1/1350",
+      "center_transverse": "0"
+    }
+  },
+  "euler_factors": [
+    {
+      "D": 15,
+      "K": 16,
+      "fold_mean": "128/3375",
+      "uniform_bound": "319/3375"
+    },
+    {
+      "D": 15,
+      "K": 31,
+      "fold_mean": "6833/104625",
+      "uniform_bound": "319/3375"
+    },
+    {
+      "D": 5,
+      "K": 16,
+      "fold_mean": "23/125",
+      "uniform_bound": "29/125"
+    },
+    {
+      "D": 225,
+      "K": 40,
+      "fold_mean": "6719/9871875",
+      "uniform_bound": "1043/151875"
+    },
+    {
+      "D": 81,
+      "K": 19,
+      "fold_mean": "457/373977",
+      "uniform_bound": "323/19683"
+    }
+  ],
+  "full_receipt_gzip_sha256": "43c93592d544447c44c24fc5439578e20b1ef143d92e59d836dafc27df682e87",
+  "full_receipt_parts": [
+    {
+      "bytes": 40000,
+      "file": "FULL_RECEIPT.json.gz.part-00",
+      "sha256": "f27021d470ca5a4f653df88cc4af0fd00bd41d0da7c9d5137d2d50ffbab9d9a0"
+    },
+    {
+      "bytes": 40000,
+      "file": "FULL_RECEIPT.json.gz.part-01",
+      "sha256": "92dc6c3924ee1fcdc490a77d8a6e5de9e13c864d8128e0d1dd62154f253f5570"
+    },
+    {
+      "bytes": 40000,
+      "file": "FULL_RECEIPT.json.gz.part-02",
+      "sha256": "36a8216633f1b2d17a44370cdcc8e83b3942d5cb92089d3f523019a1aa208975"
+    },
+    {
+      "bytes": 19966,
+      "file": "FULL_RECEIPT.json.gz.part-03",
+      "sha256": "a5c7f4898d5533e962d249b844ecafa11ce077baa336ba1692951f68731f6ffb"
+    }
+  ],
+  "full_receipt_raw_sha256": "b5c639691fd7d4e25110ebe5a5daf6a63aebb402139a6b9b9253853820cddb63",
+  "native": [
+    {
+      "K": 4,
+      "L": 225,
+      "M": 16,
+      "atoms": [
+        {
+          "L": 9,
+          "a": 1,
+          "fold_modulus": 3,
+          "g": 3,
+          "initial": 23,
+          "multiplier": 11,
+          "numerator": 8,
+          "offset": 2,
+          "p": 3,
+          "q": 27,
+          "s": 3,
+          "tick": 38
+        },
+        {
+          "L": 25,
+          "a": 1,
+          "fold_modulus": 5,
+          "g": 5,
+          "initial": 108,
+          "multiplier": 13,
+          "numerator": 113,
+          "offset": 3,
+          "p": 5,
+          "q": 125,
+          "s": 3,
+          "tick": 204
+        }
+      ],
+      "bank": [],
+      "coercive_window_J_upper": 55075288817,
+      "fold_mean": "7/675",
+      "fold_modulus": 15,
+      "mean_transverse_upper": 1101666744,
+      "offset": 0,
+      "pairs": [
+        {
+          "exceeds_pure_ceiling": true,
+          "folded": [
+            2427727,
+            2428363
+          ],
+          "folded_trace": [
+            -20530754,
+            -20530435
+          ],
+          "green": [
+            1697058777,
+            1697068304
+          ],
+          "i": 0,
+          "j": 1,
+          "m": 15,
+          "pure_ceiling": "1/1350",
+          "pure_coset_size": 15,
+          "pure_green": "1/1350",
+          "signed_trace": [
+            -6996667569,
+            -6996662805
+          ],
+          "transverse": [
+            1694630414,
+            1694640576
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            4846567,
+            4847182
+          ],
+          "folded_trace": [
+            -37814340,
+            -37814032
+          ],
+          "green": [
+            393633563,
+            393642781
+          ],
+          "i": 0,
+          "j": 2,
+          "m": 15,
+          "pure_ceiling": "1/1350",
+          "pure_coset_size": 15,
+          "pure_green": "1/1350",
+          "signed_trace": [
+            4766875084,
+            4766879694
+          ],
+          "transverse": [
+            388786381,
+            388796214
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            26714965,
+            26716756
+          ],
+          "folded_trace": [
+            67707957,
+            67708852
+          ],
+          "green": [
+            633680976,
+            633689923
+          ],
+          "i": 0,
+          "j": 3,
+          "m": 5,
+          "pure_ceiling": "1/150",
+          "pure_coset_size": 5,
+          "pure_green": "1/150",
+          "signed_trace": [
+            6170746264,
+            6170750739
+          ],
+          "transverse": [
+            606964221,
+            606974958
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": true,
+          "folded": [
+            2433370,
+            2433962
+          ],
+          "folded_trace": [
+            -21369530,
+            -21369234
+          ],
+          "green": [
+            1838791176,
+            1838800038
+          ],
+          "i": 1,
+          "j": 2,
+          "m": 15,
+          "pure_ceiling": "1/1350",
+          "pure_coset_size": 15,
+          "pure_green": "1/1350",
+          "signed_trace": [
+            -7851801720,
+            -7851797289
+          ],
+          "transverse": [
+            1836357215,
+            1836366667
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            4880588,
+            4881162
+          ],
+          "folded_trace": [
+            -37915501,
+            -37915214
+          ],
+          "green": [
+            355984382,
+            355992973
+          ],
+          "i": 1,
+          "j": 3,
+          "m": 15,
+          "pure_ceiling": "1/1350",
+          "pure_coset_size": 15,
+          "pure_green": "1/1350",
+          "signed_trace": [
+            4620884853,
+            4620889149
+          ],
+          "transverse": [
+            351103220,
+            351112384
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": true,
+          "folded": [
+            2384191,
+            2384744
+          ],
+          "folded_trace": [
+            -21041119,
+            -21040842
+          ],
+          "green": [
+            1734485574,
+            1734493856
+          ],
+          "i": 2,
+          "j": 3,
+          "m": 15,
+          "pure_ceiling": "1/1350",
+          "pure_coset_size": 15,
+          "pure_green": "1/1350",
+          "signed_trace": [
+            -7162410290,
+            -7162406149
+          ],
+          "transverse": [
+            1732100831,
+            1732109665
+          ]
+        }
+      ],
+      "phase": {
+        "exceeds_pure_ceiling": true,
+        "folded": [
+          5182,
+          5205
+        ],
+        "folded_trace": [
+          64182,
+          64194
+        ],
+        "green": [
+          626456747,
+          626461689
+        ],
+        "m": 225,
+        "pure_ceiling": "1/303750",
+        "signed_trace": [
+          470796784,
+          470799256
+        ],
+        "transverse": [
+          626451542,
+          626456506
+        ]
+      },
+      "phase_axis_costs": [
+        {
+          "cost": [
+            150532275132,
+            150532280074
+          ],
+          "m": 9,
+          "p": 3
+        },
+        {
+          "cost": [
+            161804699082,
+            161804704024
+          ],
+          "m": 25,
+          "p": 5
+        }
+      ],
+      "raw_count": 228,
+      "raw_rows_sha256": "65c50d2c0cf374dec1165213d5433c0d6c82bed19b897914be69d72300c88402",
+      "signed_window_J_upper": 43090362263,
+      "start": 220,
+      "uniform_euler_bound": "319/3375"
+    },
+    {
+      "K": 4,
+      "L": 75,
+      "M": 144,
+      "atoms": [
+        {
+          "L": 3,
+          "a": 3,
+          "fold_modulus": 1,
+          "g": 27,
+          "initial": 76,
+          "multiplier": 1,
+          "numerator": 61,
+          "offset": 22,
+          "p": 3,
+          "q": 81,
+          "s": 4,
+          "tick": 11
+        },
+        {
+          "L": 25,
+          "a": 1,
+          "fold_modulus": 5,
+          "g": 5,
+          "initial": 118,
+          "multiplier": 13,
+          "numerator": 113,
+          "offset": 3,
+          "p": 5,
+          "q": 125,
+          "s": 3,
+          "tick": 204
+        }
+      ],
+      "bank": [
+        [
+          3,
+          1
+        ]
+      ],
+      "coercive_window_J_upper": 73794306388,
+      "fold_mean": "1/25",
+      "fold_modulus": 5,
+      "mean_transverse_upper": 4850791375,
+      "offset": 0,
+      "pairs": [
+        {
+          "exceeds_pure_ceiling": true,
+          "folded": [
+            86845458,
+            86846003
+          ],
+          "folded_trace": [
+            554599331,
+            554599604
+          ],
+          "green": [
+            9721743546,
+            9721746271
+          ],
+          "i": 0,
+          "j": 1,
+          "m": 5,
+          "pure_ceiling": "1/150",
+          "pure_coset_size": 5,
+          "pure_green": "1/150",
+          "signed_trace": [
+            8615541144,
+            8615542507
+          ],
+          "transverse": [
+            9634897543,
+            9634900812
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            55423913,
+            55424417
+          ],
+          "folded_trace": [
+            -14174739,
+            -14174486
+          ],
+          "green": [
+            1137125813,
+            1137128331
+          ],
+          "i": 0,
+          "j": 2,
+          "m": 5,
+          "pure_ceiling": "1/150",
+          "pure_coset_size": 5,
+          "pure_green": "1/150",
+          "signed_trace": [
+            -3612630684,
+            -3612629425
+          ],
+          "transverse": [
+            1081701396,
+            1081704418
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            91955095,
+            91955575
+          ],
+          "folded_trace": [
+            -439691925,
+            -439691684
+          ],
+          "green": [
+            838839450,
+            838841848
+          ],
+          "i": 0,
+          "j": 3,
+          "m": 5,
+          "pure_ceiling": "1/150",
+          "pure_coset_size": 5,
+          "pure_green": "1/150",
+          "signed_trace": [
+            -3090414879,
+            -3090413679
+          ],
+          "transverse": [
+            746883875,
+            746886752
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": true,
+          "folded": [
+            90017087,
+            90017507
+          ],
+          "folded_trace": [
+            571366280,
+            571366491
+          ],
+          "green": [
+            8502181025,
+            8502183122
+          ],
+          "i": 1,
+          "j": 2,
+          "m": 5,
+          "pure_ceiling": "1/150",
+          "pure_coset_size": 5,
+          "pure_green": "1/150",
+          "signed_trace": [
+            6707883279,
+            6707884328
+          ],
+          "transverse": [
+            8412163518,
+            8412166034
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            56018232,
+            56018629
+          ],
+          "folded_trace": [
+            7941328,
+            7941527
+          ],
+          "green": [
+            877162671,
+            877164648
+          ],
+          "i": 1,
+          "j": 3,
+          "m": 5,
+          "pure_ceiling": "1/150",
+          "pure_coset_size": 5,
+          "pure_green": "1/150",
+          "signed_trace": [
+            -3006207384,
+            -3006206395
+          ],
+          "transverse": [
+            821144043,
+            821146415
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": true,
+          "folded": [
+            92071960,
+            92072315
+          ],
+          "folded_trace": [
+            563342101,
+            563342279
+          ],
+          "green": [
+            8500014007,
+            8500015778
+          ],
+          "i": 2,
+          "j": 3,
+          "m": 5,
+          "pure_ceiling": "1/150",
+          "pure_coset_size": 5,
+          "pure_green": "1/150",
+          "signed_trace": [
+            5422187938,
+            5422188824
+          ],
+          "transverse": [
+            8407941693,
+            8407943818
+          ]
+        }
+      ],
+      "phase": {
+        "exceeds_pure_ceiling": true,
+        "folded": [
+          288113,
+          288135
+        ],
+        "folded_trace": [
+          -1791542,
+          -1791530
+        ],
+        "green": [
+          2513860912,
+          2513862485
+        ],
+        "m": 75,
+        "pure_ceiling": "1/33750",
+        "signed_trace": [
+          8537544675,
+          8537545462
+        ],
+        "transverse": [
+          2513572777,
+          2513574371
+        ]
+      },
+      "phase_axis_costs": [
+        {
+          "cost": [
+            111682194798,
+            111682196371
+          ],
+          "m": 3,
+          "p": 3
+        },
+        {
+          "cost": [
+            160470609545,
+            160470611118
+          ],
+          "m": 25,
+          "p": 5
+        }
+      ],
+      "raw_count": 78,
+      "raw_rows_sha256": "53986984c4e3ff65c2f9422a5fbb3d6526c6f48f36975a8465b0d25cb6df1921",
+      "signed_window_J_upper": 50089010738,
+      "start": 348,
+      "uniform_euler_bound": "29/125"
+    },
+    {
+      "K": 5,
+      "L": 45,
+      "M": 16,
+      "atoms": [
+        {
+          "L": 9,
+          "a": 1,
+          "fold_modulus": 3,
+          "g": 3,
+          "initial": 11,
+          "multiplier": 11,
+          "numerator": 8,
+          "offset": 2,
+          "p": 3,
+          "q": 27,
+          "s": 3,
+          "tick": 38
+        },
+        {
+          "L": 5,
+          "a": 1,
+          "fold_modulus": 1,
+          "g": 5,
+          "initial": 19,
+          "multiplier": 1,
+          "numerator": 19,
+          "offset": 4,
+          "p": 5,
+          "q": 25,
+          "s": 2,
+          "tick": 4
+        }
+      ],
+      "bank": [],
+      "coercive_window_J_upper": 102510900980,
+      "fold_mean": "13/45",
+      "fold_modulus": 3,
+      "mean_transverse_upper": 1027456329,
+      "offset": 45,
+      "pairs": [
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            172870894,
+            172873189
+          ],
+          "folded_trace": [
+            -823067933,
+            -823066785
+          ],
+          "green": [
+            1359729970,
+            1359736854
+          ],
+          "i": 0,
+          "j": 1,
+          "m": 3,
+          "pure_ceiling": "1/54",
+          "pure_coset_size": 3,
+          "pure_green": "1/54",
+          "signed_trace": [
+            5674085799,
+            5674089241
+          ],
+          "transverse": [
+            1186856781,
+            1186865960
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            294464465,
+            294466728
+          ],
+          "folded_trace": [
+            -399384696,
+            -399383565
+          ],
+          "green": [
+            1807528798,
+            1807535582
+          ],
+          "i": 0,
+          "j": 2,
+          "m": 3,
+          "pure_ceiling": "1/54",
+          "pure_coset_size": 3,
+          "pure_green": "1/54",
+          "signed_trace": [
+            -190859161,
+            -190855768
+          ],
+          "transverse": [
+            1513062071,
+            1513071116
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            2447866604,
+            2447873293
+          ],
+          "folded_trace": [
+            -10537045760,
+            -10537042415
+          ],
+          "green": [
+            2447866604,
+            2447873293
+          ],
+          "i": 0,
+          "j": 3,
+          "m": 1,
+          "pure_ceiling": "1/6",
+          "pure_coset_size": 1,
+          "pure_green": "1/6",
+          "signed_trace": [
+            -10537045760,
+            -10537042415
+          ],
+          "transverse": [
+            0,
+            0
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            133020057,
+            133022257
+          ],
+          "folded_trace": [
+            321233150,
+            321234250
+          ],
+          "green": [
+            2028447808,
+            2028454406
+          ],
+          "i": 0,
+          "j": 4,
+          "m": 3,
+          "pure_ceiling": "1/54",
+          "pure_coset_size": 3,
+          "pure_green": "1/54",
+          "signed_trace": [
+            -11448428486,
+            -11448425187
+          ],
+          "transverse": [
+            1895425552,
+            1895434349
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            185196199,
+            185198426
+          ],
+          "folded_trace": [
+            -1076057157,
+            -1076056043
+          ],
+          "green": [
+            1445308829,
+            1445315509
+          ],
+          "i": 1,
+          "j": 2,
+          "m": 3,
+          "pure_ceiling": "1/54",
+          "pure_coset_size": 3,
+          "pure_green": "1/54",
+          "signed_trace": [
+            739890126,
+            739893466
+          ],
+          "transverse": [
+            1260110404,
+            1260119309
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            303306616,
+            303308812
+          ],
+          "folded_trace": [
+            -472869763,
+            -472868665
+          ],
+          "green": [
+            1847253843,
+            1847260427
+          ],
+          "i": 1,
+          "j": 3,
+          "m": 3,
+          "pure_ceiling": "1/54",
+          "pure_coset_size": 3,
+          "pure_green": "1/54",
+          "signed_trace": [
+            -472752349,
+            -472749057
+          ],
+          "transverse": [
+            1543945032,
+            1543953810
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            2283923729,
+            2283930222
+          ],
+          "folded_trace": [
+            -8397829165,
+            -8397825918
+          ],
+          "green": [
+            2283923729,
+            2283930222
+          ],
+          "i": 1,
+          "j": 4,
+          "m": 1,
+          "pure_ceiling": "1/6",
+          "pure_coset_size": 1,
+          "pure_green": "1/6",
+          "signed_trace": [
+            -8397829165,
+            -8397825918
+          ],
+          "transverse": [
+            0,
+            0
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            187938911,
+            187941073
+          ],
+          "folded_trace": [
+            -950337345,
+            -950336264
+          ],
+          "green": [
+            1238619394,
+            1238625878
+          ],
+          "i": 2,
+          "j": 3,
+          "m": 3,
+          "pure_ceiling": "1/54",
+          "pure_coset_size": 3,
+          "pure_green": "1/54",
+          "signed_trace": [
+            -3706038330,
+            -3706035088
+          ],
+          "transverse": [
+            1050678321,
+            1050686966
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            274655368,
+            274657499
+          ],
+          "folded_trace": [
+            -580869069,
+            -580868002
+          ],
+          "green": [
+            1461399117,
+            1461405510
+          ],
+          "i": 2,
+          "j": 4,
+          "m": 3,
+          "pure_ceiling": "1/54",
+          "pure_coset_size": 3,
+          "pure_green": "1/54",
+          "signed_trace": [
+            1204830676,
+            1204833873
+          ],
+          "transverse": [
+            1186741618,
+            1186750142
+          ]
+        },
+        {
+          "exceeds_pure_ceiling": false,
+          "folded": [
+            263737670,
+            263739770
+          ],
+          "folded_trace": [
+            -1175482776,
+            -1175481725
+          ],
+          "green": [
+            901413007,
+            901419305
+          ],
+          "i": 3,
+          "j": 4,
+          "m": 3,
+          "pure_ceiling": "1/54",
+          "pure_coset_size": 3,
+          "pure_green": "1/54",
+          "signed_trace": [
+            -868084933,
+            -868081784
+          ],
+          "transverse": [
+            637673238,
+            637681634
+          ]
+        }
+      ],
+      "phase": {
+        "exceeds_pure_ceiling": true,
+        "folded": [
+          851781,
+          851860
+        ],
+        "folded_trace": [
+          5557043,
+          5557083
+        ],
+        "green": [
+          3419491595,
+          3419495090
+        ],
+        "m": 45,
+        "pure_ceiling": "1/12150",
+        "signed_trace": [
+          -16258091873,
+          -16258090125
+        ],
+        "transverse": [
+          3418639735,
+          3418643308
+        ]
+      },
+      "phase_axis_costs": [
+        {
+          "cost": [
+            142202956327,
+            142202959823
+          ],
+          "m": 9,
+          "p": 3
+        },
+        {
+          "cost": [
+            131622707625,
+            131622711120
+          ],
+          "m": 5,
+          "p": 5
+        }
+      ],
+      "raw_count": 49,
+      "raw_rows_sha256": "a1f7c855769a089cc60ddcb6e386bf4d067ed38e8046225bcb8fdf4669ff8464",
+      "signed_window_J_upper": 45207798697,
+      "start": 774,
+      "uniform_euler_bound": "11/27"
+    }
+  ],
+  "outward_interval_scale": 1000000000000,
+  "scope": "exact Bernoulli sums and rational native interval budgets, no normality claim"
+}

@@ -1,0 +1,97 @@
+{
+  "coset_action": {
+    "endpoint_cosets": 385,
+    "lift_checks": 4620,
+    "mean_action": "144"
+  },
+  "hostile": [
+    {
+      "B": 97,
+      "cumulative_action": "237069",
+      "harmonic_lower_bound_display": 0.23581426531206032,
+      "locked": 60,
+      "normalized_cumulative_action_display": 0.03246904970345348,
+      "prior": 5,
+      "raw_energy_per_clock_display": 0.014561253305219644,
+      "same_null": true,
+      "shell_local_action": 0,
+      "winding_only_on_shell": true
+    },
+    {
+      "B": 1501,
+      "cumulative_action": "852058782",
+      "harmonic_lower_bound_display": 0.23650357281913476,
+      "locked": 928,
+      "normalized_cumulative_action_display": 0.03149470126187613,
+      "prior": 194,
+      "raw_energy_per_clock_display": 0.011016220767678634,
+      "same_null": true,
+      "shell_local_action": 0,
+      "winding_only_on_shell": true
+    }
+  ],
+  "kernel_entries": 324,
+  "literal_words": [
+    {
+      "B": 5,
+      "amplitude_error_bound_squared_display": 5.046558840936006e-05,
+      "literal_word_recovered": true,
+      "source_tail_action_display": 3.434814111112069
+    },
+    {
+      "B": 11,
+      "amplitude_error_bound_squared_display": 1.0943678467023467e-07,
+      "literal_word_recovered": true,
+      "source_tail_action_display": 0.07164142312456075
+    },
+    {
+      "B": 19,
+      "amplitude_error_bound_squared_display": 1.0849025861803534e-08,
+      "literal_word_recovered": true,
+      "source_tail_action_display": 0.035271674817779285
+    },
+    {
+      "B": 37,
+      "amplitude_error_bound_squared_display": 7.883292592686905e-10,
+      "literal_word_recovered": true,
+      "source_tail_action_display": 0.018457990547095824
+    }
+  ],
+  "mixed_shells": [
+    {
+      "B": 5,
+      "action": "11",
+      "compensated_stress_bound": true,
+      "cuts": 3,
+      "mixed_sewing_checks": 6,
+      "seam_work_positive": false
+    },
+    {
+      "B": 11,
+      "action": "31",
+      "compensated_stress_bound": true,
+      "cuts": 5,
+      "mixed_sewing_checks": 10,
+      "seam_work_positive": false
+    },
+    {
+      "B": 19,
+      "action": "69",
+      "compensated_stress_bound": true,
+      "cuts": 10,
+      "mixed_sewing_checks": 20,
+      "seam_work_positive": false
+    },
+    {
+      "B": 37,
+      "action": "129",
+      "compensated_stress_bound": true,
+      "cuts": 14,
+      "mixed_sewing_checks": 28,
+      "seam_work_positive": true
+    }
+  ],
+  "scope": "finite exact checks; asymptotic theorems proved in manuscript",
+  "sewing_checks": 4,
+  "word_capacity": 4096
+}

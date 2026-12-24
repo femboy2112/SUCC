@@ -1,0 +1,125 @@
+import sys; sys.path.insert(0,'/home/claude/scratch/A6')
+from lib import *
+SP='docs/principia/PROOF_SPINE.md'; SPE='docs/principia/SELECTED_PAIR_ESTIMATE.md'; FR='docs/PI_NORMALITY_FRONTIER.md'
+cl=[]
+cl.append(C('proof_spine:BBP-SOURCE',SP,'identity',
+ "r_P(n)=4/(8n-7)-2/(8n-4)-1/(8n-3)-1/(8n-2); U_0=0, U_n=16U_{n-1}+r_P(n); T_n=sum_{j>=1}16^{-j}r_P(n+j). Then U_n+T_n=16^n*pi/16 and 0<T_n<r_P(n+1)/15<=(8n+1)^{-2}; r_P(n)=6/[s(s+3)]+4/[s(s+4)]+5/[s(s+5)], s=8n-7.",
+ 'Established source contract / classical identity with source provenance','CLASSICAL',True,'98d5fe0e',SP,line=27,pr=855,
+ hyp=['classical BBP series (Bailey-Borwein-Plouffe 1997)'],quant='every integer n>=1',
+ proof='Partial sums of BBP series; positive pole split gives strict decrease of r_P, hence geometric tail bound.',
+ strongest='Exact rational zero-seeded carrier whose completion is the hex orbit of pi/16',
+ rechecked=True,recheck='A6 check1.py: pole split identity exact (Fractions) at u=2,3,5,17,100,7/3; r_P(1)=47/15; n^2 r_P(n)->15/64; U_n+T_n=16^n pi/16 and 0<T_n<r(n+1)/15<=(8n+1)^-2 for n<60 using 400-digit Machin pi.',
+ dest='docs/principia/SOURCE_PASSPORT.md',notes='Foundation of the whole family; BBP formula imported.'))
+cl.append(C('proof_spine:TENT-SPECTRUM',SP,'identity',
+ "For F_m(t)=m(1-m||t||)_+ (F_1=1) and K_q(t)=F_{16q}(t)-F_q(16t), A_w(q)=B^{-2}sum_{n,l}K_q(w_n-w_l)=sum_{16 not| h} sinc^2(pi h/(16q)) |B^{-1}sum_n e(h w_n)|^2; |K_q|<=15q.",
+ 'paper theorem (#741/#749)','CLASSICAL',True,'98d5fe0e',SP,line=40,pr=741,
+ quant='any finite cloud, every integer q>=1',proof='Fourier coefficients of the triangle F_m are sinc^2(pi h/m); F_q(16t) has support on 16-divisible frequencies with the same coefficient as F_{16q}.',
+ strongest='Full primitive pair energy is PSD with strictly positive weight on every primitive mode at fixed width',
+ rechecked=True,recheck='A6: coefficient argument rechecked by hand (Fejer kernel); exact.',dest=SP,
+ notes='Classical Fejer-kernel fact applied to the radix-16 primitive projection; original packaging.'))
+cl.append(C('proof_spine:TRANSPORT',SP,'lemma',
+ "If two clouds differ by <=delta per clock, masked energies differ by <=2(b^2+b)q^2 delta; near-block omission with Baker-Harman-Pintz prime-gap blocks costs O(B^{-11/40}) at q=1 and O(B^{-3/40}) at q=16^{floor(log_16 B /5)}.",
+ 'paper deduction (LC-06, PS-02/03)','IMPORTED',True,'98d5fe0e',SP,line=60,pr=749,
+ hyp=['Baker-Harman-Pintz 2001 Thm 1 (prime gaps x^0.525)','LC-04 cofactor identification'],quant='every integer B large; mask fixed in advance',
+ proof='Lipschitz of tents (m^2) and count of <= B(2K+1)M_B removed pairs.',strongest='Near pairs are paid unconditionally on the selected source',
+ dest=SP,notes='Uses a deep classical import (BHP); PNT-only alternative given.'))
+cl.append(C('proof_spine:TARGET-PS',SP,'conjecture',
+ "TARGET PS: for every eps>0 exists B_0 with G_B=sum_{(n,l) in S_B}(1-16 d_{n,l})_+ <= |S_B|/16 + eps B^2 for all integers B>=B_0 (d_{n,l} cofactor distance from integer carries R_{n,l}).",
+ 'OPEN','CONJECTURE',True,'98d5fe0e',SP,line=74,pr=749,quant='all integer shells B>=B_0, fixed width 1/16',
+ strongest='open',dest=SP,notes='Canonical normality-equivalent target on main.'))
+cl.append(C('proof_spine:PS-EQUIV',SP,'theorem',
+ "TARGET PS <=> pi is base-16 normal.",'Conditional paper theorem (step 6)','ORIGINAL_PROVED',False,'98d5fe0e',SP,line=78,pr=749,
+ disagree='Repo labels the equivalence a "conditional paper theorem"; on audit the equivalence itself is unconditional given classical imports (BHP or PNT, Weyl). The conditionality refers to the open premise. Label ambiguity only.',
+ depends=['proof_spine:TENT-SPECTRUM','proof_spine:TRANSPORT','proof_spine:BBP-SOURCE'],
+ proof='L_B(1)=A_z(1)+o(1)>=0; positivity of each primitive weight forces vanishing of primitive shell means; radix shift covers 16-divisible modes; converse by dominated convergence of summable weights.',
+ strongest='Normality is exactly a one-sided bound on a signed far-pair count at one fixed width',
+ rechecked=False,recheck='Logical structure read in full; consistent. Not independently re-derived in every constant.',dest=SP))
+cl.append(C('proof_spine:MOVING-RES-ALT',SP,'theorem',
+ "If pi nonnormal with fixed primitive witness eps, then L_B(q_J)>=B^{13 eps^2/(240 log 16)-o(1)} on witnessing shells; hence log(1+max(L_B(q_J),0))/log B->0 on all shells suffices for normality.",
+ 'paper deduction, upper estimate OPEN','CONDITIONAL',True,'98d5fe0e',SP,line=86,pr=741,
+ depends=['single_residue:RIESZ-AMPLIFICATION','branch_excess:HB-07','signed_innov:LC-07'],
+ quant='q_J=16^{floor(log_16 B/5)}',strongest='sufficient (not necessary) moving-width gate',
+ notes='Exponent constants differ across packets (13/24 in #741 at depth log_16 B, 13/48 HB-7, 13/96 TA-06, 13/240 LC-7/spine) because different depths are used; all are valid lower bounds at their own depth. Not a contradiction but a ledger inconsistency worth one normalizing sentence.'))
+cl.append(C('selected_pair:SP1',SPE,'lemma',
+ "If H_B>=1024B^3 and d_{n,h}<=h/(1024B^3) then the next L_h=floor(log_16(B^3/h)) starts at lag h are not hits; hit contribution O(1/log B) normalized.",
+ 'Main XXVII paper deduction','ORIGINAL_PROVED',True,'98d5fe0e',SPE,line=15,pr=855,
+ hyp=['pole split derivative bounds 15/(32u^3)<=-r\'(u)<=15/(4u^3)'],quant='every integer B large, every lag 1<=h<B',
+ proof='Unwrapped lift w_s=16w_{s-1}-D_s escapes band after one step and cannot wrap for L_h steps.',
+ rechecked=True,recheck='Derivative bound endpoints follow from pole split (checked identity); not all constants rederived.',dest=SPE))
+cl.append(C('selected_pair:SP3',SPE,'theorem',
+ "liminf_B (15|S_B| - B^2 L_B(1)) >= 12-16 log 2 >0; the locked seed -pi/16 attains it.",
+ 'paper deduction (XXVII-SP3); sharp','ORIGINAL_PROVED',True,'98d5fe0e',SPE,line=62,pr=855,
+ depends=['selected_pair:SP1','selected_pair:SP2'],quant='all integer shells, liminf',
+ proof='Deficit min(16,256d) >= 256 g_{n,h} outside o(B^2) exceptions; Riemann sum of g with r(n+1)~15/(64n^2).',
+ strongest='Order-B^{-2} saving from maximum only; useless for TARGET PS',
+ rechecked=True,recheck='A6 check1.py: 15/64 asymptotic constant; (1/32)int_1^2 int_u^2 (u^-2-v^-2) dv du=(3/2-2log2)/32 (via Fubini; the displayed intermediate integrand (3-2u)u^-2 is the Fubini-symmetrized form, not the inner integral pointwise; value correct); 256*(3/2-2log2)/32=12-16log2=0.90965.',
+ controls=['locked seed -pi/16 attains constant'],dest=SPE))
+cl.append(C('selected_pair:SP2',SPE,'lemma',
+ "All but O(B^2 loglog B/log B) ordered pairs with d<=W h/B^3 lie within h/(W B^3) of g_{n,h}=(r(n+1)-r(n+h+1))/15, W=1+floor(log_2 B).",
+ 'Main XXVII paper deduction','ORIGINAL_PROVED',True,'98d5fe0e',SPE,line=40,pr=855,quant='every integer B large',
+ proof='second-derivative bound 0<r\'\'<=45/(2u^4); completed-gap annulus visit counting.',level='read_full',dest=SPE))
+cl.append(C('single_residue:RIESZ-AMPLIFICATION','research/2026-12-07/persistent_mode_boundaries/SINGLE_RESIDUE_ENERGY.md','theorem',
+ "If |W_B(h)|>=eta>0 (16 not| h) on shells B->inf, then sum_{k in K_L}|V_B(k)|^2 >= B^{13 eta^2/(24 log 16)-o(1)}, K_L={h(1+16 sum_{i<L-1} eps_i 16^i): eps_i in {-1,0,1}}, L=floor(log_16 B). Key identity: P_L(x)-1=t sum_{j<L} f(16^{L-1-j}x) P_j(16^{L-j}x) with P_j=prod_{i<j}(1+t f(16^i x)), ||P_j||_2^2=(1+t^2/2)^j.",
+ 'paper theorem; universal for radix orbits; source upper bound OPEN','ORIGINAL_PROVED',True,'48f6023a','research/2026-12-07/persistent_mode_boundaries/SINGLE_RESIDUE_ENERGY.md',line=3,pr=741,
+ quant='any real orbit, any shell sequence with persistent bias; L->inf with 16^L<=B',
+ proof='Riesz product + chord bound + Jensen; telescoping product across scales; Cauchy-Schwarz/Parseval on dissociated signed-digit spectrum.',
+ strongest='Persistent bias forces polynomial energy on a sparse same-residue bank (multiscale Riesz amplification)',
+ rechecked=True,recheck='A6 check_riesz.py: telescoping identity exact on rational test functions; ||P_j||_2^2=a^j numerically; 2g-log a-13eta^2/24 >= eta^2/12 >0 on (0,1].',
+ apps='Lower-bound side for every mixed/innovation gate (LC-7, HB-7, TA-06, MR RP-01)',
+ notes='REDISCOVERY-adjacent: Riesz-product amplification of a persistent Weyl bias is a classical technique (Riesz, Zygmund; cf. Peres-Schlag style); the signed-digit bank and constants are original packaging. Audited ORIGINAL_PROVED as a combination; classical ingredients.',
+ dest='docs/principia/PROOF_SPINE.md step 7'))
+cl.append(C('dual_volume:TA-2','research/2026-12-07/principia_talisman/DUAL_VOLUME.md','identity',
+ "E_{j+1}=E_j+16^2 q sum_{a,v,c}|D_{a,v,c}|^2 with D doubly centered; equivalently (TA-3) E_{j+1}-E_j = q/B^2 sum_{n,m} 1[V_j(n)=V_j(m)](16*1[A=A']-1)(16*1[C=C']-1).",
+ 'paper proof (exact)','ORIGINAL_PROVED',True,'ab8b156a','research/2026-12-07/principia_talisman/DUAL_VOLUME.md',line=30,pr=745,
+ quant='exact, every finite shell and every grade j',proof='Orthogonal (Haar-martingale) decomposition of child deficits around uniform split of parent.',
+ strongest='Exact binary-resolution innovation identity (one-direction analogue of a mixed difference)',
+ rechecked=False,recheck='Pythagorean structure checked by reasoning; it is the standard Haar martingale-difference orthogonality.',
+ apps='Binary (q) leg of MR-04 rectangle; candidate bridge for M(r,q)',
+ notes='Classical form: L2 martingale-difference orthogonality (Haar/Walsh). Original application to the centered predecessor field.',dest='docs/principia/PROOF_SPINE.md section 2'))
+cl.append(C('dual_volume:TA-07','research/2026-12-07/principia_talisman/DUAL_VOLUME.md','theorem',
+ "C_B=sum_j 2^{-j-1} delta_{B,j}; pi base-16 normal iff C_B->0 over all integer shells; |W_B(h)|<=2 delta_{B,j}+2 pi|h|/(16q).",
+ 'paper proof','ORIGINAL_PROVED',True,'ab8b156a','research/2026-12-07/principia_talisman/DUAL_VOLUME.md',line=60,pr=745,
+ strongest='Bounded normality-equivalent compass (restatement)',notes='Equivalent reformulation, not progress.',dest=FR))
+cl.append(C('branch_excess:HB-05','research/2026-12-07/interferentia_horizon/BRANCH_EXCESS.md','identity',
+ "E_B(q)=bq sum_{a,v}(N_{a,v}/B-N_v/(bB))^2 = q/B^2 sum_{n,m}1[floor(q y_n)=floor(q y_m)](16*1[[y_n]_16=[y_m]_16]-1) = J_{bq}(lambda)-J_q((T_b)_*lambda); completed-orbit differences telescope across depth q=16^k with O(16^k/B) error ('discrete energy flux between adjacent observer resolutions').",
+ 'paper proof','ORIGINAL_PROVED',True,'6f58b9e0','research/2026-12-07/interferentia_horizon/BRANCH_EXCESS.md',line=30,pr=743,
+ quant='exact for raw states; completed telescoping with stated error',strongest='Exact cross-resolution energy flux identity',
+ apps='candidate bridge (q-direction telescoping) for M(r,q)',dest=SP))
+cl.append(C('branch_excess:HB-07','research/2026-12-07/interferentia_horizon/BRANCH_EXCESS.md','theorem',
+ "log(1+E_B(floor sqrt B))/log B -> 0 implies pi normal (TARGET HB); sufficient one-sided signed estimate S_B<=B^{3/2+o(1)} on far pairs.",
+ 'paper; target OPEN','CONDITIONAL',True,'6f58b9e0','research/2026-12-07/interferentia_horizon/BRANCH_EXCESS.md',line=80,pr=743,
+ depends=['single_residue:RIESZ-AMPLIFICATION'],strongest='sufficient gate; open',dest=SP))
+cl.append(C('signed_innov:LC-06','research/2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md','lemma',
+ "I_j=E_{j+1}-E_j=B^{-2}||sum_i X_{i,j}||^2 with X_{i,j}=sum_{n in J_i}Phi_j({v_n+u}); near-block pairs (|block diff|<=K) contribute <=(b-1)q_J(2K+1)M/B; same-block sum is nonnegative (norm form).",
+ 'paper proof under BHP/PNT','ORIGINAL_PROVED',True,'9a79b0d2','research/2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md',line=17,pr=747,
+ hyp=['Baker-Harman-Pintz prime gaps'],strongest='Unconditional payment of near-block innovations on the selected source',
+ apps='Gram/norm-form device used later by RP-05/LR/MR for window occupancy',dest=SP))
+cl.append(C('signed_innov:LC-07','research/2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md','obligation',
+ "E_J(v+u)=E_0+F_B(u)+O(B^{-3/40}); nonnormality with witness eps forces F_B(u)>=B^{13 eps^2/(240 log 16)-o(1)}; sufficient: F_B(u_B)<=B^{o(1)} on all shells (F_B = signed far cross-block innovation summed over grades).",
+ 'paper; upper bound OPEN','CONDITIONAL',True,'9a79b0d2','research/2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md',line=33,pr=747,
+ depends=['signed_innov:LC-06','branch_excess:HB-07','dual_volume:TA-2'],
+ strongest='Direct ancestor of the off-main M(r,q) obligation: same sign structure, binary grades summed, radial blocks far.',
+ apps='M(r,q) is the radial-dyadic refinement of F_B: F_B is the q-telescoped sum at a single far-block threshold.',dest=SP))
+cl.append(C('incrementi:MX-3','research/2026-12-09/principia_incrementi/MIXED.md','lemma',
+ "For any cyclic nonnegative a with p=a^2: D2=sum_j(a_{j-1}-2a_j+a_{j+1})^2 <= 17 L, L=sum_j (p_j-a_{j-1}a_{j+1})^2/(p_{j-1}+p_j+p_{j+1}); via exact flux identity F(y,z)-F(x,y)=d^2-2m(yd+m)/W, F(x,y)=(y-x)^3/(x+y), whose cyclic sum telescopes.",
+ 'PROVED LOCAL','ORIGINAL_PROVED',True,'208c2a2f','research/2026-12-09/principia_incrementi/MIXED.md',line=60,pr=855,
+ quant='every finite cyclic nonnegative vector',proof='Pointwise inequality d^2<=2[F(y,z)-F(x,y)]+17m^2/S in two cases; cyclic sum cancels flux.',
+ strongest='A genuine discrete potential (flux) bounding a sum of squared SECOND differences by log-concavity minors',
+ rechecked=True,recheck='A6 check_mx.py: flux identity exact on 2000 random positive rational triples; pointwise inequality holds; cyclic D2<=17L on 3000 random vectors incl. zeros (max ratio observed 6.31).',
+ apps='Strongest historical example of a Stokes-type telescoping potential for a second difference; candidate template for a Stokes-CUCC potential for M(r,q) (unsigned, though: it bounds a sum of squares, not a signed sum).',dest='docs/principia (CUCC tools)'))
+cl.append(C('incrementi:MX-1','research/2026-12-09/principia_incrementi/MIXED.md','theorem',
+ "Delta=D_{bM}-D_M=2I(U';V|U)+C, C=sum_k q_k KL(H^k||H^k_1 x H^k_2); L<=(8b/7)C, C<=Delta<=4(1+log b)alpha G, G<=(16 tau+34 b^2 alpha L)/d_*^2, alpha=(b^2-1)/6, d_*=b-1-2 sqrt(alpha), tau=TV(mu,T_*mu).",
+ 'PROVED LOCAL','ORIGINAL_PROVED',True,'208c2a2f','research/2026-12-09/principia_incrementi/MIXED.md',line=5,pr=855,
+ quant='any probability on circle, any M>=1',strongest='Two-resolution entropy increment controlled by its newest-digit interaction term up to approximate stationarity',
+ rechecked=True,recheck='alpha path-coefficient identities checked exactly for b=16; d_*=15-2sqrt(42.5)=1.96>0.',
+ apps='two-resolution (b M vs M) increment; bridge candidate for the q-direction of M(r,q)',dest='docs/principia'))
+add(cl,[
+ ('proof_spine:PS-EQUIV','proof_spine:TARGET-PS','equivalent_to','PROOF_SPINE.md step 6',True),
+ ('proof_spine:TENT-SPECTRUM','proof_spine:PS-EQUIV','requires','PROOF_SPINE.md sec 4',True),
+ ('proof_spine:TRANSPORT','proof_spine:PS-EQUIV','requires','PROOF_SPINE.md sec 3',True),
+ ('single_residue:RIESZ-AMPLIFICATION','branch_excess:HB-07','supplies_bound_for','BRANCH_EXCESS.md HB-06 imports #741',True),
+ ('single_residue:RIESZ-AMPLIFICATION','signed_innov:LC-07','supplies_bound_for','SIGNED_INNOVATIONS.md LC-07',True),
+ ('dual_volume:TA-2','signed_innov:LC-06','requires','LC-06 norm form of TA-3 kernel',True),
+ ('selected_pair:SP3','proof_spine:TARGET-PS','suggests_connection','SP3 saves only O(B^-2); does not supply TARGET PS',True),
+ ('branch_excess:HB-05','dual_volume:TA-2','generalizes','TA-3 = HB-5 at successive resolutions',True),
+])

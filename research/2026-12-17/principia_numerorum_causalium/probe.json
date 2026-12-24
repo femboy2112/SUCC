@@ -1,0 +1,45 @@
+{
+  "clocks": {
+    "biased_covariance": "1/4",
+    "cofinal_cases": 64,
+    "covariance_cases": 1572,
+    "crt_phase_cases": 25776,
+    "primitive_projection_cases": 10096,
+    "primitive_root_cases": 1750,
+    "untwisted_crt_mutant_failures": 23200
+  },
+  "cover": {
+    "degree_law_cases": 3211,
+    "fiber_product_cases": 256
+  },
+  "dilation": {
+    "lifted_phase_cases": 10800,
+    "minimal_overlap_cases": 6561,
+    "torsion_no_go_cases": 63,
+    "unitary_refinement_cases": 2700
+  },
+  "gibbs": {
+    "cutoff_tv_cases": 2427,
+    "harmonic_even_phase_covariance": "42046310281795372691865120/86577122569632385652041609",
+    "hostile_aperture_cases": 1236,
+    "weighted_phase_cases": 2025,
+    "weighted_projection_cases": 225
+  },
+  "localization": {
+    "degree_product_cases": 8000,
+    "inverted_prime_example": {
+      "S": [
+        2
+      ],
+      "degree_12": 3,
+      "degree_2": 1
+    },
+    "normal_form_cases": 2160,
+    "quotient_reduction_cases": 7080
+  },
+  "status": "exact finite controls, not a universal computation proof",
+  "transport": {
+    "adjoint_cases": 31104,
+    "phase_transfer_cases": 24960
+  }
+}

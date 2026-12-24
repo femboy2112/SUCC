@@ -1,0 +1,53 @@
+{
+  "cyclotomic_integer_norm_checks": 237,
+  "fresh_prime_cases": [
+    {
+      "B": 7,
+      "P_fresh": 5,
+      "P_max_block": 2,
+      "component_checks": 399,
+      "joint_fresh": 11,
+      "joint_max_block": 1
+    },
+    {
+      "B": 13,
+      "P_fresh": 9,
+      "P_max_block": 3,
+      "component_checks": 1261,
+      "joint_fresh": 19,
+      "joint_max_block": 1
+    },
+    {
+      "B": 31,
+      "P_fresh": 20,
+      "P_max_block": 4,
+      "component_checks": 6262,
+      "joint_fresh": 40,
+      "joint_max_block": 2
+    },
+    {
+      "B": 64,
+      "P_fresh": 37,
+      "P_max_block": 6,
+      "component_checks": 23488,
+      "joint_fresh": 73,
+      "joint_max_block": 3
+    },
+    {
+      "B": 127,
+      "P_fresh": 66,
+      "P_max_block": 7,
+      "component_checks": 86614,
+      "joint_fresh": 136,
+      "joint_max_block": 5
+    }
+  ],
+  "mutant": {
+    "last_clock": 80,
+    "literal_prefix": 3,
+    "odd_component_invariance_checks": 3688,
+    "small_phase_checks": 58
+  },
+  "null_primitive_exact_points": 101,
+  "status": "exact rational finite checks; no universal or selected-phase claim"
+}
