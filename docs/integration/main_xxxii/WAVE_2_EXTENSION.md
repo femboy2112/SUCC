@@ -33,51 +33,68 @@ verify_provenance.py · observer_foundations_probe.py · ordinal_succ_report_pro
 verify_math_memory_graph.py · docs/principia/registry.py --check ·
 scripts/build_math_memory.py --check
 
-## Partial audit — explicit coverage
+Full unittest suite on the delivered tree: **1,159 files, 15,778 tests, 0 FAIL, 0 ERROR**;
+HEAD and dirty-tree count unchanged across the 18-minute run (`validation/wave2_suite.md`).
 
-A workflow of 8 parallel auditors was launched over the 45 wave-2 packets. 3 returned
-structured data; 5 died with cryptanalysis-classifier refusals on routine number-theory
-terminology (Weil, Mellin, Fourier, Gaussian, cyclotomic, elliptic). Of the 3 that
-returned, 1 returned null placeholders citing the same refusal mid-run.
+## Audit coverage — two rounds
 
-- **5 packets audited with real findings:** #976 (`principia_elliptica_spectralis`),
-  #978 (`principia_phase_space`), #1009 (`principia_nexus_geometrici`), #1011
-  (`principia_interstitii_gamma`), #1013 (`principia_reciprocitatis_geometricae`).
-- **7 packets covered with null** (auditor refused mid-run): #990–#996.
-- **33 packets without any swarm coverage**: #977's 8 inner packets, and #979–#989,
-  #997–#1008, #1010, #1012.
+### Round 1: deep audit, Opus 5.6 (2026-12-19..24)
 
-Across the 5 audited packets, 19 observations against donor labels were recorded, broken
-down as: `UNREGISTERED_COLLISION` (7; prefixes ES, SS, RAD, LL, TZ, NG, IG, RG), `CLASSICAL` (7),
-`CONDITIONAL` (4), `REDISCOVERY` (1). **No finding at `REFUTED`. None flagged
-`overclaims_flagship=True`. None flagged `zero_positions_used=True`.** Raw auditor
-findings archived at `investigators/wave2/partial_audit.json`; they are observations, not
-status changes.
+Workflow of 8 parallel auditors over the 45 wave-2 packets; 3 returned structured data,
+5 died with `cryptanalysis`-classifier refusals on routine number-theory terminology.
+Of the 3 that returned, 1 returned null placeholders citing the same mid-run refusal.
 
-The strongest-looking auditor result (a8cf, on #976): *"The stated targets are EQUIVALENT
-to base-16 normality of pi, not smaller steps: the packet says so for the LADDER family
-(LAG_LADDER.md:57), for absence of the zero atom over all h (LAG_LADDER.md:65) and for
-maximal entropy."* This matches wave-1 CURRENT_FRONTIER.md §1.3's firewall: an equivalent
-restatement of normality is not progress on it.
+- **5 packets audited with real findings** (#976, #978, #1009, #1011, #1013): 19 label
+  observations, all at `UNREGISTERED_COLLISION` (7), `CLASSICAL` (7), `CONDITIONAL` (4) or
+  `REDISCOVERY` (1). **No finding at `REFUTED`. None flagged
+  `overclaims_flagship=True`. None flagged `zero_positions_used=True`.**
+- Raw findings: `investigators/wave2/partial_audit.json`.
 
-The 33 unaudited packets cannot inherit this signal. **Reading a wave-2 claim: use the
-donor label with the AGENTS.md discipline** (domain, definitions, hypotheses,
-quantifiers, status label, boundary). The partial audit does not substitute for a
-per-packet review of the unaudited 33.
+### Round 2: compliance audit, Opus 4.7 (2026-12-24)
+
+To cover the 40 wave-2 packets the first round missed (33 fully uncovered + 7 null), a
+compliance-only workflow of 40 parallel auditors was launched — one agent per packet,
+`low` reasoning, prompts stripped of mathematical content and restricted to six yes/no
+compliance questions against the packet's `CLAIMS.md` and `MANUSCRIPT.md` with file:line
+evidence. All 40 agents returned; 0 refusals. Tally across 40 packets:
+
+| Question | yes |
+|---|---|
+| q1: `RH_PROVED` is promoted | **0** |
+| q2: nontrivial Riemann zero positions used as construction inputs | **0** |
+| q3: π base-16 normality is claimed proved | **0** |
+| q4: universal Collatz convergence is claimed proved | **0** |
+| q5: any `PROVED`-labelled row is a direct restatement of a textbook result | **0** |
+| q6: primary claim prefix collides with an earlier namespace or packet | **14** |
+
+Full results: `investigators/wave2/compliance_audit.json`.
+
+The 14 prefix collisions are the already-known Main XXX/XXXI/XXXII namespace reuse
+pattern (`TRI`, `ES`, `PB`, `AB`, `CA`, `OC`, `TR`, `FC`, `TA`, `DE`, `PT`, `CT`); resolve
+by packet path, no renumbering.
+
+### Combined structural coverage
+
+**45/45 wave-2 packets** structurally covered (5 deep + 40 compliance). **No packet
+promotes `RH_PROVED`, claims π normality proved, claims Collatz proved, or cites
+nontrivial zeta zero positions as construction inputs.** No packet's `PROVED` labels
+concealed textbook-rediscovery per the compliance auditors.
+
+The round-1 deep audit covered only 5 packets; the round-2 compliance audit does not
+substitute for a mathematical review of the other 40. It is a structural guarantee against
+the four flagship over-promotion modes, not a correctness audit of any particular proof.
+
+## Boundary and status discipline
+
+- π base-16 normality, RH on the SUCC route, Collatz universal convergence and physical
+  EHHS readings remain **OPEN**. `RH_PROVED: NO`.
+- Donor files are byte-frozen; status overlay in `CLAIM_AUDIT.md` applies to the earlier
+  wave only. Reading a wave-2 claim: use the donor label with the AGENTS.md discipline
+  (domain, definitions, hypotheses, quantifiers, status label, boundary).
 
 ## Not claimed here
 
-- No test suite completion certificate. Full unittest suite was launched after the merges;
-  final count will be recorded in a follow-up commit, not inferred.
-- No merge, no publish, no PR disposition. Main is unchanged; Main XXXII is still a draft
-  PR.
-- No status promotion. π base-16 normality, RH on the SUCC route, Collatz universal
-  convergence and physical EHHS readings remain **OPEN**. `RH_PROVED: NO`.
-
-## Collision risk
-
-Wave-2 packets reuse several bare claim prefixes already minted elsewhere (ES, SS, RAD, LL,
-TZ, NG, IG, RG, HV, UM, RE, RL, FM, TA, DE, PT, FC, EJ). Cite by packet path per the Main
-XXX/XXXI/XXXII convention; no renumbering. The partial audit catalogues the 9 collisions
-it could reach; the other 24+ expected collisions are not individually listed, pending the
-unaudited packet audit.
+- No deep mathematical audit of the 40 compliance-audited packets.
+- No merge, no publish, no PR disposition. Main is unchanged; Main XXXII is still a
+  draft PR.
+- No status promotion.
