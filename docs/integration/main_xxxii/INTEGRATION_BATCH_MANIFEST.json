@@ -22,7 +22,7 @@
     },
     {
      "step": "B0.3",
-     "command": "for s in b80f9994628d516ad526d6f60eb47f75947f5eaf 40399ba01bef99de29768ad782bfd904f44a6bfa 677b123a87348d706720347348fc00f452ee45e1 c5085e61ec250089f642516a840d388ec24e04dc 5a1751c95d 343f95e5; do git cat-file -e $s^{commit} || echo MISSING $s; done"
+     "command": "for s in b80f9994628d516ad526d6f60eb47f75947f5eaf 40399ba01bef99de29768ad782bfd904f44a6bfa 677b123a87348d706720347348fc00f452ee45e1 c5085e61ec250089f642516a840d388ec24e04dc 5a1751c9afe4cd533dd19c125d9cf92ede464154 343f95e54da5c207071e8654e44d210ad1ac4539; do git cat-file -e $s^{commit} || echo MISSING $s; done"
     },
     {
      "step": "B0.4",
@@ -57,12 +57,12 @@
    "steps": [
     {
      "step": "B1.1",
-     "command": "git merge --no-ff -m \"Bibliotheca B1.1: merge parked-work note 2026-12-18 (5a1751c9)\" 5a1751c95d",
+     "command": "git merge --no-ff -m \"Bibliotheca B1.1: merge parked-work note 2026-12-18 (5a1751c9)\" 5a1751c9afe4cd533dd19c125d9cf92ede464154",
      "expected_tree": "da003dfdf8a759c708c77770984a1b360740cc11"
     },
     {
      "step": "B1.2",
-     "command": "git merge --no-ff -m \"Bibliotheca B1.2: recover swarm FULL_RECONCILIATION audit (343f95e5), linked from SWARM_ATLAS/README.md:23\" 343f95e5",
+     "command": "git merge --no-ff -m \"Bibliotheca B1.2: recover swarm FULL_RECONCILIATION audit (343f95e5), linked from SWARM_ATLAS/README.md:23\" 343f95e54da5c207071e8654e44d210ad1ac4539",
      "expected_tree": "75d84fe07bc27c5f28ecef5bd922ae7be10edbb3"
     },
     {

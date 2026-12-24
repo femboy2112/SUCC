@@ -15,7 +15,7 @@
 
 ```
 main 58fc90ef
- ├─ B1  archival recoveries: parked note 5a1751c9, swarm audit 343f95e5, 4 restored blobs
+ ├─ B1  archival recoveries: parked note 5a1751c9, swarm audit 343f95e54da5c207071e8654e44d210ad1ac4539, 4 restored blobs
  ├─ B2  #933 Objectivitatis · #944 Grammatica · #934 Assimilatio Frobenii (full head, incl. 8-commit tail)
  ├─ B3  #935 → #943, #945          (only conflict: docs/CLAIM_LEDGER.md at #935, append-only, scripted)
  ├─ B4  #946 → #958
@@ -37,7 +37,7 @@ Not imported, by decision (all branches kept): `parked/many-worlds-atlas-wip-202
 git fetch origin --prune && git fetch origin "+refs/pull/*/head:refs/pull/*/head"
 git rev-parse origin/main          # must be 58fc90ef24ef75d0dd070b023979db06a1524b5d — else STOP: main moved, plan must be refreshed
 for s in b80f9994628d516ad526d6f60eb47f75947f5eaf 40399ba01bef99de29768ad782bfd904f44a6bfa \
-         677b123a87348d706720347348fc00f452ee45e1 c5085e61ec250089f642516a840d388ec24e04dc 5a1751c95d 343f95e5; do
+         677b123a87348d706720347348fc00f452ee45e1 c5085e61ec250089f642516a840d388ec24e04dc 5a1751c9afe4cd533dd19c125d9cf92ede464154 343f95e54da5c207071e8654e44d210ad1ac4539; do
   git cat-file -e $s^{commit} || echo MISSING $s; done
 git worktree add ../succ-main-xxxii -b integration/main-xxxii-bibliotheca origin/main && cd ../succ-main-xxxii
 RB=origin/research/bibliotheca-alexandrina-2026-12-19; PK=docs/integration/main_xxxii
@@ -53,7 +53,7 @@ git rev-parse HEAD^{tree}          # b90d0feccae0921fc18638b1f75250af101162dc
 ## B1 — Archival recoveries (no mathematics changes)
 
 ```sh
-git merge --no-ff -m "Bibliotheca B1.1: merge parked-work note 2026-12-18 (5a1751c9)" 5a1751c95d
+git merge --no-ff -m "Bibliotheca B1.1: merge parked-work note 2026-12-18 (5a1751c9)" 5a1751c9afe4cd533dd19c125d9cf92ede464154
 #   tree da003dfdf8a759c708c77770984a1b360740cc11
 git merge --no-ff -m "Bibliotheca B1.2: recover swarm FULL_RECONCILIATION audit (343f95e5)" 343f95e5
 #   tree 75d84fe07bc27c5f28ecef5bd922ae7be10edbb3   (SWARM_ATLAS/README.md:23 links to it)
