@@ -2106,3 +2106,16 @@ Additive child of TD #945. [IP manuscript](../research/2026-12-17/principia_inte
 | PHAS-04–05 | **PROVED LOCAL.** Exact transported Schwarzian seam (quadratic decay required), and absolute 2D conformal stress variation with exact quadratic remainder. **CONDITIONAL** effective spherical optical response; quantum fluctuations and 4D absolute RSET open. |
 | PHAS-06–07 | **PROVED LOCAL; REFUTED-scoped.** On the formal native 2D interior, different flux preparations share the leading curvature-dependent stress; E=0 local negative density refutes universal positive temperature. E>0 reaching the singular boundary has only finite remaining advanced time. Does not solve a dynamical evaporation endpoint. |
 | PHAS-08–09 | **PROVED CONDITIONAL** abstract causal Volterra closure; native 4D kernel hypothesis OPEN. **PROVED LOCAL** nonlinear semiclassical characteristic existence, constraint propagation and exact signed dilaton response in HO-04/QS-05 2D model, independent of `W_E>0`. Numerical dilaton grid only **NUMERICAL**. Global self-consistent evaporation, all physical 4D semiclassical/gravitational and holographic identifications remain OPEN. |
+
+## PRINCIPIA DUALITATIS DIAGONALIS (2026-12-24; additive research)
+
+[Manuscript](../research/2026-12-24/principia_dualitatis_diagonalis/MANUSCRIPT.md)
+· [Scoped ledger and hole contract](../research/2026-12-24/principia_dualitatis_diagonalis/CLAIMS.md)
+· [Exact finite receipt](../research/2026-12-24/principia_dualitatis_diagonalis/RESULTS.json).
+Based on main `08c107e1`. Path-qualified DDI claims; no historical status change.
+
+| Reference | Scope and verdict |
+|---|---|
+| DDI-01, DDI-02, DDI-02b | CLASSICAL / PROVED LOCAL under explicit diagonal realization: fixed-point-free decoder escape, choice-free classical encoder profile collision at the same address, dual quantifier seam distinguishing vacancy and mixed fibers. Not a universal proof-calculus reduction. |
+| DDI-03, DDI-04 | PROVED LOCAL: witness bijection relative to a supplied section; otherwise collision-or-drift. Exact kernel-pair descent obstruction, retained signed dipole, finite variance and incidence rank ledger. |
+| DDI-05, DDI-06 | PROVED LOCAL / REFUTED unrestricted lifts: zero-origin finite binary aperture realizes all words; all-ones inverse-limit target not realized in N₀. Exact BBP states mark actual finite indices, not arbitrary BBP word realization. Arbitrary finite-query fiber reconstruction fails. Restricted lawful realization and general proof transformation OPEN; no flagship promotion. |
