@@ -119,3 +119,5 @@ preserved. The frozen [triangle ledger](../../research/2026-11-06/triangle_signe
 uses TS-09 through TS-11 twice with different claims. This is a concrete
 case where even a file path and ID cannot safely choose a status.
 The corpus still needs explicit claim-level reconciliation.
+
+For the 187 inherited catalog warnings see the [donor-by-donor review](WARNING_AUDIT.md).
