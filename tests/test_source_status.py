@@ -52,6 +52,10 @@ class SourceStatus(TestCase):
         self.assertIn(duplicate, result["repeated_table_ids"])
         self.assertIsNone(rows[duplicate]["donor_status"])
         self.assertEqual(rows[duplicate]["locator"], "repeated_table_id")
+        # The registry abbreviates XXVII-SP1 as SP1. The citation stays
+        # available but that suffix alone is not a stand-alone label.
+        suffix = rows["docs/principia/SELECTED_PAIR_ESTIMATE.md SP1"]
+        self.assertEqual(suffix["locator"], "indirect")
         self.assertGreaterEqual(result["coverage"]["supplements"], 2251)
         with self.assertRaises(ValueError):
             resolve(rows, "RP-05")

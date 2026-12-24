@@ -251,7 +251,8 @@ def build_status(root: Path, catalog):
         else:
             label = row["fqid"].rsplit(" ", 1)[-1]
             text = sources[row["path"]]["lines"][line-1]
-            row["locator"] = "label_on_line" if label in text else "indirect"
+            token = r"(?<![A-Za-z0-9_-])" + re.escape(label) + r"(?![A-Za-z0-9_-])"
+            row["locator"] = "label_on_line" if re.search(token, text) else "indirect"
     for source in sources.values():
         del source["lines"]
     counts = Counter(k.rsplit(" ", 1)[1] for k in rows)
