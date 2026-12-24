@@ -1,39 +1,83 @@
-# docs/status/
+# Reading source status
 
-Seed directory for Main XXXII's **B14 phase 1** (discoverability restructure,
-additive seed, 2026-12-24). This directory will hold the generated, single-source-
-of-truth status for every path-qualified claim identifier the repository mentions.
+Start with the [five frontier pages](../frontiers/README.md) for open
+obligations and the [source status index](STATUS.json) for individual claims.
+An audit verdict, donor label and operative reading can all differ.
 
-## Planned contents (phase 2)
+```sh
+python scripts/build_math_memory.py --lookup 'research/2026-12-13/principia_gandalf/CUCC_RESONANCE.md GA-19'
+python scripts/build_math_memory.py --lookup 'research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-04'
+python scripts/build_math_memory.py --status --check
+```
 
-| File | Generator | Role |
-|---|---|---|
-| `STATUS.json` | `scripts/build_math_memory.py --status` (planned extension) | One row per `path-qualified ID`: `{fqid, donor_status, operative_status, operative_source, correction_ref, statement_excerpt, path, line, sha256, frontiers, supersedes}`. **Only** ledger rows or integration claim audits may supply `operative_status`; otherwise the donor status is carried verbatim and marked `UNREVIEWED` |
-| `CLAIM_LEDGER.md` *(moved)* | authored | the current editions' ledger file, moved from `docs/CLAIM_LEDGER.md` under phase 2 |
-| `NAMESPACE_REGISTRY.json` *(moved)* | authored | the current `docs/CLAIM_NAMESPACE_REGISTRY.json`, moved and reindexed |
-| `supplements/` *(moved)* | authored | the 216 supplement tables, moved from `docs/` without edits; the retrieval catalog already indexes them |
+The first lookup shows the imported Bourgain–Chang and PE-05/06 dependencies.
+The second joins two audit records for the same source. Read the original
+statement, conditions, proof summary and limits under `registry_records`.
+The flux identity and the unproved upper bound have different scopes.
+`incoming` reverses resolved audit edges. Read each edge's type and the
+zero-based `graph_index` in the [underlying graph](../integration/main_xxxii/MATHEMATICAL_DEPENDENCY_GRAPH.json)
+before calling it a proof dependency. No transitive closure is inferred.
+Bare `RP-05` fails with candidate paths because the name is ambiguous.
 
-## Current contents (phase 1)
+## Authority and provenance
 
-- `README.md` — this file.
-- `STATUS.json` — a seed with the schema and a per-flagship entry stub. **Not generated yet.**
+- A key is the complete **file path, one space, local ID**. A donor can cite a
+  claim in several files. Keep those locations distinct until a human checks
+  equivalence. One file with two audit entries at different lines keeps both
+  registry IDs and locators. Repeated IDs within one file's tables retain
+  `table_lines` and a null donor status.
+- `donor_status` is an explicit table cell, including any conditions or prose.
+  Single-ID rows need one recognizable verdict header and consistent cell count.
+  Multiple IDs, indirect prose and malformed cells can be missed. The parser
+  also indexes the supplement catalog and the [audit registry](../integration/main_xxxii/MASTER_THEOREM_REGISTRY.json).
+  A missing label is unknown. The registry's own reported labels and
+  examinations are separate fields.
+- `operative_status` defaults to `UNREVIEWED` in this **index**. It says
+  nothing about whether humans have examined the donor. Only path-bound,
+  explicitly selected [Main XXX operative readings](../integration/main_xxx/CLAIM_AUDIT.md#corrections-of-status-and-wording)
+  replace that marker. The full reading is copied from its original cell.
+  Competing readings must explicitly supersede the preceding source locator.
+  A [Main XXXII recommendation](../integration/main_xxxii/CLAIM_AUDIT.md#status-overlay)
+  remains advisory because that edition reserves the decision for review.
+  `supersedes` holds resolved mathematical relations from the graph.
+  `superseded_readings` is reserved for changes of operative interpretation.
+- `sha256` identifies the whole current file. `matching_origins` lists only
+  exact path **and** Git blob matches in the [source index](../principia/SOURCE_INDEX.jsonl).
+  An empty list leaves attribution unresolved. Several origins can share
+  bytes. A match does not establish originality or independent support.
+  `heading_line` gives a unique ID-led heading where available. `line` is a
+  table or inherited locator. Check `locator` for indirect citations,
+  repeated rows or file-only references. None certifies a proof.
+- [FRONTIERS.json](FRONTIERS.json) is the reviewed routing input. Each
+  flagship keeps a source anchor, scoped status and outstanding obligation.
+  The generator checks anchor uniqueness, expected status vocabulary,
+  source files and path-qualified claim references. It does not interpret
+  arbitrary prose in old frontiers or the separate wiki.
 
-## Lint gate (phase 2)
+## Reproduction and current coverage
 
-Under phase 2, CI gains a lint gate on `STATUS.json`:
+```sh
+python scripts/build_math_memory.py --check
+python docs/principia/registry.py --check
+python scripts/build_math_memory.py --status --write
+python scripts/build_math_memory.py --status --check
+python -m unittest discover -s tests -p 'test_source_status.py' -v
+```
 
-1. Two ledger rows naming the same ID with different `operative_status` and no `supersedes` chain: **FAIL**.
-2. A frontier or wiki source hard-coding a status token that disagrees with `STATUS.json`: **FAIL**.
-3. A cited claim ID that cannot be resolved against any donor manuscript: **FAIL**.
-4. A bare prefix collision (same `<PREFIX>-N` across packets, no path qualification in context): **FAIL**.
+Use a full clone for the Principia check. The original catalog and this
+index have separate write modes. After adding sources under research,
+refresh the catalog with `python scripts/build_math_memory.py --write`
+before rebuilding status. Status defaults to a read-only coverage summary.
+The focused test and `--status --check` compare generated data and pages.
+No workflow changes, moves, archive rewrites or status promotions are required.
 
-Phase 1 does not install this gate; it only pins the location.
-
-## RH vocabulary
-
-Replace bare `RH OPEN` with two fields everywhere:
-
-- `RH_PROVED_BY_SUCC: NO` (the SUCC program's own status, independently verified against the ledger).
-- `RH_EXTERNAL: <as recorded in RH_HANDOFF.md, not replayed>` (today: Alpöge's Lean proof, 2026-11-20, certified by the Lean FRO and the Mathlib Initiative, not replayed by SUCC).
-
-Phase 1 pins this convention in [`docs/integration/main_xxxii/MAIN_ARCHITECTURE.md`](../integration/main_xxxii/MAIN_ARCHITECTURE.md); phase 2 applies it via the generator.
+At the B14 pilot cut, 2,881 registry records include four without a
+current file. They remain listed under `unresolved_registry`. All 2,251
+supplement records enter the scan. The result has 7,731 file-qualified
+records from 810 files, 6,708 parsed donor cells, 934 ambiguous bare IDs,
+112 recommendations, five selected operative readings and 533 of 650
+graph edges matched at both endpoints. Unresolved edge indices are
+preserved. The frozen [triangle ledger](../../research/2026-11-06/triangle_signed_return/CLAIM_LEDGER.md)
+uses TS-09 through TS-11 twice with different claims. This is a concrete
+case where even a file path and ID cannot safely choose a status.
+The corpus still needs explicit claim-level reconciliation.
