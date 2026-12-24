@@ -1,0 +1,97 @@
+{
+  "boundary": "Exact finite controls; analytic proofs in TURRIS.md; no pi normality claim.",
+  "canonical_lifts": [
+    {
+      "N": 1024,
+      "bits": 4,
+      "deck_error_at_most_1_16": 3,
+      "deck_error_at_most_1_4": 21,
+      "deck_exact": 0,
+      "local_increment": 1024,
+      "max_displacement": 13
+    },
+    {
+      "N": 1024,
+      "bits": 6,
+      "deck_error_at_most_1_16": 7,
+      "deck_error_at_most_1_4": 26,
+      "deck_exact": 0,
+      "local_increment": 1024,
+      "max_displacement": 51
+    },
+    {
+      "N": 1024,
+      "bits": 8,
+      "deck_error_at_most_1_16": 7,
+      "deck_error_at_most_1_4": 35,
+      "deck_exact": 0,
+      "local_increment": 1024,
+      "max_displacement": 243
+    },
+    {
+      "N": 1024,
+      "bits": 10,
+      "deck_error_at_most_1_16": 9,
+      "deck_error_at_most_1_4": 32,
+      "deck_exact": 0,
+      "local_increment": 1024,
+      "max_displacement": 975
+    }
+  ],
+  "counterfeit": {
+    "all_forcing_positive_decreasing": true,
+    "changed_later_forcing_steps": 40,
+    "count": 48,
+    "dyadic_alpha": "3622009729038561421/18446744073709551616",
+    "exact_prefix": true,
+    "last_real_phase_within_1_16": true,
+    "local_state_checks": 200,
+    "prefix": 8,
+    "prime_bank": [
+      2,
+      3,
+      5,
+      7,
+      11
+    ]
+  },
+  "literal_signed_history_checks": 1028,
+  "source_negative": {
+    "U_minus_1": "-1/21",
+    "U_minus_128_abs_below_1_16": true
+  },
+  "zero_residues": [
+    {
+      "bits": 4,
+      "residue": 0
+    },
+    {
+      "bits": 8,
+      "residue": 0
+    },
+    {
+      "bits": 16,
+      "residue": 0
+    },
+    {
+      "bits": 32,
+      "residue": 0
+    },
+    {
+      "bits": 64,
+      "residue": 0
+    },
+    {
+      "bits": 128,
+      "residue": 0
+    },
+    {
+      "bits": 256,
+      "residue": 0
+    },
+    {
+      "bits": 512,
+      "residue": 0
+    }
+  ]
+}
