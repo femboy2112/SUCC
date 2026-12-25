@@ -55,3 +55,5 @@ python research/2026-12-25/principia_scalae/probe.py --write  # rewrites RESULTS
 ```
 
 Standard library only. No external digits of π and no random seeds.
+
+- [AEQUIVALENTIAE GEODESICAE](AEQUIVALENTIA.md): exact neutral pole-section and chronological endpoint gauges; true-gauge geodesic equivalence and a no-go for independent damping inside a decaying gauge; higher-order literal chirps and a deterministic excitation schedule with o(N/log N) marks giving almost-sure normality relative to each fixed background. π's selected all-heads path remains OPEN.

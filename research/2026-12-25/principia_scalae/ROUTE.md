@@ -188,3 +188,8 @@ admissible one.
 ## 11. Addendum: the coin ensemble (2026-12-25)
 
 [SORTES.md](SORTES.md) proves typicality in the tightest ensemble so far: delete each term of the series by an independent fair coin, on all ticks (LK-13) or on a set of ticks of density zero (LK-14), and the member is almost surely normal. Every member has zero seed and terms from π's own series, and is as heavy and broad as the literal source. §4 is unchanged and now has a number: the carried state must supply, across kicks, the decorrelation that about `5 ln ln B` coins per window of `log B` ticks supply. The literal source is the corner with no coins.
+
+
+## Addendum: pole gauges and thin conditional typicality (2026-12-25)
+
+[AG-01/02](AEQUIVALENTIA.md) prove the exact neutral divisor/cycle quotient and endpoint-preserving temporal gauge rigidity. A stochastic walk in this true gauge class is normal iff the authentic geodesic is; independent damping cannot arise from the internally compensated kicks. AG-03 isolates the nonuniform prefix-conditioning boundary. AG-04/05 advance the stochastic axis with higher-order native chirps and o(N/log N) excitable marks, conditioning on every prior carried state. This success changes an endpoint, not a gauge; the selected literal fixed harmonic / TARGET PS remains OPEN. [Local claims](AEQUIVALENTIA_CLAIMS.md).

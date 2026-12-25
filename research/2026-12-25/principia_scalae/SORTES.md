@@ -252,3 +252,8 @@ zero coins, is the conjecture.
 Falsifiers: a pair `(n,m)` and a coin law for which the two sides of LK-11 differ; a shell
 and a nonzero `k` whose chirp sum exceeds the lemma's bound; a derivative of `Φ` outside
 `[λ_1,λ_2]` on a shell `B≥2^{10}`.
+
+
+## Addendum: thinner excitations and geodesic gauges (2026-12-25)
+
+[AG-04/05](AEQUIVALENTIA.md) extends the next lamp to arbitrary fixed finite lag-scale ranges by finite differencing and proves, via a staged conditional-block argument, almost-sure normalization on a deterministic excitation set of size o(N/log N). Each fixed deterministic background is allowed; no simultaneous all-background realization or all-heads transfer is asserted. AG-01/02 make genuine pole/temporal gauge equivalence exact and show why LK-11's independent damping cannot be invoked for endpoint-compensated gauges. π normality remains OPEN.
