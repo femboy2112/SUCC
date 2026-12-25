@@ -1,0 +1,81 @@
+{
+  "blind_vectors": 3,
+  "bounded_winding_vectors": 6561,
+  "chronological_phase_target_samples": 45,
+  "chronological_pole_spacing": "4*pi*i/log(16)",
+  "chronological_samples": 18,
+  "finite_part_inverse_checks": 393,
+  "log_divergence_coefficient_raw": "30/log(16)",
+  "log_order_G": "1",
+  "log_order_boundary": "2",
+  "minimum_nonzero_energy": "7",
+  "native_rows": 136,
+  "negative_order_word_coefficients": 128,
+  "power_pole_lines": [
+    0,
+    -1,
+    -2,
+    -3
+  ],
+  "root_isolating_paths": 8,
+  "signed_force_lane_rows": 128,
+  "uniform_winding_restored_by_native_gamma_finitepart": true,
+  "windows": [
+    {
+      "j": 64,
+      "k": 1,
+      "plateaus": 0,
+      "start_cut": 60,
+      "t": 13
+    },
+    {
+      "j": 122,
+      "k": 2,
+      "plateaus": 1,
+      "start_cut": 119,
+      "t": 17
+    },
+    {
+      "j": 495,
+      "k": 1,
+      "plateaus": 1,
+      "start_cut": 490,
+      "t": 12
+    },
+    {
+      "j": 171,
+      "k": 3,
+      "plateaus": 0,
+      "start_cut": 168,
+      "t": 23
+    },
+    {
+      "j": 200,
+      "k": 3,
+      "plateaus": 0,
+      "start_cut": 197,
+      "t": 16
+    },
+    {
+      "j": 70,
+      "k": 4,
+      "plateaus": 0,
+      "start_cut": 69,
+      "t": 20
+    },
+    {
+      "j": 800,
+      "k": 2,
+      "plateaus": 0,
+      "start_cut": 795,
+      "t": 15
+    },
+    {
+      "j": 129,
+      "k": 2,
+      "plateaus": 1,
+      "start_cut": 126,
+      "t": 12
+    }
+  ]
+}
