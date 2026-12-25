@@ -2221,3 +2221,21 @@ Child of #1043 at `5dca9f14`; UMBRAE, PC/CG, EMS, Oily/OZO/wavefront and Pascal 
 | GO-04 | PROVED native three-difference/two-exponential marked positive virtual-field disintegration, log orientation 59/15 and native Oily fixed-point/log offsets with first-order transport; earlier Gamma/Golden limits credited. |
 | GO-05 | PROVED birth likelihood tilt and Fisher/KL metric; actual chronological conditioning equals soft analytic update with explicit hidden chronology KL debt; signed mixed Oily grade covariance. |
 | GO-06 | OPEN global selected complement cancellation, π normality, RH, Collatz and physical interpretations. No source seed, random phase or discarded historic boundary. |
+
+## PRINCIPIA MEMORIAE ORIGINIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_memoriae_originis/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_memoriae_originis/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_memoriae_originis/RESULTS.json).
+Child of #1045 at `e74894c9`; UMBRAE, GO, CG and October Oily/EMS antecedents credited.
+
+**Durable Oily-Macaroni milestone:** [authentic inverse-φ minus γ](../research/2026-12-24/principia_memoriae_originis/OILY_MILESTONE.md).
+GO-04's native emergence is singled out by the maintainer; MO-04 extends it to every fixed innovation difference order, with a separate order-dependent first-order defect. The offset was already defined in the October Oily work; no priority or universal invariant claim.
+
+| Reference | Scope and verdict |
+|---|---|
+| MO-01 | PROVED LOCAL split integer quotient of the actual inherited deck window; exact origin annihilator, raw anchor and row/primary CRT records. |
+| MO-02 | PROVED ACTUAL joint Haar of any fixed finite innovation bank at its higher-order logarithmic age; one extra order gives joint Haar with the local virtual field; finite-lag proof for lower derivative modes. |
+| MO-03 | PROVED ACTUAL anti-lock concentration and atomless inherited-deck marginal limits at specified mesoscopic ages. Not Haar of the absolute deck or the global near-linear log-charge gate. |
+| MO-04 | PROVED native positive innovation Gamma(d+2) tower and Oily offset φ^(-1)−γ from its unit-scale legs; first-order order-dependent coefficient, exact finite bounds. |
+| MO-05–06 | REFUTED inference from quotient Haar to absolute normality by positive rational zero-origin countermodel and same-forcing non-null origin mutation. OPEN literal nonannihilator cancellation, π normality/RH/Collatz and physical interpretations. |
