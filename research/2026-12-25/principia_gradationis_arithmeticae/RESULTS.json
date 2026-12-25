@@ -1,0 +1,111 @@
+{
+  "actual_affine_loops": 20,
+  "actual_pair_checks": 165644,
+  "cocycle_pairs": 1024,
+  "cocycle_triples": 32768,
+  "collatz_odd_rows": 8000,
+  "collatz_overlap_3_rows": 2667,
+  "collatz_prime_power_rows": 168,
+  "collatz_rising_runs": 28,
+  "collatz_slope_step_checks": 2016,
+  "collatz_word_crt_checks": 2187,
+  "deep_primary_cases": 248,
+  "direct_rational_checks": 191,
+  "double_cover_commutators": 140504,
+  "half_totient_checks": 2436,
+  "high_local_samples": [
+    {
+      "E": 1,
+      "J": 308,
+      "contact_count": 1,
+      "j": 313,
+      "k": 1,
+      "p": 1223,
+      "shadow": "-15/8",
+      "shadow_residue": 151
+    },
+    {
+      "E": 2,
+      "J": 186966,
+      "contact_count": 612,
+      "j": 186976,
+      "k": 1,
+      "p": 1223,
+      "shadow": "4",
+      "shadow_residue": 4
+    },
+    {
+      "E": 1,
+      "J": 310,
+      "contact_count": 1,
+      "j": 315,
+      "k": 1,
+      "p": 1231,
+      "shadow": "-15/8",
+      "shadow_residue": 152
+    },
+    {
+      "E": 2,
+      "J": 189420,
+      "contact_count": 616,
+      "j": 189430,
+      "k": 1,
+      "p": 1231,
+      "shadow": "4",
+      "shadow_residue": 4
+    },
+    {
+      "E": 1,
+      "J": 502,
+      "contact_count": 1,
+      "j": 508,
+      "k": 1,
+      "p": 2003,
+      "shadow": "-15/8",
+      "shadow_residue": 1250
+    },
+    {
+      "E": 2,
+      "J": 501501,
+      "contact_count": 1002,
+      "j": 501511,
+      "k": 1,
+      "p": 2003,
+      "shadow": "4",
+      "shadow_residue": 4
+    },
+    {
+      "E": 1,
+      "J": 504,
+      "contact_count": 1,
+      "j": 510,
+      "k": 1,
+      "p": 2011,
+      "shadow": "-15/8",
+      "shadow_residue": 1255
+    },
+    {
+      "E": 2,
+      "J": 505515,
+      "contact_count": 1006,
+      "j": 505525,
+      "k": 1,
+      "p": 2011,
+      "shadow": "4",
+      "shadow_residue": 4
+    }
+  ],
+  "higher_power_pairs": 20610,
+  "native_raw_rows": 28,
+  "negative_exchange_pairs": 18821,
+  "overlap_correction_pairs": 480,
+  "primary_contact_terms": 81184,
+  "primary_cut_cases": 404,
+  "principal_unit_mutation_detected": 224,
+  "raw_lift_checks": 2796,
+  "raw_top_zero": 16,
+  "receipt_sha256": "fc28a0b58d64b224960bcdad42a77de6e13b1a8d081d21fdf01e3a579934eca1",
+  "reciprocity_pair_checks": 812,
+  "rotor_rows": 44,
+  "zero_reduction_cases": 29
+}
