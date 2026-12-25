@@ -2200,3 +2200,16 @@ Child of #1038 at bf3b8e36, AP/DG source unchanged. Path-qualified DLG IDs.
 | DLG-01–04 | CLASSICAL Mellin identity; PROVED LOCAL normalized nilpotent order group, exact negative-order filtration, seed/deck intertwiner and signed pole endpoints. GCT and negative-order ancestry credited. |
 | DLG-05–06 | PROVED LOCAL fresh pole prime jets with exact complete *analytic-order* character cancellation; fresh and old denominator divisors; CONDITIONAL PNT-AP/cut bounds improve exponential log conductor to at least (11/3-o(1))N on relative half-shell. |
 | DLG-07–08 | PROVED LOCAL bounded-order selected aperture invariance, exact-force wrong-rational-seed finite lock (outside authenticated source). Selected chronological near-collision bound OPEN. No flagship promotion. |
+
+## PRINCIPIA RADICUM PERTURBATARUM (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_radicum_perturbatarum/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_radicum_perturbatarum/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_radicum_perturbatarum/RESULTS.json).
+Child of #1041 at e530ad5e; AP/CV and ES/PB ancestry credited. Path-qualified RTP IDs.
+
+| Reference | Scope and verdict |
+|---|---|
+| RTP-01–03 | PROVED LOCAL indexed signed Chebyshev/root and population resultant transport; Poisson/log-derivative energy equivalence to winding collision class at Q=o(N). |
+| RTP-04–05 | PROVED LOCAL relative selected fold energy transport with endpoint debt, primitive angular renewal recovers full energy with logarithmic overhead. {0,8} invariant odd-only control. |
+| RTP-06–08 | PROVED LOCAL actual half-angle carry cocycle, four declared signed impulse channels partition primitive energy, ideal length-tuned resonator sine limit with residual <=d/2. Wrong seed and opposite-sheet controls; actual native primitive bound RTP-19 OPEN. No physical device/theorem promotion. |
