@@ -2213,3 +2213,16 @@ Child of #1041 at e530ad5e; AP/CV and ES/PB ancestry credited. Path-qualified RT
 | RTP-01–03 | PROVED LOCAL indexed signed Chebyshev/root and population resultant transport; Poisson/log-derivative energy equivalence to winding collision class at Q=o(N). |
 | RTP-04–05 | PROVED LOCAL relative selected fold energy transport with endpoint debt, primitive angular renewal recovers full energy with logarithmic overhead. {0,8} invariant odd-only control. |
 | RTP-06–08 | PROVED LOCAL actual half-angle carry cocycle, four declared signed impulse channels partition primitive energy, ideal length-tuned resonator sine limit with residual <=d/2. Wrong seed and opposite-sheet controls; actual native primitive bound RTP-19 OPEN. No physical device/theorem promotion. |
+
+## PRINCIPIA HOLONOMIAE ARITHMETICAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_holonomiae_arithmeticae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_holonomiae_arithmeticae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_holonomiae_arithmeticae/RESULTS.json).
+Child of #1047 at d7baa592; CV/DLG, TURRIS/PB/PF ancestry credited. Path-qualified HA IDs.
+
+| Reference | Scope and verdict |
+|---|---|
+| HA-01–04 | CLASSICAL cover/CRT/cyclotomic primitives; PROVED LOCAL shared-base prime-power solenoid gluing, higher-cover inverse fold, native primary amplification, generalized signed impulse projector and exact sector refinements. |
+| HA-05–06 | PROVED LOCAL uniform all-modulus signed sector energy transport and primitive renewal, selected prime-bank sieve; fixed odd-sector cancellation not full distribution. |
+| HA-07–08 | PROVED LOCAL exact common-cover conditional lift-fibre and primitive unit-frame orthogonality; CONDITIONAL on inherited PNT-AP/cut bounds sparse O(log N) bank across relative half-shell. Wrong rational seed preserves frame yet locks, selected primitive energy OPEN. No flagship promotion. |
