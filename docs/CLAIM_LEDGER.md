@@ -2226,3 +2226,19 @@ Child of #1047 at d7baa592; CV/DLG, TURRIS/PB/PF ancestry credited. Path-qualifi
 | HA-01–04 | CLASSICAL cover/CRT/cyclotomic primitives; PROVED LOCAL shared-base prime-power solenoid gluing, higher-cover inverse fold, native primary amplification, generalized signed impulse projector and exact sector refinements. |
 | HA-05–06 | PROVED LOCAL uniform all-modulus signed sector energy transport and primitive renewal, selected prime-bank sieve; fixed odd-sector cancellation not full distribution. |
 | HA-07–08 | PROVED LOCAL exact common-cover conditional lift-fibre and primitive unit-frame orthogonality; CONDITIONAL on inherited PNT-AP/cut bounds sparse O(log N) bank across relative half-shell. Wrong rational seed preserves frame yet locks, selected primitive energy OPEN. No flagship promotion. |
+
+## PRINCIPIA CURVATURAE ARITHMETICAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_curvaturae_arithmeticae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_curvaturae_arithmeticae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_curvaturae_arithmeticae/RESULTS.json).
+Child of #1049 at c2bbe178; path-qualified AC IDs (not same as other AC namespaces).
+Read-only MO/FO/RT/IA/DA sister commits pinned in manuscript.
+
+| Reference | Scope and verdict |
+|---|---|
+| AC-01–03 | CLASSICAL linear forced response; PROVED LOCAL finite short-pulse invertibility, no same-solenoid homotopy, reversible clock suspension, noncommutative ordered-factor and finite dyadic irrational chart (synthetic, not native BBP seed). |
+| AC-04–05 | PROVED LOCAL reversible weighted angular sampling, uniform bounded-angle slit stability of collision criterion (retained endpoint and seam). |
+| AC-06–07 | PROVED LOCAL four angular moments reconstruct actual two signed birth ticks, squared fresh conductor in rational moment determinant, explicit counterfactual swap with possible vanishing. |
+| AC-08–09 | PROVED LOCAL all closed fixed-old-chart affine loops invisible at protected address despite raw curvature; exact selected-fibre cocycle; wrong origin preserves force-only instrument. |
+| AC-10–12 | PROVED LOCAL exact three-level moving birth primary and chronological conditional frame, temporal spectral peak adapter (joint application CONDITIONAL on same index), diagonal cell-projection obstruction to origin scattering. Actual joint origin/complement cancellation remains OPEN. |
