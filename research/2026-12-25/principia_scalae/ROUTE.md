@@ -168,3 +168,8 @@ Kept separate from the mathematics above, per AGENTS rule 3.
 In these terms the missing estimate says: the zero-seeded journal and its reciprocal clocks
 decohere across kicks at the rate a typical journal would, although it is the unique
 admissible one.
+
+
+## 8. Addendum: differential conductor descent (2026-12-25)
+
+[PRINCIPIA POLI POLORUM](POLI_POLORUM.md) advances the ladder rather than a new equivalent gate: all positive scales for fixed finite prime banks (PP-02/03), all fixed derivative orders (PP-04), and a synchronized four-pole result (PP-05). PP-06 derives an exact cross-kick identity and a limitation of old-state-only differencing. G0/TARGET PS, S4 and the unbounded-prime regime remain OPEN. See [the local ledger](POLI_POLORUM_CLAIMS.md).

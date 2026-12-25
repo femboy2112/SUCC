@@ -255,3 +255,8 @@ BBP rather than another equivalent form of the target.
 Falsifiers of this packet: a kick source satisfying (A) and (B) with a non-vanishing Weyl
 mean; a block sum of the ternary lane with `v_3(h)≤2k-2` that is nonzero; a unit orbit sum
 exceeding `√m`.
+
+
+## Addendum: PRINCIPIA POLI POLORUM (2026-12-25)
+
+[PP-02/03](POLI_POLORUM.md) extends the historical S2 row above to **every fixed positive scale on a fixed finite prime support**, with an explicit last-block hypothesis; PP-04 applies it to all fixed pole orders. PP-05 proves a synchronized four-pole subseries normal. The literal unrestricted same-tick source is not covered: PP-06 identifies the cross-kick correction budget. The original estimates and observations are unchanged. See [scoped ledger and validation](POLI_POLORUM_CLAIMS.md). Base-16 normality of π remains OPEN.
