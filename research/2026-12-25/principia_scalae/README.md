@@ -95,3 +95,15 @@ Standard library only. No external digits of π and no random seeds.
   tending to one, even with past-only keys. This separates reconstruction
   from future-facing conditional cancellation, which remains OPEN.
   [Ledger](INTERFERENTIAE_ROTORUM_CLAIMS.md) · [Receipts](INTERFERENTIAE_ROTORUM_RESULTS.json).
+
+- [PRAEVISIONIS CAUSALIS](PRAEVISIONIS.md): future endpoint queries and
+  the native reciprocal Gamma digit deck, including exact terminal
+  and raw-16 edge marks. Uniform conditional edge cancellation;
+  invertible Gamma aperture with explicit chronological seam;
+  one growing-depth row-weighted conditional test suffices for
+  every fixed word law, with carry prevalence derived only after
+  normality of either alphabet. Strict prequential predictive capital
+  has an exact factorial/Gamma ledger and explicit context capacity.
+  Selected arithmetic capital nonconcentration / future innovation
+  remains OPEN. [Ledger](PRAEVISIONIS_CLAIMS.md) ·
+  [Exact finite receipts](PRAEVISIONIS_RESULTS.json).

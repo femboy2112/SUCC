@@ -1,0 +1,179 @@
+{
+  "controls": {
+    "constant": {
+      "B": 48,
+      "D": "15/16",
+      "J": 2,
+      "entropy_defect_approx": 2.772588722,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "276701160976794255375/295147905179352825856",
+      "log_capacity_per_row_approx": 0.675752528,
+      "log_capital_per_row_approx": 2.096836194,
+      "nonempty_contexts": 1
+    },
+    "debruijn_deep": {
+      "B": 256,
+      "D": "15/16",
+      "J": 2,
+      "entropy_defect_approx": 2.772588722,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "244857811495135920975/295147905179352825856",
+      "log_capacity_per_row_approx": 2.772588722,
+      "log_capital_per_row_approx": 0.0,
+      "nonempty_contexts": 256
+    },
+    "debruijn_shallow": {
+      "B": 256,
+      "D": "0",
+      "J": 1,
+      "entropy_defect_approx": 0.0,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "36071818574784661575/18889465931478580854784",
+      "log_capacity_per_row_approx": 1.220068254,
+      "log_capital_per_row_approx": -0.364470788,
+      "nonempty_contexts": 16
+    }
+  },
+  "independent_prefix": {
+    "certified_active_bits": 0,
+    "raw_16_edges": 0,
+    "terminal_checks": 185,
+    "ticks": 192
+  },
+  "scope": "exact energies and likelihood brackets; log displays approximate; no asymptotic inference",
+  "shells": [
+    {
+      "B": 128,
+      "D": "69/8192",
+      "J": 0,
+      "entropy_defect_approx": 0.070542137,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "1274742134652445068825/151115727451828646838272",
+      "log_capacity_per_row_approx": 0.357679499,
+      "log_capital_per_row_approx": -0.071773452,
+      "nonempty_contexts": 1
+    },
+    {
+      "B": 128,
+      "D": "14739/160160",
+      "J": 1,
+      "entropy_defect_approx": 0.816840329,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "383273765677145908866045/4727088849352514858909696",
+      "log_capacity_per_row_approx": 1.593820965,
+      "log_capital_per_row_approx": -0.113205391,
+      "nonempty_contexts": 16
+    },
+    {
+      "B": 128,
+      "D": "103/128",
+      "J": 2,
+      "entropy_defect_approx": 2.576207874,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "1671745142281176516375/2361183241434822606848",
+      "log_capacity_per_row_approx": 2.675476799,
+      "log_capital_per_row_approx": -0.004449775,
+      "nonempty_contexts": 110
+    },
+    {
+      "B": 128,
+      "D": "119/128",
+      "J": 3,
+      "entropy_defect_approx": 2.761758298,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "1929125577204134839575/2361183241434822606848",
+      "log_capacity_per_row_approx": 2.76764714,
+      "log_capital_per_row_approx": -0.00047363,
+      "nonempty_contexts": 127
+    },
+    {
+      "B": 512,
+      "D": "231/131072",
+      "J": 0,
+      "entropy_defect_approx": 0.014077326,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "1063265819173587563175/604462909807314587353088",
+      "log_capacity_per_row_approx": 0.128725865,
+      "log_capital_per_row_approx": -0.039805431,
+      "nonempty_contexts": 1
+    },
+    {
+      "B": 512,
+      "D": "8622182588809/306813702666240",
+      "J": 1,
+      "entropy_defect_approx": 0.254275007,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "594088938470668062674457985775/23956460746630040955484842754048",
+      "log_capacity_per_row_approx": 0.849884958,
+      "log_capital_per_row_approx": -0.105771284,
+      "nonempty_contexts": 16
+    },
+    {
+      "B": 512,
+      "D": "2079/5120",
+      "J": 2,
+      "entropy_defect_approx": 1.882395115,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "3387619638345607955625/9444732965739290427392",
+      "log_capacity_per_row_approx": 2.292509428,
+      "log_capital_per_row_approx": -0.018991879,
+      "nonempty_contexts": 223
+    },
+    {
+      "B": 512,
+      "D": "455/512",
+      "J": 3,
+      "entropy_defect_approx": 2.704898568,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "7407547332126350728725/9444732965739290427392",
+      "log_capacity_per_row_approx": 2.737997645,
+      "log_capital_per_row_approx": 0.000746,
+      "nonempty_contexts": 484
+    },
+    {
+      "B": 2048,
+      "D": "671/2097152",
+      "J": 0,
+      "entropy_defect_approx": 0.002582267,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "6188861470271847801075/19342813113834066795298816",
+      "log_capacity_per_row_approx": 0.042250225,
+      "log_capital_per_row_approx": -0.015850791,
+      "nonempty_contexts": 1
+    },
+    {
+      "B": 2048,
+      "D": "2564878020478538581/384530371834422528000",
+      "J": 1,
+      "entropy_defect_approx": 0.055508956,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "157931287422115406714525833470465261/26797037129458975309436405080861442048",
+      "log_capacity_per_row_approx": 0.357408544,
+      "log_capital_per_row_approx": -0.085742525,
+      "nonempty_contexts": 16
+    },
+    {
+      "B": 2048,
+      "D": "43753223/369008640",
+      "J": 2,
+      "entropy_defect_approx": 0.951267232,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "15820134392055917701596655/151266843179280475485110272",
+      "log_capacity_per_row_approx": 1.602541787,
+      "log_capital_per_row_approx": -0.046505817,
+      "nonempty_contexts": 256
+    },
+    {
+      "B": 2048,
+      "D": "9055/12288",
+      "J": 3,
+      "entropy_defect_approx": 2.478299409,
+      "gamma_tail_norm": "1/4294967296",
+      "gamma_truncated_D": "49169856659798184492975/75557863725914323419136",
+      "log_capacity_per_row_approx": 2.623845974,
+      "log_capital_per_row_approx": -0.00370214,
+      "nonempty_contexts": 1607
+    }
+  ],
+  "source": "exact four-pole critical 17-primary transducer, no external digits"
+}

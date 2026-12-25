@@ -263,3 +263,23 @@ next-symbol conditional cancellation IR-8/DC-9 remains OPEN.
 No attention normalization, reference scrambling or retrospectively
 faithful decoder supplies the arithmetic bound.
 [Local ledger](INTERFERENTIAE_ROTORUM_CLAIMS.md).
+
+## Addendum: future innovation and reciprocal Gamma aperture (2026-12-25)
+
+[PV-01](PRAEVISIONIS.md) transports the actual clipped next-symbol
+deck through GC's native one-sided Gamma kernel. The raw remainder
+recurrence keeps its terminal and clipped-edge source; the latter
+has unconditional O(1/log B) conditional L¹ effect on late shells.
+PV-02 inverts the filter inside the causal hierarchy with explicit
+seam and inverse-tail terms. At a single fixed positive shape,
+vanishing row-weighted conditional future energy at one growing
+depth implies every fixed word frequency on all late shells.
+PV-03 proves equivalence to normality for an existential slowly
+growing depth and derives active carry sparsity from either alphabet's
+normality, not from rare transitions alone. PV-04 turns the other
+unsmoothed gate into an exact strict prequential capital estimate
+with history-context regret; the uniform-reference betting identity
+does not prove that estimate for π. Neither a deep singleton crib
+nor negative finite capital without a capacity term is sufficient.
+PV-G/PV-C remain OPEN, as does G0/TARGET PS.
+[Local ledger](PRAEVISIONIS_CLAIMS.md).
