@@ -85,3 +85,13 @@ Standard library only. No external digits of π and no random seeds.
   is an equivalent normality target in the stated limiting regimes; its
   arithmetic estimate remains OPEN.
   [Ledger](DISSIPATIONIS_CLAIMS.md) · [Exact receipts](DISSIPATIONIS_RESULTS.json).
+
+- [INTERFERENTIAE ROTORUM](INTERFERENTIAE_ROTORUM.md): exact nested history
+  attention and covariance differential, strictly earlier-start signed
+  conditional collision ledger on the 17-primary clipped-symbol path,
+  historical phase/Green reconstruction aperture and primitive symbol
+  characters. With inherited SP-1, literal low-rank crib receivers have
+  vanishing reference-rotation energy but selected historical phase energy
+  tending to one, even with past-only keys. This separates reconstruction
+  from future-facing conditional cancellation, which remains OPEN.
+  [Ledger](INTERFERENTIAE_ROTORUM_CLAIMS.md) · [Receipts](INTERFERENTIAE_ROTORUM_RESULTS.json).

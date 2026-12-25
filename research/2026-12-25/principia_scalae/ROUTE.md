@@ -244,3 +244,22 @@ The previous TG-13 large-primary collision target and this temporal
 target remain OPEN. Finite crib decoding, pair separation, and rare
 floor transitions do not replace the asymptotic energy estimate.
 [Local ledger](DISSIPATIONIS_CLAIMS.md).
+
+## Addendum: causal-historical attention and conditional interference (2026-12-25)
+
+[IR-01–02](INTERFERENTIAE_ROTORUM.md) identify the native equality
+crib attention as nested conditional projections, the historical
+differential as conditional covariance, and the DC collision budget
+as a signed, pair-weighted strictly earlier-start attention score
+with diagonal explicitly retained. IR-03 localizes reconstruction
+inside the observed history and pays its discarded/interference
+budget; already encoded phase is coherent, not decorrelated.
+IR-04 resolves primitive symbol harmonics with authentic carry weights.
+IR-05/06, using inherited SP-1, prove a native selected/reference
+contrast at low rank on the authentic 15-scaled terminal primary
+and complement, even for past-only receiver keys. Rank and temporal
+Fourier breadth of the demodulated receiver are distinct. Future
+next-symbol conditional cancellation IR-8/DC-9 remains OPEN.
+No attention normalization, reference scrambling or retrospectively
+faithful decoder supplies the arithmetic bound.
+[Local ledger](INTERFERENTIAE_ROTORUM_CLAIMS.md).
