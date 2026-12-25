@@ -1,0 +1,170 @@
+# The π route, consolidated
+
+2026-12-25. Reading of main `08c107e1c8d963841d947a23213c4764640798c1` and of the three
+research stacks live on 2026-12-25 (tips pinned in §6). This file reorganizes existing
+results and adds the [laps-per-kick ladder](LADDER.md). It promotes no donor status and
+edits no donor file. **It is a proof route with one named missing estimate, not a proof.
+Base-16 normality of π is OPEN.**
+
+## 1. One page
+
+| Layer | Content | Status |
+|---|---|---|
+| Source | `U_0=0`, `U_n=16U_{n-1}+r(n)`, four signed poles, `U_n+T_n=16^nπ/16`, `0<T_n<(8n+1)^{-2}` | PROVED on main ([spine §1](../../../docs/principia/PROOF_SPINE.md)); replayed independently here |
+| Criterion | TARGET PS ⇔ normality (positive primitive tent kernel = Weyl) | PROVED on main (spine §4) |
+| Gates | Six later criteria, each ⇔ normality (§2) | PROVED equivalences; no estimate |
+| Fence | The controls that any closing argument must reject (§3) | PROVED / OBSERVED as labelled by donors |
+| Ladder | Normality as a function of laps per kick; proved for `λ>1/2` | PROVED LOCAL ([LK-03/04](LADDER.md)) |
+| Placement | The literal source has `λ=0`: all cancellation is cross-kick | PROVED vacuity + cited asymptotics (LK-06) |
+| Missing | One cross-kick, seed-coupled estimate at scale `B²` (§4) | **OPEN** |
+
+## 2. The gates are one gate
+
+Every criterion below was proved equivalent to base-16 normality by its donor. They are
+listed so that future work can stop re-deriving them.
+
+| Gate | Coordinates | Donor |
+|---|---|---|
+| G0 TARGET PS | selected far carry pairs, tent of width `1/16` | [PROOF_SPINE §4](../../../docs/principia/PROOF_SPINE.md) |
+| G1 one deck | first-cover deck invariance `A_1(g(y+1)-g(y))=0` | [TR-03/04](../../2026-12-21/principia_turris_radicalis/TURRIS.md) |
+| G2 product volume | `(n,y_n)` → Haar(Ω)⊗Haar(T) | [HP-05 (5)](../../2026-12-22/principia_horologii_polorum/HOROLOGIA.md) |
+| G3 transverse energy | `Tbar_N→0` on some slow cofinal route | [VC-03 (6)](../../2026-12-23/principia_vacui_cofinalis/VACUUM.md) |
+| G4 one-axis action | mean one-axis extruded action → `1/6` | [EX-04 (11)](../../2026-12-23/principia_extrusionis/EXTRUSIO.md) |
+| G5 first descent / jet | mean `V_1→0`, mean selected JET → 0 | [FM-05 (12)](../../2026-12-23/principia_formarum_mobilium/MOBILIUM.md) |
+| G6 one-lag Gram | `limsup Re R_N(h,r,k)/N² ≤ 0` | DGm-03 (pinned, §6) |
+
+**Why they coincide.** Each donor proof is Weyl's criterion composed with at most three
+reusable lemmas, all already proved in the repository:
+
+1. *Tail transport.* Raw, cofactor and completed phases differ by `o(1)` per clock
+   (spine §3; LK-02 gives the same `O(1)`-per-kick statement for every kick source).
+2. *Rigidity.* A `×16`-invariant probability whose image under an integer multiplication
+   `M_c` is Haar is Haar: bounded density, then Riemann–Lebesgue along `16^j h`
+   ([VC-04](../../2026-12-23/principia_vacui_cofinalis/VACUUM.md); again in DGm-03).
+3. *Progressions.* Normality implies Haar conditional laws on every residue class of the
+   clock, by ergodicity of `×16^M` (HP-05).
+
+G1–G6 change the coordinates in which the missing estimate is written. None of them
+changes its size. In G3–G5 the reverse implication is existential over slow schedules and
+is used only for the equivalence; the forward estimate on any one route is the open part.
+**Recommendation:** treat G0 as canonical on main and G6 as its one-lag form, and require
+of any new packet an inequality that is *not* an equivalence (§5).
+
+## 3. The fence
+
+Each control satisfies everything a class of arguments uses and is not normal (or shows
+the statistic is blind). A closing estimate must fail on each, at a named hypothesis.
+
+| Control | What it keeps | What it rules out | Donor |
+|---|---|---|---|
+| Locked seed `-π/16` | forcing, drift, curvature; attains `12-16 log 2` | any force-only argument | [SP3](../../../docs/principia/SELECTED_PAIR_ESTIMATE.md), [XB-01](../../2026-12-14/principia_reditus/bbp/MANUSCRIPT.md) |
+| Alias seed `1/16` | every later circle phase | "phases determine the seed" | spine §5 |
+| All-place counterfeit | finite prefix, zero seed, every local place to any depth, forcing to any tolerance | asymptotic or local-place agreement | [TR-07](../../2026-12-21/principia_turris_radicalis/TURRIS.md) |
+| Analytic twins | `N` exact pulses, jets at both endpoints, positivity | finite moments or jets of the kernel | [HZ-04](../../2026-12-22/principia_horizontis/HORIZON.md) |
+| Sparse reset | prime-birth injections, state denominators, prefix | birth checkpoints plus denominators | [SPARSE_RESET](../../2026-11-04/gamma_prybar/front3/SPARSE_RESET.md) |
+| Nonbirth shadow | every new birth digit, birth carries, top residues | birth-only products | CP-11 (pinned) |
+| Common mutation | every monitored primary, exact signed kicks on a finite bank | finite-bank port agreement | DGm-06 (pinned) |
+| CRT ensemble | the full coset of admissible lifts | typical member ⇒ selected member (mass `exp(-(2+o(1))B)`) | [LC-09/10](../../2026-12-07/principia_talisman_conductor/SELECTION.md) |
+| de Bruijn rival, sixteen roots | any fixed depth; zero primitive energy | fixed finite depth; primitive energy on an arbitrary cloud | spine §5 |
+| Order-2 conductor | arbitrarily long gaps | sparsity without order | [LK-03 control](LADDER.md) |
+| Four lanes at ternary ticks | the lane-0 tower | tower structure of the full source | [LK-05](LADDER.md) (finite) |
+
+Read together: finite data, local places, jets, births, denominators and force are all
+insufficient. What no control keeps is the **exact four-pole law at every tick together
+with the rational zero-seeded state**. That pair is the only admissible input.
+
+## 4. The missing estimate
+
+Canonical statement (unchanged from main):
+
+> **TARGET PS (OPEN).** For every `ε>0` and all large integers `B`,
+> `G_B ≤ |S_B|/16 + εB²`, where `G_B=Σ_{(n,l)∈S_B}(1-16 d_{n,l})_+` on the selected
+> integer carries.
+
+What the present consolidation adds to its description:
+
+- **It is cross-kick.** By LK-06 no within-block cancellation exists at unit gaps. The
+  estimate must correlate states at different ticks through the recurrence.
+- **It is seed-coupled.** By XB-01 and LK-07 no functional of the forcing alone can
+  suffice; the locked seed has the same forcing and far energy tending to 15.
+- **It lives at scale `B²`.** SP3 already saves the sharp constant `12-16 log 2` in the
+  unnormalized sum, a relative saving of order `B^{-2}`; the locked seed attains it.
+- **Smaller rungs.** normality ⟹ (CH_k) ⟹ (CH) ⟹ R1 ⟹ R0
+  ([frontier](../../../docs/PI_NORMALITY_FRONTIER.md)). All are OPEN. External context:
+  the irrationality measure of π yields only about `log N` digit changes among the first
+  `N` binary digits, so even R0 (positive lower density) is beyond published results; the
+  frontier already records that no bound on `μ(π)` can supply (CH).
+
+**Uniqueness → typicality**, the phrasing of Main XXXII, is this estimate seen from the
+ensemble: LC-03 makes the literal forcing the *unique* small member of its CRT coset, the
+averaged bounds (RP-03, LR-03, MR-02) control the *typical* member, and the selected member
+has exponentially small mass. No averaging argument can cross that.
+
+## 5. Acceptance test for a closing estimate
+
+A packet advances the route only if its main statement
+
+1. is an inequality for the literal source (zero seed, four poles), not an equivalence;
+2. names, for each control in §3, the hypothesis that control violates;
+3. is stated at fixed width with error `o(B²)` (or `o(N²)` in G6), on every late shell;
+4. uses the state as well as the force (it is false or inapplicable for the locked seed).
+
+A packet that proves a theorem on the ladder (a sub-source or a thinned source) advances it
+too, on a different axis: it enlarges the set of kick laws for which the estimate is known.
+
+## 6. Scope notes on the live stacks (pinned, donors unchanged)
+
+Pins: COHAERENTIAE PRIMARIAE
+[`53fe8e54`](https://github.com/femboy2112/SUCC/blob/53fe8e54c5a49ec87fd8121f2f48e8ac4959bcf5/research/2026-12-25/principia_cohaerentiae_primariae/MANUSCRIPT.md);
+DISSIPATIONIS GAMMAE
+[`d534ea4f`](https://github.com/femboy2112/SUCC/blob/d534ea4fdf29c4af5fabc46535804853d954f88e/research/2026-12-25/principia_dissipationis_gammae/README.md);
+GEOMETRIAE INVARIANTIS
+[`56762d44`](https://github.com/femboy2112/SUCC/blob/56762d4481e0de4b5dc3d44e25c25c1274ab0d1d/research/2026-12-25/principia_geometriae_invariantis/CLAIMS.md).
+
+**SN-1 (CP-14).** The isolated-prime event theorem is correct as argued: for a nonzero
+linear relation `kp-k'p'=D`, restricting `p` to the residue classes modulo a finite set of
+primes on which `p'` can be prime and applying PNT in progressions gives relative density
+at most `C∏(1-1/(ℓ-1))`, and the product tends to zero. It is an upper-bound sieve, needs no
+prime-tuple conjecture, and is a theorem about primes. *Reading, not a formal audit.*
+
+**SN-2 (CP-15, DGm-07).** The stated vanishing is a statement about **supports**. The
+innovation is `I_n^W=e(H_n r_W(n))-1`, a function of the force only. The lag-zero cross
+moment vanishes because an isolated event excites one rail; the fixed-lag moments vanish
+because two events at a fixed gap are rare (CP-14). The same limits hold for *any* bounded
+sequences with those supports, and for every seed (LK-07). The donors' own boundary
+paragraphs say the absolute carrier is not reached; the sharper label is: CP-15 and DGm-07
+are **seed-blind and phase-blind**, so by XB-01 they cannot enter a closing estimate unless
+coupled to the state. This is a relabelling proposal with a proof, not a refutation; the
+theorems stand as stated.
+
+**SN-3 (DGm-03).** A seventh equivalent gate (G6). Its real content is the finite identity
+`(2/N²)Re R_N = |W_N(hc_0)|² + o(1)` under the pinned IA/GC hypotheses, which shows the
+signed residual is asymptotically nonnegative. Useful as bookkeeping; no estimate.
+
+**SN-4 (CP-14 as a kick normal form).** In anchor coordinates the literal source is a
+sparse-kick system with about `(50/3)N/log N` event ticks. This is the statement that puts
+π on the ladder of LADDER.md, one scale below its raw placement (LK-06).
+
+## 7. Reading in SUCC × FUCC ∼ CUCC terms [INTERPRETATION, not a theorem]
+
+Kept separate from the mathematics above, per AGENTS rule 3.
+
+- **SUCC** is the kick journal: the ticks `n_k`, the injected rationals `c_k`, the block
+  state `u_k/D_k`. It is exact and it only grows. LK-02 is the statement that the journal
+  is lossless: block state plus tail reproduces `b^nα` identically.
+- **FUCC** is the reciprocal clock view: the same state read modulo `D_k`, where the radix
+  is a unit and time is a rotation of period `τ_k`. Inside a block FUCC sees a closed rail.
+- **CUCC** asks which pairs (real phase, clock position) actually occur together. On the
+  ternary lane the answer is complete: every block is three exact laps, so the joint record
+  is the full coset and the real phase inherits the count (LK-04(b)). Frodo walks three
+  whole circuits between kicks, Sam's ledger costs `O(1)` per kick, and Sméagol's
+  reconstruction is exact.
+- **Gollum** appears when a kick arrives before a lap closes. Then the clock position no
+  longer certifies the phase, and aligned-looking reports (births, digits at every finite
+  depth, ports that agree) can hide that the source has been replaced; §3 is the list of
+  ways this happens. For the literal source a kick arrives every tick (`λ=0`): FUCC never
+  sees a closed rail, and the whole question is CUCC's — the joint law *across* kicks.
+
+In these terms the missing estimate says: the zero-seeded journal and its reciprocal clocks
+decohere across kicks at the rate a typical journal would, although it is the unique
+admissible one.

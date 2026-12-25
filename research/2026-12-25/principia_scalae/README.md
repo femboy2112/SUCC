@@ -1,0 +1,32 @@
+# PRINCIPIA SCALAE
+
+**The laps-per-kick ladder and the consolidated π route.** Research-only, additive, on main
+`08c107e1`. Base-16 normality of π is **OPEN**; nothing here claims otherwise.
+
+[Route](ROUTE.md) · [Ladder and proofs](LADDER.md) · [Claims](CLAIMS.md) ·
+[Validation](VALIDATION.md) · [Receipt](RESULTS.json)
+
+How many laps of its current clock does a BBP-type orbit complete before the source kicks
+it again? Writing `λ = log(gap)/log(conductor)`:
+
+- For `λ > 1/2`, with the radix of large order on the conductor, the constant is normal
+  (LK-03; Bailey–Crandall for a single tower). The proof is a finite inequality (LK-3).
+- A literal sub-series of the BBP source lies there: lane 0 at its ternary births,
+  `β = Σ_j 4/(9^j·16^{(9^j+7)/8})`, is normal, and each of its blocks is **exactly** three
+  laps with exactly vanishing block sums (LK-04).
+- Keeping all four lanes at the same ticks already breaks the tower (LK-05, four exact rows).
+- The literal source has `λ = 0`. The block inequality is vacuous there for every
+  conductor (LK-06), and force-only statistics are seed-blind (LK-07). So the one missing
+  estimate is cross-kick and seed-coupled; [ROUTE](ROUTE.md) states it, collapses the seven
+  equivalent gates onto it, lists the controls it must reject, and records scope notes on
+  the 2026-12-25 stacks.
+
+Reproduce from the repository root:
+
+```sh
+python -m unittest tests/test_principia_scalae.py -v
+python research/2026-12-25/principia_scalae/probe.py          # prints the receipt
+python research/2026-12-25/principia_scalae/probe.py --write  # rewrites RESULTS.json
+```
+
+Standard library only. No external digits of π and no random seeds.
