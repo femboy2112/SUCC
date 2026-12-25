@@ -2239,3 +2239,17 @@ GO-04's native emergence is singled out by the maintainer; MO-04 extends it to e
 | MO-03 | PROVED ACTUAL anti-lock concentration and atomless inherited-deck marginal limits at specified mesoscopic ages. Not Haar of the absolute deck or the global near-linear log-charge gate. |
 | MO-04 | PROVED native positive innovation Gamma(d+2) tower and Oily offset φ^(-1)−γ from its unit-scale legs; first-order order-dependent coefficient, exact finite bounds. |
 | MO-05–06 | REFUTED inference from quotient Haar to absolute normality by positive rational zero-origin countermodel and same-forcing non-null origin mutation. OPEN literal nonannihilator cancellation, π normality/RH/Collatz and physical interpretations. |
+
+## PRINCIPIA FIBRAE ORIGINIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_fibrae_originis/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_fibrae_originis/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_fibrae_originis/RESULTS.json).
+Child of #1048 at `2f248819`; MO, GO, CG, PC and UMBRAE antecedents credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| FO-01–02 | PROVED ACTUAL same-endpoint transport, uniform off-diagonal age Gram power saving and bounded common-endpoint weighted mean-square cancellation. Not arbitrary per-age weights. |
+| FO-03 | PROVED LOCAL actual prefix protected prime packet and p-integral complement, sparse labelled packet switches, all-age persistence outside O(M B/log B) endpoints for sublog bank width M. Raw signs and dyadic/primary marks retained. |
+| FO-04 | PROVED ACTUAL selected complementary and full inherited anchors jointly Haar with fixed innovation windows at density-one authentic ages against specified actual protected-packet tests; RMS O(log^(-1/3) B), sparse cohorts mass >>log^(-1/2) B for narrower bank and constructive single-age schedule for enumerated scalar modes. No assumption of Haar packet marginal. |
+| FO-05–06 | PROVED LOCAL spectral resonance k=h,Q=0 equals completed complementary origin; adding packet gives age-independent absolute sector. REFUTED inference from transverse age cancellation to absolute normality. OPEN origin-specific diagonal cancellation, π normality/RH/Collatz, physical readings. |
