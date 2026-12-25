@@ -2286,3 +2286,20 @@ Child of #1051 at `62d8d0bc`; RT, FO, LC and inherited SL-02/03/06 credited.
 | ER-10–11 | PROVED microscopic-anchor complete primary compensation, selected common-H birth-digit formula, frozen-conductor finite-window approximation. Prime births alone do not imply phase randomization. |
 | ER-12 | INHERITED SL odd decimation; PROVED full-depth prime-power congruence/Cartier jet reconstruction incl. principal-unit corrections, signed rescaled highest-layer parity. No clock-amplified cancellation inferred. |
 | ER-13 | OPEN full actual cofactor matched product, orthogonal leakage exhaustion for every harmonic, π normality, RH/Collatz, physical interpretations. |
+
+## PRINCIPIA COHAERENTIAE PRIMARIAE (2026-12-25; stacked research)
+
+[Manuscript](../research/2026-12-25/principia_cohaerentiae_primariae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-25/principia_cohaerentiae_primariae/CLAIMS.md)
+· [Receipt index](../research/2026-12-25/principia_cohaerentiae_primariae/RESULTS.json).
+Child of #1053 at `e0319f64`; ER, RT, LC, FO and SL credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| CP-01–03 | PROVED exact lossless directed threshold cocycle, balanced primary transfer, fixed normalized birth harmonic winding error O_h(1/log n); amplified CRT characters not covered. |
+| CP-04–05,08 | PROVED signed sector-specific annihilation, common-multiplier reciprocal product and exact prime-power top limbs incl. ternary exception. OPEN full signed sector product. |
+| CP-06–07,12 | PROVED continuous comparison two-scale mixing and threshold Green geometry; REFUTED inference to actual integer endpoints from continuous screens or microscopic uniform fibers. |
+| CP-09–10 | PROVED ACTUAL selected log-block collision bound, growing harmonic cancellation and averaged sideband truncation in K=1 external prime sector. Fixed absolute modes remain open. |
+| CP-11 | PROVED changed-source nonbirth lock preserving genuine newest birth digits, all normalized anchors, birth carries and raw top residues. REFUTED sufficiency in relaxed source class, not literal zero-origin rival. |
+| CP-13–14 | PROVED ACTUAL every-clock tiny anchor table, exact winding reconstruction, isolated-prime event prevalence, oriented single-rail pulses and reversible birth branch labels. |
+| CP-15 | PROVED ACTUAL sparse-event-normalized fixed-lag complementary cancellation and weak spectral diagonalization; OPEN long-range correlated winding, absolute Weyl cancellation, π normality, physical claims. |
