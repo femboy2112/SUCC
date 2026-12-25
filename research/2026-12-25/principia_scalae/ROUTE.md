@@ -173,3 +173,8 @@ admissible one.
 ## 8. Addendum: differential conductor descent (2026-12-25)
 
 [PRINCIPIA POLI POLORUM](POLI_POLORUM.md) advances the ladder rather than a new equivalent gate: all positive scales for fixed finite prime banks (PP-02/03), all fixed derivative orders (PP-04), and a synchronized four-pole result (PP-05). PP-06 derives an exact cross-kick identity and a limitation of old-state-only differencing. G0/TARGET PS, S4 and the unbounded-prime regime remain OPEN. See [the local ledger](POLI_POLORUM_CLAIMS.md).
+
+
+## 9. Addendum: explicit descent and the breadth axis (2026-12-25)
+
+[DESCENT.md](DESCENT.md) confirms POLI POLORUM by re-derivation, replaces its unspecified constants by the finite inequality LK-08, extends the ladder to `λ_j→0` (LK-09), and adds a second axis to §1: the depth share `σ` of the conductor. Proved results live on `σ=1`; the literal source is at `(λ,σ)=(0,0)` (LK-10). §4 and §5 are unchanged: the missing estimate is still cross-kick and seed-coupled, and no rung on `σ=1` supplies it.

@@ -57,3 +57,32 @@ donor probes. These are finite replays of proved statements.
   Bourgain–Glibichuk–Konyagin (its Theorem 1.1, read through an automated extraction).
   Used only as a pointer in rung S3.
 - The Korobov and Postnikov–Gallagher pointer in rung S2 is unverified.
+
+## Second layer: descent certificate (added after POLI POLORUM)
+
+```sh
+python -m unittest tests/test_principia_scalae_descent.py -v     # 10 tests
+python research/2026-12-25/principia_scalae/descent.py | diff - research/2026-12-25/principia_scalae/DESCENT_RESULTS.json
+python -m unittest tests/test_principia_poli_polorum.py -v       # 11 donor tests, unchanged
+```
+
+| Claim | Check | Independence |
+|---|---|---|
+| LK-08 | For moduli `3^16`, `5^12`, `3^16` in base 10 and `7^10` in base 8, **every** triple `(g,H,r)` accepted by (C_r) with `r≤3`, `H<60` is compared with the directly summed maximum over all prefixes and three numerators | The certificate never sees the orbit; the maximum never sees the certificate |
+| LK-08 | Seven instances up to `3^24` (window 531,441): certified value against direct maximum | Same |
+| LK-08 | One-step correlations at `(3,16,e=16,x=8,g=6,H=3)` and `(5,16,12,6,4,4)`: measured `≤1/H` | Tests the bottom hypothesis of the recursion directly |
+| LK-08 | `v_p(b^{sp^g}-1)=c+g+v_p(s)` and `ord_{p^m}(b)=p^{m-c}`: 803 exact cases over five `(p,b)` pairs | Big-integer arithmetic |
+| LK-09 | The proof's `(k,g,r)` passes (C_r) and the displayed bound for 1,497 consecutive `j`, three large `j`, four harmonic defects | Evaluates the hypothesis, not the conclusion |
+| LK-10 | Complete factorization of `den(U_n)` at `n=120,240,480`; `p^a≤8n` for every prime power; removable part for every lag `≤4n` | Exact integers; logs only for the shares |
+
+The inequality is evaluated in double precision in log space with a `10^{-6}` safety margin;
+the largest exponent in the receipt is below `3·10^7`, where rounding error is below
+`10^{-8}`. Values quoted at moduli such as `3^4096` are consequences of the proved
+inequality LK-08, not measurements.
+
+**Adjudication of the donor layer.** `tests/test_principia_poli_polorum.py` passes and
+`poli_polorum_probe.py` reproduces `POLI_POLORUM_RESULTS.json` byte for byte in this
+checkout. Commit `f2f0efb1` failed CI on Python 3.10 and 3.13; locally
+`python scripts/build_math_memory.py --check` returned 1 on that commit (generated catalog
+not refreshed). This commit refreshes the catalog and regenerates `SHA256SUMS` for the
+whole packet directory.

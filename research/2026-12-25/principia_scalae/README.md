@@ -3,8 +3,9 @@
 **The laps-per-kick ladder and the consolidated π route.** Research-only, additive, on main
 `08c107e1`. Base-16 normality of π is **OPEN**; nothing here claims otherwise.
 
-[Route](ROUTE.md) · [Ladder and proofs](LADDER.md) · [Claims](CLAIMS.md) ·
-[Validation](VALIDATION.md) · [Receipt](RESULTS.json)
+[Route](ROUTE.md) · [Ladder and proofs](LADDER.md) · [Poli Polorum](POLI_POLORUM.md) ·
+[Explicit descent](DESCENT.md) · [Claims](CLAIMS.md) · [Validation](VALIDATION.md) ·
+[Receipts](RESULTS.json)
 
 How many laps of its current clock does a BBP-type orbit complete before the source kicks
 it again? Writing `λ = log(gap)/log(conductor)`:
@@ -21,10 +22,20 @@ it again? Writing `λ = log(gap)/log(conductor)`:
   equivalent gates onto it, lists the controls it must reject, and records scope notes on
   the 2026-12-25 stacks.
 
+Later layers on the same branch:
+
+- [POLI POLORUM](POLI_POLORUM.md) (second contributor) closes the ladder for every fixed
+  `λ > 0` on a fixed finite prime support by differencing plus lifting the exponent.
+- [DESCENT](DESCENT.md) confirms that proof step by step, makes the descent a finite
+  inequality with explicit constants (LK-08), lets the order grow without bound so that
+  `λ_j → 0` (LK-09), and measures why the mechanism cannot reach the literal source: its
+  conductor is first powers of many primes, with `O(√n log n)` nats of depth out of about
+  `6n` (LK-10).
+
 Reproduce from the repository root:
 
 ```sh
-python -m unittest tests/test_principia_scalae.py -v
+python -m unittest tests/test_principia_scalae.py tests/test_principia_scalae_descent.py tests/test_principia_poli_polorum.py -v
 python research/2026-12-25/principia_scalae/probe.py          # prints the receipt
 python research/2026-12-25/principia_scalae/probe.py --write  # rewrites RESULTS.json
 ```

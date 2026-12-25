@@ -16,7 +16,12 @@ attribution. OBSERVED means exact finite replay. Prefix `LK` was unused in
 | LK-06 | At unit gaps every term of (LK-3) is `≥2`: the block inequality is vacuous for the literal source; `λ_π=0` given PF-05b | PROVED (vacuity); asymptotic CITED, not replayed | `log den(U_n)/n = 5.42, 6.02, 5.86, 5.93` at `n=30,60,120,240` |
 | LK-07 | Innovations `e(M_n r(n))-1` are identical for every seed | PROVED, trivial; scope note | Exact for seeds `0, 1/16, 1/3, -22/7`, 400 ticks |
 | SN-1..4 | Scope notes on CP-14, CP-15/DGm-07, DGm-03 at pinned commits ([ROUTE §6](ROUTE.md)) | READING with proofs where stated; donors unchanged | SN-2 would be refuted by a seed on which the CP-15 limit differs |
-| LK-S2 | Normality on towers for `0<λ≤1/2` | OPEN; literature pointer UNVERIFIED | Next lamp |
+| LK-S2 | Normality on towers for `0<λ≤1/2` | CLOSED for fixed `λ>0` on fixed finite support by PP-02/03 ([POLI_POLORUM](POLI_POLORUM.md)); extended to `λ_j→0` by LK-09 | See below |
+| AD | Adjudication of PP-01–07 at `f2f0efb1` ([DESCENT §1](DESCENT.md)) | CONFIRMED by step-by-step re-derivation; not formalization | Donor tests and receipt reproduced; new holdouts in `tests/test_principia_scalae_descent.py` |
+| LK-08 | Explicit descent inequality (LK-8): `p` odd, `b≡1 (p)`, modulus `p^e`, any `(g,H,r)` satisfying (C_r), every prefix `L≤X` | PROVED LOCAL | Every feasible triple checked against direct maxima on four small moduli (not only the optimum); non-power windows; depth-one hypothesis measured; rejects infeasible triples |
+| LK-09 | `Θ_(m)=Σ_j 16^{-n_j}/9^{jm_j}` is 16-normal whenever `m_j` is nondecreasing with `m_j2^{m_j}=o(j)`; `λ_j=1/m_j→0` | PROVED LOCAL | Proof's explicit parameters verified to satisfy (C_r) for `3≤j<1500`, `j=10⁴,10⁵,10⁶`, `v∈{0,1,2,5}` |
+| LK-10 | (a) powerful part of `den(U_n)` has log at most `√(8n)log 8n`; (b) a lag `d` removes at most `d log 16` nats; (c) shares at `n=120,240,480` | (a),(b) PROVED; share `→0` needs PF-05b (CITED); (c) OBSERVED | Exact factorization of `den(U_n)`; a tick with larger powerful part refutes (a) |
+| LK-σ | Descent with growing prime support (the breadth axis) | OPEN | Next lamp |
 | LK-frontier | Cross-kick, seed-coupled estimate (TARGET PS); R0, (CH), R1; base-16 normality of π | **OPEN** | No estimate for the literal source is proved here |
 
 Not claimed: any estimate for the literal zero-seeded four-pole source; any statement about
