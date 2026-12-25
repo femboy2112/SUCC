@@ -57,3 +57,11 @@ python research/2026-12-25/principia_scalae/probe.py --write  # rewrites RESULTS
 Standard library only. No external digits of π and no random seeds.
 
 - [AEQUIVALENTIAE GEODESICAE](AEQUIVALENTIA.md): exact neutral pole-section and chronological endpoint gauges; true-gauge geodesic equivalence and a no-go for independent damping inside a decaying gauge; higher-order literal chirps and a deterministic excitation schedule with o(N/log N) marks giving almost-sure normality relative to each fixed background. π's selected all-heads path remains OPEN.
+
+- [TRANSDUCTIONIS ADELICAE](TRANSDUCTIONIS.md): the authentic zero-origin rational
+  BBP state inverts the dyadic ordinal clock and resolves event-driven ternary
+  holonomy; TA-04 proves a growing-precision joint counting law with all signed pole
+  arrivals. TA-05 identifies the deeper selected-floor precision boundary. TA-05B
+  proves sparse floor-correction transitions and density-one oriented-word residue
+  transfer at ternary return lags. The completed word distribution remains OPEN.
+  [Local ledger](TRANSDUCTIONIS_CLAIMS.md) · [Exact receipt](TRANSDUCTIONIS_RESULTS.json).

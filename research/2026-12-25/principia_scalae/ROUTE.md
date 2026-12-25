@@ -193,3 +193,17 @@ admissible one.
 ## Addendum: pole gauges and thin conditional typicality (2026-12-25)
 
 [AG-01/02](AEQUIVALENTIA.md) prove the exact neutral divisor/cycle quotient and endpoint-preserving temporal gauge rigidity. A stochastic walk in this true gauge class is normal iff the authentic geodesic is; independent damping cannot arise from the internally compensated kicks. AG-03 isolates the nonuniform prefix-conditioning boundary. AG-04/05 advance the stochastic axis with higher-order native chirps and o(N/log N) excitable marks, conditioning on every prior carried state. This success changes an endpoint, not a gauge; the selected literal fixed harmonic / TARGET PS remains OPEN. [Local claims](AEQUIVALENTIA_CLAIMS.md).
+
+## Addendum: native cross-place computation (2026-12-25)
+
+[TA-01–04](TRANSDUCTIONIS.md) establish a literal binary ordinal-clock
+isometry and parity-resolved ternary birth-shell holonomy, with joint
+TV error O(2^u 3^(2k−a)) at growing observation precision. TA-05 proves
+the critical floor information is deeper than these observations.
+TA-05B transfers selected completed word residues at returning ternary
+lags outside a density-zero floor-transition exception set; the active
+bit itself is not assumed sparse. TA-06 gives exact oriented endpoint
+word decoding and a completed rational-cover product Haar criterion,
+with a constant-digit joint-clock countercontrol. G0/TARGET PS remains
+OPEN; a projected mixing law cannot replace the moving floor-coupled
+word estimate. [Local ledger](TRANSDUCTIONIS_CLAIMS.md).
