@@ -2190,3 +2190,19 @@ Path-qualified PC claims only; classical polygon, BBP, DG/ES, CS and PA credited
 | PC-03 | PROVED LOCAL lattice capacity and PNT-AP-based asymptotic unique raw complementary reference under full native protected packet and natural-resolution geometric Γ screen; exact decoder and all alternative indices. |
 | PC-04 | PROVED with PA PNT-AP envelope: moving near-zero same-envelope seed passes signed entry screen and almost-all suffix pairs lock; REFUTED seed-blind implication under smaller PA common packet. |
 | PC-05–06 | PROVED LOCAL late anchored O(1/B) phase tracking transfers normalized log/prevalence criterion, exact pullback in raw address space. OPEN actual zero-origin selected prevalence, π normality, and physical interpretation. |
+
+## PRINCIPIA COMPENSATIONIS GEOMETRICAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_compensationis_geometricae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_compensationis_geometricae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_compensationis_geometricae/RESULTS.json).
+Child of #1039 at `110be18f` (same tree as local parent); DS #1040 and DLG read-only.
+Path-qualified CG claims only; DG/ES/DS/PC/CS/HA antecedents credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| CG-01 | PROVED LOCAL unique empty-source seed and inherited boundary; faithful vs scalar-projected latent product, unimodular joint constraint. |
+| CG-02–03 | PROVED actual signed moving-packet complementary compensation; classical prime count yields unnormalized switch net debt O(1/log B), arbitrary bounded selected-predecessor weights and short persistent-window transport. Not selected global phase cancellation. |
+| CG-04–05 | PROVED terminal CRT report-fiber exact pair-frame alias-free moments and exponential large-character / native log-contact exceptional counts, using PNT-AP denominator growth and elementary counting. No selection probability. |
+| CG-06 | PROVED coherent all-cut integer-index carry, gcd residual lattice and log-conductor (7/3+o(1))B; exponential whole-shell report-fiber bound includes cross-block contacts and fixed Gamma; unique geometric zero selector. |
+| CG-07 | OPEN actual selected complementary phase cancellation, π normality and physical conclusions. REFUTED implication from rare candidates to actual selected avoidance. |
