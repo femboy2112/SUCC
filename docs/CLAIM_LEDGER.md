@@ -2174,3 +2174,16 @@ Child of #1031 at 3252e40f; read-only #1028 at 8916c514. Path-qualified AP claim
 | AP-01–03 | INHERITED marked Gamma/CRT source; PROVED LOCAL odd-anchor synchronization and vertical winding aperture; REFUTED free low-R plateau payment from winding alone (conductor division consumes it). |
 | AP-04–05 | PROVED LOCAL actual horizontal signed-deck rank and plateau tail payment, one-time anchor upgrade reconstructs all later rational pair phases from vertical word, exact unselected raw winding K retained. |
 | AP-06–07 | PROVED LOCAL early-column exception O(1/N) at fixed anchor; inherited normality equivalence, selected cancellation and physical/projected-only access OPEN. No flagship promotion. |
+
+## PRINCIPIA CANCELLATIONIS VOLVENTIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_cancellationis_volventis/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_cancellationis_volventis/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_cancellationis_volventis/RESULTS.json).
+Child of #1034 at 4374c901; read-only #1035 at 3839429e and #1033 at d801a782. Path-qualified CV claims only.
+
+| Reference | Scope and verdict |
+|---|---|
+| CV-01–04 | PROVED LOCAL exact signed-winding seam payment (collision factor ≤2 native), growing-block collision-entropy normality classification, finite one-stream near-collision coercivity; actual CV-9 estimate OPEN. Credits DM-03. |
+| CV-05–06 | PROVED LOCAL rational-anchor collision invariance within factor 2P, exact native protected winding lag; CONDITIONAL DG/PNT-AP exponential odd conductor across relative half-shell pairs. No selected spacing inference. |
+| CV-07–08 | PROVED LOCAL extra-denominator locked wrong-source control retains all genuine current/force odd primaries, finite binary marks, plateau word and near-exact real kicks; literal source authentication and native selected prevalence remain load-bearing. |
