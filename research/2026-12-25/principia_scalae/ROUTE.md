@@ -207,3 +207,20 @@ word decoding and a completed rational-cover product Haar criterion,
 with a constant-digit joint-clock countercontrol. G0/TARGET PS remains
 OPEN; a projected mixing law cannot replace the moving floor-coupled
 word estimate. [Local ledger](TRANSDUCTIONIS_CLAIMS.md).
+
+## Addendum: critical-depth return-conductor collision gate (2026-12-25)
+
+[TG-01–02](TRANSGRESSIONIS.md) cross TA-05's precision boundary by an exact
+modular numerator recurrence with denominator depth plus observation depth
+and retain the complementary CRT fiber needed for the rational floor.
+TG-03 extends the sparse return-lag correction to the *full* return conductor
+16^d−1, for which only the two extreme words share a residue. Even without
+sparsity, the correction is one of three adjacent cyclic displacements and
+costs at most log 3 nats on a return residue (TG-04). TG-05 shows π is normal
+iff subexponential collision excess holds in the stated ordered two-limit
+long-word return-bank regime. TG-06 may select prime d≥7 and
+K_d=(16^d−1)/15, all its primes p≡1 mod 2d, and decompose the logarithmic
+collision excess into a nonnegative sum of ordered conditional prime-pair
+excesses. The missing arithmetic estimate is this *joint* excess o(d),
+not uniform individual prime marginals. Finite diagonal bias is explicit.
+No proof of G0/TARGET PS yet. [Local ledger](TRANSGRESSIONIS_CLAIMS.md).

@@ -65,3 +65,12 @@ Standard library only. No external digits of π and no random seeds.
   proves sparse floor-correction transitions and density-one oriented-word residue
   transfer at ternary return lags. The completed word distribution remains OPEN.
   [Local ledger](TRANSDUCTIONIS_CLAIMS.md) · [Exact receipt](TRANSDUCTIONIS_RESULTS.json).
+
+- [TRANSGRESSIONIS PRIMARIAE](TRANSGRESSIONIS.md): exact compatible critical-depth
+  numerator transport and complementary quotient; full return conductors
+  16^d−1 preserve oriented words up to the two extremes and constrain the
+  selected floor correction to adjacent cyclic carry. TG-04/05 transfer
+  collision entropy at constant cost and reduce normality to subexponential
+  collision excess; TG-06 gives the large-prime return bank and exact
+  nonnegative conditional collision budget. The authentic arithmetic bound
+  is OPEN. [Ledger](TRANSGRESSIONIS_CLAIMS.md) · [Receipt](TRANSGRESSIONIS_RESULTS.json).
