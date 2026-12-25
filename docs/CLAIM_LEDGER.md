@@ -2119,3 +2119,17 @@ Based on main `08c107e1`. Path-qualified DDI claims; no historical status change
 | DDI-01, DDI-02, DDI-02b | CLASSICAL / PROVED LOCAL under explicit diagonal realization: fixed-point-free decoder escape, choice-free classical encoder profile collision at the same address, dual quantifier seam distinguishing vacancy and mixed fibers. Not a universal proof-calculus reduction. |
 | DDI-03, DDI-04 | PROVED LOCAL: witness bijection relative to a supplied section; otherwise collision-or-drift. Exact kernel-pair descent obstruction, retained signed dipole, finite variance and incidence rank ledger. |
 | DDI-05, DDI-06 | PROVED LOCAL / REFUTED unrestricted lifts: zero-origin finite binary aperture realizes all words; all-ones inverse-limit target not realized in N₀. Exact BBP states mark actual finite indices, not arbitrary BBP word realization. Arbitrary finite-query fiber reconstruction fails. Restricted lawful realization and general proof transformation OPEN; no flagship promotion. |
+
+## PRINCIPIA REALIZATIONIS DIAGONALIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_realizationis_diagonalis/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_realizationis_diagonalis/CLAIMS.md)
+· [Exact receipt](../research/2026-12-24/principia_realizationis_diagonalis/RESULTS.json).
+Child of #1025 at `4d4262f9`, path-qualified RDD claims.
+
+| Reference | Scope and verdict |
+|---|---|
+| RDD-01–03 | PROVED LOCAL / CLASSICAL ingredients: nested source-fiber realization iff bounded proper height; completion reflector with lawful finite-report maps; ordinal carry and local minimum sections do not guarantee a common source. Classical Cantor support and finite selection under an independently justified restriction. |
+| RDD-04 | PROVED LOCAL: split periodic/finite Boolean ideal quotient and dual marked compactification. Only continuous section selects escaped boundary; completed successor does not reach actual origin from that boundary. |
+| RDD-05 | PROVED LOCAL / REFUTED general decision: uniformly computable bounded-fiber encoder yields two computable diagonals realized iff halting, with exact mutual same-address collision; no arbitrary calculus reduction. |
+| RDD-06 | PROVED CONDITIONAL on BC-0–6 / TESTED MODEL: authentic arithmetic BBP inverse lifts, exact rational membership, undecidable unrestricted coherent digit-program membership, proper real source graph. Uniform finite-block support does not select source typicality. No flagship promotion or physical redshift conclusion. |
