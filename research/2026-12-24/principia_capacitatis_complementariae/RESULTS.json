@@ -1,0 +1,87 @@
+{
+  "scope": "independently calibrated one-turn raw origin; wrong-seed controls explicitly marked",
+  "parent": "f7d54549021b3679cba282d918b660984d24f155",
+  "sister_ES": "6146c3790057c0e271928cdc21a5c17a4511e48b",
+  "decoded": [
+    {
+      "J": 64,
+      "protected_primes": 39,
+      "complement_bits": 226,
+      "polygon_halvings": 143,
+      "index_count": 1,
+      "exact_audit": true
+    },
+    {
+      "J": 128,
+      "protected_primes": 74,
+      "complement_bits": 442,
+      "polygon_halvings": 272,
+      "index_count": 1,
+      "exact_audit": true
+    },
+    {
+      "J": 256,
+      "protected_primes": 128,
+      "complement_bits": 900,
+      "polygon_halvings": 529,
+      "index_count": 1,
+      "exact_audit": true
+    },
+    {
+      "J": 73,
+      "protected_primes": 44,
+      "complement_bits": 253,
+      "polygon_halvings": 161,
+      "index_count": 1,
+      "exact_audit": true
+    },
+    {
+      "J": 193,
+      "protected_primes": 100,
+      "complement_bits": 681,
+      "polygon_halvings": 402,
+      "index_count": 1,
+      "exact_audit": true
+    },
+    {
+      "J": 511,
+      "protected_primes": 241,
+      "complement_bits": 1757,
+      "polygon_halvings": 1040,
+      "index_count": 1,
+      "exact_audit": true
+    }
+  ],
+  "hostile": [
+    {
+      "B": 512,
+      "k": 1,
+      "J": 506,
+      "T": 541,
+      "Q_bits": 4190,
+      "active_primes": 6,
+      "raw_primes": 423,
+      "certain_suffix_pairs": 116403,
+      "sampled_anchors": 5,
+      "entry_signed_screen_pass": true,
+      "amplified_entry_bound_pass": true,
+      "late_uniform_lock_bound_pass": true
+    },
+    {
+      "B": 768,
+      "k": 2,
+      "J": 763,
+      "T": 798,
+      "Q_bits": 6299,
+      "active_primes": 10,
+      "raw_primes": 600,
+      "certain_suffix_pairs": 271953,
+      "sampled_anchors": 5,
+      "entry_signed_screen_pass": true,
+      "amplified_entry_bound_pass": true,
+      "late_uniform_lock_bound_pass": true
+    }
+  ],
+  "raw_sha256": "4969d7e1def749afae70fbe36dd77f5e585bde032f31ffac21645bb767e1969d",
+  "receipt_sha256": "4d46475de954bce46caf0536eb105986b51eb21bc8e00be5423db5a8c5e1eacd"
+}

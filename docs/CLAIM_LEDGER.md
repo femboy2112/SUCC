@@ -2175,3 +2175,18 @@ Path-qualified PA claims only, BC/CP/DG/CS credit.
 | PA-1–5 | PROVED LOCAL: common pre-window protected primary clocks, exact divisor sieve for any actual chronological contact subset, block collision and optimal-list bound. PNT-AP supplies asymptotic bank size. |
 | PA-6–8 | PROVED LOCAL complement list/conditional information inverse with original odd/deck retained, excludes locally list-compressible high arrivals. Classical fixed-pattern upper sieve yields conditional close-prime-birth shadow density o(1). No total selected estimate. |
 | PA-06 hostile / PA-07 target | PROVED varying rational seed lock within raw native pre-window odd envelope, preserving selected prime packet and binary CRT; seed-blind implication REFUTED. OPEN authentic zero-origin prevalence and π normality. |
+
+## PRINCIPIA CAPACITATIS COMPLEMENTARIAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_capacitatis_complementariae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_capacitatis_complementariae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_capacitatis_complementariae/RESULTS.json).
+Child of #1036 at `f7d54549`; read-only ES `6146c379`.
+Path-qualified PC claims only; classical polygon, BBP, DG/ES, CS and PA credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| PC-01–02 | PROVED LOCAL rational independent circle bracket and fixed raw one-turn zero-anchor identification, retaining deck and distinguishing physical/arithmetic circles. |
+| PC-03 | PROVED LOCAL lattice capacity and PNT-AP-based asymptotic unique raw complementary reference under full native protected packet and natural-resolution geometric Γ screen; exact decoder and all alternative indices. |
+| PC-04 | PROVED with PA PNT-AP envelope: moving near-zero same-envelope seed passes signed entry screen and almost-all suffix pairs lock; REFUTED seed-blind implication under smaller PA common packet. |
+| PC-05–06 | PROVED LOCAL late anchored O(1/B) phase tracking transfers normalized log/prevalence criterion, exact pullback in raw address space. OPEN actual zero-origin selected prevalence, π normality, and physical interpretation. |
