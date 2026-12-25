@@ -2147,3 +2147,17 @@ Path-qualified GI claims only.
 | GI-01–02 | CLASSICAL prior observability ledger; PROVED LOCAL: kinetic cross-term firewall; native marked sibling transport, exact moving bit-aperture rank, kernel-pair refinement and deck erasure. |
 | GI-03–04 | PROVED LOCAL for calibrated virtual finite Green response, midpoint blind direction and slope coercivity; exact actual-pair two-moment certificate with retained covariance and omitted mass. CONDITIONAL iterated criterion equivalent to normality using VA/SA; no cancellation estimate. |
 | GI-05–06 | PROVED LOCAL strict cut-step density, shallow debt and sharper VS terminal payment O(1/N); selected signed/conditional estimate OPEN. No physical EHHS identification or flagship promotion. |
+
+## PRINCIPIA COERCIVITATIS SELECTIVAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_coercivitatis_selectivae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_coercivitatis_selectivae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_coercivitatis_selectivae/RESULTS.json).
+Child of #1029 at `994c93f3`; read-only VS `8916c514` and IU
+`667bf4e9`. Path-qualified CS claims only, credit HA.
+
+| Reference | Scope and verdict |
+|---|---|
+| CS-01–03 | PROVED LOCAL signed VA critical-pair interval width <64/B², exact near-linear contact flags and uniform log charge ambiguity gap (HA rank/entropy technique). |
+| CS-04–09 | PROVED LOCAL finite cohort entropy and quadratic oriented-pair convolution, seam/exception bounds and GI two-mode/signed finite certificate. CONDITIONAL asymptotic cancellation via selected prevalence; no source cancellation estimate. |
+| CS-10–11 | PROVED LOCAL log/prevalence equivalence, same Γ and binary CRT varying rational seed near-lock (REFUTED seed-blind uniform implication). OPEN literal zero-source selected prevalence, π normality and physical identifications. |
