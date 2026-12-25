@@ -2133,3 +2133,17 @@ Child of #1025 at `4d4262f9`, path-qualified RDD claims.
 | RDD-04 | PROVED LOCAL: split periodic/finite Boolean ideal quotient and dual marked compactification. Only continuous section selects escaped boundary; completed successor does not reach actual origin from that boundary. |
 | RDD-05 | PROVED LOCAL / REFUTED general decision: uniformly computable bounded-fiber encoder yields two computable diagonals realized iff halting, with exact mutual same-address collision; no arbitrary calculus reduction. |
 | RDD-06 | PROVED CONDITIONAL on BC-0–6 / TESTED MODEL: authentic arithmetic BBP inverse lifts, exact rational membership, undecidable unrestricted coherent digit-program membership, proper real source graph. Uniform finite-block support does not select source typicality. No flagship promotion or physical redshift conclusion. |
+
+## PRINCIPIA GEOMETRIAE IGNOTI (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_geometriae_ignoti/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_geometriae_ignoti/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_geometriae_ignoti/RESULTS.json).
+Child of #1027 at `205f6824`; read-only #1028 at `8916c514`.
+Path-qualified GI claims only.
+
+| Reference | Scope and verdict |
+|---|---|
+| GI-01–02 | CLASSICAL prior observability ledger; PROVED LOCAL: kinetic cross-term firewall; native marked sibling transport, exact moving bit-aperture rank, kernel-pair refinement and deck erasure. |
+| GI-03–04 | PROVED LOCAL for calibrated virtual finite Green response, midpoint blind direction and slope coercivity; exact actual-pair two-moment certificate with retained covariance and omitted mass. CONDITIONAL iterated criterion equivalent to normality using VA/SA; no cancellation estimate. |
+| GI-05–06 | PROVED LOCAL strict cut-step density, shallow debt and sharper VS terminal payment O(1/N); selected signed/conditional estimate OPEN. No physical EHHS identification or flagship promotion. |

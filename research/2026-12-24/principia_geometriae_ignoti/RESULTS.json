@@ -1,0 +1,271 @@
+{
+  "native": [
+    {
+      "N": 15,
+      "conditional": [
+        {
+          "L": 0,
+          "M_rounded": 0.014859180035650624,
+          "n": 55,
+          "occupied_bins": 1,
+          "remaining_chi2_rounded": 0.09059536541889483
+        },
+        {
+          "L": 1,
+          "M_rounded": 0.8479551820728292,
+          "n": 55,
+          "occupied_bins": 16,
+          "remaining_chi2_rounded": 3.456287242169595
+        },
+        {
+          "L": 2,
+          "M_rounded": 1.8812324929971989,
+          "n": 55,
+          "occupied_bins": 47,
+          "remaining_chi2_rounded": 10.985434173669468
+        }
+      ],
+      "cuts": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "diagnostic_rounded": {
+        "energy_reference": 0.01970057646830047,
+        "fine_energy_center": 0.008070690456734426,
+        "fine_energy_radius": 4.7192319829154986e-17,
+        "reference_error_budget": 0.12211730238080068
+      },
+      "k": 1,
+      "mutation": {
+        "delta_kernel": "18569/157696",
+        "dyadic": 207,
+        "i": 0,
+        "j": 4,
+        "mutated": "85448307559/256256",
+        "original": "49461728359/256256"
+      },
+      "pairs": 105,
+      "plateaus": 3,
+      "retained": 55,
+      "sibling_checks": 427,
+      "terminal_rounded": {
+        "0": -0.00024131291346589666,
+        "1": -5.7738514874263784e-05,
+        "2": -8.721602870472395e-06
+      },
+      "vertical_checks": 51
+    },
+    {
+      "N": 20,
+      "conditional": [
+        {
+          "L": 0,
+          "M_rounded": 0.011505069155689957,
+          "n": 136,
+          "occupied_bins": 1,
+          "remaining_chi2_rounded": 0.15112468862977718
+        },
+        {
+          "L": 1,
+          "M_rounded": 0.24364366007841046,
+          "n": 136,
+          "occupied_bins": 16,
+          "remaining_chi2_rounded": 1.3675608217143067
+        },
+        {
+          "L": 2,
+          "M_rounded": 1.5175234799802273,
+          "n": 136,
+          "occupied_bins": 106,
+          "remaining_chi2_rounded": 9.953064755313891
+        }
+      ],
+      "cuts": [
+        0,
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "diagnostic_rounded": {
+        "energy_reference": 0.0048739511725042475,
+        "fine_energy_center": 0.006873048047162096,
+        "fine_energy_radius": 2.4708968423663573e-17,
+        "reference_error_budget": 0.07856487786227026
+      },
+      "k": 2,
+      "mutation": {
+        "delta_kernel": "63826029/4756111360",
+        "dyadic": 1875,
+        "i": 0,
+        "j": 4,
+        "mutated": "3370077779091899/594513920",
+        "original": "1950767095443899/594513920"
+      },
+      "pairs": 190,
+      "plateaus": 2,
+      "retained": 136,
+      "sibling_checks": 994,
+      "terminal_rounded": {
+        "0": -0.0011294718033344146,
+        "1": 8.059240386979843e-05,
+        "2": 9.430031379513457e-06
+      },
+      "vertical_checks": 126
+    },
+    {
+      "N": 23,
+      "conditional": [
+        {
+          "L": 0,
+          "M_rounded": 0.008967853808189943,
+          "n": 210,
+          "occupied_bins": 1,
+          "remaining_chi2_rounded": 0.09615686274509803
+        },
+        {
+          "L": 1,
+          "M_rounded": 0.16578226017509967,
+          "n": 210,
+          "occupied_bins": 16,
+          "remaining_chi2_rounded": 0.9497461330003524
+        },
+        {
+          "L": 2,
+          "M_rounded": 1.399414877061936,
+          "n": 210,
+          "occupied_bins": 144,
+          "remaining_chi2_rounded": 8.940267662620604
+        }
+      ],
+      "cuts": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "diagnostic_rounded": {
+        "energy_reference": 0.005552613784017097,
+        "fine_energy_center": 0.004050837989812051,
+        "fine_energy_radius": 1.696938065885501e-17,
+        "reference_error_budget": 0.05587516139172706
+      },
+      "k": 3,
+      "mutation": {
+        "delta_kernel": "5197/22528",
+        "dyadic": 191,
+        "i": 0,
+        "j": 2,
+        "mutated": "844695861/2816",
+        "original": "577374261/2816"
+      },
+      "pairs": 253,
+      "plateaus": 2,
+      "retained": 210,
+      "sibling_checks": 1512,
+      "terminal_rounded": {
+        "0": -0.0011961165027279664,
+        "1": -0.00012565707238945797,
+        "2": -9.910020053257886e-05
+      },
+      "vertical_checks": 196
+    }
+  ],
+  "note": "All exact rational fields, source marks, conditional covariances, omitted contrasts and core/terminal sums are in receipt.json.gz. Rounded diagnostics in this index are not proof certificates.",
+  "raw_receipt_sha256": "c127a18a35c9b5f6f05ba4dceeec8011cbea4a2197557c0a1e09e28772938fa7",
+  "response": {
+    "nonuniform_chi2": "5/144",
+    "nonuniform_law": [
+      "7/96",
+      "1/32",
+      "3/32",
+      "5/96",
+      "1/16",
+      "1/16",
+      "1/16",
+      "1/16",
+      "1/16",
+      "1/16",
+      "1/16",
+      "1/16",
+      "1/16",
+      "1/16",
+      "1/16",
+      "1/16"
+    ],
+    "nyquist_slope": [
+      "-1/256",
+      "1/256",
+      "-1/256",
+      "1/256",
+      "-1/256",
+      "1/256",
+      "-1/256",
+      "1/256",
+      "-1/256",
+      "1/256",
+      "-1/256",
+      "1/256",
+      "-1/256",
+      "1/256",
+      "-1/256",
+      "1/256"
+    ],
+    "ranks": {
+      "0": 15,
+      "1": 15,
+      "1/2": 14,
+      "1/7": 15,
+      "2/3": 15
+    },
+    "slope_rank": 15
+  },
+  "scope": "exact finite diagnostics; no asymptotic or physical claim"
+}
