@@ -2206,3 +2206,18 @@ Path-qualified CG claims only; DG/ES/DS/PC/CS/HA antecedents credited.
 | CG-04–05 | PROVED terminal CRT report-fiber exact pair-frame alias-free moments and exponential large-character / native log-contact exceptional counts, using PNT-AP denominator growth and elementary counting. No selection probability. |
 | CG-06 | PROVED coherent all-cut integer-index carry, gcd residual lattice and log-conductor (7/3+o(1))B; exponential whole-shell report-fiber bound includes cross-block contacts and fixed Gamma; unique geometric zero selector. |
 | CG-07 | OPEN actual selected complementary phase cancellation, π normality and physical conclusions. REFUTED implication from rare candidates to actual selected avoidance. |
+
+## PRINCIPIA GENESIS OBSERVATORIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_genesis_observatoris/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_genesis_observatoris/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_genesis_observatoris/RESULTS.json).
+Child of #1043 at `5dca9f14`; UMBRAE, PC/CG, EMS, Oily/OZO/wavefront and Pascal antecedents credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| GO-01–02 | PROVED LOCAL actual null-birth cocycle, inherited raw deck and unique tempered shadow; authentic tail interlacing and <=1 aperture mismatch per dyadic birth shell, explicit scale bound. |
+| GO-03 | PROVED ACTUAL birth-bank weighted Weyl cancellation at mesoscopic ages C→∞, C=o(B), critical profile and short-age lock; near-linear contact cap O(1+C). Not the global fixed-origin phase; exact inherited phase carried. |
+| GO-04 | PROVED native three-difference/two-exponential marked positive virtual-field disintegration, log orientation 59/15 and native Oily fixed-point/log offsets with first-order transport; earlier Gamma/Golden limits credited. |
+| GO-05 | PROVED birth likelihood tilt and Fisher/KL metric; actual chronological conditioning equals soft analytic update with explicit hidden chronology KL debt; signed mixed Oily grade covariance. |
+| GO-06 | OPEN global selected complement cancellation, π normality, RH, Collatz and physical interpretations. No source seed, random phase or discarded historic boundary. |
