@@ -2187,3 +2187,16 @@ Child of #1034 at 4374c901; read-only #1035 at 3839429e and #1033 at d801a782. P
 | CV-01–04 | PROVED LOCAL exact signed-winding seam payment (collision factor ≤2 native), growing-block collision-entropy normality classification, finite one-stream near-collision coercivity; actual CV-9 estimate OPEN. Credits DM-03. |
 | CV-05–06 | PROVED LOCAL rational-anchor collision invariance within factor 2P, exact native protected winding lag; CONDITIONAL DG/PNT-AP exponential odd conductor across relative half-shell pairs. No selected spacing inference. |
 | CV-07–08 | PROVED LOCAL extra-denominator locked wrong-source control retains all genuine current/force odd primaries, finite binary marks, plateau word and near-exact real kicks; literal source authentication and native selected prevalence remain load-bearing. |
+
+## PRINCIPIA DUALITATIS GAMMAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_dualitatis_gammae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_dualitatis_gammae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_dualitatis_gammae/RESULTS.json).
+Child of #1038 at bf3b8e36, AP/DG source unchanged. Path-qualified DLG IDs.
+
+| Reference | Scope and verdict |
+|---|---|
+| DLG-01–04 | CLASSICAL Mellin identity; PROVED LOCAL normalized nilpotent order group, exact negative-order filtration, seed/deck intertwiner and signed pole endpoints. GCT and negative-order ancestry credited. |
+| DLG-05–06 | PROVED LOCAL fresh pole prime jets with exact complete *analytic-order* character cancellation; fresh and old denominator divisors; CONDITIONAL PNT-AP/cut bounds improve exponential log conductor to at least (11/3-o(1))N on relative half-shell. |
+| DLG-07–08 | PROVED LOCAL bounded-order selected aperture invariance, exact-force wrong-rational-seed finite lock (outside authenticated source). Selected chronological near-collision bound OPEN. No flagship promotion. |
