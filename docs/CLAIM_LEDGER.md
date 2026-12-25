@@ -2147,3 +2147,17 @@ Path-qualified GI claims only.
 | GI-01–02 | CLASSICAL prior observability ledger; PROVED LOCAL: kinetic cross-term firewall; native marked sibling transport, exact moving bit-aperture rank, kernel-pair refinement and deck erasure. |
 | GI-03–04 | PROVED LOCAL for calibrated virtual finite Green response, midpoint blind direction and slope coercivity; exact actual-pair two-moment certificate with retained covariance and omitted mass. CONDITIONAL iterated criterion equivalent to normality using VA/SA; no cancellation estimate. |
 | GI-05–06 | PROVED LOCAL strict cut-step density, shallow debt and sharper VS terminal payment O(1/N); selected signed/conditional estimate OPEN. No physical EHHS identification or flagship promotion. |
+
+## PRINCIPIA CARTOGRAPHIAE ADVERSARIAE (2026-12-24; stacked research)
+
+[Original gedanken](../research/2026-12-24/principia_cartographiae_adversariae/GEDANKEN.md)
+· [Manuscript](../research/2026-12-24/principia_cartographiae_adversariae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_cartographiae_adversariae/CLAIMS.md)
+· [Exact finite receipt](../research/2026-12-24/principia_cartographiae_adversariae/RESULTS.json).
+Child of #1029 at 994c93f3. Path-qualified CA claims only.
+
+| Reference | Scope and verdict |
+|---|---|
+| CA-01–03 | DECLARED persistent-touch carrier; PROVED LOCAL sharp all-row-policy bound 3N+1, lawful reversible chart acquisition 18N, finite solve by reachability. |
+| CA-04–06 | PROVED LOCAL full history fibre retained, old-word alias, exact post-anchor observation Gram, nonrealizer of coherent blank report, universal fresh-interior Ω(N) disclosure lower bound, forgetting countermodel. |
+| CA-07–08 | PROVED CONDITIONAL native TP-02 reference-clock gate, GI-02 binary inverse chart and radix-speed debt paid by native plateaus; authentic selected moving-aperture availability and GI/VS signed limit OPEN. No flagship promotion. |
