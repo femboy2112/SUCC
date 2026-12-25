@@ -2161,3 +2161,17 @@ Child of #1029 at `994c93f3`; read-only VS `8916c514` and IU
 | CS-01–03 | PROVED LOCAL signed VA critical-pair interval width <64/B², exact near-linear contact flags and uniform log charge ambiguity gap (HA rank/entropy technique). |
 | CS-04–09 | PROVED LOCAL finite cohort entropy and quadratic oriented-pair convolution, seam/exception bounds and GI two-mode/signed finite certificate. CONDITIONAL asymptotic cancellation via selected prevalence; no source cancellation estimate. |
 | CS-10–11 | PROVED LOCAL log/prevalence equivalence, same Γ and binary CRT varying rational seed near-lock (REFUTED seed-blind uniform implication). OPEN literal zero-source selected prevalence, π normality and physical identifications. |
+
+## PRINCIPIA PRAEVALENTIAE ARITHMETICAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_praevalentiae_arithmeticae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_praevalentiae_arithmeticae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_praevalentiae_arithmeticae/RESULTS.json).
+Child of #1033 at `d801a782`; read-only CA `ec1502a2`, DG `3839429e`, AP `4374c901`.
+Path-qualified PA claims only, BC/CP/DG/CS credit.
+
+| Reference | Scope and verdict |
+|---|---|
+| PA-1–5 | PROVED LOCAL: common pre-window protected primary clocks, exact divisor sieve for any actual chronological contact subset, block collision and optimal-list bound. PNT-AP supplies asymptotic bank size. |
+| PA-6–8 | PROVED LOCAL complement list/conditional information inverse with original odd/deck retained, excludes locally list-compressible high arrivals. Classical fixed-pattern upper sieve yields conditional close-prime-birth shadow density o(1). No total selected estimate. |
+| PA-06 hostile / PA-07 target | PROVED varying rational seed lock within raw native pre-window odd envelope, preserving selected prime packet and binary CRT; seed-blind implication REFUTED. OPEN authentic zero-origin prevalence and π normality. |
