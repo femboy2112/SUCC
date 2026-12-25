@@ -118,3 +118,14 @@ Standard library only. No external digits of π and no random seeds.
   historical depth. The same selected high-band signed current
   survives in both primary charts; its upper bound remains OPEN.
   [Ledger](CAPITALIS_CLAIMS.md) · [Receipts](CAPITALIS_RESULTS.json).
+
+- [RESIDUI PRAEDICTIVI](RESIDUI.md): exact forward-born deep
+  Euler-jet/CRT transport and terminal unborn-deck gauge;
+  actual short-age Gram, charged structural switches, common
+  Gamma fleet and causal-chart low-band deletion. The terminal
+  capital remainder becomes a signed centered common-age
+  covariance; arbitrary growing crew-rank sectors and
+  factorized-age response vanish unconditionally. Relative
+  age alignments are sparse and the estimates uniform over a
+  deep valuation sweep; selected signed remainder stays OPEN.
+  [Ledger](RESIDUI_CLAIMS.md) · [Receipts](RESIDUI_RESULTS.json).

@@ -302,3 +302,22 @@ o(1) between the 3 and 5 repartitionings; limsup≤0 would give
 PV-C and π normality. CAP-06 proves frozen reference RMS decay,
 not a selected origin estimate. The remaining CAP-13/14, PV-C,
 G0/TARGET PS are OPEN; see [ledger](CAPITALIS_CLAIMS.md).
+
+## Addendum: birth-gauged predictive residual and crew-rank sieve
+
+[RP-01](RESIDUI.md) splits actual deep Euler jets at their literal
+births with compensating CRT rail; the terminal gauge contains
+past low-depth and modularly transported unborn contributions.
+RP-02 proves the actual short-age primary Gram (3,5,35) with
+sparse deep epochs and all structural/carry exclusions charged.
+RP-03 removes the forward low band and independent/factorized
+age response under the authentic VI-06 fleet. RP-04 identifies
+the remaining CAP-13 current with the signed centered shared-age
+covariance; RP-05 deletes ANY adaptive growing-rank sector
+of that HIGH-band covariance using a primary column operator
+norm O(M^-1/2). RP-05B/C establish local relative-age Bessel
+sparsity and uniformity across a deep valuation sweep.
+NC-08 and coherent comparison locks explain why none rules out
+the selected alignment. The signed rank-deleted remainder
+RP-14, CAP-13, PV-C, G0/TARGET PS remain OPEN.
+[Local ledger](RESIDUI_CLAIMS.md).
