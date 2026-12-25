@@ -40,6 +40,12 @@ Later layers on the same branch:
   observable selectivity, not absolute moving-phase cancellation. It repairs
   the underflow and adds a rational certificate API to LK-08.
 
+- [SORTES](SORTES.md) confirms LATITUDINIS, withdraws the reading it corrected, and changes
+  the axis: toss a fair coin for each term of the BBP series and delete it on tails. Almost
+  surely the remaining number is normal (LK-13), it still has a heavy, broad conductor and a
+  kick at half of all ticks, and coins on a density-zero set of ticks suffice (LK-14). π is
+  the outcome with no tails; that corner has probability zero and remains OPEN.
+
 Reproduce from the repository root:
 
 ```sh

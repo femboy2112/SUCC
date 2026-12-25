@@ -183,3 +183,8 @@ admissible one.
 ## Addendum: primary breadth and cross-kick selectivity (2026-12-25)
 
 [LP-01–03B](LATITUDINIS.md) advance the ladder along growing primary support and show that even joint limits (λ,σ)=(0,0) do not prohibit normality in structured banks. LP-03B retains actual signed BBP contributions from every pole with unbounded retained support. LP-04/05 give an actual inequality for the literal four-pole transfer Gram, uniform against any one fixed-across-lag selected state observable. They do not bound the moving state frequency h(16^d-1) in the absolute lag phase; the locked seed is an exact countercontrol to that inference. G0/TARGET PS remains OPEN. [Local ledger and validation](LATITUDINIS_CLAIMS.md).
+
+
+## 11. Addendum: the coin ensemble (2026-12-25)
+
+[SORTES.md](SORTES.md) proves typicality in the tightest ensemble so far: delete each term of the series by an independent fair coin, on all ticks (LK-13) or on a set of ticks of density zero (LK-14), and the member is almost surely normal. Every member has zero seed and terms from π's own series, and is as heavy and broad as the literal source. §4 is unchanged and now has a number: the carried state must supply, across kicks, the decorrelation that about `5 ln ln B` coins per window of `log B` ticks supply. The literal source is the corner with no coins.

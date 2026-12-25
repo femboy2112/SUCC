@@ -86,3 +86,28 @@ checkout. Commit `f2f0efb1` failed CI on Python 3.10 and 3.13; locally
 `python scripts/build_math_memory.py --check` returned 1 on that commit (generated catalog
 not refreshed). This commit refreshes the catalog and regenerates `SHA256SUMS` for the
 whole packet directory.
+
+## Third layer: the coin ensemble (added after LATITUDINIS PRIMARIAE)
+
+```sh
+python -m unittest tests/test_principia_scalae_sortes.py -v      # 15 tests
+python research/2026-12-25/principia_scalae/sortes.py | diff - research/2026-12-25/principia_scalae/SORTES_RESULTS.json
+python -m unittest tests/test_principia_latitudinis_primariae.py -v   # donor tests, unchanged
+```
+
+| Claim | Check | Independence |
+|---|---|---|
+| LK-11 | Both sides computed by full enumeration of every coin pattern with exact fractions: 10 cases in the receipt, 9 in the tests, laws `{0,1}`, `{-1,1}`, `{0,3}`; agreement to `10^{-12}` | Left side enumerates `2^m` histories; right side enumerates `2^n` states and multiplies closed-form factors |
+| LK-11 | Mutation: making later coins copies of earlier ones breaks the identity by `3.9·10^{-4}` | Shows independence is used |
+| LK-12 | `-r'(x)∈[240/(s+5)³,240/s³]` as exact fractions at five `x`; `|Φ'|B³/16^{i*}` inside the proved interval for three coefficient patterns on shells `3000, 5·10⁴, 10⁶`; window hypothesis for every dyadic shell `2^{10}…2^{399}` | Exact four-pole derivative, not the integral representation |
+| LK-12 | Chirp sums on shells `2^{12}, 2^{14}, 6000` below the proved bound; shell means of the majorant product within `0.03` above `(3/4)^s` | Direct summation with exactly reduced phases |
+| LK-13/15 | Hex digits of seven members to 12,000 places by exact integer arithmetic; the all-kept member reproduces `3243f6a8885a308d313198a2e03707344a409382` | Digits come from big-integer division, not from the recurrence |
+| LK-15(c) | `π_A+π_{A^c}` equals the full partial sum as exact rationals | Exact |
+| LK-15(d) | Complete factorization of `den(U_n)` for a member at `n=120,240` | Exact |
+
+Coins are SHA-256 bits of `(label, n)`: deterministic and platform independent. The digit
+statistics are finite observations and are not evidence for any limit. The almost-sure
+statements LK-13 and LK-14 rest on the proofs in SORTES.md alone.
+
+**Adjudication of the donor layer.** `tests/test_principia_latitudinis_primariae.py` passes
+and `latitudinis_probe.py` reproduces its receipt in this checkout.
