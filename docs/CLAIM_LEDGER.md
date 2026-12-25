@@ -2161,3 +2161,16 @@ Child of #1029 at 994c93f3. Path-qualified CA claims only.
 | CA-01–03 | DECLARED persistent-touch carrier; PROVED LOCAL sharp all-row-policy bound 3N+1, lawful reversible chart acquisition 18N, finite solve by reachability. |
 | CA-04–06 | PROVED LOCAL full history fibre retained, old-word alias, exact post-anchor observation Gram, nonrealizer of coherent blank report, universal fresh-interior Ω(N) disclosure lower bound, forgetting countermodel. |
 | CA-07–08 | PROVED CONDITIONAL native TP-02 reference-clock gate, GI-02 binary inverse chart and radix-speed debt paid by native plateaus; authentic selected moving-aperture availability and GI/VS signed limit OPEN. No flagship promotion. |
+
+## PRINCIPIA APERTURAE CAUSALIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_aperturae_causalis/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_aperturae_causalis/CLAIMS.md)
+· [Raw exact receipt](../research/2026-12-24/principia_aperturae_causalis/RESULTS.json).
+Child of #1031 at 3252e40f; read-only #1028 at 8916c514. Path-qualified AP claims.
+
+| Reference | Scope and verdict |
+|---|---|
+| AP-01–03 | INHERITED marked Gamma/CRT source; PROVED LOCAL odd-anchor synchronization and vertical winding aperture; REFUTED free low-R plateau payment from winding alone (conductor division consumes it). |
+| AP-04–05 | PROVED LOCAL actual horizontal signed-deck rank and plateau tail payment, one-time anchor upgrade reconstructs all later rational pair phases from vertical word, exact unselected raw winding K retained. |
+| AP-06–07 | PROVED LOCAL early-column exception O(1/N) at fixed anchor; inherited normality equivalence, selected cancellation and physical/projected-only access OPEN. No flagship promotion. |
