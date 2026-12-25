@@ -283,3 +283,22 @@ does not prove that estimate for π. Neither a deep singleton crib
 nor negative finite capital without a capacity term is sufficient.
 PV-G/PV-C remain OPEN, as does G0/TARGET PS.
 [Local ledger](PRAEVISIONIS_CLAIMS.md).
+
+## Addendum: predictive capital, crew charts and primary spectral deletion
+
+[CAP-01](CAPITALIS.md) proves the pointed restart and inherited
+Gamma capital cocycles and a uniform log-capital checkpoint
+approximation; no fresh source seed. CAP-02 charges both carry
+branches and all seam atoms via a pointwise trigonometric
+upper frame and shows the live predictor coefficient variation
+is O(B/log B). CAP-03 transports the moving receiver with fixed
+shape Gamma, keeping missing ages. CAP-04 uses the authentic
+unscaled single-prime split and inherited SP-1, not a scaled
+orbit substitution. CAP-05 unconditionally suppresses a growing
+o(B) complementary low band (and declared dilated sparse bands)
+on a concrete, slowly growing context schedule with sublinear
+capacity. The actual signed high-band residual is equal up to
+o(1) between the 3 and 5 repartitionings; limsup≤0 would give
+PV-C and π normality. CAP-06 proves frozen reference RMS decay,
+not a selected origin estimate. The remaining CAP-13/14, PV-C,
+G0/TARGET PS are OPEN; see [ledger](CAPITALIS_CLAIMS.md).

@@ -107,3 +107,14 @@ Standard library only. No external digits of π and no random seeds.
   Selected arithmetic capital nonconcentration / future innovation
   remains OPEN. [Ledger](PRAEVISIONIS_CLAIMS.md) ·
   [Exact finite receipts](PRAEVISIONIS_RESULTS.json).
+
+- [CAPITALIS PRAEDICTIVI](CAPITALIS.md): exact pointed arithmetic
+  and inherited-count capital cocycles; sublinear knowledge-chart
+  checkpoints approximate the whole causal log-capital path.
+  Two-branch carry-aware Fejér majorants and a bounded-variation
+  receiver commute with fixed-shape Gamma up to paid seams.
+  Native unscaled 3/5 terminal splits and SP-1 give unconditional
+  deletion of low complementary bands at an explicit growing
+  historical depth. The same selected high-band signed current
+  survives in both primary charts; its upper bound remains OPEN.
+  [Ledger](CAPITALIS_CLAIMS.md) · [Receipts](CAPITALIS_RESULTS.json).
