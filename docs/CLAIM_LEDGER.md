@@ -2242,3 +2242,20 @@ Read-only MO/FO/RT/IA/DA sister commits pinned in manuscript.
 | AC-06–07 | PROVED LOCAL four angular moments reconstruct actual two signed birth ticks, squared fresh conductor in rational moment determinant, explicit counterfactual swap with possible vanishing. |
 | AC-08–09 | PROVED LOCAL all closed fixed-old-chart affine loops invisible at protected address despite raw curvature; exact selected-fibre cocycle; wrong origin preserves force-only instrument. |
 | AC-10–12 | PROVED LOCAL exact three-level moving birth primary and chronological conditional frame, temporal spectral peak adapter (joint application CONDITIONAL on same index), diagonal cell-projection obstruction to origin scattering. Actual joint origin/complement cancellation remains OPEN. |
+
+## PRINCIPIA NEXUS VACUI (2026-12-25; stacked research)
+
+[Manuscript](../research/2026-12-25/principia_nexus_vacui/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-25/principia_nexus_vacui/CLAIMS.md)
+· [Receipt index](../research/2026-12-25/principia_nexus_vacui/RESULTS.json).
+Child of #1052 at 44106b34; path-qualified NV IDs.
+PBR arithmetic TFD/geometry, QG, CJ, NG and EHHS distinctions credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| NV-01–02 | CLASSICAL Choi laws; PROVED LOCAL dyadic lifted isometry, coprime product and actual nested carry Schmidt spectrum (declared digit split). |
+| NV-03–04 | PROVED LOCAL complete finite section congruence criterion, order growth obstructs constant carry for every signed w; section thinning refutes uniform entanglement density from that obstruction alone. |
+| NV-05–07 | PROVED LOCAL coherent history Schmidt spectrum, entropy filtration and finite metrics, same-marginal separable control, trace and non-Cauchy refinement obstruction. Coherence is a preparation assumption. |
+| NV-08–09 | PROVED LOCAL heralded positive-state inter-prime entanglement via exact minors, selected-phase projection and finite winding Choi witness; trace/classical preparation separable and selected asymptotic bound OPEN. |
+| NV-10–11 | PROVED LOCAL old/fresh commutator subgroup, finite loop invariant subspace and seed-pinned history Hamiltonian; counterfactual graph and chosen finite constraint energy, no physical mass gap. |
+| NV-12–13 | OPEN physical ER=EPR, local observable/covariant continuum stress and origin estimate; PROVED LOCAL declared birth-cell comparison Hamiltonian, exact Green resistance and finite gap bound. No physical geometry or flagship status promoted. |
