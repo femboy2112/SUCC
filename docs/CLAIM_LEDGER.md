@@ -2303,3 +2303,18 @@ Child of #1053 at `e0319f64`; ER, RT, LC, FO and SL credited.
 | CP-11 | PROVED changed-source nonbirth lock preserving genuine newest birth digits, all normalized anchors, birth carries and raw top residues. REFUTED sufficiency in relaxed source class, not literal zero-origin rival. |
 | CP-13–14 | PROVED ACTUAL every-clock tiny anchor table, exact winding reconstruction, isolated-prime event prevalence, oriented single-rail pulses and reversible birth branch labels. |
 | CP-15 | PROVED ACTUAL sparse-event-normalized fixed-lag complementary cancellation and weak spectral diagonalization; OPEN long-range correlated winding, absolute Weyl cancellation, π normality, physical claims. |
+
+## PRINCIPIA CHROMODYNAMICES ARITHMETICAE / MEMORIAE INTERSTITIALIS (2026-12-25; stacked research)
+
+[Manuscript](../research/2026-12-25/principia_chromodynamices_arithmeticae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-25/principia_chromodynamices_arithmeticae/CLAIMS.md)
+· [Receipt](../research/2026-12-25/principia_chromodynamices_arithmeticae/RESULTS.json).
+Child of #1056 at `53fe8e54`; CP, ER, RT and LC credited.
+
+| Ref | Scope and verdict |
+|---|---|
+| CH-01–04 | PROVED native primary color duality, Weyl/exchange operator algebra, phase-preserving Fourier birth induction and gauge/branch memory; REFUTED origin recovery from flat line holonomy or equal lift populations. |
+| CH-05–06 | PROVED ACTUAL prime-resolved uniform spectral density bound and coherent innovation shrinking-arc no-atom bound with uniform upper-bound prime-pair sieve and cumulative lag decay. |
+| CH-07–08 | PROVED ACTUAL exponential high-prime neutralization height cost for sublinear histories, selected stable-color log-block list exclusion and logarithmic plateau prevalence. |
+| CH-09–10 | PROVED finite Hodge Green trace, ACTUAL local signed current energies and joint ordinal logarithmic block-winding cancellation; REFUTED absolute inference via changed-seed control. |
+| CH-11–13 | PROVED ACTUAL monotone winding and source-sensitive shadow variation/tomography, relaxed exact interval-filling threshold and native accumulated current Gram. OPEN marked-origin cofactor correlation and absolute π normality; no physical QCD/QED claim. |
