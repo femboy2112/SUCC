@@ -4,7 +4,7 @@
 `08c107e1`. Base-16 normality of π is **OPEN**; nothing here claims otherwise.
 
 [Route](ROUTE.md) · [Ladder and proofs](LADDER.md) · [Poli Polorum](POLI_POLORUM.md) ·
-[Explicit descent](DESCENT.md) · [Claims](CLAIMS.md) · [Validation](VALIDATION.md) ·
+[Explicit descent](DESCENT.md) · [Growing breadth](LATITUDINIS.md) · [Claims](CLAIMS.md) · [Validation](VALIDATION.md) ·
 [Receipts](RESULTS.json)
 
 How many laps of its current clock does a BBP-type orbit complete before the source kicks
@@ -32,10 +32,18 @@ Later layers on the same branch:
   conductor is first powers of many primes, with `O(√n log n)` nats of depth out of about
   `6n` (LK-10).
 
+- [LATITUDINIS PRIMARIAE](LATITUDINIS.md) gives growing-support bounds,
+  selective screening of entire short-period breadth sectors, a normal model
+  with both scale coordinates tending to zero, and a literal signed four-pole
+  BBP normal subseries with unbounded retained primes (LP-03B). For the literal
+  full source it proves a cross-kick compensation frame and fixed-state
+  observable selectivity, not absolute moving-phase cancellation. It repairs
+  the underflow and adds a rational certificate API to LK-08.
+
 Reproduce from the repository root:
 
 ```sh
-python -m unittest tests/test_principia_scalae.py tests/test_principia_scalae_descent.py tests/test_principia_poli_polorum.py -v
+python -m unittest tests/test_principia_scalae.py tests/test_principia_scalae_descent.py tests/test_principia_poli_polorum.py tests/test_principia_latitudinis_primariae.py -v
 python research/2026-12-25/principia_scalae/probe.py          # prints the receipt
 python research/2026-12-25/principia_scalae/probe.py --write  # rewrites RESULTS.json
 ```

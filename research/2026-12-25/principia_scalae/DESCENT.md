@@ -211,3 +211,8 @@ which is the only thing separating the proved region from the literal source.
 
 Falsifiers: a prefix sum exceeding a value returned by `bound_for`; a `j≥j₀(h)` at which the
 LK-09 parameters violate (C_r); a tick `n` with powerful part above `√(8n)log(8n)`.
+
+
+## Addendum: numerical certificate boundary and breadth (2026-12-25)
+
+[LP-06](LATITUDINIS.md) reproduces a positive analytic bound that underflowed to 0 in the legacy floating API and repairs that defect. The numeric tables above are diagnostic evaluations of the proved analytic bound, not exact outward enclosures. Use the new integer-input `bound_exact` for a conservative rational certificate. LP-01–03B address the next lamp: growing support, short-period breadth screening, a model with both scale coordinates vanishing, and an authentic four-pole subseries with unbounded retained primes. The literal BBP conductor is not shown to obey the screening hypotheses.

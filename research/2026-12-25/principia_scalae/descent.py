@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """PRINCIPIA SCALAE, second part -- explicit conductor descent (LK-08..LK-10).
 
-LK-08 is a finite inequality with every constant explicit.  `bound_for` evaluates it;
-when it returns a number, that number is a proved upper bound for
+LK-08 is a finite inequality with every constant explicit. The analytic upper bound concerns
     max_{L <= X} |sum_{t<L} e(a b^t / p^e)| / X          (a a unit mod p)
-whatever the size of the modulus, including sizes far beyond direct summation.
-Integer facts are exact; the inequality is evaluated in floating point in log
-space with a 1e-6 safety margin (double rounding error is below 1e-8 for every size used).
+including sizes far beyond direct summation. The legacy float API evaluates the
+analytic inequality in log space with an empirical safety margin; it is a
+diagnostic, not a rigorous outward interval computation. Use
+bound_exact for an exact (conservative) rational certificate with integer X.
+The float API never rounds a positive analytic bound down to zero.
 
     python research/2026-12-25/principia_scalae/descent.py            # print receipt
     python research/2026-12-25/principia_scalae/descent.py --write    # rewrite DESCENT_RESULTS.json
@@ -59,13 +60,53 @@ def _log_bound(p: int, c: int, e: int, x: float, g: int, log_h: float, kappa: in
 
 def _bound(*args) -> float | None:
     lb = _log_bound(*args)
-    return None if lb is None else math.exp(lb)
+    if lb is None:
+        return None
+    # Exponentiating a perfectly finite negative log can underflow to zero.
+    # Keep a positive, upward-rounded diagnostic even in the subnormal range.
+    try:
+        value = math.exp(lb)
+    except OverflowError:
+        return math.inf
+    return math.nextafter(value, math.inf)
+
+
+def bound_exact(p: int, c: int, e: int, X: int, g: int, H: int, r: int) -> Q | None:
+    """Exact conservative LK-08 upper bound using only integer/rational arithmetic.
+
+    Same prime/base hypotheses as LK-08 (caller supplies the correct p,c).
+    X is a positive integer. None means this sufficient certificate failed,
+    not that the analytic condition or cancellation is false.
+    Overestimate sqrt(p**m) by p**ceil(m/2), log(p) by bit_length(p),
+    and the fractional root of H by a power of 2. No float conversion.
+    """
+    if any(type(v) is not int for v in (p,c,e,X,g,H,r)):
+        raise TypeError("integer arguments required")
+    if p < 3 or p % 2 == 0 or c < 1 or e < c or X < 1 or g < 0 or H < 2 or r < 0:
+        return None
+    kappa = 0
+    while p ** (kappa + 1) <= H - 1:
+        kappa += 1
+    lo = e - r * (c + g + kappa)
+    hi = e - r * (c + g)
+    if lo < c:
+        return None
+    def power(k):
+        return Q(p**k) if k >= 0 else Q(1,p**(-k))
+    lhs = power(c-lo//2)+power((hi+1)//2)*(2+(hi-c)*p.bit_length())/X
+    if H*lhs > 1:
+        return None
+    if r == 0:
+        return lhs
+    rho = 1 + Q((H-1)*p**g,X)
+    floor_log2_h = H.bit_length()-1
+    return 2*rho / (1 << (floor_log2_h >> r))
 
 
 def bound_for(p: int, c: int, e: int, x: float, g: int, H: int, r: int) -> float | None:
     """LK-08.  p odd prime, b = 1 mod p, c = v_p(b-1), modulus p^e, X = p^x (x real),
-    common shift d = p^g, averaging length H >= 2, depth r >= 0.  Returns the proved
-    bound on |S|/X for every prefix length L <= X, or None when hypothesis (C_r) fails."""
+    common shift d = p^g, averaging length H >= 2, depth r >= 0.  Returns a floating diagnostic of the analytic bound for every prefix, or None.
+    Use bound_exact for a proof-level rational enclosure."""
     if H < 2:
         return None
     kappa = 0

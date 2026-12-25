@@ -178,3 +178,8 @@ admissible one.
 ## 9. Addendum: explicit descent and the breadth axis (2026-12-25)
 
 [DESCENT.md](DESCENT.md) confirms POLI POLORUM by re-derivation, replaces its unspecified constants by the finite inequality LK-08, extends the ladder to `λ_j→0` (LK-09), and adds a second axis to §1: the depth share `σ` of the conductor. Proved results live on `σ=1`; the literal source is at `(λ,σ)=(0,0)` (LK-10). §4 and §5 are unchanged: the missing estimate is still cross-kick and seed-coupled, and no rung on `σ=1` supplies it.
+
+
+## Addendum: primary breadth and cross-kick selectivity (2026-12-25)
+
+[LP-01–03B](LATITUDINIS.md) advance the ladder along growing primary support and show that even joint limits (λ,σ)=(0,0) do not prohibit normality in structured banks. LP-03B retains actual signed BBP contributions from every pole with unbounded retained support. LP-04/05 give an actual inequality for the literal four-pole transfer Gram, uniform against any one fixed-across-lag selected state observable. They do not bound the moving state frequency h(16^d-1) in the absolute lag phase; the locked seed is an exact countercontrol to that inference. G0/TARGET PS remains OPEN. [Local ledger and validation](LATITUDINIS_CLAIMS.md).
