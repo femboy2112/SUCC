@@ -2253,3 +2253,19 @@ Child of #1048 at `2f248819`; MO, GO, CG, PC and UMBRAE antecedents credited.
 | FO-03 | PROVED LOCAL actual prefix protected prime packet and p-integral complement, sparse labelled packet switches, all-age persistence outside O(M B/log B) endpoints for sublog bank width M. Raw signs and dyadic/primary marks retained. |
 | FO-04 | PROVED ACTUAL selected complementary and full inherited anchors jointly Haar with fixed innovation windows at density-one authentic ages against specified actual protected-packet tests; RMS O(log^(-1/3) B), sparse cohorts mass >>log^(-1/2) B for narrower bank and constructive single-age schedule for enumerated scalar modes. No assumption of Haar packet marginal. |
 | FO-05–06 | PROVED LOCAL spectral resonance k=h,Q=0 equals completed complementary origin; adding packet gives age-independent absolute sector. REFUTED inference from transverse age cancellation to absolute normality. OPEN origin-specific diagonal cancellation, π normality/RH/Collatz, physical readings. |
+
+## PRINCIPIA RESONANTIAE TALISMANIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_resonantiae_talismanis/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_resonantiae_talismanis/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_resonantiae_talismanis/RESULTS.json).
+Child of #1050 at `751d9c7f`; original PF, CC, LC, GO, MO, FO and UMBRAE credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| RT-01 | PROVED ACTUAL P/Q density tilt, unequal endpoint orders, whole Q Oily-Macaroni limit inverse-phi minus gamma with first correction. |
+| RT-02–03 | PROVED ACTUAL sharp fixed-L mixed jet order 2L−1 via positive Cauchy/Hankel measure including the pole; sharp virtual age scale 2L, joint selected inherited Haar, exact common-origin resonance classification. |
+| RT-04 | PROVED LOCAL actual Talisman null-derived cofactor/compensated Q chart and all raw carry, phase transfer at polynomial ages. |
+| RT-05 | PROVED ACTUAL two natural age banks, cross-rail Gram with stationary-point allowance; exact interference decomposition, absolute mode plus scattering plus orthogonal leakage. OPEN exhaustion of last two terms. |
+| RT-06 | PROVED critical-scale positive common-null rational lock preserving any finite authentic prefix and actual reduced-denominator divisibility. REFUTED inference of normality from relaxed constraints omitting true P small-force law. Not a literal-source rival. |
+| RT-07 | OPEN absolute Weyl cancellation, pi normality, RH, Collatz, physical readings. |
