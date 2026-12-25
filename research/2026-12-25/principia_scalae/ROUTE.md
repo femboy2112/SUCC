@@ -224,3 +224,23 @@ collision excess into a nonnegative sum of ordered conditional prime-pair
 excesses. The missing arithmetic estimate is this *joint* excess o(d),
 not uniform individual prime marginals. Finite diagonal bias is explicit.
 No proof of G0/TARGET PS yet. [Local ledger](TRANSGRESSIONIS_CLAIMS.md).
+
+## Addendum: overlap crib dissipation (2026-12-25)
+
+[DC-01–02](DISSIPATIONIS.md) derive the raw-symbol 17-primary rotor
+and full 255 overlapping-word crib, with at most three raw lifts and
+exact linear propagation. Single large return moduli permit bounded
+initial lists; coprime prime banks leave only one global symbol shift.
+DC-03 localizes authentic overlapping collisions to exponentially
+small scaled-phase neighborhoods and proves finite pair dissipation
+to the diagonal, witnessed by rigorous native tail certificates.
+DC-04 charges the complete late-window correction path a subexponential
+list budget. DC-05 supplies a nonnegative temporal conditional collision
+excess on the clipped 16-symbol alphabet via the fixed 17-primary
+transducer; sublinear excess in the correct limits is equivalent to
+normality in the stated sense. DC-06 bounds the overlap collision law
+by the authentic Fejér-weighted harmonic energy at the growing scale.
+The previous TG-13 large-primary collision target and this temporal
+target remain OPEN. Finite crib decoding, pair separation, and rare
+floor transitions do not replace the asymptotic energy estimate.
+[Local ledger](DISSIPATIONIS_CLAIMS.md).

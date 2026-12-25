@@ -74,3 +74,14 @@ Standard library only. No external digits of π and no random seeds.
   collision excess; TG-06 gives the large-prime return bank and exact
   nonnegative conditional collision budget. The authentic arithmetic bound
   is OPEN. [Ledger](TRANSGRESSIONIS_CLAIMS.md) · [Receipt](TRANSGRESSIONIS_RESULTS.json).
+
+- [DISSIPATIONIS COLLISIONUM](DISSIPATIONIS.md): the two-digit return ring
+  is an exact overlap crib system (prime 17 gives the raw symbol difference;
+  full 255 permits at most three raw lifts). Coprime large-primary cribs leave
+  a global shift. Equal transcripts localize authentic phases exponentially
+  and rigorously distinguish every finite set of starts at sufficient length.
+  Uniform late-window bit-path bounds pay subexponential carry cost.
+  Temporal conditional pair-collision excess on the fixed 17-primary clock
+  is an equivalent normality target in the stated limiting regimes; its
+  arithmetic estimate remains OPEN.
+  [Ledger](DISSIPATIONIS_CLAIMS.md) · [Exact receipts](DISSIPATIONIS_RESULTS.json).
