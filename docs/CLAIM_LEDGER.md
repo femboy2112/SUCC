@@ -2269,3 +2269,20 @@ Child of #1050 at `751d9c7f`; original PF, CC, LC, GO, MO, FO and UMBRAE credite
 | RT-05 | PROVED ACTUAL two natural age banks, cross-rail Gram with stationary-point allowance; exact interference decomposition, absolute mode plus scattering plus orthogonal leakage. OPEN exhaustion of last two terms. |
 | RT-06 | PROVED critical-scale positive common-null rational lock preserving any finite authentic prefix and actual reduced-denominator divisibility. REFUTED inference of normality from relaxed constraints omitting true P small-force law. Not a literal-source rival. |
 | RT-07 | OPEN absolute Weyl cancellation, pi normality, RH, Collatz, physical readings. |
+
+## PRINCIPIA EXHAUSTIONIS RESONANTIAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_exhaustionis_resonantiae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_exhaustionis_resonantiae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_exhaustionis_resonantiae/RESULTS.json).
+Child of #1051 at `62d8d0bc`; RT, FO, LC and inherited SL-02/03/06 credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| ER-01 | PROVED natural-age difference Gram and scattering O(1/R), rank-one quadratic filter. Absolute origin defect lies in leakage alone; not proof of exhaustion. |
+| ER-02–04 | PROVED ACTUAL protected prime mesoscopic mixing/leakage (imported subgroup theorem), literal p-free signed-null compensation and growing resolved mutual information. OPEN actual matched full complementary product; no composition of leakage. |
+| ER-05–06,08 | PROVED arbitrary critical-shadow endpoint interval with positive sparse scheduled edits and ℓ^q-small tails, fixed-height edit dimension bound, density-one literal force authenticity can fail above critical envelope. Changed-source controls only. |
+| ER-07,09 | PROVED protected chronology exact injection and greedy witness; relative order conditional multiprime gate and density-one prevalence for each selected sublinear periodic observer. |
+| ER-10–11 | PROVED microscopic-anchor complete primary compensation, selected common-H birth-digit formula, frozen-conductor finite-window approximation. Prime births alone do not imply phase randomization. |
+| ER-12 | INHERITED SL odd decimation; PROVED full-depth prime-power congruence/Cartier jet reconstruction incl. principal-unit corrections, signed rescaled highest-layer parity. No clock-amplified cancellation inferred. |
+| ER-13 | OPEN full actual cofactor matched product, orthogonal leakage exhaustion for every harmonic, π normality, RH/Collatz, physical interpretations. |
