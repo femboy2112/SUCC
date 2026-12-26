@@ -2155,3 +2155,21 @@ Research child of EXPOSITIONIS NATIVAE #1082 at e3ceb9cd74a857a1dc7dca8d22768568
 ## Draft research continuation — PRINCIPIA CONNEXIONIS OBSERVATORUM (2026-12-25)
 
 Research child of SUPPORTUS CAUSALIS #1083 at a829c7757a4267693bea02e8234528a434756bc6. [Proofs](../research/2026-12-25/principia_connexionis_observatorum/README.md) · [Claims](../research/2026-12-25/principia_connexionis_observatorum/CLAIMS.md). CO-01 exact ordinary and radix-affine observer connection, corrected chart switches commute; CO-02 native Gamma composition and labelled comparison path variance; CO-03 PROVED ordinary bridge loss and sum-of-squared-lengths law, initial unit-edge mass and static-rail semigroup defect; CO-04 PROVED logarithmic-horizon strict affine conditional path attenuation using actual null forces and radix amplification, sublog bridge flatness; CO-05 exact absolute-anchor force defect series and same-origin/late-force countercontrols, null-relative no-go; CO-06 selected actual ridge and identity concentration OPEN. ABSOLUTAE #1061 read-only pin. Retains full source/history/paths, no sampled source, normality, physical law or canonical promotion.
+
+## Addendum: PRINCIPIA HOROLOGIORUM GEMINORUM (2026-12-25)
+
+[HG-01–06](../research/2026-12-25/principia_horologiorum_geminorum/README.md)
+derive the adjacent two-sheet Talisman invariant differential and
+the anchored local formal-log normalization to the golden Gaussian
+point (5,11) on Y²=X³−4. The 5/11 return orders are 3/2 and grow
+by their own prime powers; the Talisman and golden curves are not
+Q-isogenous (distinct counts at 5). The 2*3 and 2²*3 unit relations
+give an invertible unwrapped exponent lattice; full continuous
+2/3-adic digits are NOT recoverable from the 5/11 completion alone.
+Both actual cofactor rails retain primary birth lifts, signed forces,
+integer quotient, complement and all original source carry.
+HG-06B pins the sister AUREAE AU-01–09 advance and preserves its
+selected finite-bank estimates by exact character pullback (no new
+selected inequality). HG-07 validates bounded replay and hostile truncation controls.
+HG-08: selected numerator ridge, Gamma interference, analytic debt
+and normality remain OPEN. See the [local ledger](../research/2026-12-25/principia_horologiorum_geminorum/CLAIMS.md).
