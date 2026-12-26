@@ -2312,3 +2312,78 @@ quadratic conductor-eight negative L-value, recovering the inherited
 65/12 normalization. Full actual angular exhaustion, π normality
 and twin-prime infinitude remain OPEN. No imported changes.
 [Local ledger](../research/2026-12-26/principia_rigiditatis_angularis/CLAIMS.md).
+
+### PRINCIPIA SOLENOIDIS ADELICI (2026-12-26; research only)
+
+SA-01 proves endogenous literal prime-power births and the minimal
+historical conductor; 29 is demanded before 23. SA-02 constructs
+the prime-to-6 CRT torsion tower in the 2/3/real solenoid and proves
+dense completion and finite spectral windows, keeping winding and
+the complete complementary history. SA-03 derives the exact
+normalized top-power numerator fingerprint: four mod-8 sheets
+reduce to compressed original BBP and companion signed series.
+SA-04 shows log(M_N/den U_N)=O(N/log N) and actual log den U_N
+=(6+o(1))N via PNT/PNT-AP, rather than merely envelope growth.
+SA-05 shrinks the all-top matched shadow lattice to
+M_N/rad(M_N) denominator and proves conditional word discrimination.
+SA-06 separates exact vs statistical bank schedules, proves the
+finite-sample TV barrier and exact migration ledger; coherent
+projective diagonal control excludes marginal-only reasoning.
+Actual selected Gamma exhaustion and π normality remain OPEN.
+[Local ledger](../research/2026-12-26/principia_solenoidis_adelici/CLAIMS.md).
+
+### PRINCIPIA GEMINORUM RESONANTIAE (2026-12-26; research only)
+
+GR-01 classifies the unique two-step reversed-valuation preserved
+positive gap (2,1)/(1,2), gap two, with only 25 and 27 advancing
+by four in two odd steps. GR-02 derives common shifted carrier
+9/8 and exact finite coherence runway, allowing arbitrarily long
+finite growing pairs. GR-03 proves the unique c=4 literal BBP
+four-address seam 25,27,29,31 with births 4,7,4,8, and preserves
+both exact Collatz words. GR-04 gives marked birth-chart conjugacy
+and general affine word gap law. GR-05 derives exact adjacent-swap
+2/3 valuations and excludes a lone longer-word swap preserving
+gap two; multi-swap cancellation and infinite selected dynamics
+remain OPEN. No identification of these finite objects with
+physical gravity, π normality or a proof of Collatz convergence.
+[Local ledger](../research/2026-12-26/principia_geminorum_resonantiae/CLAIMS.md).
+
+### PRINCIPIA ORIGAMATIS ARITHMETICI (2026-12-26; research only)
+
+OA-01 classifies every odd inverse sibling fiber as an exact
+affine root-template copy and marks the earliest inverse-terminal
+multiple-of-3 anchor. OA-02 derives the real/binary/ternary root
+charts, ternary isometric clock and signed B/S commutator.
+OA-03 proves exact doubled-runway and unique immediate B-to-S
+conversion, with a scoped 3/4 odd-seed inductive reduction.
+OA-04 proves anchor 3 is UNIQUE for the specified short conversion
+7,15→13,53 on the sibling fiber of 5. OA-05 classifies the complete
+inverse B-to-S fold family by v3(2z+1), including the three exact
+pairs over z=13 and the unique per-depth ternary phase class.
+OA-06 gives a complete marked finite common-terminal word catalogue,
+and shows each finite legal word appears on positive root-basin
+trajectories (not full basin coverage). OA-07 proves the minimum
+3^l protected fold index, depth centers and prime-order admission
+stride; binary depth obstruction and source marks retained.
+Higher-exit compensation, global Collatz and π normality OPEN.
+[Local ledger](../research/2026-12-26/principia_origamatis_arithmetici/CLAIMS.md).
+
+### PRINCIPIA CONVOLUTIONIS CAUSALIS (2026-12-26) — CCa-01–08
+Research-only continuation of #1093 exact parent d77140867124215020bc0b893c7ba89464b6d976. [Proofs, definitions and limits](../research/2026-12-26/principia_convolutionis_causalis/README.md); [claim ledger](../research/2026-12-26/principia_convolutionis_causalis/CLAIMS.md); [validation](../research/2026-12-26/principia_convolutionis_causalis/VALIDATION.md).
+- CCa-01/02 PROVED LOCAL: faithful marked carry convolution, twisted Leibniz word derivation, exact positive integer graph sewing and chronological transposition.
+- CCa-03/04 PROVED LOCAL: reciprocal GC finite order at Collatz b=3 and exact positive independent-cut defect; common cut average preserves the actual carry. Do not equate BBP and Collatz bases.
+- CCa-05 PROVED LOCAL: rational affine prescribed arrows and coherent cut pullback on authentic TL marked BBP rows, retaining four lanes and full lifts. Not a selected dynamical conjugacy.
+- CCa-06 PROVED LOCAL: signed convolution margin, optimal fixed-(n,A) carry extrema, quantized legal lattice descent window. CCa-06X REFUTED: arbitrary coefficient<1 alone suffices for real descent (165→167 with A=27,n=17). First coefficient crossing not refuted or proved universally.
+- CCa-07 PROVED LOCAL: binary cylinder Gamma law q=1/2, necessary exponential no-descent density bound, uniform horizon refuted by arbitrary long depth-one runways. Not a selected-orbit law; raw carry mean diverges.
+- CCa-08 PROVED LOCAL: authentic same-source signed Talisman aperture D_N>2H recovers a bounded margin, sharp worst case. CCa-F OPEN: every selected x>1 eventually has positive margin or a valid smaller common-terminal representative. No proof of Collatz or normality.
+
+### PRINCIPIA FRACTALIS ADELICI (2026-12-26) — LV-01/02, RV-01/02, FA-01–04
+Research-only continuation of #1093 exact parent c7137336d14a8ef9a7771c200b96dd7299d59a6a. [Proofs, definitions and limits](../research/2026-12-26/principia_fractalis_adelici/README.md), [claims](../research/2026-12-26/principia_fractalis_adelici/CLAIMS.md), [validation](../research/2026-12-26/principia_fractalis_adelici/VALIDATION.md).
+- LV-01/02 PROVED LOCAL: all-2 compensated vacuum, exact centered q=3/4 Gamma floor, finite sufficient descent, binary/ternary vacuum padding and defect localization. Eventual selected crossing equivalent to Collatz termination, not proved.
+- RV-01/02 PROVED LOCAL: exact renormalized affine real flow and twisted carry composition; rational periodic points have correct 2-adic itineraries. Real contraction alone cannot establish integer convergence (19/5→31/5→49/5→19/5).
+- FA-01/02 PROVED LOCAL: full marked adelic affine transport and branchwise product Haar preservation; binary source future and ternary terminal past reconstructions. Missing p>=5 origins not generated by word; no continuous real lift extending integer diagonals; no unmarked quotient integer reconstruction.
+- FA-03 PROVED LOCAL: finite CRT precision exchange and conserved width/modulus ratio, exact marked inverse and authentic paired Talisman prime admission. No uniform selected escape or conjecture proof.
+- FA-04 PROVED LOCAL: finite-alphabet binary self-similar fractal and dimension via exact inverse similarities; plotted adelic projection is finite and not an invariant planar dimension claim. FA-F OPEN: prove selected diagonal positive-integer escape/descent retaining all marks.
+
+#### Cycle-aperture follow-up (FA-05/06, 2026-12-26)
+[Paper proof and exact receipts](../research/2026-12-26/principia_fractalis_adelici/CYCLE_APERTURE.md), [cycle receipt](../research/2026-12-26/principia_fractalis_adelici/cycle_receipt.json). PROVED LOCAL: rational periodic denominator always coprime6; every all-above-vacuum cycle satisfies 3^n<2^A<4^n. Exact first obstructing lengths 7/9/12 at 23/29/31 and explicit candidates evading all earlier primes; factor23 cancels in the 29 candidate. Genuine Talisman source births 29/23/31 at rows4/6/8, distinct from cycle-length ordering. Arbitrary prime-power denominator cofinality proved using words with only valves1/2 and signed adjacent transposition; no selected integer convergence or arbitrary-bank evasion inferred.
