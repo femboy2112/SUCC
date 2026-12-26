@@ -1,0 +1,152 @@
+{
+  "N": 256,
+  "completed_digits": 320,
+  "births": {
+    "seed": 1,
+    "first": 95,
+    "power": 12
+  },
+  "fibre_cases": 1498,
+  "aperture_cases": 540,
+  "digit_sha": "9fba3e337b3007f71d47d82ce3a9f1f94084c73e25e58fb021efff0784b466b3",
+  "raw_source_sha": "6e8e854167982173bc5387c4b2acca28aab70bf9a3633851b201276d6a1a8355",
+  "kappa_counts": {
+    "0": 256
+  },
+  "metrics_count": 90,
+  "periodic": [
+    {
+      "K": 1,
+      "maximum": 3,
+      "censored": 0,
+      "starts": 224
+    },
+    {
+      "K": 2,
+      "maximum": 5,
+      "censored": 0,
+      "starts": 224
+    },
+    {
+      "K": 4,
+      "maximum": 7,
+      "censored": 0,
+      "starts": 224
+    },
+    {
+      "K": 8,
+      "maximum": 11,
+      "censored": 0,
+      "starts": 224
+    },
+    {
+      "K": 16,
+      "maximum": 19,
+      "censored": 0,
+      "starts": 224
+    },
+    {
+      "K": 32,
+      "maximum": 35,
+      "censored": 0,
+      "starts": 224
+    }
+  ],
+  "holdout": [
+    {
+      "kind": "first",
+      "q": 16,
+      "mark": "blind",
+      "N": 43,
+      "W": 1,
+      "oracle": [
+        7,
+        43
+      ],
+      "debt": [
+        695,
+        1849
+      ],
+      "trained": [
+        4,
+        43
+      ]
+    },
+    {
+      "kind": "first",
+      "q": 16,
+      "mark": "anchor4",
+      "N": 43,
+      "W": 4,
+      "oracle": [
+        11,
+        43
+      ],
+      "debt": [
+        69,
+        43
+      ],
+      "trained": [
+        1,
+        43
+      ]
+    },
+    {
+      "kind": "first",
+      "q": 16,
+      "mark": "prior4",
+      "N": 43,
+      "W": 4,
+      "oracle": [
+        8,
+        43
+      ],
+      "debt": [
+        15557,
+        16555
+      ],
+      "trained": [
+        1,
+        43
+      ]
+    },
+    {
+      "kind": "first",
+      "q": 16,
+      "mark": "anchor4_deck3",
+      "N": 43,
+      "W": 12,
+      "oracle": [
+        16,
+        43
+      ],
+      "debt": [
+        3737,
+        903
+      ],
+      "trained": [
+        5,
+        43
+      ]
+    },
+    {
+      "kind": "first",
+      "q": 16,
+      "mark": "identity_control",
+      "N": 43,
+      "W": 43,
+      "oracle": [
+        1,
+        1
+      ],
+      "debt": [
+        15,
+        1
+      ],
+      "trained": [
+        2,
+        43
+      ]
+    }
+  ]
+}
