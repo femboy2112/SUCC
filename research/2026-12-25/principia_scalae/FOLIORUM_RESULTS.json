@@ -1,0 +1,854 @@
+{
+  "aperture": {
+    "age0": "15/16",
+    "digit_set": [
+      0,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      15
+    ],
+    "dimension": "3/4",
+    "endpoint_alias_preserved": true,
+    "excluded_open_gap": [
+      "7/16",
+      "9/16"
+    ],
+    "finite_prefix_complement_checks": 4680,
+    "golden_squared_excluded": true,
+    "lane_masses": [
+      "2/5",
+      "4/15",
+      "1/3"
+    ],
+    "later_ages": "1/16",
+    "silver_squared_excluded": true
+  },
+  "constants": {
+    "entries": [
+      {
+        "constant": "1",
+        "meaning": "single retained mark / symmetric unit",
+        "mechanism": "equal-sheet",
+        "minus_gamma_interval": [
+          "0.4227843350",
+          "0.4227843352"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "1.00000000000000",
+          "1.00000000000000"
+        ]
+      },
+      {
+        "constant": "1/sqrt(2)",
+        "meaning": "one coordinate of 2 equal orthogonal marks",
+        "mechanism": "native conic-sheet coordinate",
+        "minus_gamma_interval": [
+          "0.1298911161",
+          "0.1298911164"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.70710678118654",
+          "0.70710678118655"
+        ]
+      },
+      {
+        "constant": "1/sqrt(3)",
+        "meaning": "one coordinate of 3 equal orthogonal marks",
+        "mechanism": "equal-sheet comparison",
+        "minus_gamma_interval": [
+          "0.0001346041",
+          "0.0001346044"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.57735026918962",
+          "0.57735026918963"
+        ]
+      },
+      {
+        "constant": "1/sqrt(4)",
+        "meaning": "one coordinate of 4 equal orthogonal marks",
+        "mechanism": "equal-sheet comparison",
+        "minus_gamma_interval": [
+          "-0.0772156650",
+          "-0.0772156648"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.50000000000000",
+          "0.50000000000001"
+        ]
+      },
+      {
+        "constant": "1/sqrt(5)",
+        "meaning": "one coordinate of 5 equal orthogonal marks",
+        "mechanism": "equal-sheet comparison",
+        "minus_gamma_interval": [
+          "-0.1300020695",
+          "-0.1300020693"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.44721359549995",
+          "0.44721359549996"
+        ]
+      },
+      {
+        "constant": "1/sqrt(8)",
+        "meaning": "one coordinate of 8 equal orthogonal marks",
+        "mechanism": "equal-sheet comparison",
+        "minus_gamma_interval": [
+          "-0.2236622745",
+          "-0.2236622742"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.35355339059327",
+          "0.35355339059328"
+        ]
+      },
+      {
+        "constant": "1/sqrt(16)",
+        "meaning": "one coordinate of 16 equal orthogonal marks",
+        "mechanism": "equal-sheet comparison",
+        "minus_gamma_interval": [
+          "-0.3272156650",
+          "-0.3272156648"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.25000000000000",
+          "0.25000000000001"
+        ]
+      },
+      {
+        "constant": "sqrt(6/15)",
+        "meaning": "offset 4 negative lane group",
+        "mechanism": "native BBP whole-mark amplitude",
+        "minus_gamma_interval": [
+          "0.0552398670",
+          "0.0552398672"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.63245553203367",
+          "0.63245553203368"
+        ]
+      },
+      {
+        "constant": "sqrt(9/15)",
+        "meaning": "complement of offset 4 negative lane group",
+        "mechanism": "native BBP whole-mark amplitude",
+        "minus_gamma_interval": [
+          "0.1973810042",
+          "0.1973810044"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.77459666924148",
+          "0.77459666924149"
+        ]
+      },
+      {
+        "constant": "sqrt(4/15)",
+        "meaning": "offset 3 negative lane group",
+        "mechanism": "native BBP whole-mark amplitude",
+        "minus_gamma_interval": [
+          "-0.0608178856",
+          "-0.0608178853"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.51639777949432",
+          "0.51639777949433"
+        ]
+      },
+      {
+        "constant": "sqrt(11/15)",
+        "meaning": "complement of offset 3 negative lane group",
+        "mechanism": "native BBP whole-mark amplitude",
+        "minus_gamma_interval": [
+          "0.2791331735",
+          "0.2791331737"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.85634883857767",
+          "0.85634883857768"
+        ]
+      },
+      {
+        "constant": "sqrt(5/15)",
+        "meaning": "offset 2 negative lane group",
+        "mechanism": "native BBP whole-mark amplitude",
+        "minus_gamma_interval": [
+          "0.0001346041",
+          "0.0001346044"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.57735026918962",
+          "0.57735026918963"
+        ]
+      },
+      {
+        "constant": "sqrt(10/15)",
+        "meaning": "complement of offset 2 negative lane group",
+        "mechanism": "native BBP whole-mark amplitude",
+        "minus_gamma_interval": [
+          "0.2392809159",
+          "0.2392809161"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.81649658092772",
+          "0.81649658092773"
+        ]
+      },
+      {
+        "constant": "sqrt(15/16)",
+        "meaning": "age zero",
+        "mechanism": "native BBP whole-mark amplitude",
+        "minus_gamma_interval": [
+          "0.3910301715",
+          "0.3910301717"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.96824583655185",
+          "0.96824583655186"
+        ]
+      },
+      {
+        "constant": "sqrt(1/16)",
+        "meaning": "all later ages",
+        "mechanism": "native BBP whole-mark amplitude",
+        "minus_gamma_interval": [
+          "-0.3272156650",
+          "-0.3272156648"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.25000000000000",
+          "0.25000000000001"
+        ]
+      },
+      {
+        "constant": "inverse metallic 1",
+        "meaning": "positive projective recurrence coordinate",
+        "mechanism": "metallic return comparison",
+        "minus_gamma_interval": [
+          "0.0408183237",
+          "0.0408183239"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.61803398874989",
+          "0.61803398874990"
+        ]
+      },
+      {
+        "constant": "metallic 1 Cayley x",
+        "meaning": "unit circle direction 1:2",
+        "mechanism": "circle projection comparison",
+        "minus_gamma_interval": [
+          "-0.1300020695",
+          "-0.1300020693"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.44721359549995",
+          "0.44721359549996"
+        ]
+      },
+      {
+        "constant": "metallic 1 Cayley y",
+        "meaning": "unit circle direction 1:2",
+        "mechanism": "circle projection comparison",
+        "minus_gamma_interval": [
+          "0.3172115260",
+          "0.3172115262"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.89442719099991",
+          "0.89442719099992"
+        ]
+      },
+      {
+        "constant": "inverse metallic 2",
+        "meaning": "positive projective recurrence coordinate",
+        "mechanism": "native silver exchange coordinate (not its recurrence)",
+        "minus_gamma_interval": [
+          "-0.1630021027",
+          "-0.1630021025"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.41421356237309",
+          "0.41421356237310"
+        ]
+      },
+      {
+        "constant": "metallic 2 Cayley x",
+        "meaning": "unit circle direction 2:2",
+        "mechanism": "circle projection comparison",
+        "minus_gamma_interval": [
+          "0.1298911161",
+          "0.1298911164"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.70710678118654",
+          "0.70710678118655"
+        ]
+      },
+      {
+        "constant": "metallic 2 Cayley y",
+        "meaning": "unit circle direction 2:2",
+        "mechanism": "circle projection comparison",
+        "minus_gamma_interval": [
+          "0.1298911161",
+          "0.1298911164"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.70710678118654",
+          "0.70710678118655"
+        ]
+      },
+      {
+        "constant": "inverse metallic 3",
+        "meaning": "positive projective recurrence coordinate",
+        "mechanism": "metallic return comparison",
+        "minus_gamma_interval": [
+          "-0.2744400273",
+          "-0.2744400271"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.30277563773199",
+          "0.30277563773200"
+        ]
+      },
+      {
+        "constant": "metallic 3 Cayley x",
+        "meaning": "unit circle direction 3:2",
+        "mechanism": "circle projection comparison",
+        "minus_gamma_interval": [
+          "0.2548346293",
+          "0.2548346295"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.83205029433784",
+          "0.83205029433785"
+        ]
+      },
+      {
+        "constant": "metallic 3 Cayley y",
+        "meaning": "unit circle direction 3:2",
+        "mechanism": "circle projection comparison",
+        "minus_gamma_interval": [
+          "-0.0225154688",
+          "-0.0225154686"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.55470019622522",
+          "0.55470019622523"
+        ]
+      },
+      {
+        "constant": "inverse metallic 4",
+        "meaning": "positive projective recurrence coordinate",
+        "mechanism": "metallic return comparison",
+        "minus_gamma_interval": [
+          "-0.3411476875",
+          "-0.3411476873"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.23606797749978",
+          "0.23606797749979"
+        ]
+      },
+      {
+        "constant": "metallic 4 Cayley x",
+        "meaning": "unit circle direction 4:2",
+        "mechanism": "circle projection comparison",
+        "minus_gamma_interval": [
+          "0.3172115260",
+          "0.3172115262"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.89442719099991",
+          "0.89442719099992"
+        ]
+      },
+      {
+        "constant": "metallic 4 Cayley y",
+        "meaning": "unit circle direction 4:2",
+        "mechanism": "circle projection comparison",
+        "minus_gamma_interval": [
+          "-0.1300020695",
+          "-0.1300020693"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.44721359549995",
+          "0.44721359549996"
+        ]
+      },
+      {
+        "constant": "inverse plastic",
+        "meaning": "positive recurrence root with lags (2, 3)",
+        "mechanism": "delay recurrence comparison",
+        "minus_gamma_interval": [
+          "0.1776620012",
+          "0.1776620014"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.75487766624669",
+          "0.75487766624670"
+        ]
+      },
+      {
+        "constant": "inverse supergolden",
+        "meaning": "positive recurrence root with lags (1, 3)",
+        "mechanism": "delay recurrence comparison",
+        "minus_gamma_interval": [
+          "0.1051121388",
+          "0.1051121390"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.68232780382801",
+          "0.68232780382802"
+        ]
+      },
+      {
+        "constant": "inverse tribonacci",
+        "meaning": "positive recurrence root with lags (1, 2, 3)",
+        "mechanism": "delay recurrence comparison",
+        "minus_gamma_interval": [
+          "-0.0335266524",
+          "-0.0335266521"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.54368901269207",
+          "0.54368901269208"
+        ]
+      },
+      {
+        "constant": "inverse tetranacci",
+        "meaning": "positive recurrence root with lags (1, 2, 3, 4)",
+        "mechanism": "delay recurrence comparison",
+        "minus_gamma_interval": [
+          "-0.0584256014",
+          "-0.0584256012"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.51879006367588",
+          "0.51879006367589"
+        ]
+      },
+      {
+        "constant": "cos(pi/3)",
+        "meaning": "equilateral half-sector",
+        "mechanism": "cyclotomic projection comparison",
+        "minus_gamma_interval": [
+          "-0.0772156650",
+          "-0.0772156648"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.50000000000000",
+          "0.50000000000000"
+        ]
+      },
+      {
+        "constant": "cos(pi/5)",
+        "meaning": "pentagonal half-sector",
+        "mechanism": "cyclotomic projection comparison",
+        "minus_gamma_interval": [
+          "0.2318013293",
+          "0.2318013295"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.80901699437494",
+          "0.80901699437495"
+        ]
+      },
+      {
+        "constant": "sin(pi/5)",
+        "meaning": "pentagonal complementary projection",
+        "mechanism": "cyclotomic projection comparison",
+        "minus_gamma_interval": [
+          "0.0105695872",
+          "0.0105695875"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.58778525229247",
+          "0.58778525229248"
+        ]
+      },
+      {
+        "constant": "cos(pi/6)",
+        "meaning": "hexagonal half-sector",
+        "mechanism": "cyclotomic projection comparison",
+        "minus_gamma_interval": [
+          "0.2888097387",
+          "0.2888097390"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.86602540378443",
+          "0.86602540378444"
+        ]
+      },
+      {
+        "constant": "cos(pi/8)",
+        "meaning": "octagonal half-sector",
+        "mechanism": "cyclotomic projection comparison",
+        "minus_gamma_interval": [
+          "0.3466638675",
+          "0.3466638677"
+        ],
+        "sign": "positive",
+        "value_interval": [
+          "0.92387953251128",
+          "0.92387953251129"
+        ]
+      },
+      {
+        "constant": "sin(pi/8)",
+        "meaning": "octagonal complementary projection",
+        "mechanism": "cyclotomic projection comparison",
+        "minus_gamma_interval": [
+          "-0.1945322327",
+          "-0.1945322325"
+        ],
+        "sign": "negative",
+        "value_interval": [
+          "0.38268343236508",
+          "0.38268343236509"
+        ]
+      }
+    ],
+    "exactly_bracketed": true,
+    "gamma_interval": [
+      "0.577215664882",
+      "0.577215664999"
+    ]
+  },
+  "dictionary": [
+    {
+      "B": 128,
+      "atom_pairings_numeric": [
+        0.12415859254638341,
+        0.16415982227957462,
+        0.12823367173313152
+      ],
+      "bank": [
+        3
+      ],
+      "calibration_only": true,
+      "centered_real": 7.52858083446202e-05,
+      "compensated_lock_real": 0.9999983023682061,
+      "dictionary_gram_lower_numeric": 0.8780664072914455,
+      "even_lock_real": 0.9999983023682061,
+      "factored_real": 3.885572597745604e-05,
+      "finite_age_width": 4,
+      "full_real": 0.00012108644484355637,
+      "odd_lift_abs": 0.0,
+      "q": 268435456,
+      "rank_bound": 0.00038509957471198495,
+      "rank_deleted_abs": 7.245273848845994e-05,
+      "remaining_real": 0.00011414153432207619,
+      "removed_abs": 1.3565403497379336e-05,
+      "source_projection_bound": 0.2587934822636627,
+      "source_projection_norm": 0.23373903271687374
+    },
+    {
+      "B": 256,
+      "atom_pairings_numeric": [
+        0.08786984345462877,
+        0.0320536763617809,
+        0.02811072663296062
+      ],
+      "bank": [
+        3,
+        5
+      ],
+      "calibration_only": true,
+      "centered_real": 4.367629223161019e-05,
+      "compensated_lock_real": 0.9999996814517971,
+      "dictionary_gram_lower_numeric": 0.8564024357642999,
+      "even_lock_real": 0.9999996814517971,
+      "factored_real": 1.8892672190569833e-05,
+      "finite_age_width": 4,
+      "full_real": 6.216605202230805e-05,
+      "odd_lift_abs": 0.0,
+      "q": 4294967296,
+      "rank_bound": 0.00020222437842090782,
+      "rank_deleted_abs": 3.753333928631009e-05,
+      "remaining_real": 6.256896442217999e-05,
+      "removed_abs": 4.361500516667641e-07,
+      "source_projection_bound": 0.10553755426722511,
+      "source_projection_norm": 0.09642667408860821
+    }
+  ],
+  "far_leaf": {
+    "B": 256,
+    "positive_sign": true,
+    "prime_conductors": {
+      "3": {
+        "after_all_differences": 9,
+        "before": 729
+      },
+      "5": {
+        "after_all_differences": 1,
+        "before": 625
+      }
+    },
+    "real_leaf_curvature_interval": [
+      "0.00006288600998086983",
+      "0.00006288600998086984"
+    ],
+    "wrong_shift": "0"
+  },
+  "nearest_gamma_aperture": {
+    "forbidden_digit": 2,
+    "gamma_squared_prefix": "554B2",
+    "lower_amplitude_interval": [
+      "0.57721452931644",
+      "0.57721452931645"
+    ],
+    "lower_mass": "349361/1048576",
+    "lower_minus_gamma_interval": [
+      "-0.000001135683",
+      "-0.000001135565"
+    ],
+    "mechanism": "nearest-match comparison, not a source-selected actual observer",
+    "nearest": "lower",
+    "upper_amplitude_interval": [
+      "0.57721700761234",
+      "0.57721700761235"
+    ],
+    "upper_mass": "87341/262144",
+    "upper_minus_gamma_interval": [
+      "0.000001342613",
+      "0.000001342731"
+    ]
+  },
+  "paired_ledgers": [
+    {
+      "A": 16,
+      "N": 128,
+      "native_limit_interval": [
+        "0.129891116188",
+        "0.129891116305"
+      ],
+      "paired_ledger_interval": [
+        "0.18940927104455787762",
+        "0.18940927104455787764"
+      ],
+      "retained_correction_interval": [
+        "-0.05563716625282774843",
+        "-0.05563716625282774842"
+      ],
+      "total_retained_error_upper": "0.880618590600"
+    },
+    {
+      "A": 256,
+      "N": 128,
+      "native_limit_interval": [
+        "0.129891116188",
+        "0.129891116305"
+      ],
+      "paired_ledger_interval": [
+        "0.13751436290151131482",
+        "0.13751436290151131484"
+      ],
+      "retained_correction_interval": [
+        "-0.00374226989624210730",
+        "-0.00374226989624210729"
+      ],
+      "total_retained_error_upper": "0.058700770595"
+    },
+    {
+      "A": 65536,
+      "N": 128,
+      "native_limit_interval": [
+        "0.129891116188",
+        "0.129891116305"
+      ],
+      "paired_ledger_interval": [
+        "0.13378678608619731493",
+        "0.13378678608619731495"
+      ],
+      "retained_correction_interval": [
+        "-0.00001469312714934717",
+        "-0.00001469312714934716"
+      ],
+      "total_retained_error_upper": "0.004120291096"
+    }
+  ],
+  "sheet_brackets": [
+    {
+      "K": [
+        "0.11182877845405233211",
+        "0.11182877845405233212"
+      ],
+      "R": [
+        "0.52056096813528736548",
+        "0.52056096813528736549"
+      ],
+      "a": [
+        "0.54190538484738101151",
+        "0.54190538484738101152"
+      ],
+      "delta": [
+        "0.15540520822612185652",
+        "0.15540520822612185653"
+      ],
+      "n": 1,
+      "rho": [
+        "0.41267710774682375681",
+        "0.41267710774682375682"
+      ],
+      "s": [
+        "0.84043950042427912908",
+        "0.84043950042427912909"
+      ]
+    },
+    {
+      "K": [
+        "0.24900087650954164255",
+        "0.24900087650954164256"
+      ],
+      "R": [
+        "10.50637004980742425198",
+        "10.50637004980742425199"
+      ],
+      "a": [
+        "0.70630879454571845861",
+        "0.70630879454571845862"
+      ],
+      "delta": [
+        "0.01675843506927817513",
+        "0.01675843506927817514"
+      ],
+      "n": 8,
+      "rho": [
+        "0.00225577349474814193",
+        "0.00225577349474814194"
+      ],
+      "s": [
+        "0.70790386829524676003",
+        "0.70790386829524676004"
+      ]
+    },
+    {
+      "K": [
+        "0.27525000102599990379",
+        "0.27525000102599990380"
+      ],
+      "R": [
+        "44.45624323420698129218",
+        "44.45624323420698129219"
+      ],
+      "a": [
+        "0.70705753961127589785",
+        "0.70705753961127589786"
+      ],
+      "delta": [
+        "0.00437803846118119261",
+        "0.00437803846118119262"
+      ],
+      "n": 32,
+      "rho": [
+        "0.00013927135769802929",
+        "0.00013927135769802930"
+      ],
+      "s": [
+        "0.70715601933296800202",
+        "0.70715601933296800203"
+      ]
+    },
+    {
+      "K": [
+        "0.28261535685483732815",
+        "0.28261535685483732816"
+      ],
+      "R": [
+        "180.22305678559318333142",
+        "180.22305678559318333143"
+      ],
+      "a": [
+        "0.70710370487011628765",
+        "0.70710370487011628766"
+      ],
+      "delta": [
+        "0.00110884388970910867",
+        "0.00110884388970910868"
+      ],
+      "n": 128,
+      "rho": [
+        "0.00000870111791096683",
+        "0.00000870111791096684"
+      ],
+      "s": [
+        "0.70710985748959509425",
+        "0.70710985748959509426"
+      ]
+    },
+    {
+      "K": [
+        "0.28451680654634150409",
+        "0.28451680654634150410"
+      ],
+      "R": [
+        "723.28165212156007909054",
+        "723.28165212156007909055"
+      ],
+      "a": [
+        "0.70710658890035743245",
+        "0.70710658890035743246"
+      ],
+      "delta": [
+        "0.00027815410867999479",
+        "0.00027815410867999480"
+      ],
+      "n": 512,
+      "rho": [
+        "0.00000054386740182221",
+        "0.00000054386740182222"
+      ],
+      "s": [
+        "0.70710697347268532726",
+        "0.70710697347268532727"
+      ]
+    }
+  ],
+  "status": "exact brackets and finite complex calibrations; selected trace OPEN",
+  "twisted_lag": {
+    "B": 256,
+    "exact_joint_twisted_lag_rows": 78,
+    "lag": 3,
+    "quadratic_difference_linear": true
+  }
+}

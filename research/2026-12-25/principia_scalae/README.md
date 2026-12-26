@@ -181,3 +181,18 @@ Standard library only. No external digits of π and no random seeds.
   against arbitrary global quadratic templates and thinner global
   matched-ridge Gamma sieve. Actual selected nonlinear sign remains
   OPEN. [Ledger](CONICAE_CLAIMS.md) · [Receipts](CONICAE_RESULTS.json).
+
+- [FOLIORUM CONICORUM](FOLIORUM.md): exact reciprocal sheet
+  exchange retains all BBP marks and the changing conic product.
+  Asymptotic sheet orthogonality, parity-amplitude harmonic debt,
+  native marked 1/sqrt(2)−γ paired ledger and silver stereographic
+  coordinate. Complete whole-lane-age Cantor aperture atlas (base-16
+  digits 0,4,5,6,9,A,B,F), native 1/sqrt(3) lane amplitude and
+  certified gap/nearest comparison to γ; metallic, delay, polygon
+  and equal-sheet families typed separately. Sheet parity alone
+  does not cancel the even actual cofactor. New actual mixed
+  near/far conic-atlas estimate, including arbitrary quadratic
+  twists, and polynomial adaptive stable dictionary deletion
+  before the existing Gamma sieve. Fully compensated selected
+  nonlinear sign OPEN.
+  [Ledger](FOLIORUM_CLAIMS.md) · [Receipts](FOLIORUM_RESULTS.json).

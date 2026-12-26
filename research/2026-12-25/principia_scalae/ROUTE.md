@@ -426,3 +426,42 @@ CFN-12 / RP-14 / CAP-13 / PV-C / G0/TARGET PS remain OPEN.
 Next: selected cumulative susceptibility to the two adjacent conic
 discrepancies, or arithmetic exclusion of the remaining nonlinear lock.
 [Local ledger](CONICAE_CLAIMS.md).
+
+## Addendum: reciprocal conic sheets, source aperture atlas and nonlinear dictionary deletion
+
+[FOL-01](FOLIORUM.md) lifts the exact BBP conic clock to two
+reciprocal labelled sheets, retains the changing product K(x),
+and preserves every original carried mark under exchange.
+FOL-02 derives sheet overlap O(x^−2), parity amplitudes,
+summable transported frame corrections, and metric firewall.
+FOL-03 recovers the harmonic inverse-clock debt directly from
+the parity amplitude difference and radial factor, with a
+convergent paired source ledger approaching 1/sqrt(2)−γ under
+the declared equal-metric marked geometry. Its balanced circle
+point has inverse-silver stereographic coordinate; involution
+dynamics are not a Pell return or chronological mixing law.
+FOL-04 classifies the entire whole-lane-age mark mass algebra
+as a base-16 Cantor-type set of dimension 3/4; literal lane
+masses 2/5,4/15,1/3 and age masses 15/16,1/16 yield native
+unit-circle amplitudes. The gap at mass 1/2 separates the
+sheet mechanism; the certified prefix 554B2 of γ² puts it
+in another gap and yields unique nearest amplitude-value
+sqrt(349361/1048576), a nearest-match diagnostic only.
+FOL-05 records meaningful metallic, delay recurrence, equal
+sheet and cyclotomic projection comparisons with selection
+boundaries. FOL-06 proves the actual cofactor is even under
+the literal sheet lift, so symmetry alone cannot cancel it.
+FOL-07 derives actual joint source cancellation against an entire
+bounded nonlinear conic atlas even with arbitrary quadratic
+twists on long macro-windows: far shifts use real/prime
+differencing; near incl. the exact conic use the larger
+comparison-only actual primary Gamma bank and linear-twisted
+RV completion. FOL-08 unconditionally deletes polynomial
+adaptive well-conditioned dictionary sectors of the actual
+CNC-07 high-primary global-ridge receiver, then uses the
+original Gamma centered rank sieve (no commute). Compensated
+locks with the primary inverse survive typed controls; signed
+FOL-10 / CNC-20 / RNU-16 / CFN-12 / RP-14 / CAP-13 / PV-C /
+G0/TARGET PS remain OPEN. Next: selected cross-primary
+compensation with full original marks.
+[Local ledger](FOLIORUM_CLAIMS.md).
