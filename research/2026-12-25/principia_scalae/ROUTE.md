@@ -612,3 +612,22 @@ absolute zero-origin obstruction: next prove selected
 cross-primary paired complementary leakage, rather than
 mistaking categorical reconstruction for statistical mixing.
 [Local ledger](APHEXI_CLAIMS.md).
+
+## Addendum: native adjacent twin-prime rail and Bernoulli sieve
+
+[GP-01–04](GEMINITATIS.md) derive the 6k±1 candidates
+from consecutive literal signed offset-4 BBP deliveries at
+3k,3k+1 (not same-block gap four), exact cyclotomic conjugation,
+source energy 40/12+25/12, pairwise primary root towers and
+CRT carry. The globally factor-free integral address is only
+zero; true twin selection uses the moving square-root cutoff.
+GP-05 obtains a complete-period normalized sieve Green deficit
+O(p_max^−2); GP-06 independently recovers the classical upper
+bound O(X/log²X) by explicit Selberg weights, retaining the
+singular-series/short-interval distinction. GP-07 transports
+AU/AP's selected born-primary estimates onto the actual
+growing finite twin-admissible chronological cells with
+normalization cost paid. GP-08 constructs simultaneous composite
+controls preserving each legal finite report and separates true
+twin lower-bound/parity and selected full-cofactor gates.
+[Local ledger](GEMINITATIS_CLAIMS.md).

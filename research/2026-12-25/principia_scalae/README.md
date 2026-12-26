@@ -267,3 +267,16 @@ Standard library only. No external digits of π and no random seeds.
   to growing finite normalized reports, with binary transient
   paid. Full complementary phase OPEN.
   [Ledger](APHEXI_CLAIMS.md) · [Receipts](APHEXI_RESULTS.json).
+
+- [GEMINITATIS PRIMARIAE](GEMINITATIS.md): native consecutive
+  offset-4 BBP lane gives 4(6k−1),4(6k+1), isolated p≥5
+  denominator births and the true base-six 5→1 carry seam.
+  Twelve's endpoint conjugation classes, even/odd pole energy
+  40/12+25/12 and primary-root sieve are exact. CRT admissibility
+  has a zero-origin-only globally factor-free integral source;
+  birth-relative square-root cutoff is essential. Reference mask
+  Green deficit O(p_max^−2), explicit Selberg upper-bound recovery,
+  and inherited selected-primary cancellation on growing
+  twin-admissible clocks. Actual twin infinitude and full BBP
+  complementary cancellation OPEN.
+  [Ledger](GEMINITATIS_CLAIMS.md) · [Receipts](GEMINITATIS_RESULTS.json).
