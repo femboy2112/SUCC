@@ -1,0 +1,40 @@
+# IG-05 .. IG-08 — entire arithmetic sheets, almost-integer perturbations and scale limits
+
+## IG-05. Marked complex skew-product
+On an infinite valuation word w in positive integers, define the branch-labelled sheet C with phi_a(z)=(3z+1)/2^a. Shift w and transport z by phi_{a1}. Every word determines a unique odd 2-adic source, since the exact finite cylinders of depth A_n+1 nest and A_n>=n (CCa/FA parent). Equivalently x2=-sum P_j/3^{j+1}. Given x2, a=v2(3x2+1) unless 3x2+1=0; words with infinitely many ones exclude finite parity tails and that exceptional preimage set. The omitted points have Haar measure zero. The other local coordinates and marks can be propagated by FA-01/03, not guessed from z. Unmarked z does not determine w.
+
+For an arbitrary compact patch K in C and fixed w, affine F_n(z)=(3^n z+C_n)/P_n has diameter s_n diam(K), s_n=3^n/P_n. The renormalized X_n(z)=Q_n F_n(z)=q^n z+(1/4)sum_{j<n}q^(n-1-j)Q_j contracts perturbations exactly by q^n (q=3/4); areas by q^(2n) on measurable patches. Replaying a true integer word around x0, the difference at every step is F_n(x0+epsilon)-x_n=s_n epsilon; relative diameter change is not necessarily dissipation in the unnormalized plane. Along the genuine diagonal X_n(x0) has a limit by IG-04, so every bounded patch converges uniformly to the same scalar. No information loss is asserted for finite n: the inverse affine map and word marks recover it; the infinite limit alone has forgotten the patch.
+
+For arbitrary w, finite locally uniform limit of X_n exists iff Q_n has a finite limit (necessity Q_n=4X_{n+1}-3X_n even at one point; sufficiency split geometric filter into finite past and small tail). Limit is that of Q, nonnegative real. Since Q_n are powers of 2, positive finite limit iff Q eventually constant iff a eventually 2; zero iff A_n-2n→-infty. In other cases no finite limit. For example a=3 forever, real F_n→1/5 but X_n→infty; for a=1 forever X_n→0 while F_n diverges for generic z. These are valid 2-adic words, not positive integer counterexamples.
+
+Exact unnormalized limit: F_n converges finitely locally uniformly on some nonempty open complex domain iff (i) a_n eventually equals fixed a>=2, with limit 1/(2^a-3), or (ii) a_n→infty, with limit 0. Proof: values at two distinct points force coefficients s_n,b_n=C_n/P_n to converge; s_n positive cannot converge to positive limit because its ratios 3/2^a stay separated from 1. Then b_n≥0 converges. If limit L>0, 2^{a_{n+1}}=(3b_n+1)/b_{n+1}→3+1/L, forces eventual constant; if L=0 the ratio diverges. Converse is elementary affine contraction (eventual uniform contraction and vanishing offset in case ii). On positive integer diagonal finite limit implies eventual 1, since convergence at x0 yields eventually constant positive odd integer, and only positive fixed point is 1. This is an equivalence, not a proof of convergence.
+
+Crucible: periodic word (2,3) has legal periodic rational diagonal 7/23 → 11/23 → 7/23, with two-step multiplier 9/32. Same-sheet synchronization does NOT imply convergence of an unnormalized orbit to a point. This joins earlier FA-05 rational countermodels.
+
+## IG-06. Macroscopic no-go and finite quantization horizon
+No continuous unmarked function can be a universal rescaled limit of T at positive real u: take n_H/H→u with n_H in either a=1 or a=2 odd residue cylinder. Rescaled outputs respectively →(3/2)u, (3/4)u. Both residue classes have bounded spacing. No single holomorphic function on a connected domain agrees with two distinct affine branches on nonempty open patches (identity theorem). This is NOT a claim that other real/complex interpolations of integer values do not exist; only the unlabelled branchwise extension/scale limit with this requirement fails.
+
+For a block of N consecutive odd integers, normalized random index l=(x-1)/2 has mod2^L TV distance at most 2^L/(2N) from uniform, since counts differ at most 1. Couple the low L bits with odd Haar x2; whenever A_k<=L the k-word is fully determined by these bits. Therefore TV distance between the k-word laws is <=2^L/(2N)+Pr_Haar(A_k>L). For k<= (1/2-epsilon)log2 N and L=floor((1-epsilon)log2 N), fixed 0<epsilon<1/2, both errors vanish: E A_k=2k, Var A_k=2k, Chebyshev gives O(1/log N) for second term (Chernoff sharper). This is an increasing finite horizon; no interchange with all-time fixed integer limit.
+
+Explicit true integer descent bridge: choose x uniformly odd in shell [2^{m-1},2^m), N=2^{m-2}, match odd Haar low m-1 bits exactly. At n>=1, on A_n<=m-2 the marked word agrees. Write F_n(x)=W_n x+B_n where W_n=3^n/P_n and B_n=C_n/P_n, under Haar E B_n=n/3. If W_n<1/2 and B_n<2^{m-2}, then T^n(x)<x. For 0<p<1 and 0<theta<log2, union/Markov/Chernoff give
+$$
+\Pr(T^n(x)\ge x)\le e^{-\theta(m-1)}\left(\frac{e^\theta}{2-e^\theta}\right)^n+2^p\rho_p^n+\frac{n}{3\cdot2^{m-2}},
+$$
+where rho_p is defined below. With n=floor(m/4), theta=log(4/3), p=1/2, all terms decay exponentially in m up to polynomial prefactor. This proves density-one finite stopping-time behavior (classical Terras/Everett territory; no novelty claim). In particular, summing shell contributions shows natural density of exceptions to eventual descent zero, not absence. Coupling is exact only to finite precision. The integer subset is Haar-null, so a full-measure statement alone never proves a universal integer claim.
+
+## IG-07. Iterate the full ensemble: fractional dissipation and stationary limit
+Odd normalized Haar on Z2 gives iid a>=1 with mass 2^-a because cylinders have mass 2^-A_n. All probabilities here refer to these independent Haar-selected sheets, NOT the dimension-weighted truncated laws or a fixed integer's future. Put M=3/2^a, B=M/3; E M=1, E log M=log(3/4)<0. For 0<p<1,
+$$
+\rho_p=E M^p=\frac{3^p}{2^{p+1}-1}<1,
+\qquad E|F_n(z)-F_n(z')|^p=\rho_p^n|z-z'|^p.
+$$
+Strict Jensen gives <1 since M nonconstant; =1 at p=1 and >1 for p>1. SLLN gives almost sure log separation exponent log(3/4) on this ensemble. Product W_n is a positive mean-one martingale with a.s. limit 0 (hence not uniformly integrable).
+
+The backward perpetuity S=(1/3)sum_{j>=1}W_j converges a.s. by negative log drift. Finite fractional moment E S^p <= rho_p/(3^p(1-rho_p)) by subadditivity; E S=infty by Tonelli because E W_j=1. Reversing iid finite letters gives law(F_n(z))=law(W_n z+(1/3)sum_{j<=n}W_j); this tends weakly to law(S), indeed in transport cost |u-v|^p by coupling and the fractional moment bound for the omitted tail. S equals in law M(S'+1/3) with independent S'. Synchronous coupling gives contraction rho_p of the transport cost between any two finite-p-moment probability laws, so uniqueness in that class. For each fixed z, forward F_n(z) fails to converge to a finite point a.s.: a=1 and a=2 recur infinitely often and force conflicting fixed points -1 and 1. Yet E F_n(z)=z+n/3 exactly. Thus entire-sheet iteration has a stationary distribution, not a universal pointwise endpoint; distributional limit and integration of unbounded observables do not commute.
+
+## IG-08. Holomorphic transfer spectrum (observable flow)
+P f(z)=sum_{a>=1}2^-a f((3z+1)/2^a) maps entire functions into entire functions (uniform convergence on each compact, images bounded there). For nonnegative integer k,
+$$
+ P z^k=\frac{(3z+1)^k}{2^{k+1}-1}=\rho_k(z+1/3)^k .
+$$
+On polynomials degree<=d this is triangular, eigenvalues rho_k. rho_0=rho_1=1, and Pz=z+1/3 gives a nontrivial Jordan block. rho_k strictly increasing for k>=1 by ratio 3(2^{k+1}-1)/(2^{k+2}-1)>1 for k>=1. Each k>=2 has a unique monic eigenpolynomial by back substitution (lower block invertible at rho_k). For example p2=z²+3z+4 (rho2=9/7), p3=z³+(7/2)z²+(9/2)z+31/12 (rho3=9/5). Therefore for any polynomial f of degree k>=2, rho_k^(-n)P^n f→lc(f)p_k locally uniformly (subdominant Jordan factors are polynomial times exponential). These are exact spectral arithmetic-sheet limits, not claims of spectral gaps on unrestricted entire functions. Higher moments expand even when fractional separation contracts.
