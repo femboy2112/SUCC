@@ -2367,3 +2367,12 @@ trajectories (not full basin coverage). OA-07 proves the minimum
 stride; binary depth obstruction and source marks retained.
 Higher-exit compensation, global Collatz and π normality OPEN.
 [Local ledger](../research/2026-12-26/principia_origamatis_arithmetici/CLAIMS.md).
+
+### PRINCIPIA CONVOLUTIONIS CAUSALIS (2026-12-26) — CCa-01–08
+Research-only continuation of #1093 exact parent d77140867124215020bc0b893c7ba89464b6d976. [Proofs, definitions and limits](../research/2026-12-26/principia_convolutionis_causalis/README.md); [claim ledger](../research/2026-12-26/principia_convolutionis_causalis/CLAIMS.md); [validation](../research/2026-12-26/principia_convolutionis_causalis/VALIDATION.md).
+- CCa-01/02 PROVED LOCAL: faithful marked carry convolution, twisted Leibniz word derivation, exact positive integer graph sewing and chronological transposition.
+- CCa-03/04 PROVED LOCAL: reciprocal GC finite order at Collatz b=3 and exact positive independent-cut defect; common cut average preserves the actual carry. Do not equate BBP and Collatz bases.
+- CCa-05 PROVED LOCAL: rational affine prescribed arrows and coherent cut pullback on authentic TL marked BBP rows, retaining four lanes and full lifts. Not a selected dynamical conjugacy.
+- CCa-06 PROVED LOCAL: signed convolution margin, optimal fixed-(n,A) carry extrema, quantized legal lattice descent window. CCa-06X REFUTED: arbitrary coefficient<1 alone suffices for real descent (165→167 with A=27,n=17). First coefficient crossing not refuted or proved universally.
+- CCa-07 PROVED LOCAL: binary cylinder Gamma law q=1/2, necessary exponential no-descent density bound, uniform horizon refuted by arbitrary long depth-one runways. Not a selected-orbit law; raw carry mean diverges.
+- CCa-08 PROVED LOCAL: authentic same-source signed Talisman aperture D_N>2H recovers a bounded margin, sharp worst case. CCa-F OPEN: every selected x>1 eventually has positive margin or a valid smaller common-terminal representative. No proof of Collatz or normality.
