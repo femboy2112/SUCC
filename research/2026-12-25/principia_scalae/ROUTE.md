@@ -592,3 +592,23 @@ already-born same-force suffix even while completed phases lock.
 The absolute zero-origin distinguishes; AU-09 selected
 orthogonal cofactor/current remains OPEN.
 [Local ledger](AUREAE_CLAIMS.md).
+
+## Addendum: seven-adic fulcrum and witnessed normalization
+
+[AP-01–06](APHEXI.md) give the common signed exponent lattice,
+the compatible unit charts at 2,3,5,7, and the singular 11 chart
+with an explicit first-order carry witness. The natural maps
+on every local coefficient algebra are invertible, including
+11-torsion after repair (Yoneda); global CRT/ordinal winding
+restores the marked source, not a field isomorphism. The bare
+reverse window has exact index-12 compatibility in its 2/3/7
+unit reports but lacks the two-window principal degrees.
+AP-07 applies the charts to the actual signed BBP deep 5/11
+numerators and envelope births, deriving the two non-diagonal
+mod-7 birth matrices. AP-08 imports AU-13 onto these growing
+finite normalized reports at λ²(J+k₂+1)=o(B), paying the
+binary transient. AP-09 preserves the cofactor and the
+absolute zero-origin obstruction: next prove selected
+cross-primary paired complementary leakage, rather than
+mistaking categorical reconstruction for statistical mixing.
+[Local ledger](APHEXI_CLAIMS.md).

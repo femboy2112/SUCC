@@ -255,3 +255,15 @@ Standard library only. No external digits of π and no random seeds.
   altered-origin controls preserve all 3/5/11 ports and
   still lock completed phase. Actual selected cofactor OPEN.
   [Ledger](AUREAE_CLAIMS.md) · [Receipts](AUREAE_RESULTS.json).
+
+- [APHEXI ARITHMETICI](APHEXI.md): simultaneous principal-unit
+  normalization of the signed common 2/3 and 5/11 exponent
+  lattice. Seven's matrix has unit determinant at all depths;
+  eleven's one-digit loss is repaired by a witnessed incidence
+  scheme. Natural representable isomorphisms (Yoneda), compatible
+  CRT and exact signed winding retain integral realization.
+  Literal BBP numerator births intertwine by affine conjugacy,
+  including non-diagonal seven-adic birth matrices. AU-07 extends
+  to growing finite normalized reports, with binary transient
+  paid. Full complementary phase OPEN.
+  [Ledger](APHEXI_CLAIMS.md) · [Receipts](APHEXI_RESULTS.json).
