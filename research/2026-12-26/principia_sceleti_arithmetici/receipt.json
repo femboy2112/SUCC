@@ -1,0 +1,214 @@
+{
+  "actual_primal_tl_rows": 92,
+  "angle_control": [
+    5,
+    7,
+    9
+  ],
+  "certified_outward_cones": 600,
+  "complete_root_addresses": 600,
+  "cones_sha256": "d64f995f01351dc74089765d41368f51833b24aef7dc5574c2602279af32f567",
+  "cyclic_gamma_checks": 36,
+  "ensemble_log_slope": "log(128/27)",
+  "ensemble_return_q": "2/3",
+  "finite_return_branch_checks": 1533,
+  "gamma_sha256": "8c57a5831599d09f5612a5ca1133d29bbec9512c834508a4724d07ea0d187fae",
+  "holdout_count": 600,
+  "holdout_sha256": "d75dbd5701cea011cc5d5bb9d7ffcc59d2a23144238da7b83bcd92780e257018",
+  "inward_anchor_control": {
+    "A": 23,
+    "C": 246146159,
+    "anchor": 111,
+    "complete": true,
+    "forward_word": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "inverse_depths": [
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "next_anchor": 27,
+    "path": [
+      445,
+      593,
+      395,
+      263,
+      175,
+      233,
+      155,
+      103,
+      137,
+      91,
+      121,
+      161,
+      107,
+      71,
+      47,
+      31,
+      41,
+      27
+    ]
+  },
+  "multiblock_join_checks": 343,
+  "no_uniform_horizon": [
+    2,
+    4,
+    16,
+    64,
+    256
+  ],
+  "phase_sha256": "bf22f6ae51f5b30444ea6b9712e9a7c6142a69c69d4813d46c4a8809ed35ed1b",
+  "return_cylinder_counts": [
+    [
+      0,
+      1,
+      "1/3"
+    ],
+    [
+      1,
+      2,
+      "2/9"
+    ],
+    [
+      2,
+      4,
+      "4/27"
+    ],
+    [
+      3,
+      8,
+      "8/81"
+    ],
+    [
+      4,
+      16,
+      "16/243"
+    ],
+    [
+      5,
+      32,
+      "32/729"
+    ],
+    [
+      6,
+      64,
+      "64/2187"
+    ],
+    [
+      7,
+      128,
+      "128/6561"
+    ],
+    [
+      8,
+      256,
+      "256/19683"
+    ]
+  ],
+  "selected_blocks_sha256": "04ffff1fdbce25ec90e08be35549df11a37b65bf7848f3262140f6a7de658e6f",
+  "selected_completed_blocks": 64,
+  "selected_first_anchors": [
+    1,
+    3,
+    9,
+    57,
+    135,
+    1281,
+    8097,
+    43185,
+    204729,
+    1091889,
+    4601211,
+    24539793,
+    130878897,
+    698020785,
+    4963703361,
+    26473084593,
+    141189784497
+  ],
+  "selected_incomplete": null,
+  "selected_join_modulus": "55533286725436600015342211508328744516059680222346098411797141428073753123071084716289129",
+  "selected_join_residue": 1,
+  "selected_join_sha256": "b711c8f358524eabe2623140e618b58a4d7f3d0113ef46e1430e73826dd35d86",
+  "selected_join_slope": "44362715105933037753254626946289339254982993206013065202727673289833940924890009968639590497666233249558259375382457149263586525184",
+  "selected_last_anchor": "2279199418483551250431194697833925319682721",
+  "selected_last_rank": 188,
+  "signed_primal_coefficients": 512,
+  "source_masked_index_checks": 584,
+  "source_null_return_control": "u=0 -> 1 forever",
+  "source_sha256": "0dee6b2120f5862076580acb74ebe4fdae6b608f2ab3d63727689c3a06f11e9a",
+  "surviving_cylinder_counts": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      2,
+      4,
+      9
+    ],
+    [
+      3,
+      8,
+      27
+    ],
+    [
+      4,
+      16,
+      81
+    ],
+    [
+      5,
+      32,
+      243
+    ],
+    [
+      6,
+      64,
+      729
+    ],
+    [
+      7,
+      128,
+      2187
+    ],
+    [
+      8,
+      256,
+      6561
+    ]
+  ],
+  "unresolved_holdouts": []
+}
