@@ -2347,3 +2347,23 @@ gap two; multi-swap cancellation and infinite selected dynamics
 remain OPEN. No identification of these finite objects with
 physical gravity, π normality or a proof of Collatz convergence.
 [Local ledger](../research/2026-12-26/principia_geminorum_resonantiae/CLAIMS.md).
+
+### PRINCIPIA ORIGAMATIS ARITHMETICI (2026-12-26; research only)
+
+OA-01 classifies every odd inverse sibling fiber as an exact
+affine root-template copy and marks the earliest inverse-terminal
+multiple-of-3 anchor. OA-02 derives the real/binary/ternary root
+charts, ternary isometric clock and signed B/S commutator.
+OA-03 proves exact doubled-runway and unique immediate B-to-S
+conversion, with a scoped 3/4 odd-seed inductive reduction.
+OA-04 proves anchor 3 is UNIQUE for the specified short conversion
+7,15→13,53 on the sibling fiber of 5. OA-05 classifies the complete
+inverse B-to-S fold family by v3(2z+1), including the three exact
+pairs over z=13 and the unique per-depth ternary phase class.
+OA-06 gives a complete marked finite common-terminal word catalogue,
+and shows each finite legal word appears on positive root-basin
+trajectories (not full basin coverage). OA-07 proves the minimum
+3^l protected fold index, depth centers and prime-order admission
+stride; binary depth obstruction and source marks retained.
+Higher-exit compensation, global Collatz and π normality OPEN.
+[Local ledger](../research/2026-12-26/principia_origamatis_arithmetici/CLAIMS.md).
