@@ -395,3 +395,34 @@ APT-15, CFN-12, RP-14, CAP-13, PV-C, G0/TARGET PS remain OPEN.
 Next: quantitative cofactor susceptibility to the exact numerator
 code, not just pointwise source authentication.
 [Local ledger](NUMERATORUM_CLAIMS.md).
+
+## Addendum: authentic conic completion and harmonic curvature debt
+
+[CNC-01](CONICAE.md) rewrites the exact signed BBP analytic source
+as a positive marked inverse-square mixture (no chronological
+independence assumption), deriving mean 9/16, variance 73/768 and
+strict inverse-clock concavity. CNC-02 gives the source-specific
+rational hyperbolic comparison X²−Y²=73/256, with nonzero
+1/X squared-clock error and harmonic inverse-clock deficit
+73/(512x). Its projective conic completion is a circle, but actual
+positive-time path occupancy is NOT full-circle coverage.
+CNC-03 derives Euler–Mascheroni and the Euler Gamma product
+from the normalized moving curvature tail, charging the absolutely
+summable source correction. Direct BBP forward tail return is
+parabolic, not Fibonacci; an authentic inverse-golden return
+remains to be established. CNC-04 gives full-shell rational B⁴
+phase accuracy O(B^−1) and parameter rigidity, even modulo
+a common phase. CNC-05 gives a two-clock unwrapped susceptibility
+bound: uniform conic fidelity forces eventual literal numerator
+equality on the marked denominator lattice; sparse edit averages
+are insufficient. CNC-06 extends RNU-04 with one extra chronological
+difference, cancelling the actual mixed source against arbitrary
+global quadratic twists, fixed prime bank. CNC-07 deletes all
+outside a single full-shell conic ridge of relative rank
+O((log B)^−11/12) and reapplies the actual mixed adaptive
+Gamma rank sieve INSIDE that response, with no commuting-filter
+assumption. The signed nonlinear CNC-20 / RNU-16 / APT-15 /
+CFN-12 / RP-14 / CAP-13 / PV-C / G0/TARGET PS remain OPEN.
+Next: selected cumulative susceptibility to the two adjacent conic
+discrepancies, or arithmetic exclusion of the remaining nonlinear lock.
+[Local ledger](CONICAE_CLAIMS.md).

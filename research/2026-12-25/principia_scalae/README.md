@@ -170,3 +170,14 @@ Standard library only. No external digits of π and no random seeds.
   pointwise; sparse edit transport and the surviving signed
   response remain OPEN.
   [Ledger](NUMERATORUM_CLAIMS.md) · [Receipts](NUMERATORUM_RESULTS.json).
+
+- [CONICAE CAUSALIS](CONICAE.md): exact positive inverse-square
+  mixture of the literal signed BBP source, rational shift 9/16
+  and conic offset 73/256. Strict transported curvature defect,
+  harmonic tail coefficient 73/512 and native Gamma/Euler–Mascheroni
+  limit; inverse-golden coupling not derived. Uniform marked
+  squared-conic fidelity forces eventual literal numerator equality.
+  Phase-rigid whole-shell rational conic gauge, mixed cancellation
+  against arbitrary global quadratic templates and thinner global
+  matched-ridge Gamma sieve. Actual selected nonlinear sign remains
+  OPEN. [Ledger](CONICAE_CLAIMS.md) · [Receipts](CONICAE_RESULTS.json).
