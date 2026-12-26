@@ -224,3 +224,18 @@ Standard library only. No external digits of π and no random seeds.
   shallow 3/5 complementary depths but keeps the identity ridge
   occupied; selected zero-origin exclusion remains OPEN.
   [Ledger](ABSOLUTAE_CLAIMS.md) · [Receipts](ABSOLUTAE_RESULTS.json).
+
+- [GENESIS ARITHMETICAE](GENESIS.md): exact ancestral odd-denominator
+  lattice audit and exponential coherent restart cylinder bound.
+  Stronger same-force adversaries fit the born raw envelopes for
+  an entire shell and even preserve normalized birth reports on
+  a positive-fraction locked shell. Genuine first-prime exposure
+  has a growing conic-integral guard, with at least quarter lower
+  density of covered ticks by the fixed-progression PNT and sieve.
+  The full two-clock conic sheets yield the elliptic curve
+  Y²=X(X²+110X+5329); under golden-square radix and pole-free
+  calibration, F_11 is unique, with F_121 sheet completion and
+  a full-depth 11-adic complementary clock. Three-clock genus
+  five prevents replacing chronological overlap by elliptic
+  translation. Selected zero-origin signed cancellation OPEN.
+  [Ledger](GENESIS_CLAIMS.md) · [Receipts](GENESIS_RESULTS.json).

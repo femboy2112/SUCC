@@ -536,3 +536,32 @@ zero-origin numerator/denominator birth envelope or directly
 bound the signed selected trace. OB-16/CNC-20, EN-8/9,
 CAP-13, PV-C and G0 remain OPEN.
 [Local ledger](ABSOLUTAE_CLAIMS.md).
+
+## Addendum: genesis audit and golden elliptic clock
+
+[GA-01–03](GENESIS.md) replace CA-06's unbounded foreign
+7-power seed by same-force restart controls entirely inside
+the authentic suffix born denominator envelopes. The stricter
+H_(s−1) control preserves normalized θ and new birth congruences
+with a two-thirds locked prefix asymptotically, enough to
+refute uniform late-envelope Weyl/ridge dispersion. The odd
+absolute numerator fails even an adjacent backward lift;
+the entire prefix lattice down to null origin singles out
+the native anchor. The coherent label fraction is exponentially
+small, not a bound at this distinguished anchor. GA-04 gives
+a nonzero native newborn p-grade in a conic-integral √p
+guard and growing relative Gram dispersion; GA-04b proves
+liminf guard coverage ≥1/4 by PNT in progression and
+Brun–Titchmarsh, retaining all overlaps.
+GA-05 derives Y²=X(X²+110X+5329) from BOTH adjacent
+moment-conic sheets (not the sign-forgetting product quotient).
+GA-06 uniquely selects F_11 under the explicit golden-square
+radix/pole-free criterion; F_121 carries all sheet choices.
+GA-07 proves the golden/radix discrepancy has order 11^(k−1)
+at depth k, so it must be retained as a complementary clock.
+GA-08 gives the exact higher-clock genus staircase and
+finite group-order obstruction to elliptic translation:
+overlap is a correspondence, not a license to reset the
+chronological history. GA-09 keeps the genuine selected
+archimedean numerator and Gamma-interference estimate OPEN.
+[Local ledger](GENESIS_CLAIMS.md).
