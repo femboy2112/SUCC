@@ -239,3 +239,19 @@ Standard library only. No external digits of π and no random seeds.
   five prevents replacing chronological overlap by elliptic
   translation. Selected zero-origin signed cancellation OPEN.
   [Ledger](GENESIS_CLAIMS.md) · [Receipts](GENESIS_RESULTS.json).
+
+- [CORRESPONDENTIAE AUREAE](AUREAE.md): five's exact ramified
+  golden–Gaussian norm-one sheet and complementary relative
+  5/11 clock with joint order 2·5^k·11^(l−1). The native
+  elliptic quarter-turn is an exact signed-curve correspondence;
+  its same-curve defect has order one at both 5 and 11.
+  Nested literal births prove density-one growing 11-depth
+  without an all-row top-digit assumption. Five-residue time
+  splitting repairs the shared 5/11 period; actual selected
+  mixed incomplete-sum cancellation, growing finite-depth
+  clock/epoch conditional power, common Gamma age deletion,
+  and near-conic partially compensated quadratic tests follow.
+  Full-depth clock reports reconstruct time; already-born
+  altered-origin controls preserve all 3/5/11 ports and
+  still lock completed phase. Actual selected cofactor OPEN.
+  [Ledger](AUREAE_CLAIMS.md) · [Receipts](AUREAE_RESULTS.json).

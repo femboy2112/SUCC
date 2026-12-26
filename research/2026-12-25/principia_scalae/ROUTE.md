@@ -565,3 +565,30 @@ overlap is a correspondence, not a license to reset the
 chronological history. GA-09 keeps the genuine selected
 archimedean numerator and Gamma-interference estimate OPEN.
 [Local ledger](GENESIS_CLAIMS.md).
+
+## Addendum: golden–Gaussian correspondence and selected 5/11 mixing
+
+[AU-01–03](AUREAE.md) distinguish the split Gaussian 5-place,
+ramified golden sheet and unramified native conic. The golden
+norm-one unit and the same-exponent relative clock have exact
+joint order 2·5^k·11^(l−1); the native elliptic quarter-turn
+transports the signed Weierstrass constant, which has valuation
+one at both primes. Finite equivalence must not erase this carry.
+AU-04 proves density-one actual 11-conductor ≥B/(11 log B) by
+nested literal deep-arrival epochs, no uniform top-digit claim.
+AU-05 extracts the additional born bank with the original ternary
+and all other information in the complementary register.
+AU-06 splits a common time into five residue classes before
+using coprime deeper periods and proves actual selected
+5/11 incomplete sums with arbitrary linear twist. AU-07
+obtains selected conditional primary power on actual
+birth/clock cells through the finite golden/elliptic reports
+at 4·5^k·11^l log²B=o(B), common-age low deletion, and
+near-conic quadratic inverse cancellation when a uniform
+residual conductor grows. AU-08 refutes full-resolution
+conditioning (time is then reconstructed) and strengthens GA-02:
+all 3/5/11 primary marks and geometric clocks can agree on an
+already-born same-force suffix even while completed phases lock.
+The absolute zero-origin distinguishes; AU-09 selected
+orthogonal cofactor/current remains OPEN.
+[Local ledger](AUREAE_CLAIMS.md).
