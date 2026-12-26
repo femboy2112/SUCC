@@ -1,0 +1,307 @@
+{
+  "green": {
+    "coefficient": 65,
+    "even_eighth": "10/3",
+    "odd_eighth": "25/12",
+    "primitive_total": "65/12"
+  },
+  "mutations": [
+    {
+      "center_k": 35555520,
+      "clock_class": 0,
+      "endpoints": [
+        213333119,
+        213333121
+      ],
+      "hidden_divisors": [
+        17,
+        19
+      ],
+      "period": 12,
+      "ps": [
+        5,
+        7,
+        11,
+        13
+      ]
+    },
+    {
+      "center_k": 33938905,
+      "clock_class": 1,
+      "endpoints": [
+        203633429,
+        203633431
+      ],
+      "hidden_divisors": [
+        17,
+        19
+      ],
+      "period": 12,
+      "ps": [
+        5,
+        7,
+        11,
+        13
+      ]
+    },
+    {
+      "center_k": 32322290,
+      "clock_class": 2,
+      "endpoints": [
+        193933739,
+        193933741
+      ],
+      "hidden_divisors": [
+        17,
+        19
+      ],
+      "period": 12,
+      "ps": [
+        5,
+        7,
+        11,
+        13
+      ]
+    },
+    {
+      "center_k": 30705675,
+      "clock_class": 3,
+      "endpoints": [
+        184234049,
+        184234051
+      ],
+      "hidden_divisors": [
+        17,
+        19
+      ],
+      "period": 12,
+      "ps": [
+        5,
+        7,
+        11,
+        13
+      ]
+    }
+  ],
+  "native": {
+    "class_0_twin": 33,
+    "class_1_twin": 36,
+    "class_2_twin": 36,
+    "class_3_twin": 39,
+    "first_11": [
+      3,
+      2
+    ],
+    "first_13": [
+      2,
+      3
+    ],
+    "first_birth_checks": 2098,
+    "isolated_primary_valuations": 3465,
+    "lane_rows": 2048,
+    "twin": 144
+  },
+  "reference_green": [
+    {
+      "N": 5,
+      "bound": "109/1350",
+      "clock_class": null,
+      "green": "11/450",
+      "ps": [
+        5
+      ],
+      "survivors": 3
+    },
+    {
+      "N": 20,
+      "bound": "109/1350",
+      "clock_class": 2,
+      "green": "11/450",
+      "ps": [
+        5
+      ],
+      "survivors": 3
+    },
+    {
+      "N": 35,
+      "bound": "221/7350",
+      "clock_class": null,
+      "green": "551/110250",
+      "ps": [
+        5,
+        7
+      ],
+      "survivors": 15
+    },
+    {
+      "N": 140,
+      "bound": "221/7350",
+      "clock_class": 2,
+      "green": "67/22050",
+      "ps": [
+        5,
+        7
+      ],
+      "survivors": 15
+    },
+    {
+      "N": 385,
+      "bound": "565/58806",
+      "clock_class": null,
+      "green": "5591/43222410",
+      "ps": [
+        5,
+        7,
+        11
+      ],
+      "survivors": 135
+    },
+    {
+      "N": 1540,
+      "bound": "565/58806",
+      "clock_class": 2,
+      "green": "67511/1080560250",
+      "ps": [
+        5,
+        7,
+        11
+      ],
+      "survivors": 135
+    },
+    {
+      "N": 5005,
+      "bound": "797/122694",
+      "clock_class": null,
+      "green": "2972693/2008761504750",
+      "ps": [
+        5,
+        7,
+        11,
+        13
+      ],
+      "survivors": 1485
+    },
+    {
+      "N": 20020,
+      "bound": "797/122694",
+      "clock_class": 2,
+      "green": "2689573/2008761504750",
+      "ps": [
+        5,
+        7,
+        11,
+        13
+      ],
+      "survivors": 1485
+    }
+  ],
+  "selberg": [
+    {
+      "G": "31/15",
+      "R": 7,
+      "X": 2048,
+      "actual_majorant": 991.2258064516129,
+      "error_bound": 13.52445369406868,
+      "main": 990.9677419354839,
+      "survivors": 878,
+      "weights": 3
+    },
+    {
+      "G": "1289/495",
+      "R": 17,
+      "X": 2048,
+      "actual_majorant": 786.6972340403762,
+      "error_bound": 34.24226296267095,
+      "main": 786.4701318851824,
+      "survivors": 541,
+      "weights": 6
+    },
+    {
+      "G": "15169037/5124735",
+      "R": 31,
+      "X": 2048,
+      "actual_majorant": 692.4449084260606,
+      "error_bound": 67.53419876886171,
+      "main": 691.9000382160054,
+      "survivors": 380,
+      "weights": 10
+    }
+  ],
+  "selected": [
+    {
+      "B": 65536,
+      "calibration_only": true,
+      "cell_counts": {
+        "0": 1916,
+        "1": 1915,
+        "2": 1917,
+        "3": 1915
+      },
+      "conditional_mean_abs": {
+        "0": 0.01517282372317665,
+        "1": 0.031020639261160242,
+        "2": 0.020855150824826873,
+        "3": 0.03374853536151015
+      },
+      "sieve": [
+        5,
+        7,
+        11
+      ]
+    },
+    {
+      "B": 262144,
+      "calibration_only": true,
+      "cell_counts": {
+        "0": 7661,
+        "1": 7660,
+        "2": 7659,
+        "3": 7659
+      },
+      "conditional_mean_abs": {
+        "0": 0.007673827062656722,
+        "1": 0.014183622987248479,
+        "2": 0.011281143321663798,
+        "3": 0.013466387273209311
+      },
+      "sieve": [
+        5,
+        7,
+        11
+      ]
+    }
+  ],
+  "sieves": [
+    {
+      "Q": 35,
+      "density": "3/7",
+      "primes": [
+        5,
+        7
+      ],
+      "survivors_per_clock_class": {
+        "0": 15,
+        "1": 15,
+        "2": 15,
+        "3": 15
+      }
+    },
+    {
+      "Q": 5005,
+      "density": "27/91",
+      "primes": [
+        5,
+        7,
+        11,
+        13
+      ],
+      "survivors_per_clock_class": {
+        "0": 1485,
+        "1": 1485,
+        "2": 1485,
+        "3": 1485
+      }
+    }
+  ],
+  "status": "native twin admissibility, exact carried sieve and upper bound; infinitude and full cofactor OPEN"
+}

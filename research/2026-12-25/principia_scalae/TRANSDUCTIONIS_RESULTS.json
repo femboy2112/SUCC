@@ -1,0 +1,64 @@
+{
+  "certified_floor_ticks": 80,
+  "digit_sum": 497,
+  "exact_state_matches": 820,
+  "floor_corrections": 0,
+  "joint_tv": [
+    {
+      "a": 4,
+      "cells": 7,
+      "k": 2,
+      "shell_ticks": 50,
+      "tv": "119/450",
+      "tv_decimal": 0.264444444,
+      "u": 2
+    },
+    {
+      "a": 6,
+      "cells": 7,
+      "k": 2,
+      "shell_ticks": 455,
+      "tv": "19/468",
+      "tv_decimal": 0.040598291,
+      "u": 2
+    },
+    {
+      "a": 8,
+      "cells": 7,
+      "k": 2,
+      "shell_ticks": 4100,
+      "tv": "32/9225",
+      "tv_decimal": 0.003468835,
+      "u": 2
+    },
+    {
+      "a": 10,
+      "cells": 7,
+      "k": 2,
+      "shell_ticks": 36905,
+      "tv": "161/1328580",
+      "tv_decimal": 0.000121182,
+      "u": 2
+    },
+    {
+      "a": 7,
+      "cells": 5,
+      "k": 3,
+      "shell_ticks": 274,
+      "tv": "13105/44388",
+      "tv_decimal": 0.295237452,
+      "u": 3
+    },
+    {
+      "a": 9,
+      "cells": 5,
+      "k": 3,
+      "shell_ticks": 2461,
+      "tv": "44671/1594728",
+      "tv_decimal": 0.028011673,
+      "u": 3
+    }
+  ],
+  "max_needed_tail_terms": 1,
+  "scope": "exact rational checks; finite receipt is not normality evidence"
+}
