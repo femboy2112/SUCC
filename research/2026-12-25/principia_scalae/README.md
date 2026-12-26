@@ -129,3 +129,16 @@ Standard library only. No external digits of π and no random seeds.
   age alignments are sparse and the estimates uniform over a
   deep valuation sweep; selected signed remainder stays OPEN.
   [Ledger](RESIDUI_CLAIMS.md) · [Receipts](RESIDUI_RESULTS.json).
+
+- [COFACTORIS NONNATALIS](COFACTORIS.md): exact marked
+  birth-relative cofactor restart and invertible birth-coset
+  transport; literal instantaneous denominator/edit lattice.
+  Paired cofactor restart words and frozen receiver retain
+  all error/carry; local Gamma Gram permits polynomially many
+  adaptive rank deletions, a joint harmonic-age alias bound,
+  and conditional between-cell cancellation. The new hostile
+  shadow keeps EXACT instantaneous reduced denominators and
+  birth marks with vanishing relative force error yet is
+  nonnormal; literal numerator/endpoint differ. Selected
+  within-cell signed residual remains OPEN.
+  [Ledger](COFACTORIS_CLAIMS.md) · [Receipts](COFACTORIS_RESULTS.json).

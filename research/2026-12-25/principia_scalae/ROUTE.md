@@ -321,3 +321,27 @@ NC-08 and coherent comparison locks explain why none rules out
 the selected alignment. The signed rank-deleted remainder
 RP-14, CAP-13, PV-C, G0/TARGET PS remain OPEN.
 [Local ledger](RESIDUI_CLAIMS.md).
+
+## Addendum: two-wavefront cofactor restarts and local conditional deletion
+
+[CFN-01](COFACTORIS.md) lifts CAP's pointed restriction to
+the true integer cofactor cocycle, a bijection onto the
+birth image with full carry, θ and integer winding.
+CFN-02 classifies the marked-edit lattice and obtains
+Θ(n^4) for the exact raw force denominator. CFN-03 reduces
+the selected current to shared-age restart primary/cofactor
+codes plus bounded frozen receiver errors. CFN-04 localizes
+the crew Gram to polynomially many adaptive neighborhoods,
+deleting distinct growing-rank row/age sectors; CFN-04B
+groups radix aliases and improves shared cross-harmonic rank.
+CFN-05 removes between-cell response for any admitted
+cofactor/feature partition and gives an exact signed
+within-cell paired-collision gate. CFN-06 is a stronger
+shadow than NC-08 in denominator faithfulness (not error
+size): one nonnormal edited real keeps exact instantaneous
+reduced denominators, normalized angles, new birth digits,
+and vanishing relative force error. Its numerators and
+analytic endpoint are different. It refutes a relaxed
+shortcut, not the immutable BBP carrier. The signed gate
+CFN-12, RP-14, CAP-13, PV-C, G0/TARGET PS remain OPEN.
+[Local ledger](COFACTORIS_CLAIMS.md).
