@@ -1,0 +1,118 @@
+{
+  "band_diagnostics": [
+    {
+      "B": 128,
+      "coherent_matched_real": 0.9964399770578366,
+      "finite_age_bank": 2,
+      "finite_band_kind": "rational_slope_calibration",
+      "force_bins": 14,
+      "force_outside_l2": 0.08376593749846256,
+      "full_signed_real": 6.019378061327059e-05,
+      "lift": 4,
+      "matched_bins": 26,
+      "matched_cofactor_l2": 0.4490174797853976,
+      "matched_signed_real": 7.954704930108649e-05,
+      "max_analytic_turn_debt": 3.0162382964262215e-24,
+      "max_analytic_turn_debt_exact": "1/331538791608357381734400",
+      "outside_abs": 2.7055541129347204e-05,
+      "outside_bound": 0.0002719446129729372,
+      "plateau_gamma_symbol_mean_on_original_shell": 0.0,
+      "q": 65536,
+      "slope_max": -0.0021241561623842964,
+      "slope_min": -0.01763710788092047,
+      "true_plateau_rows": 0
+    },
+    {
+      "B": 256,
+      "coherent_matched_real": 0.9962517345870985,
+      "finite_age_bank": 2,
+      "finite_band_kind": "rational_slope_calibration",
+      "force_bins": 19,
+      "force_outside_l2": 0.09518036661353388,
+      "full_signed_real": 5.826162259541217e-05,
+      "lift": 5,
+      "matched_bins": 39,
+      "matched_cofactor_l2": 0.34655033042856825,
+      "matched_signed_real": 6.297810366749795e-05,
+      "max_analytic_turn_debt": 7.893516443464544e-25,
+      "max_analytic_turn_debt_exact": "1/1266862503121726486872064",
+      "outside_abs": 6.90295396074728e-06,
+      "outside_bound": 0.00025006573534553696,
+      "plateau_gamma_symbol_mean_on_original_shell": 0.02342821445338721,
+      "q": 1048576,
+      "slope_max": -0.004096771237912589,
+      "slope_min": -0.03358018401044713,
+      "true_plateau_rows": 6
+    },
+    {
+      "B": 512,
+      "coherent_matched_real": 0.9943555622057527,
+      "finite_age_bank": 3,
+      "finite_band_kind": "rational_slope_calibration",
+      "force_bins": 41,
+      "force_outside_l2": 0.12496329398511047,
+      "full_signed_real": 7.827548142683732e-05,
+      "lift": 6,
+      "matched_bins": 77,
+      "matched_cofactor_l2": 0.3654297509669493,
+      "matched_signed_real": 8.946874494095226e-05,
+      "max_analytic_turn_debt": 2.0198353260066618e-25,
+      "max_analytic_turn_debt_exact": "1/4950898655570408459206656",
+      "outside_abs": 1.1446841491751514e-05,
+      "outside_bound": 0.00027931434309983393,
+      "plateau_gamma_symbol_mean_on_original_shell": 0.0,
+      "q": 16777216,
+      "slope_max": -0.008023658825025658,
+      "slope_min": -0.06515966520886697,
+      "true_plateau_rows": 0
+    }
+  ],
+  "exact_lifts": [
+    {
+      "B": 128,
+      "d": 6,
+      "h": 1,
+      "max_tail_debt_exact": "1/5088826021016293074904999438273345675765965728600636761547189925884086344928952236858087431370575994219897984968828989158952812626576187665977760597049039661162694328328155942225190259771690982116313219967451270512790138857561999590349372751651152545538107486735927194005751166772829807847396512927335184178892059293009849851354052858048968433307434852630833135616",
+      "q": 16777216,
+      "rows": 128,
+      "structural_event_rows": 111
+    },
+    {
+      "B": 256,
+      "d": 6,
+      "h": -3,
+      "max_tail_debt_exact": "1/9435844791545476591002149663866658422464948631442030592",
+      "q": -50331648,
+      "rows": 256,
+      "structural_event_rows": 210
+    },
+    {
+      "B": 256,
+      "d": 6,
+      "h": 5,
+      "max_tail_debt_exact": "5/28307534374636429773006448991599975267394845894326091776",
+      "q": 83886080,
+      "rows": 256,
+      "structural_event_rows": 210
+    }
+  ],
+  "general_cucc": {
+    "collatz_finite_fiber_5_reciprocal_mean": "13/2",
+    "collatz_global_claim": false,
+    "conditional_loss": "247/32",
+    "marks": 5,
+    "polarized_laplacian": "-2",
+    "positive_support": 4
+  },
+  "local_ridge": {
+    "B": 256,
+    "blocks": 4,
+    "coherent_matched_real": 0.9794404506714462,
+    "kind": "finite rational slope calibration; not asymptotic schedule",
+    "local_grid_length": 64,
+    "matched_bins_total": 56,
+    "outside_abs": 7.82203573652462e-06,
+    "outside_bound": 0.0002477114674576621
+  },
+  "status": "finite exact identities and numerical diagnostics; normality open"
+}

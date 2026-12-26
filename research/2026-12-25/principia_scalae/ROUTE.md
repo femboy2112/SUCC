@@ -345,3 +345,28 @@ analytic endpoint are different. It refutes a relaxed
 shortcut, not the immutable BBP carrier. The signed gate
 CFN-12, RP-14, CAP-13, PV-C, G0/TARGET PS remain OPEN.
 [Local ledger](COFACTORIS_CLAIMS.md).
+
+## Addendum: contextual permutation attention and matched cofactor ridge
+
+[APT-01](PERMUTATIVAE.md) provides the reusable finite
+CUCC marked conditional joint, reciprocal adjoint and
+polarized round-trip Laplacian; mixing relies on actual
+compatibility/masses and a mission-specific criterion.
+APT-02 proves the prime-birth affine Fourier pullback.
+APT-03 proves literal force mesoscopic contextual
+Gamma-symbol cancellation (actual plateau comparison,
+not selected transport). APT-04 exactly lifts original
+low mission harmonics back through the analytic
+endpoint to high q=h·16^d, retaining every intervening
+birth and the full analytic tail. The source chirp is
+r+T, with leading 1/(4n²), and complement pure k/H.
+APT-05 deletes all outside an opposite matched temporal
+band O(B/sqrt M); APT-05B sharpens to a block-local
+ridge of O(B/(log B)^(3/4)) bins. APT-06 deletes low
+complementary primary frequencies inside that selected
+response using the shorter actual Gamma bank.
+APT-07 exhibits a coherent lock and shows the CFN-06
+shadow preserves the mesoscopic signature up to o(1).
+The literal selected matched-ridge sign APT-15,
+CFN-12, RP-14, CAP-13, PV-C, G0/TARGET PS remain OPEN.
+[Local ledger](PERMUTATIVAE_CLAIMS.md).

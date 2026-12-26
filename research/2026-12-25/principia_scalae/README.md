@@ -142,3 +142,17 @@ Standard library only. No external digits of π and no random seeds.
   nonnormal; literal numerator/endpoint differ. Selected
   within-cell signed residual remains OPEN.
   [Ledger](COFACTORIS_CLAIMS.md) · [Receipts](COFACTORIS_RESULTS.json).
+
+- [ATTENTIONIS PERMUTATIVAE](PERMUTATIVAE.md): reusable
+  [marked CUCC attention component](permutative_attention.py),
+  mass-weighted joint/adjoint and conditional graph Laplacian;
+  genuine birth-coset Fourier transport and native contextual
+  Gamma permutation-symbol mixing. Exact high-radix analytic
+  pullback gives a literal numerator-plus-tail chirp and pure
+  inherited cofactor. Source dispersion deletes all outside
+  a thin complementary matched band (or narrower local
+  frequency ridge); a shorter primary bank deletes low
+  complementary modes inside it. The signed matched-ridge
+  residue remains OPEN, and CFN-06's shadow survives the
+  mesoscopic force signature.
+  [Ledger](PERMUTATIVAE_CLAIMS.md) · [Receipts](PERMUTATIVAE_RESULTS.json).
