@@ -501,3 +501,38 @@ numerator ridge cannot sustain this depth of simultaneous compensation,
 or signed paired cancellation in the four parity rails. The
 OB-16/FOL-10/CNC-20/RNU-16/CFN-12/RP-14/CAP-13/PV-C/
 G0/TARGET PS gate remains OPEN. [Local ledger](OLEI_CLAIMS.md).
+
+## Addendum: absolute charge exclusion and selected-embedding boundary
+
+[CA-01–02](ABSOLUTAE.md) show the genuine rational conic
+64/((16n−9)^2−73) is 5-integral, and the literal born
+quinary port has a growing top-charge orbit over the
+shallow complementary cyclotomic layer. The actual global
+conic ridge has zero neutral grade, so after its explicit
+primary inverse the homogeneous full-depth inverse grade
+is absent (exact algebraic degree, not numerical distance).
+[CA-03–04] use LTE return spacing WITHIN each true birth epoch,
+Bernoulli odd orbit distance, common Gamma-age grade
+orthogonality, and a localized Fejér majorant on the
+chronological grid. The new reference average ridge estimate
+beats its growing width without independent primes or
+unpaid seam/carry erasure. CA-05 gives O(λ^−11/12) on the
+actual CNC high-complement ridge and O(λ^−1/2) on the
+distinct EN-05 full-cofactor filtered positive ridge in
+EXPOSITIONIS NATIVAE (sister pin #1082), keeping their
+filter orders. CA-06 proves the identity-embedding shortcut
+false: a same-force rational 7-primary seed per shell
+preserves 3/5 primary depths and births but asymptotically
+locks the completed phase and occupies the identity ridge
+despite reference exhaustion and exact grade exclusion.
+Applying its same seed to both rails retains SUPPORTUS
+CAUSALIS SC-01/02’s entire positive null-support and
+complementary moment hierarchy (sister pin #1083). SC-05’s
+origin slope is the fourth native quarter observable; CA-03
+uses that normalization as the reference charge-orbit distance
+saturation scale. That family is NOT the native zero-origin
+source. Next lamp: control identity concentration by the authentic
+zero-origin numerator/denominator birth envelope or directly
+bound the signed selected trace. OB-16/CNC-20, EN-8/9,
+CAP-13, PV-C and G0 remain OPEN.
+[Local ledger](ABSOLUTAE_CLAIMS.md).

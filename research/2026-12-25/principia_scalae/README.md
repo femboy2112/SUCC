@@ -212,3 +212,15 @@ Standard library only. No external digits of π and no random seeds.
   stable dictionary deletion with actual Gamma/carry retained;
   full-depth nonlinear selected sign OPEN.
   [Ledger](OLEI_CLAIMS.md) · [Receipts](OLEI_RESULTS.json).
+
+- [COMPENSATIONIS ABSOLUTAE](ABSOLUTAE.md): native conic is
+  quinary-integral at integer clocks; absolute top-charge
+  character decomposition of the actual born high-primary ridge
+  excludes the exact homogeneous full-depth inverse sector.
+  Bernoulli orbit metric and actual Gamma birth return spacing
+  give localized Fejér reference ridge dispersion, including the
+  distinct positive exposure receiver of EXPOSITIONIS NATIVAE.
+  Same-force single rational 7-primary seed control retains both
+  shallow 3/5 complementary depths but keeps the identity ridge
+  occupied; selected zero-origin exclusion remains OPEN.
+  [Ledger](ABSOLUTAE_CLAIMS.md) · [Receipts](ABSOLUTAE_RESULTS.json).
