@@ -631,3 +631,24 @@ normalization cost paid. GP-08 constructs simultaneous composite
 controls preserving each legal finite report and separates true
 twin lower-bound/parity and selected full-cofactor gates.
 [Local ledger](GEMINITATIS_CLAIMS.md).
+
+## Addendum: exact Collatz return and switched twin-rail coherence
+
+[TG-01–05](TRANSITUS.md) decompose every positive odd Collatz
+trajectory into the author's exact depth-one primary exchange
+and next affine boundary return. Full valuation resonance
+3C+2^e−1 has unrestricted extra ternary carry even at fixed
+branch e,α; the exact inverse catalogue and compositional
+binary/ternary cylinders retain actual integer winding. Binary
+Haar reference words and ternary stationary law agree with
+the Oily affine suffix calculus, not a selected-orbit theorem.
+TG-06 derives the actual switched pair action K(k)=ceil(3k/2)
+with a recorded partner attachment and all skipped BBP forces;
+(47,49) refutes prime preservation. TG-07 constructs an
+invertible two-sided binary shift on the joint binary future
+and ternary Cantor past; finite CRT cells are realizable but
+the infinite ternary past contains only signed integers 0,−1.
+TG-08 pays the finite clock cell normalization in inherited
+selected-primary estimates. TG-09 separates Collatz selected
+gain, twin parity/lower-bound, and full BBP cofactor gates.
+[Local ledger](TRANSITUS_CLAIMS.md).

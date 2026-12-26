@@ -280,3 +280,15 @@ Standard library only. No external digits of π and no random seeds.
   twin-admissible clocks. Actual twin infinitude and full BBP
   complementary cancellation OPEN.
   [Ledger](GEMINITATIS_CLAIMS.md) · [Receipts](GEMINITATIS_RESULTS.json).
+
+- [TRANSITUS GEMINORUM](TRANSITUS.md): exact maximal Collatz
+  depth-one exchange on x+1, induced affine segment return
+  with arbitrary equal-depth ternary carry, inverse catalogue,
+  binary/ternary word cylinders and explicit Oily stationary
+  reference law. Actual BBP twin-lane endpoint switch is
+  K(k)=ceil(3k/2), not a single Collatz orbit. Its binary
+  future and ternary Cantor past form an invertible two-sided
+  shift; only 0 and −1 are signed integral infinite pasts.
+  Complete intermediate BBP chronology retained; inherited
+  selected phase bound on growing finite clock cells.
+  [Ledger](TRANSITUS_CLAIMS.md) · [Receipts](TRANSITUS_RESULTS.json).
