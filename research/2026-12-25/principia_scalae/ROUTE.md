@@ -465,3 +465,39 @@ FOL-10 / CNC-20 / RNU-16 / CFN-12 / RP-14 / CAP-13 / PV-C /
 G0/TARGET PS remain OPEN. Next: selected cross-primary
 compensation with full original marks.
 [Local ledger](FOLIORUM_CLAIMS.md).
+
+## Addendum: Bernoulli source–vacuum and compensation depth barrier
+
+[OB-01–03](OLEI.md) derive the signed four-pole distributional
+boundary current of the positive inverse-square source density,
+and Green intertwiner in the original normalized circle. Sharp
+odd parity four-lane coercivity and exact rational energies
+retain all Fourier modes; the odd feature squared point distance
+is the exact circle geodesic metric (unwrapped integer winding
+separate). The analytic leading mass, future marked age aperture
+norm and antipodal Bernoulli gap independently specified in this
+construction agree exactly at −3ζ(−1)=1/4. The actual finite mass
+transport and normalized conic curvature produce the paired
+1/4−γ ledger with finite-A correction, not a claim of universal
+normality or physical identity. OB-04 gives the exact four dyadic
+parity rails with original chronological endpoint term and odd-grid
+floor; all four saturations equivalent to normality, one rail
+fails even for a base-16 invariant law.
+OB-05 advances FOL-07 beyond the uncompensated atlas: allow
+arbitrary history-adaptive INTEGER inverse multipliers on actual
+born primary charges, arbitrary quadratic twists and bounded conic
+parameters. Far mismatches cancel by the inherited upper-conductor
+differencing. Near the true conic, actual epoch-length linear-twist
+Fourier completion (including low/constant ports) plus the original
+large-product step and authentic comparison Gamma bank imply
+cancellation when even ONE effective residual conductor grows,
+no matter how slowly. Persistent comparator coherence forces both
+primary inverse mismatches to full depth up to bounded conductors.
+OB-06 deletes polynomial-size stable adaptive dictionaries with
+the explicit power-rate threshold then reapplies the original
+Gamma ranked response. No substitution for the selected receiver.
+Next: source-specific proof that the genuine instantaneous floor/
+numerator ridge cannot sustain this depth of simultaneous compensation,
+or signed paired cancellation in the four parity rails. The
+OB-16/FOL-10/CNC-20/RNU-16/CFN-12/RP-14/CAP-13/PV-C/
+G0/TARGET PS gate remains OPEN. [Local ledger](OLEI_CLAIMS.md).

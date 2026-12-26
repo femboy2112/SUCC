@@ -196,3 +196,19 @@ Standard library only. No external digits of π and no random seeds.
   before the existing Gamma sieve. Fully compensated selected
   nonlinear sign OPEN.
   [Ledger](FOLIORUM_CLAIMS.md) · [Receipts](FOLIORUM_RESULTS.json).
+
+- [OLEI BERNOULLIANI](OLEI.md): actual signed pole measure is
+  the differential of the normalized conic density; exact Green
+  intertwining and sharp odd-energy lane coercivity, geodesic
+  Bernoulli point metric and separately retained winding.
+  Native analytic mass = future aperture norm = antipodal
+  Green gap = −3ζ(−1)=1/4. Paired source leading-mass / curvature
+  ledger converges to 1/4−γ with finite-dilation correction.
+  Exact base-16 four-parity-rail budget, odd-grid floor and
+  one-rail refutation. New uniform partially compensated conic
+  cancellation on actual 3/5 births: persistent comparator
+  coherence forces bounded effective residual conductors at BOTH
+  ports, even for adaptive integer inverse multipliers. Expanded
+  stable dictionary deletion with actual Gamma/carry retained;
+  full-depth nonlinear selected sign OPEN.
+  [Ledger](OLEI_CLAIMS.md) · [Receipts](OLEI_RESULTS.json).
