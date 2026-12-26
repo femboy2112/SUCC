@@ -370,3 +370,28 @@ shadow preserves the mesoscopic signature up to o(1).
 The literal selected matched-ridge sign APT-15,
 CFN-12, RP-14, CAP-13, PV-C, G0/TARGET PS remain OPEN.
 [Local ledger](PERMUTATIVAE_CLAIMS.md).
+
+## Addendum: full numerator-lattice resolution and joint quadratic ridge
+
+[RNU-01](NUMERATORUM.md) extracts the literal force difference
+from paired adjacent cofactor transports, retaining signed primary
+numerators and integer winding. A logarithmic reference-offset
+character bank separates any nonzero lattice edit robustly at
+frequencies of comparable B^4 scale. RNU-02 lifts the selected
+low harmonic exactly to this scale with all analytic tail and birth
+marks. RNU-03 proves actual lattice-scale force Gram dispersion.
+RNU-04 proves mixed analytic–adelic age cancellation for any FIXED
+odd-prime bank (including joint 3/5) by successive prime-power
+strides lowering the arithmetic conductor while preserving real
+curvature; no growing-prime uniformity asserted. RNU-05 deletes
+low complementary modes against the fast coupled force. RNU-06
+uses a source-determined local quadratic chirp, retaining only
+O(B/(log B)^(3/4)) matched coordinates. RNU-07 centers the SAME
+remaining quadratic-ridge response on the actual Gamma bank and
+deletes adaptive locally low-rank sectors on a distinct macro-window
+scale. RNU-08 separates exact sparse-edit detection from its
+prevalence and selected transport. The signed RNU-16 gate,
+APT-15, CFN-12, RP-14, CAP-13, PV-C, G0/TARGET PS remain OPEN.
+Next: quantitative cofactor susceptibility to the exact numerator
+code, not just pointwise source authentication.
+[Local ledger](NUMERATORUM_CLAIMS.md).

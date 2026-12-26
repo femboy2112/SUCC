@@ -156,3 +156,17 @@ Standard library only. No external digits of π and no random seeds.
   residue remains OPEN, and CFN-06's shadow survives the
   mesoscopic force signature.
   [Ledger](PERMUTATIVAE_CLAIMS.md) · [Receipts](PERMUTATIVAE_RESULTS.json).
+
+- [RESOLUTIONIS NUMERATORUM](NUMERATORUM.md): adjacent
+  cofactor character comparator, signed CRT numerator and
+  logarithmic robust lattice-phase code with winding. Exact
+  B^4 analytic mission lift, actual mixed analytic–adelic
+  Gamma Gram by successive prime-power differences and
+  Fourier completion for any fixed odd-prime bank.
+  Selected low complementary band deletion without freezing
+  the fast numerator; quadratic matched-ridge and adaptive
+  mixed rank deletion inside the same selected response.
+  All edits of the denominator-faithful shadow detected
+  pointwise; sparse edit transport and the surviving signed
+  response remain OPEN.
+  [Ledger](NUMERATORUM_CLAIMS.md) · [Receipts](NUMERATORUM_RESULTS.json).
