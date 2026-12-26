@@ -2312,3 +2312,38 @@ quadratic conductor-eight negative L-value, recovering the inherited
 65/12 normalization. Full actual angular exhaustion, π normality
 and twin-prime infinitude remain OPEN. No imported changes.
 [Local ledger](../research/2026-12-26/principia_rigiditatis_angularis/CLAIMS.md).
+
+### PRINCIPIA SOLENOIDIS ADELICI (2026-12-26; research only)
+
+SA-01 proves endogenous literal prime-power births and the minimal
+historical conductor; 29 is demanded before 23. SA-02 constructs
+the prime-to-6 CRT torsion tower in the 2/3/real solenoid and proves
+dense completion and finite spectral windows, keeping winding and
+the complete complementary history. SA-03 derives the exact
+normalized top-power numerator fingerprint: four mod-8 sheets
+reduce to compressed original BBP and companion signed series.
+SA-04 shows log(M_N/den U_N)=O(N/log N) and actual log den U_N
+=(6+o(1))N via PNT/PNT-AP, rather than merely envelope growth.
+SA-05 shrinks the all-top matched shadow lattice to
+M_N/rad(M_N) denominator and proves conditional word discrimination.
+SA-06 separates exact vs statistical bank schedules, proves the
+finite-sample TV barrier and exact migration ledger; coherent
+projective diagonal control excludes marginal-only reasoning.
+Actual selected Gamma exhaustion and π normality remain OPEN.
+[Local ledger](../research/2026-12-26/principia_solenoidis_adelici/CLAIMS.md).
+
+### PRINCIPIA GEMINORUM RESONANTIAE (2026-12-26; research only)
+
+GR-01 classifies the unique two-step reversed-valuation preserved
+positive gap (2,1)/(1,2), gap two, with only 25 and 27 advancing
+by four in two odd steps. GR-02 derives common shifted carrier
+9/8 and exact finite coherence runway, allowing arbitrarily long
+finite growing pairs. GR-03 proves the unique c=4 literal BBP
+four-address seam 25,27,29,31 with births 4,7,4,8, and preserves
+both exact Collatz words. GR-04 gives marked birth-chart conjugacy
+and general affine word gap law. GR-05 derives exact adjacent-swap
+2/3 valuations and excludes a lone longer-word swap preserving
+gap two; multi-swap cancellation and infinite selected dynamics
+remain OPEN. No identification of these finite objects with
+physical gravity, π normality or a proof of Collatz convergence.
+[Local ledger](../research/2026-12-26/principia_geminorum_resonantiae/CLAIMS.md).
