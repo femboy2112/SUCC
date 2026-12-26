@@ -11,3 +11,8 @@
 | FA-03 | PROVED LOCAL | Finite marked CRT residue/interval transport and inverse, sharp width aperture; new prime marks must be supplied. |
 | FA-04 | PROVED LOCAL | Bounded-symbol 2-adic self-similar fractal and rigorous dimension; finite plotted projection only. |
 | FA-F | OPEN | Global selected positive integer orbit must floor-cross or admit smaller common-terminal representative. No claim of normality or Collatz solution. |
+
+| ID | Status | Scope |
+|---|---|---|
+| FA-05 | PROVED LOCAL | Rational periodic denominator coprime6, exact extra-prime integrality test, minimal all-above-vacuum obstruction lengths 7/9/12 at 23/29/31, explicit earlier-bank aliases. |
+| FA-06 | PROVED LOCAL | Every p^e, p>=5, occurs in reduced denominator of a genuine all-above-vacuum rational cycle word; two-letter transposition proves noncancellation. Not assertion that p alone detects that word or arbitrary prior banks can all be evaded. |

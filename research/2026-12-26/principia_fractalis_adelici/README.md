@@ -108,3 +108,7 @@ For the displayed FINITE adelic projection, use a source word cylinder x mod2^(A
 ## Verdict / next discriminator
 
 SURVIVES: canonical compensated vacuum, exact real affine flow, typed adelic transport, complementary forward/backward place reconstruction, branch Haar preservation, adaptive finite CRT fold, genuine self-similar binary coding. REFUTED: arbitrary real continuous lift extending integer diagonals, recovery of missing odd-prime origins from the word alone, real contraction implies integer convergence, and unmarked quotient can preserve integer diagonals. OPEN: characterize those local two-sided/finite branches that can be glued onto one globally positive integer trajectory, then prove eventual vacuum crossing or smaller marked ancestor. A specific next attack is to combine the exact source cylinder with the real vacuum inequality for every prefix and constrain the surviving diagonal positive integer representatives; no finite fractal rendering or local volume invariance eliminates all hypothetical exceptional trajectories.
+
+## Follow-up: prime-resolved rational cycle aperture
+
+[FA-05/06: exact earliest above-vacuum denominator obstructions at 23, 29, 31 and arbitrary prime-power cofinality](CYCLE_APERTURE.md). The rational fixed-point denominator is coprime to 6; an authentic paired Talisman port can witness failure of integrality at extra primes. Explicit 29-cycle cancels raw factor23. This strengthens the arithmetic-lift obstruction without solving selected integer descent.
