@@ -2473,3 +2473,12 @@ Research-only: [proofs](../research/2026-12-26/principia_electrodynamices_arithm
 - ED-01–03 PROVED: born phase connection and equal-harmonic flat no-go; mixed carry square curvature 2(lambda_j-lambda_i) Delta_i C/d, cofinal ternary birth and lossless CRT; dressed CAR defect (bare CAR retained), debt-neutral hopping and nonzero fixed-number loop.
 - ED-04 PROVED LOCAL: static covariant Fibonacci Gamma, time-dependent prefix commutator counterexample, native signed full MC/GF/Talisman tape.
 - ED-05–06 PROVED MODEL: declared graph/compact rotors, integer Gauss sector and exact charge-preserving dynamics, real Green energy plus integer cycle-lattice correction; strict triangle gap 1/3 vs 1/2. 1,023 square checks, 2,046 hops, 81 independent triangle charge checks. ED-F OPEN graph/harmonic selection, physical QED, atomic spectra, Collatz/RH. No physical gauge field inferred from phase choices.
+
+
+## 2026-12-26 — PRINCIPIA ATOMORUM ARITHMETICORUM (child of #1124)
+
+Research-only: [proofs](../research/2026-12-26/principia_atomorum_arithmeticorum/README.md), [claims](../research/2026-12-26/principia_atomorum_arithmeticorum/CLAIMS.md), [hole contract](../research/2026-12-26/principia_atomorum_arithmeticorum/HOLE_CONTRACT.md), [frontier](../research/2026-12-26/principia_atomorum_arithmeticorum/FRONTIER.md), [validation](../research/2026-12-26/principia_atomorum_arithmeticorum/VALIDATION.md).
+
+- AT-01–02 PROVED MODEL/EXACT: rooted neutral chronological path, integer Gauss flux and square-partition excitation shells, exact finite occupation-cap polynomial and stabilization. No physical atomic shell labels.
+- AT-03–04 PROVED MODEL: native Gamma-lag ED Wilson hopping, conserved Fibonacci debt, explicit uniform perturbation band counts/gaps and fixed-N,q,d compact-resolvent occupation limit with finite Ritz certificate. Not the same integer across clocks.
+- AT-05–06 PROVED EXACT/CONDITIONAL: Talisman 3-state spectral splitting with exact rational eigenvalue isolation; fixed weight cofinal aperture flattens; DT anomaly-neutral rank identity and root higher-energy counterexample, neutral convexity not ionization. 116 research source-mirror tests pass; 2,046 Gauss-shell states, 2,046 gauge hops, 65 finite shell polynomials. AT-F OPEN native geometry/chemistry, Collatz/RH. No physical equivalence claim.
