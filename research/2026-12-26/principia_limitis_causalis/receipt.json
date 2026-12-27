@@ -1,0 +1,180 @@
+{
+  "seed": 426019,
+  "heat": {
+    "count": 1024,
+    "digest": "f59ab78aa9b9cd33da7235f1c8c125de2f555a71a3ecaf4db968c7b388973cfd"
+  },
+  "borwein": {
+    "count": 397,
+    "digest": "e7f55af41c01815d29aebf3fd309763a12098835f294b23747948f216a8a0f6e"
+  },
+  "gamma": {
+    "count": 1536,
+    "digest": "1c76c98c20041fdb2f1536e6674c153015811e3ad7b5f5997e361b7037d834c8"
+  },
+  "anchor_talisman": {
+    "count": 128,
+    "digest": "6a7b04f2f2a8bed35a22dc47c53df705972435c3987b2f42300f39ecdcef9a27",
+    "aliases": [
+      -81,
+      81
+    ]
+  },
+  "all_one_growth": {
+    "count": 128,
+    "digest": "43e8d74e4442042f5d42f909a643d05c184765af6a0df83f14cc9ccc0494cb26"
+  },
+  "period_guard": {
+    "cap": 4096,
+    "max_minimum": 1505448,
+    "max_period": 3631,
+    "counts": {
+      "strict_descent": 501815
+    },
+    "unresolved": [],
+    "max_steps": 141,
+    "excluded": true,
+    "bound_digest": "4af638d9e1408acf309109ac8f2f0774a3c3297ce3bf618b08a07b62f7afa302"
+  },
+  "threshold_probe": {
+    "q": "99/100",
+    "pmin": 4097,
+    "count": 1024,
+    "passes": 1024,
+    "digest": "2c759ea97c82f0447a2803c46d3e8dca9ab2bbcaec53d37c8886a4a62107846d"
+  },
+  "synthetic_cycle_gamma": {
+    "count": 18,
+    "digest": "eea127e2f37de197fe7cf3ff408a0296cea6f19e101143c86604685711681c72"
+  },
+  "inverse_root_chain": {
+    "count": 129,
+    "digest": "e4b22fa0f027cdd876d980a87e8aea5210f14293c01b18e6d610fbbee2893890"
+  },
+  "lambda_gamma": {
+    "rows": [
+      [
+        1,
+        0,
+        [
+          1,
+          2,
+          1
+        ],
+        2
+      ],
+      [
+        1,
+        1,
+        [
+          1,
+          3,
+          4
+        ],
+        40
+      ],
+      [
+        1,
+        2,
+        [
+          1,
+          4,
+          8
+        ],
+        89
+      ],
+      [
+        1,
+        3,
+        [
+          1,
+          5,
+          13
+        ],
+        149
+      ],
+      [
+        2,
+        0,
+        [
+          1,
+          2,
+          1
+        ],
+        2
+      ],
+      [
+        2,
+        1,
+        [
+          1,
+          4,
+          9
+        ],
+        59
+      ],
+      [
+        2,
+        2,
+        [
+          1,
+          6,
+          21
+        ],
+        142
+      ],
+      [
+        2,
+        3,
+        [
+          1,
+          8,
+          37
+        ],
+        251
+      ],
+      [
+        3,
+        0,
+        [
+          1,
+          2,
+          1
+        ],
+        2
+      ],
+      [
+        3,
+        1,
+        [
+          1,
+          5,
+          16
+        ],
+        82
+      ],
+      [
+        3,
+        2,
+        [
+          1,
+          8,
+          40
+        ],
+        207
+      ],
+      [
+        3,
+        3,
+        [
+          1,
+          11,
+          73
+        ],
+        377
+      ]
+    ],
+    "omega_control": true
+  },
+  "status": "PROVED LOCAL and finite guard; global Collatz OPEN"
+}
