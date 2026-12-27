@@ -2464,3 +2464,12 @@ Research-only: [proofs](../research/2026-12-26/principia_gradationis_fermionicae
 - GF-01–03 PROVED: exact signed integer cut cube, oriented CAR, carry insertion and seam, Fibonacci charge and complete-cube supertrace. GF-03 REFUTED unconditional compressed CAR: explicit A=3 cycle-filter counterexample, exact selection boundary defect.
 - GF-04 PROVED LOCAL / EXACT FINITE: common-clock rational covariant Fibonacci Gamma, native signed MC/Oily/Talisman tapes; born CRT and phase alias control, all carry retained.
 - GF-05–06 PROVED: reciprocal oriented solenoid zeta, distinct formal signed integer cycle zeta, exact period-clock cap and protected extremal Fibonacci debt coefficient; every nonroot cycle has E=55n−34A>0. No analytic continuation, no universal Collatz/RH claim. GF-F OPEN: sourcewise selected boundary coercivity. 107 source-mirror tests pass; 38,888 CAR checks, 250,952 complete period-window words.
+
+
+## 2026-12-26 — PRINCIPIA ELECTRODYNAMICES ARITHMETICAE (child of #1122)
+
+Research-only: [proofs](../research/2026-12-26/principia_electrodynamices_arithmeticae/README.md), [claims](../research/2026-12-26/principia_electrodynamices_arithmeticae/CLAIMS.md), [hole contract](../research/2026-12-26/principia_electrodynamices_arithmeticae/HOLE_CONTRACT.md), [frontier](../research/2026-12-26/principia_electrodynamices_arithmeticae/FRONTIER.md), [validation](../research/2026-12-26/principia_electrodynamices_arithmeticae/VALIDATION.md).
+
+- ED-01–03 PROVED: born phase connection and equal-harmonic flat no-go; mixed carry square curvature 2(lambda_j-lambda_i) Delta_i C/d, cofinal ternary birth and lossless CRT; dressed CAR defect (bare CAR retained), debt-neutral hopping and nonzero fixed-number loop.
+- ED-04 PROVED LOCAL: static covariant Fibonacci Gamma, time-dependent prefix commutator counterexample, native signed full MC/GF/Talisman tape.
+- ED-05–06 PROVED MODEL: declared graph/compact rotors, integer Gauss sector and exact charge-preserving dynamics, real Green energy plus integer cycle-lattice correction; strict triangle gap 1/3 vs 1/2. 1,023 square checks, 2,046 hops, 81 independent triangle charge checks. ED-F OPEN graph/harmonic selection, physical QED, atomic spectra, Collatz/RH. No physical gauge field inferred from phase choices.
