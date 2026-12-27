@@ -12,3 +12,7 @@ The second batch is built directly on this pinned archive. Its research objects 
 - The five new test files passed together (39 tests under Python 3.12.14). Lean 4.14.0 checked both new files. The proofs do not require Mathlib. No claim of a repository-wide Lean build.
 - Separate review reconstructed both import failures, the status builder hash constraint and donor blob comparisons. Arithmetic cross-checks compared the paired reports to #1123 over 363 words and checked the inverse costs by enumerating 15,504 compositions. A second histogram calculation gave the same rational occupation bound at the floor of 70. The reported decimal upper bounds are rounded **up** and the tests compare exact integers.
 - The [ledger](LEDGER.md) gives the scope of each proof. Universal Collatz and π normality remain open. Recheck live branch heads and use the PR merge records and workflow receipts for acceptance. A source pin and a green focused run alone do not certify acceptance.
+
+## Follow-up on the selected source
+
+The third batch starts at `923d12ecc7f3166ae4c553e1cf8240f6310f1120` ([#1135](https://github.com/femboy2112/SUCC/pull/1135)). Follow [the new obstructions](LEDGER.md) before spending more time on the old bounded lag tests. ASC-F6 uses an exact finite certificate and an all-length dyadic argument. ASC-F5, F7 and F8 concern one specified matching on the original chronology. Lean checks two structural implications in the third file. The analytic estimates and the arbitrary-lag arithmetic proof remain paper arguments.
