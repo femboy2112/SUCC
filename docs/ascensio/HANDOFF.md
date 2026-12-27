@@ -1,0 +1,14 @@
+# Ascensio handoff
+
+[Read the construction](README.md) · [Check scope and next work](LEDGER.md) · [Open the archive audit](../integration/ascensio/README.md)
+
+Start at `08c107e1c8d963841d947a23213c4764640798c1` (#1014). The intake through #1133 contains 119 research heads. [Drafted as #1134](https://github.com/femboy2112/SUCC/pull/1134), the archival batch is pinned at `56aa9afacd8af8ec486c0ce21d60540a43ec02ad`. It joins the nine maximal tips, retains the raw proof status of each manuscript, and isolates the pingpong and vacuum test imports. Historical source receipts required a separate status CLI. See [the replayable graph](../integration/ascensio/DAG.json) for source and comparison SHAs. Fetch the full history before using the registry or archive verifier.
+
+The second batch is built directly on this pinned archive. Its research objects are indexed as `ASCENSIO` in [SOURCES.tsv](../principia/SOURCES.tsv). The [treatise](README.md) is the entry point for future agents. Keep the marked path along with every reduced or transformed representation. The proof ledger links from hypotheses to hostile controls and open tasks.
+
+## Evidence at intake
+
+- Archive pin 56aa9afa passed provenance, both mandatory probes, the math memory catalog and graph, the Principia index, generated status and the ancestry verifier. A single Python 3.12.14 interpreter ran all 1,718 tests in the 151 incoming test files with zero failures and errors. Combined discovery is essential for detecting module-cache collisions.
+- The five new test files passed together (39 tests under Python 3.12.14). Lean 4.14.0 checked both new files. The proofs do not require Mathlib. No claim of a repository-wide Lean build.
+- Separate review reconstructed both import failures, the status builder hash constraint and donor blob comparisons. Arithmetic cross-checks compared the paired reports to #1123 over 363 words and checked the inverse costs by enumerating 15,504 compositions. A second histogram calculation gave the same rational occupation bound at the floor of 70. The reported decimal upper bounds are rounded **up** and the tests compare exact integers.
+- The [ledger](LEDGER.md) gives the scope of each proof. Universal Collatz and π normality remain open. Recheck live branch heads and use the PR merge records and workflow receipts for acceptance. A source pin and a green focused run alone do not certify acceptance.
