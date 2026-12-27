@@ -70,3 +70,11 @@ to SHA256 `e4bffeea5ae0133275db3e37d1fc6e4c9c44d29d14a8988c8fc2c90684d46818`.
 Initial CI on 35d43b61 rejected the #1017 CLI extension. Keep the historical
 builder intact. The [status CLI](../../../scripts/source_status.py) exposes
 the same lookup and status modes independently. Neither source receipt changed.
+
+The joined test run exposed ten wrong-module errors. #1108 and #1109 each
+have a distinct `pingpong.py`. Loading #1117 first selects the reciprocal one
+in Python's import cache. Select #1108 by absolute file and a qualified module
+name in its **test harness only**. The original harness remains pinned in
+the DAG and at the index commit. No assertion or research file changed.
+All 28 tests of #1108, #1109 and #1117 passed in both import orders.
+On e0fac3ce the local source replays passed 36 and 25 commands respectively.

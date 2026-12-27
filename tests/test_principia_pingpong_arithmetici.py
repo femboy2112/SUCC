@@ -2,9 +2,15 @@ import sys, random, unittest
 from pathlib import Path
 from fractions import Fraction as F
 from itertools import product
-sys.path.insert(0,str(Path(__file__).resolve().parents[1] /
-    "research/2026-12-26/principia_pingpong_arithmetici"))
-import pingpong as p
+from importlib.util import module_from_spec, spec_from_file_location
+
+# The reciprocal packet has a different pingpong.py. Never select by import order.
+source = (Path(__file__).resolve().parents[1] /
+          "research/2026-12-26/principia_pingpong_arithmetici/pingpong.py")
+spec = spec_from_file_location("principia_pingpong_arithmetici", source)
+p = module_from_spec(spec)
+sys.modules[spec.name] = p
+spec.loader.exec_module(p)
 
 def direct(m):
     x=2*m+1;z=3*x+1;a=0
