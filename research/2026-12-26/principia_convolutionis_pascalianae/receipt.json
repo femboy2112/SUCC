@@ -1,0 +1,3526 @@
+{
+  "end_to_end": {
+    "anchor": {
+      "anchor": "-7359401558051/32631886149058560",
+      "forward": [
+        "0",
+        "1569/132020",
+        "7359401558051/127468305269760"
+      ],
+      "reverse": [
+        "-7359401558051/32631886149058560",
+        "16879080001501/2039492884316160",
+        "0"
+      ],
+      "terminal": "7359401558051/127468305269760"
+    },
+    "blocks": [
+      "1100",
+      "1010"
+    ],
+    "carry": 157,
+    "clock": 92,
+    "depth": 4,
+    "source": 115,
+    "terminal": 37
+  },
+  "gamma_shapes": [
+    {
+      "coefficient": "15/65536",
+      "cuts": [
+        {
+          "length": 0,
+          "mark_count": 16,
+          "weight": "5/65536"
+        },
+        {
+          "length": 1,
+          "mark_count": 16,
+          "weight": "1/16384"
+        },
+        {
+          "length": 2,
+          "mark_count": 16,
+          "weight": "3/65536"
+        },
+        {
+          "length": 3,
+          "mark_count": 16,
+          "weight": "1/32768"
+        },
+        {
+          "length": 4,
+          "mark_count": 16,
+          "weight": "1/65536"
+        }
+      ],
+      "n": 4,
+      "s": 1,
+      "t": 2,
+      "weights": [
+        "5/65536",
+        "1/16384",
+        "3/65536",
+        "1/32768",
+        "1/65536"
+      ]
+    },
+    {
+      "coefficient": "1/33554432",
+      "cuts": [
+        {
+          "length": 0,
+          "mark_count": 128,
+          "weight": "6435/549755813888"
+        },
+        {
+          "length": 1,
+          "mark_count": 128,
+          "weight": "3003/549755813888"
+        },
+        {
+          "length": 2,
+          "mark_count": 128,
+          "weight": "2079/549755813888"
+        },
+        {
+          "length": 3,
+          "mark_count": 128,
+          "weight": "1575/549755813888"
+        },
+        {
+          "length": 4,
+          "mark_count": 128,
+          "weight": "1225/549755813888"
+        },
+        {
+          "length": 5,
+          "mark_count": 128,
+          "weight": "945/549755813888"
+        },
+        {
+          "length": 6,
+          "mark_count": 128,
+          "weight": "693/549755813888"
+        },
+        {
+          "length": 7,
+          "mark_count": 128,
+          "weight": "429/549755813888"
+        }
+      ],
+      "n": 7,
+      "s": "1/2",
+      "t": "3/2",
+      "weights": [
+        "6435/549755813888",
+        "3003/549755813888",
+        "2079/549755813888",
+        "1575/549755813888",
+        "1225/549755813888",
+        "945/549755813888",
+        "693/549755813888",
+        "429/549755813888"
+      ]
+    },
+    {
+      "coefficient": "0",
+      "cuts": [
+        {
+          "length": 0,
+          "mark_count": 256,
+          "weight": "45/4294967296"
+        },
+        {
+          "length": 1,
+          "mark_count": 256,
+          "weight": "-27/1073741824"
+        },
+        {
+          "length": 2,
+          "mark_count": 256,
+          "weight": "21/1073741824"
+        },
+        {
+          "length": 3,
+          "mark_count": 256,
+          "weight": "-21/4294967296"
+        },
+        {
+          "length": 4,
+          "mark_count": 256,
+          "weight": "0"
+        },
+        {
+          "length": 5,
+          "mark_count": 256,
+          "weight": "0"
+        },
+        {
+          "length": 6,
+          "mark_count": 256,
+          "weight": "0"
+        },
+        {
+          "length": 7,
+          "mark_count": 256,
+          "weight": "0"
+        },
+        {
+          "length": 8,
+          "mark_count": 256,
+          "weight": "0"
+        }
+      ],
+      "n": 8,
+      "s": -3,
+      "t": 3,
+      "weights": [
+        "45/4294967296",
+        "-27/1073741824",
+        "21/1073741824",
+        "-21/4294967296",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "coefficient": "35/110075314176",
+      "cuts": [
+        {
+          "length": 0,
+          "mark_count": 64,
+          "weight": "91/13759414272"
+        },
+        {
+          "length": 1,
+          "mark_count": 64,
+          "weight": "-91/6115295232"
+        },
+        {
+          "length": 2,
+          "mark_count": 64,
+          "weight": "35/4076863488"
+        },
+        {
+          "length": 3,
+          "mark_count": 64,
+          "weight": "0"
+        },
+        {
+          "length": 4,
+          "mark_count": 64,
+          "weight": "0"
+        },
+        {
+          "length": 5,
+          "mark_count": 64,
+          "weight": "0"
+        },
+        {
+          "length": 6,
+          "mark_count": 64,
+          "weight": "0"
+        }
+      ],
+      "n": 6,
+      "s": -2,
+      "t": "1/3",
+      "weights": [
+        "91/13759414272",
+        "-91/6115295232",
+        "35/4076863488",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "coefficient": "1",
+      "cuts": [
+        {
+          "length": 0,
+          "mark_count": 1,
+          "weight": "1"
+        }
+      ],
+      "n": 0,
+      "s": 0,
+      "t": 0,
+      "weights": [
+        "1"
+      ]
+    }
+  ],
+  "hankel": [
+    {
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "s": 1
+    },
+    {
+      "ranks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "s": 2
+    },
+    {
+      "ranks": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "s": 3
+    },
+    {
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "s": 4
+    },
+    {
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "s": -1
+    },
+    {
+      "ranks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "s": -2
+    },
+    {
+      "ranks": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "s": -3
+    },
+    {
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "s": -4
+    },
+    {
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "s": "1/2"
+    },
+    {
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "s": "3/2"
+    },
+    {
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "s": "-1/2"
+    }
+  ],
+  "hierarchy": [
+    {
+      "mean_intercept": "0",
+      "mean_multiplier": "1",
+      "n": 0,
+      "rank": [
+        1
+      ],
+      "tilted_rank": [
+        "1"
+      ]
+    },
+    {
+      "mean_intercept": "1/4",
+      "mean_multiplier": "1",
+      "n": 1,
+      "rank": [
+        1,
+        1
+      ],
+      "tilted_rank": [
+        "1/4",
+        "3/4"
+      ]
+    },
+    {
+      "mean_intercept": "1/2",
+      "mean_multiplier": "1",
+      "n": 2,
+      "rank": [
+        1,
+        2,
+        1
+      ],
+      "tilted_rank": [
+        "1/16",
+        "3/8",
+        "9/16"
+      ]
+    },
+    {
+      "mean_intercept": "3/4",
+      "mean_multiplier": "1",
+      "n": 3,
+      "rank": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "tilted_rank": [
+        "1/64",
+        "9/64",
+        "27/64",
+        "27/64"
+      ]
+    },
+    {
+      "mean_intercept": "1",
+      "mean_multiplier": "1",
+      "n": 4,
+      "rank": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "tilted_rank": [
+        "1/256",
+        "3/64",
+        "27/128",
+        "27/64",
+        "81/256"
+      ]
+    },
+    {
+      "mean_intercept": "5/4",
+      "mean_multiplier": "1",
+      "n": 5,
+      "rank": [
+        1,
+        5,
+        10,
+        10,
+        5,
+        1
+      ],
+      "tilted_rank": [
+        "1/1024",
+        "15/1024",
+        "45/512",
+        "135/512",
+        "405/1024",
+        "243/1024"
+      ]
+    },
+    {
+      "mean_intercept": "3/2",
+      "mean_multiplier": "1",
+      "n": 6,
+      "rank": [
+        1,
+        6,
+        15,
+        20,
+        15,
+        6,
+        1
+      ],
+      "tilted_rank": [
+        "1/4096",
+        "9/2048",
+        "135/4096",
+        "135/1024",
+        "1215/4096",
+        "729/2048",
+        "729/4096"
+      ]
+    },
+    {
+      "mean_intercept": "7/4",
+      "mean_multiplier": "1",
+      "n": 7,
+      "rank": [
+        1,
+        7,
+        21,
+        35,
+        35,
+        21,
+        7,
+        1
+      ],
+      "tilted_rank": [
+        "1/16384",
+        "21/16384",
+        "189/16384",
+        "945/16384",
+        "2835/16384",
+        "5103/16384",
+        "5103/16384",
+        "2187/16384"
+      ]
+    },
+    {
+      "mean_intercept": "2",
+      "mean_multiplier": "1",
+      "n": 8,
+      "rank": [
+        1,
+        8,
+        28,
+        56,
+        70,
+        56,
+        28,
+        8,
+        1
+      ],
+      "tilted_rank": [
+        "1/65536",
+        "3/8192",
+        "63/16384",
+        "189/8192",
+        "2835/32768",
+        "1701/8192",
+        "5103/16384",
+        "2187/8192",
+        "6561/65536"
+      ]
+    },
+    {
+      "mean_intercept": "9/4",
+      "mean_multiplier": "1",
+      "n": 9,
+      "rank": [
+        1,
+        9,
+        36,
+        84,
+        126,
+        126,
+        84,
+        36,
+        9,
+        1
+      ],
+      "tilted_rank": [
+        "1/262144",
+        "27/262144",
+        "81/65536",
+        "567/65536",
+        "5103/131072",
+        "15309/131072",
+        "15309/65536",
+        "19683/65536",
+        "59049/262144",
+        "19683/262144"
+      ]
+    },
+    {
+      "mean_intercept": "5/2",
+      "mean_multiplier": "1",
+      "n": 10,
+      "rank": [
+        1,
+        10,
+        45,
+        120,
+        210,
+        252,
+        210,
+        120,
+        45,
+        10,
+        1
+      ],
+      "tilted_rank": [
+        "1/1048576",
+        "15/524288",
+        "405/1048576",
+        "405/131072",
+        "8505/524288",
+        "15309/262144",
+        "76545/524288",
+        "32805/131072",
+        "295245/1048576",
+        "98415/524288",
+        "59049/1048576"
+      ]
+    },
+    {
+      "mean_intercept": "11/4",
+      "mean_multiplier": "1",
+      "n": 11,
+      "rank": [
+        1,
+        11,
+        55,
+        165,
+        330,
+        462,
+        462,
+        330,
+        165,
+        55,
+        11,
+        1
+      ],
+      "tilted_rank": [
+        "1/4194304",
+        "33/4194304",
+        "495/4194304",
+        "4455/4194304",
+        "13365/2097152",
+        "56133/2097152",
+        "168399/2097152",
+        "360855/2097152",
+        "1082565/4194304",
+        "1082565/4194304",
+        "649539/4194304",
+        "177147/4194304"
+      ]
+    },
+    {
+      "mean_intercept": "3",
+      "mean_multiplier": "1",
+      "n": 12,
+      "rank": [
+        1,
+        12,
+        66,
+        220,
+        495,
+        792,
+        924,
+        792,
+        495,
+        220,
+        66,
+        12,
+        1
+      ],
+      "tilted_rank": [
+        "1/16777216",
+        "9/4194304",
+        "297/8388608",
+        "1485/4194304",
+        "40095/16777216",
+        "24057/2097152",
+        "168399/4194304",
+        "216513/2097152",
+        "3247695/16777216",
+        "1082565/4194304",
+        "1948617/8388608",
+        "531441/4194304",
+        "531441/16777216"
+      ]
+    }
+  ],
+  "mixed_ports": [
+    {
+      "C": 157,
+      "binary": {
+        "depth": 4,
+        "left": {
+          "depth": 4,
+          "left": {
+            "depth": 4,
+            "left": {
+              "depth": 4,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "mark": [
+              2,
+              2,
+              5
+            ],
+            "quotient": 0,
+            "residue": 5,
+            "right": {
+              "depth": 3,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            }
+          },
+          "mark": [
+            4,
+            2,
+            5
+          ],
+          "quotient": 0,
+          "residue": 5,
+          "right": {
+            "depth": 2,
+            "left": {
+              "depth": 2,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              0,
+              0
+            ],
+            "quotient": 0,
+            "residue": 0,
+            "right": {
+              "depth": 1,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            }
+          }
+        },
+        "mark": [
+          8,
+          4,
+          157
+        ],
+        "quotient": 9,
+        "residue": 13,
+        "right": {
+          "depth": 0,
+          "left": {
+            "depth": 0,
+            "left": {
+              "depth": 0,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 1,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              1,
+              1
+            ],
+            "quotient": 1,
+            "residue": 0,
+            "right": {
+              "depth": 0,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            }
+          },
+          "mark": [
+            4,
+            2,
+            7
+          ],
+          "quotient": 7,
+          "residue": 0,
+          "right": {
+            "depth": 0,
+            "left": {
+              "depth": 0,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 1,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              1,
+              1
+            ],
+            "quotient": 1,
+            "residue": 0,
+            "right": {
+              "depth": 0,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            }
+          }
+        }
+      },
+      "bits": "11001010",
+      "clock": 92,
+      "d": 4,
+      "e": 4,
+      "only_d": 7,
+      "source": 115,
+      "terminal": 37,
+      "ternary": {
+        "depth": 4,
+        "left": {
+          "depth": 2,
+          "left": {
+            "depth": 2,
+            "left": {
+              "depth": 1,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "mark": [
+              2,
+              2,
+              5
+            ],
+            "prefix_scale": 3,
+            "quotient": 0,
+            "residue": 5,
+            "right": {
+              "depth": 2,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "suffix_scale": 2
+          },
+          "mark": [
+            4,
+            2,
+            5
+          ],
+          "prefix_scale": 1,
+          "quotient": 0,
+          "residue": 5,
+          "right": {
+            "depth": 2,
+            "left": {
+              "depth": 2,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              0,
+              0
+            ],
+            "prefix_scale": 1,
+            "quotient": 0,
+            "residue": 0,
+            "right": {
+              "depth": 2,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "suffix_scale": 2
+          },
+          "suffix_scale": 4
+        },
+        "mark": [
+          8,
+          4,
+          157
+        ],
+        "prefix_scale": 9,
+        "quotient": 1,
+        "residue": 76,
+        "right": {
+          "depth": 4,
+          "left": {
+            "depth": 3,
+            "left": {
+              "depth": 3,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "mark": [
+              2,
+              1,
+              1
+            ],
+            "prefix_scale": 1,
+            "quotient": 0,
+            "residue": 1,
+            "right": {
+              "depth": 3,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "suffix_scale": 2
+          },
+          "mark": [
+            4,
+            2,
+            7
+          ],
+          "prefix_scale": 3,
+          "quotient": 0,
+          "residue": 7,
+          "right": {
+            "depth": 4,
+            "left": {
+              "depth": 4,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "mark": [
+              2,
+              1,
+              1
+            ],
+            "prefix_scale": 1,
+            "quotient": 0,
+            "residue": 1,
+            "right": {
+              "depth": 4,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "suffix_scale": 2
+          },
+          "suffix_scale": 4
+        },
+        "suffix_scale": 16
+      }
+    },
+    {
+      "C": 2719,
+      "binary": {
+        "depth": 8,
+        "left": {
+          "depth": 8,
+          "left": {
+            "depth": 8,
+            "left": {
+              "depth": 8,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "mark": [
+              3,
+              2,
+              7
+            ],
+            "quotient": 0,
+            "residue": 7,
+            "right": {
+              "depth": 7,
+              "left": {
+                "depth": 7,
+                "mark": [
+                  1,
+                  0,
+                  0
+                ],
+                "quotient": 0,
+                "residue": 0
+              },
+              "mark": [
+                2,
+                1,
+                2
+              ],
+              "quotient": 0,
+              "residue": 2,
+              "right": {
+                "depth": 6,
+                "mark": [
+                  1,
+                  1,
+                  1
+                ],
+                "quotient": 0,
+                "residue": 1
+              }
+            }
+          },
+          "mark": [
+            6,
+            4,
+            103
+          ],
+          "quotient": 0,
+          "residue": 103,
+          "right": {
+            "depth": 5,
+            "left": {
+              "depth": 5,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "mark": [
+              3,
+              2,
+              5
+            ],
+            "quotient": 0,
+            "residue": 5,
+            "right": {
+              "depth": 4,
+              "left": {
+                "depth": 4,
+                "mark": [
+                  1,
+                  1,
+                  1
+                ],
+                "quotient": 0,
+                "residue": 1
+              },
+              "mark": [
+                2,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1,
+              "right": {
+                "depth": 3,
+                "mark": [
+                  1,
+                  0,
+                  0
+                ],
+                "quotient": 0,
+                "residue": 0
+              }
+            }
+          }
+        },
+        "mark": [
+          12,
+          6,
+          2719
+        ],
+        "quotient": 10,
+        "residue": 159,
+        "right": {
+          "depth": 2,
+          "left": {
+            "depth": 2,
+            "left": {
+              "depth": 2,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              3,
+              1,
+              4
+            ],
+            "quotient": 1,
+            "residue": 0,
+            "right": {
+              "depth": 1,
+              "left": {
+                "depth": 1,
+                "mark": [
+                  1,
+                  0,
+                  0
+                ],
+                "quotient": 0,
+                "residue": 0
+              },
+              "mark": [
+                2,
+                1,
+                2
+              ],
+              "quotient": 1,
+              "residue": 0,
+              "right": {
+                "depth": 0,
+                "mark": [
+                  1,
+                  1,
+                  1
+                ],
+                "quotient": 1,
+                "residue": 0
+              }
+            }
+          },
+          "mark": [
+            6,
+            2,
+            28
+          ],
+          "quotient": 7,
+          "residue": 0,
+          "right": {
+            "depth": 0,
+            "left": {
+              "depth": 0,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              3,
+              1,
+              2
+            ],
+            "quotient": 2,
+            "residue": 0,
+            "right": {
+              "depth": 0,
+              "left": {
+                "depth": 0,
+                "mark": [
+                  1,
+                  1,
+                  1
+                ],
+                "quotient": 1,
+                "residue": 0
+              },
+              "mark": [
+                2,
+                1,
+                1
+              ],
+              "quotient": 1,
+              "residue": 0,
+              "right": {
+                "depth": 0,
+                "mark": [
+                  1,
+                  0,
+                  0
+                ],
+                "quotient": 0,
+                "residue": 0
+              }
+            }
+          }
+        }
+      },
+      "bits": "101110001010",
+      "clock": 92,
+      "d": 5,
+      "e": 8,
+      "only_d": 10,
+      "source": 457,
+      "terminal": 82,
+      "ternary": {
+        "depth": 5,
+        "left": {
+          "depth": 3,
+          "left": {
+            "depth": 1,
+            "left": {
+              "depth": 0,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 1,
+              "residue": 0
+            },
+            "mark": [
+              3,
+              2,
+              7
+            ],
+            "prefix_scale": 3,
+            "quotient": 2,
+            "residue": 1,
+            "right": {
+              "depth": 1,
+              "left": {
+                "depth": 0,
+                "mark": [
+                  1,
+                  0,
+                  0
+                ],
+                "quotient": 0,
+                "residue": 0
+              },
+              "mark": [
+                2,
+                1,
+                2
+              ],
+              "prefix_scale": 3,
+              "quotient": 0,
+              "residue": 2,
+              "right": {
+                "depth": 1,
+                "mark": [
+                  1,
+                  1,
+                  1
+                ],
+                "quotient": 0,
+                "residue": 1
+              },
+              "suffix_scale": 2
+            },
+            "suffix_scale": 2
+          },
+          "mark": [
+            6,
+            4,
+            103
+          ],
+          "prefix_scale": 9,
+          "quotient": 3,
+          "residue": 22,
+          "right": {
+            "depth": 3,
+            "left": {
+              "depth": 2,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "mark": [
+              3,
+              2,
+              5
+            ],
+            "prefix_scale": 3,
+            "quotient": 0,
+            "residue": 5,
+            "right": {
+              "depth": 3,
+              "left": {
+                "depth": 3,
+                "mark": [
+                  1,
+                  1,
+                  1
+                ],
+                "quotient": 0,
+                "residue": 1
+              },
+              "mark": [
+                2,
+                1,
+                1
+              ],
+              "prefix_scale": 1,
+              "quotient": 0,
+              "residue": 1,
+              "right": {
+                "depth": 3,
+                "mark": [
+                  1,
+                  0,
+                  0
+                ],
+                "quotient": 0,
+                "residue": 0
+              },
+              "suffix_scale": 2
+            },
+            "suffix_scale": 2
+          },
+          "suffix_scale": 8
+        },
+        "mark": [
+          12,
+          6,
+          2719
+        ],
+        "prefix_scale": 9,
+        "quotient": 11,
+        "residue": 46,
+        "right": {
+          "depth": 5,
+          "left": {
+            "depth": 4,
+            "left": {
+              "depth": 3,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              3,
+              1,
+              4
+            ],
+            "prefix_scale": 3,
+            "quotient": 0,
+            "residue": 4,
+            "right": {
+              "depth": 4,
+              "left": {
+                "depth": 3,
+                "mark": [
+                  1,
+                  0,
+                  0
+                ],
+                "quotient": 0,
+                "residue": 0
+              },
+              "mark": [
+                2,
+                1,
+                2
+              ],
+              "prefix_scale": 3,
+              "quotient": 0,
+              "residue": 2,
+              "right": {
+                "depth": 4,
+                "mark": [
+                  1,
+                  1,
+                  1
+                ],
+                "quotient": 0,
+                "residue": 1
+              },
+              "suffix_scale": 2
+            },
+            "suffix_scale": 2
+          },
+          "mark": [
+            6,
+            2,
+            28
+          ],
+          "prefix_scale": 3,
+          "quotient": 0,
+          "residue": 28,
+          "right": {
+            "depth": 5,
+            "left": {
+              "depth": 4,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              3,
+              1,
+              2
+            ],
+            "prefix_scale": 3,
+            "quotient": 0,
+            "residue": 2,
+            "right": {
+              "depth": 5,
+              "left": {
+                "depth": 5,
+                "mark": [
+                  1,
+                  1,
+                  1
+                ],
+                "quotient": 0,
+                "residue": 1
+              },
+              "mark": [
+                2,
+                1,
+                1
+              ],
+              "prefix_scale": 1,
+              "quotient": 0,
+              "residue": 1,
+              "right": {
+                "depth": 5,
+                "mark": [
+                  1,
+                  0,
+                  0
+                ],
+                "quotient": 0,
+                "residue": 0
+              },
+              "suffix_scale": 2
+            },
+            "suffix_scale": 2
+          },
+          "suffix_scale": 8
+        },
+        "suffix_scale": 64
+      }
+    },
+    {
+      "C": 65,
+      "binary": {
+        "depth": 0,
+        "left": {
+          "depth": 0,
+          "left": {
+            "depth": 0,
+            "mark": [
+              1,
+              1,
+              1
+            ],
+            "quotient": 1,
+            "residue": 0
+          },
+          "mark": [
+            2,
+            2,
+            5
+          ],
+          "quotient": 5,
+          "residue": 0,
+          "right": {
+            "depth": 0,
+            "mark": [
+              1,
+              1,
+              1
+            ],
+            "quotient": 1,
+            "residue": 0
+          }
+        },
+        "mark": [
+          4,
+          4,
+          65
+        ],
+        "quotient": 65,
+        "residue": 0,
+        "right": {
+          "depth": 0,
+          "left": {
+            "depth": 0,
+            "mark": [
+              1,
+              1,
+              1
+            ],
+            "quotient": 1,
+            "residue": 0
+          },
+          "mark": [
+            2,
+            2,
+            5
+          ],
+          "quotient": 5,
+          "residue": 0,
+          "right": {
+            "depth": 0,
+            "mark": [
+              1,
+              1,
+              1
+            ],
+            "quotient": 1,
+            "residue": 0
+          }
+        }
+      },
+      "bits": "1111",
+      "clock": null,
+      "d": 0,
+      "e": 0,
+      "only_d": 0,
+      "source": 15,
+      "terminal": 80,
+      "ternary": {
+        "depth": 0,
+        "left": {
+          "depth": 0,
+          "left": {
+            "depth": 0,
+            "mark": [
+              1,
+              1,
+              1
+            ],
+            "quotient": 1,
+            "residue": 0
+          },
+          "mark": [
+            2,
+            2,
+            5
+          ],
+          "prefix_scale": 3,
+          "quotient": 5,
+          "residue": 0,
+          "right": {
+            "depth": 0,
+            "mark": [
+              1,
+              1,
+              1
+            ],
+            "quotient": 1,
+            "residue": 0
+          },
+          "suffix_scale": 2
+        },
+        "mark": [
+          4,
+          4,
+          65
+        ],
+        "prefix_scale": 9,
+        "quotient": 65,
+        "residue": 0,
+        "right": {
+          "depth": 0,
+          "left": {
+            "depth": 0,
+            "mark": [
+              1,
+              1,
+              1
+            ],
+            "quotient": 1,
+            "residue": 0
+          },
+          "mark": [
+            2,
+            2,
+            5
+          ],
+          "prefix_scale": 3,
+          "quotient": 5,
+          "residue": 0,
+          "right": {
+            "depth": 0,
+            "mark": [
+              1,
+              1,
+              1
+            ],
+            "quotient": 1,
+            "residue": 0
+          },
+          "suffix_scale": 2
+        },
+        "suffix_scale": 4
+      }
+    },
+    {
+      "C": 0,
+      "binary": {
+        "depth": 2,
+        "left": {
+          "depth": 2,
+          "left": {
+            "depth": 2,
+            "mark": [
+              1,
+              0,
+              0
+            ],
+            "quotient": 0,
+            "residue": 0
+          },
+          "mark": [
+            2,
+            0,
+            0
+          ],
+          "quotient": 0,
+          "residue": 0,
+          "right": {
+            "depth": 1,
+            "mark": [
+              1,
+              0,
+              0
+            ],
+            "quotient": 0,
+            "residue": 0
+          }
+        },
+        "mark": [
+          4,
+          0,
+          0
+        ],
+        "quotient": 0,
+        "residue": 0,
+        "right": {
+          "depth": 0,
+          "left": {
+            "depth": 0,
+            "mark": [
+              1,
+              0,
+              0
+            ],
+            "quotient": 0,
+            "residue": 0
+          },
+          "mark": [
+            2,
+            0,
+            0
+          ],
+          "quotient": 0,
+          "residue": 0,
+          "right": {
+            "depth": 0,
+            "mark": [
+              1,
+              0,
+              0
+            ],
+            "quotient": 0,
+            "residue": 0
+          }
+        }
+      },
+      "bits": "0000",
+      "clock": null,
+      "d": 0,
+      "e": 2,
+      "only_d": 0,
+      "source": 16,
+      "terminal": 1,
+      "ternary": {
+        "depth": 0,
+        "left": {
+          "depth": 0,
+          "left": {
+            "depth": 0,
+            "mark": [
+              1,
+              0,
+              0
+            ],
+            "quotient": 0,
+            "residue": 0
+          },
+          "mark": [
+            2,
+            0,
+            0
+          ],
+          "prefix_scale": 1,
+          "quotient": 0,
+          "residue": 0,
+          "right": {
+            "depth": 0,
+            "mark": [
+              1,
+              0,
+              0
+            ],
+            "quotient": 0,
+            "residue": 0
+          },
+          "suffix_scale": 2
+        },
+        "mark": [
+          4,
+          0,
+          0
+        ],
+        "prefix_scale": 1,
+        "quotient": 0,
+        "residue": 0,
+        "right": {
+          "depth": 0,
+          "left": {
+            "depth": 0,
+            "mark": [
+              1,
+              0,
+              0
+            ],
+            "quotient": 0,
+            "residue": 0
+          },
+          "mark": [
+            2,
+            0,
+            0
+          ],
+          "prefix_scale": 1,
+          "quotient": 0,
+          "residue": 0,
+          "right": {
+            "depth": 0,
+            "mark": [
+              1,
+              0,
+              0
+            ],
+            "quotient": 0,
+            "residue": 0
+          },
+          "suffix_scale": 2
+        },
+        "suffix_scale": 4
+      }
+    },
+    {
+      "C": 19,
+      "binary": {
+        "depth": 0,
+        "left": {
+          "depth": 0,
+          "left": {
+            "depth": 0,
+            "left": {
+              "depth": 0,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 1,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              1,
+              1
+            ],
+            "quotient": 1,
+            "residue": 0,
+            "right": {
+              "depth": 0,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            }
+          },
+          "mark": [
+            4,
+            1,
+            1
+          ],
+          "quotient": 1,
+          "residue": 0,
+          "right": {
+            "depth": 0,
+            "left": {
+              "depth": 0,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              0,
+              0
+            ],
+            "quotient": 0,
+            "residue": 0,
+            "right": {
+              "depth": 0,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            }
+          }
+        },
+        "mark": [
+          8,
+          2,
+          19
+        ],
+        "quotient": 19,
+        "residue": 0,
+        "right": {
+          "depth": 0,
+          "left": {
+            "depth": 0,
+            "left": {
+              "depth": 0,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 1,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              1,
+              1
+            ],
+            "quotient": 1,
+            "residue": 0,
+            "right": {
+              "depth": 0,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            }
+          },
+          "mark": [
+            4,
+            1,
+            1
+          ],
+          "quotient": 1,
+          "residue": 0,
+          "right": {
+            "depth": 0,
+            "left": {
+              "depth": 0,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              0,
+              0
+            ],
+            "quotient": 0,
+            "residue": 0,
+            "right": {
+              "depth": 0,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            }
+          }
+        }
+      },
+      "bits": "10001000",
+      "clock": 821,
+      "d": 6,
+      "e": 0,
+      "only_d": 6,
+      "source": 197,
+      "terminal": 7,
+      "ternary": {
+        "depth": 6,
+        "left": {
+          "depth": 5,
+          "left": {
+            "depth": 5,
+            "left": {
+              "depth": 5,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "mark": [
+              2,
+              1,
+              1
+            ],
+            "prefix_scale": 1,
+            "quotient": 0,
+            "residue": 1,
+            "right": {
+              "depth": 5,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "suffix_scale": 2
+          },
+          "mark": [
+            4,
+            1,
+            1
+          ],
+          "prefix_scale": 1,
+          "quotient": 0,
+          "residue": 1,
+          "right": {
+            "depth": 5,
+            "left": {
+              "depth": 5,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              0,
+              0
+            ],
+            "prefix_scale": 1,
+            "quotient": 0,
+            "residue": 0,
+            "right": {
+              "depth": 5,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "suffix_scale": 2
+          },
+          "suffix_scale": 4
+        },
+        "mark": [
+          8,
+          2,
+          19
+        ],
+        "prefix_scale": 3,
+        "quotient": 0,
+        "residue": 19,
+        "right": {
+          "depth": 6,
+          "left": {
+            "depth": 6,
+            "left": {
+              "depth": 6,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "mark": [
+              2,
+              1,
+              1
+            ],
+            "prefix_scale": 1,
+            "quotient": 0,
+            "residue": 1,
+            "right": {
+              "depth": 6,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "suffix_scale": 2
+          },
+          "mark": [
+            4,
+            1,
+            1
+          ],
+          "prefix_scale": 1,
+          "quotient": 0,
+          "residue": 1,
+          "right": {
+            "depth": 6,
+            "left": {
+              "depth": 6,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              0,
+              0
+            ],
+            "prefix_scale": 1,
+            "quotient": 0,
+            "residue": 0,
+            "right": {
+              "depth": 6,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "suffix_scale": 2
+          },
+          "suffix_scale": 4
+        },
+        "suffix_scale": 16
+      }
+    },
+    {
+      "C": 19,
+      "binary": {
+        "depth": 5,
+        "left": {
+          "depth": 5,
+          "left": {
+            "depth": 5,
+            "left": {
+              "depth": 5,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "mark": [
+              2,
+              1,
+              1
+            ],
+            "quotient": 0,
+            "residue": 1,
+            "right": {
+              "depth": 4,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            }
+          },
+          "mark": [
+            4,
+            1,
+            1
+          ],
+          "quotient": 0,
+          "residue": 1,
+          "right": {
+            "depth": 3,
+            "left": {
+              "depth": 3,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              0,
+              0
+            ],
+            "quotient": 0,
+            "residue": 0,
+            "right": {
+              "depth": 2,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            }
+          }
+        },
+        "mark": [
+          8,
+          2,
+          19
+        ],
+        "quotient": 0,
+        "residue": 19,
+        "right": {
+          "depth": 1,
+          "left": {
+            "depth": 1,
+            "left": {
+              "depth": 1,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "mark": [
+              2,
+              1,
+              1
+            ],
+            "quotient": 0,
+            "residue": 1,
+            "right": {
+              "depth": 0,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            }
+          },
+          "mark": [
+            4,
+            1,
+            1
+          ],
+          "quotient": 0,
+          "residue": 1,
+          "right": {
+            "depth": 0,
+            "left": {
+              "depth": 0,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              0,
+              0
+            ],
+            "quotient": 0,
+            "residue": 0,
+            "right": {
+              "depth": 0,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            }
+          }
+        }
+      },
+      "bits": "10001000",
+      "clock": 11,
+      "d": 3,
+      "e": 5,
+      "only_d": 6,
+      "source": 197,
+      "terminal": 7,
+      "ternary": {
+        "depth": 3,
+        "left": {
+          "depth": 2,
+          "left": {
+            "depth": 2,
+            "left": {
+              "depth": 2,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "mark": [
+              2,
+              1,
+              1
+            ],
+            "prefix_scale": 1,
+            "quotient": 0,
+            "residue": 1,
+            "right": {
+              "depth": 2,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "suffix_scale": 2
+          },
+          "mark": [
+            4,
+            1,
+            1
+          ],
+          "prefix_scale": 1,
+          "quotient": 0,
+          "residue": 1,
+          "right": {
+            "depth": 2,
+            "left": {
+              "depth": 2,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              0,
+              0
+            ],
+            "prefix_scale": 1,
+            "quotient": 0,
+            "residue": 0,
+            "right": {
+              "depth": 2,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "suffix_scale": 2
+          },
+          "suffix_scale": 4
+        },
+        "mark": [
+          8,
+          2,
+          19
+        ],
+        "prefix_scale": 3,
+        "quotient": 0,
+        "residue": 19,
+        "right": {
+          "depth": 3,
+          "left": {
+            "depth": 3,
+            "left": {
+              "depth": 3,
+              "mark": [
+                1,
+                1,
+                1
+              ],
+              "quotient": 0,
+              "residue": 1
+            },
+            "mark": [
+              2,
+              1,
+              1
+            ],
+            "prefix_scale": 1,
+            "quotient": 0,
+            "residue": 1,
+            "right": {
+              "depth": 3,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "suffix_scale": 2
+          },
+          "mark": [
+            4,
+            1,
+            1
+          ],
+          "prefix_scale": 1,
+          "quotient": 0,
+          "residue": 1,
+          "right": {
+            "depth": 3,
+            "left": {
+              "depth": 3,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "mark": [
+              2,
+              0,
+              0
+            ],
+            "prefix_scale": 1,
+            "quotient": 0,
+            "residue": 0,
+            "right": {
+              "depth": 3,
+              "mark": [
+                1,
+                0,
+                0
+              ],
+              "quotient": 0,
+              "residue": 0
+            },
+            "suffix_scale": 2
+          },
+          "suffix_scale": 4
+        },
+        "suffix_scale": 16
+      }
+    }
+  ],
+  "multi_cut": [
+    {
+      "lengths": [
+        0,
+        0,
+        7
+      ],
+      "weight": "1/15"
+    },
+    {
+      "lengths": [
+        0,
+        1,
+        6
+      ],
+      "weight": "7/80"
+    },
+    {
+      "lengths": [
+        0,
+        2,
+        5
+      ],
+      "weight": "3/32"
+    },
+    {
+      "lengths": [
+        0,
+        3,
+        4
+      ],
+      "weight": "35/384"
+    },
+    {
+      "lengths": [
+        0,
+        4,
+        3
+      ],
+      "weight": "21/256"
+    },
+    {
+      "lengths": [
+        0,
+        5,
+        2
+      ],
+      "weight": "693/10240"
+    },
+    {
+      "lengths": [
+        0,
+        6,
+        1
+      ],
+      "weight": "1001/20480"
+    },
+    {
+      "lengths": [
+        0,
+        7,
+        0
+      ],
+      "weight": "429/16384"
+    },
+    {
+      "lengths": [
+        1,
+        0,
+        6
+      ],
+      "weight": "7/240"
+    },
+    {
+      "lengths": [
+        1,
+        1,
+        5
+      ],
+      "weight": "3/80"
+    },
+    {
+      "lengths": [
+        1,
+        2,
+        4
+      ],
+      "weight": "5/128"
+    },
+    {
+      "lengths": [
+        1,
+        3,
+        3
+      ],
+      "weight": "7/192"
+    },
+    {
+      "lengths": [
+        1,
+        4,
+        2
+      ],
+      "weight": "63/2048"
+    },
+    {
+      "lengths": [
+        1,
+        5,
+        1
+      ],
+      "weight": "231/10240"
+    },
+    {
+      "lengths": [
+        1,
+        6,
+        0
+      ],
+      "weight": "1001/81920"
+    },
+    {
+      "lengths": [
+        2,
+        0,
+        5
+      ],
+      "weight": "3/160"
+    },
+    {
+      "lengths": [
+        2,
+        1,
+        4
+      ],
+      "weight": "3/128"
+    },
+    {
+      "lengths": [
+        2,
+        2,
+        3
+      ],
+      "weight": "3/128"
+    },
+    {
+      "lengths": [
+        2,
+        3,
+        2
+      ],
+      "weight": "21/1024"
+    },
+    {
+      "lengths": [
+        2,
+        4,
+        1
+      ],
+      "weight": "63/4096"
+    },
+    {
+      "lengths": [
+        2,
+        5,
+        0
+      ],
+      "weight": "693/81920"
+    },
+    {
+      "lengths": [
+        3,
+        0,
+        4
+      ],
+      "weight": "5/384"
+    },
+    {
+      "lengths": [
+        3,
+        1,
+        3
+      ],
+      "weight": "1/64"
+    },
+    {
+      "lengths": [
+        3,
+        2,
+        2
+      ],
+      "weight": "15/1024"
+    },
+    {
+      "lengths": [
+        3,
+        3,
+        1
+      ],
+      "weight": "35/3072"
+    },
+    {
+      "lengths": [
+        3,
+        4,
+        0
+      ],
+      "weight": "105/16384"
+    },
+    {
+      "lengths": [
+        4,
+        0,
+        3
+      ],
+      "weight": "7/768"
+    },
+    {
+      "lengths": [
+        4,
+        1,
+        2
+      ],
+      "weight": "21/2048"
+    },
+    {
+      "lengths": [
+        4,
+        2,
+        1
+      ],
+      "weight": "35/4096"
+    },
+    {
+      "lengths": [
+        4,
+        3,
+        0
+      ],
+      "weight": "245/49152"
+    },
+    {
+      "lengths": [
+        5,
+        0,
+        2
+      ],
+      "weight": "63/10240"
+    },
+    {
+      "lengths": [
+        5,
+        1,
+        1
+      ],
+      "weight": "63/10240"
+    },
+    {
+      "lengths": [
+        5,
+        2,
+        0
+      ],
+      "weight": "63/16384"
+    },
+    {
+      "lengths": [
+        6,
+        0,
+        1
+      ],
+      "weight": "77/20480"
+    },
+    {
+      "lengths": [
+        6,
+        1,
+        0
+      ],
+      "weight": "231/81920"
+    },
+    {
+      "lengths": [
+        7,
+        0,
+        0
+      ],
+      "weight": "143/81920"
+    }
+  ],
+  "native_gamma": [
+    {
+      "J": 0,
+      "anchor": {
+        "anchor": "-740702603558011/260802317647872000",
+        "forward": [
+          "0",
+          "562943/11793600",
+          "11972700133/16467010560",
+          "740702603558011/63672440832000"
+        ],
+        "reverse": [
+          "-740702603558011/260802317647872000",
+          "336158591770541/146701303676928000",
+          "1948770059/235098243072000",
+          "0"
+        ],
+        "terminal": "740702603558011/63672440832000"
+      },
+      "cross": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-3/112",
+          "1/8",
+          "3/112",
+          "-5/32"
+        ],
+        [
+          "-3/1792",
+          "1/128",
+          "3/1792",
+          "-5/512"
+        ],
+        [
+          "-3/28672",
+          "1/2048",
+          "3/28672",
+          "-5/8192"
+        ]
+      ],
+      "cut": 1,
+      "q": "1/16",
+      "s": 1,
+      "state": [
+        [
+          "-349505/86016",
+          "8291/6144",
+          "89105/86016",
+          "-61667/122880"
+        ]
+      ],
+      "t": 3
+    },
+    {
+      "J": 11,
+      "anchor": {
+        "anchor": "4503750743058286940295460474569303229542133/6555859412779161552098429114907106014658560000",
+        "forward": [
+          "0",
+          "-789744192495713/71528960875824000",
+          "-2537083061137374695023/14408221647138979968000",
+          "-326099902505651065218777015667/115886317993588139044445798400",
+          "-1606965177974452238102815045434881989/35692985942025146825689305907200000",
+          "-4503750743058286940295460474569303229542133/6252154743937646438692502131373506560000"
+        ],
+        "reverse": [
+          "4503750743058286940295460474569303229542133/6555859412779161552098429114907106014658560000",
+          "-209559656754228215492612245311049243/4258865732922050920456005360015114240000",
+          "-116485712740964113847278250149/532734327050153773621177221120000",
+          "-9131767388872722316827827/101822310216007984254812160000",
+          "12527521048095493459/113936709324688588800000",
+          "0"
+        ],
+        "terminal": "-4503750743058286940295460474569303229542133/6252154743937646438692502131373506560000"
+      },
+      "cross": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-31613/81920",
+          "-39/14336",
+          "-341/2048",
+          "-983/6144"
+        ],
+        [
+          "-25163/524288",
+          "-933/458752",
+          "-1319/65536",
+          "-1095/65536"
+        ],
+        [
+          "-41833/8388608",
+          "-2199/7340032",
+          "-6479/3145728",
+          "-1645/1048576"
+        ]
+      ],
+      "cut": 3,
+      "q": "1/16",
+      "s": 3,
+      "state": [
+        [
+          "-17027353/41943040",
+          "-16868561/22020096",
+          "17617937/15728640",
+          "17073907/22020096"
+        ],
+        [
+          "-6152907/20971520",
+          "-9590635/11010048",
+          "10696543/7864320",
+          "2932859/3670016"
+        ],
+        [
+          "-6828301/41943040",
+          "-21617093/22020096",
+          "25084277/15728640",
+          "6025989/7340032"
+        ]
+      ],
+      "t": 5
+    },
+    {
+      "J": 23,
+      "anchor": {
+        "anchor": "95911131035009261628282920739367872772727791987/623207644476790481071831863239024512018396741632000",
+        "forward": [
+          "0",
+          "-2696713745951/1170062933320512",
+          "-16527474311833959439013/416888829561693537664000",
+          "-17815351241617817804927013373/28270574353439974349232947200",
+          "-19649895689548664992489845726653249/1948210090418608952328690090393600",
+          "-62096412898716513367271910776819628186203/384795845483805500696820401478865920000",
+          "-95911131035009261628282920739367872772727791987/37146070270347027842511645748557121277952000"
+        ],
+        "reverse": [
+          "95911131035009261628282920739367872772727791987/623207644476790481071831863239024512018396741632000",
+          "1175676610237393194681473426874015416085065189/7458602128046694587295860065360665702347833344000",
+          "-47994837187966713904117948297670044193/194613683834254675342737181618112299008000",
+          "8511670324693877997340436995403/42989016224728537783216549920768000",
+          "-3854054674489651666464751/20018926393826264176656384000",
+          "642797921968419491/114422808629456732160000",
+          "0"
+        ],
+        "terminal": "-95911131035009261628282920739367872772727791987/37146070270347027842511645748557121277952000"
+      },
+      "cross": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-9069/81920",
+          "727/4096",
+          "-427/4096",
+          "-4273/20480"
+        ],
+        [
+          "127/20480",
+          "-63/4096",
+          "99/16384",
+          "69/5120"
+        ],
+        [
+          "-1/8192",
+          "3/8192",
+          "-1/8192",
+          "-7/24576"
+        ]
+      ],
+      "cut": 4,
+      "q": "1/16",
+      "s": -3,
+      "state": [
+        [
+          "2",
+          "-1/2",
+          "-3/5",
+          "5/6"
+        ],
+        [
+          "8/7",
+          "-8/3",
+          "4/3",
+          "1/2"
+        ],
+        [
+          "0",
+          "-8",
+          "10/3",
+          "-7/2"
+        ]
+      ],
+      "t": 6
+    },
+    {
+      "J": 65,
+      "anchor": {
+        "anchor": "-1886511072390412633917472529352689503049875990096845561623/379469317052792407302172010853305715559830664317069862895616000",
+        "forward": [
+          "0",
+          "377075169782409023/3019394311888505896800",
+          "710601040807058354482263817/570521369400416259180467898240",
+          "203432180686787185862319526143666421427/10004135144169346486053007925847742560000",
+          "2307511731287551925252700832844857593592283633339/7081660432929376349110463512318614520115643648000",
+          "1886511072390412633917472529352689503049875990096845561623/361890141537468344976589213231378284034567512814588416000"
+        ],
+        "reverse": [
+          "-1886511072390412633917472529352689503049875990096845561623/379469317052792407302172010853305715559830664317069862895616000",
+          "59908073309436587760256952163211368606518329662749/1321271038399778621685998259629762230394452445233152000",
+          "-14112697985217006765399251948838974593199/519597076643121999438138956508434339463168000",
+          "-174677661069909987168885220075123/6187242440213206803761301527592960000",
+          "65391487017730685187917/1886764658770683553436467200",
+          "0"
+        ],
+        "terminal": "1886511072390412633917472529352689503049875990096845561623/361890141537468344976589213231378284034567512814588416000"
+      },
+      "cross": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1083/3136",
+          "297/1568",
+          "75/784",
+          "9/49"
+        ],
+        [
+          "55/896",
+          "765/21952",
+          "25/1568",
+          "25/784"
+        ],
+        [
+          "3585/351232",
+          "1035/175616",
+          "225/87808",
+          "115/21952"
+        ],
+        [
+          "8055/4917248",
+          "2349/2458624",
+          "495/1229312",
+          "513/614656"
+        ]
+      ],
+      "cut": 2,
+      "q": "1/7",
+      "s": "3/2",
+      "state": null,
+      "t": 5
+    },
+    {
+      "J": 117,
+      "anchor": {
+        "anchor": "18032507925083174700785039581338042028337082151101704111183326912022377/1006253961716569669537390871876828246633830032276390925025162341266751488000",
+        "forward": [
+          "0",
+          "-25081825547701695806/88674851474766329101875",
+          "-8505375154678920474644313680783/1851691863174749947278015571357875",
+          "-90520423294573207611233626976636978587289723/1233585623336576894907623289010760227906617000",
+          "-86818932201154728565434814719203372196053186065824521/73919917718948592611738910339581844599322197602309500",
+          "-5338254278955575181184747026414715016490433944315809597223517703/284087004626275222361929493228974405978819308676308593990139750",
+          "-18032507925083174700785039581338042028337082151101704111183326912022377/59977409941945652338110856525708928503622414605402405561516424493000"
+        ],
+        "reverse": [
+          "18032507925083174700785039581338042028337082151101704111183326912022377/1006253961716569669537390871876828246633830032276390925025162341266751488000",
+          "2434907466229367554042443719224768641666796806127067398389287/628310406082413616214089933435809228588913980912597269285437440000",
+          "-7719405809360499912926710412574626744053223605026955091/1361865801288394347611604676252404258255839216474330824704000",
+          "119291953923154681835346875639967491412559061/5380467522651339703475602244608322458720859750400",
+          "-2492896222609193640743760310208918471/37615972709464476243035848736907803904000",
+          "48845347839810943072738401389/2042958907334696840832217899024000",
+          "0"
+        ],
+        "terminal": "-18032507925083174700785039581338042028337082151101704111183326912022377/59977409941945652338110856525708928503622414605402405561516424493000"
+      },
+      "cross": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-216713/3188646",
+          "-58066/531441",
+          "982174/7971615",
+          "-54626/7971615"
+        ],
+        [
+          "-46109/43046721",
+          "-28211/14348907",
+          "3915109/1721868840",
+          "-72802/215233605"
+        ],
+        [
+          "-336851/6973568802",
+          "-111196/1162261467",
+          "7816213/69735688020",
+          "-382088/17433922005"
+        ]
+      ],
+      "cut": 4,
+      "q": "1/9",
+      "s": "-2/3",
+      "state": null,
+      "t": 6
+    },
+    {
+      "J": 4,
+      "anchor": {
+        "anchor": "-175166287221869/12100147974564249600",
+        "forward": [
+          "0",
+          "311/4870800",
+          "95465003/24666461820",
+          "175166287221869/2954137689102600"
+        ],
+        "reverse": [
+          "-175166287221869/12100147974564249600",
+          "-42293074754639/252086416136755200",
+          "51652046963/314409332764800",
+          "0"
+        ],
+        "terminal": "175166287221869/2954137689102600"
+      },
+      "cross": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "cut": 2,
+      "q": "1/16",
+      "s": 0,
+      "state": [],
+      "t": 3
+    }
+  ],
+  "quotient_alias": [
+    {
+      "binary_modulus": 2,
+      "binary_residue": 0,
+      "combined_high": 1,
+      "combined_low": 2,
+      "combined_modulus": 6,
+      "left": [
+        1,
+        0,
+        0
+      ],
+      "overlap_carry": 0,
+      "prefix_high": 0,
+      "right": [
+        3,
+        1,
+        4
+      ],
+      "suffix_high": 1,
+      "ternary_modulus": 3,
+      "ternary_residue": 1,
+      "total": [
+        4,
+        1,
+        8
+      ]
+    },
+    {
+      "binary_modulus": 2,
+      "binary_residue": 0,
+      "combined_high": 0,
+      "combined_low": 2,
+      "combined_modulus": 6,
+      "left": [
+        1,
+        0,
+        0
+      ],
+      "overlap_carry": 0,
+      "prefix_high": 0,
+      "right": [
+        3,
+        1,
+        1
+      ],
+      "suffix_high": 0,
+      "ternary_modulus": 3,
+      "ternary_residue": 1,
+      "total": [
+        4,
+        1,
+        2
+      ]
+    }
+  ],
+  "seam_holdouts": [
+    {
+      "bits": "0011",
+      "mark": [
+        4,
+        2,
+        20
+      ],
+      "path": [
+        12,
+        6,
+        3,
+        5,
+        8
+      ],
+      "seam": {
+        "binary_modulus": 4,
+        "binary_residue": 0,
+        "combined_high": 0,
+        "combined_low": 20,
+        "combined_modulus": 36,
+        "left": [
+          2,
+          0,
+          0
+        ],
+        "overlap_carry": 0,
+        "prefix_high": 0,
+        "right": [
+          2,
+          2,
+          5
+        ],
+        "suffix_high": 0,
+        "ternary_modulus": 9,
+        "ternary_residue": 5,
+        "total": [
+          4,
+          2,
+          20
+        ]
+      }
+    },
+    {
+      "bits": "10001011",
+      "mark": [
+        8,
+        4,
+        491
+      ],
+      "path": [
+        133,
+        200,
+        100,
+        50,
+        25,
+        38,
+        19,
+        29,
+        44
+      ],
+      "seam": {
+        "binary_modulus": 16,
+        "binary_residue": 1,
+        "combined_high": 1,
+        "combined_low": 59,
+        "combined_modulus": 432,
+        "left": [
+          4,
+          1,
+          1
+        ],
+        "overlap_carry": 0,
+        "prefix_high": 0,
+        "right": [
+          4,
+          3,
+          29
+        ],
+        "suffix_high": 1,
+        "ternary_modulus": 27,
+        "ternary_residue": 2,
+        "total": [
+          8,
+          4,
+          491
+        ]
+      }
+    },
+    {
+      "bits": "1010000100000",
+      "mark": [
+        13,
+        3,
+        149
+      ],
+      "path": [
+        4849,
+        7274,
+        3637,
+        5456,
+        2728,
+        1364,
+        682,
+        341,
+        512,
+        256,
+        128,
+        64,
+        32,
+        16
+      ],
+      "seam": {
+        "binary_modulus": 64,
+        "binary_residue": 7,
+        "combined_high": 0,
+        "combined_low": 149,
+        "combined_modulus": 192,
+        "left": [
+          6,
+          2,
+          7
+        ],
+        "overlap_carry": 0,
+        "prefix_high": 0,
+        "right": [
+          7,
+          1,
+          2
+        ],
+        "suffix_high": 0,
+        "ternary_modulus": 3,
+        "ternary_residue": 2,
+        "total": [
+          13,
+          3,
+          149
+        ]
+      }
+    },
+    {
+      "bits": "010000001001100100111",
+      "mark": [
+        21,
+        8,
+        6885910
+      ],
+      "path": [
+        1526186,
+        763093,
+        1144640,
+        572320,
+        286160,
+        143080,
+        71540,
+        35770,
+        17885,
+        26828,
+        13414,
+        6707,
+        10061,
+        15092,
+        7546,
+        3773,
+        5660,
+        2830,
+        1415,
+        2123,
+        3185,
+        4778
+      ],
+      "seam": {
+        "binary_modulus": 1024,
+        "binary_residue": 262,
+        "combined_high": 9,
+        "combined_low": 167446,
+        "combined_modulus": 746496,
+        "left": [
+          10,
+          2,
+          262
+        ],
+        "overlap_carry": 1,
+        "prefix_high": 0,
+        "right": [
+          11,
+          6,
+          6538
+        ],
+        "suffix_high": 8,
+        "ternary_modulus": 729,
+        "ternary_residue": 706,
+        "total": [
+          21,
+          8,
+          6885910
+        ]
+      }
+    },
+    {
+      "bits": "11001010110100101001011101000010",
+      "mark": [
+        32,
+        15,
+        1810470895
+      ],
+      "path": [
+        1432815219,
+        2149222829,
+        3223834244,
+        1611917122,
+        805958561,
+        1208937842,
+        604468921,
+        906703382,
+        453351691,
+        680027537,
+        1020041306,
+        510020653,
+        765030980,
+        382515490,
+        191257745,
+        286886618,
+        143443309,
+        215164964,
+        107582482,
+        53791241,
+        80686862,
+        40343431,
+        60515147,
+        90772721,
+        136159082,
+        68079541,
+        102119312,
+        51059656,
+        25529828,
+        12764914,
+        6382457,
+        9573686,
+        4786843
+      ],
+      "seam": {
+        "binary_modulus": 65536,
+        "binary_residue": 46765,
+        "combined_high": 12,
+        "combined_low": 90544111,
+        "combined_modulus": 143327232,
+        "left": [
+          16,
+          8,
+          46765
+        ],
+        "overlap_carry": 1,
+        "prefix_high": 0,
+        "right": [
+          16,
+          7,
+          26065
+        ],
+        "suffix_high": 11,
+        "ternary_modulus": 2187,
+        "ternary_residue": 2008,
+        "total": [
+          32,
+          15,
+          1810470895
+        ]
+      }
+    }
+  ]
+}
