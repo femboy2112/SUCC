@@ -1,9 +1,13 @@
-import sys,unittest
+import importlib.util
+import unittest
 from pathlib import Path
 from fractions import Fraction as F
 P=Path(__file__).resolve().parents[1]/"research/2026-12-25/principia_cohaerentiae_cyclotomicae"
-sys.path.insert(0,str(P))
-import coherence as C
+# The 2026-11-04 observer bridge has an unrelated module named coherence.
+# Load this packet by file even when the bridge is already in sys.modules.
+_spec = importlib.util.spec_from_file_location("ascensio_cyclotomic_coherence", P / "coherence.py")
+C = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(C)
 
 class Coherence(unittest.TestCase):
     def test_tori(self):
