@@ -2455,3 +2455,12 @@ Research-only: [proofs](../research/2026-12-26/principia_maximitatis_causalis/RE
 - MC-01–03 PROVED: full signed odd lattice, signed virtual-pole transport and max/min extremality, raised-prefix block aperture; exact all-clock min-magnitude inverse-depth envelope, min clock A0<=4n−2, min-clock dominance outside two central sheets, universal winning clock cap 6n−2. Positive 251→1 clock-order refutation. Negative edges never certify positive descent.
 - MC-04 PROVED: complete signed DP, exact equality of half-line stable densities, no missing high-clock tail; sharper fractional Hölder exponential reference bound, central inverse-minimum spine after saturation. At n=8 complete exclusion density 23741/32768. Pointwise stable-positive exclusion remains open.
 - MC-05–06 PROVED LOCAL MODEL/EXACT FINITE: base solenoid kills diagonal integer information; signed deck section/cocycle, rank-four Gaussian–Eisenstein solenoid, native GT/PCC ring/phase/covariant Gamma, born ramified carry CRT and signed Talisman with cuts retained. 103 source-mirror tests pass, exact receipt reproduced. MC-F OPEN. No universal Collatz/RH/normality promotion, no physical holography.
+
+
+## 2026-12-26 — PRINCIPIA GRADATIONIS FERMIONICAE (child of #1119)
+
+Research-only: [proofs](../research/2026-12-26/principia_gradationis_fermionicae/README.md), [claims](../research/2026-12-26/principia_gradationis_fermionicae/CLAIMS.md), [frontier](../research/2026-12-26/principia_gradationis_fermionicae/FRONTIER.md), [validation](../research/2026-12-26/principia_gradationis_fermionicae/VALIDATION.md).
+
+- GF-01–03 PROVED: exact signed integer cut cube, oriented CAR, carry insertion and seam, Fibonacci charge and complete-cube supertrace. GF-03 REFUTED unconditional compressed CAR: explicit A=3 cycle-filter counterexample, exact selection boundary defect.
+- GF-04 PROVED LOCAL / EXACT FINITE: common-clock rational covariant Fibonacci Gamma, native signed MC/Oily/Talisman tapes; born CRT and phase alias control, all carry retained.
+- GF-05–06 PROVED: reciprocal oriented solenoid zeta, distinct formal signed integer cycle zeta, exact period-clock cap and protected extremal Fibonacci debt coefficient; every nonroot cycle has E=55n−34A>0. No analytic continuation, no universal Collatz/RH claim. GF-F OPEN: sourcewise selected boundary coercivity. 107 source-mirror tests pass; 38,888 CAR checks, 250,952 complete period-window words.
