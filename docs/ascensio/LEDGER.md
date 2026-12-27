@@ -29,6 +29,8 @@ Status applies to **the stated implication on its declared domain**. A check of 
 | [ASC-F5](DECK.md) | PROVED LOCAL divergence of $\sum\beta_k\log(k+1)$ on synchronized complete blocks. [Lean](../../formal/AscensioDeck.lean) checks `meeting` and `no_joint`. | The residue-only gauge loses the chronological square. A linear clock has long runs in one half. | Price the extra choices when one residue has multiple representatives. |
 | [ASC-F6](SUFFIX.md) | PROVED LOCAL bounded ancestor classification for the (12, 19) gap, with an exact finite certificate. | The local realizations vary with the requested lag. None certifies a preceding crossing. | Test a constraint forced by the actual prefix. |
 | [ASC-F7](JETS.md) and [ASC-F8](MIXING.md) | PROVED LOCAL short mixing words for the native binary clock and pointwise lower bounds for the real cost. | At the identity clock all these commutators vanish. Polynomial cost still allows $\beta_k=o(1)$. | Seek a uniform bound for the selected phase functions. |
+| [AS-5](WINDOW.md) | PROVED LOCAL worst-case spectral error of order $1/\log m$ on the unit first-moment ball, using product tents and positive quadrature. | Binary conjugation builds a translation invisible at modulus $m$ with $O(\log m)$ operations. | Price the full-bank assumption for a lawful conductor schedule. |
+| [ASC-F9](PREFIX.md) | PROVED LOCAL restriction on actual earlier crossings and a root-gain counting bound. Contact depth at a twelve-step endpoint is at most seven. | Reserve monotonicity on short root contacts fails at length 22 with input 251. | Control two adjacent gaps with the same original prefix and full carry. |
 
 ## Mathematical genealogy and dependency queue
 
@@ -43,13 +45,15 @@ The [earlier genealogy](../integration/main_xxxii/MATHEMATICAL_GENEALOGY.md) rec
 
 7. ASC-F1–2 + SA-3–6 → ASC-F6. ASC-F3–4 + the original-zero four-pole series → ASC-F5 and separately ASC-F7 → ASC-F8. The latter route uses three shifted clock generators. Mixing acts on the finite binary labels and supplies a lower bound on a real transport cost. It does not equidistribute the real phase.
 
+8. ASC-F6 + RC-01 → ASC-F9. AS-1–2 → AS-5. The latter takes the full affine regular action and uses finite word-length estimates. That length cannot substitute for lawful source time.
+
 | Priority | Depends on | Work and stopping condition |
 |---|---|---|
-| 1 | ASC-F6, AX7, RC-05 | Couple each of the 602 survivors to the actual earlier reserve and ternary phase. A fixed extra lag by itself is exhausted. |
+| 1 | ASC-F6, F9, AX7, RC-05 | Price consecutive surviving gaps against one earlier source and its reserve. Test whether a long ternary contact can be paid for under the actual prefix. |
 | 2 | ASC-F5, F7–8, AG-4 | Price a lift with growing multiplicity per binary class and test expansion for the selected phases. Register the grammar before reading real phases. |
 | 3 | AO-4, AX2 | Characterize descent when only a partial valuation word is public. Distinguish the full lawful source from one selected seed. |
-| 4 | AS-1–2, AO-5 | Bound trace moments at moving support using the explicit numerator prices. Require quantitative control of exceptional modes before inferring any gap. |
-| 5 | Archive review | Resolve the 28 outstanding historical graph edges and four registry references by locating the actual proof lines. Reaudit donor premises before using any as a new lemma. |
+| 4 | AS-5, AO-5 | Quantify the cost of the spectral test vectors under paid conductor admission. Require quantitative control of exceptional modes before inferring any gap. |
+| 5 | [Locator review](../integration/ascensio/LOCATORS.md) | Check the proposed graph relations, especially 210 and 217, before assigning equivalence. Distinguish archived trees from file aliases. |
 
 ## Reproduction
 
@@ -58,6 +62,7 @@ Use full Git history. Run the [archive checks](../integration/ascensio/README.md
 ```sh
 python -m unittest tests.test_reciprocal_paths tests.test_marked_affine tests.test_ascensio_observers tests.test_affine_spectrum tests.test_ascensio_frontiers
 python -m unittest tests.test_crossing_suffix tests.test_deck_switch tests.test_deck_jets tests.test_deck_mixing
+python -m unittest tests.test_spectral_window tests.test_crossing_prefix
 lean formal/AscensioDeck.lean
 lean formal/Ascensio.lean
 lean formal/AscensioAffine.lean

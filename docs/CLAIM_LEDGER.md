@@ -3081,3 +3081,5 @@ Use the [proof, evidence and obstruction ledger](ascensio/LEDGER.md) for AG-1–
 ### Ascensio follow-up on the selected histories
 
 [ASC-F6](ascensio/SUFFIX.md) gives a sharp bounded-lookback test on isolated (12, 19) suffixes. [ASC-F5](ascensio/DECK.md), [ASC-F7](ascensio/JETS.md) and [ASC-F8](ascensio/MIXING.md) obstruct fast real deck realization by the synchronized binary permutation. **PROVED LOCAL** in the exact domains of the [ledger](ascensio/LEDGER.md). The earlier selected prefix and the possibility of slow or differently matched real convergence remain open.
+
+[AS-5](ascensio/WINDOW.md) controls moving spectra in the full permutation action with sharp worst-case order under a first-moment budget. [ASC-F9](ascensio/PREFIX.md) constrains earlier ternary contact through the first repeat under the stated least-source floor. Both are PROVED LOCAL in those domains. Neither supplies a universal descent or a selected-source spectral gap. [Historical source locations](integration/ascensio/LOCATORS.md) are separate from proof status.

@@ -43,6 +43,8 @@ The trace convergence extends to **every fixed element** of $C^*_r(G)$ by polyno
 
 This answers a precise version of replacing a three-place instrument with growing prime banks. It even allows a single good prime raised to increasing powers. It does **not** identify the groups or give a uniform statement for a growing polynomial. Translation by $m$ acts trivially at level $m$ and shifts on the lift. A quotient retaining only slopes also fails already for a fixed nonzero translation.
 
+The [moving spectral window](WINDOW.md) now gives uniform estimates for varying operators with a first moment budget. It includes an explicit finite chart, a smaller Fourier threshold and matching worst-case order.
+
 ## AS-3. Harmonic descent and the native Hamiltonians
 
 **CLASSICAL and recovered.** Here are the actual changes of category used in applying AS-1 and AS-2.
