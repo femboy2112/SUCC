@@ -1,0 +1,1828 @@
+{
+  "base": "08c107e1c8d963841d947a23213c4764640798c1",
+  "tips": [
+    1020,
+    1021,
+    1059,
+    1061,
+    1078,
+    1120,
+    1129,
+    1132,
+    1133
+  ],
+  "nodes": {
+    "1015": {
+      "head": "5a17cdb3b5329a893b0893d7d247f900a2609e97",
+      "base": "08c107e1c8d963841d947a23213c4764640798c1",
+      "parents": [],
+      "comparison_pr": 0,
+      "files": 10,
+      "packets": [
+        "research/2026-12-24/principia_consensus_tomographiae"
+      ],
+      "tests": [
+        "tests/test_principia_consensus_tomographiae.py"
+      ]
+    },
+    "1016": {
+      "head": "241b037fadb281c9c4f15d72e14f624cbec2b93b",
+      "base": "5a17cdb3b5329a893b0893d7d247f900a2609e97",
+      "parents": [
+        1015
+      ],
+      "comparison_pr": 1015,
+      "files": 4,
+      "packets": [
+        "research/2026-12-24/sparse_chronological_gamma"
+      ],
+      "tests": [
+        "tests/test_sparse_chronological_gamma.py"
+      ]
+    },
+    "1017": {
+      "head": "e83deba4744e6529796320031608fc4a5a6a6746",
+      "base": "08c107e1c8d963841d947a23213c4764640798c1",
+      "parents": [],
+      "comparison_pr": 0,
+      "files": 15,
+      "packets": [],
+      "tests": [
+        "tests/test_chronological_debt.py",
+        "tests/test_source_status.py"
+      ]
+    },
+    "1018": {
+      "head": "f2e10db515b189e82545fa21dbdea99d840706f8",
+      "base": "241b037fadb281c9c4f15d72e14f624cbec2b93b",
+      "parents": [
+        1016,
+        1017
+      ],
+      "comparison_pr": 1016,
+      "files": 21,
+      "packets": [],
+      "tests": [
+        "tests/test_b14_relations.py",
+        "tests/test_catalog_warning_audit.py",
+        "tests/test_chronological_debt.py",
+        "tests/test_green_budget.py",
+        "tests/test_green_prices.py",
+        "tests/test_source_status.py"
+      ]
+    },
+    "1019": {
+      "head": "791075402120fa3db21282d6bb0ee67360ccbb00",
+      "base": "5a17cdb3b5329a893b0893d7d247f900a2609e97",
+      "parents": [
+        1015
+      ],
+      "comparison_pr": 1015,
+      "files": 11,
+      "packets": [
+        "research/2026-12-24/principia_redistributionis_informationis"
+      ],
+      "tests": [
+        "tests/test_principia_redistributionis_informationis.py"
+      ]
+    },
+    "1020": {
+      "head": "285fcffd9bd5f9d277353f2ca678678723b7e0b2",
+      "base": "f2e10db515b189e82545fa21dbdea99d840706f8",
+      "parents": [
+        1018
+      ],
+      "comparison_pr": 1018,
+      "files": 6,
+      "packets": [
+        "research/2026-12-24/sparse_chronological_gamma"
+      ],
+      "tests": [
+        "tests/test_chronological_design.py"
+      ]
+    },
+    "1021": {
+      "head": "285aebc03e03094f7e3c798600bc191a6dc7f1ee",
+      "base": "791075402120fa3db21282d6bb0ee67360ccbb00",
+      "parents": [
+        1019
+      ],
+      "comparison_pr": 1019,
+      "files": 4,
+      "packets": [
+        "research/2026-12-24/positive_moment_rivals"
+      ],
+      "tests": [
+        "tests/test_positive_moment_rivals.py"
+      ]
+    },
+    "1022": {
+      "head": "42ec14159eabe704d97305109a5663730a21ff6c",
+      "base": "791075402120fa3db21282d6bb0ee67360ccbb00",
+      "parents": [
+        1019
+      ],
+      "comparison_pr": 1019,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_cyclotomiae_reciprocae"
+      ],
+      "tests": [
+        "tests/test_principia_cyclotomiae_reciprocae.py"
+      ]
+    },
+    "1023": {
+      "head": "f905aa851ab551217f8116a56ff4091e964fe0e1",
+      "base": "42ec14159eabe704d97305109a5663730a21ff6c",
+      "parents": [
+        1022
+      ],
+      "comparison_pr": 1022,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_synchroniae_arithmeticae"
+      ],
+      "tests": [
+        "tests/test_principia_synchroniae_arithmeticae.py"
+      ]
+    },
+    "1024": {
+      "head": "dd1d10db513fcbdc97b3a218dc181b471ccd3bcd",
+      "base": "f905aa851ab551217f8116a56ff4091e964fe0e1",
+      "parents": [
+        1023
+      ],
+      "comparison_pr": 1023,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_spectroscopiae_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_spectroscopiae_causalis.py"
+      ]
+    },
+    "1025": {
+      "head": "4d4262f971350270dbf4c96209b65dfa3eae1d29",
+      "base": "08c107e1c8d963841d947a23213c4764640798c1",
+      "parents": [],
+      "comparison_pr": 0,
+      "files": 8,
+      "packets": [
+        "research/2026-12-24/principia_dualitatis_diagonalis"
+      ],
+      "tests": [
+        "tests/test_principia_dualitatis_diagonalis.py"
+      ]
+    },
+    "1026": {
+      "head": "25d068b4cda4249c4ced42927a02ed75d01e505a",
+      "base": "dd1d10db513fcbdc97b3a218dc181b471ccd3bcd",
+      "parents": [
+        1024
+      ],
+      "comparison_pr": 1024,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_vacui_arithmetici"
+      ],
+      "tests": [
+        "tests/test_principia_vacui_arithmetici.py"
+      ]
+    },
+    "1027": {
+      "head": "205f6824dbe8d9287f5705c8befadcef65c467d3",
+      "base": "4d4262f971350270dbf4c96209b65dfa3eae1d29",
+      "parents": [
+        1025
+      ],
+      "comparison_pr": 1025,
+      "files": 8,
+      "packets": [
+        "research/2026-12-24/principia_realizationis_diagonalis"
+      ],
+      "tests": [
+        "tests/test_principia_realizationis_diagonalis.py"
+      ]
+    },
+    "1028": {
+      "head": "8916c5144af764b545a80af71546ced086bc4a7d",
+      "base": "25d068b4cda4249c4ced42927a02ed75d01e505a",
+      "parents": [
+        1026
+      ],
+      "comparison_pr": 1026,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_vacui_selectivi"
+      ],
+      "tests": [
+        "tests/test_principia_vacui_selectivi.py"
+      ]
+    },
+    "1029": {
+      "head": "994c93f38714582482b9338c780f06d8dffb51f6",
+      "base": "205f6824dbe8d9287f5705c8befadcef65c467d3",
+      "parents": [
+        1027
+      ],
+      "comparison_pr": 1027,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_geometriae_ignoti"
+      ],
+      "tests": [
+        "tests/test_principia_geometriae_ignoti.py"
+      ]
+    },
+    "1030": {
+      "head": "667bf4e9e0a641dfc585228dbd0c830daed3d0ea",
+      "base": "8916c5144af764b545a80af71546ced086bc4a7d",
+      "parents": [
+        1028
+      ],
+      "comparison_pr": 1028,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_integrationis_umbralis"
+      ],
+      "tests": [
+        "tests/test_principia_integrationis_umbralis.py"
+      ]
+    },
+    "1031": {
+      "head": "3252e40ffef8a65005be750c39c7420b06180f5f",
+      "base": "994c93f38714582482b9338c780f06d8dffb51f6",
+      "parents": [
+        1029
+      ],
+      "comparison_pr": 1029,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_cartographiae_adversariae"
+      ],
+      "tests": [
+        "tests/test_principia_cartographiae_adversariae.py"
+      ]
+    },
+    "1032": {
+      "head": "ec1502a2bae1d1491faec4100ecc9eca7c01a6c9",
+      "base": "667bf4e9e0a641dfc585228dbd0c830daed3d0ea",
+      "parents": [
+        1030
+      ],
+      "comparison_pr": 1030,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_collisionis_arithmeticae"
+      ],
+      "tests": [
+        "tests/test_principia_collisionis_arithmeticae.py"
+      ]
+    },
+    "1033": {
+      "head": "d801a7824ba6bab3d8480c7696da2ab793bab543",
+      "base": "994c93f38714582482b9338c780f06d8dffb51f6",
+      "parents": [
+        1029
+      ],
+      "comparison_pr": 1029,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_coercivitatis_selectivae"
+      ],
+      "tests": [
+        "tests/test_principia_coercivitatis_selectivae.py"
+      ]
+    },
+    "1034": {
+      "head": "4374c901719ab8378125527739c5d16a0dd3c172",
+      "base": "3252e40ffef8a65005be750c39c7420b06180f5f",
+      "parents": [
+        1031
+      ],
+      "comparison_pr": 1031,
+      "files": 8,
+      "packets": [
+        "research/2026-12-24/principia_aperturae_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_aperturae_causalis.py"
+      ]
+    },
+    "1035": {
+      "head": "3839429e4260b0a33558f48c88aa74e55fa53d93",
+      "base": "ec1502a2bae1d1491faec4100ecc9eca7c01a6c9",
+      "parents": [
+        1032
+      ],
+      "comparison_pr": 1032,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_decorrelationis_gammae"
+      ],
+      "tests": [
+        "tests/test_principia_decorrelationis_gammae.py"
+      ]
+    },
+    "1036": {
+      "head": "f7d54549021b3679cba282d918b660984d24f155",
+      "base": "d801a7824ba6bab3d8480c7696da2ab793bab543",
+      "parents": [
+        1033
+      ],
+      "comparison_pr": 1033,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_praevalentiae_arithmeticae"
+      ],
+      "tests": [
+        "tests/test_principia_praevalentiae_arithmeticae.py"
+      ]
+    },
+    "1037": {
+      "head": "6146c3790057c0e271928cdc21a5c17a4511e48b",
+      "base": "3839429e4260b0a33558f48c88aa74e55fa53d93",
+      "parents": [
+        1035
+      ],
+      "comparison_pr": 1035,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_embeddingis_selectivae"
+      ],
+      "tests": [
+        "tests/test_principia_embeddingis_selectivae.py"
+      ]
+    },
+    "1038": {
+      "head": "bf3b8e36754484c59d109e19c1c6606f184899fb",
+      "base": "4374c901719ab8378125527739c5d16a0dd3c172",
+      "parents": [
+        1034
+      ],
+      "comparison_pr": 1034,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_cancellationis_volventis"
+      ],
+      "tests": [
+        "tests/test_principia_cancellationis_volventis.py"
+      ]
+    },
+    "1039": {
+      "head": "110be18f701a449f8dbc5882fbd18af38e045ab1",
+      "base": "f7d54549021b3679cba282d918b660984d24f155",
+      "parents": [
+        1036
+      ],
+      "comparison_pr": 1036,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_capacitatis_complementariae"
+      ],
+      "tests": [
+        "tests/test_principia_capacitatis_complementariae.py"
+      ]
+    },
+    "1040": {
+      "head": "8f30b17d5e860c177fbbeb8859f4c57149f142bd",
+      "base": "6146c3790057c0e271928cdc21a5c17a4511e48b",
+      "parents": [
+        1037
+      ],
+      "comparison_pr": 1037,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_distributionis_selectivae"
+      ],
+      "tests": [
+        "tests/test_principia_distributionis_selectivae.py"
+      ]
+    },
+    "1041": {
+      "head": "e530ad5e7198a63b5e6f97c46e296636cfc68b4c",
+      "base": "bf3b8e36754484c59d109e19c1c6606f184899fb",
+      "parents": [
+        1038
+      ],
+      "comparison_pr": 1038,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_dualitatis_gammae"
+      ],
+      "tests": [
+        "tests/test_principia_dualitatis_gammae.py"
+      ]
+    },
+    "1042": {
+      "head": "ab94e0bcd76105c80544fe41410cbbbd99d40339",
+      "base": "8f30b17d5e860c177fbbeb8859f4c57149f142bd",
+      "parents": [
+        1040
+      ],
+      "comparison_pr": 1040,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_reciprocitatis_adelicae"
+      ],
+      "tests": [
+        "tests/test_principia_reciprocitatis_adelicae.py"
+      ]
+    },
+    "1043": {
+      "head": "5dca9f14f330e9dbe84d3ed90bfe9b72ccc5c905",
+      "base": "110be18f701a449f8dbc5882fbd18af38e045ab1",
+      "parents": [
+        1039
+      ],
+      "comparison_pr": 1039,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_compensationis_geometricae"
+      ],
+      "tests": [
+        "tests/test_principia_compensationis_geometricae.py"
+      ]
+    },
+    "1044": {
+      "head": "55f34990600f9307b3a021eda1ab3ccd28b99805",
+      "base": "ab94e0bcd76105c80544fe41410cbbbd99d40339",
+      "parents": [
+        1042
+      ],
+      "comparison_pr": 1042,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_defectus_adelici"
+      ],
+      "tests": [
+        "tests/test_principia_defectus_adelici.py"
+      ]
+    },
+    "1045": {
+      "head": "e74894c9a7ea490025d4b3c444f1ae3c359b5abe",
+      "base": "5dca9f14f330e9dbe84d3ed90bfe9b72ccc5c905",
+      "parents": [
+        1043
+      ],
+      "comparison_pr": 1043,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_genesis_observatoris"
+      ],
+      "tests": [
+        "tests/test_principia_genesis_observatoris.py"
+      ]
+    },
+    "1046": {
+      "head": "a35495ffccc1fdd65e026379647059d37767c0f1",
+      "base": "55f34990600f9307b3a021eda1ab3ccd28b99805",
+      "parents": [
+        1044
+      ],
+      "comparison_pr": 1044,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_impulsus_adelici"
+      ],
+      "tests": [
+        "tests/test_principia_impulsus_adelici.py"
+      ]
+    },
+    "1047": {
+      "head": "d7baa592b6966e5e7798fcfb468d1681fd777482",
+      "base": "e530ad5e7198a63b5e6f97c46e296636cfc68b4c",
+      "parents": [
+        1041
+      ],
+      "comparison_pr": 1041,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_radicum_perturbatarum"
+      ],
+      "tests": [
+        "tests/test_principia_radicum_perturbatarum.py"
+      ]
+    },
+    "1048": {
+      "head": "2f248819ad02e533922803c68c246ba426a3837d",
+      "base": "e74894c9a7ea490025d4b3c444f1ae3c359b5abe",
+      "parents": [
+        1045
+      ],
+      "comparison_pr": 1045,
+      "files": 10,
+      "packets": [
+        "research/2026-12-24/principia_memoriae_originis"
+      ],
+      "tests": [
+        "tests/test_principia_memoriae_originis.py"
+      ]
+    },
+    "1049": {
+      "head": "c2bbe1781bbaa41444a1b13034dbfce7760fb39a",
+      "base": "d7baa592b6966e5e7798fcfb468d1681fd777482",
+      "parents": [
+        1047
+      ],
+      "comparison_pr": 1047,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_holonomiae_arithmeticae"
+      ],
+      "tests": [
+        "tests/test_principia_holonomiae_arithmeticae.py"
+      ]
+    },
+    "1050": {
+      "head": "751d9c7f4edb4da75146e6ac6d6ffba8e7393c44",
+      "base": "2f248819ad02e533922803c68c246ba426a3837d",
+      "parents": [
+        1048
+      ],
+      "comparison_pr": 1048,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_fibrae_originis"
+      ],
+      "tests": [
+        "tests/test_principia_fibrae_originis.py"
+      ]
+    },
+    "1051": {
+      "head": "62d8d0bcb50444533a1154139d06daad229dd312",
+      "base": "751d9c7f4edb4da75146e6ac6d6ffba8e7393c44",
+      "parents": [
+        1050
+      ],
+      "comparison_pr": 1050,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_resonantiae_talismanis"
+      ],
+      "tests": [
+        "tests/test_principia_resonantiae_talismanis.py"
+      ]
+    },
+    "1052": {
+      "head": "44106b34a526a6c0e4792221e7c3d0a76af1e9a4",
+      "base": "c2bbe1781bbaa41444a1b13034dbfce7760fb39a",
+      "parents": [
+        1049
+      ],
+      "comparison_pr": 1049,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_curvaturae_arithmeticae"
+      ],
+      "tests": [
+        "tests/test_principia_curvaturae_arithmeticae.py"
+      ]
+    },
+    "1053": {
+      "head": "e0319f641f4f7467d80e8a0dc5dc20e978a79d80",
+      "base": "62d8d0bcb50444533a1154139d06daad229dd312",
+      "parents": [
+        1051
+      ],
+      "comparison_pr": 1051,
+      "files": 9,
+      "packets": [
+        "research/2026-12-24/principia_exhaustionis_resonantiae"
+      ],
+      "tests": [
+        "tests/test_principia_exhaustionis_resonantiae.py"
+      ]
+    },
+    "1054": {
+      "head": "cebf32f69ac753f79f44bbad164e481f3a621eb9",
+      "base": "44106b34a526a6c0e4792221e7c3d0a76af1e9a4",
+      "parents": [
+        1052
+      ],
+      "comparison_pr": 1052,
+      "files": 9,
+      "packets": [
+        "research/2026-12-25/principia_nexus_vacui"
+      ],
+      "tests": [
+        "tests/test_principia_nexus_vacui.py"
+      ]
+    },
+    "1055": {
+      "head": "56762d4481e0de4b5dc3d44e25c25c1274ab0d1d",
+      "base": "cebf32f69ac753f79f44bbad164e481f3a621eb9",
+      "parents": [
+        1054
+      ],
+      "comparison_pr": 1054,
+      "files": 8,
+      "packets": [
+        "research/2026-12-25/principia_geometriae_invariantis"
+      ],
+      "tests": [
+        "tests/test_principia_geometriae_invariantis.py"
+      ]
+    },
+    "1056": {
+      "head": "53fe8e54c5a49ec87fd8121f2f48e8ac4959bcf5",
+      "base": "e0319f641f4f7467d80e8a0dc5dc20e978a79d80",
+      "parents": [
+        1053
+      ],
+      "comparison_pr": 1053,
+      "files": 9,
+      "packets": [
+        "research/2026-12-25/principia_cohaerentiae_primariae"
+      ],
+      "tests": [
+        "tests/test_principia_cohaerentiae_primariae.py"
+      ]
+    },
+    "1057": {
+      "head": "ef86a16cd33af2ef38854164ae42fe9308bcd4ed",
+      "base": "a35495ffccc1fdd65e026379647059d37767c0f1",
+      "parents": [
+        1046
+      ],
+      "comparison_pr": 1046,
+      "files": 9,
+      "packets": [
+        "research/2026-12-25/principia_gammae_computationalis"
+      ],
+      "tests": [
+        "tests/test_principia_gammae_computationalis.py"
+      ]
+    },
+    "1058": {
+      "head": "d534ea4fdf29c4af5fabc46535804853d954f88e",
+      "base": "ef86a16cd33af2ef38854164ae42fe9308bcd4ed",
+      "parents": [
+        1057
+      ],
+      "comparison_pr": 1057,
+      "files": 9,
+      "packets": [
+        "research/2026-12-25/principia_dissipationis_gammae"
+      ],
+      "tests": [
+        "tests/test_principia_dissipationis_gammae.py"
+      ]
+    },
+    "1059": {
+      "head": "f6fdea61a9d004bd074854dd5c133ba9dad32f2f",
+      "base": "53fe8e54c5a49ec87fd8121f2f48e8ac4959bcf5",
+      "parents": [
+        1056
+      ],
+      "comparison_pr": 1056,
+      "files": 9,
+      "packets": [
+        "research/2026-12-25/principia_chromodynamices_arithmeticae"
+      ],
+      "tests": [
+        "tests/test_principia_chromodynamices_arithmeticae.py"
+      ]
+    },
+    "1060": {
+      "head": "2ecbf25b0ec38b3fb5a9b6bb97a71ce900bdb9d4",
+      "base": "56762d4481e0de4b5dc3d44e25c25c1274ab0d1d",
+      "parents": [
+        1055
+      ],
+      "comparison_pr": 1055,
+      "files": 8,
+      "packets": [
+        "research/2026-12-25/principia_ancorae_relativae"
+      ],
+      "tests": [
+        "tests/test_principia_ancorae_relativae.py"
+      ]
+    },
+    "1061": {
+      "head": "2bd87d84636970ce7e493c7e9502ca85e0a52dd9",
+      "base": "08c107e1c8d963841d947a23213c4764640798c1",
+      "parents": [],
+      "comparison_pr": 0,
+      "files": 129,
+      "packets": [
+        "research/2026-12-25/principia_scalae"
+      ],
+      "tests": [
+        "tests/test_principia_aequivalentiae_geodesicae.py",
+        "tests/test_principia_aphexi_arithmetici.py",
+        "tests/test_principia_attentionis_permutativae.py",
+        "tests/test_principia_capitalis_praedictivi.py",
+        "tests/test_principia_cofactoris_nonnatalis.py",
+        "tests/test_principia_compensationis_absolutae.py",
+        "tests/test_principia_conicae_causalis.py",
+        "tests/test_principia_correspondentiae_aureae.py",
+        "tests/test_principia_dissipationis_collisionum.py",
+        "tests/test_principia_foliorum_conicorum.py",
+        "tests/test_principia_geminitatis_primariae.py",
+        "tests/test_principia_genesis_arithmeticae.py",
+        "tests/test_principia_interferentiae_rotorum.py",
+        "tests/test_principia_latitudinis_primariae.py",
+        "tests/test_principia_olei_bernoulliani.py",
+        "tests/test_principia_poli_polorum.py",
+        "tests/test_principia_praevisionis_causalis.py",
+        "tests/test_principia_residui_praedictivi.py",
+        "tests/test_principia_resolutionis_numeratorum.py",
+        "tests/test_principia_scalae.py",
+        "tests/test_principia_scalae_descent.py",
+        "tests/test_principia_scalae_sortes.py",
+        "tests/test_principia_transductionis_adelicae.py",
+        "tests/test_principia_transgressionis_primariae.py",
+        "tests/test_principia_transitus_geminorum.py"
+      ]
+    },
+    "1062": {
+      "head": "f7ed8039e46b109dbdfa9b894bfed86c03b40bec",
+      "base": "2ecbf25b0ec38b3fb5a9b6bb97a71ce900bdb9d4",
+      "parents": [
+        1060
+      ],
+      "comparison_pr": 1060,
+      "files": 8,
+      "packets": [
+        "research/2026-12-25/principia_continuationis_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_continuationis_causalis.py"
+      ]
+    },
+    "1063": {
+      "head": "32bc22e294ebfbfdf3a9ebcabf96ee2b3d7c87ea",
+      "base": "f7ed8039e46b109dbdfa9b894bfed86c03b40bec",
+      "parents": [
+        1062
+      ],
+      "comparison_pr": 1062,
+      "files": 8,
+      "packets": [
+        "research/2026-12-25/principia_resonantiae_continuationis"
+      ],
+      "tests": [
+        "tests/test_principia_resonantiae_continuationis.py"
+      ]
+    },
+    "1064": {
+      "head": "ccaf11d67254cfa33a24de64a66e802ce4be56c7",
+      "base": "d534ea4fdf29c4af5fabc46535804853d954f88e",
+      "parents": [
+        1058
+      ],
+      "comparison_pr": 1058,
+      "files": 10,
+      "packets": [
+        "research/2026-12-25/principia_attentionis_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_attentionis_causalis.py"
+      ]
+    },
+    "1065": {
+      "head": "cbd26e589849322070e734608549545714cac358",
+      "base": "ccaf11d67254cfa33a24de64a66e802ce4be56c7",
+      "parents": [
+        1064
+      ],
+      "comparison_pr": 1064,
+      "files": 10,
+      "packets": [
+        "research/2026-12-25/principia_viatoris"
+      ],
+      "tests": [
+        "tests/test_principia_viatoris.py"
+      ]
+    },
+    "1066": {
+      "head": "4f5670cffa082cbc09b9e945c19bc2f8fa45cc7a",
+      "base": "32bc22e294ebfbfdf3a9ebcabf96ee2b3d7c87ea",
+      "parents": [
+        1063
+      ],
+      "comparison_pr": 1063,
+      "files": 14,
+      "packets": [
+        "research/2026-12-25/principia_gradationis_arithmeticae"
+      ],
+      "tests": [
+        "tests/test_principia_gradationis_arithmeticae.py"
+      ]
+    },
+    "1067": {
+      "head": "186a4f320f5ea1725d410d7169c7347af57f5693",
+      "base": "cbd26e589849322070e734608549545714cac358",
+      "parents": [
+        1065
+      ],
+      "comparison_pr": 1065,
+      "files": 10,
+      "packets": [
+        "research/2026-12-25/principia_navigationis_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_navigationis_causalis.py"
+      ]
+    },
+    "1068": {
+      "head": "37b02f536f2238746ca680debd6214523044e788",
+      "base": "4f5670cffa082cbc09b9e945c19bc2f8fa45cc7a",
+      "parents": [
+        1066
+      ],
+      "comparison_pr": 1066,
+      "files": 9,
+      "packets": [
+        "research/2026-12-25/principia_transitionis_gradatae"
+      ],
+      "tests": [
+        "tests/test_principia_transitionis_gradatae.py"
+      ]
+    },
+    "1069": {
+      "head": "e389bb061795dbb0c1d7f7e6977a1fe26fae84fb",
+      "base": "186a4f320f5ea1725d410d7169c7347af57f5693",
+      "parents": [
+        1067
+      ],
+      "comparison_pr": 1067,
+      "files": 10,
+      "packets": [
+        "research/2026-12-25/principia_quietis_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_quietis_causalis.py"
+      ]
+    },
+    "1070": {
+      "head": "a69e31287201ad6384dad0c152eac640a09f795b",
+      "base": "37b02f536f2238746ca680debd6214523044e788",
+      "parents": [
+        1068
+      ],
+      "comparison_pr": 1068,
+      "files": 9,
+      "packets": [
+        "research/2026-12-25/principia_nuclei_primitivi"
+      ],
+      "tests": [
+        "tests/test_principia_nuclei_primitivi.py"
+      ]
+    },
+    "1071": {
+      "head": "4c6d603d8601854c4ed6fd856df40eb0b13a718b",
+      "base": "a69e31287201ad6384dad0c152eac640a09f795b",
+      "parents": [
+        1070
+      ],
+      "comparison_pr": 1070,
+      "files": 9,
+      "packets": [
+        "research/2026-12-25/principia_caloris_successoris"
+      ],
+      "tests": [
+        "tests/test_principia_caloris_successoris.py"
+      ]
+    },
+    "1072": {
+      "head": "e5bce50c081cff06350aa390b1b9b4371da6f519",
+      "base": "4c6d603d8601854c4ed6fd856df40eb0b13a718b",
+      "parents": [
+        1071
+      ],
+      "comparison_pr": 1071,
+      "files": 9,
+      "packets": [
+        "research/2026-12-25/principia_ramificationis_eisensteinianae"
+      ],
+      "tests": [
+        "tests/test_principia_ramificationis_eisensteinianae.py"
+      ]
+    },
+    "1073": {
+      "head": "96f519d98cd846e3894a8919c7e0130c88eeaa87",
+      "base": "e5bce50c081cff06350aa390b1b9b4371da6f519",
+      "parents": [
+        1072
+      ],
+      "comparison_pr": 1072,
+      "files": 19,
+      "packets": [
+        "research/2026-12-25/principia_innovationis_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_innovationis_causalis.py"
+      ]
+    },
+    "1074": {
+      "head": "3db1ed63029234961fb8b3574a762a9da133401a",
+      "base": "96f519d98cd846e3894a8919c7e0130c88eeaa87",
+      "parents": [
+        1073
+      ],
+      "comparison_pr": 1073,
+      "files": 32,
+      "packets": [
+        "research/2026-12-25/principia_circulationis_relativae"
+      ],
+      "tests": [
+        "tests/test_principia_circulationis_relativae.py"
+      ]
+    },
+    "1075": {
+      "head": "bbe9b404672d5abdb9dd656de48a434d8f2a8bc6",
+      "base": "e389bb061795dbb0c1d7f7e6977a1fe26fae84fb",
+      "parents": [
+        1069
+      ],
+      "comparison_pr": 1069,
+      "files": 11,
+      "packets": [
+        "research/2026-12-25/principia_exhaustionis_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_exhaustionis_causalis.py"
+      ]
+    },
+    "1076": {
+      "head": "981518a3d729ebc733d9d80379f54743779300e8",
+      "base": "3db1ed63029234961fb8b3574a762a9da133401a",
+      "parents": [
+        1074
+      ],
+      "comparison_pr": 1074,
+      "files": 10,
+      "packets": [
+        "research/2026-12-25/principia_permeabilitatis_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_permeabilitatis_causalis.py"
+      ]
+    },
+    "1077": {
+      "head": "f8c374aaa91b5d4605429e61c57f617501700fad",
+      "base": "bbe9b404672d5abdb9dd656de48a434d8f2a8bc6",
+      "parents": [
+        1075
+      ],
+      "comparison_pr": 1075,
+      "files": 11,
+      "packets": [
+        "research/2026-12-25/principia_immunitatis_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_immunitatis_causalis.py"
+      ]
+    },
+    "1078": {
+      "head": "68bc64ebab7034f16d7677aba77efc39c0aa7ce0",
+      "base": "981518a3d729ebc733d9d80379f54743779300e8",
+      "parents": [
+        1076
+      ],
+      "comparison_pr": 1076,
+      "files": 12,
+      "packets": [
+        "research/2026-12-25/principia_collisionis_membranarum"
+      ],
+      "tests": [
+        "tests/test_principia_collisionis_membranarum.py"
+      ]
+    },
+    "1079": {
+      "head": "257ed2af473de206b9942c0f9ddca51c012b8eba",
+      "base": "f8c374aaa91b5d4605429e61c57f617501700fad",
+      "parents": [
+        1077
+      ],
+      "comparison_pr": 1077,
+      "files": 11,
+      "packets": [
+        "research/2026-12-25/principia_recurrentiae_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_recurrentiae_causalis.py"
+      ]
+    },
+    "1080": {
+      "head": "16e6fc644f55ed767984aa99fcb1a4c873c1518a",
+      "base": "257ed2af473de206b9942c0f9ddca51c012b8eba",
+      "parents": [
+        1079
+      ],
+      "comparison_pr": 1079,
+      "files": 11,
+      "packets": [
+        "research/2026-12-25/principia_impetus_observatoris"
+      ],
+      "tests": [
+        "tests/test_principia_impetus_observatoris.py"
+      ]
+    },
+    "1081": {
+      "head": "61c49e21b1ac9c2d128dbbde2c253c9f5bd520b4",
+      "base": "16e6fc644f55ed767984aa99fcb1a4c873c1518a",
+      "parents": [
+        1080
+      ],
+      "comparison_pr": 1080,
+      "files": 11,
+      "packets": [
+        "research/2026-12-25/principia_reactionis_absolutae"
+      ],
+      "tests": [
+        "tests/test_principia_reactionis_absolutae.py"
+      ]
+    },
+    "1082": {
+      "head": "e3ceb9cd74a857a1dc7dca8d22768568005548f8",
+      "base": "61c49e21b1ac9c2d128dbbde2c253c9f5bd520b4",
+      "parents": [
+        1081
+      ],
+      "comparison_pr": 1081,
+      "files": 11,
+      "packets": [
+        "research/2026-12-25/principia_expositionis_nativae"
+      ],
+      "tests": [
+        "tests/test_principia_expositionis_nativae.py"
+      ]
+    },
+    "1083": {
+      "head": "a829c7757a4267693bea02e8234528a434756bc6",
+      "base": "e3ceb9cd74a857a1dc7dca8d22768568005548f8",
+      "parents": [
+        1082
+      ],
+      "comparison_pr": 1082,
+      "files": 11,
+      "packets": [
+        "research/2026-12-25/principia_supportus_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_supportus_causalis.py"
+      ]
+    },
+    "1084": {
+      "head": "bf2e0d4d706fc9afcdc9703fab645a8bc4b8d62d",
+      "base": "a829c7757a4267693bea02e8234528a434756bc6",
+      "parents": [
+        1083
+      ],
+      "comparison_pr": 1083,
+      "files": 11,
+      "packets": [
+        "research/2026-12-25/principia_connexionis_observatorum"
+      ],
+      "tests": [
+        "tests/test_principia_connexionis_observatorum.py"
+      ]
+    },
+    "1085": {
+      "head": "dc3f3ac2fd775ebb72c5ef7a1ef95052a3e53679",
+      "base": "bf2e0d4d706fc9afcdc9703fab645a8bc4b8d62d",
+      "parents": [
+        1084
+      ],
+      "comparison_pr": 1084,
+      "files": 11,
+      "packets": [
+        "research/2026-12-25/principia_horologiorum_geminorum"
+      ],
+      "tests": [
+        "tests/test_principia_horologiorum_geminorum.py"
+      ]
+    },
+    "1086": {
+      "head": "8160be0829ba214040c338416913b964e364a118",
+      "base": "dc3f3ac2fd775ebb72c5ef7a1ef95052a3e53679",
+      "parents": [
+        1085
+      ],
+      "comparison_pr": 1085,
+      "files": 11,
+      "packets": [
+        "research/2026-12-25/principia_cyclotomiae_geminae"
+      ],
+      "tests": [
+        "tests/test_principia_cyclotomiae_geminae.py"
+      ]
+    },
+    "1087": {
+      "head": "5695bdb55578794656185543757dddce5185b969",
+      "base": "8160be0829ba214040c338416913b964e364a118",
+      "parents": [
+        1086
+      ],
+      "comparison_pr": 1086,
+      "files": 11,
+      "packets": [
+        "research/2026-12-25/principia_cohaerentiae_cyclotomicae"
+      ],
+      "tests": [
+        "tests/test_principia_cohaerentiae_cyclotomicae.py"
+      ]
+    },
+    "1088": {
+      "head": "37a6c44ff7ea60264baa56984d6ef5d9e1c897a0",
+      "base": "5695bdb55578794656185543757dddce5185b969",
+      "parents": [
+        1087
+      ],
+      "comparison_pr": 1087,
+      "files": 11,
+      "packets": [
+        "research/2026-12-26/principia_compensationis_triplicis"
+      ],
+      "tests": [
+        "tests/test_principia_compensationis_triplicis.py"
+      ]
+    },
+    "1089": {
+      "head": "4db4eebdbbae81d2375a28ea31f695a9fc601c55",
+      "base": "37a6c44ff7ea60264baa56984d6ef5d9e1c897a0",
+      "parents": [
+        1088
+      ],
+      "comparison_pr": 1088,
+      "files": 11,
+      "packets": [
+        "research/2026-12-26/principia_horologiorum_coniugatorum"
+      ],
+      "tests": [
+        "tests/test_principia_horologiorum_coniugatorum.py"
+      ]
+    },
+    "1090": {
+      "head": "4e103e0bb1797f974404b5ca143c035de679be07",
+      "base": "4db4eebdbbae81d2375a28ea31f695a9fc601c55",
+      "parents": [
+        1089
+      ],
+      "comparison_pr": 1089,
+      "files": 11,
+      "packets": [
+        "research/2026-12-26/principia_defectus_chronologici"
+      ],
+      "tests": [
+        "tests/test_principia_defectus_chronologici.py"
+      ]
+    },
+    "1091": {
+      "head": "69c1681003d1133cc1e5e1a3fe6a6ac744f0056b",
+      "base": "4e103e0bb1797f974404b5ca143c035de679be07",
+      "parents": [
+        1090
+      ],
+      "comparison_pr": 1090,
+      "files": 11,
+      "packets": [
+        "research/2026-12-26/principia_aperturae_ancestralis"
+      ],
+      "tests": [
+        "tests/test_principia_aperturae_ancestralis.py"
+      ]
+    },
+    "1092": {
+      "head": "66a231f46d0f00625164d006b99d3ba48e3afad5",
+      "base": "69c1681003d1133cc1e5e1a3fe6a6ac744f0056b",
+      "parents": [
+        1091
+      ],
+      "comparison_pr": 1091,
+      "files": 11,
+      "packets": [
+        "research/2026-12-26/principia_rigiditatis_angularis"
+      ],
+      "tests": [
+        "tests/test_principia_rigiditatis_angularis.py"
+      ]
+    },
+    "1093": {
+      "head": "a23f38194bb3b695d630694637d7c8f43ee4ac70",
+      "base": "66a231f46d0f00625164d006b99d3ba48e3afad5",
+      "parents": [
+        1092
+      ],
+      "comparison_pr": 1092,
+      "files": 44,
+      "packets": [
+        "research/2026-12-26/principia_convolutionis_causalis",
+        "research/2026-12-26/principia_fractalis_adelici",
+        "research/2026-12-26/principia_geminorum_resonantiae",
+        "research/2026-12-26/principia_origamatis_arithmetici",
+        "research/2026-12-26/principia_solenoidis_adelici"
+      ],
+      "tests": [
+        "tests/test_principia_convolutionis_causalis.py",
+        "tests/test_principia_cycle_aperture.py",
+        "tests/test_principia_fractalis_adelici.py",
+        "tests/test_principia_origamatis_arithmetici.py",
+        "tests/test_principia_solenoidis_adelici.py"
+      ]
+    },
+    "1094": {
+      "head": "b45c0979f840b9d249f3eb8be2f21c1757d66cb2",
+      "base": "8160be0829ba214040c338416913b964e364a118",
+      "parents": [
+        1086
+      ],
+      "comparison_pr": 1086,
+      "files": 12,
+      "packets": [
+        "research/2026-12-26/principia_emissionis_spectralis"
+      ],
+      "tests": [
+        "tests/test_principia_emissionis_spectralis.py"
+      ]
+    },
+    "1095": {
+      "head": "531be63402ce10a4d30b539ed36099a5b99de517",
+      "base": "b45c0979f840b9d249f3eb8be2f21c1757d66cb2",
+      "parents": [
+        1094
+      ],
+      "comparison_pr": 1094,
+      "files": 12,
+      "packets": [
+        "research/2026-12-26/principia_interactionis_spectralis"
+      ],
+      "tests": [
+        "tests/test_principia_interactionis_spectralis.py"
+      ]
+    },
+    "1096": {
+      "head": "1539e1bcf99fb1ea2e68815bd3cfe49108bd70f0",
+      "base": "a23f38194bb3b695d630694637d7c8f43ee4ac70",
+      "parents": [
+        1093
+      ],
+      "comparison_pr": 1093,
+      "files": 10,
+      "packets": [
+        "research/2026-12-26/principia_convolutionis_ternariae"
+      ],
+      "tests": [
+        "tests/test_principia_convolutionis_ternariae.py"
+      ]
+    },
+    "1097": {
+      "head": "fc6a013ed528de4181c65474773fa1f681a65386",
+      "base": "a23f38194bb3b695d630694637d7c8f43ee4ac70",
+      "parents": [
+        1093
+      ],
+      "comparison_pr": 1093,
+      "files": 20,
+      "packets": [
+        "research/2026-12-26/principia_iterationis_gammae"
+      ],
+      "tests": [
+        "tests/test_principia_iterationis_gammae.py"
+      ]
+    },
+    "1098": {
+      "head": "d2ecec549b562e13822eb41f5c71338f225a3339",
+      "base": "531be63402ce10a4d30b539ed36099a5b99de517",
+      "parents": [
+        1095
+      ],
+      "comparison_pr": 1095,
+      "files": 12,
+      "packets": [
+        "research/2026-12-26/principia_rigiditatis_spectralis"
+      ],
+      "tests": [
+        "tests/test_principia_rigiditatis_spectralis.py"
+      ]
+    },
+    "1099": {
+      "head": "7e0ac23c9031e6e6121948472fbda07707bc45b2",
+      "base": "1539e1bcf99fb1ea2e68815bd3cfe49108bd70f0",
+      "parents": [
+        1096
+      ],
+      "comparison_pr": 1096,
+      "files": 10,
+      "packets": [
+        "research/2026-12-26/principia_sceleti_arithmetici"
+      ],
+      "tests": [
+        "tests/test_principia_sceleti_arithmetici.py"
+      ]
+    },
+    "1100": {
+      "head": "0419c60dbadcf0babdd38ba025e090f3a734202e",
+      "base": "fc6a013ed528de4181c65474773fa1f681a65386",
+      "parents": [
+        1097
+      ],
+      "comparison_pr": 1097,
+      "files": 9,
+      "packets": [
+        "research/2026-12-26/principia_graduum_arithmeticorum"
+      ],
+      "tests": [
+        "tests/test_principia_graduum_arithmeticorum.py"
+      ]
+    },
+    "1101": {
+      "head": "d12b3ccd63bb40d4d7e1e8f02bf599c0984e4f00",
+      "base": "d2ecec549b562e13822eb41f5c71338f225a3339",
+      "parents": [
+        1098
+      ],
+      "comparison_pr": 1098,
+      "files": 15,
+      "packets": [
+        "research/2026-12-26/principia_reactivationis_spectralis"
+      ],
+      "tests": [
+        "tests/test_principia_reactivationis_spectralis.py"
+      ]
+    },
+    "1102": {
+      "head": "deb05e0bb4f7d15f7400dea3d4d085fe5500e174",
+      "base": "0419c60dbadcf0babdd38ba025e090f3a734202e",
+      "parents": [
+        1100
+      ],
+      "comparison_pr": 1100,
+      "files": 12,
+      "packets": [
+        "research/2026-12-26/principia_transitionis_ramorum"
+      ],
+      "tests": [
+        "tests/test_principia_transitionis_ramorum.py"
+      ]
+    },
+    "1103": {
+      "head": "e074b33df7dba58bd72c4e89107190abd95c0a9c",
+      "base": "7e0ac23c9031e6e6121948472fbda07707bc45b2",
+      "parents": [
+        1099
+      ],
+      "comparison_pr": 1099,
+      "files": 8,
+      "packets": [
+        "research/2026-12-26/principia_connectivitatis_ternariae"
+      ],
+      "tests": [
+        "tests/test_principia_connectivitatis_ternariae.py"
+      ]
+    },
+    "1104": {
+      "head": "4c4295e9c2053aaa2de01e312b430117f205c955",
+      "base": "deb05e0bb4f7d15f7400dea3d4d085fe5500e174",
+      "parents": [
+        1102
+      ],
+      "comparison_pr": 1102,
+      "files": 14,
+      "packets": [
+        "research/2026-12-26/principia_confluentiae_ramorum"
+      ],
+      "tests": [
+        "tests/test_principia_confluentiae_ramorum.py"
+      ]
+    },
+    "1105": {
+      "head": "60cd8b1183087d8353869fefd2c704273a8c6797",
+      "base": "d12b3ccd63bb40d4d7e1e8f02bf599c0984e4f00",
+      "parents": [
+        1101
+      ],
+      "comparison_pr": 1101,
+      "files": 12,
+      "packets": [
+        "research/2026-12-26/principia_potestatis_spectralis"
+      ],
+      "tests": [
+        "tests/test_principia_potestatis_spectralis.py"
+      ]
+    },
+    "1106": {
+      "head": "6c4292d0ba5e50af97fccd92c05498db3aade0be",
+      "base": "e074b33df7dba58bd72c4e89107190abd95c0a9c",
+      "parents": [
+        1103
+      ],
+      "comparison_pr": 1103,
+      "files": 8,
+      "packets": [
+        "research/2026-12-26/principia_dissipationis_bipolaris"
+      ],
+      "tests": [
+        "tests/test_principia_dissipationis_bipolaris.py"
+      ]
+    },
+    "1107": {
+      "head": "c8d6beca09e300656990b7253e279186f3dc34f3",
+      "base": "60cd8b1183087d8353869fefd2c704273a8c6797",
+      "parents": [
+        1105
+      ],
+      "comparison_pr": 1105,
+      "files": 12,
+      "packets": [
+        "research/2026-12-26/principia_convolutionis_pascalianae"
+      ],
+      "tests": [
+        "tests/test_principia_convolutionis_pascalianae.py"
+      ]
+    },
+    "1108": {
+      "head": "651438874de5af551cd3b7093b4218c50f4515c7",
+      "base": "6c4292d0ba5e50af97fccd92c05498db3aade0be",
+      "parents": [
+        1106
+      ],
+      "comparison_pr": 1106,
+      "files": 8,
+      "packets": [
+        "research/2026-12-26/principia_pingpong_arithmetici"
+      ],
+      "tests": [
+        "tests/test_principia_pingpong_arithmetici.py"
+      ]
+    },
+    "1109": {
+      "head": "cbfc1642a503536d80e01b450bc90b9b8a76a7ac",
+      "base": "4c4295e9c2053aaa2de01e312b430117f205c955",
+      "parents": [
+        1104
+      ],
+      "comparison_pr": 1104,
+      "files": 11,
+      "packets": [
+        "research/2026-12-26/principia_reciprocitatis_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_reciprocitatis_causalis.py"
+      ]
+    },
+    "1110": {
+      "head": "17e3127b66417c38235a58d7a53795f82e195307",
+      "base": "c8d6beca09e300656990b7253e279186f3dc34f3",
+      "parents": [
+        1107
+      ],
+      "comparison_pr": 1107,
+      "files": 12,
+      "packets": [
+        "research/2026-12-26/principia_couplationis_cyclotomicae"
+      ],
+      "tests": [
+        "tests/test_principia_couplationis_cyclotomicae.py"
+      ]
+    },
+    "1111": {
+      "head": "f14e20d43822cc12229e0cde3978f03a6f786d56",
+      "base": "cbfc1642a503536d80e01b450bc90b9b8a76a7ac",
+      "parents": [
+        1109
+      ],
+      "comparison_pr": 1109,
+      "files": 9,
+      "packets": [
+        "research/2026-12-26/principia_polorum_virtualium"
+      ],
+      "tests": [
+        "tests/test_principia_polorum_virtualium.py"
+      ]
+    },
+    "1112": {
+      "head": "aefb1139a58307f3e0b460de1f86c6f7c0547137",
+      "base": "651438874de5af551cd3b7093b4218c50f4515c7",
+      "parents": [
+        1108
+      ],
+      "comparison_pr": 1108,
+      "files": 9,
+      "packets": [
+        "research/2026-12-26/principia_limitis_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_limitis_causalis.py"
+      ]
+    },
+    "1113": {
+      "head": "e223326a6472a3c70cad5e6adff892ac85732fbf",
+      "base": "17e3127b66417c38235a58d7a53795f82e195307",
+      "parents": [
+        1110
+      ],
+      "comparison_pr": 1110,
+      "files": 11,
+      "packets": [
+        "research/2026-12-26/principia_coercivitatis_regenerativae"
+      ],
+      "tests": [
+        "tests/test_principia_coercivitatis_regenerativae.py"
+      ]
+    },
+    "1114": {
+      "head": "efebe51f9a4cb58ae396e6405cef41bbb9835252",
+      "base": "e223326a6472a3c70cad5e6adff892ac85732fbf",
+      "parents": [
+        1113
+      ],
+      "comparison_pr": 1113,
+      "files": 12,
+      "packets": [
+        "research/2026-12-26/principia_mergeris_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_mergeris_causalis.py"
+      ]
+    },
+    "1115": {
+      "head": "52b10f0bf7964d80a05f52fc133c9b0c8efe770f",
+      "base": "aefb1139a58307f3e0b460de1f86c6f7c0547137",
+      "parents": [
+        1112
+      ],
+      "comparison_pr": 1112,
+      "files": 8,
+      "packets": [
+        "research/2026-12-26/principia_totientis_signatae"
+      ],
+      "tests": [
+        "tests/test_principia_totientis_signatae.py"
+      ]
+    },
+    "1116": {
+      "head": "3dd866d8e14b20325f1c55c8331c963f1a07f816",
+      "base": "efebe51f9a4cb58ae396e6405cef41bbb9835252",
+      "parents": [
+        1114
+      ],
+      "comparison_pr": 1114,
+      "files": 9,
+      "packets": [
+        "research/2026-12-26/principia_polorum_regenerativorum"
+      ],
+      "tests": [
+        "tests/test_principia_polorum_regenerativorum.py"
+      ]
+    },
+    "1117": {
+      "head": "8e7eb3b68168b5639725c2c9122b38e9f1a87d57",
+      "base": "f14e20d43822cc12229e0cde3978f03a6f786d56",
+      "parents": [
+        1111
+      ],
+      "comparison_pr": 1111,
+      "files": 9,
+      "packets": [
+        "research/2026-12-26/principia_dualitatis_observatoris"
+      ],
+      "tests": [
+        "tests/test_principia_dualitatis_observatoris.py"
+      ]
+    },
+    "1118": {
+      "head": "d9e0dfbd40cc15b55534b6999fdc33ddaa84b21b",
+      "base": "52b10f0bf7964d80a05f52fc133c9b0c8efe770f",
+      "parents": [
+        1115
+      ],
+      "comparison_pr": 1115,
+      "files": 8,
+      "packets": [
+        "research/2026-12-26/principia_gaussianae_transportationis"
+      ],
+      "tests": [
+        "tests/test_principia_gaussianae_transportationis.py"
+      ]
+    },
+    "1119": {
+      "head": "d57bc0909484901af05f0e380023209ccf3a818b",
+      "base": "8e7eb3b68168b5639725c2c9122b38e9f1a87d57",
+      "parents": [
+        1117
+      ],
+      "comparison_pr": 1117,
+      "files": 9,
+      "packets": [
+        "research/2026-12-26/principia_maximitatis_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_maximitatis_causalis.py"
+      ]
+    },
+    "1120": {
+      "head": "c554a5ea4f73c1eae5705d030b99485785b92012",
+      "base": "3dd866d8e14b20325f1c55c8331c963f1a07f816",
+      "parents": [
+        1116
+      ],
+      "comparison_pr": 1116,
+      "files": 26,
+      "packets": [
+        "research/2026-12-26/principia_synthesis_arithmeticae"
+      ],
+      "tests": [
+        "tests/test_principia_synthesis_arithmeticae.py"
+      ]
+    },
+    "1121": {
+      "head": "5b57a7a86bb3c0b13624aa8d8516ddd5a7355159",
+      "base": "d9e0dfbd40cc15b55534b6999fdc33ddaa84b21b",
+      "parents": [
+        1118
+      ],
+      "comparison_pr": 1118,
+      "files": 8,
+      "packets": [
+        "research/2026-12-26/principia_renormalizationis_fibonaccianae"
+      ],
+      "tests": [
+        "tests/test_principia_renormalizationis_fibonaccianae.py"
+      ]
+    },
+    "1122": {
+      "head": "60868c626782de89023a93e02cce9f6e084178a8",
+      "base": "d57bc0909484901af05f0e380023209ccf3a818b",
+      "parents": [
+        1119
+      ],
+      "comparison_pr": 1119,
+      "files": 9,
+      "packets": [
+        "research/2026-12-26/principia_gradationis_fermionicae"
+      ],
+      "tests": [
+        "tests/test_principia_gradationis_fermionicae.py"
+      ]
+    },
+    "1123": {
+      "head": "d51c8f513f4f6af1f0089200123dc7ab972b5f82",
+      "base": "5b57a7a86bb3c0b13624aa8d8516ddd5a7355159",
+      "parents": [
+        1121
+      ],
+      "comparison_pr": 1121,
+      "files": 9,
+      "packets": [
+        "research/2026-12-26/principia_cordarum_arithmeticarum"
+      ],
+      "tests": [
+        "tests/test_principia_cordarum_arithmeticarum.py"
+      ]
+    },
+    "1124": {
+      "head": "abfe8c46de36a51cbddcc787a0fda90b56bf5b80",
+      "base": "60868c626782de89023a93e02cce9f6e084178a8",
+      "parents": [
+        1122
+      ],
+      "comparison_pr": 1122,
+      "files": 10,
+      "packets": [
+        "research/2026-12-26/principia_electrodynamices_arithmeticae"
+      ],
+      "tests": [
+        "tests/test_principia_electrodynamices_arithmeticae.py"
+      ]
+    },
+    "1125": {
+      "head": "da746b9c2a939ef2bd4dffe6544a28d5d74014bc",
+      "base": "d51c8f513f4f6af1f0089200123dc7ab972b5f82",
+      "parents": [
+        1123
+      ],
+      "comparison_pr": 1123,
+      "files": 10,
+      "packets": [
+        "research/2026-12-26/principia_dimensionis_tertiae_decimae"
+      ],
+      "tests": [
+        "tests/test_principia_dimensionis_tertiae_decimae.py"
+      ]
+    },
+    "1126": {
+      "head": "0213741c431f23b9c8427de36b0d0e1990c04aee",
+      "base": "abfe8c46de36a51cbddcc787a0fda90b56bf5b80",
+      "parents": [
+        1124
+      ],
+      "comparison_pr": 1124,
+      "files": 10,
+      "packets": [
+        "research/2026-12-26/principia_atomorum_arithmeticorum"
+      ],
+      "tests": [
+        "tests/test_principia_atomorum_arithmeticorum.py"
+      ]
+    },
+    "1127": {
+      "head": "778e040986202c8097157806ff248cd3d04ffd91",
+      "base": "da746b9c2a939ef2bd4dffe6544a28d5d74014bc",
+      "parents": [
+        1125
+      ],
+      "comparison_pr": 1125,
+      "files": 11,
+      "packets": [
+        "research/2026-12-26/principia_compensationis_virasorianae"
+      ],
+      "tests": [
+        "tests/test_principia_compensationis_virasorianae.py"
+      ]
+    },
+    "1128": {
+      "head": "9379c0683f50ddc54f5e7363f2545269dae5dad8",
+      "base": "da746b9c2a939ef2bd4dffe6544a28d5d74014bc",
+      "parents": [
+        1125
+      ],
+      "comparison_pr": 1125,
+      "files": 9,
+      "packets": [
+        "research/2026-12-26/principia_reciprocitatis_talismanis"
+      ],
+      "tests": [
+        "tests/test_principia_reciprocitatis_talismanis.py"
+      ]
+    },
+    "1129": {
+      "head": "a84d85200d9ddf8e4505c223751bfa1ba0ecd01d",
+      "base": "0213741c431f23b9c8427de36b0d0e1990c04aee",
+      "parents": [
+        1126
+      ],
+      "comparison_pr": 1126,
+      "files": 10,
+      "packets": [
+        "research/2026-12-26/principia_vacui_epistemici"
+      ],
+      "tests": [
+        "tests/test_principia_vacui_epistemici.py"
+      ]
+    },
+    "1130": {
+      "head": "79da1b911d80a56e99719b96d10d79efbeca2857",
+      "base": "9379c0683f50ddc54f5e7363f2545269dae5dad8",
+      "parents": [
+        1128
+      ],
+      "comparison_pr": 1128,
+      "files": 9,
+      "packets": [
+        "research/2026-12-26/principia_orientationis_mixtae"
+      ],
+      "tests": [
+        "tests/test_principia_orientationis_mixtae.py"
+      ]
+    },
+    "1131": {
+      "head": "cc230a88c45414b093845d45001e0a258b3a799c",
+      "base": "778e040986202c8097157806ff248cd3d04ffd91",
+      "parents": [
+        1127
+      ],
+      "comparison_pr": 1127,
+      "files": 12,
+      "packets": [
+        "research/2026-12-26/principia_sustentationis_virasorianae"
+      ],
+      "tests": [
+        "tests/test_principia_sustentationis_virasorianae.py"
+      ]
+    },
+    "1132": {
+      "head": "6177c6cc77490064e40b2b2bfc2ec66fa20feb3d",
+      "base": "cc230a88c45414b093845d45001e0a258b3a799c",
+      "parents": [
+        1131
+      ],
+      "comparison_pr": 1131,
+      "files": 11,
+      "packets": [
+        "research/2026-12-27/principia_entropiae_reciprocae"
+      ],
+      "tests": [
+        "tests/test_principia_entropiae_reciprocae.py"
+      ]
+    },
+    "1133": {
+      "head": "bc4842e993d3f777408fc4e7173265e68c1f486a",
+      "base": "79da1b911d80a56e99719b96d10d79efbeca2857",
+      "parents": [
+        1130
+      ],
+      "comparison_pr": 1130,
+      "files": 9,
+      "packets": [
+        "research/2026-12-27/principia_reservae_causalis"
+      ],
+      "tests": [
+        "tests/test_principia_reservae_causalis.py"
+      ]
+    }
+  }
+}
