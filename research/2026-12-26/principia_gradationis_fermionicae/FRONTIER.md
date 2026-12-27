@@ -1,0 +1,7 @@
+# Next discriminator: selected boundary, not unconstrained cancellation
+- Reconstruct MC's actual signed minimum-source envelope at each n, with all ties and q. On each clock cube set Pi to precisely selected admissible histories; record degree-changing edge defects (not just their supertrace).
+- Compare canonical cut-edit paths against literal exact ternary/binary phase and Gamma transported full histories. Gauge-only sign flips must preserve predictions; mutation of one mark should fail canonical replay.
+- Certify whether every surviving positive least-counterexample source induces a nonzero signed cumulative boundary in a growing clock window. Null control: negative cycles, actual positive vacuum, infinite noninteger itineraries and PCC's authentic zero-splice-current adversary.
+- A valid sourcewise bound must be uniform in clock, history and q or come with an explicit height-dependent summable bound. A density-zero bank cannot remove an atom. Debt >0 is not contradiction; a hypothetical positive cycle can have E>0 and a divergent orbit can have positive rank debt.
+- Separate three questions: cycle exclusion, escape exclusion, and meromorphic continuation. Neither reciprocal solenoid zeta nor formal rank-refined quotient supplies an analytic continuation or prime Euler product.
+- No RH assumed. The unresolved issue is mathematical (no proven coercive bridge), not a missing numerical confirmation.
