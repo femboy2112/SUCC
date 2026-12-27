@@ -2421,3 +2421,12 @@ Research-only child of CV #1127 778e0409, read-only RT #1128 9379c068. [Proofs](
 - SV-06/07 PROVED LOCAL: exact first 11/13 births, four-bit generic signed B aperture on declared aligned native row schedule; sharp typed binary residue width V-1 for fixed nontrivial ranks, all carry reconstructed and actual signed parents replayed. REFUTED aperture starvation by generic mask alone.
 - SV-08 PROVED LOCAL: Fibonacci compensation identity and exponential source-height lower bound for actual standard finite prefix, improving positive/negative integer horizon under FR discrepancy and root cover; not universal orbit.
 - SV-09 OPEN: independent source-derived upper budget or physical gauge/energy, universal Collatz, pi normality, RH and target dimension. Invertible Gamma and born source readability do not supply absent upper law.
+
+### PRINCIPIA ENTROPIAE RECIPROCAE (2026-12-27) — ER-01–09
+Research-only child of SV #1131 cc230a88, read-only OM #1130 79da1b91. [Proofs](../research/2026-12-27/principia_entropiae_reciprocae/README.md), [claims](../research/2026-12-27/principia_entropiae_reciprocae/CLAIMS.md), [receipt](../research/2026-12-27/principia_entropiae_reciprocae/receipt.json).
+- ER-01/02 DISCLOSED: exact Haar binary word mass and full rational ternary law, cyclic resolvent, strictly biased finite refinements, all-carry conditional entropy identity.
+- ER-03/04 DISCLOSED WITH EXTERNAL THEOREM: Tao (2022) Prop 1.14 implies finite positive KL offset, maximal ternary entropy rate; almost-sure forward Haar rank-conditional hidden carry rate log2(4/3). Exact rank-endpoint alias refutes rank-only carry recovery.
+- ER-05 DISCLOSED: common rational real/ternary causal pullback, real finite a.s. with infinite mean, critical moment p=1, log-tail exponent -1 by stopped-cylinder tilt.
+- ER-06/07 DISCLOSED: authentic Gamma entropy ramp/offset, exact log token inverse and typed full Talisman ports; common stationary discount domain with explicit failure of real-only rho=1/3 at shape 1 in Q3.
+- ER-08 DISCLOSED: SV asymptotic price equals five times Haar hidden entropy rate. Generic Haar gross subcritical compensation REFUTED by a.s. B/n=5/2 and exact Chernoff bound; no integer source transfer.
+- ER-09 OPEN: source-specific law, exact tail constant, numerical limiting KL defect, universal orbit termination and physical Virasoro/BRST interpretation.
