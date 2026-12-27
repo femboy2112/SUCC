@@ -5,9 +5,9 @@ obligations and the [source status index](STATUS.json) for individual claims.
 An audit verdict, donor label and operative reading can all differ.
 
 ```sh
-python scripts/build_math_memory.py --lookup 'research/2026-12-13/principia_gandalf/CUCC_RESONANCE.md GA-19'
-python scripts/build_math_memory.py --lookup 'research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-04'
-python scripts/build_math_memory.py --status --check
+python scripts/source_status.py --lookup 'research/2026-12-13/principia_gandalf/CUCC_RESONANCE.md GA-19'
+python scripts/source_status.py --lookup 'research/2026-12-17/principia_rigiditatis_mahler_radialis/MANUSCRIPT.md MR-04'
+python scripts/source_status.py --check
 ```
 
 The first lookup shows the imported Bourgain–Chang and PE-05/06 dependencies.
@@ -34,9 +34,9 @@ All 650 Main XXXII edges remain traceable by their original zero-based
 Try these queries in order.
 
 ```sh
-python scripts/build_math_memory.py --lookup 'research/2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md LC-07'
-python scripts/build_math_memory.py --lookup 'research/2026-12-07/interferentia_talisman/FRESH_RIGIDITY.md TF-01'
-python scripts/build_math_memory.py --lookup 'math_memory:MM-O-022'
+python scripts/source_status.py --lookup 'research/2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md LC-07'
+python scripts/source_status.py --lookup 'research/2026-12-07/interferentia_talisman/FRESH_RIGIDITY.md TF-01'
+python scripts/source_status.py --lookup 'math_memory:MM-O-022'
 ```
 
 The first returns a claim with incoming edges 558 and 574. Their reported
@@ -97,8 +97,8 @@ coverage, rejected swaps, stale donor and ambiguous provenance tests.
 ```sh
 python scripts/build_math_memory.py --check
 python docs/principia/registry.py --check
-python scripts/build_math_memory.py --status --write
-python scripts/build_math_memory.py --status --check
+python scripts/source_status.py --write
+python scripts/source_status.py --check
 python -m unittest discover -s tests -p 'test_source_status.py' -v
 ```
 
@@ -106,7 +106,7 @@ Use a full clone for the Principia check. The original catalog and this
 index have separate write modes. After adding sources under research,
 refresh the catalog with `python scripts/build_math_memory.py --write`
 before rebuilding status. Status defaults to a read-only coverage summary.
-The focused test and `--status --check` compare generated data and pages.
+The focused test and `source_status.py --check` compare generated data and pages.
 No workflow changes, moves, archive rewrites or status promotions are required.
 
 At the B14 pilot cut, 2,881 registry records include four without a

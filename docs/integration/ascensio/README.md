@@ -57,10 +57,16 @@ files follows from those manifests. Recheck with a full-history clone.
 python docs/integration/ascensio/verify.py
 python docs/principia/registry.py --check
 python scripts/build_math_memory.py --check
-python scripts/build_math_memory.py --status --check
+python scripts/source_status.py --check
 python scripts/verify_math_memory_graph.py
 ~~~
 
 Run the four [mandatory gates](../../../AGENTS.md) in addition.
 The integration PR is the acceptance unit for the nine dependent joins.
 Use a merge commit to retain all ancestors. A red gate blocks promotion.
+
+The October 28 Lonely Runner and Carry–Pólya manifests both lock the builder
+to SHA256 `e4bffeea5ae0133275db3e37d1fc6e4c9c44d29d14a8988c8fc2c90684d46818`.
+Initial CI on 35d43b61 rejected the #1017 CLI extension. Keep the historical
+builder intact. The [status CLI](../../../scripts/source_status.py) exposes
+the same lookup and status modes independently. Neither source receipt changed.

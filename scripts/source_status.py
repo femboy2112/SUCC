@@ -343,7 +343,7 @@ def build_status(root: Path, catalog):
         del source["lines"]
     counts = Counter(k.rsplit(" ", 1)[1] for k in rows)
     return {
-        "schema_version": "0.3", "generated_by": "python scripts/build_math_memory.py --status --write",
+        "schema_version": "0.3", "generated_by": "python scripts/source_status.py --write",
         "not_a_proof_checker": True, "registry": REGISTRY, "graph": GRAPH,
         "coverage": {"rows": len(rows), "registry_entries": len(entries),
                      "supplements": len(catalog["claims"]), "source_files": len(sources),
@@ -420,3 +420,49 @@ def frontier_pages(status):
             lines.append(text)
         lines.append("")
     return {f"docs/frontiers/{name}.md": "\n".join(lines).rstrip()+"\n" for name, lines in pages.items()}
+
+
+def main(argv=None):
+    """Keep the historical, source-hashed catalog builder byte-identical."""
+    import argparse
+    import sys
+    if __package__:
+        from .build_math_memory import build, _canonical_json
+    else:
+        from build_math_memory import build, _canonical_json
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--lookup", help="claim or concept, path-qualified if ambiguous")
+    mode.add_argument("--check", action="store_true")
+    mode.add_argument("--write", action="store_true")
+    mode.add_argument("--stdout", action="store_true")
+    args = parser.parse_args(argv)
+    root = args.root.resolve()
+    try:
+        data = build_status(root, build(root))
+        if args.lookup is not None:
+            print(_canonical_json(lookup(root, data, args.lookup)), end="")
+            return 0
+    except ValueError as error:
+        parser.error(str(error))
+    if args.stdout:
+        print(render_status(data), end="")
+        return 0
+    outputs = {"docs/status/STATUS.json": render_status(data), **frontier_pages(data)}
+    failed = False
+    for rel, rendered in outputs.items():
+        output = root / rel
+        if args.write:
+            output.parent.mkdir(parents=True, exist_ok=True)
+            output.write_bytes(rendered.encode("utf-8"))
+        if args.check and (not output.is_file() or output.read_bytes() != rendered.encode("utf-8")):
+            print(f"STALE/MISSING status output: {rel}", file=sys.stderr)
+            failed = True
+    print(_canonical_json(data["coverage"]), end="")
+    return int(failed)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
