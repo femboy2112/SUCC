@@ -3083,3 +3083,11 @@ Use the [proof, evidence and obstruction ledger](ascensio/LEDGER.md) for AG-1–
 [ASC-F6](ascensio/SUFFIX.md) gives a sharp bounded-lookback test on isolated (12, 19) suffixes. [ASC-F5](ascensio/DECK.md), [ASC-F7](ascensio/JETS.md) and [ASC-F8](ascensio/MIXING.md) obstruct fast real deck realization by the synchronized binary permutation. **PROVED LOCAL** in the exact domains of the [ledger](ascensio/LEDGER.md). The earlier selected prefix and the possibility of slow or differently matched real convergence remain open.
 
 [AS-5](ascensio/WINDOW.md) controls moving spectra in the full permutation action with sharp worst-case order under a first-moment budget. [ASC-F9](ascensio/PREFIX.md) constrains earlier ternary contact through the first repeat under the stated least-source floor. Both are PROVED LOCAL in those domains. Neither supplies a universal descent or a selected-source spectral gap. [Historical source locations](integration/ascensio/LOCATORS.md) are separate from proof status.
+
+## PRINCIPIA QUARTICAE CAUSALIS · marked Klein-quartic Collatz and seven seam
+
+[Research dossier](../research/2026-12-27/principia_quarticae_causalis/README.md) · [KQC-01–09 ledger](../research/2026-12-27/principia_quarticae_causalis/CLAIMS.md) · [prime seam](../research/2026-12-27/principia_quarticae_causalis/PRIME_SEAM.md).
+
+- KQC-01–04 PROVED LOCAL / CLASSICAL inputs: exact triangle sinc deficit and separate algebraic/topological obstructions; faithful surface completion; marked modular correspondences through X(7·6ⁿ); carry-preserving first-hit inverse tree. Neither geometric closure nor a continuum of virtual histories implies Collatz termination.
+- KQC-05–07 PROVED LOCAL: paid common-word prime-sector CRT pullback; native slope character identity χ₇=χ₅χ₁₁, full pair projections and joint affine group order 46200; seven-power clock and full carry decoding under the stated interval bound. Native base-seven branch group is solvable, not the simple 168-element surface group.
+- KQC-08 PROVED LOCAL on supplied constant-precision integral lanes and admitted integer payloads: Gamma naturality and exact Talisman residue port. KQC-09 OPEN: selected-source coercivity and genuine source transfer. No global Collatz, π normality, RH or physical realization claim.
