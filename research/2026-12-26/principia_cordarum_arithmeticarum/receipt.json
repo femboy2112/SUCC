@@ -1,0 +1,314 @@
+{
+  "aliases": [
+    {
+      "C": 5,
+      "L": 13,
+      "L1": 21,
+      "V": 3,
+      "chi": 11,
+      "lift": [
+        1,
+        [
+          [
+            "r",
+            2
+          ],
+          [
+            "s",
+            1
+          ]
+        ]
+      ],
+      "matrix": [
+        1,
+        -1,
+        0,
+        1
+      ],
+      "n": 2,
+      "word": [
+        1,
+        2
+      ],
+      "x": 11,
+      "y": 13
+    },
+    {
+      "C": 7,
+      "L": 13,
+      "L1": 21,
+      "V": 3,
+      "chi": 11,
+      "lift": [
+        1,
+        [
+          [
+            "r",
+            1
+          ],
+          [
+            "s",
+            1
+          ],
+          [
+            "r",
+            1
+          ]
+        ]
+      ],
+      "matrix": [
+        0,
+        -1,
+        1,
+        2
+      ],
+      "n": 2,
+      "word": [
+        2,
+        1
+      ],
+      "x": 9,
+      "y": 11
+    },
+    {
+      "C": 259,
+      "L": 76,
+      "L1": 126,
+      "V": 24,
+      "chi": 20,
+      "lift": [
+        0,
+        [
+          [
+            "r",
+            2
+          ]
+        ]
+      ],
+      "matrix": [
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "n": 2,
+      "word": [
+        8,
+        16
+      ],
+      "x": 13048917,
+      "y": 7
+    },
+    {
+      "C": 65539,
+      "L": 76,
+      "L1": 126,
+      "V": 24,
+      "chi": 20,
+      "lift": [
+        0,
+        [
+          [
+            "r",
+            2
+          ]
+        ]
+      ],
+      "matrix": [
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "n": 2,
+      "word": [
+        16,
+        8
+      ],
+      "x": 1856853,
+      "y": 1
+    }
+  ],
+  "attractor_prefix": {
+    "count": 45,
+    "digest": "b70bb1e1e52c475a0c48d5788bdfee1f9966a5d1a158e5b794ae5c279ae6d4ea"
+  },
+  "exhaustive": {
+    "collided_classes": 169,
+    "digest": "c1a980b9fc4e6644b52c89dbeb4cfab2f80019fa0c42b75db330310526d775a5",
+    "same_rank_lift_classes": 266,
+    "words": 1364
+  },
+  "gamma": {
+    "count": 12,
+    "digest": "ec4fe3327b118c2bd3968da4c2833939018d1c215ab7a391cc3bf27200af0f7d"
+  },
+  "hyperbolic": {
+    "character": 0,
+    "matrix": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "native_turn_trace_square": "25/6"
+  },
+  "level_match": {
+    "coefficients": [
+      1,
+      24,
+      324,
+      3200,
+      25650
+    ],
+    "same_world": [
+      2,
+      1152,
+      209952,
+      20480000,
+      1315845000
+    ],
+    "unrestricted_equal_level": [
+      4,
+      2304,
+      419904,
+      40960000,
+      2631690000
+    ],
+    "worlds": 2
+  },
+  "literal_seed_holdouts": {
+    "count": 256,
+    "digest": "c2ef4772c98824281f77600c9a3d54c0964069b79d6dd6ba6d7789f742dbea49"
+  },
+  "neutral": [
+    24,
+    48,
+    72,
+    96,
+    120
+  ],
+  "oscillators": {
+    "1": {
+      "digest": "918a0ead59a8514a8a6e528ae1c3ba43a4d096f3f5036a47d3b2906cade929e3",
+      "head": [
+        1,
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        15
+      ],
+      "vacuum": "-1/24"
+    },
+    "12": {
+      "digest": "b892aaed54955d50b18226cbeda693d6fd6455890641232179c26fc5b1dddd8b",
+      "head": [
+        1,
+        12,
+        90,
+        520,
+        2535,
+        10908,
+        42614,
+        153960
+      ],
+      "vacuum": "-1/2"
+    },
+    "13": {
+      "digest": "1bff66adb1dfe620f6ced5005dad766fd257d6ae6ab2e0fa2b337d55d1dc4d25",
+      "head": [
+        1,
+        13,
+        104,
+        637,
+        3276,
+        14820,
+        60697,
+        229372
+      ],
+      "vacuum": "-13/24"
+    },
+    "2": {
+      "digest": "ec3b1527d612dd5a4af6ec46a2e9f4956bd7a2f2449d6f07d0867c7305f65fe9",
+      "head": [
+        1,
+        2,
+        5,
+        10,
+        20,
+        36,
+        65,
+        110
+      ],
+      "vacuum": "-1/12"
+    },
+    "24": {
+      "digest": "d7558833a2760914226d2da4492f66e50dd1ffbfcc28407e0bcfe775274b4406",
+      "head": [
+        1,
+        24,
+        324,
+        3200,
+        25650,
+        176256,
+        1073720,
+        5930496
+      ],
+      "vacuum": "-1"
+    },
+    "26": {
+      "digest": "0088d0ff1af30f593cffb7440794ec6579edb83b9b1ece1f8588efc22eb8c699",
+      "head": [
+        1,
+        26,
+        377,
+        3978,
+        33930,
+        247312,
+        1593891,
+        9293050
+      ],
+      "vacuum": "-13/12"
+    },
+    "8": {
+      "digest": "8e43f647f592710cd2fd6876cf266bec474531fa3c8a59a6c8fc155950224751",
+      "head": [
+        1,
+        8,
+        44,
+        192,
+        726,
+        2464,
+        7704,
+        22528
+      ],
+      "vacuum": "-1/3"
+    }
+  },
+  "phase_bank": {
+    "count": 576,
+    "digest": "dece811d757a14037e0ba1e0ee0c7abe035e3f5fe17813efc8dc08d82a064525",
+    "period": 24
+  },
+  "scope": "finite exact model, not physical or global proof",
+  "source_boundary": "actual parent source mirror; full root/CI not certified",
+  "spoof_seam": {
+    "fake": [
+      0,
+      32,
+      0
+    ],
+    "good": [
+      0,
+      0,
+      0
+    ]
+  },
+  "talisman": {
+    "count": 14,
+    "digest": "b2bf8a0c799c67b5f5ce39c449c8c47a4dd0cac78698533ca5f3ed422c3c3d35"
+  }
+}
