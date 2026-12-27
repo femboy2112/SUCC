@@ -2,8 +2,13 @@ import unittest,json,sys
 from fractions import Fraction as F
 from pathlib import Path
 base=Path(__file__).resolve().parents[1]/'research/2026-12-26/principia_vacui_epistemici'
-sys.path.insert(0,str(base))
-import vacuum as ve
+from importlib.util import module_from_spec, spec_from_file_location
+
+# The earlier arithmetic packet still imports its own local vacuum by name.
+spec = spec_from_file_location("principia_vacui_epistemici", base / "vacuum.py")
+ve = module_from_spec(spec)
+sys.modules[spec.name] = ve
+spec.loader.exec_module(ve)
 
 class VacuumTests(unittest.TestCase):
     def test_receipt(self):

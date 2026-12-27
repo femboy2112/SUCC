@@ -78,3 +78,10 @@ name in its **test harness only**. The original harness remains pinned in
 the DAG and at the index commit. No assertion or research file changed.
 All 28 tests of #1108, #1109 and #1117 passed in both import orders.
 On e0fac3ce the local source replays passed 36 and 25 commands respectively.
+
+The final receipt in the first combined replay also hit a cached `vacuum`
+from #1129 instead of the #1026 endpoint module. Load #1129 by its own
+qualified path. Both import orders passed all 18 tests. The first run's
+status check observed a different generated CLI string across the in-flight
+repair. Repeat discovery on the settled tree, never combine those runs into
+a synthetic pass.
