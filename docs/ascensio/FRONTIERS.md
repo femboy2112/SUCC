@@ -5,6 +5,8 @@ restrictions, with two distinct open problems at the end. No priority claim.
 [Integer certificates](../../observational_succ/ascensio_frontiers.py) and
 [hostile controls](../../tests/test_ascensio_frontiers.py) accompany the proofs.
 
+**Continuation.** [ASC-F6](SUFFIX.md) now classifies the first surviving Collatz gap for bounded ancestor tests. [ASC-F5](DECK.md) rules out fast simultaneous real and binary deck transport on nested blocks. [ASC-F7](JETS.md) and [ASC-F8](MIXING.md) give individual lower bounds at large depths.
+
 The common question is whether a proposed comparison can be supported on
 the original records with adequate capacity at both ends. For finite sets
 with costs, an elementary weak duality rule is useful. If a value at record
@@ -213,8 +215,9 @@ No external stopping verification is presumed.
 prefix. The $k$ ones from $2^{k+1}-1$ illustrate this at every
 length with varying sources. SA-3–5's [late cuts](https://github.com/femboy2112/SUCC/blob/c554a5ea4f73c1eae5705d030b99485785b92012/research/2026-12-26/principia_synthesis_arithmeticae/LATE_CUTS.md)
 also defeat arbitrary fixed-lag tests based on a late word alone. The
-next exclusion to try is the remaining (12, 19) by a cheaper legal
-co-terminal ancestor, or a tighter occupancy dual. Even complete
+[ancestor test](SUFFIX.md) now discards 31,222 words at (12, 19).
+To handle all 602 survivors one needs more than a bounded comparison
+from that suffix, for example the actual earlier ternary history. Even complete
 crossing exclusion leaves the escaping branch to analyze.
 
 ## ASC-F3. Exact displacement law of the BBP binary deck

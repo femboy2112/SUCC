@@ -6,8 +6,8 @@ Status applies to **the stated implication on its declared domain**. A check of 
 
 ## Current frontier
 
-* **Collatz is OPEN.** For distinct consecutive odd states above a floor the selected occupation proof controls the full correction product. For a least exceptional positive odd source at least $2^{70}$ strict coefficient crossings through the first repeat must be at least 12 steps apart. The reciprocal sum of distinct consecutive odd states above this floor is less than 0.149043106. Crossing need never occur on a prescribed finite window. The source-height divergence required by #1133 RC-03 is still open.
-* **Base-16 normality of π is OPEN.** The exact displacement law is on the binary clock and the new dispersion estimate is necessary for a successful real lift. The latter needs a vanishing average first-cover error on the original four-pole chronology. No such estimate is established. The absolute phase and both endpoints matter.
+* **Collatz is OPEN.** For distinct consecutive odd states above a floor the selected occupation proof controls the full correction product. For a least exceptional positive odd source at least $2^{70}$ strict coefficient crossings through the first repeat must be at least 12 steps apart. The reciprocal sum of distinct consecutive odd states above this floor is less than 0.149043106. [ASC-F6](SUFFIX.md) reduces a gap of 12 to 602 possible ordered words. Each resists every fixed additional lookback in suitable local realizations. Crossing need never occur on a prescribed finite window. The source-height divergence required by #1133 RC-03 is still open.
+* **Base-16 normality of π is OPEN.** The exact displacement law is on the binary clock and the new dispersion estimate is necessary for a successful real lift. The latter needs a vanishing average first-cover error on the original four-pole chronology. No such estimate is established. The absolute phase and both endpoints matter. For the full binary permutation on $2^k$ times [ASC-F5](DECK.md) excludes $O(k^{-1-\epsilon})$ for any $\epsilon>0$. [ASC-F7](JETS.md) and [ASC-F8](MIXING.md) also bound individual costs without summing over depths.
 * **RH on the SUCC route and physical realization remain OPEN.** Neither an amenable group representation nor a positive Green energy supplies a source-derived completed Weil form. Reciprocal entropy and compensated oscillator sectors require their own measure or module hypotheses.
 
 ## Claims with hostile controls
@@ -26,6 +26,9 @@ Status applies to **the stated implication on its declared domain**. A check of 
 | [AS-3–4](SPECTRUM.md) | CLASSICAL Fourier, Green and homotopy identities, conditional on specified test spaces and auxiliary modules. | Equal norms do not give an elliptic isogeny. Zero central term does not certify a loop. | Derive the allowed extra sectors from source operations. |
 | [ASC-F1–2](FRONTIERS.md) | PROVED LOCAL selected occupation certificate and necessary least-source crossing spacing. | A repeated cycle cannot be charged indefinitely as distinct inputs. | Exclude or bound recurring near-critical cuts with actual ancestor costs. |
 | [ASC-F3–4](FRONTIERS.md) | PROVED LOCAL binary displacement shells (asymptotic support fraction $1/24$) and a real Wasserstein bound. | The exact local permutation fails the real carry test at the first step. | Estimate the joint displacement and translated real cost on growing apertures. |
+| [ASC-F5](DECK.md) | PROVED LOCAL divergence of $\sum\beta_k\log(k+1)$ on synchronized complete blocks. [Lean](../../formal/AscensioDeck.lean) checks `meeting` and `no_joint`. | The residue-only gauge loses the chronological square. A linear clock has long runs in one half. | Price the extra choices when one residue has multiple representatives. |
+| [ASC-F6](SUFFIX.md) | PROVED LOCAL bounded ancestor classification for the (12, 19) gap, with an exact finite certificate. | The local realizations vary with the requested lag. None certifies a preceding crossing. | Test a constraint forced by the actual prefix. |
+| [ASC-F7](JETS.md) and [ASC-F8](MIXING.md) | PROVED LOCAL short mixing words for the native binary clock and pointwise lower bounds for the real cost. | At the identity clock all these commutators vanish. Polynomial cost still allows $\beta_k=o(1)$. | Seek a uniform bound for the selected phase functions. |
 
 ## Mathematical genealogy and dependency queue
 
@@ -38,20 +41,24 @@ The [earlier genealogy](../integration/main_xxxii/MATHEMATICAL_GENEALOGY.md) rec
 5. [#980 OC](../../research/2026-12-21/principia_categoriae_originis/CLAIMS.md) → AG-3 and [#981 TR](../../research/2026-12-21/principia_turris_radicalis/CLAIMS.md) → [#982 LM](../../research/2026-12-21/principia_liminium/CLAIMS.md) → ASC-F3–4. The steady-clock zero and isometry already occur in #963 and #960. Endpoint motion without a chronological reindexing does not preserve the required square.
 6. #1113/14/16 → [#1120 Macaroni Press](../../research/2026-12-26/principia_synthesis_arithmeticae/README.md), beside [#1130 mixed orientation](../../research/2026-12-26/principia_orientationis_mixtae/CLAIMS.md) → [#1133 RC](../../research/2026-12-27/principia_reservae_causalis/CLAIMS.md). ASC-F1–2 uses the occupation argument and the exact carry product. The selected bound does not require an entropy transfer from #1132.
 
+7. ASC-F1–2 + SA-3–6 → ASC-F6. ASC-F3–4 + the original-zero four-pole series → ASC-F5 and separately ASC-F7 → ASC-F8. The latter route uses three shifted clock generators. Mixing acts on the finite binary labels and supplies a lower bound on a real transport cost. It does not equidistribute the real phase.
+
 | Priority | Depends on | Work and stopping condition |
 |---|---|---|
-| 1 | ASC-F1–2, AX7, RC-05 | Price actual legal ancestors of the least exceptional seed at surviving gaps. Reject any uniform bound contradicted by a long free recharge prefix. |
-| 2 | ASC-F3–4, AG-4, AO-2 | Specify a variable-lag grammar before reading real phases. Bound the deficient cuts and first-cover cost, or exhibit a persistent cut. Compare the literal zero seed with a gauge mutant. |
+| 1 | ASC-F6, AX7, RC-05 | Couple each of the 602 survivors to the actual earlier reserve and ternary phase. A fixed extra lag by itself is exhausted. |
+| 2 | ASC-F5, F7–8, AG-4 | Price a lift with growing multiplicity per binary class and test expansion for the selected phases. Register the grammar before reading real phases. |
 | 3 | AO-4, AX2 | Characterize descent when only a partial valuation word is public. Distinguish the full lawful source from one selected seed. |
 | 4 | AS-1–2, AO-5 | Bound trace moments at moving support using the explicit numerator prices. Require quantitative control of exceptional modes before inferring any gap. |
 | 5 | Archive review | Resolve the 28 outstanding historical graph edges and four registry references by locating the actual proof lines. Reaudit donor premises before using any as a new lemma. |
 
 ## Reproduction
 
-Use full Git history. Run the [archive checks](../integration/ascensio/README.md) and the four [mandatory checks](../../AGENTS.md), then the focused and formal checks below. Lean 4.14.0 core suffices for these two files. This says nothing about unrelated Mathlib projects.
+Use full Git history. Run the [archive checks](../integration/ascensio/README.md) and the four [mandatory checks](../../AGENTS.md), then the focused and formal checks below. Lean 4.14.0 core suffices for these three files. This says nothing about unrelated Mathlib projects.
 
 ```sh
 python -m unittest tests.test_reciprocal_paths tests.test_marked_affine tests.test_ascensio_observers tests.test_affine_spectrum tests.test_ascensio_frontiers
+python -m unittest tests.test_crossing_suffix tests.test_deck_switch tests.test_deck_jets tests.test_deck_mixing
+lean formal/AscensioDeck.lean
 lean formal/Ascensio.lean
 lean formal/AscensioAffine.lean
 ```

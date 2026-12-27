@@ -3077,3 +3077,7 @@ Research-only child of SV #1131 cc230a88, read-only OM #1130 79da1b91. [Proofs](
 ## Ascensio · category-first reconstruction
 
 Use the [proof, evidence and obstruction ledger](ascensio/LEDGER.md) for AG-1–4, AX1–7, AO-1–5, AS-1–4 and ASC-F1–4. These IDs are scoped to the linked chapters. The [archive intake](integration/ascensio/README.md) preserves the donor labels of #1015–1133, including the appended research entries above. An unaudited donor assertion remains UNREVIEWED. No proof of Collatz, π normality, RH or physical realization is claimed.
+
+### Ascensio follow-up on the selected histories
+
+[ASC-F6](ascensio/SUFFIX.md) gives a sharp bounded-lookback test on isolated (12, 19) suffixes. [ASC-F5](ascensio/DECK.md), [ASC-F7](ascensio/JETS.md) and [ASC-F8](ascensio/MIXING.md) obstruct fast real deck realization by the synchronized binary permutation. **PROVED LOCAL** in the exact domains of the [ledger](ascensio/LEDGER.md). The earlier selected prefix and the possibility of slow or differently matched real convergence remain open.
