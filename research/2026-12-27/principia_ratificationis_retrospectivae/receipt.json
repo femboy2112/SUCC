@@ -1,0 +1,93 @@
+{
+  "jets": 26093,
+  "windows": [
+    {
+      "alternative_cap": 6,
+      "alternative_depth": 0,
+      "annihilated": 400,
+      "first_unresolved": [
+        13,
+        15,
+        19,
+        23,
+        31,
+        35,
+        39,
+        45,
+        47,
+        51,
+        55,
+        61
+      ],
+      "free_generators": 202,
+      "index_bound": 1000,
+      "max_certified_power": 24,
+      "observed_cap": 4,
+      "relations": 798,
+      "unresolved": 600
+    },
+    {
+      "alternative_cap": 6,
+      "alternative_depth": 3,
+      "annihilated": 419,
+      "first_unresolved": [
+        13,
+        15,
+        19,
+        23,
+        31,
+        35,
+        45,
+        47,
+        51,
+        55,
+        61,
+        63
+      ],
+      "free_generators": 186,
+      "index_bound": 1000,
+      "max_certified_power": 24,
+      "observed_cap": 4,
+      "relations": 814,
+      "unresolved": 581
+    },
+    {
+      "alternative_cap": 6,
+      "alternative_depth": 3,
+      "annihilated": 600,
+      "first_unresolved": [
+        13,
+        15,
+        23,
+        31,
+        35,
+        45,
+        51,
+        55,
+        79,
+        83,
+        111,
+        125
+      ],
+      "free_generators": 46,
+      "index_bound": 1000,
+      "max_certified_power": 36,
+      "observed_cap": 12,
+      "relations": 954,
+      "unresolved": 400
+    },
+    {
+      "alternative_cap": 6,
+      "alternative_depth": 3,
+      "annihilated": 1000,
+      "first_unresolved": [],
+      "free_generators": 0,
+      "index_bound": 1000,
+      "max_certified_power": 66,
+      "observed_cap": 60,
+      "relations": 1000,
+      "unresolved": 0
+    }
+  ],
+  "words": 1365
+}
