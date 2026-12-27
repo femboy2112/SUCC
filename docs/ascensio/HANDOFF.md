@@ -16,3 +16,7 @@ The second batch is built directly on this pinned archive. Its research objects 
 ## Follow-up on the selected source
 
 The third batch starts at `923d12ecc7f3166ae4c553e1cf8240f6310f1120` ([#1135](https://github.com/femboy2112/SUCC/pull/1135)). Follow [the new obstructions](LEDGER.md) before spending more time on the old bounded lag tests. ASC-F6 uses an exact finite certificate and an all-length dyadic argument. ASC-F5, F7 and F8 concern one specified matching on the original chronology. Lean checks two structural implications in the third file. The analytic estimates and the arbitrary-lag arithmetic proof remain paper arguments.
+
+## Moving spectral windows and actual prefixes
+
+The fourth batch starts at `e019958a68cdfd437445b188c298283f1c65bd19` ([#1136](https://github.com/femboy2112/SUCC/pull/1136)). Read [AS-5](WINDOW.md) before applying a fixed-operator result to growing supports and [ASC-F9](PREFIX.md) before extending a local control toward the original source. [Recovered registry sources](../integration/ascensio/LOCATORS.md) are a review aid. The frozen audit records and generated unresolved counts keep their old semantics.

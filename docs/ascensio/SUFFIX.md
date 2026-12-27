@@ -155,6 +155,6 @@ for every exclusion and directly search positive inverse trees at all
 cuts of all 602 controls for $L=2$. The proof for arbitrary lag uses
 the boundary argument above. The choice of $Y$ depends on $L$.
 No preceding strict crossing, least exceptional seed or infinite
-surviving path has been constructed. The next test must use additional
+surviving path has been constructed. The [actual prefix estimate](PREFIX.md) now uses additional
 information, for example the ternary phase forced by an actual prefix
 or a lookback growing with that prefix.
