@@ -1,0 +1,254 @@
+{
+  "D": "73/256",
+  "curvature": [
+    {
+      "n": 1,
+      "n_delta_interval": [
+        "0.15540520822612185652",
+        "0.15540520822612185653"
+      ],
+      "n_squared_conic_defect_interval": [
+        "0.17332747154594766788",
+        "0.17332747154594766789"
+      ],
+      "positive_curvature_gap": true
+    },
+    {
+      "n": 2,
+      "n_delta_interval": [
+        "0.12414400816776970709",
+        "0.12414400816776970710"
+      ],
+      "n_squared_conic_defect_interval": [
+        "0.22110434389964172796",
+        "0.22110434389964172797"
+      ],
+      "positive_curvature_gap": true
+    },
+    {
+      "n": 8,
+      "n_delta_interval": [
+        "0.13406748055422540109",
+        "0.13406748055422540110"
+      ],
+      "n_squared_conic_defect_interval": [
+        "0.28924298792366685953",
+        "0.28924298792366685954"
+      ],
+      "positive_curvature_gap": true
+    },
+    {
+      "n": 32,
+      "n_delta_interval": [
+        "0.14009723075779816363",
+        "0.14009723075779816364"
+      ],
+      "n_squared_conic_defect_interval": [
+        "0.31699996716800307864",
+        "0.31699996716800307865"
+      ],
+      "positive_curvature_gap": true
+    },
+    {
+      "n": 128,
+      "n_delta_interval": [
+        "0.14193201788276591031",
+        "0.14193201788276591032"
+      ],
+      "n_squared_conic_defect_interval": [
+        "0.32523432258082199650",
+        "0.32523432258082199651"
+      ],
+      "positive_curvature_gap": true
+    },
+    {
+      "n": 512,
+      "n_delta_interval": [
+        "0.14241490364415733690",
+        "0.14241490364415733691"
+      ],
+      "n_squared_conic_defect_interval": [
+        "0.32739504827314990230",
+        "0.32739504827314990231"
+      ],
+      "positive_curvature_gap": true
+    }
+  ],
+  "gamma": [
+    {
+      "N": 128,
+      "correction_interval": [
+        "-0.05563716625282774843",
+        "-0.05563716625282774842"
+      ],
+      "dilation": 16,
+      "exact_enclosure_width_lt": "1e-15",
+      "finite_part_interval": [
+        "0.51769752197467251350",
+        "0.51769752197467251351"
+      ],
+      "gamma_product_intervals": {
+        "1": [
+          "0.97393690127381038220",
+          "0.97393690127381038221"
+        ],
+        "2": [
+          "0.48610201673013295683",
+          "0.48610201673013295684"
+        ]
+      },
+      "harmonic_tail_bound": "1/256",
+      "proved_correction_bound": "64/73"
+    },
+    {
+      "N": 128,
+      "correction_interval": [
+        "-0.00374226989624210730",
+        "-0.00374226989624210729"
+      ],
+      "dilation": 256,
+      "exact_enclosure_width_lt": "1e-15",
+      "finite_part_interval": [
+        "0.56959241833125815463",
+        "0.56959241833125815464"
+      ],
+      "gamma_product_intervals": {
+        "1": [
+          "1.00552714502768494283",
+          "1.00552714502768494284"
+        ],
+        "2": [
+          "0.51004371572496572889",
+          "0.51004371572496572890"
+        ]
+      },
+      "harmonic_tail_bound": "1/256",
+      "proved_correction_bound": "4/73"
+    },
+    {
+      "N": 128,
+      "correction_interval": [
+        "-0.00001469312714934717",
+        "-0.00001469312714934716"
+      ],
+      "dilation": 65536,
+      "exact_enclosure_width_lt": "1e-15",
+      "finite_part_interval": [
+        "0.57331999510035091475",
+        "0.57331999510035091476"
+      ],
+      "gamma_product_intervals": {
+        "1": [
+          "1.00780352519811892294",
+          "1.00780352519811892295"
+        ],
+        "2": [
+          "0.51177296641436113765",
+          "0.51177296641436113766"
+        ]
+      },
+      "harmonic_tail_bound": "1/256",
+      "proved_correction_bound": "1/4672"
+    }
+  ],
+  "global_ridge": [
+    {
+      "B": 128,
+      "bank": [
+        3
+      ],
+      "calibration_only": true,
+      "centered_real": 8.234075593236842e-05,
+      "coherent_conic_lock_norm": 1.0,
+      "conic_source_l2_error": 0.001842624103681151,
+      "factored_real": 3.874568891118793e-05,
+      "finite_K": 4,
+      "matched_real": 0.00012108644484355637,
+      "outside_abs": 1.3648350807077385e-05,
+      "outside_bound": 0.00022726060035757723,
+      "q": 268435456,
+      "quadratic_twist_finite_means": [
+        0.11533749895099057,
+        0.03408276631983363,
+        0.04047296788445629
+      ],
+      "rank": 17,
+      "rank_bound": 0.00039177224519304076,
+      "rank_deleted_abs": 8.161464694584315e-05
+    },
+    {
+      "B": 256,
+      "bank": [
+        3,
+        5
+      ],
+      "calibration_only": true,
+      "centered_real": 4.3549538290532244e-05,
+      "coherent_conic_lock_norm": 1.0,
+      "conic_source_l2_error": 0.0007981831915913481,
+      "factored_real": 1.8616513731775818e-05,
+      "finite_K": 8,
+      "matched_real": 6.216605202230804e-05,
+      "outside_abs": 3.993931792715287e-06,
+      "outside_bound": 0.00018945158218761608,
+      "q": 4294967296,
+      "quadratic_twist_finite_means": [
+        0.02090078464714226,
+        0.07887088974363264,
+        0.05386184285102449
+      ],
+      "rank": 33,
+      "rank_bound": 0.0002025067849359686,
+      "rank_deleted_abs": 3.7499055426878475e-05
+    }
+  ],
+  "kappa": "73/512",
+  "moments": [
+    "1",
+    "9/16",
+    "79/192",
+    "525/2048",
+    "4591/20480"
+  ],
+  "mu": "9/16",
+  "phase": [
+    {
+      "B": 128,
+      "authentic_conic_coherence": 0.9999995206765289,
+      "complex_coherence_numeric_only": true,
+      "max_conic_turn_error_upper": "0.00064653568396821658",
+      "q": 268435456,
+      "wrong_shift_coherence": 0.017346587227110064,
+      "zero_offset_coherence": 0.994056100096103
+    },
+    {
+      "B": 256,
+      "authentic_conic_coherence": 0.9999998834184458,
+      "complex_coherence_numeric_only": true,
+      "max_conic_turn_error_upper": "0.00032183577338283808",
+      "q": 4294967296,
+      "wrong_shift_coherence": 0.015317880268508237,
+      "zero_offset_coherence": 0.9941966572934273
+    },
+    {
+      "B": 512,
+      "authentic_conic_coherence": 0.9999999712521268,
+      "complex_coherence_numeric_only": true,
+      "max_conic_turn_error_upper": "0.00016056566043134692",
+      "q": 68719476736,
+      "wrong_shift_coherence": 0.0076271999680409715,
+      "zero_offset_coherence": 0.9942656461938246
+    }
+  ],
+  "shadow": {
+    "B": 256,
+    "all_adjacent_witnesses": true,
+    "analytic_endpoint_and_inherited_carry_replayed": true,
+    "birth_marks_checked": 201,
+    "changed_cofactor_rows": 297,
+    "edits": 6,
+    "minimum_pair_squared_clock_defect_lower": "86.14480543739295474015"
+  },
+  "status": "exact rational brackets and finite complex diagnostics; selected sign OPEN",
+  "variance": "73/768"
+}

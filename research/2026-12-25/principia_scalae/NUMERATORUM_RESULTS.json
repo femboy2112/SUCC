@@ -1,0 +1,115 @@
+{
+  "adversary": {
+    "B": 256,
+    "actual_edits": 6,
+    "birth_marks_checked": 201,
+    "changed_cofactor_rows": 297,
+    "detected_nonintegral_edits": 6,
+    "edition_not_literal_BBP": true,
+    "max_radix_index": 6,
+    "min_witness_distance": "43150999552/878341806615"
+  },
+  "exact_full_lifts": [
+    {
+      "B": 128,
+      "d": 7,
+      "h": 1,
+      "max_exact_tail_debt": "1/4461527479235839222039707720544658643313179503797447813042809867413836270540791381235834882229566233637393038036953395398056650264907119239353732908732090198516261341773072363512175545205452977536277430272130339641609580653375472869288124322123813026711178087160361254345411820418544853900392965076496729756562252671448709685590152346191720599106093056",
+      "q": 268435456,
+      "rows": 128,
+      "structural_event_rows": 111
+    },
+    {
+      "B": 256,
+      "d": 8,
+      "h": -3,
+      "max_exact_tail_debt": "3/24818070407647991444537770678583785072623616",
+      "q": -12884901888,
+      "rows": 256,
+      "structural_event_rows": 211
+    },
+    {
+      "B": 256,
+      "d": 8,
+      "h": 5,
+      "max_exact_tail_debt": "5/24818070407647991444537770678583785072623616",
+      "q": 21474836480,
+      "rows": 256,
+      "structural_event_rows": 211
+    }
+  ],
+  "literal_primary_checks": 1631,
+  "mixed_difference": {
+    "B": 256,
+    "finite_epoch_anchor": 266,
+    "finite_strides": [
+      3,
+      5
+    ],
+    "lift": 8,
+    "primary_conductors": {
+      "3": {
+        "after_all_differences": 9,
+        "before": 729
+      },
+      "5": {
+        "after_all_differences": 1,
+        "before": 625
+      }
+    },
+    "q": 4294967296,
+    "real_leaf_curvature": -0.00021949645260449475,
+    "real_leaf_curvature_sign": -1,
+    "real_leaf_curvature_tail_bound": "1608035344154750699517969324033626571339735967506143/7970062716356304183015565137262741049962295921638427156182159360000"
+  },
+  "quadratic_ridge": [
+    {
+      "B": 128,
+      "calibration": "finite full lift; local K=0 can occur ONLY at finite fixture",
+      "centered_real": 5.5861878741867194e-05,
+      "factored_real": 5.527286281959926e-05,
+      "fixed_bank": [
+        3
+      ],
+      "force_quadratic_fit_l2": 0.30743214579866107,
+      "lift": 7,
+      "local_K": 0,
+      "local_grid": 4,
+      "matched_real": 0.00011113474156146642,
+      "max_derivative_turn_debt": "931657/6970113260896911360",
+      "mixed_max_offdiag": 0.10313247227081683,
+      "outside_abs": 1.7419202258480862e-05,
+      "outside_bound": 0.00028383055740801677,
+      "q": 268435456,
+      "quadratic_lock_norm": 1.0,
+      "rank_bound": 0.0005629706477037511,
+      "rank_deleted_abs": 6.948451165033774e-05,
+      "ridge_rank": 32
+    },
+    {
+      "B": 256,
+      "calibration": "finite full lift; local K=0 can occur ONLY at finite fixture",
+      "centered_real": 5.008553048575992e-05,
+      "factored_real": 1.764605764353132e-05,
+      "fixed_bank": [
+        3,
+        5
+      ],
+      "force_quadratic_fit_l2": 0.1381449252734176,
+      "lift": 8,
+      "local_K": 0,
+      "local_grid": 4,
+      "matched_real": 6.773158812929122e-05,
+      "max_derivative_turn_debt": "3924793/3842185237962424320",
+      "mixed_max_offdiag": 0.05766201822334722,
+      "outside_abs": 9.576465579548382e-06,
+      "outside_bound": 0.0001532625670710249,
+      "q": 4294967296,
+      "quadratic_lock_norm": 1.0,
+      "rank_bound": 0.0003270013470208091,
+      "rank_deleted_abs": 4.27351640743848e-05,
+      "ridge_rank": 64
+    }
+  ],
+  "status": "exact finite identities plus approximate phasor diagnostics; normality OPEN"
+}

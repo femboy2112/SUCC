@@ -1,0 +1,434 @@
+{
+  "compensation": [
+    {
+      "B": 128,
+      "calibration_only_numeric_phasors": true,
+      "comparators": [
+        {
+          "effective_conductors": {
+            "3": [
+              729
+            ],
+            "5": [
+              625
+            ]
+          },
+          "exact_epoch_lag_rows": 31,
+          "k3": 0,
+          "k5": 0,
+          "matched_conic_pairing_abs_numeric": 0.04073038765422899,
+          "quadratically_twisted_pairing_abs_numeric": 0.08491410025789631
+        },
+        {
+          "effective_conductors": {
+            "3": [
+              1
+            ],
+            "5": [
+              625
+            ]
+          },
+          "exact_epoch_lag_rows": 31,
+          "k3": 1,
+          "k5": 0,
+          "matched_conic_pairing_abs_numeric": 0.08762741001595116,
+          "quadratically_twisted_pairing_abs_numeric": 0.015859400359263847
+        },
+        {
+          "effective_conductors": {
+            "3": [
+              729
+            ],
+            "5": [
+              1
+            ]
+          },
+          "exact_epoch_lag_rows": 31,
+          "k3": 0,
+          "k5": 1,
+          "matched_conic_pairing_abs_numeric": 0.12415859254638344,
+          "quadratically_twisted_pairing_abs_numeric": 0.1576609889259734
+        },
+        {
+          "effective_conductors": {
+            "3": [
+              27
+            ],
+            "5": [
+              25
+            ]
+          },
+          "exact_epoch_lag_rows": 31,
+          "k3": -26,
+          "k5": -24,
+          "matched_conic_pairing_abs_numeric": 0.12464952078464075,
+          "quadratically_twisted_pairing_abs_numeric": 0.0371230742797186
+        },
+        {
+          "effective_conductors": {
+            "3": [
+              1
+            ],
+            "5": [
+              1
+            ]
+          },
+          "exact_epoch_lag_rows": 31,
+          "k3": 1,
+          "k5": 1,
+          "matched_conic_pairing_abs_numeric": 0.9999990996862596,
+          "quadratically_twisted_pairing_abs_numeric": 0.032972122293973304
+        }
+      ],
+      "q": 268435456,
+      "small_product_twist_controls": [
+        {
+          "conductors": [
+            1,
+            25
+          ],
+          "period": 5,
+          "twisted_dft_reconstruction": true
+        },
+        {
+          "conductors": [
+            9,
+            5
+          ],
+          "period": 3,
+          "twisted_dft_reconstruction": true
+        },
+        {
+          "conductors": [
+            9,
+            25
+          ],
+          "period": 15,
+          "twisted_dft_reconstruction": true
+        },
+        {
+          "conductors": [
+            1,
+            1
+          ],
+          "period": 1,
+          "twisted_dft_reconstruction": true
+        }
+      ]
+    },
+    {
+      "B": 256,
+      "calibration_only_numeric_phasors": true,
+      "comparators": [
+        {
+          "effective_conductors": {
+            "3": [
+              243,
+              729
+            ],
+            "5": [
+              625,
+              3125
+            ]
+          },
+          "exact_epoch_lag_rows": 76,
+          "k3": 0,
+          "k5": 0,
+          "matched_conic_pairing_abs_numeric": 0.08786984345462874,
+          "quadratically_twisted_pairing_abs_numeric": 0.03098350931699237
+        },
+        {
+          "effective_conductors": {
+            "3": [
+              1
+            ],
+            "5": [
+              625,
+              3125
+            ]
+          },
+          "exact_epoch_lag_rows": 76,
+          "k3": 1,
+          "k5": 0,
+          "matched_conic_pairing_abs_numeric": 0.03159965178465384,
+          "quadratically_twisted_pairing_abs_numeric": 0.043508587660635534
+        },
+        {
+          "effective_conductors": {
+            "3": [
+              243,
+              729
+            ],
+            "5": [
+              1
+            ]
+          },
+          "exact_epoch_lag_rows": 76,
+          "k3": 0,
+          "k5": 1,
+          "matched_conic_pairing_abs_numeric": 0.03903425798686515,
+          "quadratically_twisted_pairing_abs_numeric": 0.030453370864002485
+        },
+        {
+          "effective_conductors": {
+            "3": [
+              9,
+              27
+            ],
+            "5": [
+              25,
+              125
+            ]
+          },
+          "exact_epoch_lag_rows": 76,
+          "k3": -26,
+          "k5": -24,
+          "matched_conic_pairing_abs_numeric": 0.06198675197160717,
+          "quadratically_twisted_pairing_abs_numeric": 0.06311670933654143
+        },
+        {
+          "effective_conductors": {
+            "3": [
+              1
+            ],
+            "5": [
+              1
+            ]
+          },
+          "exact_epoch_lag_rows": 76,
+          "k3": 1,
+          "k5": 1,
+          "matched_conic_pairing_abs_numeric": 0.9999998347343456,
+          "quadratically_twisted_pairing_abs_numeric": 0.023677686153615127
+        }
+      ],
+      "q": 4294967296,
+      "small_product_twist_controls": [
+        {
+          "conductors": [
+            1,
+            25
+          ],
+          "period": 5,
+          "twisted_dft_reconstruction": true
+        },
+        {
+          "conductors": [
+            9,
+            5
+          ],
+          "period": 3,
+          "twisted_dft_reconstruction": true
+        },
+        {
+          "conductors": [
+            9,
+            25
+          ],
+          "period": 15,
+          "twisted_dft_reconstruction": true
+        },
+        {
+          "conductors": [
+            1,
+            1
+          ],
+          "period": 1,
+          "twisted_dft_reconstruction": true
+        }
+      ]
+    }
+  ],
+  "lane": {
+    "changed_address_null_control": true,
+    "gram_times_16": [
+      [
+        2,
+        -1,
+        -2,
+        -1
+      ],
+      [
+        -1,
+        2,
+        1,
+        0
+      ],
+      [
+        -2,
+        1,
+        2,
+        1
+      ],
+      [
+        -1,
+        0,
+        1,
+        2
+      ]
+    ],
+    "nonzero_mass_null_control": true,
+    "sharp_constant": "(5-sqrt(17))/32",
+    "sharp_interval": [
+      "0.02740294919944810781",
+      "0.02740294919944810782"
+    ],
+    "zero_sum_integer_checks": 729
+  },
+  "metric": {
+    "grid_point_checks": 125,
+    "integer_alias_requires_winding": true,
+    "minimal_edit_squared_norm": "1/Q"
+  },
+  "oily": [
+    {
+      "A": 16,
+      "N": 32,
+      "curvature_correction_interval": [
+        "-0.05479403363958353925",
+        "-0.05479403363958353924"
+      ],
+      "error_bound": "0.892871107895",
+      "finite_ledger_interval": [
+        "-0.25665982120302051975",
+        "-0.25665982120302051973"
+      ],
+      "finite_mass_interval": [
+        "0.25053377912743580832",
+        "0.25053377912743580833"
+      ],
+      "limit_interval": [
+        "-0.327215664999",
+        "-0.327215664882"
+      ]
+    },
+    {
+      "A": 256,
+      "N": 32,
+      "curvature_correction_interval": [
+        "-0.00368946734626155249",
+        "-0.00368946734626155248"
+      ],
+      "error_bound": "0.070452816776",
+      "finite_ledger_interval": [
+        "-0.30826487039600741248",
+        "-0.30826487039600741246"
+      ],
+      "finite_mass_interval": [
+        "0.25003329622777090234",
+        "0.25003329622777090235"
+      ],
+      "limit_interval": [
+        "-0.327215664999",
+        "-0.327215664882"
+      ]
+    },
+    {
+      "A": 65536,
+      "N": 32,
+      "curvature_correction_interval": [
+        "-0.00001448683943207900",
+        "-0.00001448683943207899"
+      ],
+      "error_bound": "0.015839171143",
+      "finite_ledger_interval": [
+        "-0.31197301708404411849",
+        "-0.31197301708404411847"
+      ],
+      "finite_mass_interval": [
+        "0.25000013004656366982",
+        "0.25000013004656366983"
+      ],
+      "limit_interval": [
+        "-0.327215664999",
+        "-0.327215664882"
+      ]
+    }
+  ],
+  "parity": [
+    {
+      "B": 8,
+      "exact_complete_orbit_endpoint_bound": true,
+      "exact_raw_endpoint_kick_bound": true,
+      "odd_grid_floor_checks": 4,
+      "raw_exact_four_rail_identity": true,
+      "raw_four_odd_energies_numeric": [
+        0.011155749588626548,
+        0.016540006159273916,
+        0.019645094489070525,
+        0.013432678872688583
+      ],
+      "raw_odd_grid_bits": 126,
+      "raw_total_green_numeric": 0.01676347635512031,
+      "single_rail_countermodel_prefix": true
+    },
+    {
+      "B": 16,
+      "exact_complete_orbit_endpoint_bound": true,
+      "exact_raw_endpoint_kick_bound": true,
+      "odd_grid_floor_checks": 4,
+      "raw_exact_four_rail_identity": true,
+      "raw_four_odd_energies_numeric": [
+        0.014669286732098807,
+        0.011966302995774548,
+        0.005994767683986906,
+        0.004580808209450998
+      ],
+      "raw_odd_grid_bits": 249,
+      "raw_total_green_numeric": 0.018168740807803306,
+      "single_rail_countermodel_prefix": true
+    },
+    {
+      "B": 32,
+      "exact_complete_orbit_endpoint_bound": true,
+      "exact_raw_endpoint_kick_bound": true,
+      "odd_grid_floor_checks": 4,
+      "raw_exact_four_rail_identity": true,
+      "raw_four_odd_energies_numeric": [
+        0.0013376574192580633,
+        0.005914357292193819,
+        0.0004334883834008067,
+        0.005791717190503589
+      ],
+      "raw_odd_grid_bits": 533,
+      "raw_total_green_numeric": 0.0029485317776650763,
+      "single_rail_countermodel_prefix": true
+    }
+  ],
+  "source": {
+    "analytic_mass": "1/4",
+    "antipodal_gap": "1/4",
+    "charge_energy": "199/32",
+    "density": [
+      "0",
+      "0",
+      "8/15",
+      "16/15",
+      "32/15",
+      "32/15",
+      "32/15",
+      "0"
+    ],
+    "density_energy": "3289/86400",
+    "density_l2": "199/225",
+    "derivative_jumps": [
+      "0",
+      "0",
+      "8/15",
+      "8/15",
+      "16/15",
+      "0",
+      "0",
+      "-32/15"
+    ],
+    "even_charge_energy": "19/32",
+    "even_density_energy": "49/86400",
+    "future_age_mass": "1/16",
+    "literal_resolvent_checks": 4,
+    "odd_charge_energy": "45/8",
+    "odd_density_energy": "3/80",
+    "odd_density_l2": "4/5",
+    "raw_mass": "15/64"
+  },
+  "status": "exact rational identities and finite phasor calibration; OB-16 OPEN"
+}

@@ -1,0 +1,113 @@
+{
+  "checkpoint": {
+    "B": 256,
+    "J": 1,
+    "cut_count": 149,
+    "frozen_log_capital_per_row_approx": -0.0949465816,
+    "live_log_capital_per_row_approx": -0.0954192419,
+    "max_row_ratio_exact": "24/23",
+    "threshold_ratio": "4"
+  },
+  "coherent_port_control": {
+    "B": 128,
+    "Q3": 729,
+    "high_signed_approx": 0.9145144738,
+    "low_signed_approx": 0.0854855262,
+    "selected": 1
+  },
+  "finite_shells": [
+    {
+      "B": 128,
+      "H": 16,
+      "J": 0,
+      "K": 4,
+      "active_bits": 0,
+      "bad_carry_rows": 0,
+      "log_capital_per_row_approx": -0.0717734517,
+      "ports": {
+        "3": {
+          "Q": 729,
+          "full_signed_approx": 0.0184761434,
+          "high_signed_approx": 0.0228035606,
+          "low_signed_approx": -0.0043274172,
+          "max_coefficient_cyclic_variation_approx": 2.3265048423,
+          "reference_rms_upper_approx": 0.1128791274,
+          "transport_error_cap_approx": 0.024375729703303
+        },
+        "5": {
+          "Q": 625,
+          "full_signed_approx": 0.0185383442,
+          "high_signed_approx": 0.0133326717,
+          "low_signed_approx": 0.0052056726,
+          "max_coefficient_cyclic_variation_approx": 2.3265048423,
+          "reference_rms_upper_approx": 0.1053775755,
+          "transport_error_cap_approx": 0.003710169468702
+        }
+      },
+      "tangent_score_exact": "305697640410090846674293570325439424539523218225232867845497/9189716032704316093948334645274582236365069128387840173952000"
+    },
+    {
+      "B": 256,
+      "H": 32,
+      "J": 1,
+      "K": 8,
+      "active_bits": 0,
+      "bad_carry_rows": 0,
+      "log_capital_per_row_approx": -0.0850842025,
+      "ports": {
+        "3": {
+          "Q": 243,
+          "full_signed_approx": 0.0066304304,
+          "high_signed_approx": 0.0070422912,
+          "low_signed_approx": -0.0004118609,
+          "max_coefficient_cyclic_variation_approx": 0.4575867256,
+          "reference_rms_upper_approx": 0.0400742912,
+          "transport_error_cap_approx": 0.002525559971396
+        },
+        "5": {
+          "Q": 3125,
+          "full_signed_approx": 0.006630306,
+          "high_signed_approx": 0.0067935685,
+          "low_signed_approx": -0.0001632625,
+          "max_coefficient_cyclic_variation_approx": 0.4575867256,
+          "reference_rms_upper_approx": 0.0412358133,
+          "transport_error_cap_approx": 0.001830942631105
+        }
+      },
+      "tangent_score_exact": "-10562125063968809/1168321011944486400"
+    },
+    {
+      "B": 512,
+      "H": 32,
+      "J": 1,
+      "K": 16,
+      "active_bits": 0,
+      "bad_carry_rows": 0,
+      "log_capital_per_row_approx": -0.1057712842,
+      "ports": {
+        "3": {
+          "Q": 6561,
+          "full_signed_approx": -0.004602413,
+          "high_signed_approx": -0.0048044929,
+          "low_signed_approx": 0.0002020799,
+          "max_coefficient_cyclic_variation_approx": 0.7299381677,
+          "reference_rms_upper_approx": 0.0270881995,
+          "transport_error_cap_approx": 0.001321793356563
+        },
+        "5": {
+          "Q": 3125,
+          "full_signed_approx": -0.0046009947,
+          "high_signed_approx": -0.0031534811,
+          "low_signed_approx": -0.0014475136,
+          "max_coefficient_cyclic_variation_approx": 0.7299381677,
+          "reference_rms_upper_approx": 0.0268314718,
+          "transport_error_cap_approx": 0.002696257031183
+        }
+      },
+      "tangent_score_exact": "-3690592798105212595777/291998859955622800780800"
+    }
+  ],
+  "restart_exact_checks": 15,
+  "scope": "finite diagnostic parameters are NOT the very slow asymptotic schedule; complex Fourier displays approximate; exact capital/state tests separate; high-band estimate open",
+  "source": "native four signed poles, exact critical transducer and rational terminal CRT; no random digits"
+}

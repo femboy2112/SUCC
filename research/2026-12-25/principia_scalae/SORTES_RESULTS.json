@@ -1,0 +1,239 @@
+{
+ "LK-11_factorization": [
+  {
+   "law": "deletion",
+   "max_abs_difference": 6e-16,
+   "pairs": 5
+  },
+  {
+   "law": "sign",
+   "max_abs_difference": 3.1e-16,
+   "pairs": 5
+  }
+ ],
+ "LK-12_chirp_sums": [
+  {
+   "B": 4096,
+   "abs_mean": 0.01054,
+   "k": {
+    "8": 1
+   },
+   "proved_bound": 0.4295
+  },
+  {
+   "B": 4096,
+   "abs_mean": 0.01249,
+   "k": {
+    "7": -1,
+    "8": 1
+   },
+   "proved_bound": 0.4295
+  },
+  {
+   "B": 4096,
+   "abs_mean": 0.01249,
+   "k": {
+    "7": 1,
+    "8": -1
+   },
+   "proved_bound": 0.4295
+  },
+  {
+   "B": 16384,
+   "abs_mean": 0.0094,
+   "k": {
+    "9": 1
+   },
+   "proved_bound": 0.1349
+  },
+  {
+   "B": 16384,
+   "abs_mean": 0.0114,
+   "k": {
+    "8": -1,
+    "9": 1
+   },
+   "proved_bound": 0.1349
+  },
+  {
+   "B": 16384,
+   "abs_mean": 0.00064,
+   "k": {
+    "10": 1,
+    "8": 1,
+    "9": -1
+   },
+   "proved_bound": 1.5732
+  }
+ ],
+ "LK-12_shell_means_deletion": [
+  {
+   "B": 1024,
+   "bank": [
+    6,
+    7
+   ],
+   "mean_abs_cos_product": 0.418223,
+   "mean_majorant_product": 0.573201,
+   "s": 2,
+   "three_quarters_pow_s": 0.5625,
+   "two_over_pi_pow_s": 0.405285
+  },
+  {
+   "B": 4096,
+   "bank": [
+    7,
+    8
+   ],
+   "mean_abs_cos_product": 0.421291,
+   "mean_majorant_product": 0.575417,
+   "s": 2,
+   "three_quarters_pow_s": 0.5625,
+   "two_over_pi_pow_s": 0.405285
+  },
+  {
+   "B": 16384,
+   "bank": [
+    8,
+    10
+   ],
+   "mean_abs_cos_product": 0.268208,
+   "mean_majorant_product": 0.431804,
+   "s": 3,
+   "three_quarters_pow_s": 0.421875,
+   "two_over_pi_pow_s": 0.258012
+  }
+ ],
+ "LK-12_shell_means_sign": [
+  {
+   "B": 4096,
+   "bank": [
+    7,
+    8
+   ],
+   "mean_abs_cos_product": 0.419156,
+   "mean_majorant_product": 0.573733,
+   "s": 2,
+   "three_quarters_pow_s": 0.5625,
+   "two_over_pi_pow_s": 0.405285
+  },
+  {
+   "B": 16384,
+   "bank": [
+    8,
+    10
+   ],
+   "mean_abs_cos_product": 0.267509,
+   "mean_majorant_product": 0.430905,
+   "s": 3,
+   "three_quarters_pow_s": 0.421875,
+   "two_over_pi_pow_s": 0.258012
+  }
+ ],
+ "LK-13_members_12000_hex_digits": {
+  "coins_on_even_ticks_only": {
+   "N": 12000,
+   "chi2_digits_15dof": 10.46,
+   "chi2_pairs_255dof": 229.0,
+   "weyl": {
+    "1": 0.01059,
+    "2": 0.00097,
+    "3": 0.00563,
+    "5": 0.00665
+   }
+  },
+  "complement_of_a": {
+   "N": 12000,
+   "chi2_digits_15dof": 3.59,
+   "chi2_pairs_255dof": 251.2,
+   "weyl": {
+    "1": 0.00533,
+    "2": 0.00353,
+    "3": 0.00393,
+    "5": 0.00603
+   }
+  },
+  "pi_all_kept": {
+   "N": 12000,
+   "chi2_digits_15dof": 7.73,
+   "chi2_pairs_255dof": 250.3,
+   "weyl": {
+    "1": 0.0077,
+    "2": 0.00446,
+    "3": 0.00464,
+    "5": 0.00043
+   }
+  },
+  "random_signs_d": {
+   "N": 12000,
+   "chi2_digits_15dof": 7.73,
+   "chi2_pairs_255dof": 256.0,
+   "weyl": {
+    "1": 0.00739,
+    "2": 0.00796,
+    "3": 0.00223,
+    "5": 0.00518
+   }
+  },
+  "random_subseries_a": {
+   "N": 12000,
+   "chi2_digits_15dof": 15.25,
+   "chi2_pairs_255dof": 249.4,
+   "weyl": {
+    "1": 0.00565,
+    "2": 0.00918,
+    "3": 0.01318,
+    "5": 0.01127
+   }
+  },
+  "random_subseries_b": {
+   "N": 12000,
+   "chi2_digits_15dof": 18.9,
+   "chi2_pairs_255dof": 254.2,
+   "weyl": {
+    "1": 0.0085,
+    "2": 0.00383,
+    "3": 0.00403,
+    "5": 0.01707
+   }
+  },
+  "random_subseries_c": {
+   "N": 12000,
+   "chi2_digits_15dof": 6.08,
+   "chi2_pairs_255dof": 204.3,
+   "weyl": {
+    "1": 0.01084,
+    "2": 0.00884,
+    "3": 0.00228,
+    "5": 0.00305
+   }
+  }
+ },
+ "LK-13_pi_over_16_first_digits": "3243f6a8885a308d313198a2",
+ "LK-14_theorem_stride_g_B_at_log2_B": {
+  "1000": 6,
+  "16": 1,
+  "250": 2,
+  "4000": 20,
+  "64": 1
+ },
+ "LK-15_member_a_weight": [
+  {
+   "kept_ticks": 66,
+   "log_den_over_n": 3.9532,
+   "n": 120,
+   "powerful_share": 0.0884,
+   "primes": 88
+  },
+  {
+   "kept_ticks": 134,
+   "log_den_over_n": 4.435,
+   "n": 240,
+   "powerful_share": 0.0629,
+   "primes": 174
+  }
+ ],
+ "LK-15_split_sums_to_pi_over_16": true,
+ "eps": 0.086,
+ "packet": "principia_scalae/sortes"
+}
