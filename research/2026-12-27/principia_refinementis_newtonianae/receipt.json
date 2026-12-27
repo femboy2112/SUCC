@@ -1,0 +1,224 @@
+{
+  "horizons": [
+    {
+      "H_bound": 1,
+      "K": 0,
+      "h": "1",
+      "observed_H": 1,
+      "observed_last_record": 0,
+      "record_horizon": 0
+    },
+    {
+      "H_bound": 1,
+      "K": 2,
+      "h": "3",
+      "observed_H": 1,
+      "observed_last_record": 0,
+      "record_horizon": 0
+    },
+    {
+      "H_bound": 6,
+      "K": 7,
+      "h": "27",
+      "observed_H": 1,
+      "observed_last_record": 0,
+      "record_horizon": 5
+    },
+    {
+      "H_bound": 7,
+      "K": 8,
+      "h": "45",
+      "observed_H": 2,
+      "observed_last_record": 1,
+      "record_horizon": 6
+    },
+    {
+      "H_bound": 48,
+      "K": 49,
+      "h": "688747533",
+      "observed_H": 17,
+      "observed_last_record": 1,
+      "record_horizon": 47
+    },
+    {
+      "H_bound": 351,
+      "K": 352,
+      "h": "188642953243817330744333965782600298650851385476413457745551373",
+      "observed_H": 129,
+      "observed_last_record": 1,
+      "record_horizon": 350
+    }
+  ],
+  "newton": [
+    {
+      "depth": 256,
+      "inverse_steps": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "prime": 2
+    },
+    {
+      "depth": 256,
+      "inverse_steps": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "prime": 3
+    }
+  ],
+  "record_trigger_bound": {
+    "1": "20/63",
+    "2": "4160/262143",
+    "3": "68719738880/18014398509481983"
+  },
+  "windows": [
+    {
+      "B": 4097,
+      "N": 12,
+      "counts": [
+        1365,
+        370,
+        171,
+        100,
+        76,
+        50,
+        34,
+        27,
+        19,
+        15,
+        13,
+        10,
+        7
+      ],
+      "first_remaining": [
+        27,
+        31,
+        703,
+        1407,
+        1819,
+        2047,
+        3399
+      ],
+      "initial_heads": 1365,
+      "prunes": {
+        "clock_prunes": 118,
+        "clock_sources": 725,
+        "inequality_prunes": 369,
+        "inequality_sources": 524,
+        "record_prunes": 15,
+        "record_sources": 109,
+        "tested_pairs": 1073
+      },
+      "remaining": 7
+    },
+    {
+      "B": 32769,
+      "N": 24,
+      "counts": [
+        10923,
+        2951,
+        1363,
+        796,
+        545,
+        382,
+        264,
+        185,
+        138,
+        111,
+        83,
+        64,
+        50,
+        41,
+        26,
+        21,
+        13,
+        10,
+        5,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_remaining": [],
+      "initial_heads": 10923,
+      "prunes": {
+        "clock_prunes": 238,
+        "clock_sources": 5779,
+        "inequality_prunes": 1927,
+        "inequality_sources": 4259,
+        "record_prunes": 29,
+        "record_sources": 885,
+        "tested_pairs": 5595
+      },
+      "remaining": 0
+    },
+    {
+      "B": 65537,
+      "N": 32,
+      "counts": [
+        21845,
+        5904,
+        2732,
+        1602,
+        1084,
+        745,
+        533,
+        380,
+        280,
+        217,
+        168,
+        126,
+        95,
+        74,
+        50,
+        41,
+        29,
+        21,
+        14,
+        11,
+        9,
+        8,
+        8,
+        8,
+        8,
+        7,
+        6,
+        4,
+        3,
+        3,
+        1,
+        1,
+        0
+      ],
+      "first_remaining": [],
+      "initial_heads": 21845,
+      "prunes": {
+        "clock_prunes": 293,
+        "clock_sources": 11554,
+        "inequality_prunes": 3339,
+        "inequality_sources": 8517,
+        "record_prunes": 34,
+        "record_sources": 1774,
+        "tested_pairs": 9934
+      },
+      "remaining": 0
+    }
+  ]
+}
