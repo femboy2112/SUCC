@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650">
+<title>Native arithmetic worldline, observer shifts, carried pole pair</title>
+<desc>Exact diagram of accelerated Collatz from 7 to 1, with ordinary and expansion-pole coordinate vertices and a false frame trace control.</desc>
+<rect width="1000" height="650" rx="18" fill="#10182a"/>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#75b7f1"/></marker></defs>
+<text x="42" y="40" font-family="DejaVu Sans, sans-serif" font-size="25" text-anchor="start" font-weight="bold" fill="#e5edf7">Arithmetic worldline · full carry · two observer frames</text>
+<text x="42" y="65" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#acbad0">Actual source 7, marked valuation word (1, 1, 2, 3, 4); no hidden trajectories</text>
+<text x="42" y="98" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="start" font-weight="bold" fill="#75b7f1">Ordinary frame x</text>
+<path d="M90 130 H924" stroke="#75b7f1" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<circle cx="90" cy="130" r="6" fill="#75b7f1"/>
+<text x="90" y="155" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#e5edf7">7</text>
+<circle cx="254" cy="130" r="6" fill="#75b7f1"/>
+<text x="254" y="155" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#e5edf7">11</text>
+<text x="172" y="120" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#c9d7e7">a=1 · 3/2</text>
+<path d="M157 205 q28 -9 9 -24 q-20 -14 10 -27 l8 -24" stroke="#c598f0" stroke-width="2.4" fill="none" />
+<text x="157" y="220" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#c598f0">1/2</text>
+<circle cx="418" cy="130" r="6" fill="#75b7f1"/>
+<text x="418" y="155" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#e5edf7">17</text>
+<text x="336" y="120" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#c9d7e7">a=1 · 3/2</text>
+<path d="M321 205 q28 -9 9 -24 q-20 -14 10 -27 l8 -24" stroke="#c598f0" stroke-width="2.4" fill="none" />
+<text x="321" y="220" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#c598f0">1/2</text>
+<circle cx="582" cy="130" r="6" fill="#75b7f1"/>
+<text x="582" y="155" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#e5edf7">13</text>
+<text x="500" y="120" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#c9d7e7">a=2 · 3/4</text>
+<path d="M485 205 q28 -9 9 -24 q-20 -14 10 -27 l8 -24" stroke="#c598f0" stroke-width="2.4" fill="none" />
+<text x="485" y="220" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#c598f0">1/4</text>
+<circle cx="746" cy="130" r="6" fill="#75b7f1"/>
+<text x="746" y="155" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#e5edf7">5</text>
+<text x="664" y="120" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#c9d7e7">a=3 · 3/8</text>
+<path d="M649 205 q28 -9 9 -24 q-20 -14 10 -27 l8 -24" stroke="#c598f0" stroke-width="2.4" fill="none" />
+<text x="649" y="220" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#c598f0">1/8</text>
+<circle cx="910" cy="130" r="6" fill="#75b7f1"/>
+<text x="910" y="155" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#e5edf7">1</text>
+<text x="828" y="120" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#c9d7e7">a=4 · 3/16</text>
+<path d="M813 205 q28 -9 9 -24 q-20 -14 10 -27 l8 -24" stroke="#c598f0" stroke-width="2.4" fill="none" />
+<text x="813" y="220" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#c598f0">1/16</text>
+<text x="42" y="241" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#acbad0">Ordinary affine insertions 1/2ᵃ; complete C=347, A=243, B=2048.</text>
+<text x="42" y="268" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="start" font-weight="bold" fill="#75b7f1">Expansion pole frame u=x+1</text>
+<path d="M90 300 H924" stroke="#75b7f1" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<circle cx="90" cy="300" r="6" fill="#75b7f1"/>
+<text x="90" y="325" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#e5edf7">8</text>
+<circle cx="254" cy="300" r="6" fill="#75b7f1"/>
+<text x="254" y="325" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#e5edf7">12</text>
+<text x="172" y="290" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#c9d7e7">a=1 · 3/2</text>
+<text x="172" y="350" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#78d4be">free</text>
+<circle cx="418" cy="300" r="6" fill="#75b7f1"/>
+<text x="418" y="325" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#e5edf7">18</text>
+<text x="336" y="290" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#c9d7e7">a=1 · 3/2</text>
+<text x="336" y="350" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#78d4be">free</text>
+<circle cx="582" cy="300" r="6" fill="#75b7f1"/>
+<text x="582" y="325" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#e5edf7">14</text>
+<text x="500" y="290" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#c9d7e7">a=2 · 3/4</text>
+<path d="M485 375 q28 -9 9 -24 q-20 -14 10 -27 l8 -24" stroke="#c598f0" stroke-width="2.4" fill="none" />
+<text x="485" y="390" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#c598f0">1/2</text>
+<circle cx="746" cy="300" r="6" fill="#75b7f1"/>
+<text x="746" y="325" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#e5edf7">6</text>
+<text x="664" y="290" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#c9d7e7">a=3 · 3/8</text>
+<path d="M649 375 q28 -9 9 -24 q-20 -14 10 -27 l8 -24" stroke="#c598f0" stroke-width="2.4" fill="none" />
+<text x="649" y="390" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#c598f0">3/4</text>
+<circle cx="910" cy="300" r="6" fill="#75b7f1"/>
+<text x="910" y="325" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#e5edf7">2</text>
+<text x="828" y="290" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#c9d7e7">a=4 · 3/16</text>
+<path d="M813 375 q28 -9 9 -24 q-20 -14 10 -27 l8 -24" stroke="#c598f0" stroke-width="2.4" fill="none" />
+<text x="813" y="390" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#c598f0">7/8</text>
+<text x="42" y="411" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#acbad0">Shifted terminal contributions: 243/256 + 9/256 + 9/64 + 7/8 = 2; restore x=u−1.</text>
+<path d="M40 430 H960" stroke="#35445c" stroke-width="1.5" fill="none" />
+<text x="42" y="459" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#e5edf7">Pullback observer anchors</text>
+<path d="M95 520 H590" stroke="#6c819d" stroke-width="2" fill="none" />
+<circle cx="150" cy="520" r="6" fill="#78d4be"/>
+<circle cx="340" cy="520" r="6" fill="#c598f0"/>
+<circle cx="560" cy="520" r="6" fill="#75b7f1"/>
+<text x="150" y="508" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#78d4be">Expansion</text>
+<text x="150" y="544" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#e5edf7">-2395/243</text>
+<text x="340" y="508" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#c598f0">Discharge</text>
+<text x="340" y="544" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#e5edf7">-3089/729</text>
+<text x="560" y="508" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#75b7f1">Source</text>
+<text x="560" y="544" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#e5edf7">7</text>
+<text x="42" y="580" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#acbad0">Exact separation = 4096/729; affine coordinate = 3; endpoint 1</text>
+<text x="42" y="605" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#8396b1">Positions schematic; all labels and marked gains exact.</text>
+<text x="667" y="459" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#e5edf7">Cyclic frame control</text>
+<path d="M774 485 C630 485 630 563 774 563 C919 563 919 485 774 485" stroke="#c598f0" stroke-width="2.5" fill="none" />
+<text x="774" y="516" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#e5edf7">(2,3) · M=23</text>
+<text x="774" y="537" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#78d4be">physical trace 0</text>
+<text x="667" y="590" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#ffb783">Naive shifted closure: 23 false loops</text>
+<text x="667" y="609" font-family="DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#acbad0">Retain endpoint frame transport.</text>
+</svg>
