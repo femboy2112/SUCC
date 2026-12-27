@@ -79,6 +79,16 @@ def verify():
                 content = git("cat-file", "blob", tree[posixpath.normpath(rel)])
                 require(sha256(content).hexdigest() == digest, rel)
                 verified += 1
+    # Verify the original test bodies separately from import isolation.
+    for packet, start in (
+        ("cohaerentiae_cyclotomicae", b"class Coherence("),
+        ("pingpong_arithmetici", b"def direct("),
+        ("vacui_epistemici", b"class VacuumTests("),
+    ):
+        path = f"tests/test_principia_{packet}.py"
+        original = git("cat-file", "blob", tree[path])
+        current = (ROOT / path).read_bytes()
+        require(original[original.index(start):] == current[current.index(start):], path)
     print(f"{len(nodes)} origins, {len(blobs)} donor blobs, {verified} checksums")
 
 

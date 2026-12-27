@@ -85,3 +85,15 @@ qualified path. Both import orders passed all 18 tests. The first run's
 status check observed a different generated CLI string across the in-flight
 repair. Repeat discovery on the settled tree, never combine those runs into
 a synthetic pass.
+
+On 56aa9afa full discovery additionally selected the November 4 observer
+bridge's `coherence` module for the December 25 cyclotomic harness.
+This produced 15 errors. An incoming-only run cannot see the bridge.
+The integration harness now loads the cyclotomic module from its own
+path. Both orders passed all 29 bridge and cyclotomic tests together.
+The [original test](https://github.com/femboy2112/SUCC/blob/5695bdb55578794656185543757dddce5185b969/tests/test_principia_cohaerentiae_cyclotomicae.py)
+and original packet manifest remain pinned. That manifest authenticates
+the **donor tree**. Its harness checksum is intentionally different
+from the live harness. The verifier checks all donor digests on the
+archive tree and separately compares the unchanged test definitions
+on all three adapted harnesses. No source or assertion was substituted.
