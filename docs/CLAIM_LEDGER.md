@@ -2106,3 +2106,215 @@ Additive child of TD #945. [IP manuscript](../research/2026-12-17/principia_inte
 | PHAS-04–05 | **PROVED LOCAL.** Exact transported Schwarzian seam (quadratic decay required), and absolute 2D conformal stress variation with exact quadratic remainder. **CONDITIONAL** effective spherical optical response; quantum fluctuations and 4D absolute RSET open. |
 | PHAS-06–07 | **PROVED LOCAL; REFUTED-scoped.** On the formal native 2D interior, different flux preparations share the leading curvature-dependent stress; E=0 local negative density refutes universal positive temperature. E>0 reaching the singular boundary has only finite remaining advanced time. Does not solve a dynamical evaporation endpoint. |
 | PHAS-08–09 | **PROVED CONDITIONAL** abstract causal Volterra closure; native 4D kernel hypothesis OPEN. **PROVED LOCAL** nonlinear semiclassical characteristic existence, constraint propagation and exact signed dilaton response in HO-04/QS-05 2D model, independent of `W_E>0`. Numerical dilaton grid only **NUMERICAL**. Global self-consistent evaporation, all physical 4D semiclassical/gravitational and holographic identifications remain OPEN. |
+
+## PRINCIPIA DUALITATIS DIAGONALIS (2026-12-24; additive research)
+
+[Manuscript](../research/2026-12-24/principia_dualitatis_diagonalis/MANUSCRIPT.md)
+· [Scoped ledger and hole contract](../research/2026-12-24/principia_dualitatis_diagonalis/CLAIMS.md)
+· [Exact finite receipt](../research/2026-12-24/principia_dualitatis_diagonalis/RESULTS.json).
+Based on main `08c107e1`. Path-qualified DDI claims; no historical status change.
+
+| Reference | Scope and verdict |
+|---|---|
+| DDI-01, DDI-02, DDI-02b | CLASSICAL / PROVED LOCAL under explicit diagonal realization: fixed-point-free decoder escape, choice-free classical encoder profile collision at the same address, dual quantifier seam distinguishing vacancy and mixed fibers. Not a universal proof-calculus reduction. |
+| DDI-03, DDI-04 | PROVED LOCAL: witness bijection relative to a supplied section; otherwise collision-or-drift. Exact kernel-pair descent obstruction, retained signed dipole, finite variance and incidence rank ledger. |
+| DDI-05, DDI-06 | PROVED LOCAL / REFUTED unrestricted lifts: zero-origin finite binary aperture realizes all words; all-ones inverse-limit target not realized in N₀. Exact BBP states mark actual finite indices, not arbitrary BBP word realization. Arbitrary finite-query fiber reconstruction fails. Restricted lawful realization and general proof transformation OPEN; no flagship promotion. |
+
+## PRINCIPIA REALIZATIONIS DIAGONALIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_realizationis_diagonalis/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_realizationis_diagonalis/CLAIMS.md)
+· [Exact receipt](../research/2026-12-24/principia_realizationis_diagonalis/RESULTS.json).
+Child of #1025 at `4d4262f9`, path-qualified RDD claims.
+
+| Reference | Scope and verdict |
+|---|---|
+| RDD-01–03 | PROVED LOCAL / CLASSICAL ingredients: nested source-fiber realization iff bounded proper height; completion reflector with lawful finite-report maps; ordinal carry and local minimum sections do not guarantee a common source. Classical Cantor support and finite selection under an independently justified restriction. |
+| RDD-04 | PROVED LOCAL: split periodic/finite Boolean ideal quotient and dual marked compactification. Only continuous section selects escaped boundary; completed successor does not reach actual origin from that boundary. |
+| RDD-05 | PROVED LOCAL / REFUTED general decision: uniformly computable bounded-fiber encoder yields two computable diagonals realized iff halting, with exact mutual same-address collision; no arbitrary calculus reduction. |
+| RDD-06 | PROVED CONDITIONAL on BC-0–6 / TESTED MODEL: authentic arithmetic BBP inverse lifts, exact rational membership, undecidable unrestricted coherent digit-program membership, proper real source graph. Uniform finite-block support does not select source typicality. No flagship promotion or physical redshift conclusion. |
+
+## PRINCIPIA GEOMETRIAE IGNOTI (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_geometriae_ignoti/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_geometriae_ignoti/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_geometriae_ignoti/RESULTS.json).
+Child of #1027 at `205f6824`; read-only #1028 at `8916c514`.
+Path-qualified GI claims only.
+
+| Reference | Scope and verdict |
+|---|---|
+| GI-01–02 | CLASSICAL prior observability ledger; PROVED LOCAL: kinetic cross-term firewall; native marked sibling transport, exact moving bit-aperture rank, kernel-pair refinement and deck erasure. |
+| GI-03–04 | PROVED LOCAL for calibrated virtual finite Green response, midpoint blind direction and slope coercivity; exact actual-pair two-moment certificate with retained covariance and omitted mass. CONDITIONAL iterated criterion equivalent to normality using VA/SA; no cancellation estimate. |
+| GI-05–06 | PROVED LOCAL strict cut-step density, shallow debt and sharper VS terminal payment O(1/N); selected signed/conditional estimate OPEN. No physical EHHS identification or flagship promotion. |
+
+## PRINCIPIA COERCIVITATIS SELECTIVAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_coercivitatis_selectivae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_coercivitatis_selectivae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_coercivitatis_selectivae/RESULTS.json).
+Child of #1029 at `994c93f3`; read-only VS `8916c514` and IU
+`667bf4e9`. Path-qualified CS claims only, credit HA.
+
+| Reference | Scope and verdict |
+|---|---|
+| CS-01–03 | PROVED LOCAL signed VA critical-pair interval width <64/B², exact near-linear contact flags and uniform log charge ambiguity gap (HA rank/entropy technique). |
+| CS-04–09 | PROVED LOCAL finite cohort entropy and quadratic oriented-pair convolution, seam/exception bounds and GI two-mode/signed finite certificate. CONDITIONAL asymptotic cancellation via selected prevalence; no source cancellation estimate. |
+| CS-10–11 | PROVED LOCAL log/prevalence equivalence, same Γ and binary CRT varying rational seed near-lock (REFUTED seed-blind uniform implication). OPEN literal zero-source selected prevalence, π normality and physical identifications. |
+
+## PRINCIPIA PRAEVALENTIAE ARITHMETICAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_praevalentiae_arithmeticae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_praevalentiae_arithmeticae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_praevalentiae_arithmeticae/RESULTS.json).
+Child of #1033 at `d801a782`; read-only CA `ec1502a2`, DG `3839429e`, AP `4374c901`.
+Path-qualified PA claims only, BC/CP/DG/CS credit.
+
+| Reference | Scope and verdict |
+|---|---|
+| PA-1–5 | PROVED LOCAL: common pre-window protected primary clocks, exact divisor sieve for any actual chronological contact subset, block collision and optimal-list bound. PNT-AP supplies asymptotic bank size. |
+| PA-6–8 | PROVED LOCAL complement list/conditional information inverse with original odd/deck retained, excludes locally list-compressible high arrivals. Classical fixed-pattern upper sieve yields conditional close-prime-birth shadow density o(1). No total selected estimate. |
+| PA-06 hostile / PA-07 target | PROVED varying rational seed lock within raw native pre-window odd envelope, preserving selected prime packet and binary CRT; seed-blind implication REFUTED. OPEN authentic zero-origin prevalence and π normality. |
+
+## PRINCIPIA CAPACITATIS COMPLEMENTARIAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_capacitatis_complementariae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_capacitatis_complementariae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_capacitatis_complementariae/RESULTS.json).
+Child of #1036 at `f7d54549`; read-only ES `6146c379`.
+Path-qualified PC claims only; classical polygon, BBP, DG/ES, CS and PA credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| PC-01–02 | PROVED LOCAL rational independent circle bracket and fixed raw one-turn zero-anchor identification, retaining deck and distinguishing physical/arithmetic circles. |
+| PC-03 | PROVED LOCAL lattice capacity and PNT-AP-based asymptotic unique raw complementary reference under full native protected packet and natural-resolution geometric Γ screen; exact decoder and all alternative indices. |
+| PC-04 | PROVED with PA PNT-AP envelope: moving near-zero same-envelope seed passes signed entry screen and almost-all suffix pairs lock; REFUTED seed-blind implication under smaller PA common packet. |
+| PC-05–06 | PROVED LOCAL late anchored O(1/B) phase tracking transfers normalized log/prevalence criterion, exact pullback in raw address space. OPEN actual zero-origin selected prevalence, π normality, and physical interpretation. |
+
+## PRINCIPIA COMPENSATIONIS GEOMETRICAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_compensationis_geometricae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_compensationis_geometricae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_compensationis_geometricae/RESULTS.json).
+Child of #1039 at `110be18f` (same tree as local parent); DS #1040 and DLG read-only.
+Path-qualified CG claims only; DG/ES/DS/PC/CS/HA antecedents credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| CG-01 | PROVED LOCAL unique empty-source seed and inherited boundary; faithful vs scalar-projected latent product, unimodular joint constraint. |
+| CG-02–03 | PROVED actual signed moving-packet complementary compensation; classical prime count yields unnormalized switch net debt O(1/log B), arbitrary bounded selected-predecessor weights and short persistent-window transport. Not selected global phase cancellation. |
+| CG-04–05 | PROVED terminal CRT report-fiber exact pair-frame alias-free moments and exponential large-character / native log-contact exceptional counts, using PNT-AP denominator growth and elementary counting. No selection probability. |
+| CG-06 | PROVED coherent all-cut integer-index carry, gcd residual lattice and log-conductor (7/3+o(1))B; exponential whole-shell report-fiber bound includes cross-block contacts and fixed Gamma; unique geometric zero selector. |
+| CG-07 | OPEN actual selected complementary phase cancellation, π normality and physical conclusions. REFUTED implication from rare candidates to actual selected avoidance. |
+
+## PRINCIPIA GENESIS OBSERVATORIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_genesis_observatoris/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_genesis_observatoris/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_genesis_observatoris/RESULTS.json).
+Child of #1043 at `5dca9f14`; UMBRAE, PC/CG, EMS, Oily/OZO/wavefront and Pascal antecedents credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| GO-01–02 | PROVED LOCAL actual null-birth cocycle, inherited raw deck and unique tempered shadow; authentic tail interlacing and <=1 aperture mismatch per dyadic birth shell, explicit scale bound. |
+| GO-03 | PROVED ACTUAL birth-bank weighted Weyl cancellation at mesoscopic ages C→∞, C=o(B), critical profile and short-age lock; near-linear contact cap O(1+C). Not the global fixed-origin phase; exact inherited phase carried. |
+| GO-04 | PROVED native three-difference/two-exponential marked positive virtual-field disintegration, log orientation 59/15 and native Oily fixed-point/log offsets with first-order transport; earlier Gamma/Golden limits credited. |
+| GO-05 | PROVED birth likelihood tilt and Fisher/KL metric; actual chronological conditioning equals soft analytic update with explicit hidden chronology KL debt; signed mixed Oily grade covariance. |
+| GO-06 | OPEN global selected complement cancellation, π normality, RH, Collatz and physical interpretations. No source seed, random phase or discarded historic boundary. |
+
+## PRINCIPIA MEMORIAE ORIGINIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_memoriae_originis/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_memoriae_originis/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_memoriae_originis/RESULTS.json).
+Child of #1045 at `e74894c9`; UMBRAE, GO, CG and October Oily/EMS antecedents credited.
+
+**Durable Oily-Macaroni milestone:** [authentic inverse-φ minus γ](../research/2026-12-24/principia_memoriae_originis/OILY_MILESTONE.md).
+GO-04's native emergence is singled out by the maintainer; MO-04 extends it to every fixed innovation difference order, with a separate order-dependent first-order defect. The offset was already defined in the October Oily work; no priority or universal invariant claim.
+
+| Reference | Scope and verdict |
+|---|---|
+| MO-01 | PROVED LOCAL split integer quotient of the actual inherited deck window; exact origin annihilator, raw anchor and row/primary CRT records. |
+| MO-02 | PROVED ACTUAL joint Haar of any fixed finite innovation bank at its higher-order logarithmic age; one extra order gives joint Haar with the local virtual field; finite-lag proof for lower derivative modes. |
+| MO-03 | PROVED ACTUAL anti-lock concentration and atomless inherited-deck marginal limits at specified mesoscopic ages. Not Haar of the absolute deck or the global near-linear log-charge gate. |
+| MO-04 | PROVED native positive innovation Gamma(d+2) tower and Oily offset φ^(-1)−γ from its unit-scale legs; first-order order-dependent coefficient, exact finite bounds. |
+| MO-05–06 | REFUTED inference from quotient Haar to absolute normality by positive rational zero-origin countermodel and same-forcing non-null origin mutation. OPEN literal nonannihilator cancellation, π normality/RH/Collatz and physical interpretations. |
+
+## PRINCIPIA FIBRAE ORIGINIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_fibrae_originis/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_fibrae_originis/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_fibrae_originis/RESULTS.json).
+Child of #1048 at `2f248819`; MO, GO, CG, PC and UMBRAE antecedents credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| FO-01–02 | PROVED ACTUAL same-endpoint transport, uniform off-diagonal age Gram power saving and bounded common-endpoint weighted mean-square cancellation. Not arbitrary per-age weights. |
+| FO-03 | PROVED LOCAL actual prefix protected prime packet and p-integral complement, sparse labelled packet switches, all-age persistence outside O(M B/log B) endpoints for sublog bank width M. Raw signs and dyadic/primary marks retained. |
+| FO-04 | PROVED ACTUAL selected complementary and full inherited anchors jointly Haar with fixed innovation windows at density-one authentic ages against specified actual protected-packet tests; RMS O(log^(-1/3) B), sparse cohorts mass >>log^(-1/2) B for narrower bank and constructive single-age schedule for enumerated scalar modes. No assumption of Haar packet marginal. |
+| FO-05–06 | PROVED LOCAL spectral resonance k=h,Q=0 equals completed complementary origin; adding packet gives age-independent absolute sector. REFUTED inference from transverse age cancellation to absolute normality. OPEN origin-specific diagonal cancellation, π normality/RH/Collatz, physical readings. |
+
+## PRINCIPIA RESONANTIAE TALISMANIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_resonantiae_talismanis/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_resonantiae_talismanis/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_resonantiae_talismanis/RESULTS.json).
+Child of #1050 at `751d9c7f`; original PF, CC, LC, GO, MO, FO and UMBRAE credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| RT-01 | PROVED ACTUAL P/Q density tilt, unequal endpoint orders, whole Q Oily-Macaroni limit inverse-phi minus gamma with first correction. |
+| RT-02–03 | PROVED ACTUAL sharp fixed-L mixed jet order 2L−1 via positive Cauchy/Hankel measure including the pole; sharp virtual age scale 2L, joint selected inherited Haar, exact common-origin resonance classification. |
+| RT-04 | PROVED LOCAL actual Talisman null-derived cofactor/compensated Q chart and all raw carry, phase transfer at polynomial ages. |
+| RT-05 | PROVED ACTUAL two natural age banks, cross-rail Gram with stationary-point allowance; exact interference decomposition, absolute mode plus scattering plus orthogonal leakage. OPEN exhaustion of last two terms. |
+| RT-06 | PROVED critical-scale positive common-null rational lock preserving any finite authentic prefix and actual reduced-denominator divisibility. REFUTED inference of normality from relaxed constraints omitting true P small-force law. Not a literal-source rival. |
+| RT-07 | OPEN absolute Weyl cancellation, pi normality, RH, Collatz, physical readings. |
+
+## PRINCIPIA EXHAUSTIONIS RESONANTIAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_exhaustionis_resonantiae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_exhaustionis_resonantiae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_exhaustionis_resonantiae/RESULTS.json).
+Child of #1051 at `62d8d0bc`; RT, FO, LC and inherited SL-02/03/06 credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| ER-01 | PROVED natural-age difference Gram and scattering O(1/R), rank-one quadratic filter. Absolute origin defect lies in leakage alone; not proof of exhaustion. |
+| ER-02–04 | PROVED ACTUAL protected prime mesoscopic mixing/leakage (imported subgroup theorem), literal p-free signed-null compensation and growing resolved mutual information. OPEN actual matched full complementary product; no composition of leakage. |
+| ER-05–06,08 | PROVED arbitrary critical-shadow endpoint interval with positive sparse scheduled edits and ℓ^q-small tails, fixed-height edit dimension bound, density-one literal force authenticity can fail above critical envelope. Changed-source controls only. |
+| ER-07,09 | PROVED protected chronology exact injection and greedy witness; relative order conditional multiprime gate and density-one prevalence for each selected sublinear periodic observer. |
+| ER-10–11 | PROVED microscopic-anchor complete primary compensation, selected common-H birth-digit formula, frozen-conductor finite-window approximation. Prime births alone do not imply phase randomization. |
+| ER-12 | INHERITED SL odd decimation; PROVED full-depth prime-power congruence/Cartier jet reconstruction incl. principal-unit corrections, signed rescaled highest-layer parity. No clock-amplified cancellation inferred. |
+| ER-13 | OPEN full actual cofactor matched product, orthogonal leakage exhaustion for every harmonic, π normality, RH/Collatz, physical interpretations. |
+
+## PRINCIPIA COHAERENTIAE PRIMARIAE (2026-12-25; stacked research)
+
+[Manuscript](../research/2026-12-25/principia_cohaerentiae_primariae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-25/principia_cohaerentiae_primariae/CLAIMS.md)
+· [Receipt index](../research/2026-12-25/principia_cohaerentiae_primariae/RESULTS.json).
+Child of #1053 at `e0319f64`; ER, RT, LC, FO and SL credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| CP-01–03 | PROVED exact lossless directed threshold cocycle, balanced primary transfer, fixed normalized birth harmonic winding error O_h(1/log n); amplified CRT characters not covered. |
+| CP-04–05,08 | PROVED signed sector-specific annihilation, common-multiplier reciprocal product and exact prime-power top limbs incl. ternary exception. OPEN full signed sector product. |
+| CP-06–07,12 | PROVED continuous comparison two-scale mixing and threshold Green geometry; REFUTED inference to actual integer endpoints from continuous screens or microscopic uniform fibers. |
+| CP-09–10 | PROVED ACTUAL selected log-block collision bound, growing harmonic cancellation and averaged sideband truncation in K=1 external prime sector. Fixed absolute modes remain open. |
+| CP-11 | PROVED changed-source nonbirth lock preserving genuine newest birth digits, all normalized anchors, birth carries and raw top residues. REFUTED sufficiency in relaxed source class, not literal zero-origin rival. |
+| CP-13–14 | PROVED ACTUAL every-clock tiny anchor table, exact winding reconstruction, isolated-prime event prevalence, oriented single-rail pulses and reversible birth branch labels. |
+| CP-15 | PROVED ACTUAL sparse-event-normalized fixed-lag complementary cancellation and weak spectral diagonalization; OPEN long-range correlated winding, absolute Weyl cancellation, π normality, physical claims. |
+
+## PRINCIPIA CHROMODYNAMICES ARITHMETICAE / MEMORIAE INTERSTITIALIS (2026-12-25; stacked research)
+
+[Manuscript](../research/2026-12-25/principia_chromodynamices_arithmeticae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-25/principia_chromodynamices_arithmeticae/CLAIMS.md)
+· [Receipt](../research/2026-12-25/principia_chromodynamices_arithmeticae/RESULTS.json).
+Child of #1056 at `53fe8e54`; CP, ER, RT and LC credited.
+
+| Ref | Scope and verdict |
+|---|---|
+| CH-01–04 | PROVED native primary color duality, Weyl/exchange operator algebra, phase-preserving Fourier birth induction and gauge/branch memory; REFUTED origin recovery from flat line holonomy or equal lift populations. |
+| CH-05–06 | PROVED ACTUAL prime-resolved uniform spectral density bound and coherent innovation shrinking-arc no-atom bound with uniform upper-bound prime-pair sieve and cumulative lag decay. |
+| CH-07–08 | PROVED ACTUAL exponential high-prime neutralization height cost for sublinear histories, selected stable-color log-block list exclusion and logarithmic plateau prevalence. |
+| CH-09–10 | PROVED finite Hodge Green trace, ACTUAL local signed current energies and joint ordinal logarithmic block-winding cancellation; REFUTED absolute inference via changed-seed control. |
+| CH-11–13 | PROVED ACTUAL monotone winding and source-sensitive shadow variation/tomography, relaxed exact interval-filling threshold and native accumulated current Gram. OPEN marked-origin cofactor correlation and absolute π normality; no physical QCD/QED claim. |

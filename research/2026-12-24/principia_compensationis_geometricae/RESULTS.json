@@ -1,0 +1,147 @@
+{
+  "scope": "actual calibrated zero-origin transport and distinct finite fiber counting controls",
+  "parent": "110be18f701a449f8dbc5882fbd18af38e045ab1",
+  "sister_DS_blob": "141275770417ce5ca9b61fee75e05bb4eb70c0d7",
+  "native": [
+    {
+      "B": 128,
+      "k": 1,
+      "geometrically_reconstructed_cuts": 128,
+      "switch_edges": 101,
+      "total_edges": 127,
+      "exact_index_carry_edges": 127,
+      "event_debt_approx": 9.877889222354803,
+      "all_edge_debt_approx": 12.226341336671858,
+      "terminal_complement_bits": 870,
+      "coherent_all_cut_bits": 426,
+      "common_entry_indices": [
+        0,
+        0
+      ],
+      "terminal_moment_order_ge_B": true,
+      "common_half_moment_order_ge_half": true,
+      "native_possible": 1005,
+      "native_certain": 1004,
+      "geometry_certain": 1005,
+      "geometric_ambiguous": 0
+    },
+    {
+      "B": 256,
+      "k": 2,
+      "geometrically_reconstructed_cuts": 256,
+      "switch_edges": 191,
+      "total_edges": 255,
+      "exact_index_carry_edges": 255,
+      "event_debt_approx": 2.352839250711025,
+      "all_edge_debt_approx": 3.0854431883992195,
+      "terminal_complement_bits": 1747,
+      "coherent_all_cut_bits": 870,
+      "common_entry_indices": [
+        0,
+        0
+      ],
+      "terminal_moment_order_ge_B": true,
+      "common_half_moment_order_ge_half": true,
+      "native_possible": 237,
+      "native_certain": 237,
+      "geometry_certain": 237,
+      "geometric_ambiguous": 0
+    },
+    {
+      "B": 193,
+      "k": 3,
+      "geometrically_reconstructed_cuts": 193,
+      "switch_edges": 145,
+      "total_edges": 192,
+      "exact_index_carry_edges": 192,
+      "event_debt_approx": 4.211143637754896,
+      "all_edge_debt_approx": 5.439069700402774,
+      "terminal_complement_bits": 1343,
+      "coherent_all_cut_bits": 670,
+      "common_entry_indices": [
+        0,
+        0
+      ],
+      "terminal_moment_order_ge_B": true,
+      "common_half_moment_order_ge_half": true,
+      "native_possible": 2290,
+      "native_certain": 2288,
+      "geometry_certain": 2290,
+      "geometric_ambiguous": 0
+    }
+  ],
+  "toy": {
+    "E": 2053,
+    "alias_mutation": 18,
+    "coherent_index_zero": [
+      6,
+      15
+    ],
+    "cylinder_count": 352,
+    "depth": 10,
+    "moment": [
+      {
+        "haar": 6,
+        "kind": "single",
+        "lattice": 6,
+        "r": 1
+      },
+      {
+        "haar": 66,
+        "kind": "single",
+        "lattice": 66,
+        "r": 2
+      },
+      {
+        "haar": 1128,
+        "kind": "single",
+        "lattice": 1128,
+        "r": 3
+      },
+      {
+        "haar": 26690,
+        "kind": "single",
+        "lattice": 26690,
+        "r": 4
+      },
+      {
+        "haar": 15,
+        "kind": "pair",
+        "lattice": 15,
+        "r": 1
+      },
+      {
+        "haar": 1123,
+        "kind": "pair",
+        "lattice": 1123,
+        "r": 2
+      },
+      {
+        "haar": 183495,
+        "kind": "pair",
+        "lattice": 183495,
+        "r": 3
+      },
+      {
+        "haar": 35337531,
+        "kind": "pair",
+        "lattice": 35337531,
+        "r": 4
+      }
+    ],
+    "sample_counts": [
+      {
+        "count": 705,
+        "offset": "0"
+      },
+      {
+        "count": 705,
+        "offset": "7/19"
+      }
+    ]
+  },
+  "full_sha256_without_final_newline": "0e1d29415d034f10e09e9ca5627be9942af079efacb0d51d8a9b260db6e64b44",
+  "compact_sha256": "2c270572c9c05afe6ac40a3b00d3987ad0a63a7eead4d0ae43c935fa3210b608",
+  "receipt_sha256": "a68f6027d1061e7a941a9d55f0e431efe9ba6787367bb98c59e4bf7a0c665c6e",
+  "expanded_receipt_bytes": 18758476
+}

@@ -1,0 +1,369 @@
+{
+  "scope": "authentic birth-relative virtual field; auxiliary positive mixture and distinct birth-bank phases",
+  "parent": "5dca9f14f330e9dbe84d3ed90bfe9b72ccc5c905",
+  "transport": {
+    "triples": 3,
+    "literal_events": 273,
+    "all_exact": true
+  },
+  "mixture": [
+    {
+      "N": 1,
+      "native_marks": 66,
+      "orientation_scaled_bounds": [
+        3.1765420028457783,
+        3.176542002845782
+      ],
+      "oily_X_bounds": [
+        0.029513842602312934,
+        0.029514140567361125
+      ],
+      "oily_Y_bounds": [
+        -0.2641097526010867,
+        -0.2641094546360385
+      ],
+      "fisher_bounds": [
+        1.1748248909748884,
+        1.1748248909748884
+      ]
+    },
+    {
+      "N": 17,
+      "native_marks": 66,
+      "orientation_scaled_bounds": [
+        3.858010889083559,
+        3.8580108890835625
+      ],
+      "oily_X_bounds": [
+        0.0380355220666182,
+        0.03803582003166639
+      ],
+      "oily_Y_bounds": [
+        0.014680423523021346,
+        0.014680721488069537
+      ],
+      "fisher_bounds": [
+        0.006593935833674921,
+        0.006593935833674921
+      ]
+    },
+    {
+      "N": 64,
+      "native_marks": 66,
+      "orientation_scaled_bounds": [
+        3.912376951279665,
+        3.9123769512796684
+      ],
+      "oily_X_bounds": [
+        0.03999087800347567,
+        0.03999117596852386
+      ],
+      "oily_Y_bounds": [
+        0.03366683330449405,
+        0.03366713126954224
+      ],
+      "fisher_bounds": [
+        0.0004817692172808332,
+        0.0004817692172808332
+      ]
+    },
+    {
+      "N": 257,
+      "native_marks": 66,
+      "orientation_scaled_bounds": [
+        3.928043253928344,
+        3.9280432539283474
+      ],
+      "oily_X_bounds": [
+        0.040605412339310476,
+        0.040605710304358666
+      ],
+      "oily_Y_bounds": [
+        0.03902203047853092,
+        0.03902232844357911
+      ],
+      "fisher_bounds": [
+        3.0178102785332445e-05,
+        3.0178102785332445e-05
+      ]
+    },
+    {
+      "N": 1024,
+      "native_marks": 66,
+      "orientation_scaled_bounds": [
+        3.932001061150217,
+        3.9320010611502205
+      ],
+      "oily_X_bounds": [
+        0.040764342860097,
+        0.04076464082514519
+      ],
+      "oily_Y_bounds": [
+        0.04036643683725316,
+        0.04036673480230135
+      ],
+      "fisher_bounds": [
+        1.9057214121627624e-06,
+        1.9057214121627624e-06
+      ]
+    }
+  ],
+  "grade": [
+    {
+      "N": 17,
+      "grades": 31,
+      "modes": [
+        {
+          "z": "-1",
+          "covariance_scaled_bounds": [
+            0.5653914573942558,
+            0.5653999359998245
+          ],
+          "limit": "16/27"
+        },
+        {
+          "z": "1/2",
+          "covariance_scaled_bounds": [
+            1.0703775651638914,
+            1.0703860437694566
+          ],
+          "limit": "32/27"
+        },
+        {
+          "z": "1",
+          "covariance_scaled_bounds": [
+            -4.026637981269232e-06,
+            4.451967583918304e-06
+          ],
+          "limit": "0"
+        }
+      ]
+    },
+    {
+      "N": 64,
+      "grades": 33,
+      "modes": [
+        {
+          "z": "-1",
+          "covariance_scaled_bounds": [
+            0.5847463970400106,
+            0.5847547740035814
+          ],
+          "limit": "16/27"
+        },
+        {
+          "z": "1/2",
+          "covariance_scaled_bounds": [
+            1.1517074425293785,
+            1.1517158194929458
+          ],
+          "limit": "32/27"
+        },
+        {
+          "z": "1",
+          "covariance_scaled_bounds": [
+            -4.087120590412496e-06,
+            4.289842976845648e-06
+          ],
+          "limit": "0"
+        }
+      ]
+    },
+    {
+      "N": 257,
+      "grades": 35,
+      "modes": [
+        {
+          "z": "-1",
+          "covariance_scaled_bounds": [
+            0.5905872083385688,
+            0.5905960728808708
+          ],
+          "limit": "16/27"
+        },
+        {
+          "z": "1/2",
+          "covariance_scaled_bounds": [
+            1.176613868275723,
+            1.176622732818025
+          ],
+          "limit": "32/27"
+        },
+        {
+          "z": "1",
+          "covariance_scaled_bounds": [
+            -4.398085675205721e-06,
+            4.466456626772697e-06
+          ],
+          "limit": "0"
+        }
+      ]
+    },
+    {
+      "N": 1024,
+      "grades": 37,
+      "modes": [
+        {
+          "z": "-1",
+          "covariance_scaled_bounds": [
+            0.5920826301782469,
+            0.5920919307716872
+          ],
+          "limit": "16/27"
+        },
+        {
+          "z": "1/2",
+          "covariance_scaled_bounds": [
+            1.183015468648204,
+            1.1830247692416442
+          ],
+          "limit": "32/27"
+        },
+        {
+          "z": "1",
+          "covariance_scaled_bounds": [
+            -4.640257525778679e-06,
+            4.660335914508096e-06
+          ],
+          "limit": "0"
+        }
+      ]
+    }
+  ],
+  "kl": [
+    {
+      "N": 64,
+      "M": 257,
+      "forward_bounds": [
+        3.220475829890429,
+        3.2204758298904324
+      ],
+      "reverse_bounds": [
+        1.2708261555467537,
+        1.2708261555467573
+      ],
+      "hidden_chronology_bounds": [
+        536.609022857408,
+        536.609022857408
+      ]
+    },
+    {
+      "N": 257,
+      "M": 1024,
+      "forward_bounds": [
+        3.196505326109129,
+        3.1965053261091327
+      ],
+      "reverse_bounds": [
+        1.2648404688406032,
+        1.2648404688406067
+      ],
+      "hidden_chronology_bounds": [
+        2128.0729574777547,
+        2128.0729574777547
+      ]
+    }
+  ],
+  "banks": [
+    {
+      "B": 128,
+      "m": 15,
+      "age": 4,
+      "C": "4",
+      "mismatch": [],
+      "certificate_cap": 128,
+      "all_contacts_flagged": true,
+      "max_previous": 127,
+      "real_h1_bounds": [
+        0.9776160360376878,
+        0.9776160360873014
+      ],
+      "imag_h1_bounds": [
+        0.1945419753853983,
+        0.19454197543501195
+      ]
+    },
+    {
+      "B": 193,
+      "m": 255,
+      "age": 3,
+      "C": "4096/37249",
+      "mismatch": [],
+      "certificate_cap": 193,
+      "all_contacts_flagged": true,
+      "max_previous": 192,
+      "real_h1_bounds": [
+        0.9999829864127214,
+        0.9999829864623386
+      ],
+      "imag_h1_bounds": [
+        0.005400365710240607,
+        0.005400365759854253
+      ]
+    },
+    {
+      "B": 256,
+      "m": 15,
+      "age": 5,
+      "C": "16",
+      "mismatch": [],
+      "certificate_cap": 128,
+      "all_contacts_flagged": true,
+      "max_previous": 15,
+      "real_h1_bounds": [
+        0.6740649141398656,
+        0.6740649141894792
+      ],
+      "imag_h1_bounds": [
+        0.6688811158356138,
+        0.6688811158852275
+      ]
+    },
+    {
+      "B": 513,
+      "m": 1,
+      "age": 6,
+      "C": "16777216/263169",
+      "mismatch": [],
+      "certificate_cap": 68,
+      "all_contacts_flagged": false,
+      "max_previous": null,
+      "real_h1_bounds": [
+        -0.40510902234077406,
+        -0.4051090222911604
+      ],
+      "imag_h1_bounds": [
+        0.17104074996984053,
+        0.17104075001945418
+      ]
+    },
+    {
+      "B": 1024,
+      "m": 1,
+      "age": 7,
+      "C": "256",
+      "mismatch": [],
+      "certificate_cap": 48,
+      "all_contacts_flagged": false,
+      "max_previous": null,
+      "real_h1_bounds": [
+        0.031131945485523005,
+        0.03113194553513665
+      ],
+      "imag_h1_bounds": [
+        0.12783133203701524,
+        0.1278313320866289
+      ]
+    }
+  ],
+  "aperture_control": {
+    "N": 3,
+    "m": 723,
+    "upper_age": 0,
+    "true_age": 1
+  },
+  "sha256_full_without_newline": "22faab05551a44a6d43fdcdf293b5e335d3066770306b7d3a1626cea5dacf819",
+  "sha256_compact": "86dca1b93ba5ff437ef7670253cb7aa152337c37552d4ce365ab25a8a244e36b",
+  "receipt_sha256": "87f0e956a74c8ae14636e7f77cd4dc8ca4b96a3c96f56fabc0de8064f6c5ed17",
+  "expanded_bytes": 5985478
+}
