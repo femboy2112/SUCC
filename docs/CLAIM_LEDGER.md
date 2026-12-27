@@ -2428,3 +2428,12 @@ Research-only: [proofs](../research/2026-12-26/principia_reciprocitatis_causalis
 - RC-04/04b PROVED LOCAL: native invertible chronological Gamma pulses, bipolar co-terminal projective seam, signed bounded CRT Talisman, actual sister Pascalianae common-cut overflow and separate high quotients.
 - RC-05–07 PROVED LOCAL / EXACT FINITE: mixed-radix uniform-reference moment filtration, unique fixed adjacent-boundary pole -1, moving bipolar source pole order, sufficient first crossing inequality. 549999 finite crossing observations, 7531 distinct local merger witnesses in two finite windows; 77 additional beyond cut zero. No universal selected estimate.
 - RC-X1–X3 REFUTED in specified domains: unread exhaustion implies vacuum; one complete inverse branch always resolves growth; matched finite peeling improves parent density bound (zero additional exclusions at N10/K32/h1). RC-F OPEN: selected suffix escape across finite departure channels or all-time selected carry-pressure. No Collatz/RH/normality promotion.
+
+
+## 2026-12-26 — PRINCIPIA POLORUM VIRTUALIUM (child of #1109)
+
+Research-only: [proofs](../research/2026-12-26/principia_polorum_virtualium/README.md), [claims](../research/2026-12-26/principia_polorum_virtualium/CLAIMS.md), [frontier](../research/2026-12-26/principia_polorum_virtualium/FRONTIER.md), [validation](../research/2026-12-26/principia_polorum_virtualium/VALIDATION.md).
+
+- VP-01–03 PROVED LOCAL: inverse rail ternary isometry; unique virtual zero; root-only ordinary integer phase; exact marked selected phase and TC anchor transport; word-conditioned phase aperture, signed Gamma and Talisman CRT with wraps and Pascal common-cut carries retained.
+- VP-04–06 PROVED: finite escape or root from every nonexceptional stationary ternary ball; nonterminating convergent positive orbit must converge to -1; exact exceptional exit order and doubly exponential depth/height lower bound for permanent confinement; necessary zero-density exits and unbounded exit valuations conditional on nonterminating convergence. Expanding confined complete branches exist at every finite depth; no uniform decay at a fixed aperture.
+- VP-07 EXACT FINITE: 2184 chart inversions, 12000 real edges and anchor bridges, 180000 payload tests, five hostile CRT controls; 89 source-mirror tests pass. VP-F OPEN: nonconvergence and sparse high-height regeneration. No universal Collatz/RH/normality promotion.
