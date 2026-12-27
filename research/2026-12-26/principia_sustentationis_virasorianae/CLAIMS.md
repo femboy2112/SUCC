@@ -1,0 +1,12 @@
+# SV claim ledger
+| ID | Status and domain | Receipt/next verdict |
+|---|---|---|
+| SV-01 | PROVED LOCAL on signed replay-verified finite words, CV declared channel counts: gross B,F,T and signed d identities, complete raw prefix decks | integer composition/actual source; (1,3)/(2,2) and arbitrarily long zero-cost nonroot finite prefixes; no uniform seed-free bound |
+| SV-02 | PROVED LOCAL on actual signed nonempty segments: exact exponential debt-price and floor, distinct positive unit occupation envelope, conditional descent | rational multiplication, decreasing-factor rearrangement and polynomial bound; actual unknown counterexample upper B remains OPEN |
+| SV-03 | PROVED LOCAL finite root DAG for 500 positive odd seeds <1001, 817 verified nodes; all-positive-survivor necessary liminf >207/100 and equivalent budget gates | decreasing rank, exact integer power comparison; not universal stopping |
+| SV-04 | PROVED LOCAL on positive GC finite tape, normalized Gamma counterexample lower and discounted-energy equivalence for a fixed seed | positive kernel, exact inverse and Young bound; undiscounted root counterexample; no native physical energy cap |
+| SV-05 | PROVED LOCAL conditional optimistic fungible reserve, raw/filtered criterion; REFUTED finite filtered positivity implies raw solvency | explicit (3,1,1) signed innovations, contraction/inverse; fungibility and independent capacity OPEN |
+| SV-06 | PROVED LOCAL actual born 11/13 first birth formula, aligned one-row/turn four-bit generic B port, bounded interval sharpness; REFUTED aperture alone implies subcritical cost | exact forcing/CRT, 256 source-row probes; alignment declared and encoding not material supply |
+| SV-07 | PROVED LOCAL fixed-rank typed C modulo sharp 2^(V-1) for nontrivial composition fiber, decoder + exact carry | first unequal valuation, sharp witness, exhaustively tested; full signed q independent, odd phase not sufficient |
+| SV-08 | PROVED LOCAL actual finite standard Fibonacci prefix source-height bound and substitution compensation identity, infinite integer realization refuted (FR's rational obstruction remains stronger) | FR prefix discrepancy, verified low basin, no triple twos, integer price; not all itineraries |
+| SV-09 | OPEN source-derived physical/dynamical upper budget, Collatz/RH/physical gauge/dimension; REFUTED claim that current cofinal encoding or invertible Gamma alone imposes ceiling | SV-01 all-one words and SV-06 readback; build an independent selection/energy bound or countermodel |
