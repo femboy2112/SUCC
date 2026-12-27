@@ -2318,3 +2318,115 @@ Child of #1056 at `53fe8e54`; CP, ER, RT and LC credited.
 | CH-07–08 | PROVED ACTUAL exponential high-prime neutralization height cost for sublinear histories, selected stable-color log-block list exclusion and logarithmic plateau prevalence. |
 | CH-09–10 | PROVED finite Hodge Green trace, ACTUAL local signed current energies and joint ordinal logarithmic block-winding cancellation; REFUTED absolute inference via changed-seed control. |
 | CH-11–13 | PROVED ACTUAL monotone winding and source-sensitive shadow variation/tomography, relaxed exact interval-filling threshold and native accumulated current Gram. OPEN marked-origin cofactor correlation and absolute π normality; no physical QCD/QED claim. |
+
+## PRINCIPIA CARTOGRAPHIAE ADVERSARIAE (2026-12-24; stacked research)
+
+[Original gedanken](../research/2026-12-24/principia_cartographiae_adversariae/GEDANKEN.md)
+· [Manuscript](../research/2026-12-24/principia_cartographiae_adversariae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_cartographiae_adversariae/CLAIMS.md)
+· [Exact finite receipt](../research/2026-12-24/principia_cartographiae_adversariae/RESULTS.json).
+Child of #1029 at 994c93f3. Path-qualified CA claims only.
+
+| Reference | Scope and verdict |
+|---|---|
+| CA-01–03 | DECLARED persistent-touch carrier; PROVED LOCAL sharp all-row-policy bound 3N+1, lawful reversible chart acquisition 18N, finite solve by reachability. |
+| CA-04–06 | PROVED LOCAL full history fibre retained, old-word alias, exact post-anchor observation Gram, nonrealizer of coherent blank report, universal fresh-interior Ω(N) disclosure lower bound, forgetting countermodel. |
+| CA-07–08 | PROVED CONDITIONAL native TP-02 reference-clock gate, GI-02 binary inverse chart and radix-speed debt paid by native plateaus; authentic selected moving-aperture availability and GI/VS signed limit OPEN. No flagship promotion. |
+
+## PRINCIPIA APERTURAE CAUSALIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_aperturae_causalis/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_aperturae_causalis/CLAIMS.md)
+· [Raw exact receipt](../research/2026-12-24/principia_aperturae_causalis/RESULTS.json).
+Child of #1031 at 3252e40f; read-only #1028 at 8916c514. Path-qualified AP claims.
+
+| Reference | Scope and verdict |
+|---|---|
+| AP-01–03 | INHERITED marked Gamma/CRT source; PROVED LOCAL odd-anchor synchronization and vertical winding aperture; REFUTED free low-R plateau payment from winding alone (conductor division consumes it). |
+| AP-04–05 | PROVED LOCAL actual horizontal signed-deck rank and plateau tail payment, one-time anchor upgrade reconstructs all later rational pair phases from vertical word, exact unselected raw winding K retained. |
+| AP-06–07 | PROVED LOCAL early-column exception O(1/N) at fixed anchor; inherited normality equivalence, selected cancellation and physical/projected-only access OPEN. No flagship promotion. |
+
+## PRINCIPIA CANCELLATIONIS VOLVENTIS (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_cancellationis_volventis/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_cancellationis_volventis/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_cancellationis_volventis/RESULTS.json).
+Child of #1034 at 4374c901; read-only #1035 at 3839429e and #1033 at d801a782. Path-qualified CV claims only.
+
+| Reference | Scope and verdict |
+|---|---|
+| CV-01–04 | PROVED LOCAL exact signed-winding seam payment (collision factor ≤2 native), growing-block collision-entropy normality classification, finite one-stream near-collision coercivity; actual CV-9 estimate OPEN. Credits DM-03. |
+| CV-05–06 | PROVED LOCAL rational-anchor collision invariance within factor 2P, exact native protected winding lag; CONDITIONAL DG/PNT-AP exponential odd conductor across relative half-shell pairs. No selected spacing inference. |
+| CV-07–08 | PROVED LOCAL extra-denominator locked wrong-source control retains all genuine current/force odd primaries, finite binary marks, plateau word and near-exact real kicks; literal source authentication and native selected prevalence remain load-bearing. |
+
+## PRINCIPIA DUALITATIS GAMMAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_dualitatis_gammae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_dualitatis_gammae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_dualitatis_gammae/RESULTS.json).
+Child of #1038 at bf3b8e36, AP/DG source unchanged. Path-qualified DLG IDs.
+
+| Reference | Scope and verdict |
+|---|---|
+| DLG-01–04 | CLASSICAL Mellin identity; PROVED LOCAL normalized nilpotent order group, exact negative-order filtration, seed/deck intertwiner and signed pole endpoints. GCT and negative-order ancestry credited. |
+| DLG-05–06 | PROVED LOCAL fresh pole prime jets with exact complete *analytic-order* character cancellation; fresh and old denominator divisors; CONDITIONAL PNT-AP/cut bounds improve exponential log conductor to at least (11/3-o(1))N on relative half-shell. |
+| DLG-07–08 | PROVED LOCAL bounded-order selected aperture invariance, exact-force wrong-rational-seed finite lock (outside authenticated source). Selected chronological near-collision bound OPEN. No flagship promotion. |
+
+## PRINCIPIA RADICUM PERTURBATARUM (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_radicum_perturbatarum/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_radicum_perturbatarum/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_radicum_perturbatarum/RESULTS.json).
+Child of #1041 at e530ad5e; AP/CV and ES/PB ancestry credited. Path-qualified RTP IDs.
+
+| Reference | Scope and verdict |
+|---|---|
+| RTP-01–03 | PROVED LOCAL indexed signed Chebyshev/root and population resultant transport; Poisson/log-derivative energy equivalence to winding collision class at Q=o(N). |
+| RTP-04–05 | PROVED LOCAL relative selected fold energy transport with endpoint debt, primitive angular renewal recovers full energy with logarithmic overhead. {0,8} invariant odd-only control. |
+| RTP-06–08 | PROVED LOCAL actual half-angle carry cocycle, four declared signed impulse channels partition primitive energy, ideal length-tuned resonator sine limit with residual <=d/2. Wrong seed and opposite-sheet controls; actual native primitive bound RTP-19 OPEN. No physical device/theorem promotion. |
+
+## PRINCIPIA HOLONOMIAE ARITHMETICAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_holonomiae_arithmeticae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_holonomiae_arithmeticae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_holonomiae_arithmeticae/RESULTS.json).
+Child of #1047 at d7baa592; CV/DLG, TURRIS/PB/PF ancestry credited. Path-qualified HA IDs.
+
+| Reference | Scope and verdict |
+|---|---|
+| HA-01–04 | CLASSICAL cover/CRT/cyclotomic primitives; PROVED LOCAL shared-base prime-power solenoid gluing, higher-cover inverse fold, native primary amplification, generalized signed impulse projector and exact sector refinements. |
+| HA-05–06 | PROVED LOCAL uniform all-modulus signed sector energy transport and primitive renewal, selected prime-bank sieve; fixed odd-sector cancellation not full distribution. |
+| HA-07–08 | PROVED LOCAL exact common-cover conditional lift-fibre and primitive unit-frame orthogonality; CONDITIONAL on inherited PNT-AP/cut bounds sparse O(log N) bank across relative half-shell. Wrong rational seed preserves frame yet locks, selected primitive energy OPEN. No flagship promotion. |
+
+## PRINCIPIA CURVATURAE ARITHMETICAE (2026-12-24; stacked research)
+
+[Manuscript](../research/2026-12-24/principia_curvaturae_arithmeticae/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-24/principia_curvaturae_arithmeticae/CLAIMS.md)
+· [Receipt index](../research/2026-12-24/principia_curvaturae_arithmeticae/RESULTS.json).
+Child of #1049 at c2bbe178; path-qualified AC IDs (not same as other AC namespaces).
+Read-only MO/FO/RT/IA/DA sister commits pinned in manuscript.
+
+| Reference | Scope and verdict |
+|---|---|
+| AC-01–03 | CLASSICAL linear forced response; PROVED LOCAL finite short-pulse invertibility, no same-solenoid homotopy, reversible clock suspension, noncommutative ordered-factor and finite dyadic irrational chart (synthetic, not native BBP seed). |
+| AC-04–05 | PROVED LOCAL reversible weighted angular sampling, uniform bounded-angle slit stability of collision criterion (retained endpoint and seam). |
+| AC-06–07 | PROVED LOCAL four angular moments reconstruct actual two signed birth ticks, squared fresh conductor in rational moment determinant, explicit counterfactual swap with possible vanishing. |
+| AC-08–09 | PROVED LOCAL all closed fixed-old-chart affine loops invisible at protected address despite raw curvature; exact selected-fibre cocycle; wrong origin preserves force-only instrument. |
+| AC-10–12 | PROVED LOCAL exact three-level moving birth primary and chronological conditional frame, temporal spectral peak adapter (joint application CONDITIONAL on same index), diagonal cell-projection obstruction to origin scattering. Actual joint origin/complement cancellation remains OPEN. |
+
+## PRINCIPIA NEXUS VACUI (2026-12-25; stacked research)
+
+[Manuscript](../research/2026-12-25/principia_nexus_vacui/MANUSCRIPT.md)
+· [Scoped ledger](../research/2026-12-25/principia_nexus_vacui/CLAIMS.md)
+· [Receipt index](../research/2026-12-25/principia_nexus_vacui/RESULTS.json).
+Child of #1052 at 44106b34; path-qualified NV IDs.
+PBR arithmetic TFD/geometry, QG, CJ, NG and EHHS distinctions credited.
+
+| Reference | Scope and verdict |
+|---|---|
+| NV-01–02 | CLASSICAL Choi laws; PROVED LOCAL dyadic lifted isometry, coprime product and actual nested carry Schmidt spectrum (declared digit split). |
+| NV-03–04 | PROVED LOCAL complete finite section congruence criterion, order growth obstructs constant carry for every signed w; section thinning refutes uniform entanglement density from that obstruction alone. |
+| NV-05–07 | PROVED LOCAL coherent history Schmidt spectrum, entropy filtration and finite metrics, same-marginal separable control, trace and non-Cauchy refinement obstruction. Coherence is a preparation assumption. |
+| NV-08–09 | PROVED LOCAL heralded positive-state inter-prime entanglement via exact minors, selected-phase projection and finite winding Choi witness; trace/classical preparation separable and selected asymptotic bound OPEN. |
+| NV-10–11 | PROVED LOCAL old/fresh commutator subgroup, finite loop invariant subspace and seed-pinned history Hamiltonian; counterfactual graph and chosen finite constraint energy, no physical mass gap. |
+| NV-12–13 | OPEN physical ER=EPR, local observable/covariant continuum stress and origin estimate; PROVED LOCAL declared birth-cell comparison Hamiltonian, exact Green resistance and finite gap bound. No physical geometry or flagship status promoted. |

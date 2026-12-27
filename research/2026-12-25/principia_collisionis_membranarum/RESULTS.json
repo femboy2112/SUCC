@@ -1,0 +1,305 @@
+{
+  "source_N": 384,
+  "first_births": 133,
+  "tables": 12,
+  "holdout": [
+    {
+      "q": 4,
+      "name": "anchor_prior",
+      "N": 38,
+      "rank": 6,
+      "debt": [
+        56,
+        57
+      ],
+      "synergy": [
+        2450693,
+        5933415
+      ],
+      "far": [
+        -965741,
+        11866830
+      ],
+      "hits": {
+        "A": 14,
+        "B": 15,
+        "joint": 14
+      }
+    },
+    {
+      "q": 4,
+      "name": "deck_anchor_prior",
+      "N": 38,
+      "rank": 4,
+      "debt": [
+        97,
+        57
+      ],
+      "synergy": [
+        1377,
+        7315
+      ],
+      "far": [
+        -933,
+        7315
+      ],
+      "hits": {
+        "A": 11,
+        "B": 14,
+        "joint": 9
+      }
+    },
+    {
+      "q": 4,
+      "name": "same_mark",
+      "N": 38,
+      "rank": 0,
+      "debt": [
+        223,
+        1197
+      ],
+      "synergy": [
+        0,
+        1
+      ],
+      "far": [
+        0,
+        1
+      ],
+      "hits": {
+        "A": 14,
+        "B": 14,
+        "joint": 14
+      }
+    },
+    {
+      "q": 16,
+      "name": "anchor_prior",
+      "N": 38,
+      "rank": 6,
+      "debt": [
+        275,
+        57
+      ],
+      "synergy": [
+        12226076,
+        5933415
+      ],
+      "far": [
+        -3653963,
+        11866830
+      ],
+      "hits": {
+        "A": 3,
+        "B": 4,
+        "joint": 1
+      }
+    },
+    {
+      "q": 16,
+      "name": "deck_anchor_prior",
+      "N": 38,
+      "rank": 4,
+      "debt": [
+        173,
+        19
+      ],
+      "synergy": [
+        1032,
+        665
+      ],
+      "far": [
+        -18,
+        665
+      ],
+      "hits": {
+        "A": 2,
+        "B": 4,
+        "joint": 2
+      }
+    },
+    {
+      "q": 16,
+      "name": "same_mark",
+      "N": 38,
+      "rank": 0,
+      "debt": [
+        15857,
+        13167
+      ],
+      "synergy": [
+        0,
+        1
+      ],
+      "far": [
+        0,
+        1
+      ],
+      "hits": {
+        "A": 3,
+        "B": 3,
+        "joint": 3
+      }
+    }
+  ],
+  "controls": {
+    "xor": [
+      1,
+      1
+    ],
+    "forest": [
+      0,
+      1
+    ],
+    "crt": [
+      {
+        "H": 1,
+        "g": 15,
+        "m": 3,
+        "n": 5,
+        "delta": 15,
+        "synergy": [
+          8,
+          1
+        ],
+        "rank": 8
+      },
+      {
+        "H": 15,
+        "g": 21,
+        "m": 3,
+        "n": 7,
+        "delta": 7,
+        "synergy": [
+          0,
+          1
+        ],
+        "rank": 12
+      },
+      {
+        "H": 9,
+        "g": 27,
+        "m": 3,
+        "n": 9,
+        "delta": 3,
+        "synergy": [
+          0,
+          1
+        ],
+        "rank": 0
+      },
+      {
+        "H": 3,
+        "g": 15,
+        "m": 3,
+        "n": 5,
+        "delta": 5,
+        "synergy": [
+          0,
+          1
+        ],
+        "rank": 8
+      }
+    ]
+  },
+  "positive_inverse_roots": 167,
+  "inverse_trees": 5,
+  "finite_words": 340,
+  "mod_locks": 242,
+  "uniform": [
+    {
+      "m": 1,
+      "states": 2,
+      "multiplicity": 3,
+      "words": 6
+    },
+    {
+      "m": 2,
+      "states": 6,
+      "multiplicity": 6,
+      "words": 36
+    },
+    {
+      "m": 3,
+      "states": 18,
+      "multiplicity": 12,
+      "words": 216
+    },
+    {
+      "m": 4,
+      "states": 54,
+      "multiplicity": 24,
+      "words": 1296
+    },
+    {
+      "m": 5,
+      "states": 162,
+      "multiplicity": 48,
+      "words": 7776
+    },
+    {
+      "m": 6,
+      "states": 486,
+      "multiplicity": 96,
+      "words": 46656
+    },
+    {
+      "m": 7,
+      "states": 1458,
+      "multiplicity": 192,
+      "words": 279936
+    },
+    {
+      "m": 8,
+      "states": 4374,
+      "multiplicity": 384,
+      "words": 1679616
+    }
+  ],
+  "geom": [
+    {
+      "m": 1,
+      "max": [
+        2,
+        3
+      ],
+      "bound": [
+        2,
+        3
+      ]
+    },
+    {
+      "m": 2,
+      "max": [
+        22,
+        63
+      ],
+      "bound": [
+        80,
+        189
+      ]
+    },
+    {
+      "m": 3,
+      "max": [
+        46570,
+        262143
+      ],
+      "bound": [
+        3200,
+        11907
+      ]
+    },
+    {
+      "m": 4,
+      "max": [
+        1616522870274070,
+        18014398509481983
+      ],
+      "bound": [
+        128000,
+        750141
+      ]
+    }
+  ]
+}
