@@ -1,5 +1,7 @@
 # The PRINCIPIA library
 
+Read the [category-first treatise](../ascensio/README.md) with the [origin registry](REGISTRY.md) and [source-qualified proof ledger](../ascensio/LEDGER.md). The [intake graph](../integration/ascensio/DAG.json) records the comparisons for #1015–1133.
+
 Start with the [encyclopedia bookset](../wiki/The-Complete-PRINCIPIA-Bookset.md) for intuition or the [packet directory](PACKETS.md) for proofs. **Main XXX** indexes 280 origins, with 288 reading entries; Main XXIX had indexed 265 origins and 273 entries. The fifteen new origins are #912, #914–#926 and the non-numeric origin REDITUS. The [source crosswalk](../wiki/Bookset-Origin-Crosswalk.md) includes both reconstructed and original packet names. A book can span several packets, and one PR can contain several books.
 
 - [CUCC and the fellowship](../CUCC.md) connects CONIUNCTIONIS, COMPLETIONIS and the computational books.

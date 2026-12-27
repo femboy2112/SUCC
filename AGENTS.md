@@ -1,5 +1,11 @@
 # Instructions for researchers, maintainers and coding agents
 
+## Leah’s foundational orientation
+
+Leah intends to construct mathematics categorically, from above, through universal properties, lawful morphisms, topological groups, groupoids, functors and their realizations. Her intuition is grounded in ℕ, causal degrees of freedom and constructive arithmetic dynamics. Expect analogies, sketches and finger-paint mathematics to arrive from below. Treat them as constructive probes into this architecture.
+
+Recover the strongest mathematically faithful categorical interpretation. State the domain, maps and universal property. Descend to the authentic arithmetic source, retain all carry and prove or refute the proposed construction. Where the analogy fails, locate the precise obstruction and preserve the counterexample. Apply this to research, implementation, integration and handoffs. Reuse the operational Yoneda spine. Start at [Ascensio](docs/ascensio/README.md), then check the [live proof ledger and queue](docs/ascensio/LEDGER.md) and the [pinned ancestry](docs/integration/ascensio/README.md). Earlier audit snapshots keep their own scope.
+
 **Mission:** Develop Observational SUCC as a freestanding mathematical and physically motivated theory. Its underlying research question is how finite embodied observers construct knowledge from causal interactions. RH is a downstream application, not the definition of the theory.
 
 ## Mandatory research discipline

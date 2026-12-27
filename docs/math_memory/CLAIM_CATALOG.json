@@ -24167,7 +24167,7 @@
     "claim_supplements_scanned": 216,
     "registered_claim_rows": 2117,
     "registered_namespace_count": 180,
-    "source_documents_found": 6075
+    "source_documents_found": 6077
   },
   "index_scope": "CURRENT_CHECKOUT_ONLY",
   "not_a_proof_checker": true,
@@ -60058,6 +60058,18 @@
       "sha256": "16df39db53541e27c37475c4e64f053f0b413dd4c99c8b58ee1684dd1f5eabcf",
       "size": 1665,
       "title": "RH handoff — TITLE"
+    },
+    {
+      "path": "formal/Ascensio.lean",
+      "sha256": "9d675167614cf0ab64e8e8b699f1fd220d19f7b5d9f05d43bcce75f467e66789",
+      "size": 4361,
+      "title": ""
+    },
+    {
+      "path": "formal/AscensioAffine.lean",
+      "sha256": "7d9fcbc9360250c9a8da9c9011ce4bd74b6de90640f9764e541594c82f6313b0",
+      "size": 4421,
+      "title": ""
     },
     {
       "path": "formal/CarryDefect.lean",

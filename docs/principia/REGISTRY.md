@@ -1,5 +1,17 @@
 # Searching the source and theorem registry
 
+## Ascensio and earlier roots
+
+Start with the [reviewed claims and queue](../ascensio/LEDGER.md) and [DAG](../integration/ascensio/README.md). The [status index](../status/README.md) distinguishes donor text from an operative reading. Use a path and origin to resolve reused IDs. The numbered editions below describe earlier snapshots.
+
+~~~sh
+python docs/principia/registry.py --pr 127 EC-01
+python docs/principia/registry.py --pr 129 PD-07
+python docs/principia/registry.py --pr 1133 RC-07
+python docs/principia/registry.py --origin ASCENSIO AX6
+python scripts/source_status.py --lookup 'math_memory:MM-O-022'
+~~~
+
 Use the [packet directory](PACKETS.md) to open the relevant manuscript and its validation record. Use [the ingredients table](INGREDIENTS.md) for an argument's hypotheses, dependencies, control and next use. The [machine index](SOURCE_INDEX.jsonl) searches the written source at the indicated Git blob and line, including ledger rows with their original status and hostile controls. In packets with informal titles, the title and line locate the statement.
 
 ## Finding a source in Main XXXI

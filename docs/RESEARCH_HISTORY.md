@@ -1,5 +1,9 @@
 # Main XXIV — consolidated research navigation
 
+## Ascensio genealogy
+
+Follow the [mathematical genealogy](ascensio/LEDGER.md), the [Git ancestry and donor disposition](integration/ascensio/README.md) and the [previous reconstruction](integration/main_xxxii/MATHEMATICAL_GENEALOGY.md). Proof dependencies and commit ancestry are distinct.
+
 ## Unmerged research: Leah–Gamma twist, 2026-11-13
 
 The [Leah–Gamma dossier](../research/2026-11-13/leah_gamma_twist/README.md)

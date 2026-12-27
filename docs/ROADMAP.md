@@ -1,5 +1,9 @@
 # Research roadmap · Main XXXI
 
+## Current priorities after Ascensio
+
+Use the [dependency-aware queue](ascensio/LEDGER.md). First bound selected transport with all source marks, then ask whether a representation estimate descends to that source. The chronology, cohomology, finite spectra and new reserve estimates are separated in the [treatise](ascensio/README.md). The earlier roadmap below records its own edition.
+
 ## Current research frontier · Main XXXI (2026-12-15)
 
 **State.** Main XXXI integrates the three outstanding draft donor PRs (#928 NUMMI, #929 PONTIS EX CUCC, #930 RENORMALIZATIONIS) on top of Main XXX `4830c1ee`. Three `--no-ff` merges were conflict-free and purely additive under `research/`, with every donor file byte-identical and all 52 donor probes reproducing at rc 0. A per-packet adversarial audit (21 independent reviewers) found every ledger consistent with its theorems and zero overclaim or caution flags. The integration round adds one new research packet, [PRINCIPIA SYNTHESIS XXXI](../research/2026-12-14/principia_synthesis_xxxi/MANUSCRIPT.md) (prefix SX). The [claim audit](integration/main_xxxi/CLAIM_AUDIT.md) is authoritative for donor status and wording; the [frontier](integration/main_xxxi/FRONTIER.md) owns each open obligation. The [registry](principia/REGISTRY.md) now has 284 origins; sixteen reused bare prefixes are cited by packet path and never renumbered.

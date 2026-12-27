@@ -1,5 +1,9 @@
 # CUCC and the fellowship
 
+## From a pair to the objective observer
+
+Read [AG-1](ascensio/README.md) for the lawful history and [AO-1](ascensio/OBSERVERS.md) for the arbitrary joint family. The comparison from realized unions to compatible restrictions is injective. Surjectivity needs a common witness. Even and odd parity triples are a decisive test since every proper marginal agrees. [AX2](ascensio/AFFINE.md) gives the native two-report inverse on the replayed image. [AO-4](ascensio/OBSERVERS.md) shows how making a valuation word public changes which Gamma orders descend. A marked converse reverses chronology, a character evaluates a group element, and an image records joint compatibility.
+
 **SUCC × FUCC ∼ CUCC** is the mainline observer contract. Start with a common carrier and ask which distinctions two lawful reports can make together. A matching label can be copied. What licenses the pairing is the record of how each value was obtained from the same event.
 
 This page controls interpretation of the [initial proposal](PRINCIPIA_CUCC.md). The architecture is a definition and research program. The finite quotient, linear algebra, arithmetic and compiler results below have the displayed mathematical hypotheses. Physical realization and the ability of any finite implementation to observe every distinction remain open.

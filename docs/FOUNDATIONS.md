@@ -1,5 +1,11 @@
 # Foundations: a finite, physical observer constructing mathematical knowledge
 
+## Foundational orientation
+
+Leah intends to construct mathematics categorically from above, through universal properties, lawful morphisms, topological groups, groupoids, functors and their realizations. Her mathematical intuition is grounded in ℕ, causal degrees of freedom and constructive arithmetic dynamics. Informal analogies, sketches and finger-paint mathematics naturally arrive from below. They serve as constructive probes. Recover the strongest faithful categorical reading, descend to the original arithmetic, retain all carry and prove or refute the construction. An unsuccessful analogy deserves the exact categorical obstruction.
+
+Start with the [category of lawful transformations](ascensio/README.md). A successor loop and a successor ray both count steps. Only the loop has nontrivial isotropy after inversion. This is why we specify the objects and lawful identifications before completing. In the [arithmetic realization](ascensio/AFFINE.md), keeping a lift restores translations, while a chronology still carries more information than its signed affine action. The [joint observer](ascensio/OBSERVERS.md) asks which distinctions survive one declared family of measurements. These choices control the meanings of the physical and semantic examples below.
+
 ## The observer relative to a source
 
 The governing question is which distinctions a finite experiment warrants. The common arithmetic carrier specifies legal states and edges. An observer chooses an instrument, acquires an event and retains a record. The record can identify a target even if it fails to identify the whole source. For a deterministic answer $Y$, this requires $Y$ to be constant on each attained record fiber. Two indistinguishable histories with different answers refute recoverability.

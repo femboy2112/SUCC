@@ -4,7 +4,7 @@ Generated from [STATUS.json](../status/STATUS.json). Read the linked source for 
 
 ## CUCC_OBJECTIVE · OPEN_FOR_PHYSICAL_REALIZATION
 
-[Source](../../docs/CUCC.md?plain=1#L5)
+[Source](../../docs/CUCC.md?plain=1#L9)
 
 Specify which observations a finite implementation can perform and check joint availability on one carrier.
 

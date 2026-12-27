@@ -1,5 +1,7 @@
 # Observational SUCC
 
+**Category-first reading path.** Begin with [lawful histories](../ascensio/README.md), follow the [arithmetic lift](../ascensio/AFFINE.md), then choose [joint observation](../ascensio/OBSERVERS.md), [representation theory](../ascensio/SPECTRUM.md) or the [selected-source problems](../ascensio/FRONTIERS.md). The [proof ledger](../ascensio/LEDGER.md) distinguishes proved results from research targets.
+
 How does a finite observer come to know something about a source? Imagine two reports of the same integer. One says “seventh step after zero.” The other says “two groups of three, remainder one.” You can check that they agree. If the second report drops the remainder, it also fits 6 and 8. **What can the observer still certify?**
 
 That's the question behind **SUCC × FUCC ∼ CUCC**. SUCC follows what happened, FUCC reconstructs through a declared reciprocal rule, and CUCC asks which reports and transitions the same source can actually support. With every lawful observation in scope, the objective observer distinguishes exactly what that family can distinguish. It is a completion relative to that family, not omniscience. A working observer has a smaller view.

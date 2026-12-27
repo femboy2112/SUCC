@@ -4,7 +4,7 @@ Generated from [STATUS.json](../status/STATUS.json). Read the linked source for 
 
 ## PI_BASE_16_NORMALITY · OPEN
 
-[Source](../../docs/PI_NORMALITY_FRONTIER.md?plain=1#L3)
+[Source](../../docs/PI_NORMALITY_FRONTIER.md?plain=1#L5)
 
 Bound the selected distant carry pairs at fixed width 1/16 for every sufficiently large integer shell. TARGET PS is equivalent to normality. The coherent work bound alone does not supply it.
 
