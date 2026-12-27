@@ -1,0 +1,13 @@
+# Scoped claim ledger
+
+| ID | Verdict | Evidence/domain | Hostile control / unresolved lamp |
+|---|---|---|---|
+| CR-01 | DISCLOSED degree correspondence and explicit marked lift with convention | cyclotomic factorization and four traces | singleton swap invisible to scalar; 16 collapses fourth roots, not Frobenius there |
+| CR-02 | DISCLOSED literal lane CRT split, exact two half-turn carry, odd conductor and source-derived auxiliary orientation | proof plus 80 source ticks, 6 marked age samples, 4 raw charts | source-reordered or orientation-mutated receipt fails source label check despite matching scalar |
+| CR-03 | DISCLOSED Möbius primitive projector and order collapse | finite dual Fourier calculation; exact order fibers | nonunit collisions, signed off-diagonal alias terms retained |
+| CR-04 | DISCLOSED exact finite reciprocal kernel and weighted primitive budget | Laplacian proof, independent discrete slope, rational Möbius pair formulas | locked max, finite uniform null; degree counts != Green weights |
+| CR-05 | DISCLOSED folded BE/CT equality, compensated unit transport, refinement alias constant | divisor identity and exact parent cross-checks, refinement | D=7 unit Frobenius changes uncompensated Green; new conductor introduces constant alias weight |
+| CR-06 | DISCLOSED native completed-grid interval bridge and uniform aperture estimate; OBSERVED small charts | exact source receipts, rational Green parent checks, explicit remaining sector mass | fixed-order decay automatic on locked carrier; true cofinal high-order / fixed-h cancellation still DARK |
+| CR-X | REFUTED: weight equality implies unique marked phase; ramified 16-map is invertible on fourth roots; order permutation preserves fixed Green; fixed-order sector decay implies normality | explicit swap, collapse, unit D=7, locked point | no transport or normality inference outside stated hypotheses |
+
+TLICA: contact = verified source and exact finite arithmetic, no detector; pathway = root-grid/Green joining solved, source-specific cofinal cancellation open; source-map = literal unscaled Duck vs shifted parent chart declared, auxiliary fourth-root mark convention explicit; commitment = ordered signed records and residuals; probe = two exact kernel methods, parent rational budget and mutations; tool closure = partial mirror, no full gates; independence = alternate derivations over common source, no independent empirical input; coherence = primitive projector/common chart with weighted transport, not truth probability; discrimination = order collapse, nonisometric unit twist and moving-order no-go.

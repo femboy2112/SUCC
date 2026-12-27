@@ -2430,3 +2430,303 @@ PBR arithmetic TFD/geometry, QG, CJ, NG and EHHS distinctions credited.
 | NV-08–09 | PROVED LOCAL heralded positive-state inter-prime entanglement via exact minors, selected-phase projection and finite winding Choi witness; trace/classical preparation separable and selected asymptotic bound OPEN. |
 | NV-10–11 | PROVED LOCAL old/fresh commutator subgroup, finite loop invariant subspace and seed-pinned history Hamiltonian; counterfactual graph and chosen finite constraint energy, no physical mass gap. |
 | NV-12–13 | OPEN physical ER=EPR, local observable/covariant continuum stress and origin estimate; PROVED LOCAL declared birth-cell comparison Hamiltonian, exact Green resistance and finite gap bound. No physical geometry or flagship status promoted. |
+
+## Draft research continuation — PRINCIPIA ATTENTIONIS CAUSALIS (2026-12-25)
+
+Research child of DISSIPATIONIS GAMMAE #1058, pinned d534ea4fdf29c4af5fabc46535804853d954f88e. [Proofs](../research/2026-12-25/principia_attentionis_causalis/README.md) · [Local claim ledger](../research/2026-12-25/principia_attentionis_causalis/CLAIMS.md). ACa-01–05 PROVED LOCAL: native age aperture/cemetery, exact signed arrival/revaluation, classical softmax pullback with native signed common-age response, stationary positive tilt rigidity, conditional triangular inverse and source-mark alias control. ACa-06–07 PROVED given pinned FO-02: separable-score Gamma scattering bound, and bounded positive native primitive Green attention creates a nonzero primitive Fourier response with explicit selection counterterm. Absolute-origin resonance after counterterm remains OPEN; no flagship or physical proof, no status promotion of archive. Finite probes rational/outward only.
+
+## Draft research continuation — PRINCIPIA VIATORIS (2026-12-25)
+
+Research child of ATTENTIONIS CAUSALIS #1064, pinned ccaf11d67254cfa33a24de64a66e802ce4be56c7. [Proofs](../research/2026-12-25/principia_viatoris/README.md) · [Claims](../research/2026-12-25/principia_viatoris/CLAIMS.md). VI-01–05 PROVED LOCAL: CNJ realized observer bridge, EG negative-order valuation jets linear decoder intertwines finite Gamma orders, literal prime-switch commutator and signed attention birth contrast, full rational CRT sewing and partition carry. VI-06 PROVED integer-Gamma shape crew packing and tail; VI-07 PROVED given pinned FO-02: authentic accrued-deck/virtual-tail signed two-head absolute Weyl demodulator in endpoint L² at O((log X)^-1/3), fixed primitive harmonics, not absolute cancellation. VI-08 finite dual proof certificate and sharp centered-crew blindness; VI-09 equivalent all-integer shell mission gate given VI-07. Actual uncentered absolute response remains OPEN. Full source markers, signed normalizer, missing-age terms and hostile common-origin mutation preserved. No flagship/physical proof or archived status promotion.
+
+## Draft research continuation — PRINCIPIA NAVIGATIONIS CAUSALIS (2026-12-25)
+Research child of VIATORIS #1065 pinned cbd26e589849322070e734608549545714cac358. [Proofs](../research/2026-12-25/principia_navigationis_causalis/README.md) · [Claims](../research/2026-12-25/principia_navigationis_causalis/CLAIMS.md). NC-01/02 PROVED raw conductor/complete cofactor and plateau cocycle, elementary structural sparsity and vanishing event-near absolute response. NC-03/04 PROVED short raw integer cofactor word approximation and conditional quantitative VI-07 absolute cancellation bound (pinned FO-02). NC-05/07 PROVED equivalent nonbirth block energy and classical signed lag gate; NC-06 exact uniform-fiber collision baseline and actual weighted word discrepancy OPEN. NC-08 PROVED a fixed relaxed nonnormal zero-origin edited source with exponentially small historical-denominator nonbirth edits, preserving all normalized anchors and new birth digits; literal instantaneous force and nonbirth integer carry deliberately changed. NC-09 PROVED local conductor-priced stability and edit cost lower bound; initial offset and future tail remain billed. Not a pi counterexample, no absolute cancellation/normality proof nor canonical promotion.
+
+## Draft research continuation — PRINCIPIA QUIETIS CAUSALIS (2026-12-25)
+Research child of NAVIGATIONIS #1067 pinned 186a4f320f5ea1725d410d7169c7347af57f5693. [Proofs](../research/2026-12-25/principia_quietis_causalis/README.md) · [Claims](../research/2026-12-25/principia_quietis_causalis/CLAIMS.md). QC-01 LC-01–04/RT-04 credited: actual P/Q null reconstruction and local vs historical lattice price discriminate all three exact NC shadows, not statistical cancellation. QC-02/03 PROVED native Gamma polar unitary transport and symmetric heat generator, hidden age variance/dissipation and root conservation, quantitative motion damping with motionless lock control. QC-04 PROVED shape variance and exact O(1/M) fleet age-translation control. QC-05/06 boundary error and faithful quantitative vacuum gate using NC cofactor and VI-07 given FO-02; actual nonbirth energy OPEN. QC-07 Gamma-weighted signed absolute lag criterion and authentic shared-origin Haar charge test; zero-charge correlations survive. Mathematical heat only; no physical temperature/vacuum/thermodynamics, normality/RH/Collatz proof or canonical status promotion.
+
+## Draft research continuation — PRINCIPIA EXHAUSTIONIS CAUSALIS (2026-12-25)
+Research child of QUIETIS #1069 pinned e389bb061795dbb0c1d7f7e6977a1fe26fae84fb. [Proofs](../research/2026-12-25/principia_exhaustionis_causalis/README.md) · [Claims](../research/2026-12-25/principia_exhaustionis_causalis/CLAIMS.md). EX-01 exact LC/IC new-prime birth digit and null-preserving envelope comparison with full integer winding; nonzero shifts violate literal force scale. EX-02 selected Gamma energy/hidden-dissipation equivalence and explicit boundary, omitted-age and raw tail budgets via NC/VI/QC. EX-03 exact comparison infinite collision and finite multinomial moments. EX-04 PROVED phase-uniform exponential comparison-fibre anti-lock using signed dissociation, not source independence. EX-05 exact signed literal selector residual and conditional heat-resolving entropy gate. EX-06 comparison-law supermartingale and exact mesh-scaled selected predictive-capital identity. Actual selector occupancy and subcritical pressure OPEN; constant lock and alias controls explicitly retained. Sister #1053/#1056/#1071–1074 pinned, not merged. No normality proof, physical heat law or canonical status promotion.
+
+## Draft research continuation — PRINCIPIA IMMUNITATIS CAUSALIS (2026-12-25)
+Research child of EXHAUSTIONIS #1075 pinned bbe9b404672d5abdb9dd656de48a434d8f2a8bc6. [Proofs](../research/2026-12-25/principia_immunitatis_causalis/README.md) · [Claims](../research/2026-12-25/principia_immunitatis_causalis/CLAIMS.md). IM-01 PROVED source-faithful canonical raw Gamma shape and all-clock tail/boundary gate, no birth-free assumption; IM-02 sparse Haar and shifted-grid hot cylinder covers; IM-03 native ACa signed susceptibility with exact per-label rejected carry and comparison-only immunization; IM-04 forced affine cell recurrence aperture and finite causal horizon. IM-05 PROVED actual delayed novelty exhaustion O(M b^L/X) and recurrence gate equivalent to normality for all fixed thresholds and primitive h; monotone learned mark budget. IM-06 PC-03/05 all-clock collision ledger, diagonal and near contributions vanish, beta-weighted signed far term sufficient but OPEN. IM-07 cool comparison language abundance, not actual selected path. Constant-lock and sparse irrational controls refute memory-to-normality inference; hard mask cannot remove source mass. Sister #1073/#1074/#1076 pinned read-only. No actual recurrence exclusion theorem at long lags, pi normality proof, physical heat/immunity law or canonical promotion.
+
+## Draft research continuation — PRINCIPIA RECURRENTIAE CAUSALIS (2026-12-25)
+Research child of IMMUNITATIS #1077 pinned f8c374aaa91b5d4605429e61c57f617501700fad. [Proofs](../research/2026-12-25/principia_recurrentiae_causalis/README.md) · [Claims](../research/2026-12-25/principia_recurrentiae_causalis/CLAIMS.md). RC-01 exact causal collision-energy arrival balance and finite-count/near bounds; RC-02 log-prefix differential and aperture-weighted product law, with open signed source. RC-03 all-clock reduced Talisman local comparison grid cancellation with literal singleton authentication; RC-04 exact complementary CRT freeze and net early revelation cancellation, all historical primary powers, bin/anchor/winding carry retained. RC-05 exact equivalence of selected net forcing to beta-weighted collision/far gate; all other terms vanish, last selected forcing OPEN. RC-06 nonnegative grid and mark-refinement work plus signed reset jump; no free resolution change. RC-07 direct all-clock conditional comparison repeat rarity and exact selected capital/recurrence equivalence; actual subcritical capital OPEN. RC-08 constant-lock control refutes deriving literal cancellation from comparison/differential law alone. Five sister sources pinned read-only. No pi normality proof, physical heat law or canonical promotion.
+
+## Draft research continuation — PRINCIPIA IMPETUS OBSERVATORIS (2026-12-25)
+Research child of RECURRENTIAE #1079 pinned 257ed2af473de206b9942c0f9ddca51c012b8eba. [Proofs](../research/2026-12-25/principia_impetus_observatoris/README.md) · [Claims](../research/2026-12-25/principia_impetus_observatoris/CLAIMS.md).
+
+- IO-01–03 — **Disclosed within declared instrument**: actual P/Q null and full lifted midpoint; open chronological Gamma double-rail work operator, exact kinetic/geometric Hadamard split and conditional work balance/port completion. Equal rail coupling and observer evolution are specified choices; no physical dynamics inferred.
+- IO-04–05 — **Disclosed**: fixed nonzero h open-shell ground gap asymptotic 7 pi² h²/(86400 X^4), no nonzero stationary transverse mode at sufficiently late finite scale. Wrapped control instead pi² h²/(15360 X^3); no uniform gap or native fleet attenuation claim.
+- IO-06 — **Disclosed**: exact observed empirical momentum and population/radial/quadratic work, actual cell readout with bin carry and conditional Parseval.
+- IO-07 — **Disclosed obstruction**: common-seed lock comparison unitarily conjugates double-rail operator; same spectral gap cannot establish absolute selected phase cancellation. Actual RC-05/07 selected forcing/capital and base-16 normality remain open.
+- IO-08 — **Observed**: finite certified rational interval calibration and mutation controls, see receipt and VALIDATION. No physical Higgs or thermodynamic claim, no full root/Lean/CI certification.
+
+Artifact: `research/2026-12-25/principia_impetus_observatoris/`, stacked on RECURRENTIAE #1079. Read-only source pins in SOURCE_BLOBS.
+
+## Draft research continuation — PRINCIPIA REACTIONIS ABSOLUTAE (2026-12-25)
+Research child of IMPETUS OBSERVATORIS #1080 at 16e6fc644f55ed767984aa99fcb1a4c873c1518a. [Proofs](../research/2026-12-25/principia_reactionis_absolutae/README.md) · [Claims](../research/2026-12-25/principia_reactionis_absolutae/CLAIMS.md). RA-01 exact absolute origin carry interval and conditional observer projection; RA-02 exact chronological path likelihood and rational LCM selected surprise O(X+log Q), no independent cell law; RA-03 PROVED literal rare-native-risk repeat exclusion on every vanishing threshold, remaining order-one exposure; RA-04 PROVED native selected capital subcritical at XM, exact signed systematic CRT-vs-native reaction and actual RC-05 score split; RA-05 exact nonrare exposure predecessor cone; RA-06 rigorous common-seed overlapping-word Chernoff and same-force lock tube countercalibration. RA-07 actual nonrare selected exposure/systematic reaction/full signed matched ridge OPEN. SCALAE #1061 current numerator/attention/capital sources and #1073/#1074/#1076/#1078 pinned read-only. No pi normality, physical dynamics or canonical promotion.
+
+## Draft research continuation — PRINCIPIA EXPOSITIONIS NATIVAE (2026-12-25)
+
+Research child of REACTIONIS ABSOLUTAE #1081 pinned 61c49e21b1ac9c2d128dbbde2c253c9f5bd520b4. [Proofs](../research/2026-12-25/principia_expositionis_nativae/README.md) · [Claims](../research/2026-12-25/principia_expositionis_nativae/CLAIMS.md). EN-01 PROVED actual signed extra-branch spacing and o(X) dirty word starts, not active completed-carry sparsity; EN-02 exact periodic predecessor risk, regular-carry delayed exposure exhaustion; EN-03 uniform hot-shape stiffness in short cones and actual positive energy exposure bound; EN-04 exact full-cofactor numerator lift and conic comparator, actual positive Gamma receiver distinct from CAP; EN-05 PROVED short-age pure low-cofactor deletion and global conic-ridge heat domination; EN-06 same-current pure age-rank deletion; EN-07 same-force completed-lock comparison occupies the ridge, actual zero-origin signed/mass bound OPEN. SCALAE #1061 numerator/conic sources and newly landed FOLIORUM sheet/atlas work pinned read-only; mixed-primary dictionary transfer to the native heat receiver remains to be justified. No proof of full persistent selected exposure exhaustion, normality, physical law or canonical promotion.
+
+## Draft research continuation — PRINCIPIA SUPPORTUS CAUSALIS (2026-12-25)
+
+Research child of EXPOSITIONIS NATIVAE #1082 at e3ceb9cd74a857a1dc7dca8d22768568005548f8. [Proofs](../research/2026-12-25/principia_supportus_causalis/README.md) · [Claims](../research/2026-12-25/principia_supportus_causalis/CLAIMS.md). SC-01 PROVED native positive cumulative carrier and exact support; SC-02 complementary moment involution and all-order signed flux; SC-03 finite Bernstein tomography, mass/transport bounds and uniform density reconstruction, unique infinite moment carrier; SC-04 stable typed analytic tails from reconstructed density and actual tap relations; SC-05 asymmetric endpoint exponents including -Gamma(9/8)/(4 k^(1/8)) for origin signed derivative and OLEI quarter scalar match; SC-06 unique sign crossing and asymptotic derivative/clock threshold; SC-07 finite and absolute-source nonidentifiability controls retain original carry; SC-08 selected primary-compensation exclusion OPEN. Latest OLEI #1061 read-only pin. No pi normality, physical claim, or canonical promotion.
+
+## Draft research continuation — PRINCIPIA CONNEXIONIS OBSERVATORUM (2026-12-25)
+
+Research child of SUPPORTUS CAUSALIS #1083 at a829c7757a4267693bea02e8234528a434756bc6. [Proofs](../research/2026-12-25/principia_connexionis_observatorum/README.md) · [Claims](../research/2026-12-25/principia_connexionis_observatorum/CLAIMS.md). CO-01 exact ordinary and radix-affine observer connection, corrected chart switches commute; CO-02 native Gamma composition and labelled comparison path variance; CO-03 PROVED ordinary bridge loss and sum-of-squared-lengths law, initial unit-edge mass and static-rail semigroup defect; CO-04 PROVED logarithmic-horizon strict affine conditional path attenuation using actual null forces and radix amplification, sublog bridge flatness; CO-05 exact absolute-anchor force defect series and same-origin/late-force countercontrols, null-relative no-go; CO-06 selected actual ridge and identity concentration OPEN. ABSOLUTAE #1061 read-only pin. Retains full source/history/paths, no sampled source, normality, physical law or canonical promotion.
+
+## Addendum: PRINCIPIA HOROLOGIORUM GEMINORUM (2026-12-25)
+
+[HG-01–06](../research/2026-12-25/principia_horologiorum_geminorum/README.md)
+derive the adjacent two-sheet Talisman invariant differential and
+the anchored local formal-log normalization to the golden Gaussian
+point (5,11) on Y²=X³−4. The 5/11 return orders are 3/2 and grow
+by their own prime powers; the Talisman and golden curves are not
+Q-isogenous (distinct counts at 5). The 2*3 and 2²*3 unit relations
+give an invertible unwrapped exponent lattice; full continuous
+2/3-adic digits are NOT recoverable from the 5/11 completion alone.
+Both actual cofactor rails retain primary birth lifts, signed forces,
+integer quotient, complement and all original source carry.
+HG-06B pins the sister AUREAE AU-01–09 advance and preserves its
+selected finite-bank estimates by exact character pullback (no new
+selected inequality). HG-07 validates bounded replay and hostile truncation controls.
+HG-08: selected numerator ridge, Gamma interference, analytic debt
+and normality remain OPEN. See the [local ledger](../research/2026-12-25/principia_horologiorum_geminorum/CLAIMS.md).
+
+## Addendum: PRINCIPIA CYCLOTOMIAE GEMINAE (2026-12-25)
+
+[CG-01–04](../research/2026-12-25/principia_cyclotomiae_geminae/README.md)
+derive the complete 12-address Gaussian/Eisenstein CRT, local quadratic
+Hensel alignment with the native Talisman at 5/11, six cyclotomic
+idempotents, and exact primary birth/force/winding transport;
+primitive-only reconstruction is refuted by equal-mass aliases.
+CG-05 derives the centered 12-grid Bernoulli Green normalization
+with B2(1/2)=ζ(−1)=−1/12. CG-06 obtains the literal signed four-pole
+primitive twelfth energy 65/12=−65ζ(−1), 520/597 of total 199/32,
+with a nonzero paired spectral split; eighth-phase pole addresses
+need a 24-grid for a common phase chart. CG-07 gives exact circular
+Gamma Green trace and static pole pair-response laws. CG-08 keeps
+literal chronological Gamma ages and fixed-endpoint affine paths;
+reference attenuation cannot bound co-moving selected response.
+CG-09 selected orthogonal cofactor, original analytic debt and
+π normality remain OPEN. See [claims](../research/2026-12-25/principia_cyclotomiae_geminae/CLAIMS.md).
+
+## Addendum: PRINCIPIA EMISSIONIS SPECTRALIS (2026-12-26)
+
+[ES-01–07](../research/2026-12-26/principia_emissionis_spectralis/README.md)
+recover the native rational four-pole source through the inverse shifted
+Gamma and identify its signed emitted moments exactly with the historical
+SL-07 oriented J*0 Cayley jets. At a finite BBP endpoint the mature resolvent
+emits every aged lane (denominator 8n+a), retaining source/seed and tail.
+The complete marked SUCC/FUCC images give an exact paired complex structure
+and canonical address projector algebra from the first oriented operator
+jet, not an independent product. Signed polynomial emission has a carried
+Leibniz moment product; unwrapped chronology obeys [A,S]=8S and the exact
+Gamma order-raising commutator. Full integer/CRT winding, 96-cell mixed
+denominator chart and actual bounded HG/CG twin rail marks retained. Neutral
+total is not intrinsic CUCC marginal-null; repeated-clock, seed, degree,
+phase-aperture and carry aliases have explicit controls. ES-08 actual
+selected cross-port receiver/cancellation, global objective basis and π
+normality remain OPEN. See [claims](../research/2026-12-26/principia_emissionis_spectralis/CLAIMS.md)
+and [dated author attribution / J*0 genealogy](../research/2026-12-26/principia_emissionis_spectralis/PROVENANCE.md).
+
+## Addendum: PRINCIPIA INTERACTIONIS SPECTRALIS (2026-12-26)
+
+[IS-01–06](../research/2026-12-26/principia_interactionis_spectralis/README.md)
+extend #1094's marked J*0 spectral Lambert to two-sided Cauchy/mixed
+jet matrix reconstruction with common versus independent Gamma ages.
+Native IMPETUS twin-rail work is the degree-corrected log-Gamma graph
+with actual q^r/r path weights; relative P/Q holonomy gives exact
+finite kernel criterion and rational positive gap when nontrivial.
+Native ATTENTION covariance and exact adjacent-BBP-pole Gamma incidence
+give signed cross-port response, rank-t Fisher and carried 3t+4
+source null space at fixed seed. Actual selected primary/complement
+cells replay the shared-age signed character receiver, retaining
+cemetery, winding, full coefficient and path tapes. Fisher not
+Hessian of log Z in source coefficients; auxiliary paired Cayley
+flow is not identified with native chronology. Same-force seed,
+same-rail, diagonal-compression, repeated-address and independent-age
+aliases remain explicit. IS-07 uniform adaptive selected cancellation,
+objective/infinite basis, physical and arithmetic frontiers OPEN.
+See [claims](../research/2026-12-26/principia_interactionis_spectralis/CLAIMS.md)
+and [provenance](../research/2026-12-26/principia_interactionis_spectralis/PROVENANCE.md).
+
+## Addendum: PRINCIPIA RIGIDITATIS SPECTRALIS (2026-12-26)
+
+[RS-01–05](../research/2026-12-26/principia_rigiditatis_spectralis/README.md)
+prove the carried 3(t+1)+1 source kernel split into three marked
+lane contrasts per age plus one aggregate origin, exact inverse
+and integral Walsh mod-4 seam. Native upper_raw equals
+(P_(n+1)-P_n)/15 on the authentic Talisman primary; fixed-anchor
+integration includes the additional final primary clock and
+retains the Q complement. Exact native Fisher inverse with both
+anchor slots, signed regular-cell odds inverse, and the frozen
+Talisman work pulled back to the common quotient give
+7/64 <= E_joint/||u||² <= 5160952172/2227105125 uniformly for
+J>=|h|>=1, arbitrary finite width and positive integer attention
+shape on regular chambers. Here u is the anchored upper-raw
+variation; not the full-graph gap or raw coefficient metric.
+Fisher alone fails unweighted age coercivity; centered lane
+quotient ramp refutes an unqualified uniform metric claim.
+Gamma intertwines the anchored integration, but the raw
+coefficient Gamma can reactivate lane-null contrasts through
+denominator ratios, and normalized age Gamma reactivates the
+constant aggregate via boundary carry. Joint exact character
+moments retained. RS-06 actual selected/adaptive reactivation
+bound, absolute admissibility, physical identification, π
+normality and Collatz remain OPEN. See [claims](../research/2026-12-26/principia_rigiditatis_spectralis/CLAIMS.md)
+and [provenance](../research/2026-12-26/principia_rigiditatis_spectralis/PROVENANCE.md).
+
+## Addendum: PRINCIPIA REACTIVATIONIS SPECTRALIS (2026-12-26)
+
+[RX-01–07](../research/2026-12-26/principia_reactivationis_spectralis/README.md)
+derive the exact native raw Walsh Gamma mixer as ordinary G_s minus
+8s q K_j S G_(s+1), retaining origin and all complementary carry.
+Uniform normalized O(J^-2) contrast-to-force estimate is not a
+fixed-origin upper-raw bound: homogeneous 16^j amplification is
+exhibited and the reciprocal comparison anchor retained. User's
+1111/1100/1010/1001 signs exactly encode restricted odd-sewn time
+parity blocks with valuation words (1,1,1,1)/(1,3)/(2,2)/(3,1).
+With total odd rank K, the overlapping -1 mod9 ternary port separates
+at mod27 using interior ternary units; finite restricted concatenations
+decode uniquely, including exact source with terminal/quotient.
+Rankless alias at y=161 and thin-language/flag completion recorded.
+Interior unit IFS disjoint, restricted dimension 0.543760...;
+binary Haar aperture 4^-m, no global orbit claim. Actual denominator
+Gamma yields exact delayed scalar decoding for declared one-hot
+marked signals with carried origin and terminal; actual Talisman
+masked comparator and signed journal recover the same Oily carry.
+RX-08 endogenous selected/adaptive anchor/flag control, unrestricted
+Collatz and pi normality remain OPEN. See
+[claims](../research/2026-12-26/principia_reactivationis_spectralis/CLAIMS.md)
+and [user attribution](../research/2026-12-26/principia_reactivationis_spectralis/PROVENANCE.md).
+
+## Addendum: PRINCIPIA POTESTATIS SPECTRALIS (2026-12-26)
+
+[PTX-01–06](../research/2026-12-26/principia_potestatis_spectralis/README.md)
+lift the author's 1,4,6,4,1 powerset screenshot to marked Laurent
+convolution, exact negative-order Gamma rank coefficients, Walsh
+shell geometry and XOR-indexed spectral intersection with full
+binary overlap carry. Ordered affine star convolution gives all
+parity words, Pascal substitution F_(A+1,k)=F_(A,k)+u^(2^A)
+F_(A,k-1)(u^3), with full mark inverse by binary replay.
+Same A=16,k=7,endpoint=3763 odd-sewn alias at seeds 112741/112755
+refutes unqualified extension of RX suffix decoder. All sixteen
+multi-hot subset sums distinct at actual denominators D>=8;
+native scalar Gamma delayed readout with origin and terminal,
+signed subunit aperture 0<4|sq|<=1 or supplied rank tape.
+Exact conjugated Boolean product plus full multi-age grade
+convolution; pointwise and common-age-only alternatives fail.
+Exact carry interval [3^k-2^k,2^(A-k)(3^k-2^k)] gives sufficient
+ternary depth, coupled through RX's actual same-source masked
+Talisman comparator and signed journal. PTX-07 actual selected
+history, anchor control, available unmasked apertures, Collatz
+and pi normality OPEN.
+See [claims](../research/2026-12-26/principia_potestatis_spectralis/CLAIMS.md)
+and [user attribution](../research/2026-12-26/principia_potestatis_spectralis/PROVENANCE.md).
+
+## Addendum: PRINCIPIA CONVOLUTIONIS PASCALIANAE (2026-12-26)
+
+[PCP-01–06](../research/2026-12-26/principia_convolutionis_pascalianae/README.md)
+lift the author's little-Pascal-triangle intuition to the exact
+warped Vandermonde F_(m+n,k)(u)=sum_(i+j=k)
+F_(m,i)(u^(3^j))F_(n,j)(u^(2^m)), coherent for every ordered
+cut tree. Two-place seam C=r+2^m 3^j(h2+h3+omega), retaining
+individual high quotients and CRT overlap; 0001/0100 low-seam
+alias retained. Length-graded Gamma marked shape semigroup and
+signed cut tapes, positive reference composition/cut law;
+separately actual raw denominator Gamma cut term, 4|integer s|
+minimal stationary linear state coordinates for future response,
+no fixed finite stationary linear raw state at noninteger
+rational s (q nonzero). No lossless full-history compression
+asserted. Exact mixed aperture 2^e 3^r>U-L, dual recursive
+depth attenuation and actual same-source masked Talisman
+comparator; binary partial seed and complete carry replay.
+Uniform parity-word reference E multiplier=1, E normalized
+intercept=A/4, strict fractional moment contraction of multiplier
+with bounded fractional intercept moment; NOT actual trajectory
+law. PCP-07 selected anchor/carry control, full Collatz and
+pi normality remain OPEN. See
+[claims](../research/2026-12-26/principia_convolutionis_pascalianae/CLAIMS.md)
+and [provenance](../research/2026-12-26/principia_convolutionis_pascalianae/PROVENANCE.md).
+
+### PRINCIPIA COUPLATIONIS CYCLOTOMICAE (2026-12-26, research-only)
+- Disclosed scoped: [PCC](../research/2026-12-26/principia_couplationis_cyclotomicae/README.md)
+  exact Gaussian/Eisenstein cyclotomic mark lift, maximal odd/even
+  regeneration identity with ternary tie carry, unbounded rank
+  regeneration family at fixed upstream exponents, additive debt
+  with rank seam, explicit above-core positive complementary-quotient
+  cycle and fixed CRT projection obstruction, signed prefix current
+  and endpoint-cancellation countercontrol, exact declared Gamma
+  current and four-lane credit transport, signed Talisman interval
+  reconstruction. User's contradictory-carry hypothesis credited
+  for inconsistent projected histories; literal nonzero carry cannot
+  occur on authentic integer trajectories. Constructive history
+  credit coercivity remains a conjectured missing inequality; if
+  proved, exact rational vacuum bound yields Collatz termination.
+  No termination/normality/Diophantine bound claim.
+
+### PRINCIPIA COERCIVITATIS REGENERATIVAE · Macaroni Press I
+[Proofs and falsifiers](../research/2026-12-26/principia_coercivitatis_regenerativae/README.md).
+PROVED LOCAL · relaxed normalization and conditional core reduction,
+exact recurring-edge reserve, consecutive normalized switch divisibility
+and polynomial residual bound for three expanding runs with distinct
+adjacent poles. REFUTED · sufficiency of complementary unit alone,
+net rank seam or fixed residue windows. OBSERVED · scoped literal
+replays in receipt. OPEN · cumulative reset bound and Collatz.
+
+### PRINCIPIA MERGERIS CAUSALIS — Operation Macaroni Press II
+
+- MC-1 **PROVED LOCAL**. Complete finite inverse search at any fixed cut and extra length. Positive stabilized residual emptiness at all cuts is equivalent to Collatz and remains **OPEN**.
+- MC-2/3 **PROVED LOCAL**. Negative-orbit factorization, finite lag-dependent ternary table, and first-exit stabilization with explicit height and length hypotheses.
+- MC-4 **PROVED LOCAL / REFUTED**. The 592 mod 729 lift includes exhausted Mersennes of rank 279 mod 486. The ranks 1+2·3^L refute coverage at lag L restricted to the initial growth and first exit.
+- MC-5 **PROVED CONDITIONAL**. Least-obstruction and distinct-occupation hypotheses restrict coefficient crossings at n−1≤25x and n−1≤x for x≥10^6. No claim of universal crossing, descent or cycle exclusion.
+- MC controls **OBSERVED**. Finite literal replays and ternary-table comparisons. See [proofs](../research/2026-12-26/principia_mergeris_causalis/README.md), [crossing inequalities](../research/2026-12-26/principia_mergeris_causalis/CROSSING.md), and [validation](../research/2026-12-26/principia_mergeris_causalis/VALIDATION.md).
+### 2026-12-26 · PRINCIPIA POLORUM REGENERATIVORUM · MACARONI PRESS III
+
+See [proof and reproduction](../research/2026-12-26/principia_polorum_regenerativorum/README.md)
+and [scoped claims](../research/2026-12-26/principia_polorum_regenerativorum/CLAIMS.md).
+
+* **DISCLOSED** PPR-1–2. Selected exit charges, exact inverse peeling
+  and rank packing. Permanently confined distinct starts have reciprocal
+  mass at most $(10+o(1))/L_h$ as ternary depth grows.
+* **DISCLOSED / FINITE CERTIFICATES** PPR-3, PPR-5. Restricted primitive
+  odd-period guards with full confinement or at most $D$ exceptional
+  exits and at least one divisible exit. No universal period exclusion.
+* **REFUTED** PPR-4. Fixed local aperture and finite memory with exact
+  local ranks suffice for the proposed nonnegative potential. Positive
+  integer shadows give arbitrary surplus even inside a fixed pole ball.
+* **OPEN** Growing exceptions, unrestricted cycles and escape, adaptive
+  global potential. A seam discrepancy is unnecessary for large
+  finite authentic expansion.
+
+### 2026-12-26 · PRINCIPIA SYNTHESIS ARITHMETICAE · Macaroni Press IV
+
+[Derivations, exact code and receipts](../research/2026-12-26/principia_synthesis_arithmeticae/README.md).
+
+* **DISCLOSED SA-1/2.** Complete prescribed seam audit and terminating
+  rank-bit refinement on each finite bank. An authentic positive cycle
+  is reported separately. No unbounded complexity guarantee.
+* **DISCLOSED SA-3–5.** Signed shadow criterion at stated height and
+  phase. Smaller co-terminal Mersenne sources for ranks 95 mod 128.
+  Every finite accelerated word can follow exhaustion on positive
+  prefixes evading a prescribed lag throughout. **REFUTED** universal
+  forcing by a finite late pattern alone.
+* **DISCLOSED CONDITIONAL SA-6.** Joint forward/ancestor support extends
+  the 10^6-floor crossing guards to 123x, 36x and 3x with distinct inputs.
+* **DISCLOSED SA-7/8.** Integer certificate plus geometric tail. Distinct
+  contiguous odd ternary units above 2^70 have reciprocal sum <7/20.
+  Hence every least-obstruction prefix at this floor through first
+  repetition satisfies 8·2^A<9·3^K. Reverse-signed potential only.
+* **DISCLOSED SA-9.** For odd x≥2^70, one minimum-clock maximum-carry
+  word per depth decides existence of a smaller source by any given
+  finite deadline. No universal claim at one exact depth.
+* **OBSERVED** native pinned comparisons, countercontrols and exact
+  receipt regeneration. **OPEN** cofinal critical debt control for
+  escape, nontrivial cycles without divisibility restrictions, and
+  exclusion of all positive stabilized nonroot least candidates.
