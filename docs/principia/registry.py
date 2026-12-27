@@ -80,7 +80,7 @@ def index_sections(name, blob, kind, pins, mentions):
     if not name.endswith(".md"):
         return []
     # Shared project-wide ledgers changed by some packets have their own catalog.
-    if not name.startswith(("research/", "docs/principia", "docs/PRINCIPIA",
+    if not name.startswith(("research/", "docs/ascensio/", "docs/principia", "docs/PRINCIPIA",
                             "docs/CLAIM_SUPPLEMENT_")):
         return []
     sections = []
@@ -160,6 +160,8 @@ def nav(pins, rows):
         notes.sort(key=lambda r: -directory_size.get(str(Path(r["path"]).parent), 0))
         seen.update((r["path"], r["blob"]) for r in group)
         primary = next((r for r in notes if Path(r["path"]).name == "README.md"), None)
+        if n == "ASCENSIO":
+            primary = next(r for r in group if r["path"] == "docs/ascensio/README.md")
         if n == "619":
             primary = next(r for r in group if r["path"] == "docs/principia_observatoris/README.md")
         if n == "FQR":

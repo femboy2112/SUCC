@@ -1,5 +1,19 @@
 # Observational SUCC
 
+## Start with lawful transformations
+
+Follow [Principia Grupporum Topologicorum](docs/ascensio/README.md) from marked categories to integers, topological groupoids and joint observation. On the way, a seed disappears in the solenoid, two marked reports recover the carry with their addresses and common payload, and the order of an observation can determine whether it is possible on a given prime bank.
+
+| To work on | Entry point |
+|---|---|
+| The architecture and executable maps | [Foundations](docs/FOUNDATIONS.md) · [Operational spine](docs/ARCHITECTURE.md) · [Observer atlas](docs/CATEGORICAL_OBSERVER_ATLAS.md) |
+| Positive integers, signed histories, real and local fields | [Affine action and lifts](docs/ascensio/AFFINE.md) · [Gamma, Talisman and CUCC](docs/ascensio/OBSERVERS.md) |
+| Harmonic analysis, Green operators and auxiliary matter models | [Representations](docs/ascensio/SPECTRUM.md) |
+| What changed for Collatz and π | [Selected-source estimates](docs/ascensio/FRONTIERS.md) · [Proof ledger, obstructions and queue](docs/ascensio/LEDGER.md) |
+| Research ancestry and replay | [Integration DAG](docs/integration/ascensio/README.md) · [Source registry](docs/principia/REGISTRY.md) · [Bookset](docs/wiki/Home.md) |
+
+**Open** · Universal Collatz capture, base-16 normality of π, the SUCC route to RH and physical realization. Earlier numbered editions below retain their historical scope.
+
 **How can a finite observer tell what happened, what can be reconstructed and what remains unknown?** Start with one arithmetic event. Seven successors from zero and two groups of three with one left over describe the same integer. Erase the remainder and the second report fits 6, 7 and 8. The original calculation still exists. What the observer can certify has changed.
 
 ## Main XXXI · SUCC × FUCC ∼ CUCC

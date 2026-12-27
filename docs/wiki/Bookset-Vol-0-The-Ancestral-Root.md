@@ -1,5 +1,7 @@
 # Bookset Vol. 0 — The Ancestral Root
 
+**Reader’s first construction.** [Complete the successor ray and the successor loop](../ascensio/README.md). Compare their isotropy, then trace [the ordered carry](../ascensio/AFFINE.md) before passing to any quotient. This separates the motivating arithmetic intuition from the universal property that survives it.
+
 *PRINCIPIA reading path — Part 1 of 10. ← Previous: start of path · Contents: [The Complete PRINCIPIA Bookset](The-Complete-PRINCIPIA-Bookset.md) · Next: [Part 2 · Principia Observatoris](Bookset-Vol-I-Principia-Observatoris.md) →*
 
 This volume is the root of the manuscript lineage: the layer the later books inherit from and never replace. It has two parts that are deliberately kept apart. The first is the project's **name** — the hedged homage to Whitehead and Russell's *Principia Mathematica*, carried by exactly one imported classical tool, the ancestral (hereditary-predicate) reachability criterion (origin #263), together with the exact counterexample that explains why the *original* source must stay attached. The second is the project's **substrate** — a handful of pre-Observatoris carrier bridges (#306, #309, #310, #417, #499, #504) that build the zero-seeded four-pole BBP recurrence, the universal successor carrier, the prime-Frobenius tap, and the virtual-gauge circle on which the entire later program runs.

@@ -1,5 +1,7 @@
 # π base-16 normality — Main XXX frontier
 
+**Current continuation.** See the [selected-source estimates](ascensio/FRONTIERS.md) and [open obligations](ascensio/LEDGER.md). The earlier results below keep their stated hypotheses.
+
 **OPEN** for the literal zero seed. π base-16 normality, [TARGET PS](principia/PROOF_SPINE.md), R1, R0 and the digit-change density (CH) all remain open after Main XXX. Main XXX supplies no estimate for the selected source. It adds four things: operational, holographic and half-clock forms of the selected target (#916–#920); GANDALF and QUADRATURAE instruments for the CUCC diagonal; the REDITUS XB track, which locates where source-specific information can and cannot enter; and UNITATIS UK-1–3. Donor results are cited here **with** the operative corrections of the [Main XXX claim audit](integration/main_xxx/CLAIM_AUDIT.md). The donor files themselves are unchanged. The Main XXIX frontier follows this section without change.
 
 ## Main XXX: the returning carrier (2026-12-14)

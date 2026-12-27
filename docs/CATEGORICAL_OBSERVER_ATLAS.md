@@ -1,5 +1,9 @@
 # Categorical observer atlas
 
+## Current operational route
+
+[Ascensio](ascensio/README.md) specializes the existing spine below. A [joint family](../observational_succ/ascensio_observers.py) constructs a bounded belief game and its path category. [Zigzag](../observational_succ/reciprocal_paths.py) localizes those very edge tokens, [natural frame transport](../tests/test_reciprocal_paths.py) checks the generating squares and [the signed substitution obstruction](ascensio/AFFINE.md) shows where a proposed functor fails to factor. Test selected implementation at [the original clocks](ascensio/FRONTIERS.md).
+
 **Purpose.** Make category theory *operational and load-bearing* across SUCC species, as the
 discipline for reasoning toward the selected-π estimate (`docs/PI_SELECTED_CATEGORICAL_FRONTIER.md`).
 It is **not** a new universal category and **not** a philosophical reframing.

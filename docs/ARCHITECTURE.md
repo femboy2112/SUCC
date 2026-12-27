@@ -1,5 +1,17 @@
 # Architecture of Observational SUCC
 
+## Category-first implementation route
+
+| Contract | Code | Read together |
+|---|---|---|
+| Lawful instruments → beliefs → paths | [Operational Yoneda](../observational_succ/operational_yoneda_descent.py), [finite functors](../observational_succ/yoneda.py) | [AG-1–3](ascensio/README.md), [quotient proofs](../formal/Ascensio.lean) |
+| Paths → signed zigzags → affine frames | [Reciprocal paths](../observational_succ/reciprocal_paths.py), [marked affine](../observational_succ/marked_affine.py) | [AX1–7](ascensio/AFFINE.md), [positive carry proofs](../formal/AscensioAffine.lean) |
+| One event table → images → admissible transforms | [JointFamily and Gamma](../observational_succ/ascensio_observers.py) | [AO-1–5](ascensio/OBSERVERS.md) |
+| Lifted action → Fourier coordinates | [Frequency and finite traces](../observational_succ/affine_spectrum.py) | [AS-1–4](ascensio/SPECTRUM.md) |
+| Candidate contacts → cuts and costs | [Matching](../observational_succ/reciprocal_paths.py), [arithmetic certificates](../observational_succ/ascensio_frontiers.py) | [Selected paths](ascensio/FRONTIERS.md) |
+
+Treat the marked journal as input to each observation. A reduced zigzag, a canonical cell or a spectral measure cannot be substituted back for that journal. [Replay and open obligations](ascensio/LEDGER.md).
+
 ## Implementation map for Main XXIX
 
 The [typed contract](CUCC.md) fixes terminology. A useful computation carries the source version, actual event, allowed operation and domain, cutoff and clock, raw coordinates, orientation and transport, exclusions, uncertainty and evidence status through every layer. Use the [source passport](principia/SOURCE_PASSPORT.md) before composing two results.

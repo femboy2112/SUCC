@@ -1,5 +1,7 @@
 # Current Research Frontiers
 
+**Current continuation.** See the [selected-source estimates](../ascensio/FRONTIERS.md) and [open obligations](../ascensio/LEDGER.md). The earlier results below keep their stated hypotheses.
+
 ## Main XXXI: PRINCIPIA SYNTHESIS CUCC (2026-12-15)
 
 Main XXXI merged three donors — #928 NUMMI (RH and completed zeta), #929 PONTIS EX CUCC (EHHS/ER=EPR, Collatz cycles and BBP/π) and #930 RENORMALIZATIONIS (Collatz boundary geometry) — onto the Main XXX base, and added the integration round's own packet, PRINCIPIA SYNTHESIS XXXI. The [Main XXXI claim audit](../../docs/integration/main_xxxi/CLAIM_AUDIT.md) is authoritative for every donor claim; a per-packet adversarial audit (one reviewer per packet) returned zero overclaim or caution flags, and no headline status moved. Sixteen reused identifier prefixes are cited by packet path, for example `principia_gammae OR-01`, and never renumbered.

@@ -1,0 +1,59 @@
+# Ascensio proof ledger and research handoff
+
+[Read the construction](README.md) · [Git comparisons](../integration/ascensio/DAG.json) · [Archive review](../integration/ascensio/README.md) · [Historical audit](../integration/main_xxxii/PROOF_INTEGRITY_AUDIT.md) · [Source lookup](../principia/REGISTRY.md)
+
+Status applies to **the stated implication on its declared domain**. A check of an example is TESTED MODEL. PROVED LOCAL means a paper derivation, potentially with named classical inputs or an exact finite certificate. Formal coverage is limited to the named declarations. Imported claims keep their own provenance. In particular the words “proved” inside the 119 intake PRs remain donor labels unless a specific argument is checked here. No assertion of publication priority.
+
+## Current frontier
+
+* **Collatz is OPEN.** For distinct consecutive odd states above a floor the selected occupation proof controls the full correction product. For a least exceptional positive odd source at least $2^{70}$ strict coefficient crossings through the first repeat must be at least 12 steps apart. The reciprocal sum of distinct consecutive odd states above this floor is less than 0.149043106. Crossing need never occur on a prescribed finite window. The source-height divergence required by #1133 RC-03 is still open.
+* **Base-16 normality of π is OPEN.** The exact displacement law is on the binary clock and the new dispersion estimate is necessary for a successful real lift. The latter needs a vanishing average first-cover error on the original four-pole chronology. No such estimate is established. The absolute phase and both endpoints matter.
+* **RH on the SUCC route and physical realization remain OPEN.** Neither an amenable group representation nor a positive Green energy supplies a source-derived completed Weil form. Reciprocal entropy and compensated oscillator sectors require their own measure or module hypotheses.
+
+## Claims with hostile controls
+
+| Scoped source | Verdict and proof | Boundary or refutation | Next discriminator |
+|---|---|---|---|
+| [AG-1–2](README.md) | CLASSICAL path, span and localization properties. Natural squares extend across inverses. | Two observations can have the same target and different paths. A ray and a one-object loop have different isotropy. | Test legal partial domains before inverting any new generator. |
+| [AG-3](README.md) | PROVED LOCAL component detection and successor equivalence. [Lean](../../formal/Ascensio.lean) checks `unique`, `detects`, `distinguish`, `generated_descent`, `ray`, `zigzag` and `joint`. | Connectivity of the enlarged graph is vacuous. Unweighted counting space can lose every zero mode. | Produce a source-native filling for every generating pair. |
+| [AG-4](README.md) | CLASSICAL matching deficiency, PROVED LOCAL defect inequality. [Exact finite controls](../../tests/test_reciprocal_paths.py). | Nonempty rows and columns can still miss a match. | Bound the largest deficient set for a predetermined arithmetic grammar. |
+| [AX1–3](AFFINE.md) | PROVED LOCAL generation, positive injectivity, lawful replay, marked decoding and signed obstruction. [Lean](../../formal/AscensioAffine.lean) covers the positive product, fold, rank and carry, relational replay and parity expansion. | REFUTED descent of Fibonacci substitution to signed affine maps by a relation sent to translation $1/3$. | Determine a smaller substitution-stable quotient retaining the required carries. |
+| [AX4–5](AFFINE.md) | CLASSICAL diagonal extension and duality. PROVED LOCAL rigidity of the lift under lattice normalization. | $1/5$ survives. An integer does not. Parity-dependent shifts defeat unqualified rigidity. | Test which actually performed changes of frame normalize lattice translations. |
+| [AX6–7](AFFINE.md) | PROVED LOCAL continuous twisted degree-one cohomology for discrete $R$-modules and a denominator bound for changing primitive. | Ordinary identity trivializes the class on the integer source. A real primitive may require an unobserved future. | Bound primitive cost on one declared lawful observer class. |
+| [AO-1–3](OBSERVERS.md) | CLASSICAL quotient, convolution and limit facts with PROVED LOCAL native anchors and conductor schedule. | Proper marginals miss parity. Dropping the reverse anchor leaves a nonzero real term. | Preserve the aperture and both edges of a window under refinement. |
+| [AO-4–5](OBSERVERS.md) | PROVED LOCAL exact input precision, shape threshold, realized witnesses for good-prime banks and first separating epochs. | Publishing the word changes the threshold. With the full odd TL bank at tick 325, ternary evidence enables a shape whose 2592-fold multiple fails. At 143 the joint action has order 8580, half the independent product. | Distinguish a declared detector menu from a paid, causal admission rule. |
+| [AS-1–2](SPECTRUM.md) | PROVED LOCAL shell decomposition, trace error and spectral convergence for fixed operators, using Plancherel and amenability. | Translation by the current modulus defeats uniformity. Solenoidal quotient forgets translation entirely. | Find a support and coefficient growth regime for uniform spectral approximation. |
+| [AS-3–4](SPECTRUM.md) | CLASSICAL Fourier, Green and homotopy identities, conditional on specified test spaces and auxiliary modules. | Equal norms do not give an elliptic isogeny. Zero central term does not certify a loop. | Derive the allowed extra sectors from source operations. |
+| [ASC-F1–2](FRONTIERS.md) | PROVED LOCAL selected occupation certificate and necessary least-source crossing spacing. | A repeated cycle cannot be charged indefinitely as distinct inputs. | Exclude or bound recurring near-critical cuts with actual ancestor costs. |
+| [ASC-F3–4](FRONTIERS.md) | PROVED LOCAL binary displacement shells (asymptotic support fraction $1/24$) and a real Wasserstein bound. | The exact local permutation fails the real carry test at the first step. | Estimate the joint displacement and translated real cost on growing apertures. |
+
+## Mathematical genealogy and dependency queue
+
+The [earlier genealogy](../integration/main_xxxii/MATHEMATICAL_GENEALOGY.md) records the repeated kernel-pair theorem from October through CUCC. The [operational atlas](../CATEGORICAL_OBSERVER_ATLAS.md) is the interface. In particular a finite observer uses the existing path and functor classes. These arrows are **mathematical dependencies** or explicitly stated comparisons. The Git DAG is a different graph.
+
+1. [#127 EC](../CLAIM_SUPPLEMENT_EDGE_CARRIER_RECONSTRUCTION.md) → [#129 PD](../CLAIM_SUPPLEMENT_PONTRYAGIN_ADELES.md) → AX4 → AS-1–2. Both original heads are ancestors of the starting main despite GitHub showing those two PRs closed without direct merges. EC distinguishes the ray from the loop. PD fixes the finite Tate sign. AX4 also uses the torsion calibration of #1093. AX5–6 use the extension, not Pontryagin duality as a surrogate for a converse.
+2. [CNJ](../../research/2026-12-11/principia_coniunctionis/COLLATZ.md) + [#962 CR](../../research/2026-12-17/principia_reciprocitatis_convolutionalis/MANUSCRIPT.md) → AX1–2. Recover older parity coding and warped Pascal convolution #1107 before crediting later rank calculations. Use #1108's direct carry readout when both addresses are unwrapped. #1110's telescoping debt and #1119's signed extrema have separate constraints. A local signed inverse and a positive causal step are different arrows.
+3. [#821 TL](../../research/2026-12-09/principia_talismanis/README.md) + #1057 GC + #1093 SA → AO-2–4. The raw and scaled conductor schedules differ. #1096/#1097 take separate convolution and Gamma directions from #1093. #1128 RT supplies the split/inert clock and common-word calibration in AO-5. Cite paths since SA also names Macaroni Press synthesis.
+4. #1072 ramification + #1118 Gaussian transport + #1121 rank recursion → #1123 ordered substitution → AX3 and AS-4. #1122/24/26/29 supply a separate graded, field, atomic and epistemic line. The arithmetic and epistemic vacuum implementations even have distinct files with the same basename. A reference posterior requires a sampling law. #1125 fixed-sector obstruction and #1127 compensation coexist because the latter changes the complexes. #1131 prices the added sectors. #1132 ER-03–04 explicitly depend on Tao's published Syracuse law estimate. They make no assertion for every selected integer.
+5. [#980 OC](../../research/2026-12-21/principia_categoriae_originis/CLAIMS.md) → AG-3 and [#981 TR](../../research/2026-12-21/principia_turris_radicalis/CLAIMS.md) → [#982 LM](../../research/2026-12-21/principia_liminium/CLAIMS.md) → ASC-F3–4. The steady-clock zero and isometry already occur in #963 and #960. Endpoint motion without a chronological reindexing does not preserve the required square.
+6. #1113/14/16 → [#1120 Macaroni Press](../../research/2026-12-26/principia_synthesis_arithmeticae/README.md), beside [#1130 mixed orientation](../../research/2026-12-26/principia_orientationis_mixtae/CLAIMS.md) → [#1133 RC](../../research/2026-12-27/principia_reservae_causalis/CLAIMS.md). ASC-F1–2 uses the occupation argument and the exact carry product. The selected bound does not require an entropy transfer from #1132.
+
+| Priority | Depends on | Work and stopping condition |
+|---|---|---|
+| 1 | ASC-F1–2, AX7, RC-05 | Price actual legal ancestors of the least exceptional seed at surviving gaps. Reject any uniform bound contradicted by a long free recharge prefix. |
+| 2 | ASC-F3–4, AG-4, AO-2 | Specify a variable-lag grammar before reading real phases. Bound the deficient cuts and first-cover cost, or exhibit a persistent cut. Compare the literal zero seed with a gauge mutant. |
+| 3 | AO-4, AX2 | Characterize descent when only a partial valuation word is public. Distinguish the full lawful source from one selected seed. |
+| 4 | AS-1–2, AO-5 | Bound trace moments at moving support using the explicit numerator prices. Require quantitative control of exceptional modes before inferring any gap. |
+| 5 | Archive review | Resolve the 28 outstanding historical graph edges and four registry references by locating the actual proof lines. Reaudit donor premises before using any as a new lemma. |
+
+## Reproduction
+
+Use full Git history. Run the [archive checks](../integration/ascensio/README.md) and the four [mandatory checks](../../AGENTS.md), then the focused and formal checks below. Lean 4.14.0 core suffices for these two files. This says nothing about unrelated Mathlib projects.
+
+```sh
+python -m unittest tests.test_reciprocal_paths tests.test_marked_affine tests.test_ascensio_observers tests.test_affine_spectrum tests.test_ascensio_frontiers
+lean formal/Ascensio.lean
+lean formal/AscensioAffine.lean
+```
+
+[First place to resume](FRONTIERS.md) · [Validation and integration handoff](HANDOFF.md)

@@ -1,5 +1,7 @@
 # Collatz at one authenticated integer
 
+**Current continuation.** See the [selected-source estimates](ascensio/FRONTIERS.md) and [open obligations](ascensio/LEDGER.md). The earlier results below keep their stated hypotheses.
+
 **Main XXX · Universal termination OPEN.** The exact arithmetic can enumerate every address and can emit a terminating representative in every finite binary and ternary residue class. The missing quantifier is about **the same positive integer**. This page reconciles the manuscripts and gives two further obstructions to a proposed induction. It makes no claim of priority.
 
 The sections from "What a certificate must prove" through "Next discriminating checks" are the Main XXIX reconciliation and are kept as written. The closing section, [Main XXX: the returning carrier](#main-xxx-the-returning-carrier), adds the integrated ROTATIONIS, GANDALF, NEGATIVORUM, MODULATIONIS, QUADRATURAE and UNITATIS Collatz results and the new REDITUS XC track. It reads every donor result through the [Main XXX claim audit](integration/main_xxx/CLAIM_AUDIT.md). Rational periodic-word counts are never integer-cycle counts on this page.

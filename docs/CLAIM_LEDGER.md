@@ -3073,3 +3073,7 @@ Research-only child of SV #1131 cc230a88, read-only OM #1130 79da1b91. [Proofs](
 - ER-06/07 DISCLOSED: authentic Gamma entropy ramp/offset, exact log token inverse and typed full Talisman ports; common stationary discount domain with explicit failure of real-only rho=1/3 at shape 1 in Q3.
 - ER-08 DISCLOSED: SV asymptotic price equals five times Haar hidden entropy rate. Generic Haar gross subcritical compensation REFUTED by a.s. B/n=5/2 and exact Chernoff bound; no integer source transfer.
 - ER-09 OPEN: source-specific law, exact tail constant, numerical limiting KL defect, universal orbit termination and physical Virasoro/BRST interpretation.
+
+## Ascensio · category-first reconstruction
+
+Use the [proof, evidence and obstruction ledger](ascensio/LEDGER.md) for AG-1–4, AX1–7, AO-1–5, AS-1–4 and ASC-F1–4. These IDs are scoped to the linked chapters. The [archive intake](integration/ascensio/README.md) preserves the donor labels of #1015–1133, including the appended research entries above. An unaudited donor assertion remains UNREVIEWED. No proof of Collatz, π normality, RH or physical realization is claimed.

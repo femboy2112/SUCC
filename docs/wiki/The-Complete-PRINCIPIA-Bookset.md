@@ -1,5 +1,7 @@
 # The Complete PRINCIPIA Bookset
 
+Read the [category-first introduction](../ascensio/README.md) before Volume 0. Use [the current genealogy](../ascensio/LEDGER.md) alongside the volumes for later proofs, changed hypotheses and next experiments.
+
 Read the ten parts in order or use the table to jump to a volume. [Home](Home.md) · [What SUCC Has and Has Not Proved](What-SUCC-Has-and-Has-Not-Proved.md)
 
 The [Encyclopedia](Encyclopedia-of-Observational-SUCC.md) follows one idea across several books. This reading path follows the manuscripts themselves. Each volume describes the question it inherited, what changed, and what the next volume had to resolve.
