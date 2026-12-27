@@ -1,0 +1,37 @@
+{
+  "format": "concatenate in listed order, then gunzip",
+  "gzip_bytes": 2698141,
+  "gzip_sha256": "fc28a0b58d64b224960bcdad42a77de6e13b1a8d081d21fdf01e3a579934eca1",
+  "parts": [
+    {
+      "bytes": 480000,
+      "file": "receipt.json.gz.part00",
+      "sha256": "15f526024ab974c43327694100dd2ff51466eddc130c1589bc0059d3f555ec33"
+    },
+    {
+      "bytes": 480000,
+      "file": "receipt.json.gz.part01",
+      "sha256": "ce9e68f04f4308ac695f6e2ef6dabdd9a081a4051302ae3ad8d5bcef15fb47ab"
+    },
+    {
+      "bytes": 480000,
+      "file": "receipt.json.gz.part02",
+      "sha256": "ab28197a2edf34df069be8b3fe49622e964cc6b4605c4642dbe36e880bf53613"
+    },
+    {
+      "bytes": 480000,
+      "file": "receipt.json.gz.part03",
+      "sha256": "7e4044f247241f20a19b15b877bbd0cadacd4b30a2a2b5683406726314058e2e"
+    },
+    {
+      "bytes": 480000,
+      "file": "receipt.json.gz.part04",
+      "sha256": "20dd47089a0f34bf081efba8f515438313fc1f224db7a768c130cfa81ec0fa5e"
+    },
+    {
+      "bytes": 298141,
+      "file": "receipt.json.gz.part05",
+      "sha256": "8c9f4d0c2449316f46827011c136c6a5d651398254c044a64c558944c121cca1"
+    }
+  ]
+}

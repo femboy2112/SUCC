@@ -1,0 +1,6 @@
+# Budget frontier
+1. **Actual lower vs upper:** positive nonroot history must spend >2.07 added pairs/turn asymptotically. A source-derived liminf upper <=2.07 would force root. This is an equivalent reformulation, not proof of upper bound. Test against extreme legal finite words with actual seed height and against known negative cycles.
+2. **Gamma:** positive causal convolution preserves a lower ramp; exact inverse required to detect finite prefix insolvency. Discounted innovation energy bounded iff root hit for positive seed. Prove an independent native energy law if possible, not merely invertibility or bounded data apertures.
+3. **Talisman:** fresh born 11/13 conductor plus four binary bits already encodes full signed B interval at every aligned turn. Encoding cannot be treated as resource expenditure. Seek independent source cost, not another larger mask.
+4. **Carry:** sharp typed binary width V-1 (nontrivial rank fiber), no 11/13 phase shortcut. Use actual prefix signed q and source tape in every comparison.
+5. **Fibonacci:** exponential source-height bound specific to standard itinerary, not typical orbit. Test whether selected histories ever satisfy a sufficiently large high-rank window in relation to their height. May couple to actual root-normalized Gamma dissipation, but no assumption of finite rootless budget allowed.

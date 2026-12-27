@@ -1,0 +1,6 @@
+# Next verdict-changing probes
+1. **Source-derived gauge:** derive nontrivial local operator action from actual authenticated common histories, whose commutator recovers the specified Virasoro constraints rather than postulating independent Fock fields. A finite diagonal equality algebra cannot provide nonzero Virasoro central charge by conjugacy alone.
+2. **Compensation budget:** d_i=13i-L1_i, local increments 5(2-a_i), and exact Gamma innovation form the falsifiable budget. Determine independent, physical/arithmetical restrictions on B,F, including cost of extra pairs at a=1 and of internal quartet cohomology at a>2. Equal net debt is a hostile control, not a validation.
+3. **Zero-mode firewall:** preserve absolute exterior gamma_0 factors and gauge zero modes in any extension. Relative conditions need a stability proof; no automatic no-ghost theorem.
+4. **Fibonacci and lawful time:** the block chain map is not a Virasoro isomorphism or an orbit semiconjugacy. Derive nontrivial dynamical intertwining with actual elapsed chronology, not just word substitution.
+5. **Sister gauges:** GF's compressed CAR and ED's unequal-harmonic flux are different constraints. The cocycle of a changed transport is a test, not a source of independent fields. No claimed identification of their electromagnetic gauge with BRST reparametrization.

@@ -1,0 +1,11 @@
+# Claim ledger — ACa
+| ID | Verdict / scope | Countercontrol and next discriminating probe |
+|---|---|---|
+| ACa-01 | PROVED LOCAL: real positive normalized native age prior, exact boundary/cemetery semigroup and rational primitive-Green attention model. | Conditioning away cemetery breaks composition; do not identify past chart with native forward recurrence; next test all strobe rails and cofinal boundary. |
+| ACa-02 | PROVED LOCAL: exact signed chronological revaluation/arrival decomposition including boundary and payload variation. | Fixed old conditional gives zero revaluation; future mutations leave old rows unchanged. Next test interventions on actual source marks. |
+| ACa-03 | CLASSICAL softmax differential, PROVED LOCAL signed pair identity, exact native lane secants and common-age response. | Opposite signed directions yield negative cross form; independent age loses covariance; next bound actual origin-dependent joint response. |
+| ACa-04 | PROVED LOCAL stationary tilt rigidity; REFUTED general preservation of semigroup under bounded relevance. | Exact age-two nonexponential mutation, cemetery renormalization; space-time transport classification open. |
+| ACa-05 | PROVED LOCAL conditional triangular inversion; REFUTED unqualified source reconstruction from rows. | Integer wraps/global rotation and normalizer alias; next distinguish actual common-source origin shift with authenticated marks. |
+| ACa-06 | PROVED given pinned FO-02/DGm-05: restricted separable attention transfer with tail/rank/error budget. | Age-dependent score not covered by Gram estimate alone; absolute harmonic survives all normalized age laws. |
+| ACa-07 | PROVED given FO-02: bounded positive endogenous Green attention induces primitive resonance lambda/(2 pi² h²), with signed susceptibility and explicit counterterm. | Positive two-age adversary refutes unrestricted adaptive cancellation. Finite interval banks are diagnostics only; direct cofinal absolute-origin counterterm estimate OPEN. |
+| ACa-08 | OPEN: absolute-origin response after intrinsic selection counterterm, including source-specific prime and winding history. | Compare literal source to DGm-06 common-origin mutation; no pi normality, RH, Collatz, physical interpretation or trained-model claim. |

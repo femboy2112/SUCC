@@ -1,0 +1,198 @@
+{
+  "N": 1024,
+  "late_holdout": {
+    "certificate": {
+      "N": 2048,
+      "adjacent_witness": [
+        2703,
+        2971
+      ],
+      "certified_T": 7,
+      "dyadic_lower_exponent": 25,
+      "phase_grid_bits": 64,
+      "phase_scale": 1,
+      "start": 2048,
+      "tail_terms": 8
+    },
+    "filtration": [
+      {
+        "C": "2303/524288",
+        "T": 2,
+        "distinct": 255,
+        "largest_fiber": 20,
+        "off_diagonal_pairs": 16376
+      },
+      {
+        "C": "1541/2097152",
+        "T": 3,
+        "distinct": 1608,
+        "largest_fiber": 6,
+        "off_diagonal_pairs": 1034
+      },
+      {
+        "C": "529/1048576",
+        "T": 4,
+        "distinct": 2014,
+        "largest_fiber": 2,
+        "off_diagonal_pairs": 68
+      },
+      {
+        "C": "257/524288",
+        "T": 5,
+        "distinct": 2044,
+        "largest_fiber": 2,
+        "off_diagonal_pairs": 8
+      },
+      {
+        "C": "1/2048",
+        "T": 6,
+        "distinct": 2048,
+        "largest_fiber": 1,
+        "off_diagonal_pairs": 0
+      },
+      {
+        "C": "1/2048",
+        "T": 7,
+        "distinct": 2048,
+        "largest_fiber": 1,
+        "off_diagonal_pairs": 0
+      }
+    ]
+  },
+  "raw_16_count": 0,
+  "raw_symbol_count": 1031,
+  "return_cribs": [
+    {
+      "M": 255,
+      "certificate": {
+        "N": 1024,
+        "adjacent_witness": [
+          692,
+          870
+        ],
+        "certified_T": 7,
+        "dyadic_lower_exponent": 22,
+        "phase_grid_bits": 64,
+        "phase_scale": 1,
+        "start": 0,
+        "tail_terms": 8
+      },
+      "d": 2,
+      "filtration": [
+        {
+          "C": "1267/262144",
+          "T": 2,
+          "distinct": 251,
+          "largest_fiber": 11,
+          "off_diagonal_pairs": 4044
+        },
+        {
+          "C": "161/131072",
+          "T": 3,
+          "distinct": 898,
+          "largest_fiber": 3,
+          "off_diagonal_pairs": 264
+        },
+        {
+          "C": "263/262144",
+          "T": 4,
+          "distinct": 1010,
+          "largest_fiber": 2,
+          "off_diagonal_pairs": 28
+        },
+        {
+          "C": "513/524288",
+          "T": 5,
+          "distinct": 1023,
+          "largest_fiber": 2,
+          "off_diagonal_pairs": 2
+        },
+        {
+          "C": "1/1024",
+          "T": 6,
+          "distinct": 1024,
+          "largest_fiber": 1,
+          "off_diagonal_pairs": 0
+        },
+        {
+          "C": "1/1024",
+          "T": 7,
+          "distinct": 1024,
+          "largest_fiber": 1,
+          "off_diagonal_pairs": 0
+        }
+      ]
+    },
+    {
+      "M": 17895697,
+      "certificate": {
+        "N": 1024,
+        "adjacent_witness": [
+          152,
+          391
+        ],
+        "certified_T": 7,
+        "dyadic_lower_exponent": 21,
+        "phase_grid_bits": 64,
+        "phase_scale": 15,
+        "start": 0,
+        "tail_terms": 8
+      },
+      "d": 7,
+      "filtration": [
+        {
+          "C": "1/1024",
+          "T": 7,
+          "distinct": 1024,
+          "largest_fiber": 1,
+          "off_diagonal_pairs": 0
+        }
+      ]
+    }
+  ],
+  "scope": "exact finite authentic BBP separation; fixed N, increasing T; no normality inference",
+  "temporal_clipped_filtration": [
+    {
+      "16_power_C": "16599/16384",
+      "C": "16599/262144",
+      "conditional_excess": "215/16384",
+      "j": 1
+    },
+    {
+      "16_power_C": "79/64",
+      "C": "79/16384",
+      "conditional_excess": "3625/16599",
+      "j": 2
+    },
+    {
+      "16_power_C": "161/32",
+      "C": "161/131072",
+      "conditional_excess": "243/79",
+      "j": 3
+    },
+    {
+      "16_power_C": "263/4",
+      "C": "263/262144",
+      "conditional_excess": "1943/161",
+      "j": 4
+    },
+    {
+      "16_power_C": "1026",
+      "C": "513/524288",
+      "conditional_excess": "3841/263",
+      "j": 5
+    },
+    {
+      "16_power_C": "16384",
+      "C": "1/1024",
+      "conditional_excess": "7679/513",
+      "j": 6
+    },
+    {
+      "16_power_C": "262144",
+      "C": "1/1024",
+      "conditional_excess": "15",
+      "j": 7
+    }
+  ]
+}

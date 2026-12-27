@@ -1,0 +1,202 @@
+{
+  "compact_receipt_sha256": "8bc6c2bf1bbb469db579f589758da0781f7e1a872d17836884fdc3db33e24ee1",
+  "complete_receipt_sha256": "e5b873cef662f66a09f8bbe1edd250319b1df0308117d68e4fd44e266bd5d17b",
+  "controls": {
+    "locked_delta": "255/128",
+    "nonvacuous_exact_cohort": {
+      "actual_delta": "1967/43648",
+      "average_l1": "0",
+      "exact_bound": "170/341"
+    },
+    "uniform_oriented_delta": "1967/43648"
+  },
+  "native": [
+    {
+      "B": 128,
+      "L": 1,
+      "M": 16,
+      "Sminus_rounded": 1.937431643300293,
+      "Splus_rounded": 1.9386359454864435,
+      "certain": 1004,
+      "cohorts": [
+        {
+          "actual_delta": "125/4064",
+          "exact_bound": "1129/1016",
+          "h": 2,
+          "r": 1,
+          "theorem_bound_rounded": 9.896343895988222
+        },
+        {
+          "actual_delta": "125/4064",
+          "exact_bound": "94/127",
+          "h": 4,
+          "r": 1,
+          "theorem_bound_rounded": 11.006422538638006
+        }
+      ],
+      "crt_checks": 127,
+      "hostile": false,
+      "k": 1,
+      "log_charge_ratio_rounded": 0.3995514949489113,
+      "max_interval_width_rounded": 0.00022460510849434923,
+      "max_upper_error_rounded": 0.016563975449708362,
+      "moments": {
+        "corrected": {
+          "0": {
+            "Dpair": "2",
+            "M": "2181689/29481231360",
+            "l1": "45/2032"
+          }
+        },
+        "true": {
+          "0": {
+            "Dpair": "2",
+            "M": "258793/3685153920",
+            "l1": "45/2032"
+          }
+        },
+        "upper": {
+          "0": {
+            "Dpair": "2",
+            "M": "209647/2456769280",
+            "l1": "89/4064"
+          }
+        }
+      },
+      "pairs": 8128,
+      "possible": 1005,
+      "true_contacts": 1005,
+      "undecided": 1
+    },
+    {
+      "B": 256,
+      "L": 2,
+      "M": 256,
+      "Sminus_rounded": 0.5276907316422954,
+      "Splus_rounded": 0.5276907316422954,
+      "certain": 237,
+      "cohorts": [
+        {
+          "actual_delta": "161/2720",
+          "exact_bound": "10375/4352",
+          "h": 2,
+          "r": 2,
+          "theorem_bound_rounded": 6.999357922741756
+        },
+        {
+          "actual_delta": "161/2720",
+          "exact_bound": "12447/4352",
+          "h": 4,
+          "r": 2,
+          "theorem_bound_rounded": 8.077653919657099
+        }
+      ],
+      "crt_checks": 255,
+      "hostile": false,
+      "k": 2,
+      "log_charge_ratio_rounded": 0.09516210020792605,
+      "max_interval_width_rounded": 1.4081871121296911e-05,
+      "max_upper_error_rounded": 0.00210706587864275,
+      "moments": {
+        "corrected": {
+          "0": {
+            "Dpair": "2",
+            "M": "802541/29713824000",
+            "l1": "203/16320"
+          },
+          "1": {
+            "Dpair": "2",
+            "M": "542651130969643823860037328604448067397/728222004382555881353584053425049718392000",
+            "l1": "259/4080"
+          }
+        },
+        "true": {
+          "0": {
+            "Dpair": "2",
+            "M": "6419257/237710592000",
+            "l1": "1/80"
+          },
+          "1": {
+            "Dpair": "2",
+            "M": "66637453761705553839086599305292607/90336523621229728565362151801168880000",
+            "l1": "517/8160"
+          }
+        },
+        "upper": {
+          "0": {
+            "Dpair": "2",
+            "M": "233593/9508423680",
+            "l1": "197/16320"
+          },
+          "1": {
+            "Dpair": "2",
+            "M": "12427052961779299028006194683319006177271887/16884209600950206793916872525625006796121824000",
+            "l1": "133/2176"
+          }
+        }
+      },
+      "pairs": 32640,
+      "possible": 237,
+      "true_contacts": 237,
+      "undecided": 0
+    },
+    {
+      "B": 128,
+      "L": 1,
+      "M": 16,
+      "Sminus_rounded": 3.8781678006813878,
+      "Splus_rounded": 3.8781678006813878,
+      "certain": 8128,
+      "cohorts": [
+        {
+          "actual_delta": "15/8",
+          "exact_bound": "576/127",
+          "h": 2,
+          "r": 1,
+          "theorem_bound_rounded": 13.843655825957216
+        },
+        {
+          "actual_delta": "15/8",
+          "exact_bound": "512/127",
+          "h": 4,
+          "r": 1,
+          "theorem_bound_rounded": 14.986873736123108
+        }
+      ],
+      "crt_checks": 127,
+      "hostile": true,
+      "k": 1,
+      "log_charge_ratio_rounded": 0.7992876362540423,
+      "max_interval_width_rounded": 0.00022460510849434923,
+      "max_upper_error_rounded": 0.016563975449708362,
+      "moments": {
+        "corrected": {
+          "0": {
+            "Dpair": "2",
+            "M": "310/51",
+            "l1": "15/8"
+          }
+        },
+        "true": {
+          "0": {
+            "Dpair": "2",
+            "M": "310/51",
+            "l1": "15/8"
+          }
+        },
+        "upper": {
+          "0": {
+            "Dpair": "2",
+            "M": "310/51",
+            "l1": "15/8"
+          }
+        }
+      },
+      "pairs": 8128,
+      "possible": 8128,
+      "true_contacts": 8128,
+      "undecided": 0
+    }
+  ],
+  "scope": "exact finite witnesses; rounded log diagnostics; no asymptotic estimate"
+}

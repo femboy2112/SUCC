@@ -1,0 +1,139 @@
+{
+  "breadth": [
+    {
+      "A": 9,
+      "B": 17,
+      "Q": 153,
+      "depth_share": 0.4367859,
+      "h1_prefix": 0.2117649,
+      "j": 1,
+      "lambda": 0.4367859,
+      "n": 2,
+      "p_new": 17,
+      "screen_order": 2,
+      "screened_q": 3
+    },
+    {
+      "A": 81,
+      "B": 4369,
+      "Q": 353889,
+      "depth_share": 0.3439414,
+      "h1_prefix": 0.1317803,
+      "j": 2,
+      "lambda": 0.3439414,
+      "n": 11,
+      "p_new": 257,
+      "screen_order": 4,
+      "screened_q": 27
+    },
+    {
+      "A": 729,
+      "B": 286331153,
+      "Q": 208735410537,
+      "depth_share": 0.2529001,
+      "h1_prefix": 0.0508516,
+      "j": 3,
+      "lambda": 0.2529001,
+      "n": 92,
+      "p_new": 65537,
+      "screen_order": 8,
+      "screened_q": 243
+    },
+    {
+      "A": 6561,
+      "B": 183538269073,
+      "Q": 1204194583387953,
+      "depth_share": 0.253103,
+      "h1_prefix": 0.0140508,
+      "j": 4,
+      "lambda": 0.253103,
+      "n": 821,
+      "p_new": 641,
+      "screen_order": 16,
+      "screened_q": 2187
+    },
+    {
+      "A": 59049,
+      "B": 50321971999627921,
+      "Q": 2971462124606029107129,
+      "depth_share": 0.2221962,
+      "h1_prefix": 0.003428,
+      "j": 5,
+      "lambda": 0.2221962,
+      "n": 7382,
+      "p_new": 274177,
+      "screen_order": 32,
+      "screened_q": 19683
+    }
+  ],
+  "literal_four_pole": [
+    {
+      "A": 3,
+      "B": 17,
+      "Q": 51,
+      "i": 1,
+      "n": 13,
+      "p_new": 17,
+      "pole": 4,
+      "screened_q": 1
+    },
+    {
+      "A": 81,
+      "B": 4369,
+      "Q": 353889,
+      "i": 2,
+      "n": 2603,
+      "p_new": 257,
+      "pole": 1,
+      "screened_q": 9
+    },
+    {
+      "A": 729,
+      "B": 286331153,
+      "Q": 2713560336981,
+      "i": 3,
+      "n": 77636769,
+      "p_new": 65537,
+      "pole": 3,
+      "screened_q": 81
+    },
+    {
+      "A": 59049,
+      "B": 78505416536081,
+      "Q": 60263662433507610597,
+      "i": 5,
+      "n": 8094938837,
+      "p_new": 274177,
+      "pole": 2,
+      "screened_q": 6561
+    }
+  ],
+  "literal_gram": [
+    {
+      "B": 4096,
+      "lags": [
+        7,
+        8
+      ],
+      "max_mean": 0.94966298,
+      "max_offdiag": 0.150145576
+    },
+    {
+      "B": 65536,
+      "lags": [
+        9,
+        10,
+        11
+      ],
+      "max_mean": 0.949666141,
+      "max_offdiag": 0.150159713
+    }
+  ],
+  "scope": "exact arithmetic plus diagnostic floating phase data; no pi normality claim",
+  "underflow": {
+    "exact_den_bits": 6418,
+    "exact_num_bits": 4281,
+    "log_diagnostic": -1482.433442,
+    "positive_float": 5e-324
+  }
+}

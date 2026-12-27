@@ -1,0 +1,94 @@
+# PRINCIPIA INNOVATIONIS CAUSALIS
+## Native conditional innovation, mixed-radix birth rigidity, observer-relative vacuum response
+
+Research-only child of #1072 RAMIFICATIONIS EISENSTEINIANAE. No physical vacuum identification, BBP normality, RH or Collatz proof.
+
+### 0. Hole contract and original sources
+Leah's proposal: the activating wavefront must prepare independent observational degrees of freedom while all world/history coupling remains encoded; BBP may be a virtual-field-compatible perturbation whose observable response dissipates, even if an observer locks to its structure. Target: a nonvacuous, **restricted causal observer** cancellation estimate for the actual selected phase history, not an assertion that arithmetic is random. Weakest useful step: isolate the selected fresh coordinate, classify conditional comparison freedom including authentication, and give a precise adaptive-response bound with retained predictable debt. Dependency: LC-01–04 null tape → exact birth sampler (IC-01/02) → lawful conditional comparison (IC-03/04) → hypercube commuting-square criterion (IC-05) → adaptive innovation bound (IC-06) → selected history probe (IC-07). The missing edge is genuine empirical/asymptotic cancellation for the selected anchor and relevant later block response. Not equivalent to proving normality; a birth subsequence is not all chronological ticks and conditional normality against a rich observer family is stronger than ordinary equidistribution. Neither a uniform origin ensemble nor conditioning on an identifying full time label may be passed off as this estimate.
+
+Original sources: [LC local conductor](../../2026-12-07/principia_talisman_conductor/LOCAL_CONDUCTOR.md), [LC signed innovations](../../2026-12-07/principia_talisman_conductor/SIGNED_INNOVATIONS.md), [LC selection](../../2026-12-07/principia_talisman_conductor/SELECTION.md); AR-01–04 exact source reference and live contact distinction, HA-01 coherent covers, RE-04/05/08 exact relative frames and parity completion; docs/CUCC.md same-event reciprocal paired reports. LC-08–10 ALREADY prove equal null comparison under local envelopes, martingale averaging, selected residual and source-selection barrier: do not rename these as novel. Here the contribution is the exact **selected mixed-radix transducer**, conditional information obstruction on arbitrary mark fibres, commuting-square defect, and restricted predictable-lock criterion. Separate LC direct P/Q zero-seeded clock from AP upper-reference Gamma (AR-02). They are not interchangeable. Falsifiers: full identifying mark, wrong origin, cross-prime XOR/coupled constraint, prime-power carry omitted, reverse chronology, nonuniform fibre, train-on-evaluation predictor, perfectly predictable but marginally uniform phase. Finite probes exact; no whole-source independence inferred. Classical conditional expectation projection: [Driver, Probability, §5.10](https://mathweb.ucsd.edu/~bdriver/280_18-19_prob/Lecture_Notes/Older%20Versions/2018-19-Lecture.v1.pdf#page=69).
+
+### IC-01 — The selected mixed-radix Talisman birth transducer (DISCLOSED)
+Use LC literal r_P(n), r_Q(n), envelopes E_P,E_Q, g_n=lcm(3,2n−1), H_n=lcm(g_1,...,g_n), H_0=1. Let gamma_n be LC-02's null-derived anchor in [0,1/g_n), using d=r_P−r_Q and the exact CRT quotient. gamma_n=r_P(n) for n≥2 and r_P(1)−gamma_1=3. V_0=0, V_n=16 V_(n−1)+gamma_n. U_n^P−V_n=3·16^(n−1). Preserve raw P, Q, their difference, and the integer correction.
+
+Write x_n=frac V_n, k_n=floor(H_n x_n), v_n=frac(H_n x_n), a_n=v_n/H_n. This is LC-04's cofactor with its original anchor retained. Set Delta_n=H_n/H_(n−1), and
+\[
+ y_n=16v_{n-1}+H_{n-1}\gamma_n,\quad m_n=\lfloor y_n\rfloor,\quad
+ u_n=\{y_n\},\quad d_n=\lfloor\Delta_n u_n\rfloor .
+\]
+Then
+\[
+ v_n=\{\Delta_n u_n\},\quad c_n=\Delta_n m_n+d_n,\quad
+ k_n=[16\Delta_n k_{n-1}+c_n]_{H_n}.
+\]
+Proof: multiply V's exact recurrence by H_n and split quotient/remainder; H_n x_n differs from H_n V_n by an integer multiple of H_n. In particular
+\[
+\boxed{k_n\bmod\Delta_n=d_n},\qquad
+v_{n-1}=\frac{m_n+(d_n+v_n)/\Delta_n-H_{n-1}\gamma_n}{16}.
+\]
+Retain w_n=floor((16 Delta_n k_(n−1)+c_n)/H_n), so the previous k is recovered by subtracting c and adding H_n w, then dividing by 16 Delta_n. Keep the full integer part of V or U for unwrapped history; 16 invertible on odd conductor does not license forgetting integer winding. At a plateau Delta=1 the fresh digit is 0 and all nontrivial information is in old transport and residual anchor. For n≥2 H_n=odd LCM through 2n−1, so Delta=p at a new odd prime POWER (not just first primes), Delta=1 otherwise, except n=2 has no growth and n=1 Delta=3. At a growth event the **selected fresh digit is the quantized anchor**, not a uniform draw. Known previous v and literal current injection fix it. Conversely the previous cofactor k does not enter the digit formula. This removes old integer cofactor from the local sampler, but NOT from downstream block responses.
+
+For first-prime births with p→∞, e(t)=exp(2πit) and fixed integer h, |e(h d/p)−e(h u)|≤2π|h|/p. Thus weighted selected character sums of the fresh digit and the retained anchor differ by ≤2π|h| Σ|w_i|/p_i. On an expanding first-prime bank with normalized weights and min p→∞, fixed-mode cancellation is equivalent for these two streams. Higher powers of fixed p require separate treatment. This is a source-native reduction of birth selection only, NOT normality of the P phase or a proof of cancellation.
+
+### IC-02 — Authentic upper-reference Gamma denominator births (DISCLOSED)
+For AP/AR exact Ω_(j+1)=16Ω_j−f_j, set D_0=den Ω_0, D_(j+1)=lcm(D_j,den f_j). Use an accumulated clearing lattice, not the reduced denominator of the next state. Let z_j=D_j Ω_j, R_j=D_(j+1)/D_j. Then
+\[
+z_{j+1}=16R_j z_j-D_{j+1} f_j,\qquad
+z_{j+1}\bmod R_j=(-D_{j+1}f_j)\bmod R_j .
+\]
+All integers, no distribution hypothesis. Retain f_j with original signed lanes, D_j, cut, raw Ω, W, Gamma, signed w, quotient and residual z. Integer division reconstructs z_j; reduced denominators may shrink through cancellation and are separately marked. This is a **different** birth mechanism from IC-01, not a claimed equality between their coordinates. The fresh denominator residue is reset by the actual source; fully registered source marks determine it. Use AR's exact force/loop origin decoder when applicable; computed references alone do not authenticate live contact. RE's Gaussian/Eisenstein chart transport conjugates the whole marked affine history and character dual, not a replacement of the pole law. On an invertible marked chart x↦T x, pairing ξ↦T^(-T)ξ leaves e(ξ·x) unchanged.
+
+### IC-03 — Lawful comparison innovation including common-prime carries (DISCLOSED)
+At each LC clock fixed old H=H_(n−1), g=g_n, new H'=lcm(H,g), Delta=H'/H=g/gcd(H,g). Consider envelope-only common force modification u/g for u∈Z/g, adding it to both P and Q, keeping full null tape unchanged. Conditional on prior comparison history the fresh input is a declared uniform u, independent of the past by construction. Its k' shift is (H'/g)u modulo H'. Projection to Z/Delta is uniform, since gcd(H'/g,Delta)=1 (check prime valuations); every digit has exactly gcd(H,g) preimages. Write u=r+Delta s with 0≤r<Delta, 0≤s<gcd(H,g). Under this **comparison measure** r,s independent uniform; not a canonical group splitting if shared prime powers. Addition carries floor((r+r')/Delta) into s; retain it. This extends LC-09 first prime comparisons to arbitrary growth and plateau g, including p-power overlaps. Conditional character at h of shift on Z/H' is zero iff g does not divide h; otherwise it is the known unit phase from the old state. For projection Z/Delta, every nontrivial h vanishes. Literal small-force regime 0<r_P<1/g for n≥2 forces u/g=0 including integer lifts if new force remains in same interval. Thus authentic fibre is a singleton; nontrivial conditional Fourier means have modulus one, not zero. Authentication and comparison uniformity have distinct quantifiers. No pseudo-random changes to native sources.
+
+More generally finite abelian comparison carrier G with uniform measure and registered homomorphism L:G→M. Conditional on a reachable report Lx=w, unobserved fibre is x0+ker L. A character χ has conditional mean χ(x0) iff χ trivial on ker L, and zero otherwise (translate the sum by a kernel element with χ≠1). A fresh port P:G→A remains uniform given L iff P(ker L)=A. If not, it is uniform on a proper affine subgroup. For old/noncoprime covers use the actual kernel and quotient, not disjoint CRT with shared factors erased. For nonlinear marks or nonuniform measure this coset proof is invalid; use IC-04.
+
+### IC-04 — Exact conditional spectral debt of arbitrary marks (DISCLOSED)
+On any finite probability space with registered report R, target Z∈Z/q and conditional masses p_r(z), define
+\[
+D(R;Z)=\sum_{h=1}^{q-1}\mathbb E|\mathbb E[e(hZ/q)\mid R]|^2
+=\mathbb E[q\sum_z p_R(z)^2-1].
+\]
+Finite Fourier Parseval proves equality, including zero/unused cells. D=0 iff uniform fibre law a.s.; D=q−1 iff Z determined by R. On refining R→S, projection Pythagoras gives D(S)−D(R)=Σ_h E| conditionalMean_S−conditionalMean_R |²≥0. So an observer's newly learned predictable spectral energy is exactly lost from its innovation energy (total q−1). No physical heat inferred. Cauchy gives E TV(p_R,U_q)≤(1/2)√D. Uniform marginal alone cannot imply this conditional law. Example two independent bits A,B: if R=A xor B, each individually uniform given R but joint dependent; the joint character of A+B is now predicted. Complete source marks make all target values determined on the selected model. For finite selected birth windows where q varies, use declared fixed bins of Z/q with target uniform on bins only when comparing to the continuous anchor (the q-grid bin law has at most 1/q discrepancy per bin). Or use variable-q character means directly; do not mix distinct moduli as a single group. Data-driven rebinning and unique labels must not masquerade as validation.
+
+### IC-05 — Causal history hypercube and exact conditional square obstruction (DISCLOSED)
+A typed finite marked carrier consists of same-event labels, source history, dual reports S,F with common report C, chart, and aperture maps. Each chronological step is conjugated by the incoming/outgoing chart as in RE-04, and aperture reductions on the compatible deck commute with that transport. Invertible chart reexpression with transported measure and labels conjugates conditional expectation operators: finite sums over corresponding atoms identical, no measure or independence created. A full marked cube of such chart, time and cover arrows therefore commutes when the stated maps are compatible; an arbitrary SUCC/FUCC report pair must still be tested, not presumed to be an invertible dynamics. Use projections P_A,P_B,P_C on the finite L2 of a declared probability space, with A=S-type and B=F-type reports refining C. Then
+\[
+P_A P_B=P_C \iff A\perp B\mid C.
+\]
+Proof: normalized indicators of A and B atoms form orthonormal bases; their overlap is P(a,b)/sqrt(P(a)P(b)). The P_C overlap is sqrt(P(a)P(b))/P(c) for cells sharing c, zero otherwise. Equality iff conditional cell factorization. Moreover exact squared Hilbert-Schmidt residual is
+\[
+\|P_A P_B-P_C\|_{HS}^2=\sum_{c:P(c)>0}\sum_{a,b\subset c}
+\frac{(p_{ab|c}-p_{a|c}p_{b|c})^2}{p_{a|c}p_{b|c}} .
+\]
+Omit zero marginal cells, never zero joint cells with positive marginals. This is an unweighted sum over C atoms because each subspace uses its own normalized basis. Full composition vanishes on B-perp; calculate matrix elements in A,B bases. The adjoint is reverse order. A noncommuting square is a precise observed dependence, not curvature of physical spacetime. Cross-coupled Talisman constraints can break the square even if Gaussian/Eisenstein metric transport is exact. Refining common report does not necessarily improve independence (XOR control). No free independence from holography.
+
+### IC-06 — Conditional innovation and virtual-field-compatible response (DISCLOSED, relative to observer class)
+For a filtration F_j, square-integrable adapted complex response X_j, m_j=E(X_j|F_(j−1)), M_j=X_j−m_j. M_j orthogonal across steps in L2; for any predictable |a_j|≤1, Σ a_j M_j also orthogonal, by conditioning at the later step. Thus E|Σ a_j M_j|²=Σ E|a_j M_j|². For |X_j|≤1 the normalized predictable cumulative response satisfies exactly
+\[
+\sup_{|a_j|\le1,\ a_j\ F_{j-1}\text{-measurable}}
+ |\mathbb E[N^{-1}\sum_j a_j X_j]|=N^{-1}\sum_j\mathbb E|m_j|.
+\]
+Upper bound triangle, equality use conjugate phase of m_j (zero phase arbitrary). L2 martingale bound gives expected absolute response ≤N^-1/2 + N^-1Σ E|m_j| (since sum E|M_j|²≤N). This handles predictable adaptive phase locks under a **declared measure/filtration**, not arbitrary access to actual future. For vacuum target uniform cyclic phase use X_j=e(h Z_j/q_j) for nontrivial h. Vacuum indistinguishability in this class is exactly decay of average predictable spectral drift, not destruction of carrier information. For bounded arbitrary tests f(R,Z) with |f|≤1, supremum absolute discrepancy from conditional uniform target equals 2 E TV(p_R,U), by the cellwise sign of p−U. This is stronger than fixed character cancellation and requires all relevant modes or controlled debt. Finite observation can keep all past marks and still reveal new comparison freedom, but perfect original-source prediction gives m=X and adaptive lock conjugate phase yields response 1. Even a deterministic sequence that is marginally equidistributed (e.g. cycling a finite alphabet), if its next symbol is known, fails this stronger criterion. Therefore no universal indistinguishability against every computational observer follows even from normality. A complexity/contact restriction or a genuinely unknown conditional fibre is required. The physically motivated "virtual field" statement is thus an operational asymptotic conjecture in a specified observer class, not a physical vacuum identity. The full causal path and deterministic predictable drift persist.
+
+For correlated Borwein-type histories, let S_j=Σ_(l≤j)Y_l, X_j=e(ξY_j), a_j a fixed proposed vacuum characteristic (|a_j|≤1). The exact chronological difference
+\[
+ E e(\xi S_m)-\prod_{j=1}^m a_j
+ =\sum_{k=1}^m \left(\prod_{j>k}a_j\right)
+ E[e(\xi S_{k-1})(E[X_k|F_{k-1}]-a_k)]
+\]
+follows telescoping and conditioning. Each term is bounded by E|m_k−a_k|; no independence assumed, all signed dependence retained. This is a rigorous replacement for the unjustified factorized sinc product. An independent uniform comparison yields sinc factors, whereas the selected source law needs an actual conditional estimate and a legitimate probability/empirical measure. No analytic integral interchange without domination.
+
+### IC-07 — Source probes and next lamp (finite OBSERVED / DARK selected)
+Record full LC raw P,Q, null anchor, H, previous k,v, mixed digit, integer m, residual v, c,w, raw W, at all ticks in declared finite window; independently reconstruct anchor from literal residues using the LC integer congruence. Record AP raw Ω/W/Gamma/w, native forces/lanes and mixed clearing denominator marks on separate windows, with AR replay. Enumerate actual local envelope shadow shifts for growth and plateau including prime powers; mark selected small-force rejection and every shadow's consistency as a comparison, not native alternatives. Measure fixed-bin birth digit vs anchor discrepancies on preregistered disjoint prefixes/holdouts; empirical conditional debt using prior marks with no edge invented. Full information is a negative control, not evidence of freshness. Design separate finite quotient examples for rank-one CRT vs coupled/XOR and complete-mark controls, verify exact Hilbert-Schmidt formula through indicator overlaps, orthogonal innovations and adaptive locking by direct finite enumeration. No finite sample establishes asymptotic selected drift.
+
+Next lamp: for actual first-prime birth bank, bound fixed harmonics of u_n=frac(16v_(n−1)+H_(n−1)gamma_n) with restricted causal observer predictors using original null tape; then couple the selected digit and residual v to downstream true LC-10 block response. The digit sampler removes k from the birth equation but may remain maximally correlated with the retained anchor. LC-10's long-range selected cross term remains unpaid; averaging over its forbidden alternatives is not a proof. Native response classes must be specified without access to target at evaluation; report false positives from adaptive fit. No claim to identify physical fields, no normality or Collatz theorem.
+
+### IC-08 — Selected birth-coordinate reindex of the actual downstream block residual (DISCLOSED identity; finite observed)
+For a first shared prime birth p at t, H_t=pH_(t−1), hence physical comparison shift a/p changes the selected digit by H_(t−1)a mod p, an invertible multiplier. Conditional on **actual preceding** zero-shadow choices, define the entire downstream block's response X_t(e), indexed by the new absolute digit e (not by a fresh arbitrary origin): a=(e−d_t)H_(t−1)^(-1) mod p, phase shift at clock n is 16^(n−t)a/p. Until the next first-prime comparison port, keep every actual injection unchanged, including intervening higher-power births. Actual trajectory = X_t(d_t). The uniform comparison mean is invariant under this reindex; no new cancellation follows from relabeling. This uses IC-01's exact selector, enabling a future attack on the dependence between native anchor and block-response function.
+
+At q=16^J use Y_q(x)=16 e_(A,V)−Σ_b e_(b,V), where A,V are half-open predecessor/future cell labels at total resolution 16q. LC-09's Phi_q=√(q/16)Y_q; hence selected energy E=q/(16 B²)||Σ_n Y_q(x_n)||². Let mu_t=p^(-1)Σ_e X_t(e), M_t=X_t(d_t)−mu_t, using Y coordinates; D=prefix+Σ mu_t. Then the exact selected (not ensemble) identity is
+\[
+ E=\frac{q}{16 B^2}\left(\|D\|^2+2\langle D,\sum M_t\rangle+\sum\|M_t\|^2+2\sum_{t<s}\langle M_t,M_s\rangle\right).
+\]
+All four terms retained including signed cross interactions. This is LC-10's finite identity without its asymptotic remainder, in an absolute birth-coordinate chart. Finite probes on actual raw P, in windows [1,96],[97,192] at q=1,16: directly enumerate each digit's block histogram, verify its mean by independent translated-grid endpoint counting, recover exact selected energy and signed ledger. E respectively 59/288, 823/288, 29/144, 22/9. At holdout q=16 the exact selected cross term is negative, at training q=16 positive: no fixed-sign inference. This finite calibration does not bound distant terms at growing resolution, and the reindex itself is not new decorrelation. No selected source choices other than the actual d_t used when reporting selected E.

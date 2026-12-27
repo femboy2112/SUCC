@@ -1,0 +1,190 @@
+{
+  "haar_gamma": {
+    "V_sign": "3/5",
+    "n_sign": "1/2",
+    "joint_sign": "3/4",
+    "independent_sign": "3/10",
+    "finite_missing": "18486912287/1174136684544",
+    "finite_cells": {
+      "(0, 0)": "833475126709/1174136684544",
+      "(0, 1)": "497362145/6115295232",
+      "(1, 0)": "1119542795/32614907904",
+      "(1, 1)": "647144351/4076863488"
+    }
+  },
+  "projective_counts": 512,
+  "prime_gamma_three_shapes": 1536,
+  "history_seed": "0x5196ED",
+  "history_checks": 512,
+  "actual_anchor_checks": 337,
+  "history_digest": "b18a31902b1d7385341bbd044c156927f1cfd75d026021ff5ac8c5e55e736f36",
+  "signs": {
+    "positive": 411,
+    "negative": 101,
+    "zero": 0,
+    "slope_disagreement": 0
+  },
+  "hostile": {
+    "seed": 165,
+    "turns": 17,
+    "end": 167,
+    "b": "5077565/263357891",
+    "k": "1106233681/263357891",
+    "signed": "-1/166",
+    "threshold": 1,
+    "finite_patch": {
+      "threshold": 1,
+      "exceptions": [
+        [
+          0,
+          165,
+          1
+        ]
+      ]
+    }
+  },
+  "root_rail": {
+    "depth": 64,
+    "same_chart": true,
+    "root_residue": 0,
+    "nonroot_residue": 2336844115254532923686296277746903318856843401126322857915631662006272
+  },
+  "cover": {
+    "depth": 14,
+    "max_exponent": 10,
+    "patch_cap": 32,
+    "patch_budget": 128,
+    "cylinders": 219733,
+    "rounds": [
+      {
+        "depth": 1,
+        "hits": 9,
+        "patched_seeds": 1,
+        "mass": "511/1024",
+        "omitted": "1/1024",
+        "live": "1/2",
+        "live_words": 1
+      },
+      {
+        "depth": 2,
+        "hits": 8,
+        "patched_seeds": 0,
+        "mass": "1277/2048",
+        "omitted": "3/2048",
+        "live": "3/8",
+        "live_words": 2
+      },
+      {
+        "depth": 3,
+        "hits": 17,
+        "patched_seeds": 0,
+        "mass": "6129/8192",
+        "omitted": "15/8192",
+        "live": "1/4",
+        "live_words": 3
+      },
+      {
+        "depth": 4,
+        "hits": 23,
+        "patched_seeds": 0,
+        "mass": "6511/8192",
+        "omitted": "17/8192",
+        "live": "13/64",
+        "live_words": 7
+      },
+      {
+        "depth": 5,
+        "hits": 58,
+        "patched_seeds": 0,
+        "mass": "55659/65536",
+        "omitted": "149/65536",
+        "live": "19/128",
+        "live_words": 12
+      },
+      {
+        "depth": 6,
+        "hits": 90,
+        "patched_seeds": 0,
+        "mass": "114371/131072",
+        "omitted": "317/131072",
+        "live": "1/8",
+        "live_words": 30
+      },
+      {
+        "depth": 7,
+        "hits": 215,
+        "patched_seeds": 0,
+        "mass": "116275/131072",
+        "omitted": "333/131072",
+        "live": "113/1024",
+        "live_words": 85
+      },
+      {
+        "depth": 8,
+        "hits": 677,
+        "patched_seeds": 0,
+        "mass": "951847/1048576",
+        "omitted": "2777/1048576",
+        "live": "367/4096",
+        "live_words": 173
+      },
+      {
+        "depth": 9,
+        "hits": 1254,
+        "patched_seeds": 0,
+        "mass": "3851309/4194304",
+        "omitted": "11475/4194304",
+        "live": "1295/16384",
+        "live_words": 476
+      },
+      {
+        "depth": 10,
+        "hits": 3799,
+        "patched_seeds": 0,
+        "mass": "15647653/16777216",
+        "omitted": "47195/16777216",
+        "live": "1057/16384",
+        "live_words": 961
+      },
+      {
+        "depth": 11,
+        "hits": 6958,
+        "patched_seeds": 0,
+        "mass": "3942401/4194304",
+        "omitted": "12063/4194304",
+        "live": "7495/131072",
+        "live_words": 2652
+      },
+      {
+        "depth": 12,
+        "hits": 18475,
+        "patched_seeds": 0,
+        "mass": "126828249/134217728",
+        "omitted": "393511/134217728",
+        "live": "427/8192",
+        "live_words": 8045
+      },
+      {
+        "depth": 13,
+        "hits": 62813,
+        "patched_seeds": 0,
+        "mass": "127851177/134217728",
+        "omitted": "400343/134217728",
+        "live": "46611/1048576",
+        "live_words": 17637
+      },
+      {
+        "depth": 14,
+        "hits": 125337,
+        "patched_seeds": 0,
+        "mass": "1027277877/1073741824",
+        "omitted": "3249355/1073741824",
+        "live": "168807/4194304",
+        "live_words": 51033
+      }
+    ],
+    "digest": "6e175c4f4721570371fa47809c5024601039d13a4a484ad8442137353cb1e12d"
+  },
+  "prime_rows_digest": "f63b79e8f5f4f5d5fcbd83d7c04db5dfa96867c33dd9eaa1488c8375ef2bce4c",
+  "scope": "finite tests; no proof of eventual threshold crossing"
+}

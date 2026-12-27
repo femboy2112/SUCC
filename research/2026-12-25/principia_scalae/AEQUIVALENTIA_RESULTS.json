@@ -1,0 +1,102 @@
+{
+  "closed_endpoint": true,
+  "conditional_factor_error": 0.0,
+  "gauge_ticks": 51,
+  "higher_chirps": [
+    {
+      "B": 256,
+      "K": 5,
+      "differences": [
+        {
+          "denominator_bits": 105,
+          "depth": 0,
+          "sign": 1
+        },
+        {
+          "denominator_bits": 186,
+          "depth": 1,
+          "sign": -1
+        },
+        {
+          "denominator_bits": 275,
+          "depth": 2,
+          "sign": 1
+        },
+        {
+          "denominator_bits": 462,
+          "depth": 3,
+          "sign": -1
+        }
+      ],
+      "grid": 4,
+      "lags": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "min_bank_marks": 1
+    },
+    {
+      "B": 1024,
+      "K": 6,
+      "differences": [
+        {
+          "denominator_bits": 128,
+          "depth": 0,
+          "sign": 1
+        },
+        {
+          "denominator_bits": 246,
+          "depth": 1,
+          "sign": -1
+        },
+        {
+          "denominator_bits": 400,
+          "depth": 2,
+          "sign": 1
+        },
+        {
+          "denominator_bits": 714,
+          "depth": 3,
+          "sign": -1
+        }
+      ],
+      "grid": 5,
+      "lags": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "min_bank_marks": 2
+    }
+  ],
+  "pole_boundary": [
+    [
+      0,
+      "4"
+    ],
+    [
+      3,
+      "-2"
+    ],
+    [
+      4,
+      "-1"
+    ],
+    [
+      5,
+      "-1"
+    ]
+  ],
+  "scope": "integer/rational identities and floating diagnostics; asymptotic stage thresholds not instantiated"
+}

@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "crt_roundtrips": 16380,
+    "periodic_words": 5460,
+    "positive_above_1_noninteger": 1186,
+    "positive_periodic": 5332,
+    "prefix_suffix_checks": 36408,
+    "projection_words": 17472,
+    "renormalized_splits": 36408,
+    "vacuum_words": 21844
+  },
+  "floor_scan": {
+    "first_cross_negative": 81219,
+    "first_cross_positive": 31281,
+    "first_cross_zero": 37499,
+    "floor_found": 149999,
+    "max_n": 120,
+    "odds": 149999,
+    "unseen": 0
+  },
+  "native_admissions": [
+    {
+      "end": 13,
+      "native_D": "7402395",
+      "row": 4,
+      "seed": 7,
+      "source_modulus": "236876640",
+      "target_modulus": "399729330"
+    },
+    {
+      "end": 5,
+      "native_D": "4907262314955",
+      "row": 6,
+      "seed": 15,
+      "source_modulus": "2512518305256960",
+      "target_modulus": "794976495022710"
+    },
+    {
+      "end": 23,
+      "native_D": "10328231570826434265",
+      "row": 8,
+      "seed": 27,
+      "source_modulus": "11907640282565151211944686014578032640",
+      "target_modulus": "9301272905316875984259410971615686390"
+    },
+    {
+      "end": 23,
+      "native_D": "753960904670329701345",
+      "row": 10,
+      "seed": 31,
+      "source_modulus": "108657217578407004808995259883024547840",
+      "target_modulus": "75443658009792438538993000103105011830"
+    }
+  ],
+  "rational_cycle": [
+    "19/5",
+    "31/5",
+    "49/5",
+    "19/5"
+  ],
+  "vacuum_signs": {
+    "negative": 16656,
+    "positive": 5181,
+    "zero": 7
+  }
+}

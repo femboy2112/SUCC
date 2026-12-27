@@ -1,0 +1,193 @@
+{
+  "arithmetic": [
+    {
+      "5_integral_conic": true,
+      "A": 4,
+      "B": 128,
+      "birth_transport_exact": true,
+      "epoch_collision_checks": 438,
+      "exact_crt_checks": 384,
+      "exact_gamma_distinct_age_rows": 86,
+      "gamma_omitted_mass": "113675164715166981411721564147/1743019575313815427057966907392",
+      "gamma_width": 3,
+      "grade_orders": [
+        25
+      ],
+      "grade_periods": [
+        5
+      ],
+      "group_order": 25,
+      "h": 1,
+      "inverse_injection_detected": true,
+      "literal_births": 20,
+      "neutral_rows": 0,
+      "s": 2,
+      "zero_grade_mutation_detected": true
+    },
+    {
+      "5_integral_conic": true,
+      "A": 5,
+      "B": 256,
+      "birth_transport_exact": true,
+      "epoch_collision_checks": 881,
+      "exact_crt_checks": 768,
+      "exact_gamma_distinct_age_rows": 75,
+      "gamma_omitted_mass": "113675164715166981411721564147/1743019575313815427057966907392",
+      "gamma_width": 3,
+      "grade_orders": [
+        5,
+        25
+      ],
+      "grade_periods": [
+        1,
+        5
+      ],
+      "group_order": 25,
+      "h": -1,
+      "inverse_injection_detected": true,
+      "literal_births": 40,
+      "neutral_rows": 0,
+      "s": 3,
+      "zero_grade_mutation_detected": true
+    },
+    {
+      "5_integral_conic": true,
+      "A": 4,
+      "B": 512,
+      "birth_transport_exact": true,
+      "epoch_collision_checks": 1779,
+      "exact_crt_checks": 1536,
+      "exact_gamma_distinct_age_rows": 348,
+      "gamma_omitted_mass": "113675164715166981411721564147/1743019575313815427057966907392",
+      "gamma_width": 3,
+      "grade_orders": [
+        25
+      ],
+      "grade_periods": [
+        5
+      ],
+      "group_order": 25,
+      "h": 5,
+      "inverse_injection_detected": true,
+      "literal_births": 81,
+      "neutral_rows": 0,
+      "s": 2,
+      "zero_grade_mutation_detected": true
+    }
+  ],
+  "hostile_seed": [
+    {
+      "B": 128,
+      "all_native_3_5_depths_preserved": true,
+      "average_en_filtered_ridge_mass_numeric": 0.18376647695546836,
+      "average_unfiltered_ridge_mass_numeric": 0.20513828554514135,
+      "calibration_only": true,
+      "h": 1,
+      "identity_en_filtered_ridge_mass_numeric": 0.8629181897994103,
+      "identity_unfiltered_ridge_mass_numeric": 0.9999998181539852,
+      "max_completed_lock_phase_error_upper": 2.0493142891922648e-07,
+      "not_zero_origin": true,
+      "same_force_exact": true,
+      "seed_denominator_bits": 1121,
+      "seed_denominator_prime_to_15": true
+    },
+    {
+      "B": 256,
+      "all_native_3_5_depths_preserved": true,
+      "average_en_filtered_ridge_mass_numeric": 0.5347996121175667,
+      "average_unfiltered_ridge_mass_numeric": 0.6406454247615906,
+      "calibration_only": true,
+      "h": 1,
+      "identity_en_filtered_ridge_mass_numeric": 0.8112567652359467,
+      "identity_unfiltered_ridge_mass_numeric": 0.9999999829573369,
+      "max_completed_lock_phase_error_upper": 5.518139808583456e-08,
+      "not_zero_origin": true,
+      "same_force_exact": true,
+      "seed_denominator_bits": 2145,
+      "seed_denominator_prime_to_15": true
+    }
+  ],
+  "ridge": [
+    {
+      "B": 128,
+      "average_cap_ridge_mass_numeric": 0.12782390139633934,
+      "average_en_ridge_mass_numeric": 0.12571105419924242,
+      "calibration_only": true,
+      "charged_rows": 103,
+      "close_collision_checks": 0,
+      "fejer_upper_numeric": 0.2332282754356271,
+      "finite_K": 4,
+      "good_rows": 25,
+      "group_order": 25,
+      "grouped_projection_mass_numeric": 0.12782390139633934,
+      "h": 1,
+      "homogeneous_inverse_grade_norm2_numeric": 1.4896576365613499e-33,
+      "identity_cap_ridge_mass_numeric": 0.12140292744150771,
+      "identity_en_ridge_mass_numeric": 0.1373305589455073,
+      "neutral_input_projection_norm2_numeric": 0.0,
+      "restricted_kernel_row_sum_numeric": 0.1325917297200831,
+      "row_sum_bound_numeric": 1.7783333333333333
+    },
+    {
+      "B": 256,
+      "average_cap_ridge_mass_numeric": 0.10234683404208388,
+      "average_en_ridge_mass_numeric": 0.09360988137089557,
+      "calibration_only": true,
+      "charged_rows": 247,
+      "close_collision_checks": 0,
+      "fejer_upper_numeric": 0.212315991161336,
+      "finite_K": 8,
+      "good_rows": 9,
+      "group_order": 25,
+      "grouped_projection_mass_numeric": 0.10234683404208388,
+      "h": 1,
+      "homogeneous_inverse_grade_norm2_numeric": 1.0730464002533292e-33,
+      "identity_cap_ridge_mass_numeric": 0.10801178785946391,
+      "identity_en_ridge_mass_numeric": 0.08993150381184188,
+      "neutral_input_projection_norm2_numeric": 0.0,
+      "restricted_kernel_row_sum_numeric": 0.1253920020845567,
+      "row_sum_bound_numeric": 9.125
+    },
+    {
+      "B": 512,
+      "average_cap_ridge_mass_numeric": 0.12112392234896736,
+      "average_en_ridge_mass_numeric": 0.12285307620565414,
+      "calibration_only": true,
+      "charged_rows": 492,
+      "close_collision_checks": 0,
+      "fejer_upper_numeric": 0.22962244056434772,
+      "finite_K": 16,
+      "good_rows": 20,
+      "group_order": 25,
+      "grouped_projection_mass_numeric": 0.12112392234896736,
+      "h": 1,
+      "homogeneous_inverse_grade_norm2_numeric": 1.5024594496729611e-33,
+      "identity_cap_ridge_mass_numeric": 0.11478503975457044,
+      "identity_en_ridge_mass_numeric": 0.10319006516886414,
+      "neutral_input_projection_norm2_numeric": 0.0,
+      "restricted_kernel_row_sum_numeric": 0.12630887530512946,
+      "row_sum_bound_numeric": 1.445
+    },
+    {
+      "B": 1024,
+      "average_cap_ridge_mass_numeric": 0.11634570698668234,
+      "average_en_ridge_mass_numeric": 0.11449971446233201,
+      "calibration_only": true,
+      "charged_rows": 367,
+      "close_collision_checks": 930,
+      "fejer_upper_numeric": 0.22608876933050853,
+      "finite_K": 32,
+      "good_rows": 657,
+      "group_order": 125,
+      "grouped_projection_mass_numeric": 0.11634570698668234,
+      "h": 1,
+      "homogeneous_inverse_grade_norm2_numeric": 1.098939857481614e-33,
+      "identity_cap_ridge_mass_numeric": 0.12880494607620693,
+      "identity_en_ridge_mass_numeric": 0.12022988950239134,
+      "neutral_input_projection_norm2_numeric": 0.0,
+      "restricted_kernel_row_sum_numeric": 0.1954422087719001,
+      "row_sum_bound_numeric": 1.245
+    }
+  ],
+  "status": "exact rational charge identities; numerical ridge calibration; selected identity OPEN"
+}

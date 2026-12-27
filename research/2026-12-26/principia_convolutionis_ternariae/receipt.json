@@ -1,0 +1,129 @@
+{
+  "authentic_rows": 92,
+  "deleted_ternary": "ambiguous",
+  "first_crossing_count": 600,
+  "first_crossing_sha256": "3586e1167240687ab2af5695ea67192545b5445a011f58a836cbd56d94bb1c0c",
+  "gamma_donor_coefficients": 4800,
+  "gamma_sha256": "2d0363fb489b594be2c5969249fdbfb360054191b067105376b40c25451768ea",
+  "gamma_signed_moment_rates": [
+    "1",
+    "3/4",
+    "9/13"
+  ],
+  "holdout_seed_count": 600,
+  "long_word_certificates": [
+    {
+      "A": 26,
+      "birth": 2,
+      "full_sha256": "dc847149c6b284d02a36fce494fd2fe1c349cd9be12661cd9b985690cc3fb7a4",
+      "k": 1,
+      "margin_positive": true,
+      "n": 16
+    },
+    {
+      "A": 102,
+      "birth": 11,
+      "full_sha256": "7d925ff9b03150a5333ca2cb3fa049364cbf83cdffb9072f85b7e36392428efe",
+      "k": 2,
+      "margin_positive": true,
+      "n": 64
+    },
+    {
+      "A": 406,
+      "birth": 92,
+      "full_sha256": "451b136ff335c0ad92cece5de090206156f3ad9bc0bdd34bf912714e3f9feed7",
+      "k": 4,
+      "margin_positive": true,
+      "n": 256
+    },
+    {
+      "A": 1624,
+      "birth": 92,
+      "full_sha256": "070737f48a1f9def00be9a3025e704114e4585d1e865fa493a845e9025ba8f75",
+      "k": 5,
+      "margin_positive": true,
+      "n": 1024
+    },
+    {
+      "A": 3247,
+      "birth": 92,
+      "full_sha256": "2adecd2692989dd14fb2ccb05b0f2bb0fe4fd04661ea7027a4c965ce478df239",
+      "k": 5,
+      "margin_positive": true,
+      "n": 2048
+    }
+  ],
+  "moment_comparisons": 3549,
+  "negative_half_order": "-3/16",
+  "no_crossing_within_250": [],
+  "paired_phase_sha256": "acaba77a5b22d7c1b8038dd217d039fe69510cc6bbbd9492e0bca809ed6d26ec",
+  "same_source_phase_checks": 16,
+  "seed_27": {
+    "A": 59,
+    "agrees": true,
+    "carry": 1100931843921811423,
+    "hi": 5553501505988967477,
+    "k": 2,
+    "lo": 450283768452043891,
+    "margin": 2305843009213693952,
+    "n": 37,
+    "residue": 7,
+    "suffix": [
+      4,
+      3
+    ],
+    "word": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      1,
+      4,
+      2,
+      2,
+      4,
+      3
+    ]
+  },
+  "seed_27_terminal": 23,
+  "signed_negative_control": {
+    "quotient": -1,
+    "residue": 242
+  },
+  "strict_margin_sign_counts": {
+    "positive": 600
+  },
+  "suffix_depth_histogram": {
+    "0": 589,
+    "1": 7,
+    "2": 4
+  },
+  "transfer_comparisons": 7920
+}

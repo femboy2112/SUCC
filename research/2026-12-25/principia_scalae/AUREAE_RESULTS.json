@@ -1,0 +1,387 @@
+{
+  "born": [
+    {
+      "B": 128,
+      "calibration_only": true,
+      "epochs": 128,
+      "exact_return_checks": 128,
+      "good_rows": 128,
+      "harmonics": [
+        1,
+        1
+      ],
+      "lag_checks": 0,
+      "max_epoch_lag_numeric": 0.0,
+      "selected_clock_projection_numeric": 1.0
+    },
+    {
+      "B": 512,
+      "calibration_only": true,
+      "epochs": 237,
+      "exact_return_checks": 512,
+      "good_rows": 512,
+      "harmonics": [
+        -1,
+        2
+      ],
+      "lag_checks": 275,
+      "max_epoch_lag_numeric": 0.7499313452286838,
+      "selected_clock_projection_numeric": 0.9038592208957296
+    },
+    {
+      "B": 1024,
+      "calibration_only": true,
+      "epochs": 393,
+      "exact_return_checks": 1024,
+      "good_rows": 1024,
+      "harmonics": [
+        1,
+        1
+      ],
+      "lag_checks": 631,
+      "max_epoch_lag_numeric": 0.7469051965763344,
+      "selected_clock_projection_numeric": 0.8445308451137268
+    }
+  ],
+  "depth": [
+    {
+      "B": 512,
+      "bad_counts": [
+        {
+          "bad": 0,
+          "depth": 1,
+          "epochs": 186
+        },
+        {
+          "bad": 0,
+          "depth": 2,
+          "epochs": 17
+        },
+        {
+          "bad": 0,
+          "depth": 3,
+          "epochs": 2
+        }
+      ],
+      "depth_histogram": {
+        "3": 512
+      },
+      "exact_fraction_checks": 241
+    },
+    {
+      "B": 4096,
+      "bad_counts": [
+        {
+          "bad": 0,
+          "depth": 1,
+          "epochs": 1491
+        },
+        {
+          "bad": 0,
+          "depth": 2,
+          "epochs": 136
+        },
+        {
+          "bad": 0,
+          "depth": 3,
+          "epochs": 13
+        },
+        {
+          "bad": 0,
+          "depth": 4,
+          "epochs": 2
+        }
+      ],
+      "depth_histogram": {
+        "4": 4096
+      },
+      "exact_fraction_checks": 241
+    },
+    {
+      "B": 32768,
+      "bad_counts": [
+        {
+          "bad": 0,
+          "depth": 1,
+          "epochs": 11916
+        },
+        {
+          "bad": 0,
+          "depth": 2,
+          "epochs": 1083
+        },
+        {
+          "bad": 0,
+          "depth": 3,
+          "epochs": 98
+        },
+        {
+          "bad": 1830,
+          "depth": 4,
+          "epochs": 9
+        },
+        {
+          "bad": 7495,
+          "depth": 5,
+          "epochs": 3
+        }
+      ],
+      "depth_histogram": {
+        "3": 1830,
+        "4": 5665,
+        "5": 25273
+      },
+      "exact_fraction_checks": 241
+    }
+  ],
+  "descent": [
+    {
+      "B": 8192,
+      "bad_parents": 3,
+      "full_parent_intervals": 25,
+      "max_bad_child_fraction": "133/366"
+    },
+    {
+      "B": 32768,
+      "bad_parents": 1,
+      "full_parent_intervals": 104,
+      "max_bad_child_fraction": "0"
+    },
+    {
+      "B": 262144,
+      "bad_parents": 0,
+      "full_parent_intervals": 863,
+      "max_bad_child_fraction": "0"
+    }
+  ],
+  "hostile": [
+    {
+      "B": 128,
+      "all_3_5_11_primary_marks_preserved": true,
+      "ancestor_rejects": true,
+      "born_seed_bits": 981,
+      "error_upper": 2.0493142891922648e-07
+    },
+    {
+      "B": 256,
+      "all_3_5_11_primary_marks_preserved": true,
+      "ancestor_rejects": true,
+      "born_seed_bits": 2080,
+      "error_upper": 5.518139808583456e-08
+    }
+  ],
+  "large_born": [
+    {
+      "B": 65536,
+      "J": 3,
+      "calibration_only": true,
+      "cutoffs": {
+        "5": 3125,
+        "11": 121
+      },
+      "epochs": 2249,
+      "inverse_mean_moduli_numeric": {
+        "0,0": 0.002897247653041404,
+        "0,1": 0.0023723678848663336,
+        "1,0": 0.005958794685728249,
+        "1,1": 1.0
+      },
+      "largest_epoch": 46,
+      "moduli": {
+        "5": 390625,
+        "11": 161051
+      },
+      "selected_clock_projection_numeric": 0.10201816218138479
+    },
+    {
+      "B": 262144,
+      "J": 3,
+      "calibration_only": true,
+      "cutoffs": {
+        "5": 15625,
+        "11": 1331
+      },
+      "epochs": 855,
+      "inverse_mean_moduli_numeric": {
+        "0,0": 0.0008880336737038171,
+        "0,1": 0.0016793154477625079,
+        "1,0": 0.0016812577241813586,
+        "1,1": 1.0
+      },
+      "largest_epoch": 499,
+      "moduli": {
+        "5": 1953125,
+        "11": 1771561
+      },
+      "selected_clock_projection_numeric": 0.009675381794769478
+    }
+  ],
+  "local": {
+    "A": "3887/3",
+    "C": "-2613710/27",
+    "lifts": [
+      {
+        "golden_gaussian_unit": [
+          1,
+          1
+        ],
+        "i5": 2,
+        "k": 1,
+        "ratio11": 1,
+        "ratio11_order": 1,
+        "ratio5": [
+          4,
+          3
+        ],
+        "ratio5_order": 10,
+        "same_clock_joint_order": 10
+      },
+      {
+        "golden_gaussian_unit": [
+          16,
+          16
+        ],
+        "i5": 7,
+        "k": 2,
+        "ratio11": 78,
+        "ratio11_order": 11,
+        "ratio5": [
+          4,
+          18
+        ],
+        "ratio5_order": 50,
+        "same_clock_joint_order": 550
+      },
+      {
+        "golden_gaussian_unit": [
+          91,
+          91
+        ],
+        "i5": 57,
+        "k": 3,
+        "ratio11": 1167,
+        "ratio11_order": 121,
+        "ratio5": [
+          4,
+          43
+        ],
+        "ratio5_order": 250,
+        "same_clock_joint_order": 30250
+      },
+      {
+        "golden_gaussian_unit": [
+          91,
+          91
+        ],
+        "i5": 182,
+        "k": 4,
+        "ratio11": 1167,
+        "ratio11_order": 1331,
+        "ratio5": [
+          254,
+          293
+        ],
+        "ratio5_order": 1250,
+        "same_clock_joint_order": 1663750
+      },
+      {
+        "golden_gaussian_unit": [
+          2591,
+          2591
+        ],
+        "i5": 2057,
+        "k": 5,
+        "ratio11": 45090,
+        "ratio11_order": 14641,
+        "ratio5": [
+          879,
+          293
+        ],
+        "ratio5_order": 6250,
+        "same_clock_joint_order": 91506250
+      },
+      {
+        "golden_gaussian_unit": [
+          15091,
+          15091
+        ],
+        "i5": 14557,
+        "k": 6,
+        "ratio11": 1172447,
+        "ratio11_order": 161051,
+        "ratio5": [
+          10254,
+          3418
+        ],
+        "ratio5_order": 31250,
+        "same_clock_joint_order": 5032843750
+      },
+      {
+        "golden_gaussian_unit": [
+          61966,
+          61966
+        ],
+        "i5": 45807,
+        "k": 7,
+        "ratio11": 10030252,
+        "ratio11_order": 1771561,
+        "ratio5": [
+          41504,
+          65918
+        ],
+        "ratio5_order": 156250,
+        "same_clock_joint_order": 276806406250
+      }
+    ],
+    "v11_C": 1,
+    "v5_C": 1
+  },
+  "spectra": [
+    {
+      "Q11": 11,
+      "Q5": 25,
+      "bound": 16.583123951777,
+      "calibration_only": true,
+      "dc_numeric": 1.0,
+      "max_dft_numeric": 1.0,
+      "period": 1
+    },
+    {
+      "Q11": 11,
+      "Q5": 125,
+      "bound": 37.080992435478315,
+      "calibration_only": true,
+      "dc_numeric": 7.550332863779066e-16,
+      "max_dft_numeric": 5.000000000000001,
+      "period": 5
+    },
+    {
+      "Q11": 121,
+      "Q5": 25,
+      "bound": 55.0,
+      "calibration_only": true,
+      "dc_numeric": 9.930136612989092e-16,
+      "max_dft_numeric": 11.000000000000002,
+      "period": 11
+    },
+    {
+      "Q11": 121,
+      "Q5": 125,
+      "bound": 122.98373876248843,
+      "calibration_only": true,
+      "dc_numeric": 3.6654177513682334e-15,
+      "max_dft_numeric": 55.00000000000001,
+      "period": 55
+    },
+    {
+      "Q11": 121,
+      "Q5": 625,
+      "bound": 275.0,
+      "calibration_only": true,
+      "dc_numeric": 1.8951022480423312e-14,
+      "max_dft_numeric": 275.0,
+      "period": 275
+    }
+  ],
+  "status": "proved local geometry and selected primary cancellation; full selected complement OPEN"
+}

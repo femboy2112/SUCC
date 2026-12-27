@@ -1,0 +1,3178 @@
+{
+  "3": {
+    "full": {
+      "seed": 3,
+      "steps": 2,
+      "peak": 5,
+      "first_desc": [
+        2,
+        1,
+        "-9/16",
+        "5/32"
+      ],
+      "first_floor": [
+        2,
+        1
+      ],
+      "coefficient": [
+        2,
+        1
+      ],
+      "counts": {
+        "1": 1,
+        "4": 1
+      },
+      "bits": 5,
+      "ternary_depth": 2,
+      "native_row": 0,
+      "admissions": [],
+      "primary_digits_admitted": 0,
+      "unit_exchanges": 1,
+      "segments": 1,
+      "equal_depth_carries": 0,
+      "extra_ternary_carry": 0,
+      "max_shadow": "2",
+      "max_shadow_n": 1,
+      "max_a": 4
+    },
+    "window": {
+      "seed": 3,
+      "steps": 2,
+      "peak": 5,
+      "first_desc": [
+        2,
+        1,
+        "-9/16",
+        "5/32"
+      ],
+      "first_floor": [
+        2,
+        1
+      ],
+      "coefficient": [
+        2,
+        1
+      ],
+      "counts": {
+        "1": 1,
+        "4": 1
+      },
+      "bits": 5,
+      "ternary_depth": 2,
+      "native_row": 0,
+      "admissions": [],
+      "primary_digits_admitted": 0,
+      "unit_exchanges": 1,
+      "segments": 1,
+      "equal_depth_carries": 0,
+      "extra_ternary_carry": 0,
+      "max_shadow": "2",
+      "max_shadow_n": 1,
+      "max_a": 4
+    },
+    "segments": [
+      [
+        1,
+        3,
+        1,
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  "7": {
+    "full": {
+      "seed": 7,
+      "steps": 5,
+      "peak": 17,
+      "first_desc": [
+        4,
+        5,
+        "13/64",
+        "73/128"
+      ],
+      "first_floor": [
+        5,
+        1
+      ],
+      "coefficient": [
+        4,
+        5
+      ],
+      "counts": {
+        "1": 2,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "bits": 11,
+      "ternary_depth": 5,
+      "native_row": 0,
+      "admissions": [],
+      "primary_digits_admitted": 0,
+      "unit_exchanges": 2,
+      "segments": 3,
+      "equal_depth_carries": 1,
+      "extra_ternary_carry": 0,
+      "max_shadow": "7/2",
+      "max_shadow_n": 2,
+      "max_a": 4
+    },
+    "window": {
+      "seed": 7,
+      "steps": 5,
+      "peak": 17,
+      "first_desc": [
+        4,
+        5,
+        "13/64",
+        "73/128"
+      ],
+      "first_floor": [
+        5,
+        1
+      ],
+      "coefficient": [
+        4,
+        5
+      ],
+      "counts": {
+        "1": 2,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "bits": 11,
+      "ternary_depth": 2,
+      "native_row": 0,
+      "admissions": [],
+      "primary_digits_admitted": 0,
+      "unit_exchanges": 2,
+      "segments": 3,
+      "equal_depth_carries": 1,
+      "extra_ternary_carry": 0,
+      "max_shadow": "7/2",
+      "max_shadow_n": 2,
+      "max_a": 4
+    },
+    "segments": [
+      [
+        2,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        3,
+        2,
+        1,
+        1,
+        true,
+        0
+      ],
+      [
+        4,
+        3,
+        1,
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  "15": {
+    "full": {
+      "seed": 15,
+      "steps": 5,
+      "peak": 53,
+      "first_desc": [
+        4,
+        5,
+        "-55/128",
+        "65/256"
+      ],
+      "first_floor": [
+        4,
+        5
+      ],
+      "coefficient": [
+        4,
+        5
+      ],
+      "counts": {
+        "1": 3,
+        "5": 1,
+        "4": 1
+      },
+      "bits": 12,
+      "ternary_depth": 5,
+      "native_row": 2,
+      "admissions": [
+        [
+          1,
+          2,
+          {
+            "7": 1,
+            "13": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 2,
+      "unit_exchanges": 3,
+      "segments": 2,
+      "equal_depth_carries": 0,
+      "extra_ternary_carry": 0,
+      "max_shadow": "23/4",
+      "max_shadow_n": 3,
+      "max_a": 5
+    },
+    "window": {
+      "seed": 15,
+      "steps": 5,
+      "peak": 53,
+      "first_desc": [
+        4,
+        5,
+        "-55/128",
+        "65/256"
+      ],
+      "first_floor": [
+        4,
+        5
+      ],
+      "coefficient": [
+        4,
+        5
+      ],
+      "counts": {
+        "1": 3,
+        "5": 1,
+        "4": 1
+      },
+      "bits": 12,
+      "ternary_depth": 2,
+      "native_row": 2,
+      "admissions": [
+        [
+          1,
+          2,
+          {
+            "7": 1,
+            "13": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 2,
+      "unit_exchanges": 3,
+      "segments": 2,
+      "equal_depth_carries": 0,
+      "extra_ternary_carry": 0,
+      "max_shadow": "23/4",
+      "max_shadow_n": 3,
+      "max_a": 5
+    },
+    "segments": [
+      [
+        3,
+        4,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        4,
+        3,
+        1,
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  "23": {
+    "full": {
+      "seed": 23,
+      "steps": 4,
+      "peak": 53,
+      "first_desc": [
+        3,
+        5,
+        "-41/64",
+        "19/128"
+      ],
+      "first_floor": [
+        3,
+        5
+      ],
+      "coefficient": [
+        3,
+        5
+      ],
+      "counts": {
+        "1": 2,
+        "5": 1,
+        "4": 1
+      },
+      "bits": 11,
+      "ternary_depth": 4,
+      "native_row": 2,
+      "admissions": [
+        [
+          1,
+          2,
+          {
+            "7": 1,
+            "13": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 2,
+      "unit_exchanges": 2,
+      "segments": 2,
+      "equal_depth_carries": 0,
+      "extra_ternary_carry": 0,
+      "max_shadow": "7/2",
+      "max_shadow_n": 2,
+      "max_a": 5
+    },
+    "window": {
+      "seed": 23,
+      "steps": 4,
+      "peak": 53,
+      "first_desc": [
+        3,
+        5,
+        "-41/64",
+        "19/128"
+      ],
+      "first_floor": [
+        3,
+        5
+      ],
+      "coefficient": [
+        3,
+        5
+      ],
+      "counts": {
+        "1": 2,
+        "5": 1,
+        "4": 1
+      },
+      "bits": 11,
+      "ternary_depth": 2,
+      "native_row": 2,
+      "admissions": [
+        [
+          1,
+          2,
+          {
+            "7": 1,
+            "13": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 2,
+      "unit_exchanges": 2,
+      "segments": 2,
+      "equal_depth_carries": 0,
+      "extra_ternary_carry": 0,
+      "max_shadow": "7/2",
+      "max_shadow_n": 2,
+      "max_a": 5
+    },
+    "segments": [
+      [
+        2,
+        4,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        3,
+        3,
+        1,
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  "27": {
+    "full": {
+      "seed": 27,
+      "steps": 41,
+      "peak": 3077,
+      "first_desc": [
+        37,
+        23,
+        "487377498754692649/288230376151711744",
+        "1100931843921811423/576460752303423488"
+      ],
+      "first_floor": [
+        40,
+        5
+      ],
+      "coefficient": [
+        37,
+        23
+      ],
+      "counts": {
+        "1": 24,
+        "2": 10,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "bits": 70,
+      "ternary_depth": 41,
+      "native_row": 2,
+      "admissions": [
+        [
+          1,
+          2,
+          {
+            "7": 1,
+            "13": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 2,
+      "unit_exchanges": 24,
+      "segments": 17,
+      "equal_depth_carries": 2,
+      "extra_ternary_carry": 0,
+      "max_shadow": "2976315774260083/8796093022208",
+      "max_shadow_n": 32,
+      "max_a": 5
+    },
+    "window": {
+      "seed": 27,
+      "steps": 41,
+      "peak": 3077,
+      "first_desc": [
+        37,
+        23,
+        "487377498754692649/288230376151711744",
+        "1100931843921811423/576460752303423488"
+      ],
+      "first_floor": [
+        40,
+        5
+      ],
+      "coefficient": [
+        37,
+        23
+      ],
+      "counts": {
+        "1": 24,
+        "2": 10,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "bits": 70,
+      "ternary_depth": 2,
+      "native_row": 2,
+      "admissions": [
+        [
+          1,
+          2,
+          {
+            "7": 1,
+            "13": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 2,
+      "unit_exchanges": 24,
+      "segments": 17,
+      "equal_depth_carries": 2,
+      "extra_ternary_carry": 0,
+      "max_shadow": "2976315774260083/8796093022208",
+      "max_shadow_n": 32,
+      "max_a": 5
+    },
+    "segments": [
+      [
+        1,
+        1,
+        5,
+        0,
+        false,
+        0
+      ],
+      [
+        6,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        7,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        9,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        12,
+        1,
+        4,
+        0,
+        false,
+        0
+      ],
+      [
+        16,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        17,
+        2,
+        3,
+        1,
+        true,
+        0
+      ],
+      [
+        20,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        22,
+        1,
+        6,
+        0,
+        false,
+        0
+      ],
+      [
+        28,
+        2,
+        4,
+        1,
+        false,
+        0
+      ],
+      [
+        32,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        33,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        34,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        35,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        36,
+        2,
+        3,
+        1,
+        true,
+        0
+      ],
+      [
+        39,
+        4,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        40,
+        3,
+        1,
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  "29": {
+    "full": {
+      "seed": 29,
+      "steps": 5,
+      "peak": 29,
+      "first_desc": [
+        1,
+        11,
+        "-1/2",
+        "1/8"
+      ],
+      "first_floor": [
+        1,
+        11
+      ],
+      "coefficient": [
+        1,
+        11
+      ],
+      "counts": {
+        "3": 2,
+        "1": 1,
+        "2": 1,
+        "4": 1
+      },
+      "bits": 13,
+      "ternary_depth": 5,
+      "native_row": 0,
+      "admissions": [],
+      "primary_digits_admitted": 0,
+      "unit_exchanges": 1,
+      "segments": 4,
+      "equal_depth_carries": 1,
+      "extra_ternary_carry": 0,
+      "max_shadow": "5/4",
+      "max_shadow_n": 2,
+      "max_a": 4
+    },
+    "window": {
+      "seed": 29,
+      "steps": 5,
+      "peak": 29,
+      "first_desc": [
+        1,
+        11,
+        "-1/2",
+        "1/8"
+      ],
+      "first_floor": [
+        1,
+        11
+      ],
+      "coefficient": [
+        1,
+        11
+      ],
+      "counts": {
+        "3": 2,
+        "1": 1,
+        "2": 1,
+        "4": 1
+      },
+      "bits": 13,
+      "ternary_depth": 2,
+      "native_row": 0,
+      "admissions": [],
+      "primary_digits_admitted": 0,
+      "unit_exchanges": 1,
+      "segments": 4,
+      "equal_depth_carries": 1,
+      "extra_ternary_carry": 0,
+      "max_shadow": "5/4",
+      "max_shadow_n": 2,
+      "max_a": 4
+    },
+    "segments": [
+      [
+        0,
+        2,
+        2,
+        1,
+        false,
+        0
+      ],
+      [
+        2,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        3,
+        2,
+        1,
+        1,
+        true,
+        0
+      ],
+      [
+        4,
+        3,
+        1,
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  "31": {
+    "full": {
+      "seed": 31,
+      "steps": 39,
+      "peak": 3077,
+      "first_desc": [
+        35,
+        23,
+        "42160357932211691/36028797018963968",
+        "106346764803351611/72057594037927936"
+      ],
+      "first_floor": [
+        38,
+        5
+      ],
+      "coefficient": [
+        35,
+        23
+      ],
+      "counts": {
+        "1": 23,
+        "2": 9,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "bits": 67,
+      "ternary_depth": 39,
+      "native_row": 2,
+      "admissions": [
+        [
+          1,
+          2,
+          {
+            "7": 1,
+            "13": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 2,
+      "unit_exchanges": 23,
+      "segments": 16,
+      "equal_depth_carries": 2,
+      "extra_ternary_carry": 0,
+      "max_shadow": "294830297247017/1099511627776",
+      "max_shadow_n": 30,
+      "max_a": 5
+    },
+    "window": {
+      "seed": 31,
+      "steps": 39,
+      "peak": 3077,
+      "first_desc": [
+        35,
+        23,
+        "42160357932211691/36028797018963968",
+        "106346764803351611/72057594037927936"
+      ],
+      "first_floor": [
+        38,
+        5
+      ],
+      "coefficient": [
+        35,
+        23
+      ],
+      "counts": {
+        "1": 23,
+        "2": 9,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "bits": 67,
+      "ternary_depth": 2,
+      "native_row": 2,
+      "admissions": [
+        [
+          1,
+          2,
+          {
+            "7": 1,
+            "13": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 2,
+      "unit_exchanges": 23,
+      "segments": 16,
+      "equal_depth_carries": 2,
+      "extra_ternary_carry": 0,
+      "max_shadow": "294830297247017/1099511627776",
+      "max_shadow_n": 30,
+      "max_a": 5
+    },
+    "segments": [
+      [
+        4,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        5,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        7,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        10,
+        1,
+        4,
+        0,
+        false,
+        0
+      ],
+      [
+        14,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        15,
+        2,
+        3,
+        1,
+        true,
+        0
+      ],
+      [
+        18,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        20,
+        1,
+        6,
+        0,
+        false,
+        0
+      ],
+      [
+        26,
+        2,
+        4,
+        1,
+        false,
+        0
+      ],
+      [
+        30,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        31,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        32,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        33,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        34,
+        2,
+        3,
+        1,
+        true,
+        0
+      ],
+      [
+        37,
+        4,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        38,
+        3,
+        1,
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  "53": {
+    "full": {
+      "seed": 53,
+      "steps": 2,
+      "peak": 53,
+      "first_desc": [
+        1,
+        5,
+        "-7/8",
+        "1/32"
+      ],
+      "first_floor": [
+        1,
+        5
+      ],
+      "coefficient": [
+        1,
+        5
+      ],
+      "counts": {
+        "5": 1,
+        "4": 1
+      },
+      "bits": 9,
+      "ternary_depth": 2,
+      "native_row": 0,
+      "admissions": [],
+      "primary_digits_admitted": 0,
+      "unit_exchanges": 0,
+      "segments": 2,
+      "equal_depth_carries": 0,
+      "extra_ternary_carry": 0,
+      "max_shadow": "1/8",
+      "max_shadow_n": 1,
+      "max_a": 5
+    },
+    "window": {
+      "seed": 53,
+      "steps": 2,
+      "peak": 53,
+      "first_desc": [
+        1,
+        5,
+        "-7/8",
+        "1/32"
+      ],
+      "first_floor": [
+        1,
+        5
+      ],
+      "coefficient": [
+        1,
+        5
+      ],
+      "counts": {
+        "5": 1,
+        "4": 1
+      },
+      "bits": 9,
+      "ternary_depth": 2,
+      "native_row": 0,
+      "admissions": [],
+      "primary_digits_admitted": 0,
+      "unit_exchanges": 0,
+      "segments": 2,
+      "equal_depth_carries": 0,
+      "extra_ternary_carry": 0,
+      "max_shadow": "1/8",
+      "max_shadow_n": 1,
+      "max_a": 5
+    },
+    "segments": [
+      [
+        0,
+        4,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        1,
+        3,
+        1,
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  "97": {
+    "full": {
+      "seed": 97,
+      "steps": 43,
+      "peak": 3077,
+      "first_desc": [
+        1,
+        73,
+        "0",
+        "1/4"
+      ],
+      "first_floor": [
+        1,
+        73
+      ],
+      "coefficient": [
+        1,
+        73
+      ],
+      "counts": {
+        "2": 11,
+        "1": 24,
+        "3": 4,
+        "4": 3,
+        "5": 1
+      },
+      "bits": 75,
+      "ternary_depth": 43,
+      "native_row": 2,
+      "admissions": [
+        [
+          1,
+          2,
+          {
+            "7": 1,
+            "13": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 2,
+      "unit_exchanges": 24,
+      "segments": 19,
+      "equal_depth_carries": 2,
+      "extra_ternary_carry": 0,
+      "max_shadow": "4099611359668325/17592186044416",
+      "max_shadow_n": 34,
+      "max_a": 5
+    },
+    "window": {
+      "seed": 97,
+      "steps": 43,
+      "peak": 3077,
+      "first_desc": [
+        1,
+        73,
+        "0",
+        "1/4"
+      ],
+      "first_floor": [
+        1,
+        73
+      ],
+      "coefficient": [
+        1,
+        73
+      ],
+      "counts": {
+        "2": 11,
+        "1": 24,
+        "3": 4,
+        "4": 3,
+        "5": 1
+      },
+      "bits": 75,
+      "ternary_depth": 2,
+      "native_row": 2,
+      "admissions": [
+        [
+          1,
+          2,
+          {
+            "7": 1,
+            "13": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 2,
+      "unit_exchanges": 24,
+      "segments": 19,
+      "equal_depth_carries": 2,
+      "extra_ternary_carry": 0,
+      "max_shadow": "4099611359668325/17592186044416",
+      "max_shadow_n": 34,
+      "max_a": 5
+    },
+    "segments": [
+      [
+        0,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        1,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        4,
+        2,
+        4,
+        1,
+        false,
+        0
+      ],
+      [
+        8,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        9,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        11,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        14,
+        1,
+        4,
+        0,
+        false,
+        0
+      ],
+      [
+        18,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        19,
+        2,
+        3,
+        1,
+        true,
+        0
+      ],
+      [
+        22,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        24,
+        1,
+        6,
+        0,
+        false,
+        0
+      ],
+      [
+        30,
+        2,
+        4,
+        1,
+        false,
+        0
+      ],
+      [
+        34,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        35,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        36,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        37,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        38,
+        2,
+        3,
+        1,
+        true,
+        0
+      ],
+      [
+        41,
+        4,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        42,
+        3,
+        1,
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  "871": {
+    "full": {
+      "seed": 871,
+      "steps": 65,
+      "peak": 63665,
+      "first_desc": [
+        22,
+        797,
+        "24414940549/17179869184",
+        "51808559857/34359738368"
+      ],
+      "first_floor": [
+        27,
+        95
+      ],
+      "coefficient": [
+        22,
+        797
+      ],
+      "counts": {
+        "1": 38,
+        "2": 14,
+        "4": 6,
+        "3": 6,
+        "5": 1
+      },
+      "bits": 113,
+      "ternary_depth": 65,
+      "native_row": 3,
+      "admissions": [
+        [
+          1,
+          3,
+          {
+            "7": 1,
+            "11": 1,
+            "13": 1,
+            "17": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 4,
+      "unit_exchanges": 38,
+      "segments": 27,
+      "equal_depth_carries": 4,
+      "extra_ternary_carry": 0,
+      "max_shadow": "5583205/32768",
+      "max_shadow_n": 14,
+      "max_a": 5
+    },
+    "window": {
+      "seed": 871,
+      "steps": 65,
+      "peak": 63665,
+      "first_desc": [
+        22,
+        797,
+        "24414940549/17179869184",
+        "51808559857/34359738368"
+      ],
+      "first_floor": [
+        27,
+        95
+      ],
+      "coefficient": [
+        22,
+        797
+      ],
+      "counts": {
+        "1": 38,
+        "2": 14,
+        "4": 6,
+        "3": 6,
+        "5": 1
+      },
+      "bits": 113,
+      "ternary_depth": 2,
+      "native_row": 3,
+      "admissions": [
+        [
+          1,
+          3,
+          {
+            "7": 1,
+            "11": 1,
+            "13": 1,
+            "17": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 4,
+      "unit_exchanges": 38,
+      "segments": 27,
+      "equal_depth_carries": 4,
+      "extra_ternary_carry": 0,
+      "max_shadow": "5583205/32768",
+      "max_shadow_n": 14,
+      "max_a": 5
+    },
+    "segments": [
+      [
+        2,
+        1,
+        6,
+        0,
+        false,
+        0
+      ],
+      [
+        8,
+        1,
+        6,
+        0,
+        false,
+        0
+      ],
+      [
+        14,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        15,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        16,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        18,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        20,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        21,
+        2,
+        1,
+        1,
+        true,
+        0
+      ],
+      [
+        22,
+        2,
+        2,
+        1,
+        false,
+        0
+      ],
+      [
+        24,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        25,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        26,
+        2,
+        5,
+        1,
+        true,
+        0
+      ],
+      [
+        31,
+        3,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        33,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        36,
+        1,
+        4,
+        0,
+        false,
+        0
+      ],
+      [
+        40,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        41,
+        2,
+        3,
+        1,
+        true,
+        0
+      ],
+      [
+        44,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        46,
+        1,
+        6,
+        0,
+        false,
+        0
+      ],
+      [
+        52,
+        2,
+        4,
+        1,
+        false,
+        0
+      ],
+      [
+        56,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        57,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        58,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        59,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        60,
+        2,
+        3,
+        1,
+        true,
+        0
+      ],
+      [
+        63,
+        4,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        64,
+        3,
+        1,
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  "6171": {
+    "full": {
+      "seed": 6171,
+      "steps": 96,
+      "peak": 325133,
+      "first_desc": [
+        36,
+        3215,
+        "144264584558484323/144115188075855872",
+        "426664909971681269/288230376151711744"
+      ],
+      "first_floor": [
+        53,
+        97
+      ],
+      "coefficient": [
+        36,
+        3215
+      ],
+      "counts": {
+        "1": 54,
+        "2": 25,
+        "3": 10,
+        "4": 5,
+        "6": 1,
+        "5": 1
+      },
+      "bits": 165,
+      "ternary_depth": 96,
+      "native_row": 3,
+      "admissions": [
+        [
+          1,
+          3,
+          {
+            "7": 1,
+            "11": 1,
+            "13": 1,
+            "17": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 4,
+      "unit_exchanges": 54,
+      "segments": 42,
+      "equal_depth_carries": 4,
+      "extra_ternary_carry": 0,
+      "max_shadow": "74927363116601677434981724551775566862015793/348449143727040986586495598010130648530944",
+      "max_shadow_n": 87,
+      "max_a": 6
+    },
+    "window": {
+      "seed": 6171,
+      "steps": 96,
+      "peak": 325133,
+      "first_desc": [
+        36,
+        3215,
+        "144264584558484323/144115188075855872",
+        "426664909971681269/288230376151711744"
+      ],
+      "first_floor": [
+        53,
+        97
+      ],
+      "coefficient": [
+        36,
+        3215
+      ],
+      "counts": {
+        "1": 54,
+        "2": 25,
+        "3": 10,
+        "4": 5,
+        "6": 1,
+        "5": 1
+      },
+      "bits": 165,
+      "ternary_depth": 2,
+      "native_row": 3,
+      "admissions": [
+        [
+          1,
+          3,
+          {
+            "7": 1,
+            "11": 1,
+            "13": 1,
+            "17": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 4,
+      "unit_exchanges": 54,
+      "segments": 42,
+      "equal_depth_carries": 4,
+      "extra_ternary_carry": 0,
+      "max_shadow": "74927363116601677434981724551775566862015793/348449143727040986586495598010130648530944",
+      "max_shadow_n": 87,
+      "max_a": 6
+    },
+    "segments": [
+      [
+        1,
+        1,
+        5,
+        0,
+        false,
+        0
+      ],
+      [
+        6,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        7,
+        2,
+        5,
+        1,
+        true,
+        0
+      ],
+      [
+        12,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        15,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        17,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        19,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        20,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        22,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        23,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        26,
+        2,
+        6,
+        1,
+        false,
+        0
+      ],
+      [
+        32,
+        2,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        33,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        34,
+        2,
+        1,
+        1,
+        true,
+        0
+      ],
+      [
+        35,
+        2,
+        4,
+        1,
+        false,
+        0
+      ],
+      [
+        39,
+        3,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        41,
+        2,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        42,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        44,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        47,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        48,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        49,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        52,
+        5,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        53,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        54,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        57,
+        2,
+        4,
+        1,
+        false,
+        0
+      ],
+      [
+        61,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        62,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        64,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        67,
+        1,
+        4,
+        0,
+        false,
+        0
+      ],
+      [
+        71,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        72,
+        2,
+        3,
+        1,
+        true,
+        0
+      ],
+      [
+        75,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        77,
+        1,
+        6,
+        0,
+        false,
+        0
+      ],
+      [
+        83,
+        2,
+        4,
+        1,
+        false,
+        0
+      ],
+      [
+        87,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        88,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        89,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        90,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        91,
+        2,
+        3,
+        1,
+        true,
+        0
+      ],
+      [
+        94,
+        4,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        95,
+        3,
+        1,
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  "837799": {
+    "full": {
+      "seed": 837799,
+      "steps": 195,
+      "peak": 991661525,
+      "first_desc": [
+        66,
+        638255,
+        "28591438674568969833991448361493/20282409603651670423947251286016",
+        "66844542173808668153956757491489/40564819207303340847894502572032"
+      ],
+      "first_floor": [
+        137,
+        28847
+      ],
+      "coefficient": [
+        66,
+        638255
+      ],
+      "counts": {
+        "1": 114,
+        "2": 47,
+        "7": 1,
+        "3": 20,
+        "4": 11,
+        "5": 2
+      },
+      "bits": 329,
+      "ternary_depth": 195,
+      "native_row": 4,
+      "admissions": [
+        [
+          1,
+          4,
+          {
+            "5": 1,
+            "7": 1,
+            "11": 1,
+            "13": 1,
+            "17": 1,
+            "29": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 6,
+      "unit_exchanges": 114,
+      "segments": 81,
+      "equal_depth_carries": 8,
+      "extra_ternary_carry": 0,
+      "max_shadow": "3401022931829/1073741824",
+      "max_shadow_n": 26,
+      "max_a": 7
+    },
+    "window": {
+      "seed": 837799,
+      "steps": 195,
+      "peak": 991661525,
+      "first_desc": [
+        66,
+        638255,
+        "28591438674568969833991448361493/20282409603651670423947251286016",
+        "66844542173808668153956757491489/40564819207303340847894502572032"
+      ],
+      "first_floor": [
+        137,
+        28847
+      ],
+      "coefficient": [
+        66,
+        638255
+      ],
+      "counts": {
+        "1": 114,
+        "2": 47,
+        "7": 1,
+        "3": 20,
+        "4": 11,
+        "5": 2
+      },
+      "bits": 329,
+      "ternary_depth": 2,
+      "native_row": 5,
+      "admissions": [
+        [
+          1,
+          4,
+          {
+            "5": 1,
+            "7": 1,
+            "11": 1,
+            "13": 1,
+            "17": 1,
+            "29": 1
+          }
+        ],
+        [
+          21,
+          5,
+          {
+            "19": 1,
+            "37": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 8,
+      "unit_exchanges": 114,
+      "segments": 81,
+      "equal_depth_carries": 8,
+      "extra_ternary_carry": 0,
+      "max_shadow": "3401022931829/1073741824",
+      "max_shadow_n": 26,
+      "max_a": 7
+    },
+    "segments": [
+      [
+        2,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        4,
+        1,
+        4,
+        0,
+        false,
+        0
+      ],
+      [
+        8,
+        1,
+        7,
+        0,
+        false,
+        0
+      ],
+      [
+        15,
+        1,
+        8,
+        0,
+        false,
+        0
+      ],
+      [
+        23,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        26,
+        6,
+        2,
+        2,
+        false,
+        0
+      ],
+      [
+        28,
+        2,
+        8,
+        1,
+        false,
+        0
+      ],
+      [
+        36,
+        2,
+        3,
+        1,
+        false,
+        0
+      ],
+      [
+        39,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        41,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        43,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        45,
+        1,
+        4,
+        0,
+        false,
+        0
+      ],
+      [
+        49,
+        2,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        50,
+        3,
+        5,
+        0,
+        false,
+        0
+      ],
+      [
+        55,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        56,
+        2,
+        1,
+        1,
+        true,
+        0
+      ],
+      [
+        57,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        58,
+        1,
+        4,
+        0,
+        false,
+        0
+      ],
+      [
+        62,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        63,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        64,
+        2,
+        1,
+        1,
+        true,
+        0
+      ],
+      [
+        65,
+        2,
+        4,
+        1,
+        false,
+        0
+      ],
+      [
+        69,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        70,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        71,
+        1,
+        5,
+        0,
+        false,
+        0
+      ],
+      [
+        76,
+        2,
+        3,
+        1,
+        false,
+        0
+      ],
+      [
+        79,
+        2,
+        3,
+        1,
+        false,
+        0
+      ],
+      [
+        82,
+        2,
+        6,
+        1,
+        false,
+        0
+      ],
+      [
+        88,
+        1,
+        4,
+        0,
+        false,
+        0
+      ],
+      [
+        92,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        93,
+        2,
+        2,
+        1,
+        true,
+        0
+      ],
+      [
+        95,
+        1,
+        6,
+        0,
+        false,
+        0
+      ],
+      [
+        101,
+        2,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        102,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        104,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        107,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        108,
+        1,
+        4,
+        0,
+        false,
+        0
+      ],
+      [
+        112,
+        4,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        113,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        114,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        117,
+        1,
+        4,
+        0,
+        false,
+        0
+      ],
+      [
+        121,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        122,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        123,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        124,
+        3,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        127,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        129,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        131,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        132,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        133,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        134,
+        2,
+        1,
+        1,
+        true,
+        0
+      ],
+      [
+        135,
+        2,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        136,
+        2,
+        4,
+        1,
+        false,
+        0
+      ],
+      [
+        140,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        141,
+        2,
+        3,
+        1,
+        true,
+        0
+      ],
+      [
+        144,
+        2,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        145,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        146,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        147,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        148,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        149,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        152,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        153,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        154,
+        2,
+        1,
+        1,
+        true,
+        0
+      ],
+      [
+        155,
+        1,
+        5,
+        0,
+        false,
+        0
+      ],
+      [
+        160,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        161,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        163,
+        1,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        166,
+        1,
+        4,
+        0,
+        false,
+        0
+      ],
+      [
+        170,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        171,
+        2,
+        3,
+        1,
+        true,
+        0
+      ],
+      [
+        174,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        176,
+        1,
+        6,
+        0,
+        false,
+        0
+      ],
+      [
+        182,
+        2,
+        4,
+        1,
+        false,
+        0
+      ],
+      [
+        186,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        187,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        188,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        189,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        190,
+        2,
+        3,
+        1,
+        true,
+        0
+      ],
+      [
+        193,
+        4,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        194,
+        3,
+        1,
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  "1048575": {
+    "full": {
+      "seed": 1048575,
+      "steps": 61,
+      "peak": 2324522933,
+      "first_desc": [
+        34,
+        970741,
+        "19042774184112777/9007199254740992",
+        "39422765178040969/18014398509481984"
+      ],
+      "first_floor": [
+        35,
+        91007
+      ],
+      "coefficient": [
+        34,
+        970741
+      ],
+      "counts": {
+        "1": 33,
+        "5": 3,
+        "2": 14,
+        "3": 5,
+        "4": 5,
+        "6": 1
+      },
+      "bits": 117,
+      "ternary_depth": 61,
+      "native_row": 4,
+      "admissions": [
+        [
+          1,
+          4,
+          {
+            "5": 1,
+            "7": 1,
+            "11": 1,
+            "13": 1,
+            "17": 1,
+            "29": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 6,
+      "unit_exchanges": 33,
+      "segments": 28,
+      "equal_depth_carries": 5,
+      "extra_ternary_carry": 1,
+      "max_shadow": "1161999323/262144",
+      "max_shadow_n": 19,
+      "max_a": 6
+    },
+    "window": {
+      "seed": 1048575,
+      "steps": 61,
+      "peak": 2324522933,
+      "first_desc": [
+        34,
+        970741,
+        "19042774184112777/9007199254740992",
+        "39422765178040969/18014398509481984"
+      ],
+      "first_floor": [
+        35,
+        91007
+      ],
+      "coefficient": [
+        34,
+        970741
+      ],
+      "counts": {
+        "1": 33,
+        "5": 3,
+        "2": 14,
+        "3": 5,
+        "4": 5,
+        "6": 1
+      },
+      "bits": 117,
+      "ternary_depth": 2,
+      "native_row": 5,
+      "admissions": [
+        [
+          1,
+          4,
+          {
+            "5": 1,
+            "7": 1,
+            "11": 1,
+            "13": 1,
+            "17": 1,
+            "29": 1
+          }
+        ],
+        [
+          13,
+          5,
+          {
+            "19": 1,
+            "37": 1
+          }
+        ]
+      ],
+      "primary_digits_admitted": 8,
+      "unit_exchanges": 33,
+      "segments": 28,
+      "equal_depth_carries": 5,
+      "extra_ternary_carry": 1,
+      "max_shadow": "1161999323/262144",
+      "max_shadow_n": 19,
+      "max_a": 6
+    },
+    "segments": [
+      [
+        19,
+        4,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        20,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        22,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        23,
+        4,
+        2,
+        2,
+        true,
+        1
+      ],
+      [
+        25,
+        2,
+        1,
+        1,
+        false,
+        0
+      ],
+      [
+        26,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        27,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        28,
+        2,
+        1,
+        1,
+        true,
+        0
+      ],
+      [
+        29,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        30,
+        1,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        32,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        33,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        34,
+        4,
+        7,
+        2,
+        true,
+        1
+      ],
+      [
+        41,
+        2,
+        2,
+        1,
+        false,
+        0
+      ],
+      [
+        43,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        44,
+        5,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        45,
+        3,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        46,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        47,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        48,
+        2,
+        2,
+        1,
+        true,
+        0
+      ],
+      [
+        50,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        51,
+        3,
+        2,
+        0,
+        false,
+        0
+      ],
+      [
+        53,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        54,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        55,
+        3,
+        3,
+        0,
+        false,
+        0
+      ],
+      [
+        58,
+        1,
+        1,
+        0,
+        false,
+        0
+      ],
+      [
+        59,
+        2,
+        1,
+        1,
+        true,
+        0
+      ],
+      [
+        60,
+        3,
+        1,
+        0,
+        false,
+        0
+      ]
+    ]
+  }
+}

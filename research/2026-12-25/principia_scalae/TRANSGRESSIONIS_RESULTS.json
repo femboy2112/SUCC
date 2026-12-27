@@ -1,0 +1,261 @@
+{
+  "N": 4096,
+  "joint_modulus": "22381686524890868175",
+  "rows": [
+    {
+      "C": "148719/2097152",
+      "M": 15,
+      "MC": "2230785/2097152",
+      "d": 1,
+      "diagonal_lower_MC": "15/4096",
+      "distinct": 15,
+      "filtration": [
+        {
+          "collision": "2824545/8388608",
+          "conditional_excess": "85027/8388608",
+          "conditional_survival": "2824545/8388608",
+          "modulus": 3,
+          "q": 3
+        },
+        {
+          "collision": "148719/2097152",
+          "conditional_excess": "9989/188303",
+          "conditional_survival": "198292/941515",
+          "modulus": 15,
+          "q": 5
+        }
+      ],
+      "off_diagonal": "148207/2096640",
+      "prime_powers": [
+        3,
+        5
+      ]
+    },
+    {
+      "C": "34997/8388608",
+      "M": 255,
+      "MC": "8924235/8388608",
+      "d": 2,
+      "diagonal_lower_MC": "255/4096",
+      "distinct": 255,
+      "filtration": [
+        {
+          "collision": "2796761/8388608",
+          "conditional_excess": "1675/8388608",
+          "conditional_survival": "2796761/8388608",
+          "modulus": 3,
+          "q": 3
+        },
+        {
+          "collision": "280243/4194304",
+          "conditional_excess": "5669/2796761",
+          "conditional_survival": "560486/2796761",
+          "modulus": 15,
+          "q": 5
+        },
+        {
+          "collision": "34997/8388608",
+          "conditional_excess": "34463/560486",
+          "conditional_survival": "34997/560486",
+          "modulus": 255,
+          "q": 17
+        }
+      ],
+      "off_diagonal": "523/133120",
+      "prime_powers": [
+        3,
+        5,
+        17
+      ]
+    },
+    {
+      "C": "4075/8388608",
+      "M": 4095,
+      "MC": "16687125/8388608",
+      "d": 3,
+      "diagonal_lower_MC": "4095/4096",
+      "distinct": 2593,
+      "filtration": [
+        {
+          "collision": "466637/4194304",
+          "conditional_excess": "5429/4194304",
+          "conditional_survival": "466637/4194304",
+          "modulus": 9,
+          "q": 9
+        },
+        {
+          "collision": "94115/4194304",
+          "conditional_excess": "3938/466637",
+          "conditional_survival": "94115/466637",
+          "modulus": 45,
+          "q": 5
+        },
+        {
+          "collision": "14251/4194304",
+          "conditional_excess": "806/13445",
+          "conditional_survival": "14251/94115",
+          "modulus": 315,
+          "q": 7
+        },
+        {
+          "collision": "4075/8388608",
+          "conditional_excess": "24473/28502",
+          "conditional_survival": "4075/28502",
+          "modulus": 4095,
+          "q": 13
+        }
+      ],
+      "off_diagonal": "2027/8386560",
+      "prime_powers": [
+        9,
+        5,
+        7,
+        13
+      ]
+    },
+    {
+      "C": "1087/4194304",
+      "M": 65535,
+      "MC": "71236545/4194304",
+      "d": 4,
+      "diagonal_lower_MC": "65535/4096",
+      "distinct": 3970,
+      "filtration": [
+        {
+          "collision": "2796565/8388608",
+          "conditional_excess": "1087/8388608",
+          "conditional_survival": "2796565/8388608",
+          "modulus": 3,
+          "q": 3
+        },
+        {
+          "collision": "280277/4194304",
+          "conditional_excess": "1241/559313",
+          "conditional_survival": "560554/2796565",
+          "modulus": 15,
+          "q": 5
+        },
+        {
+          "collision": "17321/4194304",
+          "conditional_excess": "14180/280277",
+          "conditional_survival": "17321/280277",
+          "modulus": 255,
+          "q": 17
+        },
+        {
+          "collision": "1087/4194304",
+          "conditional_excess": "262038/17321",
+          "conditional_survival": "1087/17321",
+          "modulus": 65535,
+          "q": 257
+        }
+      ],
+      "off_diagonal": "1/66560",
+      "prime_powers": [
+        3,
+        5,
+        17,
+        257
+      ]
+    },
+    {
+      "C": "2059/8388608",
+      "M": 1048575,
+      "MC": "2159015925/8388608",
+      "d": 5,
+      "diagonal_lower_MC": "1048575/4096",
+      "distinct": 4085,
+      "filtration": [
+        {
+          "collision": "174903/524288",
+          "conditional_excess": "421/524288",
+          "conditional_survival": "174903/524288",
+          "modulus": 3,
+          "q": 3
+        },
+        {
+          "collision": "1777/131072",
+          "conditional_excess": "2797/174903",
+          "conditional_survival": "7108/174903",
+          "modulus": 75,
+          "q": 25
+        },
+        {
+          "collision": "12403/8388608",
+          "conditional_excess": "22705/113728",
+          "conditional_survival": "12403/113728",
+          "modulus": 825,
+          "q": 11
+        },
+        {
+          "collision": "593/2097152",
+          "conditional_excess": "61129/12403",
+          "conditional_survival": "2372/12403",
+          "modulus": 25575,
+          "q": 31
+        },
+        {
+          "collision": "2059/8388608",
+          "conditional_excess": "82047/2372",
+          "conditional_survival": "2059/2372",
+          "modulus": 1048575,
+          "q": 41
+        }
+      ],
+      "off_diagonal": "11/8386560",
+      "prime_powers": [
+        3,
+        25,
+        11,
+        31,
+        41
+      ]
+    },
+    {
+      "C": "2049/8388608",
+      "M": 17895697,
+      "MC": "36668283153/8388608",
+      "d": 7,
+      "diagonal_lower_MC": "17895697/4096",
+      "distinct": 4095,
+      "filtration": [
+        {
+          "collision": "291961/8388608",
+          "conditional_excess": "78261/8388608",
+          "conditional_survival": "291961/8388608",
+          "modulus": 29,
+          "q": 29
+        },
+        {
+          "collision": "4337/4194304",
+          "conditional_excess": "81021/291961",
+          "conditional_survival": "8674/291961",
+          "modulus": 1247,
+          "q": 43
+        },
+        {
+          "collision": "1055/4194304",
+          "conditional_excess": "114878/4337",
+          "conditional_survival": "1055/4337",
+          "modulus": 140911,
+          "q": 113
+        },
+        {
+          "collision": "2049/8388608",
+          "conditional_excess": "258113/2110",
+          "conditional_survival": "2049/2110",
+          "modulus": 17895697,
+          "q": 127
+        }
+      ],
+      "off_diagonal": "1/8386560",
+      "prime_powers": [
+        29,
+        43,
+        113,
+        127
+      ]
+    }
+  ],
+  "scope": "exact finite rational-prefix computations, diagonal pairs included; no normality claim"
+}
