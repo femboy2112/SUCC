@@ -158,12 +158,44 @@ def build(root: Path) -> dict:
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
-    parser.add_argument("--output", type=Path, default=Path("docs/math_memory/CLAIM_CATALOG.json"))
+    parser.add_argument("--output", type=Path, help="catalog output only")
+    parser.add_argument("--status", action="store_true", help="generate source status and five frontier pages")
+    parser.add_argument("--lookup", help="retrieve one status with incoming relations, qualify ambiguous IDs")
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument("--write", action="store_true")
     selection.add_argument("--check", action="store_true")
     selection.add_argument("--stdout", action="store_true")
     args = parser.parse_args(argv)
+    if args.status or args.lookup:
+        if args.output or (args.lookup and (args.write or args.check or args.stdout)):
+            parser.error("status paths are fixed and lookups are read-only")
+        if __package__:
+            from .source_status import build_status, frontier_pages, lookup, render_status
+        else:
+            from source_status import build_status, frontier_pages, lookup, render_status
+        try:
+            data = build_status(args.root, build(args.root))
+            if args.lookup:
+                print(_canonical_json(lookup(args.root, data, args.lookup)), end="")
+                return 0
+        except ValueError as error:
+            parser.error(str(error))
+        outputs = {"docs/status/STATUS.json": render_status(data), **frontier_pages(data)}
+        if args.stdout:
+            sys.stdout.write(outputs["docs/status/STATUS.json"])
+            return 0
+        failed = False
+        for rel, rendered in outputs.items():
+            output = args.root / rel
+            if args.write:
+                output.parent.mkdir(parents=True, exist_ok=True)
+                output.write_bytes(rendered.encode("utf-8"))
+            if args.check and (not output.is_file() or output.read_bytes() != rendered.encode("utf-8")):
+                print(f"STALE/MISSING status output: {rel}", file=sys.stderr)
+                failed = True
+        print(_canonical_json(data["coverage"]), end="")
+        return int(failed)
+    args.output = args.output or Path("docs/math_memory/CLAIM_CATALOG.json")
     data = build(args.root)
     render = _canonical_json(data)
     output = args.output if args.output.is_absolute() else args.root / args.output
