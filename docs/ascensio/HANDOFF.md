@@ -2,9 +2,11 @@
 
 [Read the construction](README.md) · [Check scope and next work](LEDGER.md) · [Open the archive audit](../integration/ascensio/README.md)
 
-Start at `08c107e1c8d963841d947a23213c4764640798c1` (#1014). The intake through #1133 contains 119 research heads. [Drafted as #1134](https://github.com/femboy2112/SUCC/pull/1134), the archival batch is pinned at `56aa9afacd8af8ec486c0ce21d60540a43ec02ad`. It joins the nine maximal tips, retains the raw proof status of each manuscript, and isolates the pingpong and vacuum test imports. Historical source receipts required a separate status CLI. See [the replayable graph](../integration/ascensio/DAG.json) for source and comparison SHAs. Fetch the full history before using the registry or archive verifier.
+Start at `08c107e1c8d963841d947a23213c4764640798c1` (#1014). The intake through #1133 contains 119 research heads. [Drafted as #1134](https://github.com/femboy2112/SUCC/pull/1134), the first archival comparison was `56aa9afacd8af8ec486c0ce21d60540a43ec02ad`. It joins the nine maximal tips, retains the raw proof status of each manuscript, and isolates the pingpong and vacuum test imports. Historical source receipts required a separate status CLI. See [the replayable graph](../integration/ascensio/DAG.json) for source and comparison SHAs. Fetch the full history before using the registry or archive verifier.
 
-The second batch is built directly on this pinned archive. Its research objects are indexed as `ASCENSIO` in [SOURCES.tsv](../principia/SOURCES.tsv). The [treatise](README.md) is the entry point for future agents. Keep the marked path along with every reduced or transformed representation. The proof ledger links from hypotheses to hostile controls and open tasks.
+Full discovery exposed one more cross-date import collision. See the [harness review](../integration/ascensio/README.md) for the 15 errors, two-way replay and donor checksum scope. The corrected archive at 3ebdeeb39d5e0995e390d5ee734afe140127f21d is incorporated into this and all subsequent batches. Use the final merge receipts for the tested heads.
+
+The second batch retains its original research pin on the initial archive. Its research objects are indexed as `ASCENSIO` in [SOURCES.tsv](../principia/SOURCES.tsv). The [treatise](README.md) is the entry point for future agents. Keep the marked path along with every reduced or transformed representation. The proof ledger links from hypotheses to hostile controls and open tasks.
 
 ## Evidence at intake
 
