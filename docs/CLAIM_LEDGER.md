@@ -2418,3 +2418,13 @@ Research-only: [proofs and construction](../research/2026-12-26/principia_conflu
 - CR-04 PROVED LOCAL / EXACT FINITE: exact compressed inverse bank and disjoint CRT cylinder weights; a set containing any least counterexample has upper relative odd density at most 91685075/3221225472 for the stated finite depth10/cap32 bank. No universal termination or exceptional-integer exclusion claimed.
 - CR-05–07 PROVED LOCAL: fixed expanding-word finite repeat bound; moving pole/odd complement pressure excluding a specified aperiodic deepening schedule; subcritical independent reference and exact selected likelihood identity. Selected all-time control remains OPEN.
 - CR-X1/X2 REFUTED: finite source description alone implies uniform elapsed schedule bound; fixed finite zero phase implies exact merger. CR-F OPEN: exhaust all least-candidate cylinders or prove selected moment decay; no RH or Haar transfer assumed.
+
+
+## 2026-12-26 — PRINCIPIA RECIPROCITATIS CAUSALIS (child of #1104)
+
+Research-only: [proofs](../research/2026-12-26/principia_reciprocitatis_causalis/README.md), [mixed carry](../research/2026-12-26/principia_reciprocitatis_causalis/CARRY.md), [crossing](../research/2026-12-26/principia_reciprocitatis_causalis/CROSSING.md), [claims](../research/2026-12-26/principia_reciprocitatis_causalis/CLAIMS.md), [frontier](../research/2026-12-26/principia_reciprocitatis_causalis/FRONTIER.md), [validation](../research/2026-12-26/principia_reciprocitatis_causalis/VALIDATION.md).
+
+- RC-01–03 PROVED LOCAL: faithful common ball, unread quotient exhaustion, all smaller-source departure channels before saturation, prefix-preserving ternary pole peeling, exact finite unit-group optimizer for complete branch inverse fibre with preserved prefix. Stable local minima need not descend forward.
+- RC-04/04b PROVED LOCAL: native invertible chronological Gamma pulses, bipolar co-terminal projective seam, signed bounded CRT Talisman, actual sister Pascalianae common-cut overflow and separate high quotients.
+- RC-05–07 PROVED LOCAL / EXACT FINITE: mixed-radix uniform-reference moment filtration, unique fixed adjacent-boundary pole -1, moving bipolar source pole order, sufficient first crossing inequality. 549999 finite crossing observations, 7531 distinct local merger witnesses in two finite windows; 77 additional beyond cut zero. No universal selected estimate.
+- RC-X1–X3 REFUTED in specified domains: unread exhaustion implies vacuum; one complete inverse branch always resolves growth; matched finite peeling improves parent density bound (zero additional exclusions at N10/K32/h1). RC-F OPEN: selected suffix escape across finite departure channels or all-time selected carry-pressure. No Collatz/RH/normality promotion.
