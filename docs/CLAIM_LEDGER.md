@@ -2730,3 +2730,303 @@ and [scoped claims](../research/2026-12-26/principia_polorum_regenerativorum/CLA
   receipt regeneration. **OPEN** cofinal critical debt control for
   escape, nontrivial cycles without divisibility restrictions, and
   exclusion of all positive stabilized nonroot least candidates.
+
+## Addendum: PRINCIPIA COHAERENTIAE CYCLOTOMICAE (2026-12-25)
+
+[CC-01–03](../research/2026-12-25/principia_cohaerentiae_cyclotomicae/README.md)
+derive 11/13 nonsplit/split twelve-torus correspondence (not a
+twin-prime primality theorem), the golden point's septenary return
+at 13 with all higher orders, a native local 13-log extension and
+full signed three-primary birth/force/complement records. CG-06's
+65 factor is source-specific by exact signed mutation. CC-04 proves
+density-one actual depth at 13 by nested literal birth epochs.
+CC-05–07 give true selected 5/11/13 incomplete sums with
+linear twists (one shared 120-class split; two depth-reduction
+steps), finite report/common-age Gamma mixing and partial inverse
+rigidity on the near-conic quadratic comparison class. CC-08 proves
+an unconditional gap from perfect primitive 12/24 completed-phase
+lock via the exact radix recurrence, with explicit periodic
+countercontrol to universal vanishing. APHEXI (sister #1061) finite
+reports integrated without lending unrestricted full-depth state.
+CC-09 actual absolutely selected orthogonal cofactor/current,
+analytic carry, π normality and twin-prime infinitude remain OPEN.
+[Local ledger](../research/2026-12-25/principia_cohaerentiae_cyclotomicae/CLAIMS.md).
+
+### PRINCIPIA COMPENSATIONIS TRIPLICIS (2026-12-26; research only)
+
+CT-01–03 extend literal signed primary depth and pure selected
+linear-twisted sums from 5/11/13 to every fixed bank of primes ≥5,
+obtaining averaged conditional product-bin Haar on legal chronological
+birth/report cells, with actual shallow clocks and all signed carry.
+CT-04 gives the exact three-port orthogonal contrast and discrepancy
+bound: bounded additive proper-subset compensation cannot sustain
+the selected response. CT-04b freezes the actual monotone Gamma
+receiver in an explicit wide-width regime, reducing positive native
+energy to the triple interaction of the complementary phase alone.
+CT-05 refutes pairwise-Haar sufficiency (exact response 1/2) and the
+late-envelope/finite-primary shortcut (single foreign restart with
+strictly sub-saturated primitive periodic response, rejected by GA-01's
+absolute predecessor audit). Sister RNU, GA, AP, AU, GEMINITATIS and
+TRANSITUS kept read-only. CT-06 true zero-origin signed triple
+coefficient exhaustion, actual full exposure cancellation, π normality
+and twin-prime infinitude remain OPEN.
+[Local ledger](../research/2026-12-26/principia_compensationis_triplicis/CLAIMS.md).
+
+### PRINCIPIA HOROLOGIORUM CONIUGATORUM (2026-12-26; research only)
+
+HC-01 derives exact conjugate 17/19 norm/split clock cardinalities
+16/18 and 18/20, the 2×5 quotient at 19, and shared sign plus
+square-norm seam carries. HC-02 proves the native golden 17 return
+order nine and exceptional depth-two 19 return, giving an index-19
+chronological formal subgroup. HC-03 preserves all 19 branch
+seams and withholds invalid unit normalization there. HC-04
+adds actual 17/19 primary registers to the complete 5/11/13
+Talisman ledger. HC-05 sharpens selected finite-bank bounds;
+HC-06 proves four/five-port projection transport and refutes
+unbounded fixed-bank exhaustion alone by one projectively
+consistent sub-saturated control. HC-07 derives a finite oriented
+observer-relative 2/3 clock and native 2/3/5 sign-carry bridge;
+no canonical ordering of Z3 asserted. HC-08 absolute numerator
+defect coupling, genuine selected cancellation, π normality and
+twin-prime infinitude remain OPEN.
+[Local ledger](../research/2026-12-26/principia_horologiorum_coniugatorum/CLAIMS.md).
+
+### PRINCIPIA DEFECTUS CHRONOLOGICI (2026-12-26; research only)
+
+DC-01 couples the actual complementary cofactor to HC-02's
+missing 19-adic direction using the specified anchored formal
+line. DC-02 derives exact absolute/phase-normalized numerator
+defects from NC H,m,k,theta and all five signed primary registers,
+retaining the extra 19 digit and winding. DC-03 gives the
+affine injection and native two nine-cycles; 2×5 sign/winding
+carry yields c mod19 via 20≡1. DC-04 proves exact angular
+defect digit reconstruction, predecessor cone contraction and
+Gamma comparison bound. DC-05 telescopes the completed defect
+with analytic seams into an exact endpoint word at sufficient
+19 precision. DC-06 gives a normality-equivalent boundary-carry
+Fourier criterion with the correct finite 16-symbol reference
+(not uniform 19 residues). DC-07 refutes absolute-defect-only
+exhaustion at any fixed precision using a matched-force
+foreign restart and preserves the stronger angular discriminator.
+Actual selected endpoint-carry cancellation, global normality
+and twin-prime infinitude remain OPEN.
+[Local ledger](../research/2026-12-26/principia_defectus_chronologici/CLAIMS.md).
+
+### PRINCIPIA APERTURAE ANCESTRALIS (2026-12-26; research only)
+
+AA-01 resolves the absolute boundary as an exact coboundary,
+leaving the full angular winding. AA-02–04 prove an actual
+five-primary growing extra-deep-carry/phase bin law by uniform
+augmented conductor differencing and conditional Fejér completion,
+with explicit precision schedule and proper-subset exclusion.
+No identification with full DC defect. AA-05 sharpens the
+raw born-envelope capacity to log M_u=(6+o(1))u via PNT-AP.
+AA-06 classifies same-force foreign observers as affine frame
+translations, earliest legal cut from dyadic and odd birth
+marks, fixed rational normality invariance and exact separation
+by unbounded absolute defect precision. AA-07 refutes uniform
+finite backward-audit cancellation by longer shell-dependent
+periodic frame comparisons; 512-shell control passes 256
+backward audits and matched absolute precision but not the
+full origin. AA-08 full authentic angular/base-16 π normality
+and twin-prime infinitude remain OPEN. No imported changes.
+[Local ledger](../research/2026-12-26/principia_aperturae_ancestralis/CLAIMS.md).
+
+### PRINCIPIA RIGIDITATIS ANGULARIS (2026-12-26; research only)
+
+RA-01 separates every fixed rational phase-changing frame by
+two completed angular endpoints at adequate matched absolute
+precision. RA-02 transports the true five-primary-plus-full-residual
+joining with explicit epoch seams. RA-03 proves a conditional
+expanding diagonal ladder bound: sublogarithmic full six-way
+interaction energy on all growing-carry shells suffices for base-16
+π normality; the actual estimate remains OPEN. A proper-marginal
+Haar invariant joining with nonzero coherent diagonal refutes
+deduction from primary mixing alone. RA-04 obtains native Gamma
+fleet dissipation in a logarithmic age regime conditional on the
+same estimate. RA-05 gives exact negative-zeta Green and word-grid
+energy corrections. RA-06 derives the authentic primitive four-pole
+source energy at every order as ordinary negative zeta plus a
+quadratic conductor-eight negative L-value, recovering the inherited
+65/12 normalization. Full actual angular exhaustion, π normality
+and twin-prime infinitude remain OPEN. No imported changes.
+[Local ledger](../research/2026-12-26/principia_rigiditatis_angularis/CLAIMS.md).
+
+### PRINCIPIA SOLENOIDIS ADELICI (2026-12-26; research only)
+
+SA-01 proves endogenous literal prime-power births and the minimal
+historical conductor; 29 is demanded before 23. SA-02 constructs
+the prime-to-6 CRT torsion tower in the 2/3/real solenoid and proves
+dense completion and finite spectral windows, keeping winding and
+the complete complementary history. SA-03 derives the exact
+normalized top-power numerator fingerprint: four mod-8 sheets
+reduce to compressed original BBP and companion signed series.
+SA-04 shows log(M_N/den U_N)=O(N/log N) and actual log den U_N
+=(6+o(1))N via PNT/PNT-AP, rather than merely envelope growth.
+SA-05 shrinks the all-top matched shadow lattice to
+M_N/rad(M_N) denominator and proves conditional word discrimination.
+SA-06 separates exact vs statistical bank schedules, proves the
+finite-sample TV barrier and exact migration ledger; coherent
+projective diagonal control excludes marginal-only reasoning.
+Actual selected Gamma exhaustion and π normality remain OPEN.
+[Local ledger](../research/2026-12-26/principia_solenoidis_adelici/CLAIMS.md).
+
+### PRINCIPIA GEMINORUM RESONANTIAE (2026-12-26; research only)
+
+GR-01 classifies the unique two-step reversed-valuation preserved
+positive gap (2,1)/(1,2), gap two, with only 25 and 27 advancing
+by four in two odd steps. GR-02 derives common shifted carrier
+9/8 and exact finite coherence runway, allowing arbitrarily long
+finite growing pairs. GR-03 proves the unique c=4 literal BBP
+four-address seam 25,27,29,31 with births 4,7,4,8, and preserves
+both exact Collatz words. GR-04 gives marked birth-chart conjugacy
+and general affine word gap law. GR-05 derives exact adjacent-swap
+2/3 valuations and excludes a lone longer-word swap preserving
+gap two; multi-swap cancellation and infinite selected dynamics
+remain OPEN. No identification of these finite objects with
+physical gravity, π normality or a proof of Collatz convergence.
+[Local ledger](../research/2026-12-26/principia_geminorum_resonantiae/CLAIMS.md).
+
+### PRINCIPIA ORIGAMATIS ARITHMETICI (2026-12-26; research only)
+
+OA-01 classifies every odd inverse sibling fiber as an exact
+affine root-template copy and marks the earliest inverse-terminal
+multiple-of-3 anchor. OA-02 derives the real/binary/ternary root
+charts, ternary isometric clock and signed B/S commutator.
+OA-03 proves exact doubled-runway and unique immediate B-to-S
+conversion, with a scoped 3/4 odd-seed inductive reduction.
+OA-04 proves anchor 3 is UNIQUE for the specified short conversion
+7,15→13,53 on the sibling fiber of 5. OA-05 classifies the complete
+inverse B-to-S fold family by v3(2z+1), including the three exact
+pairs over z=13 and the unique per-depth ternary phase class.
+OA-06 gives a complete marked finite common-terminal word catalogue,
+and shows each finite legal word appears on positive root-basin
+trajectories (not full basin coverage). OA-07 proves the minimum
+3^l protected fold index, depth centers and prime-order admission
+stride; binary depth obstruction and source marks retained.
+Higher-exit compensation, global Collatz and π normality OPEN.
+[Local ledger](../research/2026-12-26/principia_origamatis_arithmetici/CLAIMS.md).
+
+### PRINCIPIA CONVOLUTIONIS CAUSALIS (2026-12-26) — CCa-01–08
+Research-only continuation of #1093 exact parent d77140867124215020bc0b893c7ba89464b6d976. [Proofs, definitions and limits](../research/2026-12-26/principia_convolutionis_causalis/README.md); [claim ledger](../research/2026-12-26/principia_convolutionis_causalis/CLAIMS.md); [validation](../research/2026-12-26/principia_convolutionis_causalis/VALIDATION.md).
+- CCa-01/02 PROVED LOCAL: faithful marked carry convolution, twisted Leibniz word derivation, exact positive integer graph sewing and chronological transposition.
+- CCa-03/04 PROVED LOCAL: reciprocal GC finite order at Collatz b=3 and exact positive independent-cut defect; common cut average preserves the actual carry. Do not equate BBP and Collatz bases.
+- CCa-05 PROVED LOCAL: rational affine prescribed arrows and coherent cut pullback on authentic TL marked BBP rows, retaining four lanes and full lifts. Not a selected dynamical conjugacy.
+- CCa-06 PROVED LOCAL: signed convolution margin, optimal fixed-(n,A) carry extrema, quantized legal lattice descent window. CCa-06X REFUTED: arbitrary coefficient<1 alone suffices for real descent (165→167 with A=27,n=17). First coefficient crossing not refuted or proved universally.
+- CCa-07 PROVED LOCAL: binary cylinder Gamma law q=1/2, necessary exponential no-descent density bound, uniform horizon refuted by arbitrary long depth-one runways. Not a selected-orbit law; raw carry mean diverges.
+- CCa-08 PROVED LOCAL: authentic same-source signed Talisman aperture D_N>2H recovers a bounded margin, sharp worst case. CCa-F OPEN: every selected x>1 eventually has positive margin or a valid smaller common-terminal representative. No proof of Collatz or normality.
+
+### PRINCIPIA FRACTALIS ADELICI (2026-12-26) — LV-01/02, RV-01/02, FA-01–04
+Research-only continuation of #1093 exact parent c7137336d14a8ef9a7771c200b96dd7299d59a6a. [Proofs, definitions and limits](../research/2026-12-26/principia_fractalis_adelici/README.md), [claims](../research/2026-12-26/principia_fractalis_adelici/CLAIMS.md), [validation](../research/2026-12-26/principia_fractalis_adelici/VALIDATION.md).
+- LV-01/02 PROVED LOCAL: all-2 compensated vacuum, exact centered q=3/4 Gamma floor, finite sufficient descent, binary/ternary vacuum padding and defect localization. Eventual selected crossing equivalent to Collatz termination, not proved.
+- RV-01/02 PROVED LOCAL: exact renormalized affine real flow and twisted carry composition; rational periodic points have correct 2-adic itineraries. Real contraction alone cannot establish integer convergence (19/5→31/5→49/5→19/5).
+- FA-01/02 PROVED LOCAL: full marked adelic affine transport and branchwise product Haar preservation; binary source future and ternary terminal past reconstructions. Missing p>=5 origins not generated by word; no continuous real lift extending integer diagonals; no unmarked quotient integer reconstruction.
+- FA-03 PROVED LOCAL: finite CRT precision exchange and conserved width/modulus ratio, exact marked inverse and authentic paired Talisman prime admission. No uniform selected escape or conjecture proof.
+- FA-04 PROVED LOCAL: finite-alphabet binary self-similar fractal and dimension via exact inverse similarities; plotted adelic projection is finite and not an invariant planar dimension claim. FA-F OPEN: prove selected diagonal positive-integer escape/descent retaining all marks.
+
+#### Cycle-aperture follow-up (FA-05/06, 2026-12-26)
+[Paper proof and exact receipts](../research/2026-12-26/principia_fractalis_adelici/CYCLE_APERTURE.md), [cycle receipt](../research/2026-12-26/principia_fractalis_adelici/cycle_receipt.json). PROVED LOCAL: rational periodic denominator always coprime6; every all-above-vacuum cycle satisfies 3^n<2^A<4^n. Exact first obstructing lengths 7/9/12 at 23/29/31 and explicit candidates evading all earlier primes; factor23 cancels in the 29 candidate. Genuine Talisman source births 29/23/31 at rows4/6/8, distinct from cycle-length ordering. Arbitrary prime-power denominator cofinality proved using words with only valves1/2 and signed adjacent transposition; no selected integer convergence or arbitrary-bank evasion inferred.
+
+
+### PRINCIPIA ITERATIONIS GAMMAE (2026-12-26) — IG-01–11
+Research-only child of #1093 exact parent a23f38194bb3b695d630694637d7c8f43ee4ac70. Consolidates CIRCULATIONIS FRACTALIS and CONJUGATIONIS GAMMAE. [Proofs](../research/2026-12-26/principia_iterationis_gammae/README.md), [whole marked sheets](../research/2026-12-26/principia_iterationis_gammae/SHEETS.md), [analytic obstructions](../research/2026-12-26/principia_iterationis_gammae/ANALYTIC.md), [claims](../research/2026-12-26/principia_iterationis_gammae/CLAIMS.md), [validation](../research/2026-12-26/principia_iterationis_gammae/VALIDATION.md), [hole contract](../research/2026-12-26/principia_iterationis_gammae/FRONTIER.md).
+- IG-01–03 PROVED LOCAL: homogeneous Gamma feedback, exact relative aperture / Oily carry, binary prefix operator correction and common vacuum series in Q2. Capped ternary observations TESTED MODEL only; no arbitrary local origins inferred.
+- IG-04 PROVED LOCAL: normalized energy balance, deterministic distinct-prefix ninth-power descent certificate and bounded reciprocal log correction. Positive normalized limit equivalent to hitting1; no proof it is positive.
+- IG-05/06 PROVED LOCAL: fixed-label complex transport and exact limit classification, unmarked macroscopic no-go, finite logarithmic cylinder-window coupling and shell density-one descent bound (classical stopping-time territory).
+- IG-07/08 PROVED LOCAL: Haar-only fractional moment contraction, stationary perpetuity finite fractional/infinite first moment, triangular holomorphic polynomial modes. No integer exceptional-set exclusion.
+- IG-09–11 PROVED LOCAL: conditional analytic radius/meromorphy classification, binary natural-boundary dichotomy via classical Polya–Carlson, weighted history rationality, exact stationary Laplace logarithmic singularity. IG-X1–4 REFUTED with receipts; IG-F OPEN selected integer quotient/escape bridge. No Collatz proof.
+
+
+### PRINCIPIA GRADUUM ARITHMETICORUM (2026-12-26) — GA-01–06
+Research-only continuation of #1097, exact parent fc6a013ed528de4181c65474773fa1f681a65386. [Proofs](../research/2026-12-26/principia_graduum_arithmeticorum/README.md), [prime mass and RH](../research/2026-12-26/principia_graduum_arithmeticorum/PRIMES.md), [claim ledger](../research/2026-12-26/principia_graduum_arithmeticorum/CLAIMS.md), [exact controls](../research/2026-12-26/principia_graduum_arithmeticorum/VALIDATION.md).
+- GA-01–03 PROVED LOCAL: signed rank Gamma active dissipation on faithful full-support atomic measure, inverse-precision Hölder criterion with exact selected tilted likelihood and finite shell error, signed cube transport and higher-rank vacuum. GA-04: authentic odd Talisman cofinality, retained dyadic CRT, positive fractional spectral cost and exponentially accurate moving aperture.
+- GA-05–06 PROVED LOCAL (GA-06 uses external RH): prime-power visibility of survival, exact Jordan divisor mass, smoothed bulk asymptotic with square-root-power error. RH calibration is not selected divisor correlation. GA-X1–3 REFUTED: universal fixed-bank monotonicity, uniform raw contraction, automatic higher-rank reference dissipation. GA-F OPEN: selected inverse-precision or survival bound; no Collatz proof. 55 available parent/new tests passed; full checkout/CI not replayed.
+
+
+### PRINCIPIA TRANSITIONIS RAMORUM (2026-12-26) — TR-01–09
+Research-only child of #1100 exact parent 0419c60dbadcf0babdd38ba025e090f3a734202e. [Branch proofs](../research/2026-12-26/principia_transitionis_ramorum/README.md), [prime Talisman](../research/2026-12-26/principia_transitionis_ramorum/PRIMES.md), [selected renewal and frontier](../research/2026-12-26/principia_transitionis_ramorum/ENSEMBLE.md), [claims](../research/2026-12-26/principia_transitionis_ramorum/CLAIMS.md), [validation](../research/2026-12-26/principia_transitionis_ramorum/VALIDATION.md).
+- TR-01–04 PROVED LOCAL (classical Steiner for strict one-block sign): exact branch words/matrices, bipolar Gamma and normalized switch/branch Lyapunov, coefficient-crossing descent and distinct cubic rounding debt, rail merger and least-counterexample sieve at most 1/12 relative density. TR-05–06: authentic prime-phase transport, shared prime turnover, finite complete divisibility witness and cofinal near-critical cylinders.
+- TR-07–09 PROVED LOCAL: exact selected inverse-precision and distinct-slope tilt, subcritical Haar reference, sharp moment/domain obstruction, finite-shell descent and moving aperture. TR-X1–2 refuted raw uniform contraction/shallow alias; TR-F OPEN selected all-time moment/least-candidate bridge. 62 available tests passed; full repo/CI not replayed; no Collatz proof.
+
+
+## 2026-12-26 — PRINCIPIA CONFLUENTIAE RAMORUM (child of #1102)
+
+Research-only: [proofs and construction](../research/2026-12-26/principia_confluentiae_ramorum/README.md), [pole pressure and selected gap](../research/2026-12-26/principia_confluentiae_ramorum/POLES.md), [claim ledger](../research/2026-12-26/principia_confluentiae_ramorum/CLAIMS.md), [validation](../research/2026-12-26/principia_confluentiae_ramorum/VALIDATION.md), [open frontier](../research/2026-12-26/principia_confluentiae_ramorum/FRONTIER.md).
+
+- CR-01–03 PROVED LOCAL: sharp bipolar complete-branch two-rate contraction; exact ternary word-image lattices and directed smaller-source mergers; projective Gamma/Talisman seam with signed residual and bounded CRT reconstruction, retaining both histories.
+- CR-04 PROVED LOCAL / EXACT FINITE: exact compressed inverse bank and disjoint CRT cylinder weights; a set containing any least counterexample has upper relative odd density at most 91685075/3221225472 for the stated finite depth10/cap32 bank. No universal termination or exceptional-integer exclusion claimed.
+- CR-05–07 PROVED LOCAL: fixed expanding-word finite repeat bound; moving pole/odd complement pressure excluding a specified aperiodic deepening schedule; subcritical independent reference and exact selected likelihood identity. Selected all-time control remains OPEN.
+- CR-X1/X2 REFUTED: finite source description alone implies uniform elapsed schedule bound; fixed finite zero phase implies exact merger. CR-F OPEN: exhaust all least-candidate cylinders or prove selected moment decay; no RH or Haar transfer assumed.
+
+
+## 2026-12-26 — PRINCIPIA RECIPROCITATIS CAUSALIS (child of #1104)
+
+Research-only: [proofs](../research/2026-12-26/principia_reciprocitatis_causalis/README.md), [mixed carry](../research/2026-12-26/principia_reciprocitatis_causalis/CARRY.md), [crossing](../research/2026-12-26/principia_reciprocitatis_causalis/CROSSING.md), [claims](../research/2026-12-26/principia_reciprocitatis_causalis/CLAIMS.md), [frontier](../research/2026-12-26/principia_reciprocitatis_causalis/FRONTIER.md), [validation](../research/2026-12-26/principia_reciprocitatis_causalis/VALIDATION.md).
+
+- RC-01–03 PROVED LOCAL: faithful common ball, unread quotient exhaustion, all smaller-source departure channels before saturation, prefix-preserving ternary pole peeling, exact finite unit-group optimizer for complete branch inverse fibre with preserved prefix. Stable local minima need not descend forward.
+- RC-04/04b PROVED LOCAL: native invertible chronological Gamma pulses, bipolar co-terminal projective seam, signed bounded CRT Talisman, actual sister Pascalianae common-cut overflow and separate high quotients.
+- RC-05–07 PROVED LOCAL / EXACT FINITE: mixed-radix uniform-reference moment filtration, unique fixed adjacent-boundary pole -1, moving bipolar source pole order, sufficient first crossing inequality. 549999 finite crossing observations, 7531 distinct local merger witnesses in two finite windows; 77 additional beyond cut zero. No universal selected estimate.
+- RC-X1–X3 REFUTED in specified domains: unread exhaustion implies vacuum; one complete inverse branch always resolves growth; matched finite peeling improves parent density bound (zero additional exclusions at N10/K32/h1). RC-F OPEN: selected suffix escape across finite departure channels or all-time selected carry-pressure. No Collatz/RH/normality promotion.
+
+
+## 2026-12-26 — PRINCIPIA POLORUM VIRTUALIUM (child of #1109)
+
+Research-only: [proofs](../research/2026-12-26/principia_polorum_virtualium/README.md), [claims](../research/2026-12-26/principia_polorum_virtualium/CLAIMS.md), [frontier](../research/2026-12-26/principia_polorum_virtualium/FRONTIER.md), [validation](../research/2026-12-26/principia_polorum_virtualium/VALIDATION.md).
+
+- VP-01–03 PROVED LOCAL: inverse rail ternary isometry; unique virtual zero; root-only ordinary integer phase; exact marked selected phase and TC anchor transport; word-conditioned phase aperture, signed Gamma and Talisman CRT with wraps and Pascal common-cut carries retained.
+- VP-04–06 PROVED: finite escape or root from every nonexceptional stationary ternary ball; nonterminating convergent positive orbit must converge to -1; exact exceptional exit order and doubly exponential depth/height lower bound for permanent confinement; necessary zero-density exits and unbounded exit valuations conditional on nonterminating convergence. Expanding confined complete branches exist at every finite depth; no uniform decay at a fixed aperture.
+- VP-07 EXACT FINITE: 2184 chart inversions, 12000 real edges and anchor bridges, 180000 payload tests, five hostile CRT controls; 89 source-mirror tests pass. VP-F OPEN: nonconvergence and sparse high-height regeneration. No universal Collatz/RH/normality promotion.
+
+
+## 2026-12-26 — PRINCIPIA DUALITATIS OBSERVATORIS (child of #1111)
+
+Research-only: [proofs](../research/2026-12-26/principia_dualitatis_observatoris/README.md), [claims](../research/2026-12-26/principia_dualitatis_observatoris/CLAIMS.md), [frontier](../research/2026-12-26/principia_dualitatis_observatoris/FRONTIER.md), [validation](../research/2026-12-26/principia_dualitatis_observatoris/VALIDATION.md).
+
+- DO-01–03 PROVED: exact rail quotient, marked accelerated partial isometries and unitary carrier chart; unmarked counting-space accelerated pushforward is nonclosable; marked terminal/carry reconstruction, sharp binary carry-prefix aperture and exact multiplicity; two-step ternary assist. Scoped causal holography, not physical or compression claim.
+- DO-04–05 PROVED: exact same-(n,A,terminal residue) maximal carry dominance, prefix closure, full count/max DP, adjacent clock exchange; exponentially thinning binary-Haar language with upper natural density zero of stable seeds. No implication of universal integer exclusion or termination for each removed source.
+- DO-06–07 PROVED LOCAL / EXACT FINITE: decreasing source-conditioned quotient projections, strong-limit root criterion equivalent to Collatz, no operator-norm convergence; invertible native Gamma, bipolar, Oily phase, born Talisman CRT and complete cut tape. 96 source-mirror tests pass; 42147 prefix checks, 5251 independent DP cell checks, 4860 merger checks. DO-F OPEN: pointwise exclusion of positive nonroot least candidates from surviving language. No Collatz/RH/normality promotion.
+
+
+## 2026-12-26 — PRINCIPIA MAXIMITATIS CAUSALIS (child of #1117)
+
+Research-only: [proofs](../research/2026-12-26/principia_maximitatis_causalis/README.md), [claims](../research/2026-12-26/principia_maximitatis_causalis/CLAIMS.md), [frontier](../research/2026-12-26/principia_maximitatis_causalis/FRONTIER.md), [validation](../research/2026-12-26/principia_maximitatis_causalis/VALIDATION.md).
+
+- MC-01–03 PROVED: full signed odd lattice, signed virtual-pole transport and max/min extremality, raised-prefix block aperture; exact all-clock min-magnitude inverse-depth envelope, min clock A0<=4n−2, min-clock dominance outside two central sheets, universal winning clock cap 6n−2. Positive 251→1 clock-order refutation. Negative edges never certify positive descent.
+- MC-04 PROVED: complete signed DP, exact equality of half-line stable densities, no missing high-clock tail; sharper fractional Hölder exponential reference bound, central inverse-minimum spine after saturation. At n=8 complete exclusion density 23741/32768. Pointwise stable-positive exclusion remains open.
+- MC-05–06 PROVED LOCAL MODEL/EXACT FINITE: base solenoid kills diagonal integer information; signed deck section/cocycle, rank-four Gaussian–Eisenstein solenoid, native GT/PCC ring/phase/covariant Gamma, born ramified carry CRT and signed Talisman with cuts retained. 103 source-mirror tests pass, exact receipt reproduced. MC-F OPEN. No universal Collatz/RH/normality promotion, no physical holography.
+
+
+## 2026-12-26 — PRINCIPIA GRADATIONIS FERMIONICAE (child of #1119)
+
+Research-only: [proofs](../research/2026-12-26/principia_gradationis_fermionicae/README.md), [claims](../research/2026-12-26/principia_gradationis_fermionicae/CLAIMS.md), [frontier](../research/2026-12-26/principia_gradationis_fermionicae/FRONTIER.md), [validation](../research/2026-12-26/principia_gradationis_fermionicae/VALIDATION.md).
+
+- GF-01–03 PROVED: exact signed integer cut cube, oriented CAR, carry insertion and seam, Fibonacci charge and complete-cube supertrace. GF-03 REFUTED unconditional compressed CAR: explicit A=3 cycle-filter counterexample, exact selection boundary defect.
+- GF-04 PROVED LOCAL / EXACT FINITE: common-clock rational covariant Fibonacci Gamma, native signed MC/Oily/Talisman tapes; born CRT and phase alias control, all carry retained.
+- GF-05–06 PROVED: reciprocal oriented solenoid zeta, distinct formal signed integer cycle zeta, exact period-clock cap and protected extremal Fibonacci debt coefficient; every nonroot cycle has E=55n−34A>0. No analytic continuation, no universal Collatz/RH claim. GF-F OPEN: sourcewise selected boundary coercivity. 107 source-mirror tests pass; 38,888 CAR checks, 250,952 complete period-window words.
+
+
+## 2026-12-26 — PRINCIPIA ELECTRODYNAMICES ARITHMETICAE (child of #1122)
+
+Research-only: [proofs](../research/2026-12-26/principia_electrodynamices_arithmeticae/README.md), [claims](../research/2026-12-26/principia_electrodynamices_arithmeticae/CLAIMS.md), [hole contract](../research/2026-12-26/principia_electrodynamices_arithmeticae/HOLE_CONTRACT.md), [frontier](../research/2026-12-26/principia_electrodynamices_arithmeticae/FRONTIER.md), [validation](../research/2026-12-26/principia_electrodynamices_arithmeticae/VALIDATION.md).
+
+- ED-01–03 PROVED: born phase connection and equal-harmonic flat no-go; mixed carry square curvature 2(lambda_j-lambda_i) Delta_i C/d, cofinal ternary birth and lossless CRT; dressed CAR defect (bare CAR retained), debt-neutral hopping and nonzero fixed-number loop.
+- ED-04 PROVED LOCAL: static covariant Fibonacci Gamma, time-dependent prefix commutator counterexample, native signed full MC/GF/Talisman tape.
+- ED-05–06 PROVED MODEL: declared graph/compact rotors, integer Gauss sector and exact charge-preserving dynamics, real Green energy plus integer cycle-lattice correction; strict triangle gap 1/3 vs 1/2. 1,023 square checks, 2,046 hops, 81 independent triangle charge checks. ED-F OPEN graph/harmonic selection, physical QED, atomic spectra, Collatz/RH. No physical gauge field inferred from phase choices.
+
+
+## 2026-12-26 — PRINCIPIA ATOMORUM ARITHMETICORUM (child of #1124)
+
+Research-only: [proofs](../research/2026-12-26/principia_atomorum_arithmeticorum/README.md), [claims](../research/2026-12-26/principia_atomorum_arithmeticorum/CLAIMS.md), [hole contract](../research/2026-12-26/principia_atomorum_arithmeticorum/HOLE_CONTRACT.md), [frontier](../research/2026-12-26/principia_atomorum_arithmeticorum/FRONTIER.md), [validation](../research/2026-12-26/principia_atomorum_arithmeticorum/VALIDATION.md).
+
+- AT-01–02 PROVED MODEL/EXACT: rooted neutral chronological path, integer Gauss flux and square-partition excitation shells, exact finite occupation-cap polynomial and stabilization. No physical atomic shell labels.
+- AT-03–04 PROVED MODEL: native Gamma-lag ED Wilson hopping, conserved Fibonacci debt, explicit uniform perturbation band counts/gaps and fixed-N,q,d compact-resolvent occupation limit with finite Ritz certificate. Not the same integer across clocks.
+- AT-05–06 PROVED EXACT/CONDITIONAL: Talisman 3-state spectral splitting with exact rational eigenvalue isolation; fixed weight cofinal aperture flattens; DT anomaly-neutral rank identity and root higher-energy counterexample, neutral convexity not ionization. 116 research source-mirror tests pass; 2,046 Gauss-shell states, 2,046 gauge hops, 65 finite shell polynomials. AT-F OPEN native geometry/chemistry, Collatz/RH. No physical equivalence claim.
+
+
+## 2026-12-26 — PRINCIPIA VACUI EPISTEMICI (child of #1126)
+
+Research-only: [proofs](../research/2026-12-26/principia_vacui_epistemici/README.md), [claims](../research/2026-12-26/principia_vacui_epistemici/CLAIMS.md), [hole contract](../research/2026-12-26/principia_vacui_epistemici/HOLE_CONTRACT.md), [frontier](../research/2026-12-26/principia_vacui_epistemici/FRONTIER.md), [validation](../research/2026-12-26/principia_vacui_epistemici/VALIDATION.md).
+
+- VE-01–03 PROVED: exact reciprocal aperture/product formula and carry, atomic Bayesian posterior closure and finite cumulative surprise for every positive-mass atom regardless of termination, Haar evidence martingale/mixture bound and atomic singularity, finite advice cost. Arbitrarily long growing positive rail control.
+- VE-04–05 PROVED: exact endpoint-fibre label cost, complete signed reconstruction and causal normalized innovation; native Gamma and born Talisman CRT preserve complete forcing and predicted/actual histories.
+- VE-06–07 PROVED LOCAL/MODULAR: CRT ports leak residues and exact public mark may disclose witness; common-deck representation sigma completeness, special soundness and perfect honest-verifier simulation. Toy deliberately insecure; external range and binding conditions needed for integer relation. Explicit full-cylinder modular alias refutes integer soundness without range. 121 source-mirror tests, 16,383 complete words, 16,807 matched challenge/nonce transcript controls. VE-F OPEN native pointwise computation budget, production ZK, Collatz/RH. No physical proof claim.
