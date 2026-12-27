@@ -1,0 +1,9 @@
+# Validation — 2026-12-26
+- Local source mirror, not Git checkout. Parent #1111 verified by GitHub compare; six local executable dependency blob hashes matched remote parent. Read native CUCC, CCa, IG, VP, RC and pinned sisters PCC (#1110), LC, PP. No archived source changes.
+- Baseline 89 available inherited tests passed. 96/96 after seven new tests (unittest discovery test_principia_*.py). Full monorepo CI/provenance/foundations scripts unavailable in the partial mirror; not claimed.
+- Exact receipt generated twice, byte-identical. 8,192 one-step inverse-rail checks and independent finite cutoff counts; cutoff B=16383 maximum fibre count 7.
+- 3,472 holographic boundary round trips, 3,472 endpoint mutation rejects, 42,147 prefix-depth tests, 3,412 ambiguous residue cells counted exactly. Independent direct composition enumerator agrees with optimized DP on 5,251 cells through n=6, A<=17.
+- DP through n=9,A<=32: 208,215 occupied cells at layer nine; exact same-diagonal excluded density 0.49873351608403027 (decimal reference only). Every count compared with binomial shape total. Finite cap remainder UNKNOWN. Stronger analytic DO-05 is proved without enumeration.
+- 4,860 co-terminal reconstruction comparisons with deterministic held-out word choices and q=0,1,2^70+19. Three explicit 113/85 equal-diagonal aliases and 48 strict witnesses archived; uniformity for every nonnegative q follows algebraically. Adjacent clock transfers tested independently.
+- 33 complete Gamma/Talisman samples (11 seeds, lengths 2,5,9), native signed binary/ternary reconstruction, odd-mask alias, cut overflow and virtual-pole phase/wrap rows. Exact quotient projection energy on 255 uniform seeds at 13 cuts; no independence or actual chosen-orbit statistics assumed.
+- Exact polynomial/exponent proofs and hostile controls are scoped in README; no proof of pointwise stable language exclusion or general physical holography.
