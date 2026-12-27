@@ -1,0 +1,325 @@
+{
+  "status": "PASS: finite exact gates, no global closure asserted",
+  "translated_debt_defect_3": 2,
+  "root_cospans": 397,
+  "paid_moments": {
+    "epoch": 61,
+    "jets": [
+      0,
+      16,
+      280
+    ],
+    "bound": 280
+  },
+  "finite_jet_alias": {
+    "238140": 1,
+    "0": -1
+  },
+  "short_witnesses": [
+    {
+      "N": 8,
+      "support": [
+        [
+          10,
+          -1
+        ],
+        [
+          26,
+          1
+        ]
+      ],
+      "first_jet": 16
+    },
+    {
+      "N": 30,
+      "support": [
+        [
+          42,
+          -1
+        ],
+        [
+          106,
+          1
+        ]
+      ],
+      "first_jet": 64
+    },
+    {
+      "N": 100,
+      "support": [
+        [
+          106,
+          1
+        ],
+        [
+          170,
+          -1
+        ]
+      ],
+      "first_jet": -64
+    },
+    {
+      "N": 1000,
+      "support": [
+        [
+          1706,
+          1
+        ],
+        [
+          2730,
+          -1
+        ]
+      ],
+      "first_jet": -1024
+    },
+    {
+      "N": 10000,
+      "support": [
+        [
+          10922,
+          -1
+        ],
+        [
+          27306,
+          1
+        ]
+      ],
+      "first_jet": 16384
+    }
+  ],
+  "rational_splitting": [
+    {
+      "copies": 1,
+      "l1": "2",
+      "l2_squared": "2"
+    },
+    {
+      "copies": 2,
+      "l1": "2",
+      "l2_squared": "1"
+    },
+    {
+      "copies": 5,
+      "l1": "2",
+      "l2_squared": "2/5"
+    },
+    {
+      "copies": 10,
+      "l1": "2",
+      "l2_squared": "1/5"
+    },
+    {
+      "copies": 50,
+      "l1": "2",
+      "l2_squared": "1/25"
+    },
+    {
+      "copies": 200,
+      "l1": "2",
+      "l2_squared": "1/100"
+    }
+  ],
+  "rail_jump_blocks": 5,
+  "reserve_minima": [
+    {
+      "k": 1,
+      "minimum": 3,
+      "word_length": 1,
+      "horizon": 1
+    },
+    {
+      "k": 2,
+      "minimum": 7,
+      "word_length": 2,
+      "horizon": 4
+    },
+    {
+      "k": 3,
+      "minimum": 15,
+      "word_length": 3,
+      "horizon": 8
+    },
+    {
+      "k": 4,
+      "minimum": 27,
+      "word_length": 5,
+      "horizon": 11
+    },
+    {
+      "k": 5,
+      "minimum": 27,
+      "word_length": 6,
+      "horizon": 15
+    },
+    {
+      "k": 6,
+      "minimum": 27,
+      "word_length": 9,
+      "horizon": 19
+    },
+    {
+      "k": 7,
+      "minimum": 27,
+      "word_length": 11,
+      "horizon": 22
+    },
+    {
+      "k": 8,
+      "minimum": 27,
+      "word_length": 12,
+      "horizon": 26
+    },
+    {
+      "k": 9,
+      "minimum": 27,
+      "word_length": 14,
+      "horizon": 30
+    },
+    {
+      "k": 10,
+      "minimum": 27,
+      "word_length": 15,
+      "horizon": 33
+    },
+    {
+      "k": 11,
+      "minimum": 27,
+      "word_length": 16,
+      "horizon": 37
+    },
+    {
+      "k": 12,
+      "minimum": 27,
+      "word_length": 20,
+      "horizon": 40
+    },
+    {
+      "k": 13,
+      "minimum": 27,
+      "word_length": 22,
+      "horizon": 44
+    },
+    {
+      "k": 14,
+      "minimum": 27,
+      "word_length": 24,
+      "horizon": 48
+    },
+    {
+      "k": 15,
+      "minimum": 27,
+      "word_length": 25,
+      "horizon": 51
+    },
+    {
+      "k": 16,
+      "minimum": 27,
+      "word_length": 26,
+      "horizon": 55
+    },
+    {
+      "k": 17,
+      "minimum": 27,
+      "word_length": 27,
+      "horizon": 59
+    },
+    {
+      "k": 18,
+      "minimum": 27,
+      "word_length": 28,
+      "horizon": 62
+    },
+    {
+      "k": 19,
+      "minimum": 27,
+      "word_length": 31,
+      "horizon": 66
+    },
+    {
+      "k": 20,
+      "minimum": 27,
+      "word_length": 32,
+      "horizon": 69
+    },
+    {
+      "k": 21,
+      "minimum": 703,
+      "word_length": 34,
+      "horizon": 73
+    },
+    {
+      "k": 22,
+      "minimum": 703,
+      "word_length": 41,
+      "horizon": 77
+    },
+    {
+      "k": 23,
+      "minimum": 703,
+      "word_length": 42,
+      "horizon": 80
+    },
+    {
+      "k": 24,
+      "minimum": 703,
+      "word_length": 43,
+      "horizon": 84
+    },
+    {
+      "k": 25,
+      "minimum": 703,
+      "word_length": 48,
+      "horizon": 88
+    },
+    {
+      "k": 26,
+      "minimum": 10087,
+      "word_length": 57,
+      "horizon": 91
+    },
+    {
+      "k": 27,
+      "minimum": 10087,
+      "word_length": 58,
+      "horizon": 95
+    },
+    {
+      "k": 28,
+      "minimum": 10087,
+      "word_length": 59,
+      "horizon": 99
+    },
+    {
+      "k": 29,
+      "minimum": 35655,
+      "word_length": 52,
+      "horizon": 102
+    },
+    {
+      "k": 30,
+      "minimum": 35655,
+      "word_length": 53,
+      "horizon": 106
+    },
+    {
+      "k": 31,
+      "minimum": 35655,
+      "word_length": 54,
+      "horizon": 109
+    }
+  ],
+  "finite_cap": {
+    "cap": 701,
+    "level": 21,
+    "rooted": 351,
+    "max_first_hit_steps": 52
+  },
+  "controls": [
+    "rank-matched translated square fails at 3\u21925",
+    "nonzero sparse finite masked jet alias",
+    "coefficient witness first jet nonzero",
+    "rational L2 averaging loses integer threshold",
+    "rail-only model not actual Collatz",
+    "reserve gate rejects 703 at level 21"
+  ]
+}
