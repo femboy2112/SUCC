@@ -1,0 +1,223 @@
+{
+  "codec_count": 19530,
+  "codec_digest": "491ceba990cc5c3211e20adbb9372d313943dcc0d80d6f538fc654246e7400a2",
+  "root_words": 6,
+  "native_word_ports": 340,
+  "chronology_count": 256,
+  "anchor_count": 164,
+  "covariant_count": 96,
+  "chronology_digest": "00886cddff6424400237e6231b5bf44f6b89c576775f27dfb65276d1f022ca62",
+  "floor_checks": 256,
+  "floor_cert": 199,
+  "fake_fixed_point": {
+    "P": 32,
+    "H": 27,
+    "C": 25,
+    "x": 5,
+    "decode": "rejected"
+  },
+  "root_rail_depth": 64,
+  "hostile": {
+    "seed": 165,
+    "end": 167,
+    "D": -268435456
+  },
+  "seam_control": {
+    "J": [
+      0,
+      32,
+      0
+    ],
+    "delta": [
+      8,
+      -6
+    ],
+    "energy": 1024
+  },
+  "guard": {
+    "cap": 16,
+    "rows": [
+      {
+        "n": 1,
+        "budgets": [],
+        "words": 0,
+        "necklaces": 0,
+        "min_denominator": null,
+        "integer_cycles": []
+      },
+      {
+        "n": 2,
+        "budgets": [],
+        "words": 0,
+        "necklaces": 0,
+        "min_denominator": null,
+        "integer_cycles": []
+      },
+      {
+        "n": 3,
+        "budgets": [
+          5
+        ],
+        "words": 6,
+        "necklaces": 2,
+        "min_denominator": 5,
+        "integer_cycles": []
+      },
+      {
+        "n": 4,
+        "budgets": [],
+        "words": 0,
+        "necklaces": 0,
+        "min_denominator": null,
+        "integer_cycles": []
+      },
+      {
+        "n": 5,
+        "budgets": [
+          8
+        ],
+        "words": 35,
+        "necklaces": 7,
+        "min_denominator": 13,
+        "integer_cycles": []
+      },
+      {
+        "n": 6,
+        "budgets": [
+          10
+        ],
+        "words": 126,
+        "necklaces": 22,
+        "min_denominator": 5,
+        "integer_cycles": []
+      },
+      {
+        "n": 7,
+        "budgets": [],
+        "words": 0,
+        "necklaces": 0,
+        "min_denominator": null,
+        "integer_cycles": []
+      },
+      {
+        "n": 8,
+        "budgets": [
+          13
+        ],
+        "words": 792,
+        "necklaces": 99,
+        "min_denominator": 233,
+        "integer_cycles": []
+      },
+      {
+        "n": 9,
+        "budgets": [
+          15
+        ],
+        "words": 3003,
+        "necklaces": 335,
+        "min_denominator": 5,
+        "integer_cycles": []
+      },
+      {
+        "n": 10,
+        "budgets": [
+          16
+        ],
+        "words": 5005,
+        "necklaces": 504,
+        "min_denominator": 13,
+        "integer_cycles": []
+      },
+      {
+        "n": 11,
+        "budgets": [
+          18
+        ],
+        "words": 19448,
+        "necklaces": 1768,
+        "min_denominator": 7727,
+        "integer_cycles": []
+      },
+      {
+        "n": 12,
+        "budgets": [
+          20
+        ],
+        "words": 75582,
+        "necklaces": 6310,
+        "min_denominator": 5,
+        "integer_cycles": []
+      },
+      {
+        "n": 13,
+        "budgets": [
+          21
+        ],
+        "words": 125970,
+        "necklaces": 9690,
+        "min_denominator": 502829,
+        "integer_cycles": []
+      },
+      {
+        "n": 14,
+        "budgets": [
+          23
+        ],
+        "words": 497420,
+        "necklaces": 35530,
+        "min_denominator": 79,
+        "integer_cycles": []
+      },
+      {
+        "n": 15,
+        "budgets": [
+          24,
+          25
+        ],
+        "words": 2778446,
+        "necklaces": 185236,
+        "min_denominator": 5,
+        "integer_cycles": []
+      },
+      {
+        "n": 16,
+        "budgets": [
+          26
+        ],
+        "words": 3268760,
+        "necklaces": 204347,
+        "min_denominator": 233,
+        "integer_cycles": []
+      }
+    ],
+    "words": 6774593,
+    "necklaces": 443850
+  },
+  "descent": {
+    "example": 27643,
+    "end": 22141,
+    "labels": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "floor11": {
+      "n": 8,
+      "V": 13,
+      "m": 11,
+      "grouped": "6377292/6436343",
+      "balanced": "6377292/6436343",
+      "uniform": "6377292/6436343",
+      "coarse": "10024911/8388608",
+      "debt": 0,
+      "upper_eighth": "2735838277094140661855246844625900213952230803510460416/2945190837423705167875564697729320458241471826430830401"
+    }
+  },
+  "scope": "finite tests and conditional estimates, not universal Collatz normalization"
+}
