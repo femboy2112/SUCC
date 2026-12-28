@@ -171,3 +171,17 @@ ladder; paid interior transport and terminal cost O(d^2/N).
 Pooled-vs-conditional alias, winding and bank mutations, historically
 legal wrong entry and positive seam controls. PE-07 / OT-08 actual
 fixed-source selected upper bound remains OPEN. No physical claim.
+
+### PRINCIPIA LOGARITHMI EXISTENTIALIS (Talisman round 8)
+
+[LE-01–08](../../research/2026-12-28/principia_logarithmi_existentialis/MANUSCRIPT.md):
+PROVED LOCAL multiplicative Euler-convolution J, prime-power log and
+valuation Gamma currents; branch-winding ledger and sigma>1 arithmetic
+Gibbs Hilbert representation. Exact radix-subgroup compression retains
+the nonreturning exit cost and all native stride carry. Returning log
+cycle generator A=(1/8)log(I+c Delta); normalized inverse log pressure
+dominates PE with positive contact correction comparable to the
+quadratic conditional bias of IO-02; log Ward and completed-history
+causal score retain CH/PE/MT boundaries. Equivalent OT-08 gate, not a
+new fixed-source bound. LE-08 remains OPEN. No physical claim, main
+merge or normality proof.
