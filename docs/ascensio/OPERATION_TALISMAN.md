@@ -332,3 +332,21 @@ origin, signed winding and completion carry. CP-07 sews suffix
 character-order and prefix ladders with the exact boundary.
 CP-08: low-return long-lag signed cancellation OPEN; no proof
 of selected occupation, normality, RH, Collatz or physical result.
+
+## PRINCIPIA FACTORIZATIONIS EXISTENTIALIS — eleventh round
+
+[FE-01–07 manuscript](../../research/2026-12-28/principia_factorizationis_existentialis/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-28/principia_factorizationis_existentialis/RECEIPT.json).
+
+FE-01/02 derive constitutive Gamma factorization, general unit and
+hyperbolic difference-of-squares gauges, and a paid near-balanced
+negative-leg bound. FE-03 proves the Hermitian factor-fiber isometry
+and difference of squared norms; separates analytic phase.
+FE-04 lifts the actual CP signed long-lag pair mark via ab=h on the
+native source; Talisman ratio authenticates xi^(ab). FE-05 obtains
+the exact contracted dephased matrix and hyperbola support rank
+bound (primitive Fourier norm sqrt r); selected Frobenius decay
+would suffice for OT-08. FE-06 calibrates phase alignment even
+on rank-one nonreturn-only support, with wrong-entry/seam native
+controls. FE-07 actual signed contraction OPEN; no source mixing
+assumption, main merge or normality proof.
