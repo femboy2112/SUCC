@@ -207,3 +207,27 @@ chronology is essential. TC-07/OT-08 remains **OPEN**:
 the sufficient selected short-return pressure bound or the
 selected hot-chain exclusion is unpaid. Keep the fixed scale,
 source and final TARGET PS; no physical GR or normality claim.
+
+## PRINCIPIA RIGIDITATIS LONGITUDINALIS — fifth round
+
+[RL-01–06 manuscript](../../research/2026-12-28/principia_rigiditatis_longitudinalis/MANUSCRIPT.md) ·
+[finite receipt](../../research/2026-12-28/principia_rigiditatis_longitudinalis/RECEIPT.json).
+
+RL-01 pays literal Gamma lag detuning and completion displacement;
+RL-02 identifies the exact Bernoulli/zeta Green second difference
+under the integer refinement diagram. RL-03 preserves all sixteen
+inverse branches and proves the longitudinal pressure Ward law,
+with selected zero-channel excess exactly the signed nonmultiple-of-16
+spectral sum. RL-04 exhausts its weighted force and endpoint errors
+at the unchanged aperture and lag horizon; the weighted selected
+alias excess remains OPEN (sufficient for OT-08 via TC-04).
+RL-05 derives an **equivalent** OT-08 harmonic rank renormalization
+with Euler–Mascheroni constant and separates true clock time from
+rank compression; the finite zeta(2) square-energy bound is not
+longitudinal exhaustion. RL-06 shows same-force historically legal
+wrong entries retain high pressure with vanishing detuning and zero
+transverse stress; duplicated de Bruijn block tapes refute deriving
+pressure exhaustion solely from nearly uniform cell marginals.
+Neither is the original source. Preserve one fixed zero-seeded OT
+chronology; the pinned target remains OT-08, unproved. No physical
+quantization claim.
