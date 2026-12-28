@@ -157,3 +157,21 @@ positive full-grid seam, historically admissible wrong-entry lock,
 and mutation controls. The lock refutes history-preservation plus
 small direct seam entropy as sufficient for selected exhaustion.
 No normality or physical quantization result.
+
+### PRINCIPIA INNOVATIONIS OBSERVABILIS (Talisman round 7)
+
+[IO-01–07](../../research/2026-12-28/principia_innovationis_observabilis/MANUSCRIPT.md):
+exact signed observable residual, nested conditional projection
+and positive occupied-prefix character Gram; selected conditional
+quadratic mean is equivalent to OT-08. Prime-pair signed Ward
+identity has nonnegative subfiber correction and paid self diagonal;
+uniform o(1) error, NOT a PSD deletion graph. Stable transcript
+prediction gain ≤2H(T) across the whole ladder; CH and MT frame
+transports paid quantitatively in L². Exact prequential Brier
+regret on sewn completed history, O(M/N) normalized learning cost,
+not the actual predictive advantage. Quadratic suffix localization,
+hot-word lower bound, positive seam and historical wrong-entry
+controls, explicit clock-leakage and signed-graph falsifiers.
+Mean original-source prefix predictor gain / quadratic bias
+IO-05** / IO-02* remains OPEN, equivalent to OT-08.
+No proof of pi normality or algorithmic randomness.

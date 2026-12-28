@@ -255,3 +255,26 @@ full D grid and retains historical wrong-entry lock and mutation
 controls. Local history preservation plus direct seam exhaustion
 does not imply global selected exhaustion; original fixed source
 unchanged. No theorem of pi normality.
+
+## PRINCIPIA INNOVATIONIS OBSERVABILIS — seventh round
+
+[IO-01–07 manuscript](../../research/2026-12-28/principia_innovationis_observabilis/MANUSCRIPT.md) ·
+[finite receipt](../../research/2026-12-28/principia_innovationis_observabilis/RECEIPT.json).
+
+IO-01 defines the observable one-hot signed residual and nested
+conditional projection orthogonality on the marked tape. IO-02
+gives an exact positive occupied-prefix character Gram, equivalent
+mean quadratic bias gate IO-02*. IO-03 pays the signed prime-pair
+deletion/self-restoration correction uniformly; the bare signed
+graph is not PSD (negative control). IO-04 proves total quadratic
+prediction gain from a stable transcript ≤2H(T); CH direct seam
+and lower projection frame errors are o(1) cumulative, MT completion
+O(log d) cumulative. No carry removed. IO-05 derives exact
+prequential Brier regret by the online variance identity, paying
+O(M/N) average learning expenditure on the actual completed
+chronology. Its measured mean causal advantage IO-05** is equivalent
+to OT-08 and OPEN. IO-06 localizes via quadratic true-stream
+suffix monotonicity; IO-07 provides a direct persistent-hot-word
+positive lower bound and historically admissible wrong-entry
+countermodel to local exhaustion. No unrestricted predictor or
+clock leakage, no normality claim.
