@@ -87,3 +87,19 @@ anchors. Refuted: uniform charge exhaustion over arbitrary entries
 with correct local history marks, literal future forcing and no future
 conductor inflation. No normality result. This is a refinement of the
 pinned campaign, not a competing proof strategy.
+
+### PRINCIPIA MEMORIAE TRANSVERSALIS (Talisman round 3)
+
+[MT-01–06](../../research/2026-12-28/principia_memoriae_transversalis/MANUSCRIPT.md):
+uniform all-lag and higher finite-difference bank-denominator
+retention; at-most-three-port chronological locator; arbitrary
+fiber relative recovery with extended charge bridge; exact
+completion seam threshold and subextensive information leakage;
+prime-resolved cross-ratio conditional-memory identity and
+near-stationary innovation criterion. Same-literal-force, historical
+entry conductor de Bruijn reset refutes uniform remote-memory
+exhaustion even with balanced short words on a positive-density
+slice; its whole-overlap remote memory is extensive. This is not
+a fixed-source counterexample. MT-06/OT-08 remains **OPEN**.
+Seam leakage is not total complementary memory; a finite state
+can be reused. No independent selected upper estimate or π proof.
