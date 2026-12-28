@@ -1,0 +1,218 @@
+{
+  "cases": [
+    {
+      "N": 725,
+      "X": 2048,
+      "a": 316,
+      "actual_source_sha256": "78e0d3a43d1c53b515ede1ee9cedeb8c55521de09a926080151292293b5b1004",
+      "b": 1040,
+      "bank": 16,
+      "rational_shift_support_1_over_7": [
+        6,
+        6
+      ],
+      "windows": [
+        {
+          "M": 16,
+          "authentic": {
+            "collision": "535696/525625",
+            "largest_bin": 58,
+            "last_bin": 42,
+            "mean_log_charge_over_log_M": 0.246746087,
+            "occupied": 16
+          },
+          "certified_lock_starts": 257,
+          "comparison": {
+            "collision": "314256/105125",
+            "largest_bin": 292,
+            "last_bin": 292,
+            "mean_log_charge_over_log_M": 0.394861957,
+            "occupied": 16
+          },
+          "comparison_unwrapped_sha256": "bb2759fca51b95a3bfb7051bbb6c56f81acdaca786eaeeca5f5e5ce8063725f6",
+          "distinct_entry_shift_sha256": "a5012572b1d94f60d6d3d0c10651fb5865373a3de63c178c8f7f2ccd258de7e4",
+          "entry_D_bits": 2702,
+          "entry_L_bits": 2524,
+          "literal_forces_and_bank_preserved": true,
+          "lock_bound_denominator_bits": 2524,
+          "lock_bound_numerator_bits": 2501,
+          "lock_density": "257/725",
+          "prescribed": true
+        },
+        {
+          "M": 256,
+          "authentic": {
+            "collision": "708864/525625",
+            "largest_bin": 10,
+            "last_bin": 1,
+            "mean_log_charge_over_log_M": 0.115491139,
+            "occupied": 244
+          },
+          "certified_lock_starts": 257,
+          "comparison": {
+            "collision": "18586368/525625",
+            "largest_bin": 267,
+            "last_bin": 267,
+            "mean_log_charge_over_log_M": 0.354366963,
+            "occupied": 211
+          },
+          "comparison_unwrapped_sha256": "bb2759fca51b95a3bfb7051bbb6c56f81acdaca786eaeeca5f5e5ce8063725f6",
+          "distinct_entry_shift_sha256": "a5012572b1d94f60d6d3d0c10651fb5865373a3de63c178c8f7f2ccd258de7e4",
+          "entry_D_bits": 2702,
+          "entry_L_bits": 2524,
+          "literal_forces_and_bank_preserved": true,
+          "lock_bound_denominator_bits": 2524,
+          "lock_bound_numerator_bits": 2501,
+          "lock_density": "257/725",
+          "prescribed": false
+        }
+      ]
+    },
+    {
+      "N": 1425,
+      "X": 4096,
+      "a": 640,
+      "actual_source_sha256": "265351393ac2beca50f5ac8703a2b2ae0c5b22e1efc6c83cb9ef3d18f125115e",
+      "b": 2064,
+      "bank": 31,
+      "rational_shift_support_1_over_7": [
+        6,
+        6
+      ],
+      "windows": [
+        {
+          "M": 16,
+          "authentic": {
+            "collision": "227248/225625",
+            "largest_bin": 105,
+            "last_bin": 105,
+            "mean_log_charge_over_log_M": 0.248342456,
+            "occupied": 16
+          },
+          "certified_lock_starts": 513,
+          "comparison": {
+            "collision": "1227824/406125",
+            "largest_bin": 579,
+            "last_bin": 579,
+            "mean_log_charge_over_log_M": 0.399112732,
+            "occupied": 16
+          },
+          "comparison_unwrapped_sha256": "11ddc46ff99cffcdc1283d19e8d00920d49557959d1fdf1e0892750c628d847b",
+          "distinct_entry_shift_sha256": "dbf5ad0533b75f31a973ca45537f8a46ed27399301ab85ab74db76cd904b00ec",
+          "entry_D_bits": 5525,
+          "entry_L_bits": 5148,
+          "literal_forces_and_bank_preserved": true,
+          "lock_bound_denominator_bits": 5148,
+          "lock_bound_numerator_bits": 5123,
+          "lock_density": "9/25",
+          "prescribed": true
+        },
+        {
+          "M": 256,
+          "authentic": {
+            "collision": "2362624/2030625",
+            "largest_bin": 13,
+            "last_bin": 6,
+            "mean_log_charge_over_log_M": 0.119473744,
+            "occupied": 256
+          },
+          "certified_lock_starts": 513,
+          "comparison": {
+            "collision": "566528/16245",
+            "largest_bin": 522,
+            "last_bin": 522,
+            "mean_log_charge_over_log_M": 0.354368269,
+            "occupied": 252
+          },
+          "comparison_unwrapped_sha256": "11ddc46ff99cffcdc1283d19e8d00920d49557959d1fdf1e0892750c628d847b",
+          "distinct_entry_shift_sha256": "dbf5ad0533b75f31a973ca45537f8a46ed27399301ab85ab74db76cd904b00ec",
+          "entry_D_bits": 5525,
+          "entry_L_bits": 5148,
+          "literal_forces_and_bank_preserved": true,
+          "lock_bound_denominator_bits": 5148,
+          "lock_bound_numerator_bits": 5123,
+          "lock_density": "9/25",
+          "prescribed": false
+        }
+      ]
+    },
+    {
+      "N": 4228,
+      "X": 12288,
+      "a": 1917,
+      "actual_source_sha256": "ec18cf4713a00c6be88f5c53d176a4e14382b55f802574a77bf49789c0345f72",
+      "b": 6144,
+      "bank": 87,
+      "rational_shift_support_1_over_7": [
+        6,
+        6
+      ],
+      "windows": [
+        {
+          "M": 16,
+          "authentic": {
+            "collision": "1119950/1117249",
+            "largest_bin": 287,
+            "last_bin": 267,
+            "mean_log_charge_over_log_M": 0.249342627,
+            "occupied": 16
+          },
+          "certified_lock_starts": 1537,
+          "comparison": {
+            "collision": "3404334/1117249",
+            "largest_bin": 1728,
+            "last_bin": 1728,
+            "mean_log_charge_over_log_M": 0.40146458,
+            "occupied": 16
+          },
+          "comparison_unwrapped_sha256": "de1b576d3e328e9e104c714cb7013515be3ee2df48ad33497fddab830040db3c",
+          "distinct_entry_shift_sha256": "499ceae8439dccb414bfc8c2815bb7389d47dbd65d81eaca7f28f07be40aa4b0",
+          "entry_D_bits": 16580,
+          "entry_L_bits": 15384,
+          "literal_forces_and_bank_preserved": true,
+          "lock_bound_denominator_bits": 15379,
+          "lock_bound_numerator_bits": 15352,
+          "lock_density": "1537/4228",
+          "prescribed": true
+        },
+        {
+          "M": 256,
+          "authentic": {
+            "collision": "1181056/1117249",
+            "largest_bin": 28,
+            "last_bin": 16,
+            "mean_log_charge_over_log_M": 0.12329336,
+            "occupied": 256
+          },
+          "certified_lock_starts": 1537,
+          "comparison": {
+            "collision": "39130464/1117249",
+            "largest_bin": 1554,
+            "last_bin": 1554,
+            "mean_log_charge_over_log_M": 0.357027754,
+            "occupied": 256
+          },
+          "comparison_unwrapped_sha256": "de1b576d3e328e9e104c714cb7013515be3ee2df48ad33497fddab830040db3c",
+          "distinct_entry_shift_sha256": "499ceae8439dccb414bfc8c2815bb7389d47dbd65d81eaca7f28f07be40aa4b0",
+          "entry_D_bits": 16580,
+          "entry_L_bits": 15384,
+          "literal_forces_and_bank_preserved": true,
+          "lock_bound_denominator_bits": 15379,
+          "lock_bound_numerator_bits": 15352,
+          "lock_density": "1537/4228",
+          "prescribed": false
+        }
+      ]
+    }
+  ],
+  "cylinder_count_calibration": {
+    "K": 1,
+    "M": 16,
+    "bound": 1,
+    "grid": 65536,
+    "q": 4,
+    "t": 4
+  },
+  "parent": "3f2cf4de8515416bad960d564e7b88f24a334336",
+  "scope": "finite exact calibration; comparison entry varies by scale"
+}
