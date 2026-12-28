@@ -215,3 +215,18 @@ only source-specific signed long-lag cancellation OPEN. Native
 Gamma pair lift, all signed lanes, entry/primary/complement/winding,
 MT endpoint/threshold and CH terminal carry; prefix/suffix root-order
 boundary O(M/N) retained. No selected exhaustion or physical claim.
+
+### PRINCIPIA FACTORIZATIONIS EXISTENTIALIS (Talisman round 11)
+
+[FE-01–07](../../research/2026-12-28/principia_factorizationis_existentialis/MANUSCRIPT.md):
+PROVED Dirichlet Gamma square root, complementary factors, arbitrary
+unit hyperbolic gauges and uniform near-symmetric negative-leg debt.
+Positive divisor disintegration gives a true Hermitian isometry and
+difference of squares over the same carried lag marks; no new
+independent samples. Native Talisman ratio xi^h=xi^(ab) yields bilinear
+root transport. PROVED hyperbola rank cap min(r,R,C,2floor sqrt(N-1))
+and exact Frobenius bound on signed dephased cells, sufficient for
+OT-08 if source-conditioned decay holds. Nonreturn-only rank-one
+phase alignment refutes automatic cancellation. Origin, diagonal,
+exception lags, both signed legs and all raw/completion carry retained.
+FE-07 / OT-08 actual selected long-lag decay OPEN.
