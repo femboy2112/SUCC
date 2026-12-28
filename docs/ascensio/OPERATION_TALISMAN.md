@@ -231,3 +231,27 @@ pressure exhaustion solely from nearly uniform cell marginals.
 Neither is the original source. Preserve one fixed zero-seeded OT
 chronology; the pinned target remains OT-08, unproved. No physical
 quantization claim.
+
+## PRINCIPIA CONSERVATIONIS HISTORIAE — sixth round
+
+[CH-01–07 manuscript](../../research/2026-12-28/principia_conservationis_historiae/MANUSCRIPT.md) ·
+[finite receipt](../../research/2026-12-28/principia_conservationis_historiae/RECEIPT.json).
+
+CH-01–02 retain the unwrapped J*0 integer numerator, actual
+complement and primary at every depth and sew the interior
+time/refinement square via the literal Gamma impulse. CH-03–04
+prove direct primary digit-overflow events across **all** prescribed
+depths share one lower-end contact set of O(N/log X) starts:
+positive BBP forcing gives logarithmic return spacing at the
+exponentially fine conductor aperture. CH-05 obtains o(1)
+entropy of the one-mark direct seam transcript and fixed-start projection threshold and exact conditional
+accessible/complement/primary disintegration. This is genuinely
+paid, but the complementary readout uses the fully carried
+state, NOT a carry-free evolution. Its mean innovation target
+CH-05** is equivalent to OT-08 and remains OPEN. CH-06 gives
+exact cross-child rank release minus rank compression and a
+separate true-clock-time release. CH-07 activates a seam in the
+full D grid and retains historical wrong-entry lock and mutation
+controls. Local history preservation plus direct seam exhaustion
+does not imply global selected exhaustion; original fixed source
+unchanged. No theorem of pi normality.
