@@ -1,0 +1,170 @@
+{
+  "cases": [
+    {
+      "H": 4,
+      "I": [
+        195,
+        644
+      ],
+      "M": 16,
+      "N": 450,
+      "X": 1280,
+      "authentic": {
+        "considered_edges": 1790,
+        "exact_tensor_sha256": "778b82c36d250e2421ed887d6d302c070644ee53918bfd8d72a6d300b5104686",
+        "lag_pressure_sha256": "c50bbb459ff020526acf8ff5dfdcd2319cac59293799af353151f254359cfeee",
+        "positive_edges": 444,
+        "pressure": 0.497706257,
+        "zero_transverse_stress": true
+      },
+      "certified_lock_starts": 161,
+      "comparison_constant_origin_sha256": "e7713b433f42a172c6f109634e8d6eddea5a6a521a8d4f3695fc6d175dc02bcf",
+      "comparison_unwrapped_sha256": "6e5e33c21375e6dbfe90525c88c766a399244bb1c5800103f83ec7aa535f8af3",
+      "coverage_max_fraction": "1",
+      "exact_shared_force_budget_verified": true,
+      "genuine_source_sha256": "a90818b447e7dd0231e0406f9744f5b4e79eb780ff590ddabef8725d0d6347ed",
+      "hot_chains": {
+        "fibers": 2,
+        "long_chain_mass": 172,
+        "mass": 211,
+        "runs": 33,
+        "short_edges": 178
+      },
+      "literal_force_wrong_entry": {
+        "considered_edges": 1790,
+        "exact_tensor_sha256": "e97c648a027e343311311e7fbdf7ef8806ccc7471bb7eeeb664f78ff413a3daa",
+        "lag_pressure_sha256": "b2f0b622f6e9fdf876a9b3b3817f77dd72aa80436d91a1324a7f60bbc7a66bc8",
+        "positive_edges": 933,
+        "pressure": 1.779075884,
+        "zero_transverse_stress": true
+      },
+      "one_row_mutation": {
+        "considered_edges": 1790,
+        "exact_tensor_sha256": "f9bea303d239592f2ed64c69d0ebb5a686edbf90c5901c0717f6da8440992271",
+        "lag_pressure_sha256": "874115d3738b071d9ff8a87647bf23443276e8e0ec05d49cd9644976955cb521",
+        "positive_edges": 933,
+        "pressure": 1.779075884,
+        "zero_transverse_stress": false
+      },
+      "paid_four_lane_budget_sha256": "123f7cd9d40a92f98d95e2832e22b7165b89e81829a3ba4a09bfc6dd60b2acee",
+      "ports": 9,
+      "pressure_lower_bound": "317/450",
+      "zero_source_origin": true
+    },
+    {
+      "H": 4,
+      "I": [
+        796,
+        2576
+      ],
+      "M": 16,
+      "N": 1781,
+      "X": 5120,
+      "authentic": {
+        "considered_edges": 7114,
+        "exact_tensor_sha256": "6ff5f6d7a8e0970289b187d0baa172ed3257df2e4fdbf7aaacaa88a9ebe10ce4",
+        "lag_pressure_sha256": "c54cadd040ea60cae0bfa1f6cce7db14ee78e4ae638cea923112551327eb5f3f",
+        "positive_edges": 1759,
+        "pressure": 0.483939386,
+        "zero_transverse_stress": true
+      },
+      "certified_lock_starts": 641,
+      "comparison_constant_origin_sha256": "13f8b1ccb60965dac05d314221121caafad20fc38fd707e99593b530769eb210",
+      "comparison_unwrapped_sha256": "3cd24203f8bddc892b9d3b94051a662cc655ccaa45a3653bc33aaa532b410084",
+      "coverage_max_fraction": "1",
+      "exact_shared_force_budget_verified": true,
+      "genuine_source_sha256": "1de0109790dbb9cffbffa8d8cd963d0784c32920ab42cac16da982d72f2ff4da",
+      "hot_chains": {
+        "fibers": 2,
+        "long_chain_mass": 650,
+        "mass": 792,
+        "runs": 108,
+        "short_edges": 684
+      },
+      "literal_force_wrong_entry": {
+        "considered_edges": 7114,
+        "exact_tensor_sha256": "46e427d807864896a522555c1e9d3920f7864e42c70084b48e25108157df249d",
+        "lag_pressure_sha256": "de20a79a7dcbe4b36b5b481a52b58bb594d64d2bac78757f694bcb4a65be591f",
+        "positive_edges": 3714,
+        "pressure": 1.780116398,
+        "zero_transverse_stress": true
+      },
+      "one_row_mutation": {
+        "considered_edges": 7114,
+        "exact_tensor_sha256": "a7ad1560c60cf21d3a500ca5ec445dbd285af4a67fdf2954afa350e267ce613f",
+        "lag_pressure_sha256": "6b93736c93629584926632b000614cdaa8e03d257307c18c1a91ff6c83ec3a1b",
+        "positive_edges": 3714,
+        "pressure": 1.780116398,
+        "zero_transverse_stress": false
+      },
+      "paid_four_lane_budget_sha256": "f0023f344fa2e6f99349dcb334794d1ad303a54f6d85fdd84532ebd95548ae60",
+      "ports": 32,
+      "pressure_lower_bound": "1277/1781",
+      "zero_source_origin": true
+    },
+    {
+      "H": 4,
+      "I": [
+        1438,
+        4620
+      ],
+      "M": 16,
+      "N": 3183,
+      "X": 9216,
+      "authentic": {
+        "considered_edges": 12722,
+        "exact_tensor_sha256": "7a14f525fad942362c96b0b06223426ed7e77588ba3c210523d7ec8b8a891514",
+        "lag_pressure_sha256": "dd76664763900fd7028819cabbfd82ae95ce2066b14fd0dbbbbde7a245ef937b",
+        "positive_edges": 3191,
+        "pressure": 0.499996972,
+        "zero_transverse_stress": true
+      },
+      "certified_lock_starts": 1153,
+      "comparison_constant_origin_sha256": "5383d1dd17e283f71c604a3991d432df73a159d887b921d5ea670b2d1670b932",
+      "comparison_unwrapped_sha256": "9ef48d2b69071c2cec09ae35dd56e4227fdfad36febd001a29690a865c765b33",
+      "coverage_max_fraction": "1",
+      "exact_shared_force_budget_verified": true,
+      "genuine_source_sha256": "d16ff924d47d30ba647325ca3deccf4e1c7d27c9909bb15235ea5dd2d06d8824",
+      "hot_chains": {
+        "fibers": 2,
+        "long_chain_mass": 1174,
+        "mass": 1426,
+        "runs": 200,
+        "short_edges": 1226
+      },
+      "literal_force_wrong_entry": {
+        "considered_edges": 12722,
+        "exact_tensor_sha256": "8e0ab2e1e2b9a6ac053f4f873ebf5facd99f349d18063563bdf2865a534224ef",
+        "lag_pressure_sha256": "a0ba459c28e44537277b7fe5ff0382ceb9996fbd543c249a4551e88792df7862",
+        "positive_edges": 6707,
+        "pressure": 1.783740821,
+        "zero_transverse_stress": true
+      },
+      "one_row_mutation": {
+        "considered_edges": 12722,
+        "exact_tensor_sha256": "ca06cb81a4ef15fa58240d10f39a7cc227af42737a3f62d7460520d5f1ece750",
+        "lag_pressure_sha256": "12e60415a9faeeb03d7673505ff54d17a9ae56c7fc23aef0a9f0560050fe5ca2",
+        "positive_edges": 6707,
+        "pressure": 1.783740821,
+        "zero_transverse_stress": false
+      },
+      "paid_four_lane_budget_sha256": "52caa5bd4797da7fb03f592cec9b9362a05fbe788afa69f9aceab2ba2828fa47",
+      "ports": 53,
+      "pressure_lower_bound": "767/1061",
+      "zero_source_origin": true
+    }
+  ],
+  "parent": "345a6b023fdc09d04c2b4d6e1db69327b2312b53",
+  "patched_two_window_control": {
+    "currents_sha256": "864655a28938000c8cedc051283056ddb94f92bc7d55abd2456acf7f0cea95ce",
+    "entry_clocks": [
+      195,
+      796
+    ],
+    "historical_reset_conductors_verified": true,
+    "variation_positive": true,
+    "variation_sha256": "1d7644ea152fe2b53651a85d8fbaba2baa2497cc5be519026329e4af82505793",
+    "variation_upper_bound_power16": 194
+  },
+  "scope": "exact rational pressure; descriptive rounded scalars; no OT-08 conclusion"
+}

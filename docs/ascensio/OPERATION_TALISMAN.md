@@ -179,3 +179,31 @@ MT-06/OT-08 remains the selected upper bound: pay local
 conditional deficit and remote charge on one authentic
 zero-seeded source, or equivalently near-full-depth innovation.
 No main theorem status change. No alternative proof campaign.
+
+## PRINCIPIA TENSORIS CAUSALIS — fourth round
+
+[TC-01–07 manuscript](../../research/2026-12-28/principia_tensoris_causalis/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-28/principia_tensoris_causalis/RECEIPT.json).
+
+TC-01 gives the exact Gamma origin-current conjugacy and causal
+compactification retaining approach directions; TC-02 gives
+affine chart compatibility and precise finite lifted interval/CRT
+gluing, using the paid dyadic localization of the full Talisman
+lift. No canonical physical metric follows from the frame
+dilations. TC-03 derives synchronized all-carry return packets
+and a nonduplicated normalized four-lane impulse budget.
+TC-04 proves a positive rational short-return pressure upper
+envelope for the original charge and growing return-chain
+geometry of any high charge. TC-05 gives a finite signed spectral
+pressure test with a paid Fourier tail, gauge-invariant
+primary/complement Gram and covariantly transported causal
+tangent second moment. TC-06 shows that literal same-tape
+wrong entries have exactly zero transverse stress yet high
+longitudinal pressure; even a patched zero-initialized altered
+path with arbitrarily small absolute transverse current and
+zero total signed current / same normalized terminal value
+can sustain repeated high-pressure windows. Exact original
+chronology is essential. TC-07/OT-08 remains **OPEN**:
+the sufficient selected short-return pressure bound or the
+selected hot-chain exclusion is unpaid. Keep the fixed scale,
+source and final TARGET PS; no physical GR or normality claim.
