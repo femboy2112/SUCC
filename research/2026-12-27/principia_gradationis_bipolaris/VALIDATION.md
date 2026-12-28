@@ -1,0 +1,7 @@
+# Validation
+
+Immutable parent 8a28bd5371621e4a1a53a4da161f0d004b01d762, open draft #1138, main base 52ae61d28721afcf42dc6316aaab008d1ef2da91. Eight additive files; no inherited source edits. Partial source mirror; 147 ancestral Git blob hashes verified against local bytes; all eight OT packet/test files independently fetched at immutable parent and hash-matched. See SOURCE_BLOBS.txt.
+
+- Exact direct probe PASS, regenerated receipt byte-identical. 39,611 enumerated checks: 2,000 actual edges; 726 chart, 2,178 composition, 660 three-place metric, 120 recursive trivial-child; 504 independent direct Gamma sector comparisons, 252 fractional graded product checks; 22,620 terminal-cylinder controls; 9,840 minimal decoder residue checks; 378 prescribed grade tapes ending at compatible fixed endpoints; 333 rotated valence weight checks. Additional exact native signed lanes and prefix composition checks on 14 actual histories; opposite-grade same-terminal rivals; nonzero odd square. 108 paid Talisman reads at depth 2 epoch 7; period 9 alias preserved with raw charges. No counts interpreted as global proof.
+- All 39 recovered/local unittest-discovery tests PASS in 31.287s; both foundational scripts PASS. Archive verifier blocked by missing provenance/IMPORT_MANIFEST.json in partial source mirror after earlier full-checkout TLS failure. No full-repository archival verification or CI claim.
+- GB-01–06 proven at stated domains; GB-07 fixed-source root coverage OPEN. The normalized inverse sampling bound is on the auxiliary uncut kernel, not a forward law.
