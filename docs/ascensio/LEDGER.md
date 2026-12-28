@@ -175,3 +175,20 @@ controls, explicit clock-leakage and signed-graph falsifiers.
 Mean original-source prefix predictor gain / quadratic bias
 IO-05** / IO-02* remains OPEN, equivalent to OT-08.
 No proof of pi normality or algorithmic randomness.
+
+### PRINCIPIA GEOMETRIAE CAUSALIS (Talisman round 8)
+
+[GC-01–07](../../research/2026-12-28/principia_geometriae_causalis/MANUSCRIPT.md):
+paid common-target alignment, cyclic symmetry-band projections
+commuting with causal suffix projections, exact orthogonal
+birth-energy census and discrete weighted Hamming geodesics
+on atom subsets, with terminal residual retained. Positive band
+lifetime measures and equivalent early-birth/terminal transport
+gate GC-04**. Uniform Lipschitz lifetime-frame error paid by
+CH/MT transcripts, boundary and signed prime subtraction;
+do not treat raw signed ledgers as measures of positive energy.
+Exact overlapping chart merge Ward law and shared-mark drift.
+Delayed de Bruijn symmetry threshold and historically legal
+wrong-entry lock separate local consistency from selected
+exhaustion. No arbitrary-chart flatness or physical GR metric.
+OT-08 OPEN, no normality proof.
