@@ -1,0 +1,624 @@
+{
+  "cases": [
+    {
+      "I": [
+        310,
+        996
+      ],
+      "N": 687,
+      "X": 1984,
+      "bound_rational_sha256": "e95888231c4d9728ed4f19efc6c12a757d5ce0c9f6ae8c6e3640aff22f26e718",
+      "cases": [
+        {
+          "constant_origin": true,
+          "contact_starts": [],
+          "depth_words_sha256": "4cba341c70f10c4cf27f2a590c5077c3da27838bd19c7a5e07739a6f66740ee9",
+          "direct_seam_transcript_entropy": 0.0,
+          "fixed_start_projection_and_threshold_sha256": "77a083c292ca747e6de90b876eaaa28a0cb46b519484911ec0fbd5bf2ea37de3",
+          "fixed_start_projection_deficit": 1.904754753,
+          "full_unwrapped_tape_sha256": "ef597d52437bf41f72a17e65d569af79f4f81ada0a57f2e92ee21a84914755eb",
+          "fully_carried_complement_sha256": "f71735429f6545c1777d6d4dc427581585e6a74d741980388ca262d93efd4cf7",
+          "largest_word_fiber": 3,
+          "levels": [
+            {
+              "accessible_predictive_information": 0.202078403,
+              "carried_readout_entropy": 2.759492421,
+              "d": 0,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 2.557414018,
+              "raw_conditional_entropy": 2.759492421,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 1.482340382,
+              "carried_readout_entropy": 2.574899725,
+              "d": 1,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 1.092559343,
+              "raw_conditional_entropy": 2.574899725,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 0.99436226,
+              "carried_readout_entropy": 1.078619268,
+              "d": 2,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 0.084257009,
+              "raw_conditional_entropy": 1.078619268,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            }
+          ],
+          "name": "source",
+          "primary_sha256": "307e01352893201559eb7bebb43d1b820fe2a994ed90b0d4c88ced93db3c9602",
+          "projection_nonzero_threshold_starts": [],
+          "projection_threshold_entropy": 0.0,
+          "rank_split": {
+            "compression": 0.708419843,
+            "cross_rank": 3.124268723,
+            "exact_sha256": "70f6ebf249ea7820da4e06994b755640a06d7bd23a199bf5a5928603aa74b75f",
+            "net_rank_release": 2.415848881,
+            "true_time_release": 0.364796427
+          },
+          "raw_deficit_at_probe_depth": 1.904754753,
+          "readout_and_seam_sha256": "d043533f044b4066e98166d4d138af5e9955b579e48c2fa95e07f25524204bb5",
+          "readout_deficit_at_probe_depth": 1.904754753,
+          "sampled_diagonal_signed_lane_sha256": "8ec5a2a27c8b0674770355bdf989a7b5b66e8de8cc69af143399c518b23d4c59",
+          "sampled_diagonal_winding_overflow_sha256": "748b3fcd6833495af63a134f703a5e67821cf03c843d384298ef9f930923891a",
+          "seam_starts": []
+        },
+        {
+          "constant_origin": true,
+          "contact_starts": [],
+          "depth_words_sha256": "f49c3252aae74a44eb584706faf252f6ef4edaf2543c04a831378822466aa51a",
+          "direct_seam_transcript_entropy": 0.0,
+          "fixed_start_projection_and_threshold_sha256": "d5fe68ad47a64f715b1b83f21f4399164581089708ee878d8f096fbf8c62f1d8",
+          "fixed_start_projection_deficit": 3.911869881,
+          "full_unwrapped_tape_sha256": "a7a0de0d2bb7dbbb3e882e243233d16d6b5eaa24895a4215d02e6695cb9fa364",
+          "fully_carried_complement_sha256": "628d4ea7a0e6c43178c48c30689139b9a177b0ce215eb5527db9e92b60a9e38f",
+          "largest_word_fiber": 255,
+          "levels": [
+            {
+              "accessible_predictive_information": 0.18286239,
+              "carried_readout_entropy": 2.264260544,
+              "d": 0,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 2.081398154,
+              "raw_conditional_entropy": 2.264260544,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 1.040874956,
+              "carried_readout_entropy": 1.642060155,
+              "d": 1,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 0.601185199,
+              "raw_conditional_entropy": 1.642060155,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 0.460441266,
+              "carried_readout_entropy": 0.499575587,
+              "d": 2,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 0.039134321,
+              "raw_conditional_entropy": 0.499575587,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            }
+          ],
+          "name": "historical_wrong_entry_lock",
+          "primary_sha256": "307e01352893201559eb7bebb43d1b820fe2a994ed90b0d4c88ced93db3c9602",
+          "projection_nonzero_threshold_starts": [],
+          "projection_threshold_entropy": 0.0,
+          "rank_split": {
+            "compression": 0.290619154,
+            "cross_rank": 1.80160158,
+            "exact_sha256": "a727a70cd495e46f96b447eb3cc19e46e093980a5d889941634ba6f7f169d8cc",
+            "net_rank_release": 1.510982426,
+            "true_time_release": 0.230105292
+          },
+          "raw_deficit_at_probe_depth": 3.911869881,
+          "readout_and_seam_sha256": "b372a84396c6087b2cb14c1b6753fd8df442adb4ace3b8e980880e73dcef231b",
+          "readout_deficit_at_probe_depth": 3.911869881,
+          "sampled_diagonal_signed_lane_sha256": "8ec5a2a27c8b0674770355bdf989a7b5b66e8de8cc69af143399c518b23d4c59",
+          "sampled_diagonal_winding_overflow_sha256": "748b3fcd6833495af63a134f703a5e67821cf03c843d384298ef9f930923891a",
+          "seam_starts": []
+        },
+        {
+          "constant_origin": true,
+          "contact_starts": [
+            310
+          ],
+          "depth_words_sha256": "d187fdeec7197bfe256a3e9835d740010b833270e761d70afd9f19854c86bde7",
+          "direct_seam_transcript_entropy": 0.010963037,
+          "fixed_start_projection_and_threshold_sha256": "bf2181f178cdb78b7839dfb57cce52af43803dc935ffa9de4f8a189ecf24afed",
+          "fixed_start_projection_deficit": 1.895921528,
+          "full_unwrapped_tape_sha256": "b8f1378724c16162a0128a31f531838924cfc5b8648bef552556ac4948bbfab7",
+          "fully_carried_complement_sha256": "f947ac6bece3b6cdc33e1f85308d898ee6bc4d566dc028c1425e2b286abced85",
+          "largest_word_fiber": 3,
+          "levels": [
+            {
+              "accessible_predictive_information": 0.175664093,
+              "carried_readout_entropy": 2.752436453,
+              "d": 0,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 2.577267404,
+              "raw_conditional_entropy": 2.752931497,
+              "seam_binary_entropy": 0.010963037,
+              "seams": 1
+            },
+            {
+              "accessible_predictive_information": 1.492509665,
+              "carried_readout_entropy": 2.590341796,
+              "d": 1,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 1.09783213,
+              "raw_conditional_entropy": 2.590341796,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 0.983463217,
+              "carried_readout_entropy": 1.076553451,
+              "d": 2,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 0.093090234,
+              "raw_conditional_entropy": 1.076553451,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            }
+          ],
+          "name": "full_grid_positive_seam",
+          "primary_sha256": "307e01352893201559eb7bebb43d1b820fe2a994ed90b0d4c88ced93db3c9602",
+          "projection_nonzero_threshold_starts": [
+            310
+          ],
+          "projection_threshold_entropy": 0.010963037,
+          "rank_split": {
+            "compression": 0.717733058,
+            "cross_rank": 3.147455749,
+            "exact_sha256": "06e7bd2a520306f9ec2533a5943f7beca7bd18737d5f25c96e9ba553e08c9658",
+            "net_rank_release": 2.429722691,
+            "true_time_release": 0.361925528
+          },
+          "raw_deficit_at_probe_depth": 1.897939423,
+          "readout_and_seam_sha256": "707b3433b070b9f5928a199e4613d2b14bc87f8dc05516f2cee87c672a3abb8a",
+          "readout_deficit_at_probe_depth": 1.895921528,
+          "sampled_diagonal_signed_lane_sha256": "8ec5a2a27c8b0674770355bdf989a7b5b66e8de8cc69af143399c518b23d4c59",
+          "sampled_diagonal_winding_overflow_sha256": "748b3fcd6833495af63a134f703a5e67821cf03c843d384298ef9f930923891a",
+          "seam_starts": [
+            310
+          ]
+        }
+      ],
+      "contact_repulsion": 1,
+      "interior_diagonals": 2055,
+      "max_contact_starts": 344,
+      "ports": 17,
+      "positive_seam_target": 310,
+      "prescribed_M": 16,
+      "probe_M": 4096,
+      "probe_d": 3,
+      "single_row_plus_Q_force_mismatches": 2
+    },
+    {
+      "I": [
+        417,
+        1344
+      ],
+      "N": 928,
+      "X": 2688,
+      "bound_rational_sha256": "49dddf261dd4b30110f0fdf2c15ebfe5535f35efd135e29ab2e307e1194dac7c",
+      "cases": [
+        {
+          "constant_origin": true,
+          "contact_starts": [],
+          "depth_words_sha256": "004d7b98d246af1b4e22bf405279ae9f70bd5a0dbc474e3b7c11489b7c3f91b4",
+          "direct_seam_transcript_entropy": -0.0,
+          "fixed_start_projection_and_threshold_sha256": "a31bed8ff75296453c101d64f41de6eeb98199e263485b4b613588c809a1a7ba",
+          "fixed_start_projection_deficit": 1.653005034,
+          "full_unwrapped_tape_sha256": "884dcc48e2bee508fa8e125f21a6006f6ffc627d486622f3501ccc6ba4c0551d",
+          "fully_carried_complement_sha256": "1e3a06c4fba1605978e3f67ffc1bc833d974215d3aaed76a4b69a3b7029794da",
+          "largest_word_fiber": 3,
+          "levels": [
+            {
+              "accessible_predictive_information": 0.154630993,
+              "carried_readout_entropy": 2.763142663,
+              "d": 0,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 2.608511669,
+              "raw_conditional_entropy": 2.763142663,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 1.337167116,
+              "carried_readout_entropy": 2.619290099,
+              "d": 1,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 1.282122983,
+              "raw_conditional_entropy": 2.619290099,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 1.143934804,
+              "carried_readout_entropy": 1.282328371,
+              "d": 2,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 0.138393566,
+              "raw_conditional_entropy": 1.282328371,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            }
+          ],
+          "name": "source",
+          "primary_sha256": "d622b053e45db29aab6cda71155b8122984e1f08666b50dddabc61e477dd04bd",
+          "projection_nonzero_threshold_starts": [],
+          "projection_threshold_entropy": -0.0,
+          "rank_split": {
+            "compression": 0.906532051,
+            "cross_rank": 3.404475415,
+            "exact_sha256": "572f8bf1ef34a4599697e5c6e938b561b0767937d2049fae22219af53af4c12a",
+            "net_rank_release": 2.497943364,
+            "true_time_release": 0.382774912
+          },
+          "raw_deficit_at_probe_depth": 1.653005034,
+          "readout_and_seam_sha256": "31415b3025e71ece86ce255d3905c361eb0ad186917832a82d9b949bdd8e7972",
+          "readout_deficit_at_probe_depth": 1.653005034,
+          "sampled_diagonal_signed_lane_sha256": "d40a76d4dc3da35c157814979eccd826c348d3228a0287eb9d0374f04fb758aa",
+          "sampled_diagonal_winding_overflow_sha256": "748b3fcd6833495af63a134f703a5e67821cf03c843d384298ef9f930923891a",
+          "seam_starts": []
+        },
+        {
+          "constant_origin": true,
+          "contact_starts": [],
+          "depth_words_sha256": "25475e0fc28bdfe6b2c1732dfadf95a62153a7e7677ee7548919969200312ca8",
+          "direct_seam_transcript_entropy": -0.0,
+          "fixed_start_projection_and_threshold_sha256": "8ad2b4d630e0f6c413b973255b5784bc58ff475d02926bd03aa1f3831f2c522c",
+          "fixed_start_projection_deficit": 3.685751761,
+          "full_unwrapped_tape_sha256": "8fc6e58fd0cc393bd87ddc79d99bbf90f962e1b01ded44609a675b35b0ddc95e",
+          "fully_carried_complement_sha256": "efd1f1a46796a158954f618e0e5ed6a42a0f71599c72960c23e9317ade3db40f",
+          "largest_word_fiber": 343,
+          "levels": [
+            {
+              "accessible_predictive_information": 0.143128178,
+              "carried_readout_entropy": 2.251511532,
+              "d": 0,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 2.108383354,
+              "raw_conditional_entropy": 2.251511532,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 1.020444182,
+              "carried_readout_entropy": 1.756386329,
+              "d": 1,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 0.735942147,
+              "raw_conditional_entropy": 1.756386329,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 0.564782834,
+              "carried_readout_entropy": 0.624116544,
+              "d": 2,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 0.05933371,
+              "raw_conditional_entropy": 0.624116544,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            }
+          ],
+          "name": "historical_wrong_entry_lock",
+          "primary_sha256": "d622b053e45db29aab6cda71155b8122984e1f08666b50dddabc61e477dd04bd",
+          "projection_nonzero_threshold_starts": [],
+          "projection_threshold_entropy": -0.0,
+          "rank_split": {
+            "compression": 0.386212661,
+            "cross_rank": 2.031784678,
+            "exact_sha256": "eafcad85a2733cf89373268a7deb119c2f6d76f0c50bb3975875cb0bda95a8b5",
+            "net_rank_release": 1.645572016,
+            "true_time_release": 0.277854021
+          },
+          "raw_deficit_at_probe_depth": 3.685751761,
+          "readout_and_seam_sha256": "d8313744bca4277377c618e9ba5e36a1da764e64ba6cdbb67e227fed4cdb9124",
+          "readout_deficit_at_probe_depth": 3.685751761,
+          "sampled_diagonal_signed_lane_sha256": "d40a76d4dc3da35c157814979eccd826c348d3228a0287eb9d0374f04fb758aa",
+          "sampled_diagonal_winding_overflow_sha256": "748b3fcd6833495af63a134f703a5e67821cf03c843d384298ef9f930923891a",
+          "seam_starts": []
+        },
+        {
+          "constant_origin": true,
+          "contact_starts": [
+            417
+          ],
+          "depth_words_sha256": "388efa9c712bc64a394bea2d2eccbd2113211e509c0d92eaaa1501c52f89c5f2",
+          "direct_seam_transcript_entropy": 0.008440186,
+          "fixed_start_projection_and_threshold_sha256": "141d5a3ef8298711bd19c87e31d3b9c19bca23321757dbb2d2f8248e7d590317",
+          "fixed_start_projection_deficit": 1.633021117,
+          "full_unwrapped_tape_sha256": "ffe014673f97f28027423454e5d5635ed2165b7f4b388ae86ea64774d3660385",
+          "fully_carried_complement_sha256": "480e7280cfe7945d86017e3c9fa2efedb1ca2785ee87cbc77893d9a94edaf547",
+          "largest_word_fiber": 4,
+          "levels": [
+            {
+              "accessible_predictive_information": 0.133329762,
+              "carried_readout_entropy": 2.768439958,
+              "d": 0,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 2.635322555,
+              "raw_conditional_entropy": 2.768652317,
+              "seam_binary_entropy": 0.008440186,
+              "seams": 1
+            },
+            {
+              "accessible_predictive_information": 1.368479437,
+              "carried_readout_entropy": 2.635975013,
+              "d": 1,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 1.267495577,
+              "raw_conditional_entropy": 2.635975013,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 1.151251108,
+              "carried_readout_entropy": 1.280117719,
+              "d": 2,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 0.128866611,
+              "raw_conditional_entropy": 1.280117719,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            }
+          ],
+          "name": "full_grid_positive_seam",
+          "primary_sha256": "d622b053e45db29aab6cda71155b8122984e1f08666b50dddabc61e477dd04bd",
+          "projection_nonzero_threshold_starts": [
+            417
+          ],
+          "projection_threshold_entropy": 0.008440186,
+          "rank_split": {
+            "compression": 0.903765974,
+            "cross_rank": 3.41699077,
+            "exact_sha256": "ec72aee90bf6bed889a78ae1098bacee10b6cd465231b62768756346443ce44b",
+            "net_rank_release": 2.513224796,
+            "true_time_release": 0.369285953
+          },
+          "raw_deficit_at_probe_depth": 1.633021117,
+          "readout_and_seam_sha256": "22de3fd53692a8525a8883bb94222b1445c8a4bb01840672fa9d76c5674302af",
+          "readout_deficit_at_probe_depth": 1.634514969,
+          "sampled_diagonal_signed_lane_sha256": "d40a76d4dc3da35c157814979eccd826c348d3228a0287eb9d0374f04fb758aa",
+          "sampled_diagonal_winding_overflow_sha256": "748b3fcd6833495af63a134f703a5e67821cf03c843d384298ef9f930923891a",
+          "seam_starts": [
+            417
+          ]
+        }
+      ],
+      "contact_repulsion": 1,
+      "interior_diagonals": 2778,
+      "max_contact_starts": 464,
+      "ports": 23,
+      "positive_seam_target": 417,
+      "prescribed_M": 16,
+      "probe_M": 4096,
+      "probe_d": 3,
+      "single_row_plus_Q_force_mismatches": 2
+    },
+    {
+      "I": [
+        600,
+        1940
+      ],
+      "N": 1341,
+      "X": 3840,
+      "bound_rational_sha256": "d57405b64f251a45c2f35eb929841d31c1705c4fd91362fa10cf02a88d32188a",
+      "cases": [
+        {
+          "constant_origin": true,
+          "contact_starts": [],
+          "depth_words_sha256": "8245fc8863523b4e2df315106b9cae0ffe3deadf9a2ce2ff4587218e1303f60a",
+          "direct_seam_transcript_entropy": -0.0,
+          "fixed_start_projection_and_threshold_sha256": "78c1e1ed63f7a24e426769d1b742ebeb36d30d2bc6e35736d170cea5ea7242c8",
+          "fixed_start_projection_deficit": 1.340458434,
+          "full_unwrapped_tape_sha256": "ac6812b1752afb10547fd286a9060ac1844512500c094348f9d0bc69d8820001",
+          "fully_carried_complement_sha256": "d9e0b343188415696fe954687610a9e117f0aea64ef5d3c8a8f32d83cb312a5b",
+          "largest_word_fiber": 3,
+          "levels": [
+            {
+              "accessible_predictive_information": 0.088475976,
+              "carried_readout_entropy": 2.766984397,
+              "d": 0,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 2.678508421,
+              "raw_conditional_entropy": 2.766984397,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 1.130722816,
+              "carried_readout_entropy": 2.681034327,
+              "d": 1,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 1.550311511,
+              "raw_conditional_entropy": 2.681034327,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 1.33071187,
+              "carried_readout_entropy": 1.529289009,
+              "d": 2,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 0.198577139,
+              "raw_conditional_entropy": 1.529289009,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            }
+          ],
+          "name": "source",
+          "primary_sha256": "34538054c64933efe6be9f7d371c1f63ccbf93b71b60e967f6724c31df301697",
+          "projection_nonzero_threshold_starts": [],
+          "projection_threshold_entropy": -0.0,
+          "rank_split": {
+            "compression": 1.151545208,
+            "cross_rank": 3.743905112,
+            "exact_sha256": "dc0f6e09a971cbac1464887ebcce0aa4d07d18c8d7eb47b2e2e57c6a76e9d69d",
+            "net_rank_release": 2.592359904,
+            "true_time_release": 0.397092081
+          },
+          "raw_deficit_at_probe_depth": 1.340458434,
+          "readout_and_seam_sha256": "b27dd2c8f529d5a257fc042022d4d48e6643688d5b6959f1a54b2c7f7d68154d",
+          "readout_deficit_at_probe_depth": 1.340458434,
+          "sampled_diagonal_signed_lane_sha256": "7963380016e5cd21a6129b209420cd8209ea8d9ad66bba8c9f7edc83438d1489",
+          "sampled_diagonal_winding_overflow_sha256": "748b3fcd6833495af63a134f703a5e67821cf03c843d384298ef9f930923891a",
+          "seam_starts": []
+        },
+        {
+          "constant_origin": true,
+          "contact_starts": [],
+          "depth_words_sha256": "05eb16a4aa516b3658b5ddc3bb3f53bef0d2b56e74f92b48118b00babdf65d1c",
+          "direct_seam_transcript_entropy": -0.0,
+          "fixed_start_projection_and_threshold_sha256": "2eba6a6bc61917b49c2b9af46ac7dc5dd5b2b42dc1c1f4d6835b636825996569",
+          "fixed_start_projection_deficit": 3.464993253,
+          "full_unwrapped_tape_sha256": "89b764726ba399c78dbafe011ca7436069aceee48a6b98badbbd3e16f58d5acf",
+          "fully_carried_complement_sha256": "aa1e7d79633bce3c26256664cc5348bb993916cf650f320aaf4be4a151f3e743",
+          "largest_word_fiber": 487,
+          "levels": [
+            {
+              "accessible_predictive_information": 0.093052418,
+              "carried_readout_entropy": 2.304429709,
+              "d": 0,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 2.21137729,
+              "raw_conditional_entropy": 2.304429709,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 0.89399842,
+              "carried_readout_entropy": 1.770761761,
+              "d": 1,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 0.876763341,
+              "raw_conditional_entropy": 1.770761761,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 0.692663617,
+              "carried_readout_entropy": 0.777581444,
+              "d": 2,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 0.084917827,
+              "raw_conditional_entropy": 0.777581444,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            }
+          ],
+          "name": "historical_wrong_entry_lock",
+          "primary_sha256": "34538054c64933efe6be9f7d371c1f63ccbf93b71b60e967f6724c31df301697",
+          "projection_nonzero_threshold_starts": [],
+          "projection_threshold_entropy": -0.0,
+          "rank_split": {
+            "compression": 0.55414323,
+            "cross_rank": 2.240778273,
+            "exact_sha256": "380a64d463bbf220a61ee6e7b9a6f16162d2ddb0907671e1bf079df635178561",
+            "net_rank_release": 1.686635043,
+            "true_time_release": 0.27342981
+          },
+          "raw_deficit_at_probe_depth": 3.464993253,
+          "readout_and_seam_sha256": "65e4a928d397d1d20495e12ed54556a899541d373c4b4ae10b4df36d18338d81",
+          "readout_deficit_at_probe_depth": 3.464993253,
+          "sampled_diagonal_signed_lane_sha256": "7963380016e5cd21a6129b209420cd8209ea8d9ad66bba8c9f7edc83438d1489",
+          "sampled_diagonal_winding_overflow_sha256": "748b3fcd6833495af63a134f703a5e67821cf03c843d384298ef9f930923891a",
+          "seam_starts": []
+        },
+        {
+          "constant_origin": true,
+          "contact_starts": [
+            600
+          ],
+          "depth_words_sha256": "78e158de0bc8266455e0cec50284c1f44f0a4bcaf770a3628a8a91567dc6d20a",
+          "direct_seam_transcript_entropy": 0.006115435,
+          "fixed_start_projection_and_threshold_sha256": "1e58f41f9a1de18f04547e709402ff59e4e07048fba2d34a65b2321c3299e05e",
+          "fixed_start_projection_deficit": 1.333475389,
+          "full_unwrapped_tape_sha256": "d1d89480820290e3a0bc5f0410e6c9f4b78ca567df9c1bfc9e2955369c441d02",
+          "fully_carried_complement_sha256": "f16b6b3a5b170998d94084cb8c3a7af334a29f431fba311e6498a1276aa29ff1",
+          "largest_word_fiber": 4,
+          "levels": [
+            {
+              "accessible_predictive_information": 0.086723276,
+              "carried_readout_entropy": 2.768804072,
+              "d": 0,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 2.682065499,
+              "raw_conditional_entropy": 2.768788775,
+              "seam_binary_entropy": 0.006115435,
+              "seams": 1
+            },
+            {
+              "accessible_predictive_information": 1.123292493,
+              "carried_readout_entropy": 2.677112493,
+              "d": 1,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 1.55382,
+              "raw_conditional_entropy": 2.677112493,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            },
+            {
+              "accessible_predictive_information": 1.33354474,
+              "carried_readout_entropy": 1.537355733,
+              "d": 2,
+              "direct_primary_information": 0.0,
+              "hidden_complement_reveal": 0.203810993,
+              "raw_conditional_entropy": 1.537355733,
+              "seam_binary_entropy": 0.0,
+              "seams": 0
+            }
+          ],
+          "name": "full_grid_positive_seam",
+          "primary_sha256": "34538054c64933efe6be9f7d371c1f63ccbf93b71b60e967f6724c31df301697",
+          "projection_nonzero_threshold_starts": [
+            600
+          ],
+          "projection_threshold_entropy": 0.006115435,
+          "rank_split": {
+            "compression": 1.168035758,
+            "cross_rank": 3.756531391,
+            "exact_sha256": "f4005259033f7da0ff713b768160906b71d7ce72bbeba8f160ece9106366c0f0",
+            "net_rank_release": 2.588495633,
+            "true_time_release": 0.40528516
+          },
+          "raw_deficit_at_probe_depth": 1.334509166,
+          "readout_and_seam_sha256": "5c3e855e5e4aadbed5824a760af3d331b3a70b89c1720e4ed4d65fbbbbdb9d89",
+          "readout_deficit_at_probe_depth": 1.333475389,
+          "sampled_diagonal_signed_lane_sha256": "7963380016e5cd21a6129b209420cd8209ea8d9ad66bba8c9f7edc83438d1489",
+          "sampled_diagonal_winding_overflow_sha256": "748b3fcd6833495af63a134f703a5e67821cf03c843d384298ef9f930923891a",
+          "seam_starts": [
+            600
+          ]
+        }
+      ],
+      "contact_repulsion": 2,
+      "interior_diagonals": 4017,
+      "max_contact_starts": 447,
+      "ports": 29,
+      "positive_seam_target": 600,
+      "prescribed_M": 16,
+      "probe_M": 4096,
+      "probe_d": 3,
+      "single_row_plus_Q_force_mismatches": 2
+    }
+  ],
+  "parent": "df540196a20860489e368a0da9bb27af3412f98d",
+  "scope": "exact arithmetic, finite conservative bank, integer rank weights, off-schedule deeper refinement diagnostics"
+}

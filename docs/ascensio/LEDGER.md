@@ -137,3 +137,23 @@ coercivity from these Ward/error controls. Scale-selected duplicated
 word controls distinguish pressure from marginal entropy. No
 normality proof, no irrational quantization theorem. Pin the original
 OT-08; RL-04* sufficient, RL-05* equivalent, both unpaid.
+
+### PRINCIPIA CONSERVATIONIS HISTORIAE (Talisman round 6)
+
+[CH-01–07](../../research/2026-12-28/principia_conservationis_historiae/MANUSCRIPT.md):
+exact history-preserving mixed-radix atom refinement and
+Gamma/Talisman diagonal with all winding and signed impulses.
+Direct primary digit correction is binary and forces an oriented
+lower-end contact at the deepest prescribed depth. Positive
+literal BBP forcing and conductor growth prove O(N/log X)
+common contact starts and o(1) direct seam/initial projection threshold entropy.
+Not the MT completion seam, not erasure of accumulated primary
+carry. CH-05 conditions on a declared accessible partition and
+splits revealed complementary information from direct overflow;
+selected carried-readout innovation is equivalent to OT-08 and
+OPEN. CH-06 exact cross-child harmonic release minus ordinal
+compression, retaining clock-time release separately. CH-07
+positive full-grid seam, historically admissible wrong-entry lock,
+and mutation controls. The lock refutes history-preservation plus
+small direct seam entropy as sufficient for selected exhaustion.
+No normality or physical quantization result.
