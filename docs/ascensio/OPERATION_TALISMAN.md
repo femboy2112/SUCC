@@ -293,3 +293,23 @@ mixture. LE-07 supplies the actual completed-history causal log-score
 regret decomposition. Read-only IO-02 supplies the matching quadratic
 bias comparison; no sister code merged. LE-08 is the unchanged OPEN
 fixed-source OT-08 restriction. The rounds do not prove pi normality.
+
+## PRINCIPIA COHAERENTIAE LOGARITHMICAE — ninth round
+
+[CL-01–08 manuscript](../../research/2026-12-28/principia_cohaerentiae_logarithmicae/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-28/principia_cohaerentiae_logarithmicae/RECEIPT.json).
+
+CL-01/02 construct a genuine affine recognition category and signed
+integer floor-sum certificates, including complete-cycle statistical
+balance and the explicit actual-occupation obligation (CL-02b).
+CL-03 independently derives the literal entry, carries every signed
+tap and mixed-radix field, decodes from a genuine locator and preserves
+the distinct completion. Wrong-entry lock and seam remain recognizable
+on their own wrong models. CL-04 separates the exact LE pressure
+capacity into statistical margin, structural refinement gain and
+unresolved variance. CL-05 gives the shared input-entropy budget.
+CL-06/07 prove fixed-context absorption is not enough for a growing
+aperture; even an explicitly normal deterministic sequence can have
+maximal averaged moving-aperture pressure along a subsequence.
+CL-08: actual origin-sensitive input redistribution remains OPEN,
+equivalently OT-08. No main merge, physical claim or normality proof.
