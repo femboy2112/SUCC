@@ -103,3 +103,20 @@ slice; its whole-overlap remote memory is extensive. This is not
 a fixed-source counterexample. MT-06/OT-08 remains **OPEN**.
 Seam leakage is not total complementary memory; a finite state
 can be reused. No independent selected upper estimate or π proof.
+
+### PRINCIPIA TENSORIS CAUSALIS (Talisman round 4)
+
+[TC-01–07](../../research/2026-12-28/principia_tensoris_causalis/MANUSCRIPT.md):
+Gamma origin current, common-horizon affine transport and
+exact interval/CRT joint gluing, paid Talisman dyadic
+localization and metric guard, all-carry return packets,
+shared four-lane normalized source flux, positive short-return
+pressure upper envelope and growing-chain criterion, exact
+spectral Gram and causal tangent tensor. TC-06 refutes
+transverse conservation/positivity/small-total-current as
+sufficient longitudinal controls: same-force wrong entry
+and a marked reset tape with zero initial and terminal
+normalized defect, arbitrarily small variation and repeated
+high pressure. Not the literal original source; no result
+of π normality. TC-07/OT-08 stays **OPEN**: selected
+longitudinal short-return pressure or hot-chain exclusion.
