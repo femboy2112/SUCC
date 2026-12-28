@@ -154,3 +154,28 @@ moving-scale entropy deficit by at most a constant, so a scale-dependent
 reset cannot be treated as one origin. Keep the original zero-seeded
 mark throughout. RE-06 is OT-08's remaining selected exceptional-set
 avoidance, not a new competing gate. No status promotion.
+
+## PRINCIPIA MEMORIAE TRANSVERSALIS — third round
+
+[MT-01–06 manuscript](../../research/2026-12-28/principia_memoriae_transversalis/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-28/principia_memoriae_transversalis/RECEIPT.json).
+
+MT-01 strengthens OT-04 to uniform all-lag bank-denominator
+retention, including higher chronological differences, and obtains
+an at-most-three-port locator of the actual chronology. MT-02
+recovers arbitrary partition fiber cardinalities to a vanishing
+relative error from the self-restored prime charge; the
+entropy bridge extends to M≤N. MT-03 proves subextensive
+incremental completion-seam information across refinements (not
+all complementary carry reuse). MT-04 gives a prime-charge
+cross-ratio memory decomposition and the local conditional
+innovation gate at the **unchanged** prescribed aperture. MT-05
+constructs a historically admissible changed-entry de Bruijn control
+under the full literal future forcing, with asymptotically balanced
+short words on its controlled slice and extensive remote memory
+on the whole overlap. It refutes entry-uniform memory exhaustion
+and conflating a small register with low predictive reuse.
+MT-06/OT-08 remains the selected upper bound: pay local
+conditional deficit and remote charge on one authentic
+zero-seeded source, or equivalently near-full-depth innovation.
+No main theorem status change. No alternative proof campaign.
