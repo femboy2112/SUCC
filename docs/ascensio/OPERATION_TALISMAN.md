@@ -276,3 +276,20 @@ full mixture. PE-07 remains OPEN: actual origin-selected conditional
 pressure upper bound, equivalently carried complementary readout
 pressure. No proof of normality, no new campaign, physical claim,
 main merge or theorem-status promotion.
+
+## PRINCIPIA LOGARITHMI EXISTENTIALIS — eighth round
+
+[LE-01–08 manuscript](../../research/2026-12-28/principia_logarithmi_existentialis/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-28/principia_logarithmi_existentialis/RECEIPT.json).
+
+LE-01 isolates the prime-power convolution log and exact valuation
+currents. LE-02 retains negative-log winding and constructs the lawful
+sigma>1 arithmetic Gibbs representation. LE-03/04 preserve unit-port,
+nonunit, subgroup exit and native radix-stride carry. LE-05 derives
+A=(1/8)log(I+c Delta), rational inverse brackets and a positive local
+contact correction to PE Green pressure. LE-06 transports conditional
+pressure through the inherited Gamma/Talisman/CH Ward and terminal
+mixture. LE-07 supplies the actual completed-history causal log-score
+regret decomposition. Read-only IO-02 supplies the matching quadratic
+bias comparison; no sister code merged. LE-08 is the unchanged OPEN
+fixed-source OT-08 restriction. The rounds do not prove pi normality.
