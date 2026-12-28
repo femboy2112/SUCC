@@ -157,3 +157,17 @@ positive full-grid seam, historically admissible wrong-entry lock,
 and mutation controls. The lock refutes history-preservation plus
 small direct seam entropy as sufficient for selected exhaustion.
 No normality or physical quantization result.
+
+### PRINCIPIA PRESSIONIS EXISTENTIALIS (Talisman round 7)
+
+[PE-01–07](../../research/2026-12-28/principia_pressionis_existentialis/MANUSCRIPT.md):
+PROVED LOCAL marked Dirac convolutional neutral current, literal
+Gamma/Talisman affine residual and origin inverse, exact 16-child
+Bernoulli Green energy and conditional pressure variance Ward law.
+Conditional pressure sum equivalent to the unchanged OT-08 entropy
+gate under its inherited hypotheses. Direct primary pressure budget
+and carried-readout discrepancy absolute O(1/log X) over the whole
+ladder; paid interior transport and terminal cost O(d^2/N).
+Pooled-vs-conditional alias, winding and bank mutations, historically
+legal wrong entry and positive seam controls. PE-07 / OT-08 actual
+fixed-source selected upper bound remains OPEN. No physical claim.
