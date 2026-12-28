@@ -255,3 +255,24 @@ full D grid and retains historical wrong-entry lock and mutation
 controls. Local history preservation plus direct seam exhaustion
 does not imply global selected exhaustion; original fixed source
 unchanged. No theorem of pi normality.
+
+## PRINCIPIA PRESSIONIS EXISTENTIALIS — seventh round
+
+[PE-01–07 manuscript](../../research/2026-12-28/principia_pressionis_existentialis/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-28/principia_pressionis_existentialis/RECEIPT.json).
+
+PE-01 separates existentially marked Dirac atoms, identity convolution
+and neutral differential current; PE-02 sews native signed affine
+point translations through Gamma and Talisman with entry, winding and
+all carry. PE-03 constructs the exact B2 child-grid Green current.
+PE-04 uses **conditional** local pressure along actual parent fibers;
+its averaged sum is equivalent to OT-08 (not the stronger TC return
+pressure). PE-05 proves an exact accessible/complement/primary
+pressure variance Ward law. CH-04/05 pays the direct-primary sum
+and the actual carried-readout pressure difference across all levels
+to absolute O(1/log X). PE-06 transports the interior via the signed
+CH diagonal and pays the terminal correction O(d^2/N), retaining its
+full mixture. PE-07 remains OPEN: actual origin-selected conditional
+pressure upper bound, equivalently carried complementary readout
+pressure. No proof of normality, no new campaign, physical claim,
+main merge or theorem-status promotion.
