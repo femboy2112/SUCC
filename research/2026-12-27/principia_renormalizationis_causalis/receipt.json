@@ -1,0 +1,450 @@
+{
+  "example": {
+    "cells": {
+      "D": 12,
+      "b": 2,
+      "c": 1,
+      "charge": "54/347",
+      "critical": "9/47",
+      "critical_impulse": "788/423",
+      "impulse_bound": "418/235",
+      "raw": "1/5",
+      "raw_impulse": "6/5",
+      "tv": "19/705"
+    },
+    "cloud": {
+      "J": 5,
+      "b": 2,
+      "c": 1,
+      "cap": {
+        "X": 12,
+        "b": 2,
+        "c": 1,
+        "exact_lattice": 2,
+        "geometric": "13/3",
+        "rc_conditional": 2,
+        "terms": [
+          1,
+          1
+        ]
+      },
+      "critical": "9/47",
+      "distinct_receivers": true,
+      "local_charge": "1",
+      "local_mass": "27/121",
+      "local_total": "121/27",
+      "low_receiver_count": 1,
+      "raw": "1/5",
+      "raw_count": 1
+    },
+    "jets": [
+      {
+        "J": 5,
+        "infinite_order_time_tv": "4/5",
+        "m": 1,
+        "max_plateau": 1,
+        "product_tv": "19/160",
+        "time_tv": "19/705"
+      },
+      {
+        "J": 5,
+        "infinite_order_time_tv": "4/5",
+        "m": 2,
+        "max_plateau": 1,
+        "product_tv": "225/1024",
+        "time_tv": "45/799"
+      },
+      {
+        "J": 5,
+        "infinite_order_time_tv": "4/5",
+        "m": 4,
+        "max_plateau": 1,
+        "product_tv": "397065/1048576",
+        "time_tv": "79413/651511"
+      },
+      {
+        "J": 5,
+        "infinite_order_time_tv": "4/5",
+        "m": 16,
+        "max_plateau": 1,
+        "product_tv": "890733919856244844493145/1208925819614629174706176",
+        "time_tv": "178146783971248968898629/318191899758384330213031"
+      }
+    ],
+    "moment": {
+      "conditional_bound": "26843546329/243",
+      "initial": 3,
+      "moment": "121/27"
+    },
+    "suffix": {
+      "J": 5,
+      "carry3": 19,
+      "depth2": 12,
+      "depth3": 3,
+      "partial": "2152/243",
+      "source_shifted_residue": 8,
+      "suffix": 2152
+    },
+    "tails": {
+      "actual": "1",
+      "conditional_bound": "3355443443/243",
+      "initial": 1,
+      "local_total": "121/27",
+      "tail_reciprocal": "1638400"
+    }
+  },
+  "high_carried": {
+    "J": 29,
+    "actual_carried_high_lower": 10,
+    "blocks": 10,
+    "critical": "4084165559072/9841577259117",
+    "deep": 12,
+    "distinct": true,
+    "end": 911,
+    "funded": 2,
+    "funded_budget": 3,
+    "h": 27,
+    "lattice_lower": 5,
+    "low": 0,
+    "q_final": 0,
+    "raw": "12/29",
+    "rc_conditional_lower": 5
+  },
+  "holdout": {
+    "count": 320,
+    "deep": 1456,
+    "max_rank": 15,
+    "repeat_seen": 186,
+    "resonant": 632,
+    "resonant_equal": 543,
+    "resonant_strict": 89,
+    "turns": 12800,
+    "vertices": 7898
+  },
+  "hostile": [
+    {
+      "charge": "29533248/214971461",
+      "critical": "3276800/11141119",
+      "local": "2/7",
+      "m": 4,
+      "raw": "5/17",
+      "source_bits": 19,
+      "tv": "16/189399023"
+    },
+    {
+      "charge": "281684885603328/9265083764390021",
+      "critical": "386547056640/1417339207679",
+      "local": "18/67",
+      "m": 8,
+      "raw": "3/11",
+      "source_bits": 35,
+      "tv": "32/46772193853407"
+    },
+    {
+      "charge": "20889071357650476823262527488/17168419101388775446994407239941",
+      "critical": "3135946492530623774720/11990383647911208550399",
+      "local": "34/131",
+      "m": 16,
+      "raw": "17/65",
+      "source_bits": 67,
+      "tv": "64/779374937114228555775935"
+    },
+    {
+      "charge": "109309934630225720817088108797780759680769008536343543808/58950922888692915857603003177594909574537204462949478472638981",
+      "critical": "112293181083909692942913620452483509780480/438964253328010617867753243586980992778239",
+      "local": "66/259",
+      "m": 32,
+      "raw": "11/43",
+      "source_bits": 131,
+      "tv": "128/56626388679313369704940168422720548068392831"
+    },
+    {
+      "charge": "2987174683842614977226189978103811687334008432048274820204179789655687223185501451664427592266230258742432104448/695042261885723663824698933948306515571094253579477333008759340455896423114080548291928907107985791451227991671091978617861",
+      "critical": "5789604461865809771178549250434395392663499233282028201972879200395656481996800/22891205333838663249121340882486763321761835430053557660108153146179749474971963",
+      "local": "26/103",
+      "m": 64,
+      "raw": "65/257",
+      "source_bits": 259,
+      "tv": "256/76479517020354973915314399888388276258006292171808936142421339661386542995881328383"
+    }
+  ],
+  "lattice_cases": 175,
+  "native": [
+    {
+      "J": 6,
+      "actual_carried_high_lower": 0,
+      "blocks": 6,
+      "critical": "0",
+      "deep": 0,
+      "distinct": false,
+      "end": 1,
+      "funded": 1,
+      "funded_budget": 1,
+      "h": 1,
+      "lattice_lower": 0,
+      "low": 0,
+      "q_final": 0,
+      "raw": "0",
+      "rc_conditional_lower": 0
+    },
+    {
+      "J": 8,
+      "actual_carried_high_lower": 0,
+      "blocks": 6,
+      "critical": "2187/30365",
+      "deep": 1,
+      "distinct": false,
+      "end": 1,
+      "funded": 3,
+      "funded_budget": 3,
+      "h": 7,
+      "lattice_lower": 0,
+      "low": 1,
+      "q_final": 0,
+      "raw": "1/8",
+      "rc_conditional_lower": 0
+    },
+    {
+      "J": 16,
+      "actual_carried_high_lower": 0,
+      "blocks": 6,
+      "critical": "86799681/231802987",
+      "deep": 6,
+      "distinct": true,
+      "end": 167,
+      "funded": 5,
+      "funded_budget": 5,
+      "h": 31,
+      "lattice_lower": 0,
+      "low": 4,
+      "q_final": 0,
+      "raw": "3/8",
+      "rc_conditional_lower": 0
+    },
+    {
+      "J": 17,
+      "actual_carried_high_lower": 0,
+      "blocks": 6,
+      "critical": "79742725/193749071",
+      "deep": 7,
+      "distinct": true,
+      "end": 445,
+      "funded": 3,
+      "funded_budget": 4,
+      "h": 55,
+      "lattice_lower": 0,
+      "low": 5,
+      "q_final": 0,
+      "raw": "7/17",
+      "rc_conditional_lower": 0
+    },
+    {
+      "J": 13,
+      "actual_carried_high_lower": 0,
+      "blocks": 6,
+      "critical": "360781/784163",
+      "deep": 6,
+      "distinct": true,
+      "end": 13,
+      "funded": 7,
+      "funded_budget": 7,
+      "h": 127,
+      "lattice_lower": 0,
+      "low": 6,
+      "q_final": 0,
+      "raw": "6/13",
+      "rc_conditional_lower": 0
+    },
+    {
+      "J": 14,
+      "actual_carried_high_lower": 0,
+      "blocks": 6,
+      "critical": "1133541/2300668",
+      "deep": 7,
+      "distinct": true,
+      "end": 5,
+      "funded": 8,
+      "funded_budget": 8,
+      "h": 255,
+      "lattice_lower": 0,
+      "low": 1,
+      "q_final": 0,
+      "raw": "1/2",
+      "rc_conditional_lower": 0
+    },
+    {
+      "J": 19,
+      "actual_carried_high_lower": 0,
+      "blocks": 6,
+      "critical": "488551048749/1031385000583",
+      "deep": 9,
+      "distinct": true,
+      "end": 174721,
+      "funded": 10,
+      "funded_budget": 11,
+      "h": 10087,
+      "lattice_lower": 0,
+      "low": 0,
+      "q_final": 0,
+      "raw": "9/19",
+      "rc_conditional_lower": 0
+    }
+  ],
+  "prime": [
+    {
+      "k": 2,
+      "prime_caps": {
+        "11": 0,
+        "13": 0,
+        "5": 0,
+        "7": 0
+      },
+      "r": 1,
+      "unit": 1,
+      "unread_prime_part": 1,
+      "v2": 1,
+      "v3": -1
+    },
+    {
+      "k": 4,
+      "prime_caps": {
+        "11": 0,
+        "13": 0,
+        "5": 0,
+        "7": 1
+      },
+      "r": 3,
+      "unit": 7,
+      "unread_prime_part": 1,
+      "v2": 1,
+      "v3": -1
+    },
+    {
+      "k": 8,
+      "prime_caps": {
+        "11": 0,
+        "13": 0,
+        "5": 0,
+        "7": 0
+      },
+      "r": 7,
+      "unit": 127,
+      "unread_prime_part": 127,
+      "v2": 1,
+      "v3": -1
+    },
+    {
+      "k": 16,
+      "prime_caps": {
+        "11": 0,
+        "13": 0,
+        "5": 0,
+        "7": 1
+      },
+      "r": 15,
+      "unit": 32767,
+      "unread_prime_part": 4681,
+      "v2": 1,
+      "v3": -1
+    },
+    {
+      "k": 32,
+      "prime_caps": {
+        "11": 0,
+        "13": 0,
+        "5": 0,
+        "7": 0
+      },
+      "r": 31,
+      "unit": 2147483647,
+      "unread_prime_part": 2147483647,
+      "v2": 1,
+      "v3": -1
+    },
+    {
+      "k": 64,
+      "prime_caps": {
+        "11": 0,
+        "13": 0,
+        "5": 0,
+        "7": 2
+      },
+      "r": 63,
+      "unit": 9223372036854775807,
+      "unread_prime_part": 188232082384791343,
+      "v2": 1,
+      "v3": -1
+    },
+    {
+      "k": 128,
+      "prime_caps": {
+        "11": 0,
+        "13": 0,
+        "5": 0,
+        "7": 0
+      },
+      "r": 127,
+      "unit": 170141183460469231731687303715884105727,
+      "unread_prime_part": 170141183460469231731687303715884105727,
+      "v2": 1,
+      "v3": -1
+    }
+  ],
+  "recharge": [
+    {
+      "L": 7,
+      "a": 2,
+      "carried": 2,
+      "outgoing_depth": 2,
+      "source_bits": 10
+    },
+    {
+      "L": 9,
+      "a": 3,
+      "carried": 3,
+      "outgoing_depth": 3,
+      "source_bits": 12
+    },
+    {
+      "L": 29,
+      "a": 4,
+      "carried": 4,
+      "outgoing_depth": 4,
+      "source_bits": 32
+    },
+    {
+      "L": 37,
+      "a": 5,
+      "carried": 5,
+      "outgoing_depth": 5,
+      "source_bits": 40
+    },
+    {
+      "L": 85,
+      "a": 6,
+      "carried": 6,
+      "outgoing_depth": 6,
+      "source_bits": 88
+    }
+  ],
+  "root": [
+    {
+      "J": 8,
+      "birth_tv": "72097/131072",
+      "survival": "6561/65536",
+      "time_tv": "126179/471800"
+    },
+    {
+      "J": 32,
+      "birth_tv": "129129061536155713153/147573952589676412928",
+      "survival": "1853020188851841/18446744073709551616",
+      "time_tv": "813142110258975/1251031186334596"
+    },
+    {
+      "J": 96,
+      "birth_tv": "144373339913900020253664292676134802399116713756903684012929/150650441649280338332058946156983993986456530667136828309504",
+      "survival": "6362685441135942358474828762538534230890216321/6277101735386680763835789423207666416102355444464034512896",
+      "time_tv": "2606771709790676911544899822127795063830265977886575/3091069147704098119489973722201220483400670961026184"
+    }
+  ]
+}
