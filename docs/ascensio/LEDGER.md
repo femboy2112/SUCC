@@ -120,3 +120,20 @@ normalized defect, arbitrarily small variation and repeated
 high pressure. Not the literal original source; no result
 of π normality. TC-07/OT-08 stays **OPEN**: selected
 longitudinal short-return pressure or hot-chain exclusion.
+
+### PRINCIPIA RIGIDITATIS LONGITUDINALIS (Talisman round 5)
+
+[RL-01–06](../../research/2026-12-28/principia_rigiditatis_longitudinalis/MANUSCRIPT.md):
+exact Gamma lag transport and completion-tail difference,
+Bernoulli Green/zeta diagonal and second-difference tent,
+all-branch subdivision and signed root-of-unity alias Ward
+identity. At prescribed scales, forcing/endpoint remainder is
+o(1); selected signed alias excess remains OPEN. Exact
+harmonic rank debt with gamma-1 renormalization is equivalent
+to OT-08; real time stretch is retained separately, and zeta(2)
+square-energy finiteness cannot control the harmonic debt.
+Same literal tape changed-entry locks refute local longitudinal
+coercivity from these Ward/error controls. Scale-selected duplicated
+word controls distinguish pressure from marginal entropy. No
+normality proof, no irrational quantization theorem. Pin the original
+OT-08; RL-04* sufficient, RL-05* equivalent, both unpaid.
