@@ -69,3 +69,7 @@ lean formal/AscensioAffine.lean
 ```
 
 [First place to resume](FRONTIERS.md) · [Validation and integration handoff](HANDOFF.md)
+
+## OPERATION TALISMAN — pinned π research campaign (2026-12-28)
+
+Follow [the single proof strategy](OPERATION_TALISMAN.md) and [OT-01–08](../../research/2026-12-28/operation_talisman/MANUSCRIPT.md). OT-01–06 derive exact common-source affine frame transport, overflow carry, prime-resolved pair-denominator/fiber coercivity, logarithmic charge accounting, and literal-force exact-return repulsion. OT-07 is a conditional all-clock implication using the prescribed moving aperture. OT-08 alone remains the proposed selected upper-bound obligation; no normality result or status promotion. A bank-preserving tiny-positive-force locked comparison pays the lower charge while deliberately failing the original source law. The finite bank and aperture replays are calibration, not asymptotic evidence. Keep the fixed-width TARGET PS as the final proof criterion. Future analogy-driven work should name its precise edge to the pinned charge gate, or remain a separately archived instrument.

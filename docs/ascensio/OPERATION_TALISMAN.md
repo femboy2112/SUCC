@@ -1,0 +1,134 @@
+# OPERATION TALISMAN — the pinned π campaign
+
+**Research proposal, not a proof of normality.** Maintainer request, 2026-12-28:
+pin one strategy and let Leah's bottom-up arithmetic / geometric analogies
+continue to inform it. Intake main is
+`52ae61d28721afcf42dc6316aaab008d1ef2da91` (Ascensio IV).
+[Exact overlap packet and claim ledger](../../research/2026-12-28/operation_talisman/MANUSCRIPT.md) ·
+[finite receipt](../../research/2026-12-28/operation_talisman/RECEIPT.json).
+
+## Destination and dependency cut
+
+Prove **base-16 normality of π**, hence base-2 normality. No base-10,
+absolute-normality or RH implication. The canonical endpoint remains
+[TARGET PS](../principia/PROOF_SPINE.md), the fixed-width selected carry
+inequality equivalent to normality. The chosen attack is the *prescribed
+moving-scale trimmed entropy* route, not a new equivalence or another
+independent conjecture to pursue in parallel.
+
+1. Authenticate the original zero, four signed BBP forces, exact unwrapped
+   rational states, chronological conductor, and positive real completion
+   tail. [Source passport](../principia/SOURCE_PASSPORT.md).
+2. Use actual overlapping first-prime windows to construct one common
+   affine carry chart. No product of hypothetical alternative histories.
+   OT-01–03 in the packet.
+3. **Missing selected upper bound (OT-08):** show sublogarithmic
+   per-start complementary collision charge on that one authentic history.
+   The quantitative coercive lower bounds OT-04–05 say what a concentration
+   would have to sustain, not that it cannot sustain it.
+4. Invoke the [source collision/entropy bridge](../../research/2026-10-24/PI_SOURCE_COLLISION_ENTROPY.md)
+   and [trimmed joint entropy](../../research/2026-10-24/PI_TRIMMED_JOINT_ENTROPY.md)
+   with the fixed scale and all-clock coverage proved in OT-07.
+5. Uniform fixed words imply Weyl, TARGET PS and base-16 normality.
+   Keep that endpoint even if an attack on the selected upper bound fails.
+
+## The single open gate
+
+Let $X$ range through **all sufficiently large positive integers**; fix
+$\sigma=1/4$ and $M_X=16^{\lfloor(2/5)\log_{16}X\rfloor}$ before seeing any
+digits. Let $\mathcal P_X$ be all good primes $p\equiv1\pmod8$ in
+$[X,5X/4]$ with $L_p=\operatorname{ord}_p(16)>\sqrt p/\log p$.
+For $p=8u+1$ its first window is $[u+1,4u]\cap\mathbb Z$.
+Intersect all these windows to get $I_X$, and write $N=|I_X|$.
+For original raw phase $x_n=\{U_n\}$ define
+$j_n=\lfloor M_Xx_n\rfloor$, $W=\sum_{p\in\mathcal P_X}\log p$, and
+
+$$
+\chi_X(n)=\frac{M_X}{NW}
+\sum_{m\in I_X:j_m=j_n}
+\sum_{p\in\mathcal P_X:L_p\nmid(m-n)}\log p.
+$$
+
+This charges all actual ordered same-cell pairs, with each nonzero
+prime-primary difference certified by the authentic source. It counts a
+prime at most once per pair. It neither draws prime labels independently
+nor truncates the integer carry. Logs of one plus charge avoid domination
+by a vanishing exceptional set of huge fibers.
+
+**OT-08 (OPEN):**
+$$
+\frac{1}{N\log M_X}\sum_{n\in I_X}\log(1+\chi_X(n))
+\longrightarrow 0.
+$$
+
+One sufficient stronger bound would be $O(\log\log X)$ for the mean
+unnormalized log-charge. One equivalent form *of this prescribed-scale
+gate* is: for every fixed $0<\eta<1$, the mass of the actual common-window
+phase law on any at most $M_X^{1-\eta}$ cells tends to zero. Proof OT-05/07.
+Neither form is implied by ordinary qualitative normality on general
+sequences (the repeated-de-Bruijn counterexample in SCE-03 survives the
+common-window schedule). The exact charge comparison is deliberately
+recorded as a reformulation of moving-scale entropy, **not** claimed as
+an independently derived upper estimate. The program is one candidate
+sufficient strategy, not an exclusivity theorem about mathematical proof.
+
+## Route for the next research round
+
+Work from the common numerator quotient in OT-02, not separate per-prime
+counterfactual clocks. At a hot-cell pair, the bank residue is forced by
+its actual lag and all prime births; the complement quotient sits in a
+narrow known interval. OT-04 forces almost the entire active bank into the
+exact reduced denominator of such a gap, and OT-05 turns sparse-list
+occupation into a quantitative charge of at least
+$\alpha\eta\log M_X-O(1)$. The missing inequality is an **upper** bound on
+how many such returns are financed by one literal complement law, not
+a lower bound on instantaneous source uniqueness.
+
+* Priority 1: derive a source-dependent packing/renewal estimate for
+  actual quotient returns with the exact signed nonbirth force $f_n$,
+  primary overflow $\kappa_n$, and the original quotient at the left cut.
+  Start with the exact-return repulsion OT-06 (logarithmic spacing), then
+  aim at coarse-cell return multiplicities. OT-06 controls only a tiny
+  part of the target aperture. A proof using it must explicitly bridge
+  that scale gap.
+* Priority 2: show a quantitative deficit in an alleged hot fiber using
+  its common source marks at *multiple* earlier cuts. Compare the bank
+  over several nested/overlapping windows **without** adding their
+  overlapping charges as independent resources. Try Gamma on the
+  unwrapped affine recurrence, Talisman for admitted CRT residue witnesses,
+  and carried Pascal refinement for return addresses.
+* First discriminator: with the exact fixed bank and conductor, run the
+  literal tape against the positive, tiny-force lock in OT-06. It retains
+  all bank labels and pays the same large pair charge; only the true
+  forcing and original anchor can distinguish the two. Also use the
+  inherited same-forcing wrong-origin, Galois-average, proper-marginal
+  parity, and finite-prefix controls. Reject any proposed estimate that
+  would prove the control is dispersed.
+* If a potential is introduced, it must be computed independently of the
+  target deficit from the literal signed tape, with a separately estimated
+  boundary. Taking the defect itself as the potential is circular.
+  If all proposed bounds only restate OT-08, mark the route dark and name
+  the missing arithmetic estimate. Do not open a new moonshot to hide it.
+
+## How Leah's finger-paint mathematics enters
+
+For each new analogy: (i) steelman the universal object and its marked
+arrows from above, (ii) descend into the literal source and specify which
+frames see which information, (iii) preserve the complete inverse carry
+and chronology, (iv) ask which dependency edge it changes, (v) run the
+cheapest hostile control and record the exact claim state. Archive
+interesting non-load-bearing constructions without redirecting the pinned
+campaign. Do not interpret a single metaphor as a mandatory hypothesis.
+
+The current affine-field / Lorentz intuition yields OT-01–03: frame
+changes can be exact for the **same marked occurrence**. An observer's
+truncated report can lose the gauge cocycle; the full reconstruction has
+no contradiction. This is a finite rational affine groupoid, not a proof
+of physical relativity, a universal isometry of the real and p-adic
+norms, or statistical independence. The objective is the arithmetic
+constraint that survives every genuinely admitted view.
+
+**Stopping rule:** only claim a proof once OT-08 (or a rigorously verified
+replacement closing TARGET PS) is paid on the literal all-scale history.
+A finite receipt, entropy identity, large source denominator, generic
+Haar sample, or a beautiful new observer construction is not such a proof.

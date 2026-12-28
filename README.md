@@ -28,7 +28,7 @@ The **fellowship** turns this into a protocol. Frodo executes a legal step. Sam 
 | Which reciprocal maps, clocks, repairs and programs work? | [CUCC and the fellowship](docs/CUCC.md) · [Implementation and tests](docs/ARCHITECTURE.md) |
 | How do carrier geometry, uncertainty, curvature and transport fit together? | [Einstein–Hilbert–Heisenberg–Schrödinger program](docs/GEOMETRY_FRONTIER.md) |
 | Can every positive multiple of three be certified? | [Collatz coverage and two obstructions](docs/COLLATZ_FRONTIER.md) |
-| What would prove normality of π? | [Literal source](docs/principia/SOURCE_PASSPORT.md) · [Proof spine](docs/principia/PROOF_SPINE.md) · [Selected phase](docs/PI_NORMALITY_FRONTIER.md) |
+| What would prove normality of π? | [OPERATION TALISMAN](docs/ascensio/OPERATION_TALISMAN.md) · [Literal source](docs/principia/SOURCE_PASSPORT.md) · [Proof spine](docs/principia/PROOF_SPINE.md) · [Selected phase](docs/PI_NORMALITY_FRONTIER.md) |
 | Where are the proofs, counterexamples and receipts? | [PRINCIPIA library](docs/principia/README.md) · [Claim ledger](docs/CLAIM_LEDGER.md) · [Integration dossier](docs/integration/main_xxxi/README.md) |
 | What should we test next? | [Roadmap](docs/ROADMAP.md) · [Research frontier](docs/integration/main_xxxi/FRONTIER.md) · [Independent Weil program](docs/RH_HANDOFF.md) |
 
