@@ -185,3 +185,18 @@ quadratic conditional bias of IO-02; log Ward and completed-history
 causal score retain CH/PE/MT boundaries. Equivalent OT-08 gate, not a
 new fixed-source bound. LE-08 remains OPEN. No physical claim, main
 merge or normality proof.
+
+### PRINCIPIA COHAERENTIAE LOGARITHMICAE (Talisman round 9)
+
+[CL-01–08](../../research/2026-12-28/principia_cohaerentiae_logarithmicae/MANUSCRIPT.md):
+PROVED LOCAL affine knowledge functor, exact Euclidean floor-sum
+recognition and absorbing true refinement, balanced lattice comparator
+with explicit unproved selected occupation bound. Native signed Gamma,
+origin, Talisman locator and full completion carry give conditional
+decoder; wrong entry still decodes. Exact LE metric P+G+V=K separates
+marginal statistical pressure, structural gain and unresolved error.
+Complete structural decoder requires input entropy >= d log16-o(d)
+if OT-08 holds; o(d) complete-tag entropy instead forces maximal
+average P. Fixed-query discovery debt does not control moving ladder.
+Explicit normal de Bruijn stage countermodel to growing-aperture
+exhaustion; no BBP substitution. OT-08 remains OPEN.
