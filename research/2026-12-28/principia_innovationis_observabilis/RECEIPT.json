@@ -1,0 +1,714 @@
+{
+  "cases": [
+    {
+      "I": [
+        253,
+        848
+      ],
+      "N": 596,
+      "X": 1664,
+      "cases": [
+        {
+          "completed_and_unwrapped_carry_sha256": "1e117b160c1a948eecbb08e43b2fd89f1822c5df2238a56d31e15483d9eb13b7",
+          "constant_origin": true,
+          "gamma_signed_lanes_sha256": "89e2ff171d9065ffcef7817789aa76525154688a055b268e02576cf99baabcbe",
+          "gamma_winding_sha256": "0ce83a174070d89f690be54c8b5366fc3655dda2c373dc6610e1a13dbc2a6d95",
+          "hot_mass": 0.013422819,
+          "hot_word_lower": 0.0,
+          "levels": [
+            {
+              "chronological_online_advantage": -0.010587616,
+              "clock_identity_leakage_gain": 0.935391424,
+              "completed_quadratic": 0.002108576,
+              "depth": 0,
+              "exact_energy_sha256": "2b5eb6da107e90a06ae85e96123c79c8280067cda858e624f3453f2dba4b0c30",
+              "integer_weight_epsilon": 0.181818182,
+              "prequential_forecasts_and_scores_sha256": "429a309a01c4473faa564c2f4b5f1b62396d8dd8c14d1204a497441779316e65",
+              "primary_subtraction": 0.001566198,
+              "prime_signed": 0.002115365,
+              "raw_quadratic": 0.002108576,
+              "regret_per_start": 0.012696193,
+              "regret_upper_per_start": 0.021600822,
+              "self_restoration": 0.001572987
+            },
+            {
+              "chronological_online_advantage": -0.104312996,
+              "clock_identity_leakage_gain": 0.912874556,
+              "completed_quadratic": 0.024625444,
+              "depth": 1,
+              "exact_energy_sha256": "96c9470b184eb10e89071a0a13ba9474528c26d56a37cb8f5fe411de3e058ed7",
+              "integer_weight_epsilon": 0.181818182,
+              "prequential_forecasts_and_scores_sha256": "0973e680e15114e2c386a8a60494acb9da6000969adc2b35d5184ed04b2ece3d",
+              "primary_subtraction": 0.025236407,
+              "prime_signed": 0.024556822,
+              "raw_quadratic": 0.024625444,
+              "regret_per_start": 0.12893844,
+              "regret_upper_per_start": 0.196472592,
+              "self_restoration": 0.025167785
+            }
+          ],
+          "max_raw_word_fiber": 8,
+          "mean_raw_quadratic": 0.01336701,
+          "name": "source",
+          "raw_sha256": "85a2250401fb612dcfd2b83d2d0bf24e178b41e810212b7d3e274be73608566f",
+          "seam_starts": [],
+          "transports": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "f0b85e481bd0637d1341b308b986dc443a269e0fb7a7553095fb0b6f7024b52d",
+              "sum_after": 0.02673402,
+              "sum_before": 0.02673402,
+              "transcript_entropy": 0.0
+            },
+            "direct_primary": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "f0b85e481bd0637d1341b308b986dc443a269e0fb7a7553095fb0b6f7024b52d",
+              "sum_after": 0.02673402,
+              "sum_before": 0.02673402,
+              "transcript_entropy": 0.0
+            },
+            "fixed_start_projection": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "f0b85e481bd0637d1341b308b986dc443a269e0fb7a7553095fb0b6f7024b52d",
+              "sum_after": 0.02673402,
+              "sum_before": 0.02673402,
+              "transcript_entropy": 0.0
+            }
+          },
+          "unwrapped_sha256": "a255325429847ca5641b24fecda00d5fc049fbf9389925b9ea47dea587dccb75"
+        },
+        {
+          "completed_and_unwrapped_carry_sha256": "0f401d6a7b1c187f54a0784501fd8c8205cbd13f0f3e662b08aab5fdabc920ee",
+          "constant_origin": true,
+          "gamma_signed_lanes_sha256": "89e2ff171d9065ffcef7817789aa76525154688a055b268e02576cf99baabcbe",
+          "gamma_winding_sha256": "0ce83a174070d89f690be54c8b5366fc3655dda2c373dc6610e1a13dbc2a6d95",
+          "hot_mass": 0.362416107,
+          "hot_word_lower": 0.0,
+          "levels": [
+            {
+              "chronological_online_advantage": 0.117488296,
+              "clock_identity_leakage_gain": 0.816140039,
+              "completed_quadratic": 0.121359961,
+              "depth": 0,
+              "exact_energy_sha256": "d0834e00650fc6968b60ceeed3ea25d1ddd2d56fa1189b7d7a9ea8206506852f",
+              "integer_weight_epsilon": 0.181818182,
+              "prequential_forecasts_and_scores_sha256": "e473cbc4e08ea1e853d0013f6c955ba07ddc1f918d5f00d0e5b9136dd8373a04",
+              "primary_subtraction": 0.002434095,
+              "prime_signed": 0.120498853,
+              "raw_quadratic": 0.121359961,
+              "regret_per_start": 0.003871665,
+              "regret_upper_per_start": 0.021600822,
+              "self_restoration": 0.001572987
+            },
+            {
+              "chronological_online_advantage": 0.219436799,
+              "clock_identity_leakage_gain": 0.60564351,
+              "completed_quadratic": 0.33185649,
+              "depth": 1,
+              "exact_energy_sha256": "b429e67bb057bbb6c20a3568fd085f68799e6552f5909ff831c2c840e23b361a",
+              "integer_weight_epsilon": 0.181818182,
+              "prequential_forecasts_and_scores_sha256": "cb32dd8fe5f81b64263907585ee9b7100361ba345788e1c9d7ab0eea4dc946cd",
+              "primary_subtraction": 0.027433194,
+              "prime_signed": 0.329591081,
+              "raw_quadratic": 0.33185649,
+              "regret_per_start": 0.112419691,
+              "regret_upper_per_start": 0.179703463,
+              "self_restoration": 0.025167785
+            }
+          ],
+          "max_raw_word_fiber": 216,
+          "mean_raw_quadratic": 0.226608226,
+          "name": "historical_wrong_entry_lock",
+          "raw_sha256": "ada0b54c9b6afe50c4c28154a8b1a4fa8b0ca44d3456b464688faa5931b0881d",
+          "seam_starts": [],
+          "transports": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "3acca39d90dff91fd642338cf3ccd16fd33885c3864a08a78d83dbf559180622",
+              "sum_after": 0.453216451,
+              "sum_before": 0.453216451,
+              "transcript_entropy": 0.0
+            },
+            "direct_primary": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "3acca39d90dff91fd642338cf3ccd16fd33885c3864a08a78d83dbf559180622",
+              "sum_after": 0.453216451,
+              "sum_before": 0.453216451,
+              "transcript_entropy": 0.0
+            },
+            "fixed_start_projection": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "3acca39d90dff91fd642338cf3ccd16fd33885c3864a08a78d83dbf559180622",
+              "sum_after": 0.453216451,
+              "sum_before": 0.453216451,
+              "transcript_entropy": 0.0
+            }
+          },
+          "unwrapped_sha256": "ea3d6b9125d116c0802a865ddacb74fb74a1e9d25098f9bc4b6eb2a757350075"
+        },
+        {
+          "completed_and_unwrapped_carry_sha256": "7d5dbd45de9621331354702842e9689532022347c58fab55d59da75663bdffab",
+          "constant_origin": true,
+          "gamma_signed_lanes_sha256": "89e2ff171d9065ffcef7817789aa76525154688a055b268e02576cf99baabcbe",
+          "gamma_winding_sha256": "0ce83a174070d89f690be54c8b5366fc3655dda2c373dc6610e1a13dbc2a6d95",
+          "hot_mass": 0.011744966,
+          "hot_word_lower": 0.0,
+          "levels": [
+            {
+              "chronological_online_advantage": -0.010094108,
+              "clock_identity_leakage_gain": 0.936022026,
+              "completed_quadratic": 0.001477974,
+              "depth": 0,
+              "exact_energy_sha256": "5047820a671c57d7be9e5ed1b31589f58c5c49ccdc0c7e03eb7673412350c6fc",
+              "integer_weight_epsilon": 0.181818182,
+              "prequential_forecasts_and_scores_sha256": "b3aed0a4ca8a7a595be6f496d75a2f2740fbb28957fb4b3270ed4f32a6e9dc49",
+              "primary_subtraction": 0.001563332,
+              "prime_signed": 0.001487629,
+              "raw_quadratic": 0.001477974,
+              "regret_per_start": 0.011572082,
+              "regret_upper_per_start": 0.021600822,
+              "self_restoration": 0.001572987
+            },
+            {
+              "chronological_online_advantage": -0.105394926,
+              "clock_identity_leakage_gain": 0.914162603,
+              "completed_quadratic": 0.023337397,
+              "depth": 1,
+              "exact_energy_sha256": "7d2be23139631086bb1f14587149527f1d2d056ccb55434783edba81f9293fd0",
+              "integer_weight_epsilon": 0.181818182,
+              "prequential_forecasts_and_scores_sha256": "c35aa99389623f40208b28bc0103f67ca9caecb45605cdb1fe85f32f33812ab8",
+              "primary_subtraction": 0.025066116,
+              "prime_signed": 0.023439066,
+              "raw_quadratic": 0.023337397,
+              "regret_per_start": 0.128732324,
+              "regret_upper_per_start": 0.196791946,
+              "self_restoration": 0.025167785
+            }
+          ],
+          "max_raw_word_fiber": 7,
+          "mean_raw_quadratic": 0.012407686,
+          "name": "full_grid_seam",
+          "raw_sha256": "a69f8212ef37e8a9d768ecd36ca8a4f3a9361ffec242318c9fdfb0f0d59e41d5",
+          "seam_starts": [
+            253
+          ],
+          "transports": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "3fc7383d95385ca9a383ab498545d9cdf4e1d44ae1c245f1b6a3a34e343230af",
+              "sum_after": 0.024815371,
+              "sum_before": 0.024815371,
+              "transcript_entropy": 0.0
+            },
+            "direct_primary": {
+              "after_gain": 0.002805544,
+              "before_gain": 0.003081355,
+              "exact_sha256": "a9dc06b2c8bd309ce57dda9f8916dfcec06652d51dd2f08be93d0d2659c540b9",
+              "sum_after": 0.025091183,
+              "sum_before": 0.024815371,
+              "transcript_entropy": 0.012398324
+            },
+            "fixed_start_projection": {
+              "after_gain": 0.003252971,
+              "before_gain": 0.003081355,
+              "exact_sha256": "fadcf94854ea2dec1189a4188d2cacd739a23cd3125d9bd6bbf370e279833366",
+              "sum_after": 0.024643756,
+              "sum_before": 0.024815371,
+              "transcript_entropy": 0.012398324
+            }
+          },
+          "unwrapped_sha256": "2ae17697107d82d497c7a0987da98c1b0344e4835054900c2a4de46f2bb9c7a4"
+        }
+      ],
+      "plus_Q_force_mismatches": 2,
+      "ports": 10,
+      "prescribed_M": 16,
+      "probe_M": 256,
+      "probe_depth": 2
+    },
+    {
+      "I": [
+        460,
+        1476
+      ],
+      "N": 1017,
+      "X": 2944,
+      "cases": [
+        {
+          "completed_and_unwrapped_carry_sha256": "cabbcaeb0d26ca9be4a2096a39086227f4a521972db41a0b4ba0b9cbb682f42f",
+          "constant_origin": true,
+          "gamma_signed_lanes_sha256": "d3df8bb56535068974bc912ef5500d75c32e1c3f2da1f4e42912c14ec9300513",
+          "gamma_winding_sha256": "0ce83a174070d89f690be54c8b5366fc3655dda2c373dc6610e1a13dbc2a6d95",
+          "hot_mass": 0.008849558,
+          "hot_word_lower": 0.0,
+          "levels": [
+            {
+              "chronological_online_advantage": -0.006764507,
+              "clock_identity_leakage_gain": 0.936415257,
+              "completed_quadratic": 0.001084743,
+              "depth": 0,
+              "exact_energy_sha256": "14c894a6e41ce92fbf6de6a708322af4fad1a4009c19d9914c29a558191cac0a",
+              "integer_weight_epsilon": 0.134387352,
+              "prequential_forecasts_and_scores_sha256": "e19a39b0a60c7e58de2422aa62bf64a797cd28023b5027601b437346b69dcabf",
+              "primary_subtraction": 0.000927063,
+              "prime_signed": 0.001079509,
+              "raw_quadratic": 0.001084743,
+              "regret_per_start": 0.00784925,
+              "regret_upper_per_start": 0.013709085,
+              "self_restoration": 0.000921829
+            },
+            {
+              "chronological_online_advantage": -0.069464207,
+              "clock_identity_leakage_gain": 0.922252644,
+              "completed_quadratic": 0.015247356,
+              "depth": 1,
+              "exact_energy_sha256": "6b1c0ea04c2698821fadcbe3a6130763b77d54d7b82c51716eee2578f56be14b",
+              "integer_weight_epsilon": 0.134387352,
+              "prequential_forecasts_and_scores_sha256": "aed51307b3416534f0f6d6bf11e7df54706dcf6cd180ce0ba8a26e8e5f4a8052",
+              "primary_subtraction": 0.014750265,
+              "prime_signed": 0.015246354,
+              "raw_quadratic": 0.015247356,
+              "regret_per_start": 0.084711563,
+              "regret_upper_per_start": 0.132052222,
+              "self_restoration": 0.014749263
+            }
+          ],
+          "max_raw_word_fiber": 9,
+          "mean_raw_quadratic": 0.00816605,
+          "name": "source",
+          "raw_sha256": "893a32584f9c1d7d952e46346a113c9bfdd1bd86342767f6319a17dc02bc39f9",
+          "seam_starts": [],
+          "transports": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "f78da2d98dc4b2c1b5d79f1762b80cf3bbe6493f9720f101423425799f6a133f",
+              "sum_after": 0.016332099,
+              "sum_before": 0.016332099,
+              "transcript_entropy": 0.0
+            },
+            "direct_primary": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "f78da2d98dc4b2c1b5d79f1762b80cf3bbe6493f9720f101423425799f6a133f",
+              "sum_after": 0.016332099,
+              "sum_before": 0.016332099,
+              "transcript_entropy": 0.0
+            },
+            "fixed_start_projection": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "f78da2d98dc4b2c1b5d79f1762b80cf3bbe6493f9720f101423425799f6a133f",
+              "sum_after": 0.016332099,
+              "sum_before": 0.016332099,
+              "transcript_entropy": 0.0
+            }
+          },
+          "unwrapped_sha256": "3c3a35d6c42c4a71303c7dcfde29c9a816bef9e85433372ce02d0b501f4aabad"
+        },
+        {
+          "completed_and_unwrapped_carry_sha256": "4228cd0a6c2ccdd73cdfee4ad8594f022f64871abccf97a6e04d29bd1fc45592",
+          "constant_origin": true,
+          "gamma_signed_lanes_sha256": "d3df8bb56535068974bc912ef5500d75c32e1c3f2da1f4e42912c14ec9300513",
+          "gamma_winding_sha256": "0ce83a174070d89f690be54c8b5366fc3655dda2c373dc6610e1a13dbc2a6d95",
+          "hot_mass": 0.375614553,
+          "hot_word_lower": 0.0,
+          "levels": [
+            {
+              "chronological_online_advantage": 0.131645678,
+              "clock_identity_leakage_gain": 0.803632254,
+              "completed_quadratic": 0.133867746,
+              "depth": 0,
+              "exact_energy_sha256": "b0c997eab5aae255445ff16af1bfa77847975c39a225c2867e532c28f187ee35",
+              "integer_weight_epsilon": 0.134387352,
+              "prequential_forecasts_and_scores_sha256": "ad2f1db84dbb23e69df972e5e85faa23d2096c83546b84c6248ee11ffaf7607c",
+              "primary_subtraction": 0.001274043,
+              "prime_signed": 0.133515532,
+              "raw_quadratic": 0.133867746,
+              "regret_per_start": 0.002222069,
+              "regret_upper_per_start": 0.013709085,
+              "self_restoration": 0.000921829
+            },
+            {
+              "chronological_online_advantage": 0.252792342,
+              "clock_identity_leakage_gain": 0.612018446,
+              "completed_quadratic": 0.325481554,
+              "depth": 1,
+              "exact_energy_sha256": "90bc01ade7d2bcd6fa5a05498023be8445ef3dc2aabe8f09323fe3021bcf380d",
+              "integer_weight_epsilon": 0.134387352,
+              "prequential_forecasts_and_scores_sha256": "55ee55ff815e33c6407c231c90654d4d1ce2470e17424a7a162745d630cecb9b",
+              "primary_subtraction": 0.015580077,
+              "prime_signed": 0.324650739,
+              "raw_quadratic": 0.325481554,
+              "regret_per_start": 0.072689212,
+              "regret_upper_per_start": 0.121853021,
+              "self_restoration": 0.014749263
+            }
+          ],
+          "max_raw_word_fiber": 382,
+          "mean_raw_quadratic": 0.22967465,
+          "name": "historical_wrong_entry_lock",
+          "raw_sha256": "8c2a36dddd8e5ce668743e51f8c1ba58387933476f00c09fcd1bc00b54f87854",
+          "seam_starts": [],
+          "transports": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "8562ed56e05b92ccc0af29800818e3cd82137c4f73d0f80559b9d69117d3eec8",
+              "sum_after": 0.4593493,
+              "sum_before": 0.4593493,
+              "transcript_entropy": 0.0
+            },
+            "direct_primary": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "8562ed56e05b92ccc0af29800818e3cd82137c4f73d0f80559b9d69117d3eec8",
+              "sum_after": 0.4593493,
+              "sum_before": 0.4593493,
+              "transcript_entropy": 0.0
+            },
+            "fixed_start_projection": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "8562ed56e05b92ccc0af29800818e3cd82137c4f73d0f80559b9d69117d3eec8",
+              "sum_after": 0.4593493,
+              "sum_before": 0.4593493,
+              "transcript_entropy": 0.0
+            }
+          },
+          "unwrapped_sha256": "d1442cab1d6fba5f318da82cacfe7965ee8497a14c36ef8a6c4e79334c96b6f2"
+        },
+        {
+          "completed_and_unwrapped_carry_sha256": "c0ff7fda1f37468ed2468f17e3ed76770f014e41716b5c4c9feddb7618a3f28d",
+          "constant_origin": true,
+          "gamma_signed_lanes_sha256": "d3df8bb56535068974bc912ef5500d75c32e1c3f2da1f4e42912c14ec9300513",
+          "gamma_winding_sha256": "0ce83a174070d89f690be54c8b5366fc3655dda2c373dc6610e1a13dbc2a6d95",
+          "hot_mass": 0.01179941,
+          "hot_word_lower": 0.0,
+          "levels": [
+            {
+              "chronological_online_advantage": -0.006650495,
+              "clock_identity_leakage_gain": 0.936780726,
+              "completed_quadratic": 0.000719274,
+              "depth": 0,
+              "exact_energy_sha256": "9010048376399437b587f564d8cf188eb0509a0006dcd50c91aa8495a04daac8",
+              "integer_weight_epsilon": 0.134387352,
+              "prequential_forecasts_and_scores_sha256": "5091bde7574cb2c6e879594c4062dbb99f6b7dd37ca93d07ec9aad9148dcab86",
+              "primary_subtraction": 0.000919542,
+              "prime_signed": 0.000721561,
+              "raw_quadratic": 0.000719274,
+              "regret_per_start": 0.007369769,
+              "regret_upper_per_start": 0.013709085,
+              "self_restoration": 0.000921829
+            },
+            {
+              "chronological_online_advantage": -0.066666604,
+              "clock_identity_leakage_gain": 0.921240581,
+              "completed_quadratic": 0.016259419,
+              "depth": 1,
+              "exact_energy_sha256": "f146e16e62077e141669baa933166a1796b40ce9f8cd36f38eabf62af4eb7e44",
+              "integer_weight_epsilon": 0.134387352,
+              "prequential_forecasts_and_scores_sha256": "5f8593388f73683989f0f64979354c401dd55f1166c4bcc3478295a17e3033a6",
+              "primary_subtraction": 0.014713317,
+              "prime_signed": 0.016295365,
+              "raw_quadratic": 0.016259419,
+              "regret_per_start": 0.082926023,
+              "regret_upper_per_start": 0.132159841,
+              "self_restoration": 0.014749263
+            }
+          ],
+          "max_raw_word_fiber": 12,
+          "mean_raw_quadratic": 0.008489347,
+          "name": "full_grid_seam",
+          "raw_sha256": "0b9205e7537ed62c271984880ac328c4f12e0f0a6f639269f392385fb785a5ad",
+          "seam_starts": [
+            460
+          ],
+          "transports": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "86755a2263368fd7e883a760d189730fa9edd2ea3ddf7ab58a4238a3da9ca587",
+              "sum_after": 0.016978693,
+              "sum_before": 0.016978693,
+              "transcript_entropy": 0.0
+            },
+            "direct_primary": {
+              "after_gain": 0.001873685,
+              "before_gain": 0.001900075,
+              "exact_sha256": "1ff2f3d69f89992b70057ee5149ab2989b42eb92cf58a05273284c1d9dfbbf75",
+              "sum_after": 0.017005083,
+              "sum_before": 0.016978693,
+              "transcript_entropy": 0.007791662
+            },
+            "fixed_start_projection": {
+              "after_gain": 0.001781502,
+              "before_gain": 0.001900075,
+              "exact_sha256": "2d1bcf93c37e95767c927521e9bd6f967148e7c88bbd3a421a51014388e0bb52",
+              "sum_after": 0.017097266,
+              "sum_before": 0.016978693,
+              "transcript_entropy": 0.007791662
+            }
+          },
+          "unwrapped_sha256": "4131d633cdb931df6152110e1e183a088bb5399de573e7a2ae501b53b94d1806"
+        }
+      ],
+      "plus_Q_force_mismatches": 2,
+      "ports": 22,
+      "prescribed_M": 16,
+      "probe_M": 256,
+      "probe_depth": 2
+    },
+    {
+      "I": [
+        682,
+        2220
+      ],
+      "N": 1539,
+      "X": 4416,
+      "cases": [
+        {
+          "completed_and_unwrapped_carry_sha256": "57089f549f30fa04ab9bdc2944e8d0ca612da595115cd3afaf4278f2c77a9f78",
+          "constant_origin": true,
+          "gamma_signed_lanes_sha256": "75751529924a911997b5a2a87819e28b3ffc468596b02a57ee325cab380e9cb2",
+          "gamma_winding_sha256": "0ce83a174070d89f690be54c8b5366fc3655dda2c373dc6610e1a13dbc2a6d95",
+          "hot_mass": 0.009746589,
+          "hot_word_lower": 0.0,
+          "levels": [
+            {
+              "chronological_online_advantage": -0.004856552,
+              "clock_identity_leakage_gain": 0.936897752,
+              "completed_quadratic": 0.000602248,
+              "depth": 0,
+              "exact_energy_sha256": "3b55800d84995651c4edb1acd6c80a0a922f5ca19be1291ca2ae4392fd0e3580",
+              "integer_weight_epsilon": 0.107526882,
+              "prequential_forecasts_and_scores_sha256": "37f41f7807ce4f3c248d618c01784958193c54523e43df3b7b6f54f64bfc90cb",
+              "primary_subtraction": 0.000612999,
+              "prime_signed": 0.000598411,
+              "raw_quadratic": 0.000602248,
+              "regret_per_start": 0.0054588,
+              "regret_upper_per_start": 0.009597373,
+              "self_restoration": 0.000609162
+            },
+            {
+              "chronological_online_advantage": -0.049906491,
+              "clock_identity_leakage_gain": 0.927753156,
+              "completed_quadratic": 0.009746844,
+              "depth": 1,
+              "exact_energy_sha256": "d34c0961f242798704da2758be79438240cd11d4374609b400e344447b058edd",
+              "integer_weight_epsilon": 0.107526882,
+              "prequential_forecasts_and_scores_sha256": "b7bfb8d330e3c4226740d3b87db0a73cfd234e8bc54b75721b1bc1f3d21d9ada",
+              "primary_subtraction": 0.009755303,
+              "prime_signed": 0.00973813,
+              "raw_quadratic": 0.009746844,
+              "regret_per_start": 0.059653335,
+              "regret_upper_per_start": 0.095912183,
+              "self_restoration": 0.009746589
+            }
+          ],
+          "max_raw_word_fiber": 15,
+          "mean_raw_quadratic": 0.005174546,
+          "name": "source",
+          "raw_sha256": "b59f80e1446a2d296eb25f1e36b8c853952c1264dc00fe25d6ea0872817d263b",
+          "seam_starts": [],
+          "transports": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "b7a1d388f1b7da28076b0105dac8e6395490ffe4a5f9ce1482f7a2f95788eecc",
+              "sum_after": 0.010349092,
+              "sum_before": 0.010349092,
+              "transcript_entropy": 0.0
+            },
+            "direct_primary": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "b7a1d388f1b7da28076b0105dac8e6395490ffe4a5f9ce1482f7a2f95788eecc",
+              "sum_after": 0.010349092,
+              "sum_before": 0.010349092,
+              "transcript_entropy": 0.0
+            },
+            "fixed_start_projection": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "b7a1d388f1b7da28076b0105dac8e6395490ffe4a5f9ce1482f7a2f95788eecc",
+              "sum_after": 0.010349092,
+              "sum_before": 0.010349092,
+              "transcript_entropy": 0.0
+            }
+          },
+          "unwrapped_sha256": "f877de3ffd03fd543008882a4164aeab2d352355ef36e54575ca773496b0e593"
+        },
+        {
+          "completed_and_unwrapped_carry_sha256": "89d60aadbc880e07bb4f6d087d0a919a34e73f1f07926a8321ce7b40ca6131b8",
+          "constant_origin": true,
+          "gamma_signed_lanes_sha256": "75751529924a911997b5a2a87819e28b3ffc468596b02a57ee325cab380e9cb2",
+          "gamma_winding_sha256": "0ce83a174070d89f690be54c8b5366fc3655dda2c373dc6610e1a13dbc2a6d95",
+          "hot_mass": 0.36517219,
+          "hot_word_lower": 0.0,
+          "levels": [
+            {
+              "chronological_online_advantage": 0.123729546,
+              "clock_identity_leakage_gain": 0.812284122,
+              "completed_quadratic": 0.125215878,
+              "depth": 0,
+              "exact_energy_sha256": "da54d61bc203579e46d18e378b5f8ff1488b00b2f2a2346b635268d7ccb4d49d",
+              "integer_weight_epsilon": 0.107526882,
+              "prequential_forecasts_and_scores_sha256": "567adc5f05407989d070684ed8bc049633ccc9b5974ea934c4e50f8cf908518e",
+              "primary_subtraction": 0.001022658,
+              "prime_signed": 0.124802383,
+              "raw_quadratic": 0.125215878,
+              "regret_per_start": 0.001486333,
+              "regret_upper_per_start": 0.009597373,
+              "self_restoration": 0.000609162
+            },
+            {
+              "chronological_online_advantage": 0.260418886,
+              "clock_identity_leakage_gain": 0.625060855,
+              "completed_quadratic": 0.312439145,
+              "depth": 1,
+              "exact_energy_sha256": "7b6dc9796cf0edaf1e03e0df14443a45a04c66f4c9343c76a4f16578b918682d",
+              "integer_weight_epsilon": 0.107526882,
+              "prequential_forecasts_and_scores_sha256": "54b41ca4264d77e20ea323a7fbe128807b47aae597a7063551c94dc0feb18033",
+              "primary_subtraction": 0.010720987,
+              "prime_signed": 0.311464747,
+              "raw_quadratic": 0.312439145,
+              "regret_per_start": 0.052020259,
+              "regret_upper_per_start": 0.089537302,
+              "self_restoration": 0.009746589
+            }
+          ],
+          "max_raw_word_fiber": 562,
+          "mean_raw_quadratic": 0.218827512,
+          "name": "historical_wrong_entry_lock",
+          "raw_sha256": "3517f67ba0e7371bfbccbc85a41d8c57ff8d36842a14915a66a425805b369880",
+          "seam_starts": [],
+          "transports": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "e4a03d43430a5a6d1260946a4929b059806a20c034fd1f0c5b9be062d0f5deaa",
+              "sum_after": 0.437655024,
+              "sum_before": 0.437655024,
+              "transcript_entropy": 0.0
+            },
+            "direct_primary": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "e4a03d43430a5a6d1260946a4929b059806a20c034fd1f0c5b9be062d0f5deaa",
+              "sum_after": 0.437655024,
+              "sum_before": 0.437655024,
+              "transcript_entropy": 0.0
+            },
+            "fixed_start_projection": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "e4a03d43430a5a6d1260946a4929b059806a20c034fd1f0c5b9be062d0f5deaa",
+              "sum_after": 0.437655024,
+              "sum_before": 0.437655024,
+              "transcript_entropy": 0.0
+            }
+          },
+          "unwrapped_sha256": "2928418102cfc41433c16d375949036f1577d44c993b85b9578e19feffb071ee"
+        },
+        {
+          "completed_and_unwrapped_carry_sha256": "c6169ed8d8e41623f6718c9425ec75e07e3ac85ac07052d079b7f0e111b8f22e",
+          "constant_origin": true,
+          "gamma_signed_lanes_sha256": "75751529924a911997b5a2a87819e28b3ffc468596b02a57ee325cab380e9cb2",
+          "gamma_winding_sha256": "0ce83a174070d89f690be54c8b5366fc3655dda2c373dc6610e1a13dbc2a6d95",
+          "hot_mass": 0.008447044,
+          "hot_word_lower": 0.0,
+          "levels": [
+            {
+              "chronological_online_advantage": -0.004476018,
+              "clock_identity_leakage_gain": 0.936989792,
+              "completed_quadratic": 0.000510208,
+              "depth": 0,
+              "exact_energy_sha256": "118304a996757195cb0fb57846eeee56484441f067f1bb9b709098adf89d8540",
+              "integer_weight_epsilon": 0.107526882,
+              "prequential_forecasts_and_scores_sha256": "381f4cec728db6bea028be6aa58a08a45bfdb81574a9f6e3e20528f549186de0",
+              "primary_subtraction": 0.000604403,
+              "prime_signed": 0.000514967,
+              "raw_quadratic": 0.000510208,
+              "regret_per_start": 0.004986226,
+              "regret_upper_per_start": 0.009597373,
+              "self_restoration": 0.000609162
+            },
+            {
+              "chronological_online_advantage": -0.050292227,
+              "clock_identity_leakage_gain": 0.928391676,
+              "completed_quadratic": 0.009108324,
+              "depth": 1,
+              "exact_energy_sha256": "36d5a7ececfaa6bf6f46c228bb3544d6c96d19ef6d6a1a10278c0228b6de0b03",
+              "integer_weight_epsilon": 0.107526882,
+              "prequential_forecasts_and_scores_sha256": "dbb2a36fa0c665c09e27d5d13ba299ac53d5cac60abb2d923ec3d540573a27d1",
+              "primary_subtraction": 0.009741475,
+              "prime_signed": 0.009113437,
+              "raw_quadratic": 0.009108324,
+              "regret_per_start": 0.059400551,
+              "regret_upper_per_start": 0.095921613,
+              "self_restoration": 0.009746589
+            }
+          ],
+          "max_raw_word_fiber": 13,
+          "mean_raw_quadratic": 0.004809266,
+          "name": "full_grid_seam",
+          "raw_sha256": "8c6d68d2b5c415a62c035dd7e31a16e571725e42ac6b3e47f80f879632714245",
+          "seam_starts": [
+            682
+          ],
+          "transports": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "exact_sha256": "82481de23ce9d6f308ed63c469cbad4e7d8438b3668849cabe72195a0227e9f1",
+              "sum_after": 0.009618531,
+              "sum_before": 0.009618531,
+              "transcript_entropy": 0.0
+            },
+            "direct_primary": {
+              "after_gain": 0.001171896,
+              "before_gain": 0.001243146,
+              "exact_sha256": "0242bf1cd0af86ee04caaf9f3db8e62b7ad221be74c836babb7f9d2e6a5c1ba2",
+              "sum_after": 0.009689781,
+              "sum_before": 0.009618531,
+              "transcript_entropy": 0.00541817
+            },
+            "fixed_start_projection": {
+              "after_gain": 0.001279198,
+              "before_gain": 0.001243146,
+              "exact_sha256": "dd2c52157e3c15067a385cee80157fee8e633cd488ddbd3ec21edff7c9e50732",
+              "sum_after": 0.009582479,
+              "sum_before": 0.009618531,
+              "transcript_entropy": 0.00541817
+            }
+          },
+          "unwrapped_sha256": "ada2544ff0b5befd737204b987f21d736a0e925c3679523e008161014d5c9ac2"
+        }
+      ],
+      "plus_Q_force_mismatches": 2,
+      "ports": 30,
+      "prescribed_M": 16,
+      "probe_M": 256,
+      "probe_depth": 2
+    }
+  ],
+  "parent": "4cde87c2b5e70af23279ca1a1c7fba2fa9785564",
+  "scope": "exact finite projections and prequential scores; conservative bank/finite integer weights; off-schedule deeper level",
+  "signed_graph_negative_control": {
+    "N": 96,
+    "order": 4,
+    "p": 257,
+    "primary_subtraction": "15/64",
+    "quadratic": "3/16",
+    "self_restoration": "5/512",
+    "signed_pair": "-19/512"
+  }
+}
