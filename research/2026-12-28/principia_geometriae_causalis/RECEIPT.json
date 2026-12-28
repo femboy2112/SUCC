@@ -1,0 +1,1691 @@
+{
+  "cases": [
+    {
+      "I": [
+        330,
+        1056
+      ],
+      "N": 727,
+      "X": 2112,
+      "cases": [
+        {
+          "aligned_N": 725,
+          "aligned_error": 0.000480902,
+          "band_atoms": [
+            [
+              0.0001,
+              1.736e-05,
+              0.000557907,
+              0.000583115
+            ],
+            [
+              0.001312578,
+              0.002784939,
+              0.00521609,
+              0.010448969
+            ],
+            [
+              0.021278719,
+              0.041088505,
+              0.079659501,
+              0.155220789
+            ],
+            [
+              0.039808703,
+              0.081109195,
+              0.164566502,
+              0.333747126
+            ]
+          ],
+          "band_lifetime_moment": [
+            0.008067958,
+            0.015570155,
+            0.030588467,
+            0.059289358
+          ],
+          "bank_bands": [
+            {
+              "epsilon": 0.105263158,
+              "exact_sha256": "02a171f6078425159ceed211f1ae929ae86b664b33992b48d25a062ab73e4723",
+              "positive": [
+                9.9451e-05,
+                2.2941e-05,
+                0.000523623,
+                0.000602616
+              ],
+              "self": [
+                8.597e-05,
+                0.000171939,
+                0.000343879,
+                0.000687758
+              ],
+              "signed": [
+                9.9763e-05,
+                2.2233e-05,
+                0.000523109,
+                0.000605072
+              ],
+              "subtracted": [
+                8.5657e-05,
+                0.000172648,
+                0.000344393,
+                0.000685302
+              ]
+            },
+            {
+              "epsilon": 0.105263158,
+              "exact_sha256": "e040f27ca5f206ed2616b1cdd34b69788a67f243861b53a31a738bfaf0614803",
+              "positive": [
+                0.001409149,
+                0.002835289,
+                0.005656595,
+                0.011121849
+              ],
+              "self": [
+                0.001375516,
+                0.002751032,
+                0.005502063,
+                0.011004127
+              ],
+              "signed": [
+                0.00140256,
+                0.002847412,
+                0.005642702,
+                0.011129089
+              ],
+              "subtracted": [
+                0.001382105,
+                0.002738908,
+                0.005515956,
+                0.010996887
+              ]
+            },
+            {
+              "epsilon": 0.105263158,
+              "exact_sha256": "dbcd5cb246502b32258acc0756c4afba9c937c0dcb7abaa57f39f5deb1759dbf",
+              "positive": [
+                0.022468396,
+                0.043712746,
+                0.085198467,
+                0.165749656
+              ],
+              "self": [
+                0.021062586,
+                0.042125172,
+                0.084250344,
+                0.168500688
+              ],
+              "signed": [
+                0.022430958,
+                0.043640145,
+                0.085232003,
+                0.165796407
+              ],
+              "subtracted": [
+                0.021100024,
+                0.042197773,
+                0.084216808,
+                0.168453937
+              ]
+            }
+          ],
+          "boundary_per_depth": 2,
+          "complete_energy": "15/16",
+          "completed_carry_sha256": "63bde7225f2e74d3b172a9ccdbf1ec135a14dbd9678489f5a77418071efd4dac",
+          "exact_lifetime_sha256": "ff4019b27ebbda1f8da020995e299bcdc786e55807b927e74bdfe25c5c859db0",
+          "frame_transport": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "b586e5dcdfaeeffb9db068e7c56d8e2afc0cf7ed0fffe74e133a89395be3a2f6",
+              "lifetime_discrepancy": 0.0
+            },
+            "direct": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "b586e5dcdfaeeffb9db068e7c56d8e2afc0cf7ed0fffe74e133a89395be3a2f6",
+              "lifetime_discrepancy": 0.0
+            },
+            "lower_projection": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "b586e5dcdfaeeffb9db068e7c56d8e2afc0cf7ed0fffe74e133a89395be3a2f6",
+              "lifetime_discrepancy": 0.0
+            }
+          },
+          "gamma_lanes_sha256": "82c08c21f0d1d0a85d3fc48f05a25e0c2603e49860d6b7490c996f5c837452d5",
+          "gamma_winding_sha256": "af8138df7faf189fa3e55c71dbeaffd4c3a372bfca932e23ae9109a539ec7626",
+          "mean_aligned_bias": 0.113515938,
+          "mean_raw_bias": 0.113133593,
+          "name": "authentic",
+          "origin_constant": true,
+          "overlap": {
+            "drift_bound": [
+              0.165137615,
+              0.330275229,
+              0.660550459,
+              1.321100917
+            ],
+            "exact_sha256": "897a8bf438cb7c477a219fb9f9a1579d983dccbfe46cbb92489ef3c826b42825",
+            "inclusion_exclusion": [
+              -0.000823463,
+              0.057092088,
+              0.054337004,
+              -0.364874167
+            ],
+            "shared_drift": [
+              0.000481527,
+              0.000989536,
+              0.002070879,
+              0.003191808
+            ],
+            "shift": 90
+          },
+          "seam_starts": [],
+          "unwrapped_tape_sha256": "8ab88022ce3c2055e2008532ad1f499b179717f6f59cce986402c9978f83342a"
+        },
+        {
+          "aligned_N": 725,
+          "aligned_error": 0.000543044,
+          "band_atoms": [
+            [
+              0.006127111,
+              0.013147444,
+              0.034478478,
+              0.066738644
+            ],
+            [
+              0.016765102,
+              0.031451126,
+              0.056571251,
+              0.11662578
+            ],
+            [
+              0.018821252,
+              0.037290665,
+              0.07632719,
+              0.149859037
+            ],
+            [
+              0.020786535,
+              0.043110765,
+              0.08262308,
+              0.166776538
+            ]
+          ],
+          "band_lifetime_moment": [
+            0.023577596,
+            0.046545083,
+            0.097635042,
+            0.194442177
+          ],
+          "bank_bands": [
+            {
+              "epsilon": 0.105263158,
+              "exact_sha256": "dafc3557ddd0d3473c710c012cc0fc129ade5223aced28396885b15246734018",
+              "positive": [
+                0.006201292,
+                0.01329752,
+                0.034799888,
+                0.067374733
+              ],
+              "self": [
+                8.597e-05,
+                0.000171939,
+                0.000343879,
+                0.000687758
+              ],
+              "signed": [
+                0.00619922,
+                0.013290555,
+                0.034740377,
+                0.067272219
+              ],
+              "subtracted": [
+                8.8042e-05,
+                0.000178905,
+                0.00040339,
+                0.000790271
+              ]
+            },
+            {
+              "epsilon": 0.105263158,
+              "exact_sha256": "822572c2ea5f2b27bdee67a1d2bcd99199c869feb8463adfa354580e97ffe4c9",
+              "positive": [
+                0.022923806,
+                0.04467446,
+                0.091091443,
+                0.183606878
+              ],
+              "self": [
+                0.001375516,
+                0.002751032,
+                0.005502063,
+                0.011004127
+              ],
+              "signed": [
+                0.022888976,
+                0.044610894,
+                0.090937847,
+                0.183288167
+              ],
+              "subtracted": [
+                0.001410346,
+                0.002814598,
+                0.005655659,
+                0.011322838
+              ]
+            },
+            {
+              "epsilon": 0.105263158,
+              "exact_sha256": "fe3948d1beaf6d02dc42cf61f2a28838b09057913262d29bc6cba11f8e67d544",
+              "positive": [
+                0.041713336,
+                0.081835895,
+                0.167374966,
+                0.333223764
+              ],
+              "self": [
+                0.018569464,
+                0.037138927,
+                0.074277854,
+                0.148555708
+              ],
+              "signed": [
+                0.041666514,
+                0.081786298,
+                0.167254647,
+                0.332908719
+              ],
+              "subtracted": [
+                0.018616285,
+                0.037188524,
+                0.074398173,
+                0.148870753
+              ]
+            }
+          ],
+          "boundary_per_depth": 2,
+          "complete_energy": "15/16",
+          "completed_carry_sha256": "361e5e5f140c37986f554c925f6d1ba83c78ce2d54e839c3fb32eb5ab11ddd01",
+          "exact_lifetime_sha256": "98e59d8040a216d44e50aec8e4a5279e44feea1e920232ac04039ea77bd392b4",
+          "frame_transport": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "60e2b79723092d248b5b5e65eec95deaf838012024135ee526f6bab1c74f1195",
+              "lifetime_discrepancy": 0.0
+            },
+            "direct": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "60e2b79723092d248b5b5e65eec95deaf838012024135ee526f6bab1c74f1195",
+              "lifetime_discrepancy": 0.0
+            },
+            "lower_projection": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "60e2b79723092d248b5b5e65eec95deaf838012024135ee526f6bab1c74f1195",
+              "lifetime_discrepancy": 0.0
+            }
+          },
+          "gamma_lanes_sha256": "82c08c21f0d1d0a85d3fc48f05a25e0c2603e49860d6b7490c996f5c837452d5",
+          "gamma_winding_sha256": "af8138df7faf189fa3e55c71dbeaffd4c3a372bfca932e23ae9109a539ec7626",
+          "mean_aligned_bias": 0.362199898,
+          "mean_raw_bias": 0.362705993,
+          "name": "historical_wrong_entry",
+          "origin_constant": true,
+          "overlap": {
+            "drift_bound": [
+              0.165137615,
+              0.330275229,
+              0.660550459,
+              1.321100917
+            ],
+            "exact_sha256": "394fc0280c926eefac17513b6ed37c569f8de8cbfbf59cb97127dde46bb21064",
+            "inclusion_exclusion": [
+              0.015104383,
+              0.017292595,
+              0.032316267,
+              0.0464723
+            ],
+            "shared_drift": [
+              0.000406797,
+              0.000826021,
+              0.001567759,
+              0.002921313
+            ],
+            "shift": 90
+          },
+          "seam_starts": [],
+          "unwrapped_tape_sha256": "8bb0535a1ae5d075615650eebef85d8f0a4b38db2a40a72c630f5c105d9c92aa"
+        },
+        {
+          "aligned_N": 725,
+          "aligned_error": 0.000428264,
+          "band_atoms": [
+            [
+              2.6754e-05,
+              0.00017717,
+              0.000260166,
+              0.001882521
+            ],
+            [
+              0.001290816,
+              0.002266173,
+              0.004635357,
+              0.011977651
+            ],
+            [
+              0.020429283,
+              0.040461419,
+              0.081362276,
+              0.16309823
+            ],
+            [
+              0.040753147,
+              0.082095238,
+              0.1637422,
+              0.323041598
+            ]
+          ],
+          "band_lifetime_moment": [
+            0.007697059,
+            0.015175092,
+            0.030471163,
+            0.064233698
+          ],
+          "bank_bands": [
+            {
+              "epsilon": 0.105263158,
+              "exact_sha256": "45af12964769fa344d878d5c2dcbab93d77b4e55237307a8c85de1976b3a30be",
+              "positive": [
+                2.6607e-05,
+                0.000191333,
+                0.000276711,
+                0.001934615
+              ],
+              "self": [
+                8.597e-05,
+                0.000171939,
+                0.000343879,
+                0.000687758
+              ],
+              "signed": [
+                3.0294e-05,
+                0.00019369,
+                0.000275765,
+                0.001930466
+              ],
+              "subtracted": [
+                8.2282e-05,
+                0.000169583,
+                0.000344825,
+                0.000691907
+              ]
+            },
+            {
+              "epsilon": 0.105263158,
+              "exact_sha256": "0626777eefa4bebb3b9edd1eb06a607944e974985869b2ae3af7fa139c680cf3",
+              "positive": [
+                0.001337566,
+                0.002435264,
+                0.004924936,
+                0.013930615
+              ],
+              "self": [
+                0.001375516,
+                0.002751032,
+                0.005502063,
+                0.011004127
+              ],
+              "signed": [
+                0.001336028,
+                0.002431233,
+                0.004948829,
+                0.013915305
+              ],
+              "subtracted": [
+                0.001377053,
+                0.002755062,
+                0.00547817,
+                0.011019437
+              ]
+            },
+            {
+              "epsilon": 0.105263158,
+              "exact_sha256": "2aec2ccc02b9d57079e63b623c79f10ef373a85d10334725dc7303dee213d655",
+              "positive": [
+                0.021371804,
+                0.042758073,
+                0.086192441,
+                0.176471584
+              ],
+              "self": [
+                0.020976616,
+                0.041953232,
+                0.083906465,
+                0.16781293
+              ],
+              "signed": [
+                0.021388312,
+                0.042726654,
+                0.086248703,
+                0.176501815
+              ],
+              "subtracted": [
+                0.020960108,
+                0.041984651,
+                0.083850204,
+                0.167782698
+              ]
+            }
+          ],
+          "boundary_per_depth": 2,
+          "complete_energy": "15/16",
+          "completed_carry_sha256": "50f36f6b03524fd3239e22d4d824f3d8f095665a0d5a25fb78de6f5080a1f17e",
+          "exact_lifetime_sha256": "9da7381d488aceb4740e0af77a2148415353637bc420c4b07e2f8e75b320bb44",
+          "frame_transport": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "6e749982f0133ada212dc9facb9d9994ae08bd3d21fd9a1fbce25455e798e107",
+              "lifetime_discrepancy": 0.0
+            },
+            "direct": {
+              "after_gain": 0.00315725,
+              "before_gain": 0.003719894,
+              "entropy": 0.010437742,
+              "exact_sha256": "1e4a01888da377886928ee01d210e2e4fc73c954908d0d57badb444d818727dc",
+              "lifetime_discrepancy": 0.000246898
+            },
+            "lower_projection": {
+              "after_gain": 0.0040291,
+              "before_gain": 0.003719894,
+              "entropy": 0.010437742,
+              "exact_sha256": "7e4a499656f50ff416fa87ae874506ecf7a9a34f97d92a358c167198f16f2983",
+              "lifetime_discrepancy": 0.000285124
+            }
+          },
+          "gamma_lanes_sha256": "82c08c21f0d1d0a85d3fc48f05a25e0c2603e49860d6b7490c996f5c837452d5",
+          "gamma_winding_sha256": "af8138df7faf189fa3e55c71dbeaffd4c3a372bfca932e23ae9109a539ec7626",
+          "mean_aligned_bias": 0.117577012,
+          "mean_raw_bias": 0.117283849,
+          "name": "full_grid_seam",
+          "origin_constant": true,
+          "overlap": {
+            "drift_bound": [
+              0.165137615,
+              0.330275229,
+              0.660550459,
+              1.321100917
+            ],
+            "exact_sha256": "78bdab322285b5ea895e9d24ce597773306116a4606240d10729b49ad956fceb",
+            "inclusion_exclusion": [
+              -0.028203112,
+              0.164486992,
+              -0.029398926,
+              0.242093793
+            ],
+            "shared_drift": [
+              0.000380415,
+              0.000938442,
+              0.001882634,
+              0.004249495
+            ],
+            "shift": 90
+          },
+          "seam_starts": [
+            330
+          ],
+          "unwrapped_tape_sha256": "b60aa7e3170e2937e21a2a3a1f507a6ab4edb9e6d4bf62a4ce81b0eccac1eacb"
+        }
+      ],
+      "mutation_force_mismatches": 2,
+      "ports": 18,
+      "prescribed_M": 16,
+      "probe_M": 4096,
+      "probe_depth": 3
+    },
+    {
+      "I": [
+        543,
+        1764
+      ],
+      "N": 1222,
+      "X": 3520,
+      "cases": [
+        {
+          "aligned_N": 1220,
+          "aligned_error": 0.000198705,
+          "band_atoms": [
+            [
+              1.512e-06,
+              9.2213e-05,
+              0.00012799,
+              0.000655066
+            ],
+            [
+              0.000620333,
+              0.001596463,
+              0.002567248,
+              0.0061762
+            ],
+            [
+              0.014109892,
+              0.023996742,
+              0.050177355,
+              0.100424784
+            ],
+            [
+              0.047768264,
+              0.099314582,
+              0.197127407,
+              0.39274395
+            ]
+          ],
+          "band_lifetime_moment": [
+            0.005118364,
+            0.009155436,
+            0.018565274,
+            0.038247461
+          ],
+          "bank_bands": [
+            {
+              "epsilon": 0.074074074,
+              "exact_sha256": "ab406798dec5d32dbf9632e75a57a8b0795569c42562eee0b64c7eadfdea5a3f",
+              "positive": [
+                1.507e-06,
+                9.8106e-05,
+                0.000126567,
+                0.000681719
+              ],
+              "self": [
+                5.1146e-05,
+                0.000102291,
+                0.000204583,
+                0.000409165
+              ],
+              "signed": [
+                2.261e-06,
+                9.8759e-05,
+                0.000128032,
+                0.000681748
+              ],
+              "subtracted": [
+                5.0391e-05,
+                0.000101638,
+                0.000203117,
+                0.000409137
+              ]
+            },
+            {
+              "epsilon": 0.074074074,
+              "exact_sha256": "5740d2c7cebf2514b4cdfc3de489deaaa8e5f0807e26f8a98e69783f877f7670",
+              "positive": [
+                0.000605563,
+                0.0017037,
+                0.002688315,
+                0.006819701
+              ],
+              "self": [
+                0.000818331,
+                0.001636661,
+                0.003273322,
+                0.006546645
+              ],
+              "signed": [
+                0.0006091,
+                0.001713941,
+                0.002687128,
+                0.006826667
+              ],
+              "subtracted": [
+                0.000814793,
+                0.00162642,
+                0.00327451,
+                0.006539679
+              ]
+            },
+            {
+              "epsilon": 0.074074074,
+              "exact_sha256": "d70d4f727eb8788c258e95d7707d77bf2ee3b2ae5c06b9341ec357edfd76de62",
+              "positive": [
+                0.014717855,
+                0.025680887,
+                0.052799697,
+                0.106835009
+              ],
+              "self": [
+                0.013042144,
+                0.026084288,
+                0.052168576,
+                0.104337152
+              ],
+              "signed": [
+                0.014726103,
+                0.025686111,
+                0.052775702,
+                0.106819526
+              ],
+              "subtracted": [
+                0.013033896,
+                0.026079064,
+                0.052192571,
+                0.104352635
+              ]
+            }
+          ],
+          "boundary_per_depth": 2,
+          "complete_energy": "15/16",
+          "completed_carry_sha256": "d257e1fd3af9c2c5243b3db4a41eae386b96167d0df2a8c580b19235583b846d",
+          "exact_lifetime_sha256": "3b2ec0a04c3d2d9b9515f8765ef253056da0fd234eaa296cfd4224533ef44e19",
+          "frame_transport": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": -0.0,
+              "exact_sha256": "284eb13d378af297511a83356429249cd6fe48465ac8b329c7cd3ca9882862a0",
+              "lifetime_discrepancy": 0.0
+            },
+            "direct": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": -0.0,
+              "exact_sha256": "284eb13d378af297511a83356429249cd6fe48465ac8b329c7cd3ca9882862a0",
+              "lifetime_discrepancy": 0.0
+            },
+            "lower_projection": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": -0.0,
+              "exact_sha256": "284eb13d378af297511a83356429249cd6fe48465ac8b329c7cd3ca9882862a0",
+              "lifetime_discrepancy": 0.0
+            }
+          },
+          "gamma_lanes_sha256": "dad0b553cc7996b34d689658f794372454966d00a0da43dea9ddfc6b676d12fd",
+          "gamma_winding_sha256": "af8138df7faf189fa3e55c71dbeaffd4c3a372bfca932e23ae9109a539ec7626",
+          "mean_aligned_bias": 0.071086534,
+          "mean_raw_bias": 0.070919542,
+          "name": "authentic",
+          "origin_constant": true,
+          "overlap": {
+            "drift_bound": [
+              0.165938865,
+              0.331877729,
+              0.663755459,
+              1.327510917
+            ],
+            "exact_sha256": "8b4d30191d595f897ada6595d23b76b1aac44b84eae1194f5868d61b157bfe8f",
+            "inclusion_exclusion": [
+              0.0975559,
+              0.051724067,
+              -0.058879671,
+              0.367035561
+            ],
+            "shared_drift": [
+              0.000403985,
+              0.000531754,
+              0.001018433,
+              0.00245756
+            ],
+            "shift": 152
+          },
+          "seam_starts": [],
+          "unwrapped_tape_sha256": "40ee9e823a71f78d20fab5a24f578ba8f1b26eba81064dc32f5df71d46ba0e9e"
+        },
+        {
+          "aligned_N": 1220,
+          "aligned_error": 0.000610079,
+          "band_atoms": [
+            [
+              0.007982397,
+              0.018190003,
+              0.034672131,
+              0.063415748
+            ],
+            [
+              0.01465537,
+              0.023946209,
+              0.051907116,
+              0.109322594
+            ],
+            [
+              0.013273874,
+              0.025934759,
+              0.056009654,
+              0.107597809
+            ],
+            [
+              0.026588359,
+              0.056929029,
+              0.107411098,
+              0.219663849
+            ]
+          ],
+          "band_lifetime_moment": [
+            0.022177268,
+            0.042799062,
+            0.08794676,
+            0.172163414
+          ],
+          "bank_bands": [
+            {
+              "epsilon": 0.074074074,
+              "exact_sha256": "1d3735d99612e2c115ff52925c9c62a7766886bc4eb316298f0ccab6f44bf7d2",
+              "positive": [
+                0.008029451,
+                0.018286207,
+                0.034863429,
+                0.063790947
+              ],
+              "self": [
+                5.1146e-05,
+                0.000102291,
+                0.000204583,
+                0.000409165
+              ],
+              "signed": [
+                0.008012906,
+                0.018242682,
+                0.034790537,
+                0.063662823
+              ],
+              "subtracted": [
+                6.769e-05,
+                0.000145816,
+                0.000277474,
+                0.000537289
+              ]
+            },
+            {
+              "epsilon": 0.074074074,
+              "exact_sha256": "b9a8c3cf06739df7636c51fa5054f5e204d40990fe0f61232564e2192f12618f",
+              "positive": [
+                0.02266837,
+                0.042204561,
+                0.086680791,
+                0.17293722
+              ],
+              "self": [
+                0.000818331,
+                0.001636661,
+                0.003273322,
+                0.006546645
+              ],
+              "signed": [
+                0.022618129,
+                0.042118396,
+                0.086500843,
+                0.172600775
+              ],
+              "subtracted": [
+                0.000868571,
+                0.001722826,
+                0.00345327,
+                0.00688309
+              ]
+            },
+            {
+              "epsilon": 0.074074074,
+              "exact_sha256": "a3c0e97a41f70d150e36808d2e1900b845ba48d03e04c1e3534ff560ffc4fe0a",
+              "positive": [
+                0.035796362,
+                0.067932772,
+                0.142516763,
+                0.279940659
+              ],
+              "self": [
+                0.012428396,
+                0.024856792,
+                0.049713584,
+                0.099427169
+              ],
+              "signed": [
+                0.035739855,
+                0.067842469,
+                0.142311043,
+                0.279542659
+              ],
+              "subtracted": [
+                0.012484904,
+                0.024947095,
+                0.049919304,
+                0.099825169
+              ]
+            }
+          ],
+          "boundary_per_depth": 2,
+          "complete_energy": "15/16",
+          "completed_carry_sha256": "3019074fef916ffcf20c67217b6884eb735c2d9707835da2df8f5efcc726b93f",
+          "exact_lifetime_sha256": "d744ebef715538e3b92fb87bcad2119d2d1ca88d90341a3254b6bc3d99b5bc03",
+          "frame_transport": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": -0.0,
+              "exact_sha256": "4a33ddf507259ce62337907e773e21ea130df0f9e5bfc3ec6a3bc6386cf64bb5",
+              "lifetime_discrepancy": 0.0
+            },
+            "direct": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": -0.0,
+              "exact_sha256": "4a33ddf507259ce62337907e773e21ea130df0f9e5bfc3ec6a3bc6386cf64bb5",
+              "lifetime_discrepancy": 0.0
+            },
+            "lower_projection": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": -0.0,
+              "exact_sha256": "4a33ddf507259ce62337907e773e21ea130df0f9e5bfc3ec6a3bc6386cf64bb5",
+              "lifetime_discrepancy": 0.0
+            }
+          },
+          "gamma_lanes_sha256": "dad0b553cc7996b34d689658f794372454966d00a0da43dea9ddfc6b676d12fd",
+          "gamma_winding_sha256": "af8138df7faf189fa3e55c71dbeaffd4c3a372bfca932e23ae9109a539ec7626",
+          "mean_aligned_bias": 0.325086505,
+          "mean_raw_bias": 0.325215843,
+          "name": "historical_wrong_entry",
+          "origin_constant": true,
+          "overlap": {
+            "drift_bound": [
+              0.165938865,
+              0.331877729,
+              0.663755459,
+              1.327510917
+            ],
+            "exact_sha256": "9a0995ce8cc1c2ed10552c6ad8a4f95791b0e8e0acfd434bbf4c149278d69637",
+            "inclusion_exclusion": [
+              0.013601981,
+              0.076398694,
+              0.113631584,
+              0.209672939
+            ],
+            "shared_drift": [
+              0.000229617,
+              0.000606747,
+              0.000965726,
+              0.002292318
+            ],
+            "shift": 152
+          },
+          "seam_starts": [],
+          "unwrapped_tape_sha256": "d0e93a40a6420b09376fc3e06b8cdf329ed66d16426db1846b013cbd48523294"
+        },
+        {
+          "aligned_N": 1220,
+          "aligned_error": 0.00018185,
+          "band_atoms": [
+            [
+              4.199e-06,
+              0.000125134,
+              0.000177036,
+              0.000825719
+            ],
+            [
+              0.000327689,
+              0.001848771,
+              0.002946235,
+              0.005957215
+            ],
+            [
+              0.012261094,
+              0.024815136,
+              0.043127498,
+              0.092915633
+            ],
+            [
+              0.049907018,
+              0.098210959,
+              0.203749231,
+              0.400301434
+            ]
+          ],
+          "band_lifetime_moment": [
+            0.00430969,
+            0.00962936,
+            0.016517025,
+            0.035769073
+          ],
+          "bank_bands": [
+            {
+              "epsilon": 0.074074074,
+              "exact_sha256": "bf6ee87a3751ea20a1c3fffe3701a5b5e007296352b07c71cd83316fadb78e0f",
+              "positive": [
+                4.185e-06,
+                0.00012054,
+                0.000171099,
+                0.000841099
+              ],
+              "self": [
+                5.1146e-05,
+                0.000102291,
+                0.000204583,
+                0.000409165
+              ],
+              "signed": [
+                4.359e-06,
+                0.000120728,
+                0.000168375,
+                0.000840735
+              ],
+              "subtracted": [
+                5.0972e-05,
+                0.000102103,
+                0.000207307,
+                0.00040953
+              ]
+            },
+            {
+              "epsilon": 0.074074074,
+              "exact_sha256": "c1bef807e135aa8e1e51fbda43b35328454ba5ac1bdc10e6c055b8e66a0a2f4f",
+              "positive": [
+                0.000338183,
+                0.001984476,
+                0.003082112,
+                0.006726948
+              ],
+              "self": [
+                0.000818331,
+                0.001636661,
+                0.003273322,
+                0.006546645
+              ],
+              "signed": [
+                0.000339687,
+                0.001988003,
+                0.003070405,
+                0.006719106
+              ],
+              "subtracted": [
+                0.000816827,
+                0.001633134,
+                0.003285029,
+                0.006554487
+              ]
+            },
+            {
+              "epsilon": 0.074074074,
+              "exact_sha256": "f9815cbc29ccdbc4a2dbb7da121168c8f27574b081b88a05f71fe351fb737ec4",
+              "positive": [
+                0.012510997,
+                0.026745196,
+                0.046134155,
+                0.099535394
+              ],
+              "self": [
+                0.012990998,
+                0.025981997,
+                0.051963993,
+                0.103927987
+              ],
+              "signed": [
+                0.012524068,
+                0.026743937,
+                0.046126946,
+                0.099572674
+              ],
+              "subtracted": [
+                0.012977927,
+                0.025983256,
+                0.051971203,
+                0.103890706
+              ]
+            }
+          ],
+          "boundary_per_depth": 2,
+          "complete_energy": "15/16",
+          "completed_carry_sha256": "a126279c0af7aa4b9324bc96293fc5979ff8f35c91385f5d2702d811286f351a",
+          "exact_lifetime_sha256": "fadd2221d559eb8948c3bf1fffb7c169ad9811200b08370f40a2879b41e8785c",
+          "frame_transport": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": -0.0,
+              "exact_sha256": "78483e14d7b763a92224d5bbc978f7362119c499dc4404e643e60f3ad01161eb",
+              "lifetime_discrepancy": 0.0
+            },
+            "direct": {
+              "after_gain": 0.002453085,
+              "before_gain": 0.002414952,
+              "entropy": 0.006634889,
+              "exact_sha256": "19a85ce272e909f635853f0aaa36307859082442026a093d65d824b1fc0b5f1a",
+              "lifetime_discrepancy": 8.7274e-05
+            },
+            "lower_projection": {
+              "after_gain": 0.002342025,
+              "before_gain": 0.002414952,
+              "entropy": 0.006634889,
+              "exact_sha256": "e5218d6d90ede4d183e653d660affb178b2592be6ec677b94be2dbbdead0ac1b",
+              "lifetime_discrepancy": 9.1743e-05
+            }
+          },
+          "gamma_lanes_sha256": "dad0b553cc7996b34d689658f794372454966d00a0da43dea9ddfc6b676d12fd",
+          "gamma_winding_sha256": "af8138df7faf189fa3e55c71dbeaffd4c3a372bfca932e23ae9109a539ec7626",
+          "mean_aligned_bias": 0.066225148,
+          "mean_raw_bias": 0.066064795,
+          "name": "full_grid_seam",
+          "origin_constant": true,
+          "overlap": {
+            "drift_bound": [
+              0.165938865,
+              0.331877729,
+              0.663755459,
+              1.327510917
+            ],
+            "exact_sha256": "af2023974d194b47ac652cefe180227b6f066502593379a7ce5d1ceda1c56569",
+            "inclusion_exclusion": [
+              0.0953493,
+              0.09050803,
+              -0.039895704,
+              -0.121819838
+            ],
+            "shared_drift": [
+              0.00031975,
+              0.00069877,
+              0.001230356,
+              0.001990127
+            ],
+            "shift": 152
+          },
+          "seam_starts": [
+            543
+          ],
+          "unwrapped_tape_sha256": "138d2f18ea3919a6842d99c753ca959c7963629a70549b72f4aab1b4115a8005"
+        }
+      ],
+      "mutation_force_mismatches": 2,
+      "ports": 26,
+      "prescribed_M": 16,
+      "probe_M": 4096,
+      "probe_depth": 3
+    },
+    {
+      "I": [
+        778,
+        2496
+      ],
+      "N": 1719,
+      "X": 4992,
+      "cases": [
+        {
+          "aligned_N": 1717,
+          "aligned_error": 0.00012647,
+          "band_atoms": [
+            [
+              4.77e-06,
+              7.9585e-05,
+              0.00013407,
+              0.000308505
+            ],
+            [
+              0.000723628,
+              0.001297231,
+              0.001990324,
+              0.003851023
+            ],
+            [
+              0.009397614,
+              0.016678978,
+              0.034428405,
+              0.068894334
+            ],
+            [
+              0.052373988,
+              0.106944205,
+              0.2134472,
+              0.426946138
+            ]
+          ],
+          "band_lifetime_moment": [
+            0.003619726,
+            0.006504066,
+            0.012937088,
+            0.025840632
+          ],
+          "bank_bands": [
+            {
+              "epsilon": 0.072580645,
+              "exact_sha256": "0b2b912f19f0902f8254ea478aa5925856a29184cf387c61b915d0f5cf6da3bf",
+              "positive": [
+                6.113e-06,
+                7.94e-05,
+                0.000134604,
+                0.000307787
+              ],
+              "self": [
+                3.6358e-05,
+                7.2717e-05,
+                0.000145433,
+                0.000290867
+              ],
+              "signed": [
+                7.008e-06,
+                7.879e-05,
+                0.000134328,
+                0.000308686
+              ],
+              "subtracted": [
+                3.5463e-05,
+                7.3327e-05,
+                0.00014571,
+                0.000289968
+              ]
+            },
+            {
+              "epsilon": 0.072580645,
+              "exact_sha256": "8be4802b1abe4fda4b8bedd553a3f0521d115eaaafebaebbb6647b716e5ad141",
+              "positive": [
+                0.000738982,
+                0.00138918,
+                0.002137336,
+                0.004114875
+              ],
+              "self": [
+                0.000581734,
+                0.001163467,
+                0.002326934,
+                0.004653869
+              ],
+              "signed": [
+                0.000738204,
+                0.001392757,
+                0.002138662,
+                0.004119718
+              ],
+              "subtracted": [
+                0.000582512,
+                0.00115989,
+                0.002325608,
+                0.004649026
+              ]
+            },
+            {
+              "epsilon": 0.072580645,
+              "exact_sha256": "f5156ee63630870503314134f9c3647b4121f6a65f8972b38b3dc6a3f2b30da5",
+              "positive": [
+                0.01006229,
+                0.018116161,
+                0.03659857,
+                0.073180091
+              ],
+              "self": [
+                0.009271379,
+                0.018542757,
+                0.037085515,
+                0.07417103
+              ],
+              "signed": [
+                0.010054687,
+                0.018132565,
+                0.036575673,
+                0.07318453
+              ],
+              "subtracted": [
+                0.009278981,
+                0.018526354,
+                0.037108412,
+                0.07416659
+              ]
+            }
+          ],
+          "boundary_per_depth": 2,
+          "complete_energy": "15/16",
+          "completed_carry_sha256": "1f443c3231ee69b6f167d1dbd78d5c19298d4a3d72a7175571d6394c1912564d",
+          "exact_lifetime_sha256": "d7c9c24e474f07d4832d60720fa87e6ff88a8185262005744635d249f4443d87",
+          "frame_transport": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "4bea306bfd86b2ceec1d4c9b9c6b7e06c85d913dacfbc4f9efd2220c369563b8",
+              "lifetime_discrepancy": 0.0
+            },
+            "direct": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "4bea306bfd86b2ceec1d4c9b9c6b7e06c85d913dacfbc4f9efd2220c369563b8",
+              "lifetime_discrepancy": 0.0
+            },
+            "lower_projection": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "4bea306bfd86b2ceec1d4c9b9c6b7e06c85d913dacfbc4f9efd2220c369563b8",
+              "lifetime_discrepancy": 0.0
+            }
+          },
+          "gamma_lanes_sha256": "1fe0dd2750b312a8283a08bf046377887231aab2cfe61a1093182e655ca1a08b",
+          "gamma_winding_sha256": "af8138df7faf189fa3e55c71dbeaffd4c3a372bfca932e23ae9109a539ec7626",
+          "mean_aligned_bias": 0.048901512,
+          "mean_raw_bias": 0.04895513,
+          "name": "authentic",
+          "origin_constant": true,
+          "overlap": {
+            "drift_bound": [
+              0.166020171,
+              0.332040341,
+              0.664080683,
+              1.328161365
+            ],
+            "exact_sha256": "e3fa4c3cec828c475a4409a65c6dfe3c7b0e14d72a8b5d6240cdfdb489943b1c",
+            "inclusion_exclusion": [
+              -0.038002293,
+              0.073037546,
+              0.262631349,
+              -0.170046318
+            ],
+            "shared_drift": [
+              0.00011397,
+              0.00053039,
+              0.000852578,
+              0.001519308
+            ],
+            "shift": 214
+          },
+          "seam_starts": [],
+          "unwrapped_tape_sha256": "48f5ffa3a6e283c48beb98cd102eb017ac1fe6beb1ef688b969e78edbe8c3ae3"
+        },
+        {
+          "aligned_N": 1717,
+          "aligned_error": 0.00031937,
+          "band_atoms": [
+            [
+              0.00745502,
+              0.017135041,
+              0.034022803,
+              0.066105026
+            ],
+            [
+              0.013230247,
+              0.026776005,
+              0.051740371,
+              0.104780149
+            ],
+            [
+              0.010641019,
+              0.020258739,
+              0.03860694,
+              0.082078047
+            ],
+            [
+              0.031173715,
+              0.060830216,
+              0.125629886,
+              0.247036779
+            ]
+          ],
+          "band_lifetime_moment": [
+            0.019822191,
+            0.041738624,
+            0.081385363,
+            0.163317807
+          ],
+          "bank_bands": [
+            {
+              "epsilon": 0.072580645,
+              "exact_sha256": "a68503828f45560770cde08fd30c7b9f16c6fe3ac98d262908bc1615c281404a",
+              "positive": [
+                0.007487937,
+                0.017202807,
+                0.034158234,
+                0.066374311
+              ],
+              "self": [
+                3.6358e-05,
+                7.2717e-05,
+                0.000145433,
+                0.000290867
+              ],
+              "signed": [
+                0.007477478,
+                0.017176109,
+                0.034104724,
+                0.066272397
+              ],
+              "subtracted": [
+                4.6818e-05,
+                9.9415e-05,
+                0.000198943,
+                0.000392781
+              ]
+            },
+            {
+              "epsilon": 0.072580645,
+              "exact_sha256": "982dec8c8ee90f7f85c012b7ef36e5b06d7ec628bce65522664aef32a2cb4e4e",
+              "positive": [
+                0.020697767,
+                0.043916281,
+                0.085818947,
+                0.171021048
+              ],
+              "self": [
+                0.000581734,
+                0.001163467,
+                0.002326934,
+                0.004653869
+              ],
+              "signed": [
+                0.020665174,
+                0.043848359,
+                0.085690638,
+                0.170757431
+              ],
+              "subtracted": [
+                0.000614327,
+                0.001231389,
+                0.002455243,
+                0.004917486
+              ]
+            },
+            {
+              "epsilon": 0.072580645,
+              "exact_sha256": "ae3d203132492a063b369cf4ce57f7ae10eaf26169de144ceb74e6c62056d3d8",
+              "positive": [
+                0.031268716,
+                0.064117633,
+                0.124299515,
+                0.252900215
+              ],
+              "self": [
+                0.009198662,
+                0.018397324,
+                0.036794648,
+                0.073589296
+              ],
+              "signed": [
+                0.031234029,
+                0.064053572,
+                0.124164319,
+                0.252623378
+              ],
+              "subtracted": [
+                0.009233349,
+                0.018461384,
+                0.036929844,
+                0.073866133
+              ]
+            }
+          ],
+          "boundary_per_depth": 2,
+          "complete_energy": "15/16",
+          "completed_carry_sha256": "f417f42b237ecf6ccd5b8de38279172442c5e37e819bfbfc217438a8bfdb8fbc",
+          "exact_lifetime_sha256": "0168a4c1cd8446683e0b9ff997887705fb46da4c1ec2180e7438acbcc13af305",
+          "frame_transport": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "27b63072ac49b57d48835c34957a0e15acc6d25601746511af9d33884f2e448e",
+              "lifetime_discrepancy": 0.0
+            },
+            "direct": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "27b63072ac49b57d48835c34957a0e15acc6d25601746511af9d33884f2e448e",
+              "lifetime_discrepancy": 0.0
+            },
+            "lower_projection": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "27b63072ac49b57d48835c34957a0e15acc6d25601746511af9d33884f2e448e",
+              "lifetime_discrepancy": 0.0
+            }
+          },
+          "gamma_lanes_sha256": "1fe0dd2750b312a8283a08bf046377887231aab2cfe61a1093182e655ca1a08b",
+          "gamma_winding_sha256": "af8138df7faf189fa3e55c71dbeaffd4c3a372bfca932e23ae9109a539ec7626",
+          "mean_aligned_bias": 0.306263985,
+          "mean_raw_bias": 0.306421137,
+          "name": "historical_wrong_entry",
+          "origin_constant": true,
+          "overlap": {
+            "drift_bound": [
+              0.166020171,
+              0.332040341,
+              0.664080683,
+              1.328161365
+            ],
+            "exact_sha256": "a7811596d09d098bd0c389212923148af76f6b2ed04345aeab1bdc933af16028",
+            "inclusion_exclusion": [
+              0.054569923,
+              0.036702815,
+              0.231210764,
+              0.473834511
+            ],
+            "shared_drift": [
+              0.000196701,
+              0.000478068,
+              0.000921084,
+              0.001985059
+            ],
+            "shift": 214
+          },
+          "seam_starts": [],
+          "unwrapped_tape_sha256": "b053e242803f8730576260009bfa6f4efd86964cf5d1368e38db33ab82bdcdb9"
+        },
+        {
+          "aligned_N": 1717,
+          "aligned_error": 0.000108912,
+          "band_atoms": [
+            [
+              2.597e-05,
+              1.06e-06,
+              0.000223619,
+              0.000310879
+            ],
+            [
+              0.000530181,
+              0.000788512,
+              0.002596228,
+              0.004009898
+            ],
+            [
+              0.009570587,
+              0.017721867,
+              0.035684196,
+              0.071213563
+            ],
+            [
+              0.052373262,
+              0.106488561,
+              0.211495956,
+              0.424465659
+            ]
+          ],
+          "band_lifetime_moment": [
+            0.00356962,
+            0.006434024,
+            0.01384917,
+            0.026721999
+          ],
+          "bank_bands": [
+            {
+              "epsilon": 0.072580645,
+              "exact_sha256": "d3d88e50742b5ec5322fc30ecf8d9c23bc3a347a5b1f02d25c1db9d3a4ed23de",
+              "positive": [
+                2.591e-05,
+                1.227e-06,
+                0.000219377,
+                0.00031997
+              ],
+              "self": [
+                3.6358e-05,
+                7.2717e-05,
+                0.000145433,
+                0.000290867
+              ],
+              "signed": [
+                2.5489e-05,
+                7.61e-07,
+                0.000218978,
+                0.000319331
+              ],
+              "subtracted": [
+                3.6779e-05,
+                7.3182e-05,
+                0.000145832,
+                0.000291506
+              ]
+            },
+            {
+              "epsilon": 0.072580645,
+              "exact_sha256": "a5fb749a6addeeac7dbadc7f81d4e0e2efde94e6a9b88a537b9baa6fa3b57972",
+              "positive": [
+                0.000568691,
+                0.000810624,
+                0.002804001,
+                0.004328348
+              ],
+              "self": [
+                0.000581734,
+                0.001163467,
+                0.002326934,
+                0.004653869
+              ],
+              "signed": [
+                0.000571266,
+                0.000809815,
+                0.002803117,
+                0.004326469
+              ],
+              "subtracted": [
+                0.000579158,
+                0.001164276,
+                0.002327819,
+                0.004655747
+              ]
+            },
+            {
+              "epsilon": 0.072580645,
+              "exact_sha256": "cc1943ba64bafc4f9e6224f65027150fc54d51097881640912f3422613577dd0",
+              "positive": [
+                0.010058986,
+                0.018526333,
+                0.038450725,
+                0.075414141
+              ],
+              "self": [
+                0.009307737,
+                0.018615474,
+                0.037230948,
+                0.074461896
+              ],
+              "signed": [
+                0.010053161,
+                0.018506154,
+                0.038428362,
+                0.075419345
+              ],
+              "subtracted": [
+                0.009313562,
+                0.018635654,
+                0.037253312,
+                0.074456692
+              ]
+            }
+          ],
+          "boundary_per_depth": 2,
+          "complete_energy": "15/16",
+          "completed_carry_sha256": "8c2ed55da5b3bd5a5570bd516e55f2b4d1120087b101a75cca662e30fb4087fc",
+          "exact_lifetime_sha256": "31c636673289838013653edba66c95b47c625d0a2fb069bf13c51b56e77b5243",
+          "frame_transport": {
+            "completion": {
+              "after_gain": 0.0,
+              "before_gain": 0.0,
+              "entropy": 0.0,
+              "exact_sha256": "71bd7fa37d035ba652e59c8ee6ee8aa26967340e92d181bcbf100339505f8acb",
+              "lifetime_discrepancy": 0.0
+            },
+            "direct": {
+              "after_gain": 0.001349013,
+              "before_gain": 0.001711665,
+              "entropy": 0.004915187,
+              "exact_sha256": "eb72fb39b637a288293e4c76649785eb0fdea405eecb6443b902234f846ccf73",
+              "lifetime_discrepancy": 0.000147052
+            },
+            "lower_projection": {
+              "after_gain": 0.001424593,
+              "before_gain": 0.001711665,
+              "entropy": 0.004915187,
+              "exact_sha256": "e16cf72ad66a440bdaedb455c0437b76c3d9cfbc5d9630380eabd6202c8698dd",
+              "lifetime_discrepancy": 0.000130649
+            }
+          },
+          "gamma_lanes_sha256": "1fe0dd2750b312a8283a08bf046377887231aab2cfe61a1093182e655ca1a08b",
+          "gamma_winding_sha256": "af8138df7faf189fa3e55c71dbeaffd4c3a372bfca932e23ae9109a539ec7626",
+          "mean_aligned_bias": 0.050574813,
+          "mean_raw_bias": 0.050509444,
+          "name": "full_grid_seam",
+          "origin_constant": true,
+          "overlap": {
+            "drift_bound": [
+              0.166020171,
+              0.332040341,
+              0.664080683,
+              1.328161365
+            ],
+            "exact_sha256": "cbb6d21e00915e8b2300b4cf76cc06a36eacc47e8d3183d2dc6083db7692a459",
+            "inclusion_exclusion": [
+              -0.040014902,
+              -0.103774689,
+              -0.14758378,
+              0.337648343
+            ],
+            "shared_drift": [
+              0.000163158,
+              0.000282692,
+              0.00066408,
+              0.001796054
+            ],
+            "shift": 214
+          },
+          "seam_starts": [
+            778
+          ],
+          "unwrapped_tape_sha256": "c894ad491f6df708ff1530b2697b62ebc1334a0315064fbb4983301837fdeca6"
+        }
+      ],
+      "mutation_force_mismatches": 2,
+      "ports": 31,
+      "prescribed_M": 16,
+      "probe_M": 4096,
+      "probe_depth": 3
+    }
+  ],
+  "delayed_symmetry_break_controls": [
+    {
+      "atom_sha256": "e76e1c321cc490acfab014bc2985b39abb2b3d54fe1506503314a6a3e457827a",
+      "birth": "1/5",
+      "depth": 5,
+      "lifetime": "3/4",
+      "order": 1
+    },
+    {
+      "atom_sha256": "e7a96aed923f178029a37bcc531ceeeac916965e4b5922d0beba691da7e97457",
+      "birth": "2/5",
+      "depth": 5,
+      "lifetime": "9/16",
+      "order": 2
+    },
+    {
+      "atom_sha256": "310753c4d1654741b18f65a891ec00090594fe088f7d579fbf2425dbece2740a",
+      "birth": "3/5",
+      "depth": 5,
+      "lifetime": "3/8",
+      "order": 3
+    }
+  ],
+  "parent": "82a1549fa583d1c062c096c2eaa2ac078c85e627",
+  "scope": "exact finite cyclic bands and target alignment; conservative bank, integer weights, off-schedule deeper calibration"
+}

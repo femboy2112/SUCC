@@ -278,3 +278,25 @@ suffix monotonicity; IO-07 provides a direct persistent-hot-word
 positive lower bound and historically admissible wrong-entry
 countermodel to local exhaustion. No unrestricted predictor or
 clock leakage, no normality claim.
+
+## PRINCIPIA GEOMETRIAE CAUSALIS — eighth round
+
+[GC-01–07 manuscript](../../research/2026-12-28/principia_geometriae_causalis/MANUSCRIPT.md) ·
+[finite receipt](../../research/2026-12-28/principia_geometriae_causalis/RECEIPT.json).
+
+GC-01 aligns all prefix predictors to one reveal target, with
+explicit endpoint cost; original all-start objective retained.
+GC-02/03 split the field into four cyclic symmetry bands
+(orders 2,4,8,16) and mutually orthogonal causal-birth atoms,
+prove commuting projection squares and an actual weighted
+energy geodesic metric on atom subsets (not a GR metric).
+GC-04 identifies positive band lifetime measures and equivalent
+terminal concentration / early-birth exclusion gate GC-04**.
+GC-05 pays CH/MT all-carry, endpoint and signed bank corrections
+uniformly for Lipschitz lifetime tests (raw ledgers may be signed).
+GC-06 gives exact overlapping-window merge inclusion-exclusion
+and common-mark predictive drift without double-counting history.
+GC-07 exact delayed de Bruijn symmetry-break and historical
+same-force lock defeat local-geodesic-implies-exhaustion.
+Selected early-birth bound remains OPEN, equivalent to original
+OT-08; no normality or physical geodesic claim.
