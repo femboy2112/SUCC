@@ -313,3 +313,22 @@ aperture; even an explicitly normal deterministic sequence can have
 maximal averaged moving-aperture pressure along a subsequence.
 CL-08: actual origin-sensitive input redistribution remains OPEN,
 equivalently OT-08. No main merge, physical claim or normality proof.
+
+## PRINCIPIA CRESCENTIAE PASCALIANAE — tenth round
+
+[CP-01–08 manuscript](../../research/2026-12-28/principia_crescentiae_pascalianae/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-28/principia_crescentiae_pascalianae/RECEIPT.json).
+
+CP-01/02 derive the positional integer Dirac cut, finite root zero
+and weighted nonzero trace, and authentic PCP complete-residue
+Pascal reference, retaining rank and full word separately. CP-03
+proves the mass-weighted second-moment equivalence to OT-08;
+rare-spike countermodel excludes necessity of raw collision
+exhaustion. CP-04 gives the exact roots-of-unity signed pair score
+with inverse parent count. CP-05 pays diagonal, short and high-return
+exceptional lags on the inherited all-good-prime bank. CP-06 retains
+the actual native Gamma pair displacement, Talisman clocks,
+origin, signed winding and completion carry. CP-07 sews suffix
+character-order and prefix ladders with the exact boundary.
+CP-08: low-return long-lag signed cancellation OPEN; no proof
+of selected occupation, normality, RH, Collatz or physical result.

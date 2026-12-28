@@ -200,3 +200,18 @@ if OT-08 holds; o(d) complete-tag entropy instead forces maximal
 average P. Fixed-query discovery debt does not control moving ladder.
 Explicit normal de Bruijn stage countermodel to growing-aperture
 exhaustion; no BBP substitution. OT-08 remains OPEN.
+
+### PRINCIPIA CRESCENTIAE PASCALIANAE (Talisman round 10)
+
+[CP-01–08](../../research/2026-12-28/principia_crescentiae_pascalianae/MANUSCRIPT.md):
+PROVED finite integer Dirac root zero with nonzero weighted trace;
+position-resolved Pascal factorization and native PCP uniform
+integer-residue/parity-word bijection. Distinguish squared-mass
+collision growth (sufficient, not necessary) from mass-weighted
+Pascal growth exactly equivalent to OT-08. Exact cyclotomic signed
+pair score with inverse parent size and diagonal. PROVED paid short
+and high-return exceptional lag estimate on prescribed full bank;
+only source-specific signed long-lag cancellation OPEN. Native
+Gamma pair lift, all signed lanes, entry/primary/complement/winding,
+MT endpoint/threshold and CH terminal carry; prefix/suffix root-order
+boundary O(M/N) retained. No selected exhaustion or physical claim.
