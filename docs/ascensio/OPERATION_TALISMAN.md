@@ -132,3 +132,25 @@ constraint that survives every genuinely admitted view.
 replacement closing TARGET PS) is paid on the literal all-scale history.
 A finite receipt, entropy identity, large source denominator, generic
 Haar sample, or a beautiful new observer construction is not such a proof.
+
+## PRINCIPIA RIGIDITATIS EXTENSIONIS — second round
+
+[RE-01–06 manuscript](../../research/2026-12-28/principia_rigiditatis_extensionis/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-28/principia_rigiditatis_extensionis/RECEIPT.json).
+
+RE-01–02 separate the completed integer word from its raw-winding seam
+and prove the exact nested future enclosure and finite rational contact
+horizon. RE-03 proves exponential relative scarcity of concentrated
+entry candidates even with all literal forces, prime marks, exact
+historical conductor and overflow retained; RE-03b supplies a
+single-grid budget for disjoint positions across successive overlapping
+windows. These are exact candidate-count bounds, **not** estimates of
+the selected BBP phase. RE-04 refutes a uniform selected upper estimate
+based on these local conditions alone: one can reset only the complement
+entry in the already admitted conductor at each scale and obtain a
+positive-density lock under the exact literal forcing. RE-05 proves
+that any one fixed rational shift of the paid source changes the
+moving-scale entropy deficit by at most a constant, so a scale-dependent
+reset cannot be treated as one origin. Keep the original zero-seeded
+mark throughout. RE-06 is OT-08's remaining selected exceptional-set
+avoidance, not a new competing gate. No status promotion.
