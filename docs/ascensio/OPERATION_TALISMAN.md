@@ -402,3 +402,21 @@ with signed reflected frequency and leakage bound. AE-06 slower
 activation yields narrow corridor sufficient origin nonconcentration
 condition AE-R; actual selected bound and OT-08 remain OPEN. AE-07
 certified finite energy diagnostics. No main merge or normality claim.
+
+## PRINCIPIA HOLOGRAPHIAE ARITHMETICAE — fifteenth round
+
+[HA-01–07 manuscript](../../research/2026-12-28/principia_holographiae_arithmeticae/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-28/principia_holographiae_arithmeticae/RECEIPT.json).
+
+HA-01/02 derive Bernoulli-zeta boundary reconstruction and natural
+paid Gamma cuts in complete power/Pascal coordinates. HA-03 exact
+phase-origin residue fiber vs finite word; completed tail separate.
+HA-04 Prouhet hidden history and hidden-product refutation.
+HA-05 local degree-two moment report, exact Bernoulli Gram,
+smooth native birth leakage and two-sector pressure inequality.
+HA-06 prescribed growing-aperture schedule yields summed leakage
+O(B^(-1/5)); separated all-dual trace O(B^(-1/20)) is not selected
+history. HA-R authentic projected origin bound and OT-08 OPEN.
+HA-07 certified finite diagnostics, carry and replay. Next attack
+source-conditioned uniform projected origin moment bound, not
+automatic pressure destruction by limited observer distinctions.
