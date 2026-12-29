@@ -367,3 +367,22 @@ suffix at tiny one-unit carry seams. RC-06 supplies a smooth Fourier
 handoff O(X^(-14/5)) squared debt and sufficient raw Fourier criterion
 via Fejer collision bound. RC-07: that authentic selected estimate
 and OT-08 remain OPEN, no main merge or normality proof.
+
+## PRINCIPIA IRREDUCTIBILITATIS RECURSIVAE — thirteenth round
+
+[IR-01–07 manuscript](../../research/2026-12-28/principia_irreductibilitatis_recursivae/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-28/principia_irreductibilitatis_recursivae/RECEIPT.json).
+
+IR-01/02 derive complete weighted rational pole quotient,
+constructive primitive, positional integer reduction, blocked
+and Pascal persistence, and meromorphic tail pole trains.
+IR-03 exposes individual Euler–Mascheroni seams and exact
+common cancellation; evaluation at 1 distinct from 16.
+IR-04 positive rational-valued control retains non-telescoping
+and all-order moments but maximally coherent band. IR-05 pays
+Gamma filter, integer and complementary lift, exact prime-clock
+annihilator/collision. IR-06 exact average over full dual with
+arbitrary complementary unit weights, K/N when separated.
+IR-07 exact paid recursive twist dilation; selected zero twist
+not forced out of exceptional set. Certified selected finite
+energy intervals, no OT-08 or normality proof.

@@ -246,3 +246,21 @@ certificate, smooth Fourier squared completion debt O(X^(-14/5))
 on the prescribed window. Raw Fourier bound (R) would suffice for
 CP-03/OT-08 by Fejer collision majorization; (R) and authentic
 signed contraction remain OPEN. No selected mixing claim.
+
+### PRINCIPIA IRREDUCTIBILITATIS RECURSIVAE (Talisman round 13)
+
+[IR-01–07](../../research/2026-12-28/principia_irreductibilitatis_recursivae/MANUSCRIPT.md):
+PROVED weighted pole cokernel, constructive rational primitives
+iff complete signatures vanish; integer polynomial quotient
+Q[x]/(x^8-16), all blocks 4h and Pascal F(16) preserve obstruction,
+analytic geometric pole trains. Exact harmonic seams: individual
+Euler–Mascheroni offsets with common term cancel at P(1)=0;
+Pascal F(1) distinct from F(16). PROVED positive balanced
+non-telescoping rational-null adversary realizes 4, refuting
+local-only dephasing. Native Gamma division with full carry,
+active prime Pascal annihilator, collision formula and exact
+whole-dual complementary-weight average K/N when separated.
+Actual real character remains distinguished zero twist; paid
+recursive transport preserves zero, synthetic alignment refutes
+automatic selected cancellation. Certified finite selected
+Fourier bands; selected focusing / OT-08 OPEN.
