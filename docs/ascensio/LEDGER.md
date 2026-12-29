@@ -264,3 +264,18 @@ Actual real character remains distinguished zero twist; paid
 recursive transport preserves zero, synthetic alignment refutes
 automatic selected cancellation. Certified finite selected
 Fourier bands; selected focusing / OT-08 OPEN.
+
+### PRINCIPIA ACTIVATIONIS EPISTEMICAE (Talisman round 14)
+
+[AE-01–07](../../research/2026-12-28/principia_activationis_epistemicae/MANUSCRIPT.md):
+PROVED GO rebirth on RC J functional, strictly decreasing positive
+birth gaps, discrete derivative cancellation and alias-safe
+growing-aperture birth energy O(K^2/N^2), O(B^(-6/5)) for prescribed
+comparable birth window. Exact finite prefix near-lock sandwich and
+signed running score; whole-dual diagonal K/L not selected history.
+Gamma/Talisman pays inherited origin, terminal and all carry; same
+forcing finite lock refutes throwing away origin. PROVED chronological
+reflected birth DFT chirp corridor, inverse-square leakage and exact
+origin-overlap necessity; slower age gives narrow aggregate corridor
+and sufficient authentic AE-R to RC/CP/OT-08. AE-R remains OPEN; no
+fixed-origin selected decay or normality proof.

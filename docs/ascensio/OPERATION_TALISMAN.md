@@ -386,3 +386,19 @@ arbitrary complementary unit weights, K/N when separated.
 IR-07 exact paid recursive twist dilation; selected zero twist
 not forced out of exceptional set. Certified selected finite
 energy intervals, no OT-08 or normality proof.
+
+## PRINCIPIA ACTIVATIONIS EPISTEMICAE — fourteenth round
+
+[AE-01–07 manuscript](../../research/2026-12-28/principia_activationis_epistemicae/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-28/principia_activationis_epistemicae/RECEIPT.json).
+
+AE-01 restores GENESIS OBSERVATORIS exact birth cocycle on the RC J
+functional; AE-02 discrete derivative bound strengthens GO-6 to
+alias-safe O(K^2/N^2) birth-band energy. AE-03 finite-history lock
+threshold and paid diagonal/interference, not random law of small
+numbers. AE-04 exact native inherited phase, Gamma and Talisman
+carry, same-forcing lock. AE-05 chronological resonance corridor
+with signed reflected frequency and leakage bound. AE-06 slower
+activation yields narrow corridor sufficient origin nonconcentration
+condition AE-R; actual selected bound and OT-08 remain OPEN. AE-07
+certified finite energy diagnostics. No main merge or normality claim.
