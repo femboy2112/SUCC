@@ -279,3 +279,20 @@ reflected birth DFT chirp corridor, inverse-square leakage and exact
 origin-overlap necessity; slower age gives narrow aggregate corridor
 and sufficient authentic AE-R to RC/CP/OT-08. AE-R remains OPEN; no
 fixed-origin selected decay or normality proof.
+
+### PRINCIPIA HOLOGRAPHIAE ARITHMETICAE (Talisman round 15)
+
+[HA-01–07](../../research/2026-12-28/principia_holographiae_arithmeticae/MANUSCRIPT.md):
+PROVED Bernoulli-zeta finite boundary differences, complete marked
+Pascal inversion and paid four-lane Gamma cut transport. Exact
+native odd-conductor phase residue recovery vs raw-word fiber
+ambiguity; Prouhet kernel preserves nonzero positional history.
+REFUTED automatic cancellation of hidden phase products. PROVED
+local polynomial observer report with Bernoulli Gram inverse,
+two-sector product bound and native birth Taylor leakage
+O(B^(-1/5)) summed on prescribed schedule. Whole-dual moment
+trace KR/N=O(B^(-1/20)) when separated, collision multiplicity
+paid; authentic zero twist not selected by average. HA-R resolved
+origin energy M^{o(1)} would suffice for RC/CP/OT-08; HA-R OPEN.
+Full historical origin, both projection sectors, signed lanes,
+terminal and completed-word carry retained. No normality proof.
