@@ -230,3 +230,19 @@ OT-08 if source-conditioned decay holds. Nonreturn-only rank-one
 phase alignment refutes automatic cancellation. Origin, diagonal,
 exception lags, both signed legs and all raw/completion carry retained.
 FE-07 / OT-08 actual selected long-lag decay OPEN.
+
+### PRINCIPIA REALIZATIONIS COMPUTATIONALIS (Talisman round 12)
+
+[RC-01–07](../../research/2026-12-28/principia_realizationis_computationalis/MANUSCRIPT.md):
+PROVED typed integer J generating functional, positive continuous
+BBP moment density, unique bounded tail (not anchor), signed Pascal
+Newton exact brackets O_K(n^(-K-2)), Gamma cut sewing. All-order
+positive Hankel minors exclude finite stationary linear realization
+of forcing, raw lift and tail, not finite programs or exact-seed
+rank-one completion. Four signed lane recovery. Rational functional
+countercontrol refutes automatic normality. PROVED mixed-tail
+curvature, strict endpoint carry and conditional zero-continuation
+certificate, smooth Fourier squared completion debt O(X^(-14/5))
+on the prescribed window. Raw Fourier bound (R) would suffice for
+CP-03/OT-08 by Fejer collision majorization; (R) and authentic
+signed contraction remain OPEN. No selected mixing claim.

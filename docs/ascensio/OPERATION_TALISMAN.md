@@ -350,3 +350,20 @@ would suffice for OT-08. FE-06 calibrates phase alignment even
 on rank-one nonreturn-only support, with wrong-entry/seam native
 controls. FE-07 actual signed contraction OPEN; no source mixing
 assumption, main merge or normality proof.
+
+## PRINCIPIA REALIZATIONIS COMPUTATIONALIS — twelfth round
+
+[RC-01–07 manuscript](../../research/2026-12-28/principia_realizationis_computationalis/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-28/principia_realizationis_computationalis/RECEIPT.json).
+
+RC-01 gives the native BBP functional on the typed additive J carrier.
+RC-02 derives exact four-lane signed Newton/Pascal tail brackets and
+Gamma cuts. RC-03 proves infinite stationary linear realization rank
+and four-lane specification rigidity, with a rational countercontrol.
+RC-04 pays all signed mixed-tail corners and smooth phase debt.
+RC-05 certifies completed endpoints with independent Newton brackets,
+origin/primary/winding/threshold retained, and a conditional zero
+suffix at tiny one-unit carry seams. RC-06 supplies a smooth Fourier
+handoff O(X^(-14/5)) squared debt and sufficient raw Fourier criterion
+via Fejer collision bound. RC-07: that authentic selected estimate
+and OT-08 remain OPEN, no main merge or normality proof.
