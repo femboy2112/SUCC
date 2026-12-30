@@ -453,3 +453,21 @@ literal and rational wrong-entry comparison. Next lamp RD-R:
 selected-origin cage/corridor intersection across Gamma cuts and
 a moderate-coherence estimate, not forcing-only selection.
 FS-R and OT-08 remain OPEN.
+
+## PRINCIPIA APERTURAE BERNOULLIANAE — eighteenth round
+
+[AB-01–07 manuscript](../../research/2026-12-29/principia_aperturae_bernoullianae/MANUSCRIPT.md) ·
+[finite receipt](../../research/2026-12-29/principia_aperturae_bernoullianae/RECEIPT.json).
+
+AB-01 affine branch transfer and exact Haar wavefront digit split,
+AB-02 signed Bernoulli-zeta pair overlap and shared GCD harmonics,
+AB-03 same-mode overlapping cut sewing and exact narrow mixed-mask
+intersection, AB-04 historical grid count and native disjoint prime
+factor. AB-05 reverse-martingale moderate-coherence tail and
+trigonometric degree grid transfer; odd four-pole conductor keeps
+16-power ages from reducing distinct complementary entries.
+AB-06 growing-aperture rare-set bound over all candidate origins,
+terminal debt paid, new sufficient selected condition AB-R.
+AB-07 fresh exact literal vs same-force wrong-entry checks.
+AB-R/FS-R/OT-08 remain OPEN. Next lamp: actual zero-origin
+moderate-component occupation, not independent aperture exclusions.
