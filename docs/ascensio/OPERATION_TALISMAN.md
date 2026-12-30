@@ -437,3 +437,19 @@ FS-R actual selected source remains OPEN; OT-08 conditional only.
 FS-07 exact finite replay and controls. Next lamp: native
 block-mean and weighted slope bound under actual four-pole
 chronology, not a full-dual or unweighted shell inference.
+
+## PRINCIPIA REDISTRIBUTIONIS CAUSALIS — seventeenth round
+
+[RD-01–06 manuscript](../../research/2026-12-29/principia_redistributionis_causalis/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-29/principia_redistributionis_causalis/RECEIPT.json).
+
+RD-01/02 native affine cocycle, tail translation, forced block
+contrast; RD-03 explicit four-pole Beta slope and summed raw
+transfer Omega(B^(1/5)). RD-04 order-sharp same-force compensation
+obstruction: completed contrast may cancel entirely. RD-05
+exponential single-root near-lock cylinders and exact historical
+conductor screen, possible/certain certified counts. RD-06 finite
+literal and rational wrong-entry comparison. Next lamp RD-R:
+selected-origin cage/corridor intersection across Gamma cuts and
+a moderate-coherence estimate, not forcing-only selection.
+FS-R and OT-08 remain OPEN.
