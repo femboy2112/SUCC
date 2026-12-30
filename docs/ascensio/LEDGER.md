@@ -475,3 +475,33 @@ All 189 focused tests PASS; independent reduced-phase oracle
 agrees with full-carry primary counts/capital/ridges. Flat
 altered-source control rejects all 256 literal segment checks.
 No extrapolation to TO-R.
+
+### PRINCIPIA COERCIVITATIS SELECTORIS (Talisman round 25)
+
+[Manuscript](../../research/2026-12-30/principia_coercivitatis_selectoris/MANUSCRIPT.md)
+| [Claims](../../research/2026-12-30/principia_coercivitatis_selectoris/CLAIMS.md).
+Direct additive child of TO #1190. PROVED CS-01..05 exact marked
+circular rank-volume selector: q=ceil(L/M), eta=q/(ML),
+C_B=q/(BL) sum 1/(s_q+eta), normalized Jensen floor M/(M+1)
+and positive squared defect. One actual geometric readout without
+word equality inputs bounds every translated aperture's long and
+off-diagonal charge by 4 C_B (q=1), otherwise <2+8 C_B; also
+bounds signed TO J*0 merger total variation and selected capital.
+Four-pole positive moment tail drift pays all rank-order switches
+and cyclic seams: C_B(completed)/C_B(raw)=1+O(B^(-7/4)).
+CS-R: native original-zero C_B<=B^o(1) is sufficient for
+RO-R/CC-R/OT-08, not necessary and not proved. The two-sided-seam
+cluster refutes converse at the raw word grid. Native versus
+wrong-origin/altered-force histories remain distinct. See receipts
+for exact finite quantities; no finite result promoted to CS-R.
+
+CS finite CORROBORATED: B=16384,32768,65536 native C_B about
+4.883091,4.921678,4.900087; corresponding long charges
+1917/2048,943/1024,7889/8192. Exact score interval endpoints
+and pair counts agree between full-carry GMP and an independent
+modular Python scan; third full-carry Python pass agrees on first
+epoch. At B=16384 tagged C_B≈114.975439 (zero seams),
+lock≈252.000244 (all +1 seams); globally zero-origin altered-force
+flat at B=256 C_B≈208.446042. Native finite bound <19.533 is
+strictly below tagged actual charge 6171/256; no global CS-R
+promotion. 196 focused tests passed.
