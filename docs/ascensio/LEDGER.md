@@ -296,3 +296,19 @@ paid; authentic zero twist not selected by average. HA-R resolved
 origin energy M^{o(1)} would suffice for RC/CP/OT-08; HA-R OPEN.
 Full historical origin, both projection sectors, signed lanes,
 terminal and completed-word carry retained. No normality proof.
+
+### PRINCIPIA FLUXUS SOLENOIDALIS (Talisman round 16)
+
+[FS-01–07](../../research/2026-12-29/principia_fluxus_solenoidalis/MANUSCRIPT.md):
+PROVED ternary contrast/Haar depth shells; fixed affine 16 transport
+preserves ramification depth while expanding real character frequency.
+Native Talisman unwrapped primary/complement Eisenstein chart, signed
+Gamma and age bridge, exact occupation cap and character-descent iff
+conductor divisibility. REFUTED pure 3-cover recovery of nonthree
+conductor character. Mixed CRT repair, exact empirical polynomial
+shells, signed overlap and rank-increment dual trace; no selected
+Haar inference. PROVED weaker sufficient FS-R: summed block mean plus
+weighted affine slope, weight O(B^(-1/5)), higher squared birth debt
+O(1) at HA scale. HA-R implies FS-R; authentic FS-R OPEN. RC/CP/OT-08
+conditional only; all signed force, origin, winding, complement,
+mixed terminal, dispersion and completion carry preserved.
