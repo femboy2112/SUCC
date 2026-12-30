@@ -394,3 +394,25 @@ PROVED fixed rational origin cannot sustain persistent all-clock
 near-lock, but REFUTED qualitative irrationality/coherence implying
 small average energy (nonnative sparse-digit control).
 CC-R, CO-R, TR-R+ and OT-08 OPEN. No selected cancellation claim.
+
+### PRINCIPIA RIGIDITATIS ORIGINIS (Talisman round 22)
+
+[RO-01–07](../../research/2026-12-30/principia_rigiditatis_originis/MANUSCRIPT.md):
+PROVED two-sided fixed-origin atlas Fejer/word-collision equivalence,
+unwrapped raw quotient and signed lag congruence with exact seam flow,
+paid diagonal/short lags. Integer RO-R equivalent to CC-R, sufficient
+via RC-06/CP-03 for OT-08. PROVED global zero-origin old-grid
+flat-force controllability with unchanged historical denominator
+tower, leading birth residues, all late primitive anchors and native
+bank residues. Positive modified force, all polynomial asymptotic
+jets and each fixed-order eventual moment sign preserved (not full
+Hausdorff condition). Explicit coherent sparse completed source
+REFUTES those invariants implying CC-R. Altered force is separately
+marked and native exact Gamma rejects it; not a pi counterexample.
+PROVED rational degree-(2,4) seven-jet source rigidity, sharp six-jet
+alias and analytic moment-density rigidity; old-grid exponential
+precision boundary. Authentic RO-R/CC-R/CO-R/TR-R+/OT-08 OPEN.
+Fresh literal B=2048 certified positive signed release REFUTES
+the blanket nonpositive-merger inference, though B=1024 is
+negative and the magnitude is small. One-sided subpower target
+remains authoritative; finite signs do not predict convergence.
