@@ -1,0 +1,666 @@
+{
+  "atlas": [
+    {
+      "B": 1024,
+      "K": 16,
+      "L": 16,
+      "anchor_count": 30,
+      "blocker": 1015,
+      "cases": [
+        {
+          "M": 256,
+          "N": 1024,
+          "carry_count": 0,
+          "completed_charge": {
+            "fraction": [
+              "135",
+              "8"
+            ]
+          },
+          "diag_charge": {
+            "fraction": [
+              "16",
+              "1"
+            ]
+          },
+          "digest": "9094f9eb19b8e4bb635d468c8b7f6c3979176e1ae4c14f5c076dc15ebbb2629c",
+          "energy": [
+            {
+              "fraction": [
+                "134601616982849",
+                "140737488355328"
+              ]
+            },
+            {
+              "fraction": [
+                "139514738174905",
+                "140737488355328"
+              ]
+            }
+          ],
+          "grids": [
+            [
+              4096,
+              [
+                {
+                  "fraction": [
+                    "134601616982849",
+                    "140737488355328"
+                  ]
+                },
+                {
+                  "fraction": [
+                    "139514738174905",
+                    "140737488355328"
+                  ]
+                }
+              ]
+            ]
+          ],
+          "lag_checks": 192,
+          "long_charge": {
+            "fraction": [
+              "5",
+              "8"
+            ]
+          },
+          "name": "literal",
+          "raw_charge": {
+            "fraction": [
+              "135",
+              "8"
+            ]
+          },
+          "raw_pairs": 1080,
+          "short_charge": {
+            "fraction": [
+              "1",
+              "4"
+            ]
+          },
+          "signed": [
+            {
+              "fraction": [
+                "-6135871372479",
+                "140737488355328"
+              ]
+            },
+            {
+              "fraction": [
+                "-1222750180423",
+                "140737488355328"
+              ]
+            }
+          ]
+        },
+        {
+          "M": 256,
+          "N": 1024,
+          "carry_count": 968,
+          "completed_charge": {
+            "fraction": [
+              "3893",
+              "16"
+            ]
+          },
+          "diag_charge": {
+            "fraction": [
+              "16",
+              "1"
+            ]
+          },
+          "digest": "d546654d53ce2617716d3aaff928f8a980c002da61418cdc8f2eb0b415f2488b",
+          "energy": [
+            {
+              "fraction": [
+                "2183575257992063",
+                "140737488355328"
+              ]
+            },
+            {
+              "fraction": [
+                "4388361108278763",
+                "281474976710656"
+              ]
+            }
+          ],
+          "grids": [
+            [
+              4096,
+              [
+                {
+                  "fraction": [
+                    "2183575257992063",
+                    "140737488355328"
+                  ]
+                },
+                {
+                  "fraction": [
+                    "4388361108278763",
+                    "281474976710656"
+                  ]
+                }
+              ]
+            ]
+          ],
+          "lag_checks": 192,
+          "long_charge": {
+            "fraction": [
+              "4951",
+              "32"
+            ]
+          },
+          "name": "flat_sparse",
+          "raw_charge": {
+            "fraction": [
+              "3611",
+              "16"
+            ]
+          },
+          "raw_pairs": 14444,
+          "short_charge": {
+            "fraction": [
+              "1759",
+              "32"
+            ]
+          },
+          "signed": [
+            {
+              "fraction": [
+                "2042837769636735",
+                "140737488355328"
+              ]
+            },
+            {
+              "fraction": [
+                "4106886131568107",
+                "281474976710656"
+              ]
+            }
+          ]
+        }
+      ],
+      "common_digest": "08abe94c46ccf809a7acaade102d11cf452ca7f44331b0fb7d48e100bf3f7b08",
+      "initial_diagonal": true,
+      "release_cuts": [
+        1023
+      ]
+    },
+    {
+      "B": 2048,
+      "K": 32,
+      "L": 16,
+      "anchor_count": 53,
+      "blocker": 2048,
+      "cases": [
+        {
+          "M": 256,
+          "N": 2048,
+          "carry_count": 0,
+          "completed_charge": {
+            "fraction": [
+              "1071",
+              "64"
+            ]
+          },
+          "diag_charge": {
+            "fraction": [
+              "16",
+              "1"
+            ]
+          },
+          "digest": "cf3d6d2cf9dfc908d07387c6a14e33ff0b0abea9c7b48e31789a993a3c6f8c99",
+          "energy": [
+            {
+              "fraction": [
+                "70425218266229",
+                "35184372088832"
+              ]
+            },
+            {
+              "fraction": [
+                "568402549081523",
+                "281474976710656"
+              ]
+            }
+          ],
+          "grids": [
+            [
+              4096,
+              [
+                {
+                  "fraction": [
+                    "555961469928255",
+                    "281474976710656"
+                  ]
+                },
+                {
+                  "fraction": [
+                    "575964710637233",
+                    "281474976710656"
+                  ]
+                }
+              ]
+            ],
+            [
+              16384,
+              [
+                {
+                  "fraction": [
+                    "70425218266229",
+                    "35184372088832"
+                  ]
+                },
+                {
+                  "fraction": [
+                    "568402549081523",
+                    "281474976710656"
+                  ]
+                }
+              ]
+            ]
+          ],
+          "lag_checks": 384,
+          "long_charge": {
+            "fraction": [
+              "37",
+              "64"
+            ]
+          },
+          "name": "literal",
+          "raw_charge": {
+            "fraction": [
+              "1071",
+              "64"
+            ]
+          },
+          "raw_pairs": 2142,
+          "short_charge": {
+            "fraction": [
+              "5",
+              "32"
+            ]
+          },
+          "signed": [
+            {
+              "fraction": [
+                "56474088565",
+                "35184372088832"
+              ]
+            },
+            {
+              "fraction": [
+                "5452595660211",
+                "281474976710656"
+              ]
+            }
+          ]
+        },
+        {
+          "M": 256,
+          "N": 2048,
+          "carry_count": 1953,
+          "completed_charge": {
+            "fraction": [
+              "15833",
+              "64"
+            ]
+          },
+          "diag_charge": {
+            "fraction": [
+              "16",
+              "1"
+            ]
+          },
+          "digest": "e6a320728ee9d6f268d563127fc83529c4011524de92c7599a09d5c4ff7ebe7d",
+          "energy": [
+            {
+              "fraction": [
+                "8799637570898247",
+                "281474976710656"
+              ]
+            },
+            {
+              "fraction": [
+                "8839715130341163",
+                "281474976710656"
+              ]
+            }
+          ],
+          "grids": [
+            [
+              4096,
+              [
+                {
+                  "fraction": [
+                    "8799637570898247",
+                    "281474976710656"
+                  ]
+                },
+                {
+                  "fraction": [
+                    "8839715130341163",
+                    "281474976710656"
+                  ]
+                }
+              ]
+            ]
+          ],
+          "lag_checks": 384,
+          "long_charge": {
+            "fraction": [
+              "10367",
+              "64"
+            ]
+          },
+          "name": "flat_sparse",
+          "raw_charge": {
+            "fraction": [
+              "14973",
+              "64"
+            ]
+          },
+          "raw_pairs": 29946,
+          "short_charge": {
+            "fraction": [
+              "1791",
+              "32"
+            ]
+          },
+          "signed": [
+            {
+              "fraction": [
+                "8236687617476935",
+                "281474976710656"
+              ]
+            },
+            {
+              "fraction": [
+                "8276765176919851",
+                "281474976710656"
+              ]
+            }
+          ]
+        }
+      ],
+      "common_digest": "b79591a989c31198b9400323cb9f764064dc9af63baef59b40ae118dcf6c6575",
+      "initial_diagonal": true,
+      "release_cuts": [
+        2048
+      ]
+    }
+  ],
+  "banks": [
+    {
+      "B": 645,
+      "X": 4160,
+      "anchor_count": 17,
+      "bank_size": 30,
+      "corrections": 1374,
+      "digest": "a43787246436d75c070f34d77538d0939c30da7fde4c96cee1dd961b5616926f",
+      "end": 2088,
+      "same_force_rejected": true
+    },
+    {
+      "B": 796,
+      "X": 5120,
+      "anchor_count": 27,
+      "bank_size": 32,
+      "corrections": 1704,
+      "digest": "dd982b28d8b12c916af59dfc304f78bb6155aa36d8edec51928d20565831d6af",
+      "end": 2576,
+      "same_force_rejected": true
+    }
+  ],
+  "summary": {
+    "D_equal": true,
+    "birth_digest": "5b03ae803ac9f0b5e4a4b9cbc8cf2cca827e13a6a27e2fc2f32941e23a6e305f",
+    "birth_marks": 2765,
+    "corrections": 3771,
+    "end": 4096,
+    "first_mutation": 128,
+    "flat_digest": "3e04e47170c9075f9f311d5650cef267c7cdbcabfdc5abf9561102562e526347",
+    "global_tape": true,
+    "jet": [
+      {
+        "fraction": [
+          "0",
+          "1"
+        ]
+      },
+      {
+        "fraction": [
+          "0",
+          "1"
+        ]
+      },
+      {
+        "fraction": [
+          "15",
+          "64"
+        ]
+      },
+      {
+        "fraction": [
+          "151",
+          "512"
+        ]
+      },
+      {
+        "fraction": [
+          "1209",
+          "4096"
+        ]
+      },
+      {
+        "fraction": [
+          "8995",
+          "32768"
+        ]
+      },
+      {
+        "fraction": [
+          "64905",
+          "262144"
+        ]
+      },
+      {
+        "fraction": [
+          "461611",
+          "2097152"
+        ]
+      },
+      {
+        "fraction": [
+          "3259089",
+          "16777216"
+        ]
+      }
+    ],
+    "max_stage_precision": 5205,
+    "precision_tower": 6144,
+    "prefix_depth": 159,
+    "sharp_jet_alias": [
+      [
+        {
+          "fraction": [
+            "-3139",
+            "225"
+          ]
+        },
+        {
+          "fraction": [
+            "-92",
+            "15"
+          ]
+        },
+        {
+          "fraction": [
+            "120",
+            "1"
+          ]
+        }
+      ],
+      [
+        {
+          "fraction": [
+            "-1378",
+            "75"
+          ]
+        },
+        {
+          "fraction": [
+            "15608",
+            "225"
+          ]
+        },
+        {
+          "fraction": [
+            "10448",
+            "75"
+          ]
+        },
+        {
+          "fraction": [
+            "-150848",
+            "225"
+          ]
+        },
+        {
+          "fraction": [
+            "512",
+            "1"
+          ]
+        }
+      ],
+      [
+        {
+          "fraction": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "fraction": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "fraction": [
+            "15",
+            "64"
+          ]
+        },
+        {
+          "fraction": [
+            "151",
+            "512"
+          ]
+        },
+        {
+          "fraction": [
+            "1209",
+            "4096"
+          ]
+        },
+        {
+          "fraction": [
+            "8995",
+            "32768"
+          ]
+        },
+        {
+          "fraction": [
+            "64905",
+            "262144"
+          ]
+        },
+        {
+          "fraction": [
+            "461611",
+            "2097152"
+          ]
+        },
+        {
+          "fraction": [
+            "3259089",
+            "16777216"
+          ]
+        }
+      ],
+      [
+        {
+          "fraction": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "fraction": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "fraction": [
+            "15",
+            "64"
+          ]
+        },
+        {
+          "fraction": [
+            "151",
+            "512"
+          ]
+        },
+        {
+          "fraction": [
+            "1209",
+            "4096"
+          ]
+        },
+        {
+          "fraction": [
+            "8995",
+            "32768"
+          ]
+        },
+        {
+          "fraction": [
+            "64905",
+            "262144"
+          ]
+        },
+        {
+          "fraction": [
+            "461611",
+            "2097152"
+          ]
+        },
+        {
+          "fraction": [
+            "3259153",
+            "16777216"
+          ]
+        }
+      ],
+      [
+        [
+          -6739,
+          18645
+        ],
+        [
+          8859,
+          -61958,
+          128856,
+          -79552
+        ]
+      ]
+    ],
+    "source_digest": "4dcf5ad428e24f8347a879269ee55fe4c90c0004cf64bea160b4e691013f8dd3",
+    "source_residual_digest": "7e1aa04da415dcb6bb3a0e8b71415195350756527848bfcfb0c930197e4f9174",
+    "splice": 128,
+    "target_digest": "c65a25db507281c8af3792c7fbaa6b966b935ce6b3451e55a072e27668fb05e4"
+  }
+}

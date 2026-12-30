@@ -531,3 +531,26 @@ energy countermodel. CC-R sufficient selected signed atlas gate;
 CO-R/TR-R+/OT-08 remain OPEN. Next lamp: bound the actual signed
 late orbit release on these disjoint absolute epochs, not independent
 window roots or averages on new comparison states.
+
+## PRINCIPIA RIGIDITATIS ORIGINIS — twenty-second round
+
+[RO-01–07 manuscript](../../research/2026-12-30/principia_rigiditatis_originis/MANUSCRIPT.md) ·
+[finite receipt](../../research/2026-12-30/principia_rigiditatis_originis/RECEIPT.json).
+
+RO-01/02 two-sided completed Fourier energy vs exact local raw
+word-square census including all seam and Gamma quotient carries.
+Paid short/diagonal O(M(1+H)/L), H=O(log B); remaining integer
+RO-R equivalent to CC-R, not necessary for OT-08 itself.
+RO-03/04 old historical denominator grid can realize a nearby
+completed origin via explicitly marked exponentially flat rational
+impulses, from zero without resets; historical D, birth and all
+late prime anchor marks preserved. RO-05 coherent sparse-source
+countermodel to generic local/asymptotic clock rigidity, not a
+literal same-force comparison. RO-06 exact native rational-class
+seven-jet rigidity (six-jet alias), analytic moment class and
+lattice precision boundary. Next lamp: bound selected long-lag
+raw quotient congruences RO-5 on actual four signed BBP lanes.
+No inference from preserved bank or asymptotic jets; RO-R OPEN.
+Native B=1024 negative release, B=2048 positive release after
+outward refinement: a universal nonpositive sign rule is REFUTED.
+Only the magnitude bound matters.
