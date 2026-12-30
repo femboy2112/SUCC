@@ -582,3 +582,28 @@ selected source is Haar-typical. No promotion of RO-R, CC-R
 or OT-08. External Langlands proof audit is useful as a
 comparison of faithful realization and multiplicity rigidity,
 not an available BBP estimate.
+
+## PRINCIPIA TRANSVERSALITATIS ORIGINIS — twenty-fourth round
+
+[TO manuscript](../../research/2026-12-30/principia_transversalitatis_originis/MANUSCRIPT.md) ·
+[compact primary receipt](../../research/2026-12-30/principia_transversalitatis_originis/RECEIPT.json) ·
+[independent oracle](../../research/2026-12-30/principia_transversalitatis_originis/ORACLE.json).
+
+TO-01/02 exact reverse transfer and historical modular selector:
+Haar conditional word permutation vs unique actual odd-grid
+predecessor, source segment retained in full. TO-03/03b signed
+J*0 merger current and bit-level 2-primary determinant shells;
+exact mean-one reverse capital and signed local factors, not
+averaging over paid historical lifts. TO-04 two-sided exponential
+conditional concentration of long charge at exact mean mu,
+with explicit epoch/grid discrepancy; no selected estimate.
+TO-05 pointwise equivalence RO-R <-> (Mh/B) log^+ K_B(1)
+<=B^o(1) at authentic U_0=0, four poles. TO-06 new seam-free
+tagged same-force wrong-entry control with power-law intermittent
+congestion and only logarithmic consecutive ridges.
+Next: TO-R bound for the actual coefficient under the modular
+inverse and full historical source, defeating tagged controls
+as well as maximal lock and RO flat-force original-zero
+mutation. Do not infer pointwise bound from martingale mean;
+refinement of a witnessed arithmetic future selects a branch.
+No promotion of OT-08.

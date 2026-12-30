@@ -441,3 +441,37 @@ escape from high-congestion return cylinders, not another
 candidate average. Langlands source/audit and structural comparison
 [here](../../research/2026-12-30/principia_exhaustionis_congruentiarum/LANGlands.md);
 no reciprocity theorem or classical identification imported.
+
+### PRINCIPIA TRANSVERSALITATIS ORIGINIS (Talisman round 24)
+
+[TO-01–07](../../research/2026-12-30/principia_transversalitatis_originis/MANUSCRIPT.md):
+PROVED marked affine reverse word permutation under Haar, exact
+coarse future-grid census and unique odd-grid predecessor when
+the future is exact; REFUTED pointwise use of the Haar conditional
+branch law on the historical grid. PROVED literal four-pole reverse
+selector from descendant and segment: t=(Y-g)/rho = Dv+s,
+w=(-D^-1 s) mod M, A=(s+Dw)/M, R=s, winding=w-v.
+PROVED J*0 current coefficient, exact reverse mean/variance,
+signed 2-primary determinant and Fourier shells, bitwise factor
+telescoping, signed-tilt mean-one capital. PROVED whole-epoch
+centered exponential upper/lower concentration on Haar and
+native anchored fibers with paid full-epoch atom discrepancy,
+exp(-Omega(B^(3/5)/log B)) at fixed excess. Selected capital
+gate TO-R equiv RO-R, OPEN; actual modular selector does not
+inherit the ensemble mean. PROVED hostile same-force tagged
+marker control with high intermittent congestion, zero seams
+and logarithmic maximum equality ridge; REFUTED relying on
+ridge/seam exclusion alone. All full original/modified force
+histories distinct. The next lamp is source-sensitive multi-cell
+control of the native reverse coefficient/capital. RO-R/CC-R/
+OT-08 OPEN, no normality claim.
+
+TO finite OBSERVED: B=16384,32768 native long charges
+1917/2048,943/1024, exact Haar mean 1891/2048; tagged
+6171/256,49351/2048, lock 1891/8 both. Native and tagged
+maximum ridges 4 in both epochs, no seams; tagged exact
+capital >=2^544 and 2^1090, native in [1,2) and [1/2,1).
+All 189 focused tests PASS; independent reduced-phase oracle
+agrees with full-carry primary counts/capital/ridges. Flat
+altered-source control rejects all 256 literal segment checks.
+No extrapolation to TO-R.
