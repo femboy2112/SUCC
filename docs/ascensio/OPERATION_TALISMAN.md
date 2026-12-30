@@ -554,3 +554,31 @@ No inference from preserved bank or asymptotic jets; RO-R OPEN.
 Native B=1024 negative release, B=2048 positive release after
 outward refinement: a universal nonpositive sign rule is REFUTED.
 Only the magnitude bound matters.
+
+## PRINCIPIA EXHAUSTIONIS CONGRUENTIARUM — twenty-third round
+
+[EC manuscript](../../research/2026-12-30/principia_exhaustionis_congruentiarum/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-30/principia_exhaustionis_congruentiarum/RECEIPT.json) ·
+[Langlands comparison](../../research/2026-12-30/principia_exhaustionis_congruentiarum/LANGlands.md).
+
+EC-01/02 finite affine readout category: separated joint labels
+factor exactly under Haar, graph merger rank is the exact cost,
+integer grid atom census with literal ceiling endpoints. Odd
+historical grid allows rebasing each cell without resetting
+the actual carry. EC-03/03b quantitative distributional
+exhaustion: outside superpolynomially rare congruence candidates,
+normalized occupancy O(1) wherever log S dominates L log16;
+exact long charge mean mu=(L-H-1)(L-H)/L², Haar variance
+<=8Mh/B and full-epoch grid discrepancy on the native reserve.
+EC-04 same-force anchored nonzero-entry countermodel is fully
+raw-hot, with every raw word M-1 and completed word 0, +1
+seam paid. EC-05 simultaneous actual selected pair residues
+and signed Gamma ridge transport, not sufficient for a count.
+Next: EC-06 source-specific incidence/transversality between
+the literal original-zero numerator and high-rank return
+cylinders across many cells; must defeat both same-force
+lock and RO flat zero-origin deformation. Do not assume the
+selected source is Haar-typical. No promotion of RO-R, CC-R
+or OT-08. External Langlands proof audit is useful as a
+comparison of faithful realization and multiplicity rigidity,
+not an available BBP estimate.

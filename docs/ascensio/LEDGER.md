@@ -416,3 +416,28 @@ Fresh literal B=2048 certified positive signed release REFUTES
 the blanket nonpositive-merger inference, though B=1024 is
 negative and the magnitude is small. One-sided subpower target
 remains authoritative; finite signs do not predict convergence.
+
+### PRINCIPIA EXHAUSTIONIS CONGRUENTIARUM (Talisman round 23)
+
+[EC-01–06](../../research/2026-12-30/principia_exhaustionis_congruentiarum/MANUSCRIPT.md):
+PROVED separated raw affine radix-word product law and equality
+graph rank probability M^(-rank), exact half-open grid ceiling
+census, odd-grid time rebasing with cell-length rather than
+epoch-length discrepancy. PROVED uniform conditional O(1)
+collision exhaustion outside a superpolynomially rare set once
+log S>(log16+delta)L, exact long-lag expectation tending to one
+and conditional L² variance O(Mh/B) plus full epoch grid debt
+on native late-anchored fibers. PROVED same-force nonzero-entry
+maximal raw lock with all completion seam carries +1, preserving
+all declared bank/early/late anchor residues; REFUTED inference
+from rare exceptions or local anchor agreement to selected
+pointwise exhaustion. Native matched-lag winding transport,
+signed tail cages and fresh-prime residual congruences;
+nonzero exact residual does NOT imply distinct raw bins.
+Fresh B=4096,8192 long charges 25/32 and 213/256, vs exact
+Haar expectation 435/512 and anchored-lock 435/2 both.
+RO-R/EC-06, CC-R and OT-08 OPEN: deterministic source-specific
+escape from high-congestion return cylinders, not another
+candidate average. Langlands source/audit and structural comparison
+[here](../../research/2026-12-30/principia_exhaustionis_congruentiarum/LANGlands.md);
+no reciprocity theorem or classical identification imported.
