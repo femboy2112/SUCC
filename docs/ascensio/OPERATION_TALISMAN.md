@@ -420,3 +420,20 @@ history. HA-R authentic projected origin bound and OT-08 OPEN.
 HA-07 certified finite diagnostics, carry and replay. Next attack
 source-conditioned uniform projected origin moment bound, not
 automatic pressure destruction by limited observer distinctions.
+
+## PRINCIPIA FLUXUS SOLENOIDALIS — sixteenth round
+
+[FS-01–07 manuscript](../../research/2026-12-29/principia_fluxus_solenoidalis/MANUSCRIPT.md) ·
+[exact finite receipt](../../research/2026-12-29/principia_fluxus_solenoidalis/RECEIPT.json).
+
+FS-01 ternary orthogonal contrasts and ramified tower. FS-02
+fixed depth preservation, real frequency migration; FS-03 native
+pair and signed Gamma; FS-04 actual occupancy cap and mixed CRT
+character repair. FS-05 nested occupied polynomial report and
+signed multiscale overlap, terminal phase reconstruction paid.
+FS-06 weakens HA-R to block constant and weighted linear contrast
+energy, the weight O(B^(-1/5)), bounded higher birth debt.
+FS-R actual selected source remains OPEN; OT-08 conditional only.
+FS-07 exact finite replay and controls. Next lamp: native
+block-mean and weighted slope bound under actual four-pole
+chronology, not a full-dual or unweighted shell inference.
