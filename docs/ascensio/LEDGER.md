@@ -341,3 +341,20 @@ tail (reverse martingale), polynomial-component grid correction
 and growing-aperture candidate exceptional-fraction bound.
 AB-R sufficient for RC-06/CP-03, not selected by grid count;
 actual AB-R/FS-R/OT-08 OPEN. All carry and terminal block retained.
+
+### PRINCIPIA TRANSCENDENTIAE OBSERVATORIS (Talisman round 19)
+
+[TR-01–07](../../research/2026-12-30/principia_transcendentiae_observatoris/MANUSCRIPT.md):
+PROVED odd cofinal historical tower and Gamma-dual completion,
+Zeno metric and Haar orthogonal wavefront budget. PROVED exact
+all-coarse-coset first/fourth block energy moments, native
+two-class prime reserve, strong integrated exhaustion and
+transverse annihilation through half-history. PROVED rational
+same-force lock exists in every coarse bank-compatible fiber
+for paid horizon, REFUTING uniform pointwise compactness
+from coarse congruence plus common force, not a fixed
+authentic counterhistory. Return-clock group merges give
+exact signed selected shell release, reproducing-kernel
+evaluation cost and sufficient TR-R+ -> RC/CP/OT-08.
+Selected TR-R+, AB-R, FS-R and OT-08 OPEN. Terminal and all
+carry retained.
