@@ -376,3 +376,21 @@ rational locks preserving all late 5-mod-8 prime marks plus early
 congruence and bank, REFUTING local primitive nonreturn as selected
 coercivity. Three fresh literal negative signed releases, locks nearly
 maximal; finite only. Authentic CO-R / TR-R+ and OT-08 OPEN.
+
+### PRINCIPIA COMPATIBILITATIS CHRONOLOGICAE (Talisman round 21)
+
+[CC-01–06](../../research/2026-12-30/principia_compatibilitatis_chronologicae/MANUSCRIPT.md):
+PROVED marked affine chronological composition, normalized rational
+origin and odd inverse-clock origin with separate integer winding debt,
+exact signed defect cocycle and unique gluing of full marked histories.
+REFUTED dual congruence implying chronological gluing. PROVED natural
+restriction/averaging square iff the averaged subgroup is transported
+bijectively (C/F=D/E); arbitrary re-centered cuts need signed mask
+correction. PROVED time-block variance and signed two-axis sewing.
+Single global dyadic chronological atlas with full aperture and
+O(B^-3/20) explicit crop edge cost suffices for all inherited overlap
+windows; exact signed late shell guard CC-R -> RC-06/CP-03 -> OT-08.
+PROVED fixed rational origin cannot sustain persistent all-clock
+near-lock, but REFUTED qualitative irrationality/coherence implying
+small average energy (nonnative sparse-digit control).
+CC-R, CO-R, TR-R+ and OT-08 OPEN. No selected cancellation claim.

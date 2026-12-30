@@ -511,3 +511,23 @@ CO-R remains the selected signed sum bound (TR-R+ sufficient); no
 averaging or counting substitution. OT-08 OPEN. Next lamp: genuine
 zero-origin signed late-orbit cancellation with full four-pole and
 real tail chronology, not local nonreturn or more congruence alone.
+
+## PRINCIPIA COMPATIBILITATIS CHRONOLOGICAE — twenty-first round
+
+[CC-01–06 manuscript](../../research/2026-12-30/principia_compatibilitatis_chronologicae/MANUSCRIPT.md) ·
+[finite receipt](../../research/2026-12-30/principia_compatibilitatis_chronologicae/RECEIPT.json).
+
+CC-01 unwrapped affine source gluing, odd-circle origin invariant
+and exact signed defect with carried integer discrepancy. CC-02
+natural comparison-family projection square and exact obstruction
+to transporting independently reset filters. CC-03 signed
+chronological/revelation merger square with nonnegative time-axis
+variance, no sign on its arithmetic increments. CC-04 fixed global
+dyadic atlas; a single report per scale controls every inherited
+window, with paid O(B^-3/20) fragment cost, vanishing diagonal,
+and CO late common-prime shell. CC-05 rigid all-clock lock
+exclusion for a fixed rational origin, nonnative sparse-irrational
+energy countermodel. CC-R sufficient selected signed atlas gate;
+CO-R/TR-R+/OT-08 remain OPEN. Next lamp: bound the actual signed
+late orbit release on these disjoint absolute epochs, not independent
+window roots or averages on new comparison states.
