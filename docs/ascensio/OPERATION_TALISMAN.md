@@ -471,3 +471,23 @@ terminal debt paid, new sufficient selected condition AB-R.
 AB-07 fresh exact literal vs same-force wrong-entry checks.
 AB-R/FS-R/OT-08 remain OPEN. Next lamp: actual zero-origin
 moderate-component occupation, not independent aperture exclusions.
+
+## PRINCIPIA TRANSCENDENTIAE OBSERVATORIS — nineteenth round
+
+[TR-01–07 manuscript](../../research/2026-12-30/principia_transcendentiae_observatoris/MANUSCRIPT.md) ·
+[finite receipt](../../research/2026-12-30/principia_transcendentiae_observatoris/RECEIPT.json).
+
+TR-01 odd historical conductors cofinal in odd moduli,
+Gamma centered direct injections / compact dual inverse limit;
+TR-02 Zeno projection budget and unbounded evaluation.
+TR-03 exact conditional first/fourth block energy moments,
+TR-04 two-class prime reserve, strong candidate L2 decay
+and exact transverse annihilation through half-history.
+TR-05 a coarse-congruent same-force full-window rational
+lock in every bank-compatible fiber, refuting uniform
+pointwise compactness from these premises. TR-06 period
+partition conditional group sums and signed shell merger
+release; TR-R+ sufficient selected gate to RC/CP/OT-08.
+TR-07 fresh native checks. Selected TR-R+/AB-R/FS-R/OT-08
+OPEN. Next lamp: genuine zero-origin signed return-clock
+merger control, not generic weak/strong Haar convergence.
