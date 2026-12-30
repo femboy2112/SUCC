@@ -326,3 +326,18 @@ entry-uniform extensive transfer. Native rational finite wrong-origin
 control retained. PROVED near-perfect coherence run/root-cage
 bridge and historical conductor exceptional-count screen. Selection
 not inferred from cardinality. RD-R/FS-R/OT-08 remain OPEN.
+
+### PRINCIPIA APERTURAE BERNOULLIANAE (Talisman round 18)
+
+[AB-01–07](../../research/2026-12-29/principia_aperturae_bernoullianae/MANUSCRIPT.md):
+PROVED affine integer boundary transfer, orthogonal digit wavefront
+and Bernoulli/GCD shifted overlap kernel; independent overlapping
+mask product REFUTED. PROVED root-run sewing, narrow centered
+mixed-lattice intersection and historical-grid certified counts.
+Native 5-mod-8 complementary prime product and classical PNT-AP
+give exponential historical complement; literal four-lane
+denominators odd. PROVED moderate-coherence Haar exponential
+tail (reverse martingale), polynomial-component grid correction
+and growing-aperture candidate exceptional-fraction bound.
+AB-R sufficient for RC-06/CP-03, not selected by grid count;
+actual AB-R/FS-R/OT-08 OPEN. All carry and terminal block retained.
