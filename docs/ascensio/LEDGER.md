@@ -312,3 +312,17 @@ weighted affine slope, weight O(B^(-1/5)), higher squared birth debt
 O(1) at HA scale. HA-R implies FS-R; authentic FS-R OPEN. RC/CP/OT-08
 conditional only; all signed force, origin, winding, complement,
 mixed terminal, dispersion and completion carry preserved.
+
+### PRINCIPIA REDISTRIBUTIONIS CAUSALIS (Talisman round 17)
+
+[RD-01–06](../../research/2026-12-29/principia_redistributionis_causalis/MANUSCRIPT.md):
+PROVED native four-pole character cocycle and covariant tail
+translation, compulsory nonconstant raw block contrast
+V(w)>=(N-1)/(289N) V(q). Positive Beta slope, exact chord lower
+bound and HA scale summed contrast Omega(B^(1/5)). PROVED signed
+pair-space completion identity; exact real compensating origin
+saturates order and cancels all completed contrast, REFUTING
+entry-uniform extensive transfer. Native rational finite wrong-origin
+control retained. PROVED near-perfect coherence run/root-cage
+bridge and historical conductor exceptional-count screen. Selection
+not inferred from cardinality. RD-R/FS-R/OT-08 remain OPEN.
