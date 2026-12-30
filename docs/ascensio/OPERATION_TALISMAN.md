@@ -491,3 +491,23 @@ release; TR-R+ sufficient selected gate to RC/CP/OT-08.
 TR-07 fresh native checks. Selected TR-R+/AB-R/FS-R/OT-08
 OPEN. Next lamp: genuine zero-origin signed return-clock
 merger control, not generic weak/strong Haar convergence.
+
+## PRINCIPIA COMPOSITIONIS CAUSALIS — twentieth round
+
+[CO-01–07 manuscript](../../research/2026-12-30/principia_compositionis_causalis/MANUSCRIPT.md) ·
+[finite receipt](../../research/2026-12-30/principia_compositionis_causalis/RECEIPT.json).
+
+CO-01 categorical closure and transported relation revelation,
+CO-02 exact signed lag-orbit decomposition with least conductor
+clock. CO-03 authentic primitive late prime and one simultaneous
+blocker for all short harmonics; all releases eventually in a
+vanishing relative terminal strip. CO-04 higher conditional moment
+extension through order 16, exact equal-cardinality carry seam at 17.
+CO-05 full late 5-mod-8 primitive anchors plus early bank congruence
+do not select completed phase: native finite same-force lock retains
+them all with large energy. CO-07 three fresh literal windows with
+negative sole release versus positive locks, not a uniform pattern.
+CO-R remains the selected signed sum bound (TR-R+ sufficient); no
+averaging or counting substitution. OT-08 OPEN. Next lamp: genuine
+zero-origin signed late-orbit cancellation with full four-pole and
+real tail chronology, not local nonreturn or more congruence alone.

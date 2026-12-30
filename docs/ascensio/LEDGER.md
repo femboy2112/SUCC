@@ -358,3 +358,21 @@ exact signed selected shell release, reproducing-kernel
 evaluation cost and sufficient TR-R+ -> RC/CP/OT-08.
 Selected TR-R+, AB-R, FS-R and OT-08 OPEN. Terminal and all
 carry retained.
+
+### PRINCIPIA COMPOSITIONIS CAUSALIS (Talisman round 20)
+
+[CO-01–07](../../research/2026-12-30/principia_compositionis_causalis/MANUSCRIPT.md):
+PROVED directed character *-algebra universal closure and equivariant
+projection, unresolved operands can have a resolved relation; averaging
+as algebra homomorphism REFUTED. PROVED exact conductor revelation
+clock independent of chronological translate, all signed pair orbits
+released once, equivalent to TR group partitions including initial bank.
+Native 5-mod-8 common blocker prime from PNT-AP/log-product forces all
+short-lag release in a B-o(B) terminal relative strip, original raw
+primitive p-mark explicit; no uniform single-cut assertion. Exact
+conditional m-th energy moments for m<=16, higher diagonal formula
+REFUTED by base-16 equal-cardinality carry at m=17. PROVED same-force
+rational locks preserving all late 5-mod-8 prime marks plus early
+congruence and bank, REFUTING local primitive nonreturn as selected
+coercivity. Three fresh literal negative signed releases, locks nearly
+maximal; finite only. Authentic CO-R / TR-R+ and OT-08 OPEN.
