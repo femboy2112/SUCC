@@ -441,3 +441,25 @@ escape from high-congestion return cylinders, not another
 candidate average. Langlands source/audit and structural comparison
 [here](../../research/2026-12-30/principia_exhaustionis_congruentiarum/LANGlands.md);
 no reciprocity theorem or classical identification imported.
+
+### PRINCIPIA RECIPROCITATIS LANGLANDSIANAE (child of Talisman round 23)
+
+[RL-01–06](../../research/2026-12-30/principia_reciprocitatis_langlandsianae/MANUSCRIPT.md):
+PROVED exact weighted mod-8 character transform of native Gamma,
+Kummer order/return relation and prime-power carry, marked
+prefix-coarsening identity, and dyadic quadratic charge budget.
+PROVED conditional RL-R => RO-R => CC-R => OT-08; every target
+remains OPEN. PROVED single fixed zero-origin altered-force
+source with all fixed-order linear Gaussian/Rademacher moment
+limits and raw long collision concentration by a power:
+REFUTED generic low-degree/fixed-order charge-moment transfer,
+even with flat source jets and chronological marks. Not a
+counterexample to exact BBP or the external full code axioms.
+Native fresh B=16384 long charge 1917/2048 (TESTED MODEL).
+[Exact receipt](../../research/2026-12-30/principia_reciprocitatis_langlandsianae/RECEIPT.json);
+[validation and limitations](../../research/2026-12-30/principia_reciprocitatis_langlandsianae/VALIDATION.md).
+Obstruction RL-06: derive selected conditional prefix bias and
+hot bad-node mass bounds from literal original-zero, signed
+four-pole source with all carry. Do not substitute candidate
+averages, unconditioned fourth moments or a claimed external
+theorem identification.

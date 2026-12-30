@@ -582,3 +582,31 @@ selected source is Haar-typical. No promotion of RO-R, CC-R
 or OT-08. External Langlands proof audit is useful as a
 comparison of faithful realization and multiplicity rigidity,
 not an available BBP estimate.
+
+## PRINCIPIA RECIPROCITATIS LANGLANDSIANAE — research child of round 23
+
+[RL manuscript](../../research/2026-12-30/principia_reciprocitatis_langlandsianae/MANUSCRIPT.md) ·
+[claim ledger](../../research/2026-12-30/principia_reciprocitatis_langlandsianae/CLAIMS.md) ·
+[receipt](../../research/2026-12-30/principia_reciprocitatis_langlandsianae/RECEIPT.json) ·
+[validation](../../research/2026-12-30/principia_reciprocitatis_langlandsianae/VALIDATION.md).
+
+RL-01 exact radix-weighted GL1 character decomposition of the
+four Gamma lanes. RL-02 Kummer splitting/return masks, compositum
+lcm, exact prime-power LTE; no growing-field density estimate.
+RL-03 marked prefix functor retains full Euclidean remainder,
+discarded bits and completion seam, with finite charged-bit
+dictionary. RL-04 exact dyadic conditional charge-energy
+increment and hot/cold budget suffices for selected RO-R, with
+sublog relative bias and subpower bad-node mass (RL-R OPEN).
+RL-05 single computable zero-origin, flat-force countermodel:
+sliding t-wise independent code stages match every fixed-degree
+linear Rademacher moment asymptotically, including raw words
+after accounting for rare completion seams, while long collision
+charge grows by a power. Thus moments alone cannot pay the
+selected conditional charge debt; actual exact Gamma forcing
+still distinguishes the source. Companion EC same-force lock
+fails the origin guard instead. No external World instance,
+Weil estimate, RO-R, CC-R or OT-08 promotion. Next lamp RL-06:
+bound actual hot bad-node square mass via original signed
+four-lane force, return masks and fully transported prefix
+remainders, not unconditioned Gaussian moments.
