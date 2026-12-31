@@ -509,3 +509,26 @@ promotion. 196 focused tests passed.
 ### PRINCIPIA FUNCTIONIS RIEMANN–ZAPPA (RZ-01–07)
 
 [Research and exact replay](../../research/2026-12-30/principia_functionis_riemann_zappa/MANUSCRIPT.md). The native TO low-bit character shell assigns +2^(j−1) to unresolved surviving pairs and −2^(j−1) to their first split. Its pairwise absolute charge is exactly the previous normalized collision mass. For the fixed global atlas, W_B=sum_(j<d) f_j and |F_B−mu_B|≤W_B≤d[F_B+M(2H+1)/L]; the CS rank-volume bound independently controls the terminal charge. An unconditional counting floor W_B≥d−(M−1)(2H+1)/L gives a nonnegative abscissa and a paid baseline. RZ-R (subpower positive horizon variation) is equivalent to RO-R on the declared scales, hence sufficient for the inherited CC/OT route. RZ-R and OT-08 remain OPEN. The lag/epoch Dirichlet spectrum has a proved convergence region; continuation and any Euler product or relation to ζ zeros are not established. The determinant cuts are exact from the unwrapped literal source; unrelated comparisons and odd-character cuts are not conflated.
+
+
+### PRINCIPIA PONTIUM ENTANGLEMENTI (ET-01–07)
+
+[Research packet](../../research/2026-12-30/principia_pontium_entanglementi/README.md)
+· [Claim ledger](../../research/2026-12-30/principia_pontium_entanglementi/CLAIMS.md).
+Additive child of #1192, #1193/#1196 pinned read-only sisters. PROVED
+canonical reversible natural marked J*0 rail (signed raw payload separate),
+declared graph isometry and exact finite Rényi-2 deficit collision law,
+quadratic Haar frame differential, exact excluded chronology debt, and
+simultaneously optimal prefix Schmidt tensor bonds. Complete marked
+first-separation tape reconstructs the occupied equivalence tree up to
+report relabeling. REFUTED scalar all-lag/all-aperture spectral determination
+of even terminal min-cut: two eight-mark controls have identical entire
+signed and positive spectra but ranks 4 vs 3. Computational-basis purity
+also aliases a dephased separable state and coherent Bell encoding; paired
+phase quadratures distinguish the typed maximally-correlated states.
+PROVED two-mark deficient bond levels count binary/ternary horizons;
+native PP/Gamma carry and RHB/RH silent recharge controls paid. ET-R
+harmonic effective-rank deficit is equivalent to RZ-R on the original atlas,
+not an independent upper bound. ET-B nonlocal source-specific sublinear
+recharge and ET-G physical geometric realization OPEN, as are RHB-R,
+RO-R and OT-08. No physical ER=EPR, normality or Collatz proof.
