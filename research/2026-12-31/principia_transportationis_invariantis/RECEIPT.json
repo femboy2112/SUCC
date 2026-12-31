@@ -1,0 +1,1464 @@
+{
+  "cohorts": [
+    {
+      "aperture": [
+        3,
+        1
+      ],
+      "digest": "fd80af37380a3e53129e8dae3830ef9c7986e03e1c99222469f1b0cba153313d",
+      "geometry_ratio": "2/3",
+      "joint": 12,
+      "merges": 24,
+      "mode": "fixed aperture",
+      "purities": [
+        "1/6",
+        "1/4",
+        "1/12"
+      ],
+      "rank": [
+        6,
+        4
+      ],
+      "root_precision": [
+        2,
+        0
+      ],
+      "shared": 2,
+      "splits": 12
+    },
+    {
+      "aperture": [
+        4,
+        1
+      ],
+      "digest": "bc3d5a4ff5b41e079242b412399c1fc6f2e6eabd8baa5405c7799114e12ba615",
+      "geometry_ratio": "1",
+      "joint": 12,
+      "merges": 0,
+      "mode": "co-moving aperture",
+      "purities": [
+        "1/12",
+        "1/12",
+        "1/12"
+      ],
+      "rank": [
+        12,
+        12
+      ],
+      "root_precision": [
+        2,
+        0
+      ],
+      "shared": 12,
+      "splits": 0
+    },
+    {
+      "aperture": [
+        4,
+        2
+      ],
+      "digest": "e0c340bb57859d11c3bc9adcc3a21bc818b0056baffcf53f16b3431827509f71",
+      "geometry_ratio": "2/3",
+      "joint": 36,
+      "merges": 72,
+      "mode": "fixed aperture",
+      "purities": [
+        "1/18",
+        "1/12",
+        "1/36"
+      ],
+      "rank": [
+        18,
+        12
+      ],
+      "root_precision": [
+        3,
+        0
+      ],
+      "shared": 6,
+      "splits": 36
+    },
+    {
+      "aperture": [
+        5,
+        1
+      ],
+      "digest": "2270b0d6009a48dbb447672a94a143b8f03a1b2cfc633b2cb15422190e8fd50a",
+      "geometry_ratio": "1",
+      "joint": 12,
+      "merges": 0,
+      "mode": "co-moving aperture",
+      "purities": [
+        "1/12",
+        "1/12",
+        "1/12"
+      ],
+      "rank": [
+        12,
+        12
+      ],
+      "root_precision": [
+        3,
+        0
+      ],
+      "shared": 12,
+      "splits": 0
+    },
+    {
+      "aperture": [
+        5,
+        2
+      ],
+      "digest": "690559c9e7e3d142c445f8dea4f9acbfcb03a297a140c54b205d273ec2f99b39",
+      "geometry_ratio": "2/3",
+      "joint": 12,
+      "merges": 24,
+      "mode": "fixed aperture",
+      "purities": [
+        "1/6",
+        "1/4",
+        "1/12"
+      ],
+      "rank": [
+        6,
+        4
+      ],
+      "root_precision": [
+        4,
+        1
+      ],
+      "shared": 2,
+      "splits": 12
+    },
+    {
+      "aperture": [
+        6,
+        2
+      ],
+      "digest": "7c3f81d795e8696effaca095bf9e71fc9fef9e9b2b6afec8342db25ad1d49c83",
+      "geometry_ratio": "1",
+      "joint": 12,
+      "merges": 0,
+      "mode": "co-moving aperture",
+      "purities": [
+        "1/12",
+        "1/12",
+        "1/12"
+      ],
+      "rank": [
+        12,
+        12
+      ],
+      "root_precision": [
+        4,
+        1
+      ],
+      "shared": 12,
+      "splits": 0
+    },
+    {
+      "aperture": [
+        3,
+        3
+      ],
+      "digest": "e0c63bc2f27e2ecf7cb9acb286ffff057ed7099fc478a72ffcbadb5732868476",
+      "geometry_ratio": "2/3",
+      "joint": 6,
+      "merges": 12,
+      "mode": "fixed aperture",
+      "purities": [
+        "1/3",
+        "1/2",
+        "1/6"
+      ],
+      "rank": [
+        3,
+        2
+      ],
+      "root_precision": [
+        3,
+        2
+      ],
+      "shared": 1,
+      "splits": 6
+    },
+    {
+      "aperture": [
+        5,
+        3
+      ],
+      "digest": "39516d8034011d782b705fc79c9872c17ba6b3f847faa2221748652f9d9e22ad",
+      "geometry_ratio": "1",
+      "joint": 12,
+      "merges": 0,
+      "mode": "co-moving aperture",
+      "purities": [
+        "1/12",
+        "1/12",
+        "1/12"
+      ],
+      "rank": [
+        12,
+        12
+      ],
+      "root_precision": [
+        3,
+        2
+      ],
+      "shared": 12,
+      "splits": 0
+    }
+  ],
+  "fixed_point_controls": [
+    {
+      "certified_turns": 1,
+      "index_bits": 2,
+      "source": 1,
+      "status": "valuation debt"
+    },
+    {
+      "certified_turns": 2,
+      "index_bits": 4,
+      "source": 1,
+      "status": "valuation debt"
+    },
+    {
+      "certified_turns": 4,
+      "index_bits": 8,
+      "source": 1,
+      "status": "valuation debt"
+    },
+    {
+      "certified_turns": 8,
+      "index_bits": 16,
+      "source": 1,
+      "status": "valuation debt"
+    },
+    {
+      "certified_turns": 16,
+      "index_bits": 32,
+      "source": 1,
+      "status": "valuation debt"
+    },
+    {
+      "certified_turns": 32,
+      "index_bits": 64,
+      "source": 1,
+      "status": "valuation debt"
+    }
+  ],
+  "native": [
+    {
+      "aperture": [
+        8,
+        4
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 12,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "43efcca113f77a99eea8b58952fc63279ac8b2a78cc884e699b76e60121ba977",
+      "exact_inverse_mode": "exact fixed-point difference",
+      "exact_restart": {
+        "digest": "84708f9bb3e37153cae242d4c916f6e58d8351ad97f7f152e77ddeb9c5acaac4",
+        "external_reads": 0,
+        "terminal": 1,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 24,
+        "C": 16245775,
+        "base": 1,
+        "clock": 12,
+        "offset": 0,
+        "root": 1,
+        "root_step": 2,
+        "step": 11019960576,
+        "stride": 173946175488
+      },
+      "first_gamma": null,
+      "naive_fresh_per_clock": [
+        104,
+        52
+      ],
+      "rz": {
+        "current": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1",
+          "1",
+          "1"
+        ],
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 1,
+      "spent": [
+        31,
+        4
+      ],
+      "stream_final": {
+        "A": 24,
+        "C": 16245775,
+        "base": 1,
+        "clock": 12,
+        "offset": 0,
+        "root": 1,
+        "root_step": 2,
+        "step": 11019960576,
+        "stride": 173946175488
+      },
+      "turns": 12,
+      "unit_transport": {
+        "b": 1,
+        "c": 12,
+        "i2": 17,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 24
+    },
+    {
+      "aperture": [
+        8,
+        4
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 24,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "060fb618690a9b40abf07a5313a97890c35ce1b9d4e31bdffb136b277558320b",
+      "exact_inverse_mode": "exact fixed-point difference",
+      "exact_restart": {
+        "digest": "037f9277995d9d40fd8706eb33752f0bf9582674f18572d075fbb57f63f91119",
+        "external_reads": 0,
+        "terminal": 1,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 48,
+        "C": 281192547174175,
+        "base": 1,
+        "clock": 24,
+        "offset": 0,
+        "root": 1,
+        "root_step": 2,
+        "step": 5856458868470016,
+        "stride": 2918332558536081408
+      },
+      "first_gamma": null,
+      "naive_fresh_per_clock": [
+        200,
+        100
+      ],
+      "rz": {
+        "current": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1",
+          "1",
+          "1"
+        ],
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 1,
+      "spent": [
+        55,
+        4
+      ],
+      "stream_final": {
+        "A": 48,
+        "C": 281192547174175,
+        "base": 1,
+        "clock": 24,
+        "offset": 0,
+        "root": 1,
+        "root_step": 2,
+        "step": 5856458868470016,
+        "stride": 2918332558536081408
+      },
+      "turns": 24,
+      "unit_transport": {
+        "b": 1,
+        "c": 24,
+        "i2": 33,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 48
+    },
+    {
+      "aperture": [
+        8,
+        4
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 12,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "7d7aed5636755ca04a4e2a70ebe9aa3364010613a802b3b67472b67db92be9db",
+      "exact_inverse_mode": "nonconstant Gamma",
+      "exact_restart": {
+        "digest": "1e5d19902670c63bfeb14be5c8c64d04e210f03b7443c4af5c0a71a9db7d9f43",
+        "external_reads": 0,
+        "terminal": 1,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 25,
+        "C": 31960109,
+        "base": 1,
+        "clock": 12,
+        "offset": 1,
+        "root": 1,
+        "root_step": 2,
+        "step": 11019960576,
+        "stride": 347892350976
+      },
+      "first_gamma": [
+        1,
+        -14
+      ],
+      "naive_fresh_per_clock": [
+        104,
+        52
+      ],
+      "rz": {
+        "current": "456192/169",
+        "excluded": "41472/169",
+        "lag1": "48217536/65065",
+        "mergers": 22,
+        "purities": [
+          "123/169",
+          "145/169",
+          "123/169"
+        ],
+        "remaining_lag1": "2480832/5005",
+        "splits": 0
+      },
+      "seed": 3,
+      "spent": [
+        32,
+        4
+      ],
+      "stream_final": {
+        "A": 25,
+        "C": 31960109,
+        "base": 1,
+        "clock": 12,
+        "offset": 1,
+        "root": 1,
+        "root_step": 2,
+        "step": 11019960576,
+        "stride": 347892350976
+      },
+      "turns": 12,
+      "unit_transport": {
+        "b": 1,
+        "c": 12,
+        "i2": 17,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 25
+    },
+    {
+      "aperture": [
+        8,
+        4
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 24,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "761bc5648fa6d753443e14ffb38eecaac6443568015c042d72c798de4942b1eb",
+      "exact_inverse_mode": "nonconstant Gamma",
+      "exact_restart": {
+        "digest": "aeab2028d45be14c8d0506bc6bba9910e1877749708d8f516c87071f4ab4164a",
+        "external_reads": 0,
+        "terminal": 1,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 49,
+        "C": 562102664811869,
+        "base": 1,
+        "clock": 24,
+        "offset": 1,
+        "root": 1,
+        "root_step": 2,
+        "step": 5856458868470016,
+        "stride": 5836665117072162816
+      },
+      "first_gamma": [
+        1,
+        -14
+      ],
+      "naive_fresh_per_clock": [
+        200,
+        100
+      ],
+      "rz": {
+        "current": "953856/625",
+        "excluded": "41472/625",
+        "lag1": "1151668883808/4647768125",
+        "mergers": 46,
+        "purities": [
+          "531/625",
+          "577/625",
+          "531/625"
+        ],
+        "remaining_lag1": "168653060064/929553625",
+        "splits": 0
+      },
+      "seed": 3,
+      "spent": [
+        56,
+        4
+      ],
+      "stream_final": {
+        "A": 49,
+        "C": 562102664811869,
+        "base": 1,
+        "clock": 24,
+        "offset": 1,
+        "root": 1,
+        "root_step": 2,
+        "step": 5856458868470016,
+        "stride": 5836665117072162816
+      },
+      "turns": 24,
+      "unit_transport": {
+        "b": 1,
+        "c": 24,
+        "i2": 33,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 49
+    },
+    {
+      "aperture": [
+        8,
+        4
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 12,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "3543d2fa8ae49f04ccc0358cd52143d8cb5020265756193dc01904d6636df878",
+      "exact_inverse_mode": "nonconstant Gamma",
+      "exact_restart": {
+        "digest": "f9e874ccf72ea07257c65960e174b31d49e84b868337d9156df11febf7768776",
+        "external_reads": 0,
+        "terminal": 577,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 16,
+        "C": 920981,
+        "base": 233,
+        "clock": 12,
+        "offset": 13,
+        "root": 1,
+        "root_step": 2,
+        "step": 11019960576,
+        "stride": 679477248
+      },
+      "first_gamma": [
+        1,
+        -2
+      ],
+      "naive_fresh_per_clock": [
+        104,
+        52
+      ],
+      "rz": {
+        "current": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1/13",
+          "1/13",
+          "1/13"
+        ],
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 27,
+      "spent": [
+        23,
+        4
+      ],
+      "stream_final": {
+        "A": 16,
+        "C": 920981,
+        "base": 233,
+        "clock": 12,
+        "offset": 13,
+        "root": 1,
+        "root_step": 2,
+        "step": 11019960576,
+        "stride": 679477248
+      },
+      "turns": 12,
+      "unit_transport": {
+        "b": 1,
+        "c": 12,
+        "i2": 17,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 16
+    },
+    {
+      "aperture": [
+        8,
+        4
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 24,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "2c4c276f657cddbda29756f2eda1705791c05a42f5206e43cf6db11d54fbcfd8",
+      "exact_inverse_mode": "nonconstant Gamma",
+      "exact_restart": {
+        "digest": "ea9a561b9010df8d44af4b231f08c36cc024f6b775d0d3c509b36e28814d1066",
+        "external_reads": 0,
+        "terminal": 1,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 34,
+        "C": 603559854149,
+        "base": 479,
+        "clock": 24,
+        "offset": 13,
+        "root": 1,
+        "root_step": 2,
+        "step": 5856458868470016,
+        "stride": 178120883699712
+      },
+      "first_gamma": [
+        1,
+        -2
+      ],
+      "naive_fresh_per_clock": [
+        200,
+        100
+      ],
+      "rz": {
+        "current": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1/25",
+          "1/25",
+          "1/25"
+        ],
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 27,
+      "spent": [
+        41,
+        4
+      ],
+      "stream_final": {
+        "A": 34,
+        "C": 603559854149,
+        "base": 479,
+        "clock": 24,
+        "offset": 13,
+        "root": 1,
+        "root_step": 2,
+        "step": 5856458868470016,
+        "stride": 178120883699712
+      },
+      "turns": 24,
+      "unit_transport": {
+        "b": 1,
+        "c": 24,
+        "i2": 33,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 34
+    },
+    {
+      "aperture": [
+        8,
+        4
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 12,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "74f0019b1b5c4d9896681bae627dbba181cb1b5ce7b227abcb88fb1b3cbbe7ca",
+      "exact_inverse_mode": "nonconstant Gamma",
+      "exact_restart": {
+        "digest": "5c86358421e8e49dea70c5957f0265c4a1c25279edfc7e0772d919979d0f7d53",
+        "external_reads": 0,
+        "terminal": 55667,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 14,
+        "C": 623921,
+        "base": 22841,
+        "clock": 12,
+        "offset": 351,
+        "root": 1,
+        "root_step": 2,
+        "step": 11019960576,
+        "stride": 169869312
+      },
+      "first_gamma": [
+        5,
+        -32
+      ],
+      "naive_fresh_per_clock": [
+        104,
+        52
+      ],
+      "rz": {
+        "current": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1/13",
+          "1/13",
+          "1/13"
+        ],
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 703,
+      "spent": [
+        21,
+        4
+      ],
+      "stream_final": {
+        "A": 14,
+        "C": 623921,
+        "base": 22841,
+        "clock": 12,
+        "offset": 351,
+        "root": 1,
+        "root_step": 2,
+        "step": 11019960576,
+        "stride": 169869312
+      },
+      "turns": 12,
+      "unit_transport": {
+        "b": 1,
+        "c": 12,
+        "i2": 17,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 14
+    },
+    {
+      "aperture": [
+        8,
+        4
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 24,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "40434953e9d83473b97fb8e4afca6928b3ce319d7d125e4e1aa901ffa3fb91ee",
+      "exact_inverse_mode": "nonconstant Gamma",
+      "exact_restart": {
+        "digest": "2f850bb290b9227f7456a77d87f3bdf81689bba4e62e96e0b448146a87762fa5",
+        "external_reads": 0,
+        "terminal": 7055,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 35,
+        "C": 429280742945,
+        "base": 5791,
+        "clock": 24,
+        "offset": 351,
+        "root": 1,
+        "root_step": 2,
+        "step": 5856458868470016,
+        "stride": 356241767399424
+      },
+      "first_gamma": [
+        5,
+        -32
+      ],
+      "naive_fresh_per_clock": [
+        200,
+        100
+      ],
+      "rz": {
+        "current": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1/25",
+          "1/25",
+          "1/25"
+        ],
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 703,
+      "spent": [
+        42,
+        4
+      ],
+      "stream_final": {
+        "A": 35,
+        "C": 429280742945,
+        "base": 5791,
+        "clock": 24,
+        "offset": 351,
+        "root": 1,
+        "root_step": 2,
+        "step": 5856458868470016,
+        "stride": 356241767399424
+      },
+      "turns": 24,
+      "unit_transport": {
+        "b": 1,
+        "c": 24,
+        "i2": 33,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 35
+    },
+    {
+      "aperture": [
+        8,
+        4
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 12,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "57b669ee78308368cea1d23a93b3a0847e9b523fe05787d03c6db59e19f6fef7",
+      "exact_inverse_mode": "nonconstant Gamma",
+      "exact_restart": {
+        "digest": "cc6a1e717ba46599d184242aca4762a442ff001e5fce259cb0f553c8813932c0",
+        "external_reads": 0,
+        "terminal": 99625,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 15,
+        "C": 690953,
+        "base": 163615,
+        "clock": 12,
+        "offset": 5043,
+        "root": 1,
+        "root_step": 2,
+        "step": 11019960576,
+        "stride": 339738624
+      },
+      "first_gamma": [
+        2,
+        -4
+      ],
+      "naive_fresh_per_clock": [
+        104,
+        52
+      ],
+      "rz": {
+        "current": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1/13",
+          "1/13",
+          "1/13"
+        ],
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 10087,
+      "spent": [
+        22,
+        4
+      ],
+      "stream_final": {
+        "A": 15,
+        "C": 690953,
+        "base": 163615,
+        "clock": 12,
+        "offset": 5043,
+        "root": 1,
+        "root_step": 2,
+        "step": 11019960576,
+        "stride": 339738624
+      },
+      "turns": 12,
+      "unit_transport": {
+        "b": 1,
+        "c": 12,
+        "i2": 17,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 15
+    },
+    {
+      "aperture": [
+        8,
+        4
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 24,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "cbf46dfd9a1f03fa534cff0de575ead048d07fa411b4470d1f2bc8add0209355",
+      "exact_inverse_mode": "nonconstant Gamma",
+      "exact_restart": {
+        "digest": "a021bf580eba354383c110f0e55eb71337920c8e8edef91bb74a0fe8c0a78af9",
+        "external_reads": 0,
+        "terminal": 807893,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 34,
+        "C": 431749551737,
+        "base": 165851,
+        "clock": 24,
+        "offset": 5043,
+        "root": 1,
+        "root_step": 2,
+        "step": 5856458868470016,
+        "stride": 178120883699712
+      },
+      "first_gamma": [
+        2,
+        -4
+      ],
+      "naive_fresh_per_clock": [
+        200,
+        100
+      ],
+      "rz": {
+        "current": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1/25",
+          "1/25",
+          "1/25"
+        ],
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 10087,
+      "spent": [
+        41,
+        4
+      ],
+      "stream_final": {
+        "A": 34,
+        "C": 431749551737,
+        "base": 165851,
+        "clock": 24,
+        "offset": 5043,
+        "root": 1,
+        "root_step": 2,
+        "step": 5856458868470016,
+        "stride": 178120883699712
+      },
+      "turns": 24,
+      "unit_transport": {
+        "b": 1,
+        "c": 24,
+        "i2": 33,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 34
+    },
+    {
+      "aperture": [
+        8,
+        4
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 12,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "52f2cca55944f4365bef3ec593fab0a02224c08f2ebaebc4c1e4831426dc2fdc",
+      "exact_inverse_mode": "nonconstant Gamma",
+      "exact_restart": {
+        "digest": "af14dcc0dcb8f970557128fe941c2353b751346591edc5f4d0c542ac4987ec19",
+        "external_reads": 0,
+        "terminal": 121925,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 16,
+        "C": 1013141,
+        "base": 50057,
+        "clock": 12,
+        "offset": 3085,
+        "root": 1,
+        "root_step": 2,
+        "step": 11019960576,
+        "stride": 679477248
+      },
+      "first_gamma": [
+        1,
+        -2
+      ],
+      "naive_fresh_per_clock": [
+        104,
+        52
+      ],
+      "rz": {
+        "current": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1/13",
+          "1/13",
+          "1/13"
+        ],
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 6171,
+      "spent": [
+        23,
+        4
+      ],
+      "stream_final": {
+        "A": 16,
+        "C": 1013141,
+        "base": 50057,
+        "clock": 12,
+        "offset": 3085,
+        "root": 1,
+        "root_step": 2,
+        "step": 11019960576,
+        "stride": 679477248
+      },
+      "turns": 12,
+      "unit_transport": {
+        "b": 1,
+        "c": 12,
+        "i2": 17,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 16
+    },
+    {
+      "aperture": [
+        8,
+        4
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 24,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "5e205ed16a586de8d5ac16c3194ce34c8dbab5a550d4d32340e06aade47cd1d3",
+      "exact_inverse_mode": "nonconstant Gamma",
+      "exact_restart": {
+        "digest": "aaf7205c669cbda4c56760c3e0fe4a1cfc99443d18aa999a8baefa6ec949b1b2",
+        "external_reads": 0,
+        "terminal": 967,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 35,
+        "C": 643534383173,
+        "base": 50743,
+        "clock": 24,
+        "offset": 3085,
+        "root": 1,
+        "root_step": 2,
+        "step": 5856458868470016,
+        "stride": 356241767399424
+      },
+      "first_gamma": [
+        1,
+        -2
+      ],
+      "naive_fresh_per_clock": [
+        200,
+        100
+      ],
+      "rz": {
+        "current": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1/25",
+          "1/25",
+          "1/25"
+        ],
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 6171,
+      "spent": [
+        42,
+        4
+      ],
+      "stream_final": {
+        "A": 35,
+        "C": 643534383173,
+        "base": 50743,
+        "clock": 24,
+        "offset": 3085,
+        "root": 1,
+        "root_step": 2,
+        "step": 5856458868470016,
+        "stride": 356241767399424
+      },
+      "turns": 24,
+      "unit_transport": {
+        "b": 1,
+        "c": 24,
+        "i2": 33,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 35
+    },
+    {
+      "aperture": [
+        12,
+        6
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 32,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "ac6dddf97cd8367df652f5005d3aff141644a1f6882e872ccd41764fe23d97d1",
+      "exact_inverse_mode": "nonconstant Gamma",
+      "exact_restart": {
+        "digest": "e87e5dfbcb3693ef9125cf52f1eff2f939e20b47ad1b18a885bf68308fef2c5a",
+        "external_reads": 0,
+        "terminal": 1,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 72,
+        "C": 4699490948638269236551,
+        "base": 1,
+        "clock": 32,
+        "offset": 6172,
+        "root": 1,
+        "root_step": 2,
+        "step": 5533088635588575596544,
+        "stride": 7050455379992517346886418432
+      },
+      "first_gamma": [
+        1,
+        2
+      ],
+      "naive_fresh_per_clock": [
+        396,
+        198
+      ],
+      "rz": {
+        "current": "12607488/121",
+        "excluded": "663552/121",
+        "lag1": "3805689125376/195610415",
+        "mergers": 38,
+        "purities": [
+          "125/363",
+          "413/1089",
+          "125/363"
+        ],
+        "remaining_lag1": "2732981008896/195610415",
+        "splits": 0
+      },
+      "seed": 12345,
+      "spent": [
+        83,
+        6
+      ],
+      "stream_final": {
+        "A": 72,
+        "C": 4699490948638269236551,
+        "base": 1,
+        "clock": 32,
+        "offset": 6172,
+        "root": 1,
+        "root_step": 2,
+        "step": 5533088635588575596544,
+        "stride": 7050455379992517346886418432
+      },
+      "turns": 32,
+      "unit_transport": {
+        "b": 1,
+        "c": 32,
+        "i2": 1,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 72
+    },
+    {
+      "aperture": [
+        16,
+        8
+      ],
+      "deficit_controls": {
+        "2": {
+          "clock": 48,
+          "status": "target debt"
+        },
+        "3": {
+          "clock": 0,
+          "status": "target debt"
+        }
+      },
+      "digest": "d1c95af443bb022da2eb9cded6c178589b40eaa639a2519f324c223b18c28f92",
+      "exact_inverse_mode": "nonconstant Gamma",
+      "exact_restart": {
+        "digest": "1d74065c05403449b18eaf066fbfcf645bbca5f76afcf0f646966faf6955fc01",
+        "external_reads": 0,
+        "terminal": 263,
+        "turns": 20
+      },
+      "final_frame": {
+        "A": 78,
+        "C": 1305245630292102206995621,
+        "base": 1633,
+        "clock": 48,
+        "offset": 3085,
+        "root": 1,
+        "root_step": 2,
+        "step": 34298110478081100166824691040256,
+        "stride": 64976996782011039868905232269312
+      },
+      "first_gamma": [
+        1,
+        -2
+      ],
+      "naive_fresh_per_clock": [
+        784,
+        392
+      ],
+      "rz": {
+        "current": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1/49",
+          "1/49",
+          "1/49"
+        ],
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 6171,
+      "spent": [
+        93,
+        8
+      ],
+      "stream_final": {
+        "A": 78,
+        "C": 1305245630292102206995621,
+        "base": 1633,
+        "clock": 48,
+        "offset": 3085,
+        "root": 1,
+        "root_step": 2,
+        "step": 34298110478081100166824691040256,
+        "stride": 64976996782011039868905232269312
+      },
+      "turns": 48,
+      "unit_transport": {
+        "b": 1,
+        "c": 48,
+        "i2": 1,
+        "i3": 122,
+        "u": 6,
+        "unit2inv": 122,
+        "unit3inv": 43,
+        "v": 5
+      },
+      "word_bits": 78
+    }
+  ],
+  "raw_gamma": {
+    "digest": "df1a8077db3c23c8819efd53e50654303ddd70c7451f48a82e9f4c147dd29212",
+    "rows": 128
+  },
+  "silent": [
+    {
+      "L": 108,
+      "R": 4,
+      "digest": "f71c3efdc22d626348dca12ab83bc3c289320aea444c13ff3ce148c90bc799d7",
+      "first_gamma": 108,
+      "spent": [
+        123,
+        0
+      ],
+      "turns": 114,
+      "word_bits": 116
+    },
+    {
+      "L": 44,
+      "R": 5,
+      "digest": "846ca675cb88fd8059b22bc1ca472693d0a64938655b63dd0063a3e4cbd1f550",
+      "first_gamma": 44,
+      "spent": [
+        60,
+        0
+      ],
+      "turns": 51,
+      "word_bits": 53
+    },
+    {
+      "L": 172,
+      "R": 8,
+      "digest": "076d442c464624d2777a32d875663d191d4309c4900178bd836f63ef9426dc0b",
+      "first_gamma": 172,
+      "spent": [
+        191,
+        0
+      ],
+      "turns": 182,
+      "word_bits": 184
+    }
+  ]
+}

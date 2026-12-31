@@ -641,3 +641,23 @@ native Gamma and RZ; authenticated separate raw BBP replay.
 Fixed-source restricted decoder cost, independent fresh entanglement,
 physical ER=EPR/gravity, recharge, RZ-R/RO-R/OT-08/Collatz OPEN.
 All carry retained.
+
+### 2026-12-31 — PRINCIPIA TRANSPORTATIONIS INVARIANTIS
+[Manuscript](../../research/2026-12-31/principia_transportationis_invariantis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_transportationis_invariantis/CLAIMS.md).
+Additive #1208 child. PROVED causal rebase composition of marked
+affine fibres, unchanged root index with explicit affine local
+selector, exact common/noncommon PP valuation and streaming report
+constraints matching global pullback. PROVED modular inverse unit
+transport and gcd cached-index residual. PROVED sharp max-plus
+initial original-index digit wallet and on-demand acquisition without
+future-letter oracle; one-digit-short controls retained. REFUTED
+universal indefinite closure from bounded unanchored residue even on
+the actual fixed point; exact paid-source inverse and finite forward
+restart require zero new external observations but arithmetic work
+not bounded. PROVED co-moving RZ pair equality invariant and
+fixed-aperture uniform-cohort purity comparison, separately actual
+native PP signed pair RZ currents and raw BBP Gamma affine rebasing.
+No joint physical source, fixed-source restricted decoder-cost or
+recharge bound, independent new EPR factors, Collatz, RZ-R/RO-R/OT-08,
+physical ER=EPR or gravity endpoint. All carry retained.
