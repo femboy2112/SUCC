@@ -564,3 +564,20 @@ capacity with censor, RAD signed contrast and complete marked RZ joint
 purity/entropy dynamics retaining raw and completed carry. Joint source-native
 intertwiner, fixed-source sublinear recharge, RZ-R, RO-R, OT-08, Collatz and
 physical ER=EPR/Hawking remain OPEN. No physical state inferred from integers.
+
+### 2026-12-31 — PRINCIPIA FLUXUS COHAERENTIS
+[Manuscript](../../research/2026-12-31/principia_fluxus_cohaerentis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_fluxus_cohaerentis/CLAIMS.md).
+Additive #1202 child. PROVED odd-radix four-state carry transducer equals
+two independent binary kernels with eigenvalue 1/b, exact all-Renyi
+temporal spectrum for arbitrary digit-layer subsets of phase-free affine
+tensor by crossed carry support, separate interleaved Smith chains, and
+contiguous separator CMI screening. PROVED signed ESX exterior-phase
+prefix spectrum from carry/character sectors; balanced unit phase gives
+rank 3^(4m), unbounded temporal entropy despite unchanged port perfectness.
+REFUTED phase-independent carry-only area law and raw-source uniform
+transfer. PROVED full chronological Gamma character birth section and
+coherent preparation intertwiner with mixed-radix carry, preserving
+signed force, phase and reversible N marks. Native RZ/PP carry report
+controls retained; joint fixed-source PP/Gamma/RZ dynamics, recharge,
+physical ER=EPR/Hawking, RZ-R/RO-R/OT-08 and Collatz remain OPEN.
