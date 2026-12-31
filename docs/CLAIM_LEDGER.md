@@ -3094,3 +3094,13 @@ Additive draft on Ascensio main `52ae61d2`; read-only RHB #1193 at `61ec845a`. [
 - CSU-04 PROVED LOCAL: mixed AB/BA center ±1 source, full signed cylinders, exact geometric 2-adic encoding; an infinite mixed-block source cannot be eventually periodic. No real/2-adic limit identification assumed.
 - CSU-05 PROVED LOCAL / REFUTED finite-only merger: arbitrary finite lag-one root-shadow family defeats mod-77 equality and even equal valuation-letter prefixes. Seven focused exact test groups and deterministic receipt; repository gates not claimed.
 - CSU-R OPEN: fixed-source all-chart signed carry pricing toward RHB recharge bound. Collatz, π normality and RH remain OPEN.
+
+
+### PRINCIPIA MATRICIS CHIRALIS FERROVIARIAE (2026-12-30) — MCF-01–07, MCF-R
+
+Additive child of CSU #1194 at `a52e517a`. [Packet](../research/2026-12-30/principia_matricis_chiralis_ferroviariae/README.md) · [Claims](../research/2026-12-30/principia_matricis_chiralis_ferroviariae/CLAIMS.md) · [Validation](../research/2026-12-30/principia_matricis_chiralis_ferroviariae/VALIDATION.md).
+
+- MCF-01–02 PROVED LOCAL: exact all-carry tape cylinder; maximal constant rail length floor((v2((2^a-3)n-1)-1)/a), root singularity separated; corrected inverse-fiber tower and typed frame rebase, chart labels qualified by parity.
+- MCF-03–04 PROVED LOCAL: homogeneous sectors (r mod2,V mod2) and full CRT phase; (+,-) cannot occur on a lone homogeneous constant rail; stripped prime-port carry cocycle K, all nonunit valuations retained, actual 7→11 sector displacement (+,-) with carry 22/21.
+- MCF-05–06 PROVED LOCAL: exact signed BBP summand ratios with symbolic radix powers, rational switch factorization and conditional real occupation envelope; two operator-valued four-sector matrices and Walsh blocks. Finite BBP weight and actual-sector shifts are endpoint gauges; nontrivial homogeneous root-step sector and residue aliases do not certify nonmerger.
+- MCF-07 / MCF-R OPEN: synchronized primitive-tick lag comparison and source-derived recharge/height bound. No Collatz, π normality or RH proof. Five exact new test groups and seven parent groups passed; receipt repeated; full repository gates not certified.
