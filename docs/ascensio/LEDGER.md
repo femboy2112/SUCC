@@ -505,3 +505,7 @@ lock≈252.000244 (all +1 seams); globally zero-origin altered-force
 flat at B=256 C_B≈208.446042. Native finite bound <19.533 is
 strictly below tagged actual charge 6171/256; no global CS-R
 promotion. 196 focused tests passed.
+
+### PRINCIPIA FUNCTIONIS RIEMANN–ZAPPA (RZ-01–07)
+
+[Research and exact replay](../../research/2026-12-30/principia_functionis_riemann_zappa/MANUSCRIPT.md). The native TO low-bit character shell assigns +2^(j−1) to unresolved surviving pairs and −2^(j−1) to their first split. Its pairwise absolute charge is exactly the previous normalized collision mass. For the fixed global atlas, W_B=sum_(j<d) f_j and |F_B−mu_B|≤W_B≤d[F_B+M(2H+1)/L]; the CS rank-volume bound independently controls the terminal charge. An unconditional counting floor W_B≥d−(M−1)(2H+1)/L gives a nonnegative abscissa and a paid baseline. RZ-R (subpower positive horizon variation) is equivalent to RO-R on the declared scales, hence sufficient for the inherited CC/OT route. RZ-R and OT-08 remain OPEN. The lag/epoch Dirichlet spectrum has a proved convergence region; continuation and any Euler product or relation to ζ zeros are not established. The determinant cuts are exact from the unwrapped literal source; unrelated comparisons and odd-character cuts are not conflated.
