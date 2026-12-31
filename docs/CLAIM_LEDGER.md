@@ -3083,3 +3083,14 @@ Use the [proof, evidence and obstruction ledger](ascensio/LEDGER.md) for AG-1–
 [ASC-F6](ascensio/SUFFIX.md) gives a sharp bounded-lookback test on isolated (12, 19) suffixes. [ASC-F5](ascensio/DECK.md), [ASC-F7](ascensio/JETS.md) and [ASC-F8](ascensio/MIXING.md) obstruct fast real deck realization by the synchronized binary permutation. **PROVED LOCAL** in the exact domains of the [ledger](ascensio/LEDGER.md). The earlier selected prefix and the possibility of slow or differently matched real convergence remain open.
 
 [AS-5](ascensio/WINDOW.md) controls moving spectra in the full permutation action with sharp worst-case order under a first-moment budget. [ASC-F9](ascensio/PREFIX.md) constrains earlier ternary contact through the first repeat under the stated least-source floor. Both are PROVED LOCAL in those domains. Neither supplies a universal descent or a selected-source spectral gap. [Historical source locations](integration/ascensio/LOCATORS.md) are separate from proof status.
+
+
+### PRINCIPIA CHIRALITATIS SEPTENARIO-UNDENARIAE (2026-12-30) — CSU-01–05, CSU-R
+
+Additive draft on Ascensio main `52ae61d2`; read-only RHB #1193 at `61ec845a`. [Packet](../research/2026-12-30/principia_chiralitatis_septenario_undenariae/README.md) · [Claims](../research/2026-12-30/principia_chiralitatis_septenario_undenariae/CLAIMS.md) · [Validation](../research/2026-12-30/principia_chiralitatis_septenario_undenariae/VALIDATION.md).
+
+- CSU-01–02 PROVED LOCAL: marked actual BBP denominator atlas, native 14→21→22 carry triangle and same-rail self-similarity on its exact cylinder; uncancelled simultaneous 7/11 poles at row k=2. Rail exit 11→17 is retained.
+- CSU-03 PROVED LOCAL: four complementary CRT orientation cosets of the order-15 radix clock modulo 77; exact carry-character update and nonunit ports. Four sectors are not four distinct spectral poles.
+- CSU-04 PROVED LOCAL: mixed AB/BA center ±1 source, full signed cylinders, exact geometric 2-adic encoding; an infinite mixed-block source cannot be eventually periodic. No real/2-adic limit identification assumed.
+- CSU-05 PROVED LOCAL / REFUTED finite-only merger: arbitrary finite lag-one root-shadow family defeats mod-77 equality and even equal valuation-letter prefixes. Seven focused exact test groups and deterministic receipt; repository gates not claimed.
+- CSU-R OPEN: fixed-source all-chart signed carry pricing toward RHB recharge bound. Collatz, π normality and RH remain OPEN.
