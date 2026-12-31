@@ -581,3 +581,63 @@ coherent preparation intertwiner with mixed-radix carry, preserving
 signed force, phase and reversible N marks. Native RZ/PP carry report
 controls retained; joint fixed-source PP/Gamma/RZ dynamics, recharge,
 physical ER=EPR/Hawking, RZ-R/RO-R/OT-08 and Collatz remain OPEN.
+
+### 2026-12-31 — PRINCIPIA HORIZONTUM GEMINORUM (EHHS)
+[Manuscript](../../research/2026-12-31/principia_horizontum_geminorum/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_horizontum_geminorum/CLAIMS.md).
+Additive #1203 child. PROVED exact non-flat TFD of Fluxus spectrum,
+dimensionless modular KMS/mirror and logical CHSH witness; recursive
+two-sided threshold-tree recovery and all-Renyi weighted min-cut with
+one nonmaximal central link, inverse labeled geometry from complete
+purities, and routed radiation authorization transition. Natural
+Gamma preparation and all signed marks retained; modular mirror not
+unitary for biased link. REFUTED classical dephasing as coherent
+substitute and phase-insensitive unique bridge identification from
+scalar spectra. PROVED conditional Schmidt-rank resource necessity
+for independently retained Bell factors and actual dimension moves;
+native PP correction capacity recorded but factor freshness not
+established. Physical ER=EPR/Hawking/gravity, joint fixed-source
+transport/recharge and RZ-R/RO-R/OT-08/Collatz remain OPEN.
+
+### 2026-12-31 — PRINCIPIA DYNAMICES PONTIUM
+[Manuscript](../../research/2026-12-31/principia_dynamices_pontium/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_dynamices_pontium/CLAIMS.md).
+Additive #1204 child. PROVED exact Gamma-reference modular fractional-linear
+gap recurrence q'=q/3, r'=(1+2r)/(2+r), positive saturating gap entropy,
+and signed carry-cut insertion/merger law; actual raw birth phases and
+separate Smith clocks retained. PROVED constructed marked reversible
+report transport with explicit returned difference-message subsystem,
+joint intermediate Schmidt spectrum, complete signed/lagged temporal
+purity current and RZ aperture law with full chronology debt; exact
+EHHS weighted boundary state-function motion. Native PP, raw/completed
+Gamma reports separately authenticated; no unified physical source map.
+PROVED Collatz finite valuation-word cylinder modulo 2^(A+1), sharp
+bipolar terminal report ambiguity 2^min(A,d-1), full affine inverse and
+arbitrarily long finite observation aliases. REFUTED universal projected
+closure even with valuation and separate old/increment marginals as
+sufficient statistics. No fixed-source decoder-cost bound, independent
+fresh EPR generation, RZ-R, RO-R, OT-08, Collatz closure, physical ER=EPR
+or gravitational dynamics promoted. All carry retained.
+
+### 2026-12-31 — PRINCIPIA DECOHERENTIAE OBSERVATORIS
+[Manuscript](../../research/2026-12-31/principia_decoherentiae_observatoris/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_decoherentiae_observatoris/CLAIMS.md).
+Additive #1206 child. PROVED native PP signed Gamma impulse inverse
+D_j=4D_(j-1)-2b_j, first nonzero recovers full paid valuation word;
+silent constant clock requires anchor or two exact past differences.
+PROVED every finite positive valuation word cylinder, exact nested
+CRT pullback of any marked finite state or transverse reports,
+endpoint ambiguity in both primes, sharp conditional rank drop
+gcd(R,L'/L), no-future-letter criterion and complete exact integer
+inverse from paid signed PP difference and clock. Code decoders
+do not see seed marks/terminal oracle; paid exact difference is
+unbounded observation, finite report closure remains conditional.
+PROVED branch real Zeno power conjugacy and finite adelic CRT
+precision-shift diagram, finite signed N rail prefix code;
+REFUTED continuous global real endpoint and candidate selection
+by fibre spectrum alone. PROVED analytic Gamma/Hurwitz-zeta
+Mellin transform of whole unresolved progression, distinct from
+native Gamma and RZ; authenticated separate raw BBP replay.
+Fixed-source restricted decoder cost, independent fresh entanglement,
+physical ER=EPR/gravity, recharge, RZ-R/RO-R/OT-08/Collatz OPEN.
+All carry retained.
