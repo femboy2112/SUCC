@@ -1,0 +1,812 @@
+{
+  "bridge": {
+    "basis": [
+      {
+        "index": 0,
+        "innovation": [
+          0,
+          0
+        ],
+        "logical": [
+          0,
+          0
+        ],
+        "mark": 43065,
+        "probability": "4/9",
+        "sector": [
+          [
+            1,
+            1,
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "innovation": [
+          0,
+          1
+        ],
+        "logical": [
+          0,
+          1
+        ],
+        "mark": 7301925,
+        "probability": "2/9",
+        "sector": [
+          [
+            1,
+            1,
+            [
+              0,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "index": 2,
+        "innovation": [
+          1,
+          0
+        ],
+        "logical": [
+          0,
+          2
+        ],
+        "mark": 3848047045830,
+        "probability": "2/9",
+        "sector": [
+          [
+            1,
+            1,
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "index": 3,
+        "innovation": [
+          1,
+          1
+        ],
+        "logical": [
+          1,
+          0
+        ],
+        "mark": 10490221349852333175,
+        "probability": "1/9",
+        "sector": [
+          [
+            1,
+            1,
+            [
+              1,
+              2
+            ]
+          ]
+        ]
+      }
+    ],
+    "code_level": 2,
+    "deck": [
+      3,
+      3
+    ],
+    "pad_digest": "c83459b12d992177475c187de62b824d925d5f9697dd56d6490d914989645ad8",
+    "purity": "25/81",
+    "weights": [
+      "4/9",
+      "2/9",
+      "2/9",
+      "1/9"
+    ]
+  },
+  "models": [
+    {
+      "boundary": [
+        [
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          0,
+          [
+            2
+          ]
+        ],
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          [
+            2
+          ]
+        ]
+      ],
+      "bridge_purity": "25/81",
+      "central": [
+        [
+          [
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            [
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            1,
+            [
+              2
+            ]
+          ]
+        ]
+      ],
+      "context": 0,
+      "cut_digest": "85ae47bc3072414aa7502381e06a3c1a2d4ea6dd755a06e7d533ad3a7dca815d",
+      "cut_histogram": {
+        "(0, False)": 2,
+        "(0, True)": 2,
+        "(1, False)": 12,
+        "(1, True)": 12,
+        "(2, False)": 18,
+        "(2, True)": 18
+      },
+      "cuts": 64,
+      "edge_splits": 7,
+      "example_release": [
+        {
+          "authorized": false,
+          "bridge_entropy_coefficient": 0,
+          "flat_bonds": 0,
+          "purity": "1",
+          "rank": 1,
+          "region": [],
+          "released": 0
+        },
+        {
+          "authorized": false,
+          "bridge_entropy_coefficient": 0,
+          "flat_bonds": 1,
+          "purity": "1/9",
+          "rank": 9,
+          "region": [
+            [
+              0,
+              [
+                0
+              ]
+            ]
+          ],
+          "released": 1
+        },
+        {
+          "authorized": true,
+          "bridge_entropy_coefficient": 2,
+          "flat_bonds": 1,
+          "purity": "25/729",
+          "rank": 36,
+          "region": [
+            [
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              0,
+              [
+                1
+              ]
+            ]
+          ],
+          "released": 2
+        },
+        {
+          "authorized": true,
+          "bridge_entropy_coefficient": 2,
+          "flat_bonds": 0,
+          "purity": "25/81",
+          "rank": 4,
+          "region": [
+            [
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              0,
+              [
+                1
+              ]
+            ],
+            [
+              0,
+              [
+                2
+              ]
+            ]
+          ],
+          "released": 3
+        }
+      ],
+      "left": [
+        null,
+        null,
+        null
+      ],
+      "marks": [
+        4651,
+        16466,
+        2731948,
+        8123,
+        78998,
+        24587573
+      ],
+      "rail_digest": "830ebf7e938d7c8980d775746db8ccbf6839b7f639b8986da0baa4bbec5d7b0a",
+      "release_threshold_histogram": {
+        "2": 6
+      },
+      "right": [
+        null,
+        null,
+        null
+      ],
+      "support": 324
+    },
+    {
+      "boundary": [
+        [
+          0,
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          0,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          0,
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          0,
+          [
+            2
+          ]
+        ],
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          [
+            2
+          ]
+        ]
+      ],
+      "bridge_purity": "25/81",
+      "central": [
+        [
+          [
+            0,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            0,
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            0,
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            [
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            1,
+            [
+              2
+            ]
+          ]
+        ]
+      ],
+      "context": 1,
+      "cut_digest": "48e07134c9741b70238df7d813f59d282a17fa22950d3310829034a5db533baa",
+      "cut_histogram": {
+        "(0, False)": 2,
+        "(0, True)": 2,
+        "(1, False)": 18,
+        "(1, True)": 18,
+        "(2, False)": 54,
+        "(2, True)": 54,
+        "(3, False)": 54,
+        "(3, True)": 54
+      },
+      "cuts": 256,
+      "edge_splits": 10,
+      "example_release": [
+        {
+          "authorized": false,
+          "bridge_entropy_coefficient": 0,
+          "flat_bonds": 0,
+          "purity": "1",
+          "rank": 1,
+          "region": [],
+          "released": 0
+        },
+        {
+          "authorized": false,
+          "bridge_entropy_coefficient": 0,
+          "flat_bonds": 1,
+          "purity": "1/9",
+          "rank": 9,
+          "region": [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "released": 1
+        },
+        {
+          "authorized": false,
+          "bridge_entropy_coefficient": 0,
+          "flat_bonds": 2,
+          "purity": "1/81",
+          "rank": 81,
+          "region": [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              0,
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "released": 2
+        },
+        {
+          "authorized": false,
+          "bridge_entropy_coefficient": 0,
+          "flat_bonds": 1,
+          "purity": "1/9",
+          "rank": 9,
+          "region": [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              0,
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              0,
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          "released": 3
+        },
+        {
+          "authorized": true,
+          "bridge_entropy_coefficient": 2,
+          "flat_bonds": 1,
+          "purity": "25/729",
+          "rank": 36,
+          "region": [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              0,
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              0,
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              0,
+              [
+                1
+              ]
+            ]
+          ],
+          "released": 4
+        },
+        {
+          "authorized": true,
+          "bridge_entropy_coefficient": 2,
+          "flat_bonds": 0,
+          "purity": "25/81",
+          "rank": 4,
+          "region": [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              0,
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              0,
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              0,
+              [
+                1
+              ]
+            ],
+            [
+              0,
+              [
+                2
+              ]
+            ]
+          ],
+          "released": 5
+        }
+      ],
+      "left": [
+        [
+          null,
+          null,
+          null
+        ],
+        null,
+        null
+      ],
+      "marks": [
+        6322,
+        330072,
+        836737348000,
+        29885,
+        4720123,
+        13198,
+        152623,
+        38452060
+      ],
+      "rail_digest": "8ef10f4a4e4ffe30c14cfa0e5147d824d5d55c8a52c2c868964af7c659433c49",
+      "release_threshold_histogram": {
+        "2": 12,
+        "3": 96,
+        "4": 12
+      },
+      "right": [
+        null,
+        null,
+        null
+      ],
+      "support": 2916
+    }
+  ],
+  "modular_links": [
+    {
+      "boltzmann_ratio": "1/2",
+      "chsh_squared": "68/9",
+      "dephased_same_witness_squared": "36/17",
+      "dephased_xx_squared": "0",
+      "energy_gap_log_argument": "2",
+      "gap": 1,
+      "mirror_flip_squared": [
+        "1/2",
+        "2"
+      ],
+      "probabilities": [
+        "2/3",
+        "1/3"
+      ],
+      "two_sided_xx_squared": "8/9"
+    },
+    {
+      "boltzmann_ratio": "4/5",
+      "chsh_squared": "644/81",
+      "dephased_same_witness_squared": "324/161",
+      "dephased_xx_squared": "0",
+      "energy_gap_log_argument": "5/4",
+      "gap": 2,
+      "mirror_flip_squared": [
+        "4/5",
+        "5/4"
+      ],
+      "probabilities": [
+        "5/9",
+        "4/9"
+      ],
+      "two_sided_xx_squared": "80/81"
+    },
+    {
+      "boltzmann_ratio": "13/14",
+      "chsh_squared": "5828/729",
+      "dephased_same_witness_squared": "2916/1457",
+      "dephased_xx_squared": "0",
+      "energy_gap_log_argument": "14/13",
+      "gap": 3,
+      "mirror_flip_squared": [
+        "13/14",
+        "14/13"
+      ],
+      "probabilities": [
+        "14/27",
+        "13/27"
+      ],
+      "two_sided_xx_squared": "728/729"
+    },
+    {
+      "boltzmann_ratio": "40/41",
+      "chsh_squared": "52484/6561",
+      "dephased_same_witness_squared": "26244/13121",
+      "dephased_xx_squared": "0",
+      "energy_gap_log_argument": "41/40",
+      "gap": 4,
+      "mirror_flip_squared": [
+        "40/41",
+        "41/40"
+      ],
+      "probabilities": [
+        "41/81",
+        "40/81"
+      ],
+      "two_sided_xx_squared": "6560/6561"
+    },
+    {
+      "boltzmann_ratio": "3280/3281",
+      "chsh_squared": "344373764/43046721",
+      "dephased_same_witness_squared": "172186884/86093441",
+      "dephased_xx_squared": "0",
+      "energy_gap_log_argument": "3281/3280",
+      "gap": 8,
+      "mirror_flip_squared": [
+        "3280/3281",
+        "3281/3280"
+      ],
+      "probabilities": [
+        "3281/6561",
+        "3280/6561"
+      ],
+      "two_sided_xx_squared": "43046720/43046721"
+    }
+  ],
+  "phase_control": {
+    "carry_only_rank": 16,
+    "code_level": 5,
+    "purity": "1/81",
+    "rank": 81
+  },
+  "ping_pong": [
+    {
+      "digest": "6d4ce762c6b04c3c49c3694640fbfc2511ce37da8d29addd197791182d61fa8b",
+      "edges": 0,
+      "freshness": "unverified",
+      "recharge": 0,
+      "signed_loss": 0,
+      "source": 1,
+      "uncensored_product": 1
+    },
+    {
+      "digest": "23028a14973014b495304f024d72176b185b0d45270f51419c2008de4208f46a",
+      "edges": 1,
+      "freshness": "unverified",
+      "recharge": 2,
+      "signed_loss": 1,
+      "source": 3,
+      "uncensored_product": 16
+    },
+    {
+      "digest": "4c63978e71aa0153a75d8902dce37e1d8cd2903936c468ed3bc248a4d7ab594f",
+      "edges": 40,
+      "freshness": "unverified",
+      "recharge": 51,
+      "signed_loss": 40,
+      "source": 27,
+      "uncensored_product": 5070602400912917605986812821504
+    },
+    {
+      "digest": "4b426f8fa1ae85caed0e4c169371c186c9207915238097fb731e34d1295db0cc",
+      "edges": 61,
+      "freshness": "unverified",
+      "recharge": 71,
+      "signed_loss": 61,
+      "source": 703,
+      "uncensored_product": 5575186299632655785383929568162090376495104
+    },
+    {
+      "digest": "1bec90bfb93a0df1a5da58b065c280d37951e1abbf8867bfa958d380518344f6",
+      "edges": 80,
+      "freshness": "unverified",
+      "recharge": 98,
+      "signed_loss": 80,
+      "source": 10087,
+      "uncensored_product": 100433627766186892221372630771322662657637687111424552206336
+    }
+  ],
+  "resource_controls": [
+    {
+      "factorization": "must be independently authenticated",
+      "necessary_condition": true,
+      "rank_upper": 12,
+      "required_rank": 12
+    },
+    {
+      "factorization": "must be independently authenticated",
+      "necessary_condition": false,
+      "rank_upper": 4,
+      "required_rank": 16
+    }
+  ],
+  "silent": [
+    {
+      "R": 4,
+      "capped": 256,
+      "contrast": 4,
+      "digest": "77d16ccce679301e8b0a799ed46a245c7f72cdf4b6c1a35c5246535a3da91b71",
+      "exhaustion": 108,
+      "fresh_factor": false,
+      "uncensored": 256
+    },
+    {
+      "R": 5,
+      "capped": 256,
+      "contrast": 5,
+      "digest": "368a7e6c5ad0819443b3619d255301459ebfc4454572752d86c9cf97bc4fba15",
+      "exhaustion": 44,
+      "fresh_factor": false,
+      "uncensored": 1024
+    },
+    {
+      "R": 8,
+      "capped": 256,
+      "contrast": 8,
+      "digest": "6d88684d8cc3fd5b0b0bb92f61547ad5452f52c45f86addd7ac9728ad7d5cf7a",
+      "exhaustion": 172,
+      "fresh_factor": false,
+      "uncensored": 65536
+    }
+  ]
+}

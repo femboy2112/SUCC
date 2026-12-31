@@ -581,3 +581,20 @@ coherent preparation intertwiner with mixed-radix carry, preserving
 signed force, phase and reversible N marks. Native RZ/PP carry report
 controls retained; joint fixed-source PP/Gamma/RZ dynamics, recharge,
 physical ER=EPR/Hawking, RZ-R/RO-R/OT-08 and Collatz remain OPEN.
+
+### 2026-12-31 — PRINCIPIA HORIZONTUM GEMINORUM (EHHS)
+[Manuscript](../../research/2026-12-31/principia_horizontum_geminorum/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_horizontum_geminorum/CLAIMS.md).
+Additive #1203 child. PROVED exact non-flat TFD of Fluxus spectrum,
+dimensionless modular KMS/mirror and logical CHSH witness; recursive
+two-sided threshold-tree recovery and all-Renyi weighted min-cut with
+one nonmaximal central link, inverse labeled geometry from complete
+purities, and routed radiation authorization transition. Natural
+Gamma preparation and all signed marks retained; modular mirror not
+unitary for biased link. REFUTED classical dephasing as coherent
+substitute and phase-insensitive unique bridge identification from
+scalar spectra. PROVED conditional Schmidt-rank resource necessity
+for independently retained Bell factors and actual dimension moves;
+native PP correction capacity recorded but factor freshness not
+established. Physical ER=EPR/Hawking/gravity, joint fixed-source
+transport/recharge and RZ-R/RO-R/OT-08/Collatz remain OPEN.
