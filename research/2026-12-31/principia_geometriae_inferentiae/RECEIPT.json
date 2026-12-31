@@ -1,0 +1,217 @@
+{
+  "collatz": [
+    {
+      "D": 6,
+      "censor_mass": "11/32",
+      "cylinders": 20,
+      "d": 2,
+      "m": 3,
+      "paid_mass": "21/32",
+      "rows": 576,
+      "source_conditionals": 260
+    },
+    {
+      "D": 5,
+      "censor_mass": "3/16",
+      "cylinders": 10,
+      "d": 3,
+      "m": 2,
+      "paid_mass": "13/16",
+      "rows": 864,
+      "source_conditionals": 400
+    }
+  ],
+  "equal_K": {
+    "endpoint_mod9": [
+      4,
+      2
+    ],
+    "mass": "1/8",
+    "words": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  "experiment": {
+    "destructive_metric": "0",
+    "destructive_rank": 3,
+    "nondestructive_metric": "4/3",
+    "nondestructive_rank": 4,
+    "null": [
+      [
+        "1",
+        "-1",
+        "-1",
+        "1"
+      ]
+    ],
+    "pure_equivalent_pairs": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "fisher": {
+    "conditional": "4",
+    "fibres": [
+      "2",
+      "2"
+    ],
+    "joint": "4",
+    "prior": "0",
+    "visible": "0"
+  },
+  "gamma": {
+    "fibre_sizes": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "likelihood": "1/3",
+    "path_mass": "1/81",
+    "rows": 81
+  },
+  "history": {
+    "after": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "before": [
+      [
+        "1/2",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "1/2"
+      ]
+    ]
+  },
+  "packet_sha256": {
+    "reference": "2f37d46acc695913eb69926ea3ddde1f8b384e3c00e54130f338c8053305a72c",
+    "selected_holdout": "56718edc427852feaee105a6c00072a85378cd0e9c01f02fc63febadff58c755",
+    "selected_train": "8492042d91319c402cdab97f2a250a47cb2f2581b45288d63a4b8f2030b197fe"
+  },
+  "pad": {
+    "pair_posterior_point_mass": true,
+    "rows": 81,
+    "single_likelihood": "1/9"
+  },
+  "pingpong": {
+    "counts": [
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        4
+      ]
+    ],
+    "rows": 12
+  },
+  "scope": "complete finite reference laws and separately declared selected occurrence laws",
+  "selected": {
+    "holdout_count": 336,
+    "holdout_counts": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        30,
+        12,
+        16
+      ],
+      [
+        41,
+        20,
+        81,
+        26
+      ],
+      [
+        15,
+        22,
+        31,
+        28
+      ]
+    ],
+    "learned_brier": "21317339/29353152",
+    "learned_coverage": "1",
+    "learned_worse": true,
+    "reference_brier": "461/648",
+    "reference_coverage": "1",
+    "train_count": 48,
+    "train_counts": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        7,
+        1,
+        3
+      ],
+      [
+        7,
+        4,
+        8,
+        4
+      ],
+      [
+        1,
+        3,
+        2,
+        2
+      ]
+    ]
+  }
+}
