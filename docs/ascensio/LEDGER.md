@@ -598,3 +598,23 @@ for independently retained Bell factors and actual dimension moves;
 native PP correction capacity recorded but factor freshness not
 established. Physical ER=EPR/Hawking/gravity, joint fixed-source
 transport/recharge and RZ-R/RO-R/OT-08/Collatz remain OPEN.
+
+### 2026-12-31 — PRINCIPIA DYNAMICES PONTIUM
+[Manuscript](../../research/2026-12-31/principia_dynamices_pontium/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_dynamices_pontium/CLAIMS.md).
+Additive #1204 child. PROVED exact Gamma-reference modular fractional-linear
+gap recurrence q'=q/3, r'=(1+2r)/(2+r), positive saturating gap entropy,
+and signed carry-cut insertion/merger law; actual raw birth phases and
+separate Smith clocks retained. PROVED constructed marked reversible
+report transport with explicit returned difference-message subsystem,
+joint intermediate Schmidt spectrum, complete signed/lagged temporal
+purity current and RZ aperture law with full chronology debt; exact
+EHHS weighted boundary state-function motion. Native PP, raw/completed
+Gamma reports separately authenticated; no unified physical source map.
+PROVED Collatz finite valuation-word cylinder modulo 2^(A+1), sharp
+bipolar terminal report ambiguity 2^min(A,d-1), full affine inverse and
+arbitrarily long finite observation aliases. REFUTED universal projected
+closure even with valuation and separate old/increment marginals as
+sufficient statistics. No fixed-source decoder-cost bound, independent
+fresh EPR generation, RZ-R, RO-R, OT-08, Collatz closure, physical ER=EPR
+or gravitational dynamics promoted. All carry retained.
