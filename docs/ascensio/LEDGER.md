@@ -532,3 +532,19 @@ harmonic effective-rank deficit is equivalent to RZ-R on the original atlas,
 not an independent upper bound. ET-B nonlocal source-specific sublinear
 recharge and ET-G physical geometric realization OPEN, as are RHB-R,
 RO-R and OT-08. No physical ER=EPR, normality or Collatz proof.
+
+### 2026-12-30 — PRINCIPIA PONTIUM PERFECTORUM
+[Manuscript](../../research/2026-12-30/principia_pontium_perfectorum/README.md)
+· [Claim ledger](../../research/2026-12-30/principia_pontium_perfectorum/CLAIMS.md).
+Additive child of #1199; #1196/#1198 pinned read-only. PROVED finite odd-deck
+coherent threshold erasure, signed exterior Weyl representation with explicit
+radical, exact complete collision charge/leakage and canonical fidelity bounds.
+PROVED flat Rényi area law for arbitrary finite four-valent perfect-tensor
+trees via capacitated Hall orientation and exact inverse leaf-labeled topology
+from complete entropy-one splits. N-encoded J*0 rail retains all raw carries.
+REFUTED naive native full-deck uniform pad: original cofinal RZ conductor
+annihilates the first Smith coordinate eventually at every fixed q>1;
+C≥q, F_e≤1/q for the declared decoder, unit-slope erased share leaks the
+first secret coordinate. Full native repair, temporal channel, cyclic area,
+source-specific sublinear recharge, physical ER=EPR and Hawking dynamics
+remain OPEN. No Collatz, normality, RO-R, OT-08 or RHB-R endpoint promoted.
