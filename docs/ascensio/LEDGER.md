@@ -700,3 +700,22 @@ as zero budget using actual growth/vacuum aliases. Authenticated
 separate #307 Oily BBP comparison; no forced golden coefficient.
 Missing fixed-source upper coercivity, no universal Collatz,
 RZ-R/RO-R/OT-08, gravity or physical ER=EPR proof. All carry retained.
+
+### 2026-12-31 — PRINCIPIA COMPENSATIONIS PRIMITIVAE
+[Manuscript](../../research/2026-12-31/principia_compensationis_primitivae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_compensationis_primitivae/CLAIMS.md).
+Additive #1215 child. PROVED common-source CUCC minus/plus primitive
+pullback, exact author minus-one macro, complementary homogeneous
+Gamma and PP reference/charge, signed ternary resonance on both
+parity-selected rails with arbitrarily deep actual finite controls.
+PROVED joint product correction and recharge telescope, signed
+depth imbalance and shared reciprocal-pressure spectral lane.
+PROVED sharp two-clock full primitive coercivity
+(x-1)/8<=P<=3(x+1)/4 (233->175 equality), finite full-cofactor
+hitting certificate and capped primitive spectral trichotomy.
+PROVED finite joint CRT aperture and authenticated report aliases,
+marked joint RZ refinement/current/exclusion/debt preserving native
+raw parent pairs. REFUTED one-clock factor 8 and projected finite
+reports as full primitive budget. Fixed-origin global upper primitive
+coercivity, nontrivial cycle exclusion, Collatz, gravity/physical
+ER=EPR and RZ-R/RO-R/OT-08 remain OPEN. All carry retained.
