@@ -548,3 +548,19 @@ C≥q, F_e≤1/q for the declared decoder, unit-slope erased share leaks the
 first secret coordinate. Full native repair, temporal channel, cyclic area,
 source-specific sublinear recharge, physical ER=EPR and Hawking dynamics
 remain OPEN. No Collatz, normality, RO-R, OT-08 or RHB-R endpoint promoted.
+
+### 2026-12-30 — PRINCIPIA HORIZONTUM RECONSTRUCTIONIS
+[Manuscript](../../research/2026-12-30/principia_horizontum_reconstructionis/README.md)
+· [Claim ledger](../../research/2026-12-30/principia_horizontum_reconstructionis/CLAIMS.md).
+Additive #1201 child, #1196/#1198/#1200 read-only. PROVED raw and separately
+paid ternary source births, exact CRT-primary Gamma injection and Fourier-dual
+uniform character fiber with signed native phase and reversible N rail.
+Two birth fibers construct a full-deck coherent pad with declared Fourier
+preparation, not empirical raw uniformity; PF-3 persists. PROVED mixed-radix
+carry-gated perfect-tensor refinement, fixed-tree area increment k log 3, and
+four-sector old/new layer purity (q²+1)²/(4q⁴) in the gauge-fixed model.
+PROVED actual fixed-valuation PP mask channel, relative lattice correction
+capacity with censor, RAD signed contrast and complete marked RZ joint
+purity/entropy dynamics retaining raw and completed carry. Joint source-native
+intertwiner, fixed-source sublinear recharge, RZ-R, RO-R, OT-08, Collatz and
+physical ER=EPR/Hawking remain OPEN. No physical state inferred from integers.
