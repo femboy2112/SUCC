@@ -680,3 +680,23 @@ survivor excitation floors and sufficient finite signed mean hitting
 certificate, compulsory positive kick density. Fixed-source upper
 budget not established; no physical ER=EPR, gravity, independent
 new EPR, Collatz, RZ-R/RO-R/OT-08 endpoint. All carry retained.
+
+### 2026-12-31 — PRINCIPIA COERCIVITATIS VACUI
+[Manuscript](../../research/2026-12-31/principia_coercivitatis_vacui/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_coercivitatis_vacui/CLAIMS.md).
+Additive #1212 child. PROVED fixed-origin linear recharge envelope
+and exact harmonic/Euler finite part with rational log-clock
+cocycle and convergent relative-defect tail for every source;
+REFUTED finite relative defect as sufficient absolute exhaustion.
+PROVED native charge Dirichlet/Mellin and ordinary Abel zero
+strength iff merger, spectral trichotomy: merger=0, hypothetical
+escape [1,log2 3], nontrivial eventual cycle c>log2 3.
+PROVED live stripped-height log and reciprocal-pressure decomposition,
+escape reciprocal regularity Re(s)>0 and exact harmonic tail.
+Fixed-cut spectral strength invariant; all clock shift debt retained.
+Marked weighted RZ raw charge collisions, signed lag/exclusion
+ledger and exact finite unit-charge run; REFUTED zero pair current
+as zero budget using actual growth/vacuum aliases. Authenticated
+separate #307 Oily BBP comparison; no forced golden coefficient.
+Missing fixed-source upper coercivity, no universal Collatz,
+RZ-R/RO-R/OT-08, gravity or physical ER=EPR proof. All carry retained.
