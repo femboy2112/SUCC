@@ -661,3 +661,22 @@ native PP signed pair RZ currents and raw BBP Gamma affine rebasing.
 No joint physical source, fixed-source restricted decoder-cost or
 recharge bound, independent new EPR factors, Collatz, RZ-R/RO-R/OT-08,
 physical ER=EPR or gravity endpoint. All carry retained.
+
+### 2026-12-31 — PRINCIPIA RELAXATIONIS SPECTRALIS
+[Manuscript](../../research/2026-12-31/principia_relaxationis_spectralis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_relaxationis_spectralis/CLAIMS.md).
+Additive #1210 child. PROVED exact native vacuum-centered Gamma
+driven relaxation with q=3/4, signed carry and raw frames, maximal
+nontrivial vacuum run and explicit exit; exact common-minimum plus
+skew centered recharge telescope R_N>=N+1-b_0 on live prefixes.
+PROVED signed actual lag-one PP transfer and complete finite
+quadratic/L1, Laurent power and weighted lag identities with endpoints;
+native RZ pair congruence, anchor, chronology exclusions retained.
+REFUTED uniform finite silence-to-merger inference by unbounded
+finite aliases. PROVED finite liminf mean excitation iff eventual
+periodicity; summable state forcing compels merger. Exact certified
+finite basin H=4095 (2048 terminating traces); four necessary
+survivor excitation floors and sufficient finite signed mean hitting
+certificate, compulsory positive kick density. Fixed-source upper
+budget not established; no physical ER=EPR, gravity, independent
+new EPR, Collatz, RZ-R/RO-R/OT-08 endpoint. All carry retained.
