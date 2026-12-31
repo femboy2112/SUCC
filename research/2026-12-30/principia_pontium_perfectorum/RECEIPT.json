@@ -1,0 +1,885 @@
+{
+  "controls": {
+    "biased": {
+      "charge": "3/2",
+      "chi_square": "1/2",
+      "fidelity_lower": "2/3",
+      "fidelity_upper": "1",
+      "half_cut_purity": "1/6",
+      "half_cut_rank": 9,
+      "n": 6,
+      "purity": "1/2",
+      "rank": 3,
+      "trace_distance": "1/3"
+    },
+    "coherent": "1",
+    "conductor_collapse": [
+      {
+        "level": 2,
+        "moduli": [
+          3,
+          3
+        ],
+        "rail_digest": "fe4555669fd3399c5b3f1e1399711d015d7fe922f747be54a0db7ee9093011a2",
+        "stats": {
+          "charge": "675/169",
+          "chi_square": "506/169",
+          "fidelity_lower": "169/675",
+          "fidelity_upper": "1/3",
+          "half_cut_purity": "25/507",
+          "half_cut_rank": 27,
+          "n": 13,
+          "purity": "75/169",
+          "rank": 3,
+          "trace_distance": "82/117"
+        },
+        "witness_birth": 3
+      },
+      {
+        "level": 3,
+        "moduli": [
+          3,
+          9
+        ],
+        "rail_digest": "42cccda8f8b1b5023fc88bde0df5a817dadf360b2667525e98d3aadeee6dd325",
+        "stats": {
+          "charge": "729/169",
+          "chi_square": "560/169",
+          "fidelity_lower": "169/729",
+          "fidelity_upper": "7/27",
+          "half_cut_purity": "1/169",
+          "half_cut_rank": 189,
+          "n": 13,
+          "purity": "27/169",
+          "rank": 7,
+          "trace_distance": "20/27"
+        },
+        "witness_birth": 3
+      },
+      {
+        "level": 4,
+        "moduli": [
+          9,
+          9
+        ],
+        "rail_digest": "67ee0289606f590b67cb6a2ca1af8d669bbd796a599c07d32d3d7120b60b24ab",
+        "stats": {
+          "charge": "2835/169",
+          "chi_square": "2666/169",
+          "fidelity_lower": "169/2835",
+          "fidelity_upper": "2/27",
+          "half_cut_purity": "35/13689",
+          "half_cut_rank": 486,
+          "n": 13,
+          "purity": "35/169",
+          "rank": 6,
+          "trace_distance": "25/27"
+        },
+        "witness_birth": 6
+      },
+      {
+        "level": 5,
+        "moduli": [
+          9,
+          27
+        ],
+        "rail_digest": "ed4d483e9763c65bb78015de62ecfb1a25b596c25f3598691ce41ecc0503e7c3",
+        "stats": {
+          "charge": "5103/169",
+          "chi_square": "4934/169",
+          "fidelity_lower": "169/5103",
+          "fidelity_upper": "10/243",
+          "half_cut_purity": "7/13689",
+          "half_cut_rank": 2430,
+          "n": 13,
+          "purity": "21/169",
+          "rank": 10,
+          "trace_distance": "233/243"
+        },
+        "witness_birth": 6
+      },
+      {
+        "level": 6,
+        "moduli": [
+          27,
+          27
+        ],
+        "rail_digest": "ab8f5bb9b6eb50fbd044085b383f050fca5b1a75fed256b2646918e263fbe2c3",
+        "stats": {
+          "charge": "19683/169",
+          "chi_square": "19514/169",
+          "fidelity_lower": "169/19683",
+          "fidelity_upper": "1/81",
+          "half_cut_purity": "1/4563",
+          "half_cut_rank": 6561,
+          "n": 13,
+          "purity": "27/169",
+          "rank": 9,
+          "trace_distance": "80/81"
+        },
+        "witness_birth": 24
+      }
+    ],
+    "dephased": "1/3"
+  },
+  "native": {
+    "6": {
+      "B": 64,
+      "H": 1,
+      "L": 4,
+      "M": 16,
+      "decks": {
+        "1": {
+          "cells": 16,
+          "deck": [
+            1,
+            3
+          ],
+          "max_charge": "3",
+          "mean_charge": "33/16",
+          "min_charge": "3/2",
+          "min_fidelity_lower": "1/3",
+          "pair_digest": "870b7b69a36527aa9dacef682a96d34c6b887a796b68b816054ee4ac43c39271",
+          "pairs": 48,
+          "radical": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "rail_digest": "7e3dfc563986389608d5b1f30356b9740627248e90ea07c4978b773f2affc2e6"
+        },
+        "2": {
+          "cells": 16,
+          "deck": [
+            3,
+            3
+          ],
+          "max_charge": "9",
+          "mean_charge": "99/16",
+          "min_charge": "9/2",
+          "min_fidelity_lower": "1/9",
+          "pair_digest": "870b7b69a36527aa9dacef682a96d34c6b887a796b68b816054ee4ac43c39271",
+          "pairs": 48,
+          "radical": [
+            [
+              0,
+              0
+            ]
+          ],
+          "rail_digest": "90951563a0710a344aab9f63dda5f0d6792a7adff60ea2478c9da35eb9edc21e"
+        },
+        "3": {
+          "cells": 16,
+          "deck": [
+            3,
+            9
+          ],
+          "max_charge": "135/8",
+          "mean_charge": "1161/128",
+          "min_charge": "27/4",
+          "min_fidelity_lower": "8/135",
+          "pair_digest": "870b7b69a36527aa9dacef682a96d34c6b887a796b68b816054ee4ac43c39271",
+          "pairs": 48,
+          "radical": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "rail_digest": "d345d3643c30f2e1c06319341f286c3986799195751f5ffda61322d1c5aab9fa"
+        },
+        "4": {
+          "cells": 16,
+          "deck": [
+            9,
+            9
+          ],
+          "max_charge": "405/8",
+          "mean_charge": "3483/128",
+          "min_charge": "81/4",
+          "min_fidelity_lower": "8/405",
+          "pair_digest": "870b7b69a36527aa9dacef682a96d34c6b887a796b68b816054ee4ac43c39271",
+          "pairs": 48,
+          "radical": [
+            [
+              0,
+              0
+            ]
+          ],
+          "rail_digest": "1f1a8fe5824a9e8650d7098d1fbd93fa344e175b6e059749cd4096bb66c1a6f2"
+        }
+      },
+      "dyadic_debt": [
+        "5/8",
+        "7/8",
+        "21/16",
+        "9/4",
+        "17/4"
+      ],
+      "dyadic_full": [
+        "1",
+        "81/64",
+        "25/16",
+        "5/2",
+        "9/2"
+      ],
+      "dyadic_long": [
+        "3/8",
+        "25/64",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "source_digest": "9defc6cc488efde0b65c7e71b3bfb57e1a6dd6661b877d6cb049405624d6797e"
+    },
+    "7": {
+      "B": 128,
+      "H": 1,
+      "L": 8,
+      "M": 16,
+      "decks": {
+        "1": {
+          "cells": 16,
+          "deck": [
+            1,
+            3
+          ],
+          "max_charge": "75/32",
+          "mean_charge": "465/256",
+          "min_charge": "3/2",
+          "min_fidelity_lower": "32/75",
+          "pair_digest": "f92c77ce078be1506a47489acf1834570900dcc8f51029334802e830580ef936",
+          "pairs": 336,
+          "radical": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "rail_digest": "ccb4b72947842c6e6cffb1b121d7a02c23f9fb3c9181030ea3ec8ddbc5863284"
+        },
+        "2": {
+          "cells": 16,
+          "deck": [
+            3,
+            3
+          ],
+          "max_charge": "225/32",
+          "mean_charge": "1395/256",
+          "min_charge": "9/2",
+          "min_fidelity_lower": "32/225",
+          "pair_digest": "f92c77ce078be1506a47489acf1834570900dcc8f51029334802e830580ef936",
+          "pairs": 336,
+          "radical": [
+            [
+              0,
+              0
+            ]
+          ],
+          "rail_digest": "89d9972f438eb3cde54f3f4e96d78b76fd695ba17e738efb9f1b609492974138"
+        },
+        "3": {
+          "cells": 16,
+          "deck": [
+            3,
+            9
+          ],
+          "max_charge": "297/32",
+          "mean_charge": "459/64",
+          "min_charge": "81/16",
+          "min_fidelity_lower": "32/297",
+          "pair_digest": "f92c77ce078be1506a47489acf1834570900dcc8f51029334802e830580ef936",
+          "pairs": 336,
+          "radical": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "rail_digest": "b18c826e7e95b85d9438e7799c497ca93b7912ef790676f8cdee407864cbd760"
+        },
+        "4": {
+          "cells": 16,
+          "deck": [
+            9,
+            9
+          ],
+          "max_charge": "891/32",
+          "mean_charge": "1377/64",
+          "min_charge": "243/16",
+          "min_fidelity_lower": "32/891",
+          "pair_digest": "f92c77ce078be1506a47489acf1834570900dcc8f51029334802e830580ef936",
+          "pairs": 336,
+          "radical": [
+            [
+              0,
+              0
+            ]
+          ],
+          "rail_digest": "5f0937c0a80933e8da9d19e28e7c98ac428363eff3009670c3b13214e9ac13a9"
+        }
+      },
+      "dyadic_debt": [
+        "11/32",
+        "119/256",
+        "11/16",
+        "77/64",
+        "67/32"
+      ],
+      "dyadic_full": [
+        "1",
+        "73/64",
+        "85/64",
+        "119/64",
+        "11/4"
+      ],
+      "dyadic_long": [
+        "21/32",
+        "173/256",
+        "41/64",
+        "21/32",
+        "21/32"
+      ],
+      "source_digest": "05e61c32ccd3a89cae1b0f3e589aa8e987defe73e0bc1c12166435569e857b8c"
+    },
+    "9": {
+      "B": 512,
+      "H": 2,
+      "L": 16,
+      "M": 256,
+      "decks": {
+        "1": {
+          "cells": 32,
+          "deck": [
+            1,
+            3
+          ],
+          "max_charge": "3",
+          "mean_charge": "7311/4096",
+          "min_charge": "147/128",
+          "min_fidelity_lower": "1/3",
+          "pair_digest": "d8e1b3d9f3954e196ceb981970ada315709d72448ac65536abc13aed7d06f687",
+          "pairs": 2912,
+          "radical": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "rail_digest": "47d5f2854da9fe2b785a9204c2d5f18491a061bdc1186821d97a60e057d3e816"
+        },
+        "2": {
+          "cells": 32,
+          "deck": [
+            3,
+            3
+          ],
+          "max_charge": "9",
+          "mean_charge": "21933/4096",
+          "min_charge": "441/128",
+          "min_fidelity_lower": "1/9",
+          "pair_digest": "d8e1b3d9f3954e196ceb981970ada315709d72448ac65536abc13aed7d06f687",
+          "pairs": 2912,
+          "radical": [
+            [
+              0,
+              0
+            ]
+          ],
+          "rail_digest": "469b9fee28b1a624356b73abf78abbfe0a14de4c8726ef0fb7f177d5d0eb6e7c"
+        },
+        "3": {
+          "cells": 32,
+          "deck": [
+            3,
+            9
+          ],
+          "max_charge": "459/32",
+          "mean_charge": "25245/4096",
+          "min_charge": "135/32",
+          "min_fidelity_lower": "32/459",
+          "pair_digest": "d8e1b3d9f3954e196ceb981970ada315709d72448ac65536abc13aed7d06f687",
+          "pairs": 2912,
+          "radical": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "rail_digest": "cbc351381cd64ffe5c23281ad14431ca8ea8c29efeda9260b09d3953859d8412"
+        },
+        "4": {
+          "cells": 32,
+          "deck": [
+            9,
+            9
+          ],
+          "max_charge": "1377/32",
+          "mean_charge": "75735/4096",
+          "min_charge": "405/32",
+          "min_fidelity_lower": "32/1377",
+          "pair_digest": "d8e1b3d9f3954e196ceb981970ada315709d72448ac65536abc13aed7d06f687",
+          "pairs": 2912,
+          "radical": [
+            [
+              0,
+              0
+            ]
+          ],
+          "rail_digest": "cea1c2a694ed6ab5ac7c15e4bd190a696b0f2138be2c3fdb425e12f4d8fbff35"
+        }
+      },
+      "dyadic_debt": [
+        "37/128",
+        "713/2048",
+        "121/256",
+        "187/256",
+        "311/256",
+        "35/16",
+        "131/32",
+        "65/8",
+        "129/8"
+      ],
+      "dyadic_full": [
+        "1",
+        "277/256",
+        "1223/1024",
+        "91/64",
+        "243/128",
+        "355/128",
+        "149/32",
+        "271/32",
+        "131/8"
+      ],
+      "dyadic_long": [
+        "91/128",
+        "1503/2048",
+        "739/1024",
+        "177/256",
+        "175/256",
+        "75/128",
+        "9/16",
+        "11/32",
+        "1/4"
+      ],
+      "source_digest": "0117946996fe0078ea6b215ede5e6989002638f6f9bc6f34740b1b75f4c6d115"
+    }
+  },
+  "networks": [
+    {
+      "all_cuts": 16,
+      "bell_projection_norm2": "1",
+      "boundary": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "cut_digest": "a2072a784376d249341cb17e035174059474abcd36825af0e6152dd4ab3a6bb1",
+      "cut_hist": {
+        "0": 2,
+        "1": 8,
+        "2": 6
+      },
+      "exact_phase_checks": 16,
+      "mark_digest": "f2c5cb1b51203d79e06a640eb1aeb0bcd96cce5d84e7699578e1d83b3ae96756",
+      "recovered_splits": 4,
+      "rows": 9,
+      "tree": {
+        "edges": [],
+        "nodes": 1
+      }
+    },
+    {
+      "all_cuts": 64,
+      "bell_projection_norm2": "1/9",
+      "boundary": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "cut_digest": "a94b31e23ed67c337075eef24760476a85a83cd104e33b6fcbc5473a41529248",
+      "cut_hist": {
+        "0": 2,
+        "1": 14,
+        "2": 30,
+        "3": 18
+      },
+      "exact_phase_checks": 64,
+      "mark_digest": "d652e1e2354377a06bd3cb31fb90f88f71d67d269fb4aaf1034ef8ed0cace982",
+      "recovered_splits": 7,
+      "rows": 27,
+      "tree": {
+        "edges": [
+          [
+            0,
+            2,
+            1,
+            1
+          ]
+        ],
+        "nodes": 2
+      }
+    },
+    {
+      "all_cuts": 256,
+      "bell_projection_norm2": "1/81",
+      "boundary": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "cut_digest": "97aa53473e6750f8bfd4d62698366ad80a02ac23203312acdd304f41b368996c",
+      "cut_hist": {
+        "0": 2,
+        "1": 20,
+        "2": 72,
+        "3": 108,
+        "4": 54
+      },
+      "exact_phase_checks": 256,
+      "mark_digest": "023f32f4fbfabc2b88720c068182aae6c0c52df7aa39c2927efd8494edfce3c6",
+      "recovered_splits": 10,
+      "rows": 81,
+      "tree": {
+        "edges": [
+          [
+            0,
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            2,
+            2
+          ]
+        ],
+        "nodes": 3
+      }
+    },
+    {
+      "all_cuts": 1024,
+      "bell_projection_norm2": "1/729",
+      "boundary": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "cut_digest": "d8d08d96eb7b4c9283c9d4c0f945db92634c91d7e1ac6e0559a5266f57ebfbd5",
+      "cut_hist": {
+        "0": 2,
+        "1": 26,
+        "2": 132,
+        "3": 324,
+        "4": 378,
+        "5": 162
+      },
+      "exact_phase_checks": 62,
+      "mark_digest": "107b85853b5c362da28de2bace32089603ae68eb9827e19b12bec2325aca1a91",
+      "recovered_splits": 13,
+      "rows": 243,
+      "tree": {
+        "edges": [
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            3,
+            0
+          ]
+        ],
+        "nodes": 4
+      }
+    },
+    {
+      "all_cuts": 1024,
+      "bell_projection_norm2": "1/729",
+      "boundary": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "cut_digest": "41bd2fed667a87728523556751feb54b7ea53a20e59de3c565c31a910819bc7a",
+      "cut_hist": {
+        "0": 2,
+        "1": 26,
+        "2": 132,
+        "3": 324,
+        "4": 378,
+        "5": 162
+      },
+      "exact_phase_checks": 62,
+      "mark_digest": "9a45c8e5fb199e909e6d20d254e544a9c74a0af4de571ad98310737afdb9187f",
+      "recovered_splits": 13,
+      "rows": 243,
+      "tree": {
+        "edges": [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            3,
+            2
+          ]
+        ],
+        "nodes": 4
+      }
+    }
+  ],
+  "ping_pong": [
+    {
+      "correction": "1",
+      "mark_digest": "b91aae1c3a66df08337b757eb73f4374adcd699f5f92256090f11d6458ab52fa",
+      "recharge": 0,
+      "signed_loss": 0,
+      "source": 1,
+      "tape_digest": "a92295fea32c006ebf69f00fb9dbbbb8a2d70b22998b06ae79fca76989344a48",
+      "turn_digest": "97304c5c651a3f74b8a2816abbf5f05abbbe7794261038b159a5ace1a6a23c53"
+    },
+    {
+      "correction": "-4/3",
+      "mark_digest": "3e65d1f062bc67c5f70afd1b735a32d7a4d45f3bbaabfd8910770681831017bd",
+      "recharge": 2,
+      "signed_loss": 1,
+      "source": 3,
+      "tape_digest": "74221d9452186b41b771aa8cdf23aa79d577391f562e4d5caf1e29dc6f9e4a4c",
+      "turn_digest": "d48753b1df64356d142ea2e8e11e8999427384d602d42a2d7f6dd4d4861d26f6"
+    },
+    {
+      "correction": "-2251799813685248/85103658213398501607",
+      "mark_digest": "79f15f8da12041b1499da997e1118536d7aca8620d9f80ede9a11a52ec2671b4",
+      "recharge": 51,
+      "signed_loss": 40,
+      "source": 27,
+      "tape_digest": "a26a32365470e0d6dacf3d4ea462087449ecfc77f49a8bd96c0739f321e68c74",
+      "turn_digest": "f3f2c58be3396f35b39fcf81e060f31383ea9863ae462be35b022a2456f412ea"
+    },
+    {
+      "correction": "-2361183241434822606848/1398908223082134715971716295633",
+      "mark_digest": "8c4d22de13c1a818920dd930eb6b092a7e286796132cec871f5242a60b461a74",
+      "recharge": 71,
+      "signed_loss": 61,
+      "source": 703,
+      "tape_digest": "8529500436f735e818fff17bd995c4ba65179ef066a21a70fca76a31e9e0256f",
+      "turn_digest": "1bddd140e919ea0e240904d2399e65846fe114fec44eda91935884a2c0cde8e7"
+    },
+    {
+      "correction": "-316912650057057350374175801344/186386933891490209301580928070249338274861",
+      "mark_digest": "fa28604ac89631a2e3a45380ca24e07594af75e230f36589167fea4ff2afa9a6",
+      "recharge": 98,
+      "signed_loss": 80,
+      "source": 10087,
+      "tape_digest": "8460e14aa4d007e9b3f44b2beffd6f37c78d965fb91b07eb7f86fb8924215d68",
+      "turn_digest": "9dec0c7119575e1bc8bca3469d1dc97c0e1fbf65c33435e80897580d97b6a263"
+    }
+  ]
+}
