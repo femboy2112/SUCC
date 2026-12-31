@@ -4,6 +4,10 @@
 
 Status applies to **the stated implication on its declared domain**. A check of an example is TESTED MODEL. PROVED LOCAL means a paper derivation, potentially with named classical inputs or an exact finite certificate. Formal coverage is limited to the named declarations. Imported claims keep their own provenance. In particular the words “proved” inside the 119 intake PRs remain donor labels unless a specific argument is checked here. No assertion of publication priority.
 
+## Applied-frame differential — 2026-12-30 (additive research packet)
+
+[PRINCIPIA DIFFERENTIALIS OBSERVATORIS](../../research/2026-12-30/principia_differentialis_observatoris/README.md) develops the first jet, coupled invisible kernels and exact innovation, discrete pair/edge calculus, CRT winding, Collatz branch differential and native four-lane Gamma transport (DO-01–07, CLASSICAL / PROVED LOCAL on their declared domains). [Claim ledger and validation](../../research/2026-12-30/principia_differentialis_observatoris/CLAIMS.md). DO-08 is an untested learning-geometry proposal. Uniform fixed-source rigidity, Collatz, π normality and RH remain OPEN. This packet uses Main 52ae61d as its base and cites related unmerged donors only as context.
+
 ## Current frontier
 
 * **Collatz is OPEN.** For distinct consecutive odd states above a floor the selected occupation proof controls the full correction product. For a least exceptional positive odd source at least $2^{70}$ strict coefficient crossings through the first repeat must be at least 12 steps apart. The reciprocal sum of distinct consecutive odd states above this floor is less than 0.149043106. [ASC-F6](SUFFIX.md) reduces a gap of 12 to 602 possible ordered words. Each resists every fixed additional lookback in suitable local realizations. Crossing need never occur on a prescribed finite window. The source-height divergence required by #1133 RC-03 is still open.
