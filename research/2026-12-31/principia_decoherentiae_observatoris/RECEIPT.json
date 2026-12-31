@@ -1,0 +1,5663 @@
+{
+  "cohorts": [
+    {
+      "common_rank": 4,
+      "conditional_purity": "1/2",
+      "conditional_rank": 2,
+      "joint_rank": 8,
+      "observation_rank": 4,
+      "target_rank": 8
+    },
+    {
+      "common_rank": 4,
+      "conditional_purity": "1/4",
+      "conditional_rank": 4,
+      "joint_rank": 48,
+      "observation_rank": 12,
+      "target_rank": 16
+    },
+    {
+      "common_rank": 3,
+      "conditional_purity": "1/3",
+      "conditional_rank": 3,
+      "joint_rank": 18,
+      "observation_rank": 6,
+      "target_rank": 9
+    },
+    {
+      "common_rank": 6,
+      "conditional_purity": "1/4",
+      "conditional_rank": 4,
+      "joint_rank": 72,
+      "observation_rank": 18,
+      "target_rank": 24
+    },
+    {
+      "common_rank": 7,
+      "conditional_purity": "1/3",
+      "conditional_rank": 3,
+      "joint_rank": 42,
+      "observation_rank": 14,
+      "target_rank": 21
+    }
+  ],
+  "native_sources": [
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            20,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              14
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            20,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              15
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            13,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              1,
+              14
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              154,
+              175
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            20,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              14
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            20,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              15
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "81d41336cb48e2b834ee8341f4e328582920c2b8688f6e82aa2e85054a066521",
+      "exact_decoded_origin": 1,
+      "exact_decoder_mode": "exact fixed-point difference",
+      "first_nonzero": null,
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            6,
+            15
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 10,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            8,
+            29
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 21,
+      "required_origin_dyadic_depth": 22,
+      "seed": 1,
+      "separately_anchored_modular_word": true,
+      "source_digest": "d1bd9a39d553e0592d01ceb6e69daa774e765ea55903d1e5fc8258407ee27403",
+      "turns": 6,
+      "valuation_sum": 14
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            32,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              20
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            32,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              21
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            25,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              1,
+              20
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              142,
+              181
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            32,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              20
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            32,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              21
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "22b92af148d34ac9d261a32196a9a64a9740506d2950adb0c8106228645a1869",
+      "exact_decoded_origin": 1,
+      "exact_decoder_mode": "exact fixed-point difference",
+      "first_nonzero": null,
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            6,
+            21
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 10,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            8,
+            47
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 35,
+      "required_origin_dyadic_depth": 34,
+      "seed": 1,
+      "separately_anchored_modular_word": true,
+      "source_digest": "409ca3f8f4d82eb10512e392df41a747167085f9916051ceb37051ae8f14237c",
+      "turns": 12,
+      "valuation_sum": 26
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            56,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              32
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            56,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              33
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            49,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              1,
+              32
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              118,
+              193
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            56,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              32
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            56,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              33
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "a9063769cd2c3703607bffd125b85d74fcc63fd8fd616f73d7b7884dd995620d",
+      "exact_decoded_origin": 1,
+      "exact_decoder_mode": "exact fixed-point difference",
+      "first_nonzero": null,
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            6,
+            33
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 10,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            8,
+            83
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 61,
+      "required_origin_dyadic_depth": 58,
+      "seed": 1,
+      "separately_anchored_modular_word": true,
+      "source_digest": "4403d293f57f5b36b2063b8e3032c4299ceb9adfb5a08719979480f082f74df9",
+      "turns": 24,
+      "valuation_sum": 50
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            21,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              14
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            21,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              15
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            14,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              1,
+              14
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              153,
+              175
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            21,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              14
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            21,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              15
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "a0a1f5fdf755cdf8921a07c7af4c0825c2eb90a2cca1e467985792b2d9b973de",
+      "exact_decoded_origin": 3,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        1,
+        -14
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            6,
+            15
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 10,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            8,
+            30
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 115,
+      "required_origin_dyadic_depth": 23,
+      "seed": 3,
+      "separately_anchored_modular_word": false,
+      "source_digest": "380b940854a53adc7d37be2dfc79e745c5a9da7d3823f5fbaeff948a63c79c2b",
+      "turns": 6,
+      "valuation_sum": 15
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            33,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              20
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            33,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              21
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            26,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              1,
+              20
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              141,
+              181
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            33,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              20
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            33,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              21
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "6569edd72bb7b49646fb89b3e47a70d527aea57c3cf73d74e90b992d5084d327",
+      "exact_decoded_origin": 3,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        1,
+        -14
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            6,
+            21
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 10,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            8,
+            48
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 357,
+      "required_origin_dyadic_depth": 35,
+      "seed": 3,
+      "separately_anchored_modular_word": false,
+      "source_digest": "58ed5840e5f61ee3f29f94545e9596bd01f7d3b0546343c8faa7ab43fa46732f",
+      "turns": 12,
+      "valuation_sum": 27
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            57,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              32
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            57,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              33
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            50,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              1,
+              32
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              117,
+              193
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            57,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              32
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            57,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              33
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "f3ce9e1716ad71671cb993b6cced5980e4fc28920423da1a5259c113b7a774a1",
+      "exact_decoded_origin": 3,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        1,
+        -14
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            6,
+            33
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 10,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            8,
+            84
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 1271,
+      "required_origin_dyadic_depth": 59,
+      "seed": 3,
+      "separately_anchored_modular_word": false,
+      "source_digest": "5124e095d560d8a2427c0159dee23a9475f10e6188a4bb3669eb2ac20d18f235",
+      "turns": 24,
+      "valuation_sum": 51
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            22,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              14
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            22,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              15
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              1,
+              14
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              152,
+              175
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            22,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              14
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            22,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              15
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "19234f2ebcc4fb2ced289d9bf711ae2c46378884d9513d5d279e8b3d33a5f773",
+      "exact_decoded_origin": 5,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        1,
+        12
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            6,
+            15
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 10,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            8,
+            31
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 107,
+      "required_origin_dyadic_depth": 24,
+      "seed": 5,
+      "separately_anchored_modular_word": false,
+      "source_digest": "c3a29ba2eff9d79778d56e208e85ac83b5966804a03a6c32ea765d08096cb9d6",
+      "turns": 6,
+      "valuation_sum": 16
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            34,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              20
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            34,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              21
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            27,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              1,
+              20
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              140,
+              181
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            34,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              20
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            34,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              21
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "1b436e378b3f2cf5330000e38210bb0d066578050add0e4788fc6ae1cd9301ca",
+      "exact_decoded_origin": 5,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        1,
+        12
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            6,
+            21
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 10,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            8,
+            49
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 349,
+      "required_origin_dyadic_depth": 36,
+      "seed": 5,
+      "separately_anchored_modular_word": false,
+      "source_digest": "dd2201cc88909b2dd08c04d672f9a8369bf1d575bee4314c4b89cca2430596b5",
+      "turns": 12,
+      "valuation_sum": 28
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            58,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              32
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            58,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              33
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            51,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              1,
+              32
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              116,
+              193
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            58,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              8,
+              32
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            58,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              6,
+              33
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "f0c1dcf601bd02c6beab2e4dfc30d606a427cfac35e47d52b542422d0c04a8f1",
+      "exact_decoded_origin": 5,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        1,
+        12
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            6,
+            33
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 10,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            8,
+            85
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 1263,
+      "required_origin_dyadic_depth": 60,
+      "seed": 5,
+      "separately_anchored_modular_word": false,
+      "source_digest": "9025af82382265fdd4710dd11f9c45ef908c52f2eb859d163466d553a99c812c",
+      "turns": 24,
+      "valuation_sum": 52
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            161,
+            161
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              161,
+              161
+            ],
+            "paid_terminal_exponents": [
+              8,
+              14
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            121,
+            121
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              121,
+              121
+            ],
+            "paid_terminal_exponents": [
+              6,
+              15
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            161,
+            161
+          ],
+          "paid_origin_exponents": [
+            8,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              161,
+              161
+            ],
+            "paid_terminal_exponents": [
+              1,
+              14
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            121,
+            121
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              121,
+              121
+            ],
+            "paid_terminal_exponents": [
+              159,
+              175
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            161,
+            161
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              161,
+              161
+            ],
+            "paid_terminal_exponents": [
+              8,
+              14
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            121,
+            121
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              121,
+              121
+            ],
+            "paid_terminal_exponents": [
+              6,
+              15
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "05e778cca2463b41debee13bd2d2bcd01e55abdb5221ba89ba3d832bb486f507",
+      "exact_decoded_origin": 27,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        1,
+        -2
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            121,
+            121
+          ],
+          "paid_terminal_exponents": [
+            6,
+            15
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 10,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            121,
+            121
+          ],
+          "paid_terminal_exponents": [
+            8,
+            24
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 47,
+      "required_origin_dyadic_depth": 17,
+      "seed": 27,
+      "separately_anchored_modular_word": false,
+      "source_digest": "c8e3c680a9520a34215c56b666a05d5c9fc41f495e5b1a8fecd1a84f8ae64809",
+      "turns": 6,
+      "valuation_sum": 9
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            233,
+            233
+          ],
+          "paid_origin_exponents": [
+            24,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              233,
+              233
+            ],
+            "paid_terminal_exponents": [
+              8,
+              20
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            175,
+            175
+          ],
+          "paid_origin_exponents": [
+            24,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              175,
+              175
+            ],
+            "paid_terminal_exponents": [
+              6,
+              21
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            233,
+            233
+          ],
+          "paid_origin_exponents": [
+            17,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              233,
+              233
+            ],
+            "paid_terminal_exponents": [
+              1,
+              20
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            175,
+            175
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              175,
+              175
+            ],
+            "paid_terminal_exponents": [
+              150,
+              181
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            233,
+            233
+          ],
+          "paid_origin_exponents": [
+            24,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              233,
+              233
+            ],
+            "paid_terminal_exponents": [
+              8,
+              20
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            175,
+            175
+          ],
+          "paid_origin_exponents": [
+            24,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              175,
+              175
+            ],
+            "paid_terminal_exponents": [
+              6,
+              21
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "1548316636dd0407176ffa9ef16bb1e253a65a257799d42d9c0a2f00011d5117",
+      "exact_decoded_origin": 27,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        1,
+        -2
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            175,
+            175
+          ],
+          "paid_terminal_exponents": [
+            6,
+            21
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 10,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            175,
+            175
+          ],
+          "paid_terminal_exponents": [
+            8,
+            39
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 229,
+      "required_origin_dyadic_depth": 26,
+      "seed": 27,
+      "separately_anchored_modular_word": false,
+      "source_digest": "ee4eae4b648ac18ca55308c54ea5a5c71a0e9cb9d12c8c78ae7607e4fbec5106",
+      "turns": 12,
+      "valuation_sum": 18
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            223,
+            479
+          ],
+          "paid_origin_exponents": [
+            42,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              223,
+              479
+            ],
+            "paid_terminal_exponents": [
+              8,
+              32
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            207,
+            719
+          ],
+          "paid_origin_exponents": [
+            42,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              207,
+              719
+            ],
+            "paid_terminal_exponents": [
+              7,
+              33
+            ],
+            "rank": 2,
+            "remaining_exponents": [
+              1,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            223,
+            479
+          ],
+          "paid_origin_exponents": [
+            35,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              223,
+              479
+            ],
+            "paid_terminal_exponents": [
+              1,
+              32
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            207,
+            719
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              207,
+              719
+            ],
+            "paid_terminal_exponents": [
+              133,
+              193
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            223,
+            479
+          ],
+          "paid_origin_exponents": [
+            42,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              223,
+              479
+            ],
+            "paid_terminal_exponents": [
+              8,
+              32
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            207,
+            719
+          ],
+          "paid_origin_exponents": [
+            42,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              207,
+              719
+            ],
+            "paid_terminal_exponents": [
+              7,
+              33
+            ],
+            "rank": 2,
+            "remaining_exponents": [
+              1,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "9a747136657949458dfe5e08349913564ebfc6a55ef4c005f5db610f73c0ad73",
+      "exact_decoded_origin": 27,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        1,
+        -2
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 1,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 1,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            207,
+            719
+          ],
+          "paid_terminal_exponents": [
+            7,
+            33
+          ],
+          "rank": 2,
+          "remaining_exponents": [
+            1,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 9,
+          "known": 1,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            207,
+            719
+          ],
+          "paid_terminal_exponents": [
+            8,
+            68
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 927,
+      "required_origin_dyadic_depth": 43,
+      "seed": 27,
+      "separately_anchored_modular_word": false,
+      "source_digest": "9e72a8b4135c13081e55dc5321c1db6662905abe1d8ec890152a897c39f75b9b",
+      "turns": 24,
+      "valuation_sum": 35
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            169,
+            4009
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              169,
+              4009
+            ],
+            "paid_terminal_exponents": [
+              8,
+              14
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            191,
+            3007
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              191,
+              3007
+            ],
+            "paid_terminal_exponents": [
+              6,
+              15
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            169,
+            4009
+          ],
+          "paid_origin_exponents": [
+            8,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              169,
+              4009
+            ],
+            "paid_terminal_exponents": [
+              1,
+              14
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            191,
+            3007
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              191,
+              3007
+            ],
+            "paid_terminal_exponents": [
+              159,
+              175
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            169,
+            4009
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              169,
+              4009
+            ],
+            "paid_terminal_exponents": [
+              8,
+              14
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            191,
+            3007
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              191,
+              3007
+            ],
+            "paid_terminal_exponents": [
+              6,
+              15
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "44b4c6aeb3ed25fb22dc5c72487b865b93114ee375c552bc2a51e3bbaf9167f6",
+      "exact_decoded_origin": 703,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        5,
+        -32
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            191,
+            3007
+          ],
+          "paid_terminal_exponents": [
+            6,
+            15
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 10,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            191,
+            3007
+          ],
+          "paid_terminal_exponents": [
+            8,
+            24
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 43,
+      "required_origin_dyadic_depth": 17,
+      "seed": 703,
+      "separately_anchored_modular_word": false,
+      "source_digest": "c3a63a67eed66c487bf445d8e385576016b2aad36a8e83008e6371e3fbf0261b",
+      "turns": 6,
+      "valuation_sum": 9
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            57,
+            3158
+          ],
+          "paid_origin_exponents": [
+            22,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              57,
+              3158
+            ],
+            "paid_terminal_exponents": [
+              8,
+              20
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            235,
+            4009
+          ],
+          "paid_origin_exponents": [
+            22,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              235,
+              4009
+            ],
+            "paid_terminal_exponents": [
+              6,
+              21
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            57,
+            3158
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              57,
+              3158
+            ],
+            "paid_terminal_exponents": [
+              1,
+              20
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            235,
+            4009
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              235,
+              4009
+            ],
+            "paid_terminal_exponents": [
+              152,
+              181
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            57,
+            3158
+          ],
+          "paid_origin_exponents": [
+            22,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              57,
+              3158
+            ],
+            "paid_terminal_exponents": [
+              8,
+              20
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            235,
+            4009
+          ],
+          "paid_origin_exponents": [
+            22,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              235,
+              4009
+            ],
+            "paid_terminal_exponents": [
+              6,
+              21
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "238e9f915da5c866c7d690a09e617e8921b69cedf2b0053c905b1efa1980057f",
+      "exact_decoded_origin": 703,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        5,
+        -32
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            235,
+            4009
+          ],
+          "paid_terminal_exponents": [
+            6,
+            21
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 10,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            235,
+            4009
+          ],
+          "paid_terminal_exponents": [
+            8,
+            37
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 119,
+      "required_origin_dyadic_depth": 24,
+      "seed": 703,
+      "separately_anchored_modular_word": false,
+      "source_digest": "fae6c164023ca27d4b7801c4579d58413e773438e2ee560279bc10a78475e324",
+      "turns": 12,
+      "valuation_sum": 16
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            159,
+            5791
+          ],
+          "paid_origin_exponents": [
+            43,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              159,
+              5791
+            ],
+            "paid_terminal_exponents": [
+              8,
+              32
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            239,
+            2126
+          ],
+          "paid_origin_exponents": [
+            43,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              239,
+              2126
+            ],
+            "paid_terminal_exponents": [
+              7,
+              33
+            ],
+            "rank": 2,
+            "remaining_exponents": [
+              1,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            159,
+            5791
+          ],
+          "paid_origin_exponents": [
+            36,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              159,
+              5791
+            ],
+            "paid_terminal_exponents": [
+              1,
+              32
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            239,
+            2126
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              239,
+              2126
+            ],
+            "paid_terminal_exponents": [
+              132,
+              193
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            159,
+            5791
+          ],
+          "paid_origin_exponents": [
+            43,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              159,
+              5791
+            ],
+            "paid_terminal_exponents": [
+              8,
+              32
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            239,
+            2126
+          ],
+          "paid_origin_exponents": [
+            43,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              239,
+              2126
+            ],
+            "paid_terminal_exponents": [
+              7,
+              33
+            ],
+            "rank": 2,
+            "remaining_exponents": [
+              1,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "a115be6d9c30b2aa79fbd8a8773f2835932777e845c4dc2928fc02cd15836d1f",
+      "exact_decoded_origin": 703,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        5,
+        -32
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 1,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 1,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            239,
+            2126
+          ],
+          "paid_terminal_exponents": [
+            7,
+            33
+          ],
+          "rank": 2,
+          "remaining_exponents": [
+            1,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 9,
+          "known": 1,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            239,
+            2126
+          ],
+          "paid_terminal_exponents": [
+            8,
+            69
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 835,
+      "required_origin_dyadic_depth": 44,
+      "seed": 703,
+      "separately_anchored_modular_word": false,
+      "source_digest": "e071db130d90a9a248a1fa3b2339bc55761baefefb7195d50b9332c9ef67b6ee",
+      "turns": 24,
+      "valuation_sum": 36
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            111,
+            4967
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              111,
+              4967
+            ],
+            "paid_terminal_exponents": [
+              8,
+              14
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            167,
+            890
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              167,
+              890
+            ],
+            "paid_terminal_exponents": [
+              7,
+              15
+            ],
+            "rank": 2,
+            "remaining_exponents": [
+              1,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            111,
+            4967
+          ],
+          "paid_origin_exponents": [
+            8,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              111,
+              4967
+            ],
+            "paid_terminal_exponents": [
+              1,
+              14
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            167,
+            890
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              167,
+              890
+            ],
+            "paid_terminal_exponents": [
+              160,
+              175
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            111,
+            4967
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              111,
+              4967
+            ],
+            "paid_terminal_exponents": [
+              8,
+              14
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            167,
+            890
+          ],
+          "paid_origin_exponents": [
+            15,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              167,
+              890
+            ],
+            "paid_terminal_exponents": [
+              7,
+              15
+            ],
+            "rank": 2,
+            "remaining_exponents": [
+              1,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "66018a441cf9ff683978bc80ec7c0b131cc6c8cc0d3aa12816702289aaf79ca9",
+      "exact_decoded_origin": 10087,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        2,
+        -4
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 1,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 1,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            167,
+            890
+          ],
+          "paid_terminal_exponents": [
+            7,
+            15
+          ],
+          "rank": 2,
+          "remaining_exponents": [
+            1,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 9,
+          "known": 1,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            167,
+            890
+          ],
+          "paid_terminal_exponents": [
+            8,
+            23
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 39,
+      "required_origin_dyadic_depth": 16,
+      "seed": 10087,
+      "separately_anchored_modular_word": false,
+      "source_digest": "4fed2a8ac724422e270ac84ce8acd4a316cc51e4c0bf177a34a2c023e4468d99",
+      "turns": 6,
+      "valuation_sum": 8
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            31,
+            6151
+          ],
+          "paid_origin_exponents": [
+            23,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              31,
+              6151
+            ],
+            "paid_terminal_exponents": [
+              8,
+              20
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            175,
+            2666
+          ],
+          "paid_origin_exponents": [
+            23,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              175,
+              2666
+            ],
+            "paid_terminal_exponents": [
+              7,
+              21
+            ],
+            "rank": 2,
+            "remaining_exponents": [
+              1,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            31,
+            6151
+          ],
+          "paid_origin_exponents": [
+            16,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              31,
+              6151
+            ],
+            "paid_terminal_exponents": [
+              1,
+              20
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            175,
+            2666
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              175,
+              2666
+            ],
+            "paid_terminal_exponents": [
+              152,
+              181
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            31,
+            6151
+          ],
+          "paid_origin_exponents": [
+            23,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              31,
+              6151
+            ],
+            "paid_terminal_exponents": [
+              8,
+              20
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            175,
+            2666
+          ],
+          "paid_origin_exponents": [
+            23,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              175,
+              2666
+            ],
+            "paid_terminal_exponents": [
+              7,
+              21
+            ],
+            "rank": 2,
+            "remaining_exponents": [
+              1,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "44d1916c6f16fbd9589baa0f20893f26ad14f074ad90394f67dee44affa7c43d",
+      "exact_decoded_origin": 10087,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        2,
+        -4
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 1,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 1,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            175,
+            2666
+          ],
+          "paid_terminal_exponents": [
+            7,
+            21
+          ],
+          "rank": 2,
+          "remaining_exponents": [
+            1,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 9,
+          "known": 1,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            175,
+            2666
+          ],
+          "paid_terminal_exponents": [
+            8,
+            37
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 203,
+      "required_origin_dyadic_depth": 24,
+      "seed": 10087,
+      "separately_anchored_modular_word": false,
+      "source_digest": "9e196f172bf4794de41f5291e4c36a37ff9fa98d0dcb769518503d1720bbf952",
+      "turns": 12,
+      "valuation_sum": 16
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            219,
+            1826
+          ],
+          "paid_origin_exponents": [
+            42,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              219,
+              1826
+            ],
+            "paid_terminal_exponents": [
+              8,
+              32
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            201,
+            6020
+          ],
+          "paid_origin_exponents": [
+            42,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              201,
+              6020
+            ],
+            "paid_terminal_exponents": [
+              7,
+              33
+            ],
+            "rank": 2,
+            "remaining_exponents": [
+              1,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            219,
+            1826
+          ],
+          "paid_origin_exponents": [
+            35,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              219,
+              1826
+            ],
+            "paid_terminal_exponents": [
+              1,
+              32
+            ],
+            "rank": 128,
+            "remaining_exponents": [
+              7,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            201,
+            6020
+          ],
+          "paid_origin_exponents": [
+            168,
+            168
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              201,
+              6020
+            ],
+            "paid_terminal_exponents": [
+              133,
+              193
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            219,
+            1826
+          ],
+          "paid_origin_exponents": [
+            42,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              219,
+              1826
+            ],
+            "paid_terminal_exponents": [
+              8,
+              32
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            201,
+            6020
+          ],
+          "paid_origin_exponents": [
+            42,
+            8
+          ],
+          "target": {
+            "aperture": [
+              8,
+              8
+            ],
+            "base": [
+              201,
+              6020
+            ],
+            "paid_terminal_exponents": [
+              7,
+              33
+            ],
+            "rank": 2,
+            "remaining_exponents": [
+              1,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 8,
+      "digest": "6d39345673f49f70e90ad762270ef339863608ba6481758b7c887382cd4ec9c0",
+      "exact_decoded_origin": 10087,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        2,
+        -4
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 1,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 8,
+          "known": 1,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            201,
+            6020
+          ],
+          "paid_terminal_exponents": [
+            7,
+            33
+          ],
+          "rank": 2,
+          "remaining_exponents": [
+            1,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 9,
+          "known": 1,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            8,
+            8
+          ],
+          "base": [
+            201,
+            6020
+          ],
+          "paid_terminal_exponents": [
+            8,
+            68
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 731,
+      "required_origin_dyadic_depth": 43,
+      "seed": 10087,
+      "separately_anchored_modular_word": false,
+      "source_digest": "257de5ae7735efe6b57b6aa33bddc5e12ce2730c8e76ee425d68bf89c7564522",
+      "turns": 24,
+      "valuation_sum": 35
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1549,
+            325133
+          ],
+          "paid_origin_exponents": [
+            57,
+            12
+          ],
+          "target": {
+            "aperture": [
+              12,
+              12
+            ],
+            "base": [
+              1549,
+              325133
+            ],
+            "paid_terminal_exponents": [
+              12,
+              44
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            3141,
+            121925
+          ],
+          "paid_origin_exponents": [
+            57,
+            12
+          ],
+          "target": {
+            "aperture": [
+              12,
+              12
+            ],
+            "base": [
+              3141,
+              121925
+            ],
+            "paid_terminal_exponents": [
+              9,
+              45
+            ],
+            "rank": 8,
+            "remaining_exponents": [
+              3,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1549,
+            325133
+          ],
+          "paid_origin_exponents": [
+            46,
+            12
+          ],
+          "target": {
+            "aperture": [
+              12,
+              12
+            ],
+            "base": [
+              1549,
+              325133
+            ],
+            "paid_terminal_exponents": [
+              1,
+              44
+            ],
+            "rank": 2048,
+            "remaining_exponents": [
+              11,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            3141,
+            121925
+          ],
+          "paid_origin_exponents": [
+            172,
+            172
+          ],
+          "target": {
+            "aperture": [
+              12,
+              12
+            ],
+            "base": [
+              3141,
+              121925
+            ],
+            "paid_terminal_exponents": [
+              124,
+              205
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1549,
+            325133
+          ],
+          "paid_origin_exponents": [
+            57,
+            12
+          ],
+          "target": {
+            "aperture": [
+              12,
+              12
+            ],
+            "base": [
+              1549,
+              325133
+            ],
+            "paid_terminal_exponents": [
+              12,
+              44
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            3141,
+            121925
+          ],
+          "paid_origin_exponents": [
+            57,
+            12
+          ],
+          "target": {
+            "aperture": [
+              12,
+              12
+            ],
+            "base": [
+              3141,
+              121925
+            ],
+            "paid_terminal_exponents": [
+              9,
+              45
+            ],
+            "rank": 8,
+            "remaining_exponents": [
+              3,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 12,
+      "digest": "9924ac8288f562a607074eb1dcb076c1974d0f68117d3031b7b150b3806a6824",
+      "exact_decoded_origin": 6171,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        1,
+        -2
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 3,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 12,
+          "known": 3,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            12,
+            12
+          ],
+          "base": [
+            3141,
+            121925
+          ],
+          "paid_terminal_exponents": [
+            9,
+            45
+          ],
+          "rank": 8,
+          "remaining_exponents": [
+            3,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 15,
+          "known": 3,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            12,
+            12
+          ],
+          "base": [
+            3141,
+            121925
+          ],
+          "paid_terminal_exponents": [
+            12,
+            93
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 1373,
+      "required_origin_dyadic_depth": 60,
+      "seed": 6171,
+      "separately_anchored_modular_word": false,
+      "source_digest": "af89894a036bc7638ef7e7ac6192d7623cf1fa71033fafaa5faf094fc2f6962d",
+      "turns": 32,
+      "valuation_sum": 48
+    },
+    {
+      "cases": {
+        "deltas_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            64,
+            16
+          ],
+          "target": {
+            "aperture": [
+              16,
+              16
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              16,
+              36
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "deltas_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            64,
+            16
+          ],
+          "target": {
+            "aperture": [
+              16,
+              16
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              14,
+              37
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "initial_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            49,
+            16
+          ],
+          "target": {
+            "aperture": [
+              16,
+              16
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              1,
+              36
+            ],
+            "rank": 32768,
+            "remaining_exponents": [
+              15,
+              0
+            ],
+            "unique": false
+          }
+        },
+        "precise_anchor_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            176,
+            176
+          ],
+          "target": {
+            "aperture": [
+              16,
+              16
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              126,
+              197
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_current": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            64,
+            16
+          ],
+          "target": {
+            "aperture": [
+              16,
+              16
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              16,
+              36
+            ],
+            "rank": 1,
+            "remaining_exponents": [
+              0,
+              0
+            ],
+            "unique": true
+          }
+        },
+        "states_next": {
+          "actual_index_for_validation": 0,
+          "actual_report_for_validation": [
+            1,
+            1
+          ],
+          "paid_origin_exponents": [
+            64,
+            16
+          ],
+          "target": {
+            "aperture": [
+              16,
+              16
+            ],
+            "base": [
+              1,
+              1
+            ],
+            "paid_terminal_exponents": [
+              14,
+              37
+            ],
+            "rank": 4,
+            "remaining_exponents": [
+              2,
+              0
+            ],
+            "unique": false
+          }
+        }
+      },
+      "depth": 16,
+      "digest": "3e53791c713dc0979da363f4f3fee752acd002b06d3980965a74159e35c9d3ef",
+      "exact_decoded_origin": 12345,
+      "exact_decoder_mode": "nonconstant Gamma",
+      "first_nonzero": [
+        1,
+        2
+      ],
+      "minimal_precision_rank_pair": [
+        2,
+        1
+      ],
+      "next_letter": 2,
+      "no_future_letter_prediction": {
+        "clock": {
+          "dyadic_depth": 16,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            16,
+            16
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            14,
+            37
+          ],
+          "rank": 4,
+          "remaining_exponents": [
+            2,
+            0
+          ],
+          "unique": false
+        }
+      },
+      "precise_no_future_prediction": {
+        "clock": {
+          "dyadic_depth": 18,
+          "known": 2,
+          "unbounded_from": null
+        },
+        "target": {
+          "aperture": [
+            16,
+            16
+          ],
+          "base": [
+            1,
+            1
+          ],
+          "paid_terminal_exponents": [
+            16,
+            87
+          ],
+          "rank": 1,
+          "remaining_exponents": [
+            0,
+            0
+          ],
+          "unique": true
+        }
+      },
+      "rail_code_bits": 843,
+      "required_origin_dyadic_depth": 66,
+      "seed": 12345,
+      "separately_anchored_modular_word": false,
+      "source_digest": "0820cc2638835e257ce241a37e5d358a91f413e8e9bb6d6aca3fc59bf4aa3935",
+      "turns": 20,
+      "valuation_sum": 50
+    }
+  ],
+  "raw_gamma": {
+    "clock": 128,
+    "digest": "bc9040e3cb80090cabe94fcb13399d1cd9a774ed1bb5c54ed6ac81b125badeb6",
+    "rows": 128
+  },
+  "refinements": [
+    {
+      "digest": "a99c05c801d6146d1361137142dde643b32eb169c8007585fc77dbf87ac0b760",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 1,
+      "turns": 6
+    },
+    {
+      "digest": "d3ce5b465856a2c9d5e86285d3ac73100757a37d6d4dadb6b07090417b21af04",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 1,
+      "turns": 12
+    },
+    {
+      "digest": "2b494062e8b3c5d8dc31eee708a7a1af5b40f54f948948028764a22abd8fd724",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 1,
+      "turns": 24
+    },
+    {
+      "digest": "bccdfea7a65f792a8cf9098ff17f1ffe8acd00db3bebbb8c4f92002c995da410",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 3,
+      "turns": 6
+    },
+    {
+      "digest": "b13784048685112d34c5a63e34af14d30bc94409ba2fe4596f5a4d87817091cf",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 3,
+      "turns": 12
+    },
+    {
+      "digest": "f02ad2bddc02b9b279102426f04fd52e2135d308bf4d2ea7efa32c9ac061a72c",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 3,
+      "turns": 24
+    },
+    {
+      "digest": "b42e6b3f8a1f3f74022c0f82cf1010b7b68eefd5c9fb442b373a18d32cf00f20",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 5,
+      "turns": 6
+    },
+    {
+      "digest": "cba5b208da8eb658e3999331b2fd4cccbdf2d03a1b45396994477e6c6c07db30",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 5,
+      "turns": 12
+    },
+    {
+      "digest": "8dbdbc74b9d60a7e15c2928e18a0809eb547257c06ba6ec2d870c89ef3ebff1e",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 5,
+      "turns": 24
+    },
+    {
+      "digest": "a639ce9382e3c41628515513b9b3059f0ebaf496425b9681d4fc32006ac9664d",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 27,
+      "turns": 6
+    },
+    {
+      "digest": "cd858f6c1bd729c20e7bc2c767b8f5e52f909c9bc8541b1b52bee23af034dc9b",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 27,
+      "turns": 12
+    },
+    {
+      "digest": "981e92199883e1801a3bed45780d223c929e6159ca24d82565b5ecf83e3a6caa",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 27,
+      "turns": 24
+    },
+    {
+      "digest": "fec8e5363528ad4814511fd03024c1c21e6dff1d176365cbd06b0bf5262d7cbb",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 703,
+      "turns": 6
+    },
+    {
+      "digest": "7060bc0baeb0e2fd207f782e0b6c1cf304b0f92a2350bbb6d9b71834455e1fc1",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 703,
+      "turns": 12
+    },
+    {
+      "digest": "217c1ed5415f23a754e1381f4636b2e706d0e86a7d4c792deead722e0ded57d9",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 703,
+      "turns": 24
+    },
+    {
+      "digest": "cca9f4004f6742799613ee7883723725a2353888bd713c70e6784a6ea3046167",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 10087,
+      "turns": 6
+    },
+    {
+      "digest": "7d0f1e909392ad1d7091f3c76425be76ebc54d8f9b631b12f7f47dcd4ffac327",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 10087,
+      "turns": 12
+    },
+    {
+      "digest": "9e705ef4309f588b7b76f7a95f9c011efd44c85c4d694a4e1aff31f627ca9a48",
+      "rank_after": 1,
+      "rank_before": 128,
+      "removed": 128,
+      "seed": 10087,
+      "turns": 24
+    },
+    {
+      "digest": "72d709d907012b99ca99397c8cf6f33d1b4c51adc850323013e0be481df5bb9b",
+      "rank_after": 1,
+      "rank_before": 2048,
+      "removed": 2048,
+      "seed": 6171,
+      "turns": 32
+    },
+    {
+      "digest": "791276bcd7389527aa7cf70d1ae027d4644bb77c683f8e759a3de55b271bd3a8",
+      "rank_after": 1,
+      "rank_before": 32768,
+      "removed": 32768,
+      "seed": 12345,
+      "turns": 20
+    }
+  ],
+  "silent": [
+    {
+      "L": 108,
+      "R": 4,
+      "decoded_letters": 115,
+      "digest": "0eeab2192311015b52d30fb7abde3da8cfec0a0801a23630d2b2948038e5a766",
+      "first_nonzero_clock": 108,
+      "recharge": 8,
+      "same_origin": true
+    },
+    {
+      "L": 44,
+      "R": 5,
+      "decoded_letters": 52,
+      "digest": "4310819434e03906f37701c1f3b5de324a2dc6b88be54183c382038132c4dbba",
+      "first_nonzero_clock": 44,
+      "recharge": 10,
+      "same_origin": true
+    },
+    {
+      "L": 172,
+      "R": 8,
+      "decoded_letters": 183,
+      "digest": "b378f58ff08a05fc2fd1b9fd715b322b78d7a68e9df56b86668bf573c80da5ee",
+      "first_nonzero_clock": 172,
+      "recharge": 14,
+      "same_origin": true
+    }
+  ],
+  "spectral": [
+    {
+      "bracket_width_ratio": "289/4225",
+      "digest": "86b4de3fc535e71b6fcf9688373e4e37a1838c76b66152cc599cdb3a0d72cd43",
+      "letters": [],
+      "origin": [
+        1,
+        2
+      ],
+      "s": 2,
+      "terminal": [
+        1,
+        2
+      ]
+    },
+    {
+      "bracket_width_ratio": "2401/37249",
+      "digest": "ab1c71ab6eeada7cb5bfa97198c355b381f19e5afbfbed29d42ed52295c13cfb",
+      "letters": [
+        2
+      ],
+      "origin": [
+        1,
+        8
+      ],
+      "s": 2,
+      "terminal": [
+        1,
+        6
+      ]
+    },
+    {
+      "bracket_width_ratio": "24649/346921",
+      "digest": "7fe925ad3feaf4292678c8d750cc1aadaac51ab8ce979c4a89af828c37c69cb8",
+      "letters": [
+        1,
+        2
+      ],
+      "origin": [
+        11,
+        16
+      ],
+      "s": 2,
+      "terminal": [
+        13,
+        18
+      ]
+    },
+    {
+      "bracket_width_ratio": "187489/2989441",
+      "digest": "78d94db490f4d9669f3e74faca737bb6e26fd88029d43b99c83f08c7a93dfd33",
+      "letters": [
+        2,
+        2,
+        2
+      ],
+      "origin": [
+        1,
+        128
+      ],
+      "s": 2,
+      "terminal": [
+        1,
+        54
+      ]
+    },
+    {
+      "bracket_width_ratio": "196249/3024121",
+      "digest": "17fc1d97f48d552403a7452e7d394130516fa3d72cb501adb4a7a21aec414aa4",
+      "letters": [
+        4,
+        1,
+        3
+      ],
+      "origin": [
+        101,
+        512
+      ],
+      "s": 2,
+      "terminal": [
+        11,
+        54
+      ]
+    }
+  ],
+  "zeno": [
+    {
+      "certified_depth": 1,
+      "digest": "a9c57097f90b8e91c498668e43b38fea2c853e891aefebb1178e5dbe1145a652",
+      "letter": 2,
+      "output": 1,
+      "seed": 1
+    },
+    {
+      "certified_depth": 1,
+      "digest": "91b7eba360fc5132ef259f3a3fcfd7c8a83c2ff7ea11c5b0ae2548637d86cc58",
+      "letter": 1,
+      "output": 5,
+      "seed": 3
+    },
+    {
+      "certified_depth": 2,
+      "digest": "51cff7ee43748dbd57e04c609eadfc15d45512cba2df189069054ab12a4953d7",
+      "letter": 4,
+      "output": 1,
+      "seed": 5
+    },
+    {
+      "certified_depth": 3,
+      "digest": "63dc026c3b820d7ecd570ff5576b53c3b79edf94891c6e2b91b46a17b5974543",
+      "letter": 1,
+      "output": 41,
+      "seed": 27
+    },
+    {
+      "certified_depth": 3,
+      "digest": "3e79a0fb08c84dceb66e976e9419f58de855c3ba705933dde72c507ab1f7cd89",
+      "letter": 8,
+      "output": 1,
+      "seed": 85
+    },
+    {
+      "certified_depth": 4,
+      "digest": "60c871e51ae0bb57466e299b71988ed4dfe5e1889c450355653a296deff0c757",
+      "letter": 1,
+      "output": 1055,
+      "seed": 703
+    },
+    {
+      "certified_depth": 6,
+      "digest": "6563d54a1108e0be7c37adc03cc6341a637e52b74a2f0698b7d57ec2760398a8",
+      "letter": 1,
+      "output": 15131,
+      "seed": 10087
+    },
+    {
+      "certified_depth": 6,
+      "digest": "08500edaef3d8cf8e2ea5db3b599ff2ec547932b8821673e09c8cb85adc84ddc",
+      "letter": 1,
+      "output": 9257,
+      "seed": 6171
+    },
+    {
+      "certified_depth": 6,
+      "digest": "4586ede7f090c4ba85af2128eb3ee8e7691ef79e4c9d15c38771f25ad1c3d93c",
+      "letter": 2,
+      "output": 9259,
+      "seed": 12345
+    }
+  ]
+}
