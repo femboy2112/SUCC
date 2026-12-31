@@ -1,0 +1,1732 @@
+{
+  "aliases": [
+    {
+      "all_reports_vacuum": true,
+      "aperture": [
+        4,
+        3
+      ],
+      "digest": "974d84f04fca23fe4d8739efc6dd95eb103f55b20106cf64cce1572ed51bcea5",
+      "signed_drive": "0",
+      "source": 221185,
+      "terminal": 69985,
+      "turns": 4,
+      "vacuum_run": 6
+    },
+    {
+      "all_reports_vacuum": true,
+      "aperture": [
+        4,
+        3
+      ],
+      "digest": "b0beae854dc5e575af79462c55e9804dbb92058ac27a67c0b511e098dcaf61c8",
+      "signed_drive": "0",
+      "source": 56623105,
+      "terminal": 5668705,
+      "turns": 8,
+      "vacuum_run": 10
+    },
+    {
+      "all_reports_vacuum": true,
+      "aperture": [
+        8,
+        4
+      ],
+      "digest": "b50070cd562d308c6c647f62f6485a6fb0fc43b5b5c28e52bc2b413c240d3a34",
+      "signed_drive": "0",
+      "source": 178120883699713,
+      "terminal": 1785233613313,
+      "turns": 16,
+      "vacuum_run": 20
+    },
+    {
+      "all_reports_vacuum": true,
+      "aperture": [
+        8,
+        4
+      ],
+      "digest": "e028411e7a27697a9dd8841e58725552c031bd9ec2c5dbe534911cb426e865f2",
+      "signed_drive": "0",
+      "source": 765023370224882524618753,
+      "terminal": 76848453272063549953,
+      "turns": 32,
+      "vacuum_run": 36
+    }
+  ],
+  "basin": {
+    "bound": 4095,
+    "cap": 256,
+    "digest": "4a02b10330d56e661133d6951d6704f9a47d514bd49e8ec891d1734f2d54c38c",
+    "failures": [],
+    "max_turns": 87,
+    "seeds": 2048
+  },
+  "floors": {
+    "drive_energy": "1048576",
+    "gap": 4096,
+    "signed_drive": "1024",
+    "transverse_energy": "65536",
+    "transverse_l1": "256"
+  },
+  "native": [
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": true,
+        "exclusion_gap": 4096,
+        "mean_excitation": "0",
+        "weaker_endpoint_free": true,
+        "window": 12
+      },
+      "centered_loss": 0,
+      "centered_recharge": 0,
+      "digest": "25a6240ca244e9bebadb6ecce85644ac12610477af2e34313dac6b376027085e",
+      "energy": {
+        "boundary": "0",
+        "drive_energy": "0",
+        "gradient_energy": "0",
+        "initial": "0",
+        "l1": "0",
+        "l1_lower": "0",
+        "length": 12,
+        "norm_energy": "0",
+        "signed_sum": "0",
+        "terminal": "0"
+      },
+      "first_basin_observed": 0,
+      "live_edges": 0,
+      "pp_recharge": 0,
+      "rz": {
+        "complete": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1",
+          "1",
+          "1"
+        ],
+        "remaining": "0",
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 1,
+      "signed_lag_energy": {
+        "boundary": "0",
+        "drive_energy": "0",
+        "gradient_energy": "0",
+        "norm_energy": "0"
+      },
+      "skew": 0,
+      "spectral_power_digest": "dd20bd1b19e0449931c936173a1dd04a4f2bc5df89f5d2985d5581796926c6e1",
+      "terminal": 1,
+      "transverse_energy": {
+        "boundary": "0",
+        "drive_energy": "0",
+        "gradient_energy": "0",
+        "initial": "0",
+        "l1": "0",
+        "l1_lower": "0",
+        "length": 11,
+        "norm_energy": "0",
+        "signed_sum": "0",
+        "terminal": "0"
+      },
+      "turns": 12,
+      "vacuum_run": {
+        "exit": null,
+        "run": null,
+        "source": 1,
+        "steady": true
+      },
+      "valuation": {
+        "minimum": 1,
+        "origin": 1,
+        "positive_kicks": 0,
+        "product": "16777216",
+        "terminal": 1,
+        "total_valuation": 24,
+        "turns": 12
+      }
+    },
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": true,
+        "exclusion_gap": 4096,
+        "mean_excitation": "0",
+        "weaker_endpoint_free": true,
+        "window": 32
+      },
+      "centered_loss": 0,
+      "centered_recharge": 0,
+      "digest": "7e79177df14c32f1e1cd80f9cd4dd0de57ab4563bdfe354390262c7048ca5e60",
+      "energy": {
+        "boundary": "0",
+        "drive_energy": "0",
+        "gradient_energy": "0",
+        "initial": "0",
+        "l1": "0",
+        "l1_lower": "0",
+        "length": 32,
+        "norm_energy": "0",
+        "signed_sum": "0",
+        "terminal": "0"
+      },
+      "first_basin_observed": 0,
+      "live_edges": 0,
+      "pp_recharge": 0,
+      "rz": {
+        "complete": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1",
+          "1",
+          "1"
+        ],
+        "remaining": "0",
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 1,
+      "signed_lag_energy": {
+        "boundary": "0",
+        "drive_energy": "0",
+        "gradient_energy": "0",
+        "norm_energy": "0"
+      },
+      "skew": 0,
+      "spectral_power_digest": "873796585c0030f851919a1d0fca19ef9a1e10a8dc14eeabbde2ae09dfa2dabc",
+      "terminal": 1,
+      "transverse_energy": {
+        "boundary": "0",
+        "drive_energy": "0",
+        "gradient_energy": "0",
+        "initial": "0",
+        "l1": "0",
+        "l1_lower": "0",
+        "length": 31,
+        "norm_energy": "0",
+        "signed_sum": "0",
+        "terminal": "0"
+      },
+      "turns": 32,
+      "vacuum_run": {
+        "exit": null,
+        "run": null,
+        "source": 1,
+        "steady": true
+      },
+      "valuation": {
+        "minimum": 1,
+        "origin": 1,
+        "positive_kicks": 0,
+        "product": "18446744073709551616",
+        "terminal": 1,
+        "total_valuation": 64,
+        "turns": 32
+      }
+    },
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": true,
+        "exclusion_gap": 4096,
+        "mean_excitation": "1/2",
+        "weaker_endpoint_free": true,
+        "window": 12
+      },
+      "centered_loss": 1,
+      "centered_recharge": 2,
+      "digest": "3bea1441d84c9981230f9f52a44dea37b1a8e7278d3b31a3b1dcb118a16df320",
+      "energy": {
+        "boundary": "-1",
+        "drive_energy": "61/4",
+        "gradient_energy": "20",
+        "initial": "2",
+        "l1": "11/2",
+        "l1_lower": "-1/2",
+        "length": 12,
+        "norm_energy": "20",
+        "signed_sum": "-1/2",
+        "terminal": "0"
+      },
+      "first_basin_observed": 0,
+      "live_edges": 1,
+      "pp_recharge": 2,
+      "rz": {
+        "complete": "60",
+        "excluded": "6",
+        "lag1": "7381/420",
+        "mergers": 20,
+        "purities": [
+          "17/24",
+          "61/72",
+          "17/24"
+        ],
+        "remaining": "54",
+        "remaining_lag1": "4861/420",
+        "splits": 0
+      },
+      "seed": 3,
+      "signed_lag_energy": {
+        "boundary": "-73631/27720",
+        "drive_energy": "7676771/110880",
+        "gradient_energy": "126047/1386",
+        "norm_energy": "81695/1386"
+      },
+      "skew": 0,
+      "spectral_power_digest": "607dd8240530ed0716599ab1604bb8de057478ebc62d20299029f06fd67a9ef3",
+      "terminal": 1,
+      "transverse_energy": {
+        "boundary": "-1",
+        "drive_energy": "157/4",
+        "gradient_energy": "52",
+        "initial": "-2",
+        "l1": "17/2",
+        "l1_lower": "-1/2",
+        "length": 11,
+        "norm_energy": "20",
+        "signed_sum": "5/2",
+        "terminal": "0"
+      },
+      "turns": 12,
+      "vacuum_run": {
+        "after_exit": 5,
+        "exit": 3,
+        "exit_depth": [
+          1,
+          0
+        ],
+        "exit_letter": 1,
+        "initial_depth": [
+          1,
+          0
+        ],
+        "odd_mantissa": 1,
+        "ratio": "1",
+        "run": 0,
+        "source": 3,
+        "steady": false
+      },
+      "valuation": {
+        "minimum": 1,
+        "origin": 3,
+        "positive_kicks": 1,
+        "product": "33554432/3",
+        "terminal": 1,
+        "total_valuation": 25,
+        "turns": 12
+      }
+    },
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": true,
+        "exclusion_gap": 4096,
+        "mean_excitation": "3/16",
+        "weaker_endpoint_free": true,
+        "window": 32
+      },
+      "centered_loss": 1,
+      "centered_recharge": 2,
+      "digest": "1bba5b7b6f11fd7a1107b5e7406a42d0d665764140ec0312d538938e8db74aa4",
+      "energy": {
+        "boundary": "-1",
+        "drive_energy": "61/4",
+        "gradient_energy": "20",
+        "initial": "2",
+        "l1": "11/2",
+        "l1_lower": "-1/2",
+        "length": 32,
+        "norm_energy": "20",
+        "signed_sum": "-1/2",
+        "terminal": "0"
+      },
+      "first_basin_observed": 0,
+      "live_edges": 1,
+      "pp_recharge": 2,
+      "rz": {
+        "complete": "405/16",
+        "excluded": "27/32",
+        "lag1": "9304682830147/2760402444800",
+        "mergers": 60,
+        "purities": [
+          "451/512",
+          "481/512",
+          "451/512"
+        ],
+        "remaining": "783/32",
+        "remaining_lag1": "6975593267347/2760402444800",
+        "splits": 0
+      },
+      "seed": 3,
+      "signed_lag_energy": {
+        "boundary": "-281457899046157/72201776446800",
+        "drive_energy": "24584753009770777/288807105787200",
+        "gradient_energy": "404433827961997/3610088822340",
+        "norm_energy": "288910985647117/3610088822340"
+      },
+      "skew": 0,
+      "spectral_power_digest": "8674c2906941b45fdfd42cab0a09196dd8888e3b9b7858d3782f81ce583b380f",
+      "terminal": 1,
+      "transverse_energy": {
+        "boundary": "-1",
+        "drive_energy": "157/4",
+        "gradient_energy": "52",
+        "initial": "-2",
+        "l1": "17/2",
+        "l1_lower": "-1/2",
+        "length": 31,
+        "norm_energy": "20",
+        "signed_sum": "5/2",
+        "terminal": "0"
+      },
+      "turns": 32,
+      "vacuum_run": {
+        "after_exit": 5,
+        "exit": 3,
+        "exit_depth": [
+          1,
+          0
+        ],
+        "exit_letter": 1,
+        "initial_depth": [
+          1,
+          0
+        ],
+        "odd_mantissa": 1,
+        "ratio": "1",
+        "run": 0,
+        "source": 3,
+        "steady": false
+      },
+      "valuation": {
+        "minimum": 1,
+        "origin": 3,
+        "positive_kicks": 1,
+        "product": "36893488147419103232/3",
+        "terminal": 1,
+        "total_valuation": 65,
+        "turns": 32
+      }
+    },
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": true,
+        "exclusion_gap": 4096,
+        "mean_excitation": "90",
+        "weaker_endpoint_free": true,
+        "window": 12
+      },
+      "centered_loss": 12,
+      "centered_recharge": 18,
+      "digest": "b60a024febe5f078a7bee996b4b4f5ced766b0b000cf548891dc82cc42380887",
+      "energy": {
+        "boundary": "13287",
+        "drive_energy": "35846",
+        "gradient_energy": "19900",
+        "initial": "26",
+        "l1": "476",
+        "l1_lower": "476",
+        "length": 12,
+        "norm_energy": "122144",
+        "signed_sum": "476",
+        "terminal": "232"
+      },
+      "first_basin_observed": 0,
+      "live_edges": 12,
+      "pp_recharge": 18,
+      "rz": {
+        "complete": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1/12",
+          "1/12",
+          "1/12"
+        ],
+        "remaining": "0",
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 27,
+      "signed_lag_energy": {
+        "boundary": "225669823/27720",
+        "drive_energy": "68592883/990",
+        "gradient_energy": "524431447/6930",
+        "norm_energy": "16218208/231"
+      },
+      "skew": 0,
+      "spectral_power_digest": "115221316c003adf7e689227d5341dc5afa12d9e0cebfba4946702252137d6dc",
+      "terminal": 233,
+      "transverse_energy": {
+        "boundary": "1472",
+        "drive_energy": "51123/2",
+        "gradient_energy": "30968",
+        "initial": "-14",
+        "l1": "435",
+        "l1_lower": "153",
+        "length": 11,
+        "norm_energy": "13816",
+        "signed_sum": "-96",
+        "terminal": "-78"
+      },
+      "turns": 12,
+      "vacuum_run": {
+        "after_exit": 41,
+        "exit": 27,
+        "exit_depth": [
+          1,
+          0
+        ],
+        "exit_letter": 1,
+        "initial_depth": [
+          1,
+          0
+        ],
+        "odd_mantissa": 13,
+        "ratio": "1",
+        "run": 0,
+        "source": 27,
+        "steady": false
+      },
+      "valuation": {
+        "minimum": 27,
+        "origin": 27,
+        "positive_kicks": 8,
+        "product": "15269888/27",
+        "terminal": 233,
+        "total_valuation": 16,
+        "turns": 12
+      }
+    },
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": true,
+        "exclusion_gap": 4096,
+        "mean_excitation": "1955/4",
+        "weaker_endpoint_free": true,
+        "window": 32
+      },
+      "centered_loss": 32,
+      "centered_recharge": 45,
+      "digest": "a1bb4b009a017b8397108623cd5c83c41f0ea5d1e7846a2fc387e45c3ff9716e",
+      "energy": {
+        "boundary": "2365275",
+        "drive_energy": "15256143/2",
+        "gradient_energy": "5443284",
+        "initial": "26",
+        "l1": "9116",
+        "l1_lower": "6960",
+        "length": 32,
+        "norm_energy": "18885336",
+        "signed_sum": "6960",
+        "terminal": "3076"
+      },
+      "first_basin_observed": 0,
+      "live_edges": 32,
+      "pp_recharge": 43,
+      "rz": {
+        "complete": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 10,
+        "purities": [
+          "11/256",
+          "11/256",
+          "17/512"
+        ],
+        "remaining": "0",
+        "remaining_lag1": "0",
+        "splits": 10
+      },
+      "seed": 27,
+      "signed_lag_energy": {
+        "boundary": "10387323441639304579/2489716429200",
+        "drive_energy": "410861750098363897/14204559600",
+        "gradient_energy": "25885969685167603111/859544957700",
+        "norm_energy": "156361805776884859667/4512611027925"
+      },
+      "skew": 2,
+      "spectral_power_digest": "817f6d576975601faa0da93821dbac5c2af87712c09ba2cbb638bf0925c20bef",
+      "terminal": 3077,
+      "transverse_energy": {
+        "boundary": "263120",
+        "drive_energy": "8183153",
+        "gradient_energy": "10194160",
+        "initial": "-14",
+        "l1": "8070",
+        "l1_lower": "2676",
+        "length": 31,
+        "norm_energy": "4390608",
+        "signed_sum": "-1518",
+        "terminal": "-1026"
+      },
+      "turns": 32,
+      "vacuum_run": {
+        "after_exit": 41,
+        "exit": 27,
+        "exit_depth": [
+          1,
+          0
+        ],
+        "exit_letter": 1,
+        "initial_depth": [
+          1,
+          0
+        ],
+        "odd_mantissa": 13,
+        "ratio": "1",
+        "run": 0,
+        "source": 27,
+        "steady": false
+      },
+      "valuation": {
+        "minimum": 27,
+        "origin": 27,
+        "positive_kicks": 22,
+        "product": "54131156458668032/27",
+        "terminal": 3077,
+        "total_valuation": 44,
+        "turns": 32
+      }
+    },
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": false,
+        "exclusion_gap": 4096,
+        "mean_excitation": "4857",
+        "weaker_endpoint_free": false,
+        "window": 12
+      },
+      "centered_loss": 15,
+      "centered_recharge": 16,
+      "digest": "23f078f04809a9732a01efba03029839b63b22f0ae0fc7e587869d193da341f6",
+      "energy": {
+        "boundary": "130293199",
+        "drive_energy": "486640277/2",
+        "gradient_energy": "110947500",
+        "initial": "702",
+        "l1": "36709",
+        "l1_lower": "36709",
+        "length": 12,
+        "norm_energy": "477061032",
+        "signed_sum": "36709",
+        "terminal": "22840"
+      },
+      "first_basin_observed": 0,
+      "live_edges": 12,
+      "pp_recharge": 16,
+      "rz": {
+        "complete": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 2,
+        "purities": [
+          "5/36",
+          "5/36",
+          "1/8"
+        ],
+        "remaining": "0",
+        "remaining_lag1": "0",
+        "splits": 2
+      },
+      "seed": 703,
+      "signed_lag_energy": {
+        "boundary": "4345675721887/27720",
+        "drive_energy": "3065292410557/9240",
+        "gradient_energy": "1347102086507/6930",
+        "norm_energy": "1617790500526/3465"
+      },
+      "skew": 0,
+      "spectral_power_digest": "5d8069b933e29f92f183680e5b9e00e46e68299e6431919de44b5db45be79467",
+      "terminal": 22841,
+      "transverse_energy": {
+        "boundary": "14462273",
+        "drive_energy": "77345413/2",
+        "gradient_energy": "27866036",
+        "initial": "-352",
+        "l1": "16238",
+        "l1_lower": "12062",
+        "length": 11,
+        "norm_energy": "52974504",
+        "signed_sum": "-10893",
+        "terminal": "-7614"
+      },
+      "turns": 12,
+      "vacuum_run": {
+        "after_exit": 1055,
+        "exit": 703,
+        "exit_depth": [
+          1,
+          3
+        ],
+        "exit_letter": 1,
+        "initial_depth": [
+          1,
+          3
+        ],
+        "odd_mantissa": 351,
+        "ratio": "1",
+        "run": 0,
+        "source": 703,
+        "steady": false
+      },
+      "valuation": {
+        "minimum": 703,
+        "origin": 703,
+        "positive_kicks": 10,
+        "product": "374226944/703",
+        "terminal": 22841,
+        "total_valuation": 14,
+        "turns": 12
+      }
+    },
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": false,
+        "exclusion_gap": 4096,
+        "mean_excitation": "13234",
+        "weaker_endpoint_free": false,
+        "window": 32
+      },
+      "centered_loss": 34,
+      "centered_recharge": 45,
+      "digest": "656a3492169bfffaf085d8349414147064bddd16127b92c9f863128f315d5bb5",
+      "energy": {
+        "boundary": "344164824",
+        "drive_energy": "4533235459/2",
+        "gradient_energy": "1742197592",
+        "initial": "702",
+        "l1": "180396",
+        "l1_lower": "142280",
+        "length": 32,
+        "norm_energy": "9852875384",
+        "signed_sum": "142280",
+        "terminal": "37110"
+      },
+      "first_basin_observed": 0,
+      "live_edges": 32,
+      "pp_recharge": 42,
+      "rz": {
+        "complete": "27/32",
+        "excluded": "0",
+        "lag1": "9/32",
+        "mergers": 12,
+        "purities": [
+          "25/512",
+          "13/256",
+          "5/128"
+        ],
+        "remaining": "27/32",
+        "remaining_lag1": "9/32",
+        "splits": 10
+      },
+      "seed": 703,
+      "signed_lag_energy": {
+        "boundary": "12688241759795159891/42977247885",
+        "drive_energy": "72083139987064214733493/7600186994400",
+        "gradient_energy": "98761346921849961259709/9025222055850",
+        "norm_energy": "141811004379108807586099/9025222055850"
+      },
+      "skew": 3,
+      "spectral_power_digest": "ba219e4565824299620399c74cf3a166a2c787139127fa4b1ae0e24c619c157c",
+      "terminal": 37111,
+      "transverse_energy": {
+        "boundary": "38223249",
+        "drive_energy": "11202456949/4",
+        "gradient_energy": "3550756260",
+        "initial": "-352",
+        "l1": "393595/2",
+        "l1_lower": "107213/2",
+        "length": 31,
+        "norm_energy": "1589180692",
+        "signed_sum": "1055/2",
+        "terminal": "12370"
+      },
+      "turns": 32,
+      "vacuum_run": {
+        "after_exit": 1055,
+        "exit": 703,
+        "exit_depth": [
+          1,
+          3
+        ],
+        "exit_letter": 1,
+        "initial_depth": [
+          1,
+          3
+        ],
+        "odd_mantissa": 351,
+        "ratio": "1",
+        "run": 0,
+        "source": 703,
+        "steady": false
+      },
+      "valuation": {
+        "minimum": 703,
+        "origin": 703,
+        "positive_kicks": 22,
+        "product": "35289925205098496/19",
+        "terminal": 37111,
+        "total_valuation": 45,
+        "turns": 32
+      }
+    },
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": false,
+        "exclusion_gap": 4096,
+        "mean_excitation": "159863/2",
+        "weaker_endpoint_free": false,
+        "window": 12
+      },
+      "centered_loss": 12,
+      "centered_recharge": 15,
+      "digest": "454d78f0f7f404dfefd49c19211296a45dc9b0ac1a0d357f5c021a14087af435",
+      "energy": {
+        "boundary": "6666953400",
+        "drive_energy": "115496852121/4",
+        "gradient_energy": "18189862584",
+        "initial": "10086",
+        "l1": "786645/2",
+        "l1_lower": "786645/2",
+        "length": 12,
+        "norm_energy": "137037803076",
+        "signed_sum": "786645/2",
+        "terminal": "163614"
+      },
+      "first_basin_observed": null,
+      "live_edges": 12,
+      "pp_recharge": 15,
+      "rz": {
+        "complete": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 0,
+        "purities": [
+          "1/12",
+          "1/12",
+          "1/12"
+        ],
+        "remaining": "0",
+        "remaining_lag1": "0",
+        "splits": 0
+      },
+      "seed": 10087,
+      "signed_lag_energy": {
+        "boundary": "8633623035517/6930",
+        "drive_energy": "7558414994713553/110880",
+        "gradient_energy": "269477855960477/3465",
+        "norm_energy": "952808483093833/6930"
+      },
+      "skew": 0,
+      "spectral_power_digest": "a3a1a6c1c7b329a271de1c7314d378b9597281c8362f93959ac505fec224a371",
+      "terminal": 163615,
+      "transverse_energy": {
+        "boundary": "737237877",
+        "drive_energy": "141398259197/4",
+        "gradient_energy": "44881813468",
+        "initial": "-5044",
+        "l1": "854395/2",
+        "l1_lower": "257173/2",
+        "length": 11,
+        "norm_energy": "15215469140",
+        "signed_sum": "15131/2",
+        "terminal": "54538"
+      },
+      "turns": 12,
+      "vacuum_run": {
+        "after_exit": 15131,
+        "exit": 10087,
+        "exit_depth": [
+          1,
+          1
+        ],
+        "exit_letter": 1,
+        "initial_depth": [
+          1,
+          1
+        ],
+        "odd_mantissa": 5043,
+        "ratio": "1",
+        "run": 0,
+        "source": 10087,
+        "steady": false
+      },
+      "valuation": {
+        "minimum": 10087,
+        "origin": 10087,
+        "positive_kicks": 9,
+        "product": "5361336320/10087",
+        "terminal": 163615,
+        "total_valuation": 15,
+        "turns": 12
+      }
+    },
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": false,
+        "exclusion_gap": 4096,
+        "mean_excitation": "768199/4",
+        "weaker_endpoint_free": false,
+        "window": 32
+      },
+      "centered_loss": 33,
+      "centered_recharge": 51,
+      "digest": "1b4c2328fcacdb27c31e4f41bc3ec4e1d21af61e8f66970de3287eaa1886a769",
+      "energy": {
+        "boundary": "4385653207",
+        "drive_energy": "532547895231",
+        "gradient_energy": "514837534508",
+        "initial": "10086",
+        "l1": "2597356",
+        "l1_lower": "1659144",
+        "length": 32,
+        "norm_energy": "2272545458288",
+        "signed_sum": "1659144",
+        "terminal": "132832"
+      },
+      "first_basin_observed": null,
+      "live_edges": 32,
+      "pp_recharge": 48,
+      "rz": {
+        "complete": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 6,
+        "purities": [
+          "19/512",
+          "19/512",
+          "1/32"
+        ],
+        "remaining": "0",
+        "remaining_lag1": "0",
+        "splits": 6
+      },
+      "seed": 10087,
+      "signed_lag_energy": {
+        "boundary": "-26323164132641578919053/2888071057872",
+        "drive_energy": "11347558616432275831796309/4011209802600",
+        "gradient_energy": "28950045720464215014439/8624196900",
+        "norm_energy": "797820590355248219643014/155607276825"
+      },
+      "skew": 3,
+      "spectral_power_digest": "5dd5287996b9227c3e48722604e236a4dffebfade621eb0bc345cffaef4ee17c",
+      "terminal": 132833,
+      "transverse_energy": {
+        "boundary": "483774837",
+        "drive_energy": "1402490455853/2",
+        "gradient_energy": "891608854684",
+        "initial": "-5044",
+        "l1": "3046794",
+        "l1_lower": "706898",
+        "length": 31,
+        "norm_energy": "512876993224",
+        "signed_sum": "-58851",
+        "terminal": "-44278"
+      },
+      "turns": 32,
+      "vacuum_run": {
+        "after_exit": 15131,
+        "exit": 10087,
+        "exit_depth": [
+          1,
+          1
+        ],
+        "exit_letter": 1,
+        "initial_depth": [
+          1,
+          1
+        ],
+        "odd_mantissa": 5043,
+        "ratio": "1",
+        "run": 0,
+        "source": 10087,
+        "steady": false
+      },
+      "valuation": {
+        "minimum": 10087,
+        "origin": 10087,
+        "positive_kicks": 20,
+        "product": "18694582790703284224/10087",
+        "terminal": 132833,
+        "total_valuation": 47,
+        "turns": 32
+      }
+    },
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": false,
+        "exclusion_gap": 4096,
+        "mean_excitation": "106843/6",
+        "weaker_endpoint_free": false,
+        "window": 12
+      },
+      "centered_loss": 12,
+      "centered_recharge": 18,
+      "digest": "1a2f7e86115d38e5a2ed482b0247675d1f02887598bed5a02bee4ad4e258a23e",
+      "energy": {
+        "boundary": "616883559",
+        "drive_energy": "6948400573/4",
+        "gradient_energy": "1082754500",
+        "initial": "6170",
+        "l1": "234163/2",
+        "l1_lower": "194615/2",
+        "length": 12,
+        "norm_energy": "4930411348",
+        "signed_sum": "194615/2",
+        "terminal": "50056"
+      },
+      "first_basin_observed": null,
+      "live_edges": 12,
+      "pp_recharge": 17,
+      "rz": {
+        "complete": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 2,
+        "purities": [
+          "7/72",
+          "7/72",
+          "1/12"
+        ],
+        "remaining": "0",
+        "remaining_lag1": "0",
+        "splits": 2
+      },
+      "seed": 6171,
+      "signed_lag_energy": {
+        "boundary": "1973602253629/3960",
+        "drive_energy": "409979491368767/110880",
+        "gradient_energy": "9104502710627/2310",
+        "norm_energy": "26956530684583/6930"
+      },
+      "skew": 1,
+      "spectral_power_digest": "e6906483399956e5c0ee288753f4b73687f9b13acd3dc1e2050273a24818d9c1",
+      "terminal": 50057,
+      "transverse_energy": {
+        "boundary": "67224800",
+        "drive_energy": "925259986",
+        "gradient_energy": "1077019256",
+        "initial": "-3086",
+        "l1": "84584",
+        "l1_lower": "34190",
+        "length": 11,
+        "norm_energy": "804331904",
+        "signed_sum": "-20400",
+        "terminal": "-16686"
+      },
+      "turns": 12,
+      "vacuum_run": {
+        "after_exit": 9257,
+        "exit": 6171,
+        "exit_depth": [
+          1,
+          0
+        ],
+        "exit_letter": 1,
+        "initial_depth": [
+          1,
+          0
+        ],
+        "odd_mantissa": 3085,
+        "ratio": "1",
+        "run": 0,
+        "source": 6171,
+        "steady": false
+      },
+      "valuation": {
+        "minimum": 6171,
+        "origin": 6171,
+        "positive_kicks": 9,
+        "product": "3280535552/6171",
+        "terminal": 50057,
+        "total_valuation": 16,
+        "turns": 12
+      }
+    },
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": false,
+        "exclusion_gap": 4096,
+        "mean_excitation": "941241/16",
+        "weaker_endpoint_free": false,
+        "window": 32
+      },
+      "centered_loss": 32,
+      "centered_recharge": 46,
+      "digest": "7c4f685092c5f1ca109bec36fd45b1fcabe89ac10cfb2c56ddda4773a6eaed05",
+      "energy": {
+        "boundary": "26418187131",
+        "drive_energy": "258996596597/4",
+        "gradient_energy": "36443595492",
+        "initial": "6170",
+        "l1": "1789973/2",
+        "l1_lower": "1579165/2",
+        "length": 32,
+        "norm_energy": "175972246388",
+        "signed_sum": "1579165/2",
+        "terminal": "325132"
+      },
+      "first_basin_observed": null,
+      "live_edges": 32,
+      "pp_recharge": 44,
+      "rz": {
+        "complete": "0",
+        "excluded": "0",
+        "lag1": "0",
+        "mergers": 8,
+        "purities": [
+          "5/128",
+          "5/128",
+          "1/32"
+        ],
+        "remaining": "0",
+        "remaining_lag1": "0",
+        "splits": 8
+      },
+      "seed": 6171,
+      "signed_lag_energy": {
+        "boundary": "317378498904657488794759/6563797858800",
+        "drive_energy": "55129341780500787039519757/288807105787200",
+        "gradient_energy": "23157634860851155346713/133706993420",
+        "norm_energy": "331756304919725988261391/1640949464700"
+      },
+      "skew": 2,
+      "spectral_power_digest": "645f0e7888e00c475f85e456a133c28feac5ff816827e37c278efed4d7232f3c",
+      "terminal": 325133,
+      "transverse_energy": {
+        "boundary": "2934066872",
+        "drive_energy": "41110468988",
+        "gradient_energy": "48843719104",
+        "initial": "-3086",
+        "l1": "848610",
+        "l1_lower": "279222",
+        "length": 31,
+        "norm_energy": "24697804608",
+        "signed_sum": "-157938",
+        "terminal": "-108378"
+      },
+      "turns": 32,
+      "vacuum_run": {
+        "after_exit": 9257,
+        "exit": 6171,
+        "exit_depth": [
+          1,
+          0
+        ],
+        "exit_letter": 1,
+        "initial_depth": [
+          1,
+          0
+        ],
+        "odd_mantissa": 3085,
+        "ratio": "1",
+        "run": 0,
+        "source": 6171,
+        "steady": false
+      },
+      "valuation": {
+        "minimum": 6171,
+        "origin": 6171,
+        "positive_kicks": 21,
+        "product": "11439600450358214656/6171",
+        "terminal": 325133,
+        "total_valuation": 45,
+        "turns": 32
+      }
+    },
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": true,
+        "exclusion_gap": 4096,
+        "mean_excitation": "29617/16",
+        "weaker_endpoint_free": true,
+        "window": 32
+      },
+      "centered_loss": 13,
+      "centered_recharge": 31,
+      "digest": "980102b6dee4bc17be3eb130dfcc28402512f46e6da871c52e5c30a751a9bec6",
+      "energy": {
+        "boundary": "-38093584",
+        "drive_energy": "276121335/4",
+        "gradient_energy": "92158920",
+        "initial": "12344",
+        "l1": "26181/2",
+        "l1_lower": "4929/2",
+        "length": 32,
+        "norm_energy": "608075644",
+        "signed_sum": "4929/2",
+        "terminal": "0"
+      },
+      "first_basin_observed": 5,
+      "live_edges": 13,
+      "pp_recharge": 22,
+      "rz": {
+        "complete": "243/16",
+        "excluded": "27/32",
+        "lag1": "128468709/43563520",
+        "mergers": 36,
+        "purities": [
+          "169/512",
+          "187/512",
+          "169/512"
+        ],
+        "remaining": "459/32",
+        "remaining_lag1": "91711989/43563520",
+        "splits": 0
+      },
+      "seed": 12345,
+      "signed_lag_energy": {
+        "boundary": "-313112566702823068936/4512611027925",
+        "drive_energy": "3614686740413837330569/9316358251200",
+        "gradient_energy": "1468317529926869404693/3008407351950",
+        "norm_energy": "26375631067075036521647/18050444111700"
+      },
+      "skew": 9,
+      "spectral_power_digest": "f01340315848232af89d7f28a7eee0dd89c2b355e5f6e2f071b9c0c73446b412",
+      "terminal": 1,
+      "transverse_energy": {
+        "boundary": "-2380849",
+        "drive_energy": "276082093/2",
+        "gradient_energy": "179549284",
+        "initial": "3086",
+        "l1": "26153",
+        "l1_lower": "2593",
+        "length": 31,
+        "norm_energy": "92158920",
+        "signed_sum": "0",
+        "terminal": "0"
+      },
+      "turns": 32,
+      "vacuum_run": {
+        "after_exit": 13889,
+        "exit": 9259,
+        "exit_depth": [
+          1,
+          1
+        ],
+        "exit_letter": 1,
+        "initial_depth": [
+          3,
+          0
+        ],
+        "odd_mantissa": 1543,
+        "ratio": "3/4",
+        "run": 1,
+        "source": 12345,
+        "steady": false
+      },
+      "valuation": {
+        "minimum": 1,
+        "origin": 12345,
+        "positive_kicks": 3,
+        "product": "4722366482869645213696/12345",
+        "terminal": 1,
+        "total_valuation": 72,
+        "turns": 32
+      }
+    },
+    {
+      "basin_certificate": {
+        "bound": 4095,
+        "certificate": true,
+        "exclusion_gap": 4096,
+        "mean_excitation": "258789/64",
+        "weaker_endpoint_free": true,
+        "window": 128
+      },
+      "centered_loss": 56,
+      "centered_recharge": 101,
+      "digest": "a1080e104a4c5cb3dcd4d6231c57b902f63595712cb9b3438aa70ce3a5009cb5",
+      "energy": {
+        "boundary": "-2499500025",
+        "drive_energy": "180095442405/4",
+        "gradient_energy": "56428953636",
+        "initial": "99990",
+        "l1": "739001/2",
+        "l1_lower": "58809/2",
+        "length": 128,
+        "norm_energy": "83226326388",
+        "signed_sum": "58809/2",
+        "terminal": "0"
+      },
+      "first_basin_observed": 4,
+      "live_edges": 54,
+      "pp_recharge": 80,
+      "rz": {
+        "complete": "1971/512",
+        "excluded": "27/512",
+        "lag1": "1972173841305097110321130751220051/7785342680944453469644097243545600",
+        "mergers": 306,
+        "purities": [
+          "1387/4096",
+          "2847/8192",
+          "1347/4096"
+        ],
+        "remaining": "243/64",
+        "remaining_lag1": "1561618660864666946882867810642451/7785342680944453469644097243545600",
+        "splits": 160
+      },
+      "seed": 99991,
+      "signed_lag_energy": {
+        "boundary": "-321319937505904303496175021059882520742904312602471201015180703/26814771267063075460650098804096860527186491341464000",
+        "drive_energy": "69149303475562186679026324605034178337232336344796194739946091269/210295371511770261092972428416381677835257837607072000",
+        "gradient_energy": "699961769719006521492487599025981780583822292054316216904498285587/1669219511374676447425468650555029567817359086006134000",
+        "norm_energy": "825446489452644108823363522330437452975995189764257867603165857/1961480036868009926469410870217426049139082357234000"
+      },
+      "skew": 21,
+      "spectral_power_digest": "b5454c32aade2dc9b9cb05a9a8a7b26046038f3b059ccdeb78e7480d4bd4a1a5",
+      "terminal": 1,
+      "transverse_energy": {
+        "boundary": "-624900004",
+        "drive_energy": "417365877569/4",
+        "gradient_energy": "135252746392",
+        "initial": "-49996",
+        "l1": "1009151/2",
+        "l1_lower": "82981/2",
+        "length": 127,
+        "norm_energy": "56428953636",
+        "signed_sum": "149987/2",
+        "terminal": "0"
+      },
+      "turns": 128,
+      "vacuum_run": {
+        "after_exit": 149987,
+        "exit": 99991,
+        "exit_depth": [
+          1,
+          2
+        ],
+        "exit_letter": 1,
+        "initial_depth": [
+          1,
+          2
+        ],
+        "odd_mantissa": 49995,
+        "ratio": "1",
+        "run": 0,
+        "source": 99991,
+        "steady": false
+      },
+      "valuation": {
+        "minimum": 1,
+        "origin": 99991,
+        "positive_kicks": 29,
+        "product": "1809251394333065553493296640760748560207343510400633813116524750123642650624/99991",
+        "terminal": 1,
+        "total_valuation": 250,
+        "turns": 128
+      }
+    }
+  ],
+  "runs": [
+    {
+      "after_exit": 11,
+      "exit": 7,
+      "exit_depth": [
+        1,
+        1
+      ],
+      "exit_letter": 1,
+      "initial_depth": [
+        3,
+        0
+      ],
+      "odd_mantissa": 1,
+      "ratio": "3/4",
+      "run": 1,
+      "source": 9,
+      "steady": false
+    },
+    {
+      "after_exit": 47,
+      "exit": 31,
+      "exit_depth": [
+        1,
+        1
+      ],
+      "exit_letter": 1,
+      "initial_depth": [
+        3,
+        0
+      ],
+      "odd_mantissa": 5,
+      "ratio": "3/4",
+      "run": 1,
+      "source": 41,
+      "steady": false
+    },
+    {
+      "after_exit": 5,
+      "exit": 13,
+      "exit_depth": [
+        2,
+        1
+      ],
+      "exit_letter": 3,
+      "initial_depth": [
+        4,
+        0
+      ],
+      "odd_mantissa": 1,
+      "ratio": "3/4",
+      "run": 1,
+      "source": 17,
+      "steady": false
+    },
+    {
+      "after_exit": 23,
+      "exit": 61,
+      "exit_depth": [
+        2,
+        1
+      ],
+      "exit_letter": 3,
+      "initial_depth": [
+        4,
+        0
+      ],
+      "odd_mantissa": 5,
+      "ratio": "3/4",
+      "run": 1,
+      "source": 81,
+      "steady": false
+    },
+    {
+      "after_exit": 41,
+      "exit": 109,
+      "exit_depth": [
+        2,
+        3
+      ],
+      "exit_letter": 3,
+      "initial_depth": [
+        8,
+        0
+      ],
+      "odd_mantissa": 1,
+      "ratio": "27/64",
+      "run": 3,
+      "source": 257,
+      "steady": false
+    },
+    {
+      "after_exit": 203,
+      "exit": 541,
+      "exit_depth": [
+        2,
+        3
+      ],
+      "exit_letter": 3,
+      "initial_depth": [
+        8,
+        0
+      ],
+      "odd_mantissa": 5,
+      "ratio": "27/64",
+      "run": 3,
+      "source": 1281,
+      "steady": false
+    },
+    {
+      "after_exit": 245,
+      "exit": 163,
+      "exit_depth": [
+        1,
+        4
+      ],
+      "exit_letter": 1,
+      "initial_depth": [
+        9,
+        0
+      ],
+      "odd_mantissa": 1,
+      "ratio": "81/256",
+      "run": 4,
+      "source": 513,
+      "steady": false
+    },
+    {
+      "after_exit": 1217,
+      "exit": 811,
+      "exit_depth": [
+        1,
+        4
+      ],
+      "exit_letter": 1,
+      "initial_depth": [
+        9,
+        0
+      ],
+      "odd_mantissa": 5,
+      "ratio": "81/256",
+      "run": 4,
+      "source": 2561,
+      "steady": false
+    },
+    {
+      "after_exit": 3281,
+      "exit": 8749,
+      "exit_depth": [
+        2,
+        7
+      ],
+      "exit_letter": 3,
+      "initial_depth": [
+        16,
+        0
+      ],
+      "odd_mantissa": 1,
+      "ratio": "2187/16384",
+      "run": 7,
+      "source": 65537,
+      "steady": false
+    },
+    {
+      "after_exit": 16403,
+      "exit": 43741,
+      "exit_depth": [
+        2,
+        7
+      ],
+      "exit_letter": 3,
+      "initial_depth": [
+        16,
+        0
+      ],
+      "odd_mantissa": 5,
+      "ratio": "2187/16384",
+      "run": 7,
+      "source": 327681,
+      "steady": false
+    },
+    {
+      "after_exit": 19685,
+      "exit": 13123,
+      "exit_depth": [
+        1,
+        8
+      ],
+      "exit_letter": 1,
+      "initial_depth": [
+        17,
+        0
+      ],
+      "odd_mantissa": 1,
+      "ratio": "6561/65536",
+      "run": 8,
+      "source": 131073,
+      "steady": false
+    },
+    {
+      "after_exit": 98417,
+      "exit": 65611,
+      "exit_depth": [
+        1,
+        8
+      ],
+      "exit_letter": 1,
+      "initial_depth": [
+        17,
+        0
+      ],
+      "odd_mantissa": 5,
+      "ratio": "6561/65536",
+      "run": 8,
+      "source": 655361,
+      "steady": false
+    },
+    {
+      "after_exit": 21523361,
+      "exit": 57395629,
+      "exit_depth": [
+        2,
+        15
+      ],
+      "exit_letter": 3,
+      "initial_depth": [
+        32,
+        0
+      ],
+      "odd_mantissa": 1,
+      "ratio": "14348907/1073741824",
+      "run": 15,
+      "source": 4294967297,
+      "steady": false
+    },
+    {
+      "after_exit": 107616803,
+      "exit": 286978141,
+      "exit_depth": [
+        2,
+        15
+      ],
+      "exit_letter": 3,
+      "initial_depth": [
+        32,
+        0
+      ],
+      "odd_mantissa": 5,
+      "ratio": "14348907/1073741824",
+      "run": 15,
+      "source": 21474836481,
+      "steady": false
+    },
+    {
+      "after_exit": 129140165,
+      "exit": 86093443,
+      "exit_depth": [
+        1,
+        16
+      ],
+      "exit_letter": 1,
+      "initial_depth": [
+        33,
+        0
+      ],
+      "odd_mantissa": 1,
+      "ratio": "43046721/4294967296",
+      "run": 16,
+      "source": 8589934593,
+      "steady": false
+    },
+    {
+      "after_exit": 645700817,
+      "exit": 430467211,
+      "exit_depth": [
+        1,
+        16
+      ],
+      "exit_letter": 1,
+      "initial_depth": [
+        33,
+        0
+      ],
+      "odd_mantissa": 5,
+      "ratio": "43046721/4294967296",
+      "run": 16,
+      "source": 42949672961,
+      "steady": false
+    }
+  ],
+  "silent": [
+    {
+      "L": 108,
+      "R": 4,
+      "centered_recharge": 117,
+      "digest": "010b3b1920df238a99cd138a25407120160db522a49595274f87ff12539a37a6",
+      "energy": {
+        "boundary": "92718446298945723101320476849957826774954624501062710578313502491111554772443391070465205141708692971875",
+        "drive_energy": "180962150802725812208938383039497868071030316407673719220209213694134232809720551218299994941532511706650",
+        "gradient_energy": "84893955107441158006055638401546284182715693738572726056438289096203055252495812036701941781353340928492",
+        "initial": "649037107316853453566312041152510",
+        "l1": "33325202335225931886577025490765440415005550535981804",
+        "l1_lower": "33325202335225931886577025490765440415005550535981804",
+        "length": 114,
+        "norm_energy": "393171810771187529649218838214085250544622745642903425593071910093926185566484817924933335420941008614496",
+        "signed_sum": "33325202335225931886577025490765440415005550535981804",
+        "terminal": "19258083632484902374969776979483936039646300878106260"
+      },
+      "lag_one_pulse": 4,
+      "skew": 0,
+      "transverse_energy": {
+        "boundary": "10302049588771747011257830761106425197202553792941892594780526382378815672531627152033011648069960133745",
+        "drive_energy": "77552351227352576947400385618947716639317971524493418619452710764438588322030203636922091568423356769525/2",
+        "gradient_energy": "34325021637176541119837789784729862213791895436145039079042916538203627807140432194139933341704025216692",
+        "initial": "-324518553658426726783156020576256",
+        "l1": "16391825643287903872858553604038810270045471311885868",
+        "l1_lower": "11108400778408643962030082553425933441610272168372492",
+        "length": 113,
+        "norm_energy": "43685756752354169961024315357120583393800166275136598490618265539004122130050408333169346077819189415976",
+        "signed_sum": "-9629041816242451186998110659254327929648416408188747",
+        "terminal": "-6419361210828300791656592326494645346548766959368754"
+      },
+      "turns": 114
+    },
+    {
+      "L": 44,
+      "R": 5,
+      "centered_recharge": 56,
+      "digest": "fd7b32cab6b1e3f93d119eefb3a5a36c140bffce8c2e5b095dca6af9ae8faa14",
+      "energy": {
+        "boundary": "17694082971908958046736271810674006679287359",
+        "drive_energy": "132170502474042465669411950644730301654198049/4",
+        "gradient_energy": "15064429249202969815091611207114428985167564",
+        "initial": "35184372088830",
+        "l1": "27823624642470555793739/2",
+        "l1_lower": "27823624642470555793739/2",
+        "length": 51,
+        "norm_energy": "64803531355190896148768119122763951926183684",
+        "signed_sum": "27823624642470555793739/2",
+        "terminal": "8412867043263897524656"
+      },
+      "lag_one_pulse": 5,
+      "skew": 0,
+      "transverse_energy": {
+        "boundary": "1966009219100995295543158044555638922082985",
+        "drive_energy": "10509723029339740814759735163330871900549141/2",
+        "gradient_energy": "3785103696358584455496115282184162323250900",
+        "initial": "-17592186044416",
+        "l1": "6175975299610892161466",
+        "l1_lower": "4637270764948999610090",
+        "length": 50,
+        "norm_energy": "7200392372798988323433969207546804572054568",
+        "signed_sum": "-4206433495243669695705",
+        "terminal": "-2804289014421299174886"
+      },
+      "turns": 51
+    },
+    {
+      "L": 172,
+      "R": 8,
+      "centered_recharge": 185,
+      "digest": "ad576546e2eb93b641439c50c4967899ff1ece46f19f3c8156c1a526a420ea68",
+      "energy": {
+        "boundary": "28016689823829305490816130804450738039960107646328899933459515566059108873343303697633198002251654349408078252230300139620112534152281425316897138940730296166058943075",
+        "drive_energy": "50595917170315168339408298918906428511117238554760406639739405900799737787417916633287310116378673521853035585531091772569610597438689757211867460697874102478821125595",
+        "gradient_energy": "22539733182813858454320914907099714271350215481915224144491252743813642767550810560244650585513439732963300790589900877653296719197670188828792592127621253881163227500",
+        "initial": "11972621413014756705924586149611790497021399392059390",
+        "l1": "517384557592913779434710782581756468130851494244926869227191341350353030729499635610",
+        "l1_lower": "517384557592913779434710782581756468130851494244926869227191341350353030729499635610",
+        "length": 182,
+        "norm_energy": "90790839350007504125623710946094476282311508751921417566583212430086349414584080247529986799871029963559707845733855595352408382210491044374014042582845854430236190320",
+        "signed_sum": "517384557592913779434710782581756468130851494244926869227191341350353030729499635610",
+        "terminal": "334763736529686294459769311272236355348546490537869516853522505715143669964500655380"
+      },
+      "lag_one_pulse": 8,
+      "skew": 0,
+      "transverse_energy": {
+        "boundary": "3112965535981033943424014533827859782217789738480988881495501724584912669976357720757679569712495009048326402089948202705273776739734177109005680583091897699891691505",
+        "drive_energy": "11683765426689535279123191066640487709651581410848253319790548306903678261922420491817216749531466208500044976316031481948588219935752490502790427017158163166001849349/2",
+        "gradient_energy": "2797900316577501371464703268340822501604079911924911319657259421019395596913094007843333755273621523033622512551113758655995777902684129064003148592215097616155426804",
+        "initial": "-5986310706507378352962293074805895248510699696029696",
+        "l1": "190603129671904995222352184281320465317015435551015190531731139958901823800267032428",
+        "l1_lower": "172461519197637926478236927527249162888263911059132475262526377502493421559985197052",
+        "length": 181,
+        "norm_energy": "10087871038889722680624856771788275142479056527991268618509245809638076212800512308294855817568351246823667226475715508432375996818063541510194743701213770735882609064",
+        "signed_sum": "-167381868264843147229884655636109198208213484201405314987149044014699068932706283147",
+        "terminal": "-111587912176562098153256437090745451782848830179289838951174168571714556654833551794"
+      },
+      "turns": 182
+    }
+  ],
+  "vacuum": {
+    "digest": "1972ec4b501791455f60f96481dcae6f0b45013289f4bf6a24f0c1c4ce86102d",
+    "rows": 66
+  }
+}
