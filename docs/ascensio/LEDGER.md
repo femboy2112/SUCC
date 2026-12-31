@@ -719,3 +719,23 @@ raw parent pairs. REFUTED one-clock factor 8 and projected finite
 reports as full primitive budget. Fixed-origin global upper primitive
 coercivity, nontrivial cycle exclusion, Collatz, gravity/physical
 ER=EPR and RZ-R/RO-R/OT-08 remain OPEN. All carry retained.
+
+### 2026-12-31 — PRINCIPIA MACHINAE CAUSALIS
+[Manuscript](../../research/2026-12-31/principia_machinae_causalis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_machinae_causalis/CLAIMS.md).
+Additive #1217 child. PROVED exact maximal homogeneous A/V blocks,
+D step and raw-clock suspension; four homogeneous exits and coarsest
+four live chiral forms resolving target ternary sign (no extra
+independent dimension). PROVED absolute Gamma word codec from n,A,C,
+exact dyadic source cylinder and adjacent order commutator, marked
+affine composition. PROVED A-section return to A/D with complete
+mantissa cylinder and exact growth selector H>P by odd discreteness;
+partial D first return, arbitrary finite native D-avoidance controls,
+exact fixed-motif repeat lifetime and source-growth lower envelope.
+PROVED cumulative signed primitive compensation and exposure
+floor by block displacement/area, raw/stopped separated. Exact
+RZ within/cross, coarse-lag roof debt and chiral pair spectra with
+all original chronology; finite source aliases preserve reports
+not exposure. Adaptive fixed-origin upper coercivity, nontrivial
+cycle exclusion, Collatz, physical ER=EPR/gravity/dimension,
+RZ-R/RO-R/OT-08 remain OPEN. All carry retained.
