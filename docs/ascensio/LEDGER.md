@@ -916,3 +916,24 @@ exclusion. VERIFIED_FINITE graph K=1025: 905 root, 3196 exit, no
 cycle, H_K=57; 27 reaches root at 41, peak M=1025 refutes K=x².
 Full carry and phase tapes retained; no universal stopping
 horizon, diagonal closure, Collatz or BBP endpoint.
+
+### 2026-12-31 — PRINCIPIA COMPENSATIONIS VIRTUALIS
+[Manuscript](../../research/2026-12-31/principia_compensationis_virtualis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_compensationis_virtualis/CLAIMS.md).
+Exact #1240 child. PROVED signed microclock signal
+s_l=b_l+b_(l+1)-1 with integer rank at both poles, exact paired
+boundary debit and preserved neutral mass, lossless oriented
+decoder; four-state rank machine, finite positive/negative
+bursts, precise real compensation mantissa class, local
+universal burst compensation refuted by x=11. PROVED exact
+next nonneutral emission after v2(rank), sign determined
+by pole and depth parity, strict dyadic order increase;
+native primitive bound on renewal horizon and absolute/
+relative emission magnitude. Raw dyadic lane limits and
+ungrouped signed series converges at ANY odd prime iff
+finite root merger. Real nonrepeat tail would compel net
+activation (inherited PI-03), not full compensation. Exact
+weighted admittance connection retained; weighted closure
+alone loses positive residual on hypothetical escape.
+Full static tapes and finite census; no universal
+rank-merger theorem or global stopping bound.
