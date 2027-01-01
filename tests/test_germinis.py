@@ -6,7 +6,7 @@ from fractions import Fraction as Q
 from observational_succ.germinis import (
     LaurentJet, companion, convolution, euler_from_unit, native_emission,
     log_from_unit, unit_from_log, paper_to_native, native_to_paper,
-    parity_split, reflect,
+    parity_split, reflect, euler_factor_chart, compensated_crossing,
 )
 
 
@@ -127,6 +127,32 @@ class GerminisTests(unittest.TestCase):
                          tuple(a+b for a,b in zip(log_from_unit(x),log_from_unit(y))))
         self.assertEqual(native_emission(left+right,12),
                          tuple(a+b for a,b in zip(native_emission(left,12),native_emission(right,12))))
+    
+    def test_euler_factor_seam_pole_zero_and_regular(self):
+        for c in (-3,-1,1,4):
+            atoms = (("unit-eigenvalue",1,c),("other",Q(2,3),2))
+            ell = Q(5,2)
+            g = euler_factor_chart(atoms,ell,10,("literal-log-scale",))
+            self.assertEqual(g.order,-c)
+            self.assertEqual(g.leading,ell**(-c)*9)
+            self.assertEqual(g.to_native().emission,
+                             compensated_crossing(atoms,ell,10))
+            self.assertEqual(g.to_native().to_laurent(),g)
+        g = euler_factor_chart((("regular",Q(2,3),2),),Q(5,2),10)
+        self.assertEqual(g.order,0)
+        self.assertEqual(g.to_native().emission,
+                         compensated_crossing(g.marks,Q(5,2),10))
+
+    def test_crossing_80_random_signed_eigenvalue_ledgers(self):
+        rng = random.Random(52026)
+        for _ in range(80):
+            atoms = tuple((k,rng.choice([Q(1),Q(1),Q(0),Q(-2),Q(2,3),Q(3,2)]),
+                           rng.randrange(-3,4)) for k in range(rng.randrange(1,7)))
+            ell = Q(rng.choice([1,2,3,5]),rng.choice([1,2,3]))
+            g = euler_factor_chart(atoms,ell,9)
+            self.assertEqual(g.order,-sum(c for _,lam,c in atoms if lam==1))
+            self.assertEqual(g.to_native().emission,
+                             compensated_crossing(atoms,ell,9))
     
     def test_invalid_unit_and_zero_leading(self):
         with self.assertRaises(ValueError):

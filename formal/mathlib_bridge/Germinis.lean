@@ -1,4 +1,4 @@
-/-!
+/-
 GERMINIS: characteristic-zero formal coefficient coordinates.
 Positive degree d = n+1 is addressed by n : Nat. The constant coefficient
 of a normalized unit is implicitly 1; the constant log/Euler coefficient

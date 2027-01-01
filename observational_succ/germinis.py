@@ -155,3 +155,101 @@ class NativeJet:
 
     def to_laurent(self):
         return self.to_paper().to_laurent()
+
+
+def reciprocal_unit(u):
+    """Multiplicative inverse of a unit with explicit constant 1."""
+    if not u or u[0] != 1:
+        raise ValueError("normalized unit must have constant 1")
+    out = [Q(1)]
+    for d in range(1,len(u)):
+        out.append(-sum((Q(u[k])*out[d-k] for k in range(1,d+1)),Q(0)))
+    return tuple(out)
+
+
+def unit_power(u, exponent):
+    """Integer exponent, independently of the logarithmic recurrence."""
+    if not isinstance(exponent,int):
+        raise ValueError("integer exponent required")
+    if exponent < 0:
+        u = reciprocal_unit(u)
+        exponent = -exponent
+    N = len(u)-1
+    answer = (Q(1),)+(Q(0),)*N
+    while exponent:
+        if exponent%2:
+            answer = convolution(answer,u,N)
+        u = convolution(u,u,N)
+        exponent //= 2
+    return answer
+
+
+def exp_linear(a, degree):
+    a = Q(a)
+    out = [Q(1)]
+    for d in range(1,degree+1):
+        out.append(out[-1]*a/d)
+    return tuple(out)
+
+
+def euler_factor_chart(atoms, ell, degree, anchor=()):
+    """Finite aperture of product (1-lambda*exp(-ell*t))**(-c).
+
+    At lambda=1, take the exact leading t*ell before inversion.
+    ell models log(q) as a declared nonzero coefficient, not a rational
+    approximation to a prime logarithm. The full ordered marks survive.
+    """
+    ell = Q(ell)
+    if not ell:
+        raise ValueError("nonzero log-scale required")
+    marks = tuple(atoms)
+    r,a = 0,Q(1)
+    u = (Q(1),)+(Q(0),)*degree
+    exp = exp_linear(-ell,degree+1)
+    for _,lam,c in marks:
+        lam = Q(lam)
+        if not isinstance(c,int):
+            raise ValueError("integer factor multiplicity required")
+        den = (1-lam,)+tuple(-lam*x for x in exp[1:])
+        if lam == 1:
+            r -= c
+            a *= ell**(-c)
+            v = tuple(t/ell for t in den[1:])
+        else:
+            a *= (1-lam)**(-c)
+            v = tuple(t/(1-lam) for t in den[:degree+1])
+        u = convolution(u,unit_power(v,-c),degree)
+    return LaurentJet(r,a,u,marks,anchor)
+
+
+def compensated_crossing(atoms, ell, degree):
+    """Independent signed trace series 2*(t*F(t)-r).
+
+    F = -ell * sum c*lambda*exp(-ell*t)/(1-lambda*exp(-ell*t)).
+    A direct Laurent cancellation keeps the exceptional residue r.
+    """
+    ell = Q(ell)
+    if not ell:
+        raise ValueError("nonzero log-scale required")
+    r = 0
+    ef = [Q(0)]*(degree+1)
+    exp = exp_linear(-ell,degree+1)
+    for _,lam,c in atoms:
+        lam = Q(lam)
+        A = tuple(lam*x for x in exp)
+        den = (1-A[0],)+tuple(-x for x in A[1:])
+        if lam == 1:
+            r -= c
+            v = tuple(x/ell for x in den[1:])
+            term = convolution(A,reciprocal_unit(v),degree)
+            factor = -c
+        else:
+            v = tuple(x/(1-lam) for x in den[:degree+1])
+            ratio = convolution(A,reciprocal_unit(v),degree)
+            term = (Q(0),)+ratio[:degree]
+            factor = -ell*c/(1-lam)
+        ef = [x+factor*y for x,y in zip(ef,term)]
+    ef[0] -= r
+    if ef[0]:
+        raise ArithmeticError("valuation compensation failed")
+    return tuple(2*x for x in ef)

@@ -75,6 +75,24 @@ The normalized log starts -15 i t + (89/2) t² + 155 i t³ − (2429/4)t⁴ + ..
 
 **Gamma consistency.** ES-01 applies G_s=(I-qT)^{-s} to the shifted source before taking its signed residues. Each carried finite endpoint yields its own marked mu_N and companion P_mu_N; source shifts/ages and the missing real tail remain attached. There is no claim that taking the normalized logarithm of that scalar rational ES source gives the same j_d as this different, product-form companion. They are explicitly linked by the residue ledger and Cayley emission, not by identifying unrelated scalar functions.
 
+## GE-02b. The actual arithmetic Euler-factor seam
+
+For a finite matrix A with a commuting idempotent e, restrict to im(e). Work in a splitting field for its eigenvalues λ with algebraic multiplicities c_λ. The inverse determinant P(t)=det(1-A exp(−ell t)|im(e))^(-1), with ell=log q ≠ 0, is a meromorphic germ even if 1−A is singular. The same expressions hold for formal finite signed products of such factors, with signed integer c. Put m=Σ_{λ=1} c_λ. The valuation and leading scalar are
+
+    r = -m,
+    a = ell^(-m) ∏_{λ≠1} (1-λ)^(-c_λ).
+
+Indeed 1-exp(−ell t)=ell t(1+O(t)) while every other factor has nonzero leading scalar. Jacobi's determinant formula, or summing factor derivatives, gives F(t)=P'(t)/P(t) = -ell tr(e A exp(−ell t)(1-A exp(−ell t))^(-1)). This is the localized Euler-factor formula in XXIX archimedean:crossing, with A=M_q and the trace read on the designated common projection. For arbitrary e not a commuting idempotent one can use the formal trace-of-log companion where it is defined; do not assert an inverse determinant on im(e) in that case. A matrix Jordan extension may be invisible to trace and determinant; keep its carrier data.
+
+Apply GE-01, now on this actual Euler-like factor and including singularity at the seam:
+
+    H_P(t) = 2(t F(t)-r)
+           = -2t ell tr(e [G_1(A exp(−ell t))-I]) + 2m.
+
+At t=0, the right hand side is interpreted by removing its finite Laurent valuation first. The constant contribution −2m from the singular trace is exactly compensated, leaving a zero-valued germ with nonzero positive jets. For example λ=1, c=1, the Laurent valuation is −1 and leading scalar 1/ell; the compensated H starts ell t − (ell²/6)t² + ... . The paper's regularized coefficients are H_d/(2d). This directly ties its crossing and its logarithmic-germ seam to the native Gamma resolvent family; it does not prove the paper's comparison/cochain realization of the crossing or its arithmetic matching theorem.
+
+The implementation constructs normalized Euler-factor units via exact binomial/exponential coefficients, rational convolution and inversion, then independently computes the localized signed trace with its Laurent cancellation. Tests cover 80 random signed eigenvalue ledgers including λ=1, repeated λ, λ=0, negative multiplicities, poles and zeros, and verify both the explicit valuation and the full retained-degree equality. ell is an exact chosen nonzero rational coefficient in these tests; it is not claimed to be the actual logarithm of a prime. The paper derivation over C applies to log q.
+
 ## GE-03. Why the odd logarithm was only one projection (PROVED LOCAL)
 
 Individual native C_e has log C_e(t)=log(1+x_e t)−log(1−x_e t)=2Σ_{odd d} x_e^d t^d/d. For weighted product of Cayley atoms,
@@ -105,7 +123,7 @@ Next target COMPARATIO: use this precise local coefficient functor on the paper'
 
 ## Validation and status
 
-Exact Python implementation: observational_succ/germinis.py. Ten targeted tests passed in the scratch environment using Python's rational arithmetic, including 150 random arbitrary units checked via independent log-by-powers expansion, 100 random signed rational spectra expanded via binomial-product convolution, the literal BBP moment vector, roundtrips on poles/zeros and leading signs, collision/anchor witnesses, positive-odd Vandermonde recovery and finite-aperture controls. Tests are finite corroboration; the general claims rest on the derivations.
+Exact Python implementation: observational_succ/germinis.py. Twelve targeted tests passed in the scratch environment using Python's rational arithmetic, including 150 random arbitrary units checked via independent log-by-powers expansion, 100 random signed rational spectra expanded via binomial-product convolution, 80 random signed Euler-factor spectra including singular seams, the literal BBP moment vector, roundtrips on poles/zeros and leading signs, collision/anchor witnesses, positive-odd Vandermonde recovery and finite-aperture controls. Tests are finite corroboration; the general claims rest on the derivations.
 
 Lean was unavailable locally. Dedicated hosted CI is configured to restore the exact preexisting Mathlib pin and compile the formal module with warnings as errors, print axiom inventories and reject sorryAx. Report actual CI state in the draft PR; a workflow success covers its formal coefficient model only, not analytic convergence or the paper's arithmetic theorem. No external publication or merger authorized.
 
