@@ -1,0 +1,7989 @@
+{
+  "continuum_grids": [
+    {
+      "eta": "1/5",
+      "gamma": {
+        "A": 3,
+        "C": 5,
+        "H": 9,
+        "P": 8,
+        "n": 2,
+        "rows": [
+          [
+            373677,
+            1,
+            2,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            8,
+            9,
+            5
+          ]
+        ],
+        "word": [
+          1,
+          2
+        ]
+      },
+      "m": 5,
+      "p": 1,
+      "parameter": "2/7",
+      "rows": [
+        {
+          "mark": 730730085640761409663166261388462326856495952947903288292154376081833078148161342830190600598023300246,
+          "origin": 75,
+          "source": {
+            "phase": "0",
+            "raw": "15",
+            "winding": 15
+          },
+          "states": [
+            75,
+            113,
+            85
+          ],
+          "target": {
+            "phase": "0",
+            "raw": "136",
+            "winding": 136
+          }
+        },
+        {
+          "mark": 147523743036879905456728810561603649812030437156023284012691996621,
+          "origin": 11,
+          "source": {
+            "phase": "1/5",
+            "raw": "11/5",
+            "winding": 2
+          },
+          "states": [
+            11,
+            17,
+            13
+          ],
+          "target": {
+            "phase": "4/5",
+            "raw": "104/5",
+            "winding": 20
+          }
+        },
+        {
+          "mark": 41849771778967529074237630572769673737640466097432389135420152072911259256730271,
+          "origin": 27,
+          "source": {
+            "phase": "2/5",
+            "raw": "27/5",
+            "winding": 5
+          },
+          "states": [
+            27,
+            41,
+            31
+          ],
+          "target": {
+            "phase": "3/5",
+            "raw": "248/5",
+            "winding": 49
+          }
+        },
+        {
+          "mark": 9918157875540060892758010275810031256472655358424202753696259655750747866999280599612383121,
+          "origin": 43,
+          "source": {
+            "phase": "3/5",
+            "raw": "43/5",
+            "winding": 8
+          },
+          "states": [
+            43,
+            65,
+            49
+          ],
+          "target": {
+            "phase": "2/5",
+            "raw": "392/5",
+            "winding": 78
+          }
+        },
+        {
+          "mark": 5354973234355405599384923481611878636506119054439445687410792169259351025814280601740893797386627621,
+          "origin": 59,
+          "source": {
+            "phase": "4/5",
+            "raw": "59/5",
+            "winding": 11
+          },
+          "states": [
+            59,
+            89,
+            67
+          ],
+          "target": {
+            "phase": "1/5",
+            "raw": "536/5",
+            "winding": 107
+          }
+        }
+      ]
+    },
+    {
+      "eta": "7/25",
+      "gamma": {
+        "A": 3,
+        "C": 5,
+        "H": 9,
+        "P": 8,
+        "n": 2,
+        "rows": [
+          [
+            373677,
+            1,
+            2,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            8,
+            9,
+            5
+          ]
+        ],
+        "word": [
+          1,
+          2
+        ]
+      },
+      "m": 25,
+      "p": 7,
+      "parameter": "2/7",
+      "rows": [
+        {
+          "mark": 730761589708030466424639425206218106285157535745276690884736984424296537151198928379482303335475048821,
+          "origin": 75,
+          "source": {
+            "phase": "0",
+            "raw": "21",
+            "winding": 21
+          },
+          "states": [
+            75,
+            113,
+            85
+          ],
+          "target": {
+            "phase": "2/5",
+            "raw": "952/5",
+            "winding": 190
+          }
+        },
+        {
+          "mark": 20409133447893950170062560230799008258603227825068898989897952847108761887731873395984446,
+          "origin": 43,
+          "source": {
+            "phase": "1/25",
+            "raw": "301/25",
+            "winding": 12
+          },
+          "states": [
+            43,
+            65,
+            49
+          ],
+          "target": {
+            "phase": "19/25",
+            "raw": "2744/25",
+            "winding": 109
+          }
+        },
+        {
+          "mark": 8928020331176631286036408951515384148772511369507250615175752518821,
+          "origin": 11,
+          "source": {
+            "phase": "2/25",
+            "raw": "77/25",
+            "winding": 3
+          },
+          "states": [
+            11,
+            17,
+            13
+          ],
+          "target": {
+            "phase": "3/25",
+            "raw": "728/25",
+            "winding": 29
+          }
+        },
+        {
+          "mark": 368892879958536789261910102706517696403644513403583311102945440753299190176052743053394362876677797706760205504683837025700695713842921533167012571,
+          "origin": 379,
+          "source": {
+            "phase": "3/25",
+            "raw": "2653/25",
+            "winding": 106
+          },
+          "states": [
+            379,
+            569,
+            427
+          ],
+          "target": {
+            "phase": "12/25",
+            "raw": "23912/25",
+            "winding": 956
+          }
+        },
+        {
+          "mark": 2993226408255267112278512008372782026970720618358486811093551248538817462359157798657009020279877767246116302679339343200587179273469456547556946,
+          "origin": 347,
+          "source": {
+            "phase": "4/25",
+            "raw": "2429/25",
+            "winding": 97
+          },
+          "states": [
+            347,
+            521,
+            391
+          ],
+          "target": {
+            "phase": "21/25",
+            "raw": "21896/25",
+            "winding": 875
+          }
+        },
+        {
+          "mark": 19954536566597423970020993085064331096007567756110378721743398436637309489784395958159681839480964403455795707909045654432134908119794341312571,
+          "origin": 315,
+          "source": {
+            "phase": "1/5",
+            "raw": "441/5",
+            "winding": 88
+          },
+          "states": [
+            315,
+            473,
+            355
+          ],
+          "target": {
+            "phase": "1/5",
+            "raw": "3976/5",
+            "winding": 795
+          }
+        },
+        {
+          "mark": 107447315036851313701589461517578813376874236719701008071228887214993930999766267913403090739008312984836914562480299510934259768210379345696,
+          "origin": 283,
+          "source": {
+            "phase": "6/25",
+            "raw": "1981/25",
+            "winding": 79
+          },
+          "states": [
+            283,
+            425,
+            319
+          ],
+          "target": {
+            "phase": "14/25",
+            "raw": "17864/25",
+            "winding": 714
+          }
+        },
+        {
+          "mark": 458350549641558704307658704125822096947326641019836755133843286552043836344645598800019921105965877133090032441247804390644251075950691321,
+          "origin": 251,
+          "source": {
+            "phase": "7/25",
+            "raw": "1757/25",
+            "winding": 70
+          },
+          "states": [
+            251,
+            377,
+            283
+          ],
+          "target": {
+            "phase": "23/25",
+            "raw": "15848/25",
+            "winding": 633
+          }
+        },
+        {
+          "mark": 1515234186175135138127644730493470548506548402461892620062176071452768807621429868460139598460820537027388440662893697790264133365393821,
+          "origin": 219,
+          "source": {
+            "phase": "8/25",
+            "raw": "1533/25",
+            "winding": 61
+          },
+          "states": [
+            219,
+            329,
+            247
+          ],
+          "target": {
+            "phase": "7/25",
+            "raw": "13832/25",
+            "winding": 553
+          }
+        },
+        {
+          "mark": 3785334982680652249379985818726448152588711286996962775956118177934098224501033778795249201849787683242057840279614343428319446181321,
+          "origin": 187,
+          "source": {
+            "phase": "9/25",
+            "raw": "1309/25",
+            "winding": 52
+          },
+          "states": [
+            187,
+            281,
+            211
+          ],
+          "target": {
+            "phase": "16/25",
+            "raw": "11816/25",
+            "winding": 472
+          }
+        },
+        {
+          "mark": 6942683111567399733116329486921388099011534907470856455525996536369356917116641058901684982757939696595289756438318020199474653196,
+          "origin": 155,
+          "source": {
+            "phase": "2/5",
+            "raw": "217/5",
+            "winding": 43
+          },
+          "states": [
+            155,
+            233,
+            175
+          ],
+          "target": {
+            "phase": "0",
+            "raw": "392",
+            "winding": 392
+          }
+        },
+        {
+          "mark": 9043321596012550654874067181899978013264233624350308590999894625865491297413991055451132243568920741190887315489508251409481321,
+          "origin": 123,
+          "source": {
+            "phase": "11/25",
+            "raw": "861/25",
+            "winding": 34
+          },
+          "states": [
+            123,
+            185,
+            139
+          ],
+          "target": {
+            "phase": "9/25",
+            "raw": "7784/25",
+            "winding": 311
+          }
+        },
+        {
+          "mark": 8052300606368598870457058650174395685470098286459207112503882410243917142183537488924257987465908942276236043341033286525696,
+          "origin": 91,
+          "source": {
+            "phase": "12/25",
+            "raw": "637/25",
+            "winding": 25
+          },
+          "states": [
+            91,
+            137,
+            103
+          ],
+          "target": {
+            "phase": "18/25",
+            "raw": "5768/25",
+            "winding": 230
+          }
+        },
+        {
+          "mark": 4691188455370861299621360647475369900135490702914559105674669197163329706074787616902085334496943617942320953302667650071,
+          "origin": 59,
+          "source": {
+            "phase": "13/25",
+            "raw": "413/25",
+            "winding": 16
+          },
+          "states": [
+            59,
+            89,
+            67
+          ],
+          "target": {
+            "phase": "2/25",
+            "raw": "3752/25",
+            "winding": 150
+          }
+        },
+        {
+          "mark": 1701401032952343859405613957838750990162770746273408207841713825033791225808286532489690194459926264778499190809506321,
+          "origin": 27,
+          "source": {
+            "phase": "14/25",
+            "raw": "189/25",
+            "winding": 7
+          },
+          "states": [
+            27,
+            41,
+            31
+          ],
+          "target": {
+            "phase": "11/25",
+            "raw": "1736/25",
+            "winding": 69
+          }
+        },
+        {
+          "mark": 44088539200579774126743033068572685494241015209210806527245970140289978539729851726054154261528137229347291539081820580480438324628301398972428923320109446,
+          "origin": 395,
+          "source": {
+            "phase": "3/5",
+            "raw": "553/5",
+            "winding": 110
+          },
+          "states": [
+            395,
+            593,
+            445
+          ],
+          "target": {
+            "phase": "4/5",
+            "raw": "4984/5",
+            "winding": 996
+          }
+        },
+        {
+          "mark": 5908393827598944307205838686909254139368090033554128370634133057848813513364842209112376998346465819497116918235295110934646193227372859967071638703884446,
+          "origin": 363,
+          "source": {
+            "phase": "16/25",
+            "raw": "2541/25",
+            "winding": 101
+          },
+          "states": [
+            363,
+            545,
+            409
+          ],
+          "target": {
+            "phase": "4/25",
+            "raw": "22904/25",
+            "winding": 916
+          }
+        },
+        {
+          "mark": 847027935900466176985841337015204498009766511987002809745639100550544326840368144784367351267744643498960738955515890465796639130181419980690717734546946,
+          "origin": 331,
+          "source": {
+            "phase": "17/25",
+            "raw": "2317/25",
+            "winding": 92
+          },
+          "states": [
+            331,
+            497,
+            373
+          ],
+          "target": {
+            "phase": "13/25",
+            "raw": "20888/25",
+            "winding": 835
+          }
+        },
+        {
+          "mark": 130983277040051355300093196072609202355407372142505781275284055298191626872516014364013913447580548008377150274268672092885415375956736497887059552783196,
+          "origin": 299,
+          "source": {
+            "phase": "18/25",
+            "raw": "2093/25",
+            "winding": 83
+          },
+          "states": [
+            299,
+            449,
+            337
+          ],
+          "target": {
+            "phase": "22/25",
+            "raw": "18872/25",
+            "winding": 754
+          }
+        },
+        {
+          "mark": 22036834833840812111576088822740920526624016737271813906806699338856533431036691279941157293613961135541969312146784340286792708773122293417696958622571,
+          "origin": 267,
+          "source": {
+            "phase": "19/25",
+            "raw": "1869/25",
+            "winding": 74
+          },
+          "states": [
+            267,
+            401,
+            301
+          ],
+          "target": {
+            "phase": "6/25",
+            "raw": "16856/25",
+            "winding": 674
+          }
+        },
+        {
+          "mark": 4069191136578187475687112064148423959905355030132808150049509168309093734627655117312038597818090903127089604136202557807724643397363963943595904034446,
+          "origin": 235,
+          "source": {
+            "phase": "4/5",
+            "raw": "329/5",
+            "winding": 65
+          },
+          "states": [
+            235,
+            353,
+            265
+          ],
+          "target": {
+            "phase": "3/5",
+            "raw": "2968/5",
+            "winding": 593
+          }
+        },
+        {
+          "mark": 832041418701621554453229246425927437719681111113754132341948194292927044337150612987678478566554119249392205052405943330780068599581617115387128631321,
+          "origin": 203,
+          "source": {
+            "phase": "21/25",
+            "raw": "1421/25",
+            "winding": 56
+          },
+          "states": [
+            203,
+            305,
+            229
+          ],
+          "target": {
+            "phase": "24/25",
+            "raw": "12824/25",
+            "winding": 512
+          }
+        },
+        {
+          "mark": 190066160395358781406205960876159898120353650801610416770102144528535644014913121752923286340416254420122824817998853097090577627012836306706744684446,
+          "origin": 171,
+          "source": {
+            "phase": "22/25",
+            "raw": "1197/25",
+            "winding": 47
+          },
+          "states": [
+            171,
+            257,
+            193
+          ],
+          "target": {
+            "phase": "8/25",
+            "raw": "10808/25",
+            "winding": 432
+          }
+        },
+        {
+          "mark": 48929313043629485504771356099536981587063535665919547121782427887183147223452382343770032518179102472456632688250860930266921819177092281409971553196,
+          "origin": 139,
+          "source": {
+            "phase": "23/25",
+            "raw": "973/25",
+            "winding": 38
+          },
+          "states": [
+            139,
+            209,
+            157
+          ],
+          "target": {
+            "phase": "17/25",
+            "raw": "8792/25",
+            "winding": 351
+          }
+        },
+        {
+          "mark": 14315098921994467244931936288193612252772286199228693986868794402344492322614479977844663055885152845021499393411919685475367250467506664229846075071,
+          "origin": 107,
+          "source": {
+            "phase": "24/25",
+            "raw": "749/25",
+            "winding": 29
+          },
+          "states": [
+            107,
+            161,
+            121
+          ],
+          "target": {
+            "phase": "1/25",
+            "raw": "6776/25",
+            "winding": 271
+          }
+        }
+      ]
+    }
+  ],
+  "exact_tower": {
+    "gamma": {
+      "A": 4,
+      "C": 19,
+      "H": 27,
+      "P": 16,
+      "n": 3,
+      "rows": [
+        [
+          373677,
+          1,
+          2,
+          3,
+          1
+        ],
+        [
+          411775,
+          2,
+          4,
+          9,
+          5
+        ],
+        [
+          496503,
+          3,
+          16,
+          27,
+          19
+        ]
+      ],
+      "word": [
+        1,
+        1,
+        2
+      ]
+    },
+    "result": [
+      {
+        "level": 0,
+        "modulus": 15,
+        "phase": "13/15",
+        "raw": "13/15",
+        "residue": 13,
+        "winding": 0
+      },
+      {
+        "level": 1,
+        "modulus": 30,
+        "phase": "13/30",
+        "raw": "13/30",
+        "residue": 13,
+        "winding": 0
+      },
+      {
+        "level": 2,
+        "modulus": 60,
+        "phase": "13/60",
+        "raw": "13/60",
+        "residue": 13,
+        "winding": 0
+      },
+      {
+        "level": 3,
+        "modulus": 120,
+        "phase": "13/120",
+        "raw": "13/120",
+        "residue": 13,
+        "winding": 0
+      }
+    ],
+    "rows": [
+      {
+        "affine_numerator": 208,
+        "degree": 27,
+        "reduced": "13/15",
+        "source": {
+          "level": 4,
+          "modulus": 240,
+          "phase": "7/240",
+          "raw": "7/240",
+          "residue": 7,
+          "winding": 0
+        },
+        "target": {
+          "level": 0,
+          "modulus": 15,
+          "phase": "13/15",
+          "raw": "13/15",
+          "residue": 13,
+          "winding": 0
+        },
+        "twist": "19/240"
+      },
+      {
+        "affine_numerator": 208,
+        "degree": 27,
+        "reduced": "13/30",
+        "source": {
+          "level": 5,
+          "modulus": 480,
+          "phase": "7/480",
+          "raw": "7/480",
+          "residue": 7,
+          "winding": 0
+        },
+        "target": {
+          "level": 1,
+          "modulus": 30,
+          "phase": "13/30",
+          "raw": "13/30",
+          "residue": 13,
+          "winding": 0
+        },
+        "twist": "19/480"
+      },
+      {
+        "affine_numerator": 208,
+        "degree": 27,
+        "reduced": "13/60",
+        "source": {
+          "level": 6,
+          "modulus": 960,
+          "phase": "7/960",
+          "raw": "7/960",
+          "residue": 7,
+          "winding": 0
+        },
+        "target": {
+          "level": 2,
+          "modulus": 60,
+          "phase": "13/60",
+          "raw": "13/60",
+          "residue": 13,
+          "winding": 0
+        },
+        "twist": "19/960"
+      },
+      {
+        "affine_numerator": 208,
+        "degree": 27,
+        "reduced": "13/120",
+        "source": {
+          "level": 7,
+          "modulus": 1920,
+          "phase": "7/1920",
+          "raw": "7/1920",
+          "residue": 7,
+          "winding": 0
+        },
+        "target": {
+          "level": 3,
+          "modulus": 120,
+          "phase": "13/120",
+          "raw": "13/120",
+          "residue": 13,
+          "winding": 0
+        },
+        "twist": "19/1920"
+      }
+    ],
+    "seed": 7,
+    "source": [
+      {
+        "level": 0,
+        "modulus": 15,
+        "phase": "7/15",
+        "raw": "7/15",
+        "residue": 7,
+        "winding": 0
+      },
+      {
+        "level": 1,
+        "modulus": 30,
+        "phase": "7/30",
+        "raw": "7/30",
+        "residue": 7,
+        "winding": 0
+      },
+      {
+        "level": 2,
+        "modulus": 60,
+        "phase": "7/60",
+        "raw": "7/60",
+        "residue": 7,
+        "winding": 0
+      },
+      {
+        "level": 3,
+        "modulus": 120,
+        "phase": "7/120",
+        "raw": "7/120",
+        "residue": 7,
+        "winding": 0
+      },
+      {
+        "level": 4,
+        "modulus": 240,
+        "phase": "7/240",
+        "raw": "7/240",
+        "residue": 7,
+        "winding": 0
+      },
+      {
+        "level": 5,
+        "modulus": 480,
+        "phase": "7/480",
+        "raw": "7/480",
+        "residue": 7,
+        "winding": 0
+      },
+      {
+        "level": 6,
+        "modulus": 960,
+        "phase": "7/960",
+        "raw": "7/960",
+        "residue": 7,
+        "winding": 0
+      },
+      {
+        "level": 7,
+        "modulus": 1920,
+        "phase": "7/1920",
+        "raw": "7/1920",
+        "residue": 7,
+        "winding": 0
+      }
+    ],
+    "target": 13,
+    "word": [
+      1,
+      1,
+      2
+    ]
+  },
+  "fixed_phase_alias": [
+    {
+      "centered_gamma": {
+        "-1": {
+          "integer_carry": 2,
+          "turns": "2/5"
+        },
+        "1": {
+          "integer_carry": 0,
+          "turns": "0"
+        }
+      },
+      "gamma": {
+        "A": 1,
+        "C": 1,
+        "H": 3,
+        "P": 2,
+        "n": 1,
+        "rows": [
+          [
+            373677,
+            1,
+            2,
+            3,
+            1
+          ]
+        ],
+        "word": [
+          1
+        ]
+      },
+      "m": 5,
+      "moving_degree": 3,
+      "p": 1,
+      "real_slope": "3/2",
+      "rows": [
+        {
+          "a": 1,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "0",
+                "raw": "2",
+                "winding": 2
+              },
+              "target": {
+                "phase": "2/5",
+                "raw": "32/5",
+                "winding": 6
+              },
+              "twist": "2/5"
+            },
+            "1": {
+              "initial": {
+                "phase": "2/5",
+                "raw": "12/5",
+                "winding": 2
+              },
+              "target": {
+                "phase": "1/5",
+                "raw": "36/5",
+                "winding": 7
+              },
+              "twist": "0"
+            }
+          },
+          "chirality": {
+            "form": "A",
+            "moving_ternary": "1/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 1,
+            "sector": "A",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 0,
+          "gamma": [
+            2,
+            3,
+            1
+          ],
+          "mark": 21948621,
+          "origin": 11,
+          "raw": {
+            "clock": 0,
+            "coercive_case": "minus_exposed",
+            "joint": {
+              "after": [
+                5,
+                2,
+                1
+              ],
+              "before": [
+                3,
+                1,
+                5
+              ],
+              "correction": "16/15",
+              "imbalance": [
+                -1,
+                3
+              ],
+              "loss": 1,
+              "recharge": 4,
+              "signed_difference": 4
+            },
+            "letter": 1,
+            "live": true,
+            "mark": 277137,
+            "minus": {
+              "after_depth": [
+                4,
+                0
+              ],
+              "before_depth": [
+                1,
+                0
+              ],
+              "center_carry": 2,
+              "clock": 0,
+              "correction": "16/15",
+              "delta": -6,
+              "e": 10,
+              "letter": 1,
+              "mark": 96138,
+              "next_e": 16,
+              "pp_K": 2,
+              "pp_correction": "16/15",
+              "pp_min": 1,
+              "pp_recharge": 4,
+              "primitive": [
+                5,
+                1
+              ],
+              "recharge": 4,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 1,
+              "unwrapped": 32,
+              "vacuum_drive": "17/2",
+              "x": 11,
+              "y": 17
+            },
+            "pair_max": 5,
+            "plus": {
+              "correction": "1",
+              "force": "0",
+              "pp_K": 0,
+              "pp_recharge": 0,
+              "recharge": 0,
+              "skew": 0,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 30,
+                "right": 2,
+                "signed_sum": 32,
+                "source": 10,
+                "source_depth": 0,
+                "target": 16,
+                "target_depth": 0
+              },
+              {
+                "base": 2,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 12,
+                "target": 18,
+                "target_depth": 2
+              }
+            ],
+            "source": {
+              "minus": [
+                1,
+                0,
+                5
+              ],
+              "plus": [
+                2,
+                1,
+                1
+              ],
+              "primitive_max": 5,
+              "x": 11
+            },
+            "target": {
+              "minus": [
+                4,
+                0,
+                1
+              ],
+              "plus": [
+                1,
+                2,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 17
+            }
+          },
+          "source": {
+            "phase": "1/5",
+            "raw": "11/5",
+            "winding": 2
+          },
+          "target": {
+            "phase": "4/5",
+            "raw": "34/5",
+            "winding": 6
+          },
+          "twist": "1/5",
+          "x": 11,
+          "y": 17
+        }
+      ],
+      "seed": 11,
+      "target": 17
+    },
+    {
+      "centered_gamma": {
+        "-1": {
+          "integer_carry": 0,
+          "turns": "0"
+        },
+        "1": {
+          "integer_carry": 2,
+          "turns": "2/5"
+        }
+      },
+      "gamma": {
+        "A": 2,
+        "C": 1,
+        "H": 3,
+        "P": 4,
+        "n": 1,
+        "rows": [
+          [
+            373677,
+            1,
+            4,
+            3,
+            1
+          ]
+        ],
+        "word": [
+          2
+        ]
+      },
+      "m": 5,
+      "moving_degree": 3,
+      "p": 1,
+      "real_slope": "3/4",
+      "rows": [
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "0",
+                "raw": "8",
+                "winding": 8
+              },
+              "target": {
+                "phase": "0",
+                "raw": "24",
+                "winding": 24
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "2/5",
+                "raw": "42/5",
+                "winding": 8
+              },
+              "target": {
+                "phase": "3/5",
+                "raw": "128/5",
+                "winding": 25
+              },
+              "twist": "2/5"
+            }
+          },
+          "chirality": {
+            "form": "V",
+            "moving_ternary": "1/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 1,
+            "scale_before": 1,
+            "sector": "V",
+            "ternary_turn": "1/3",
+            "zero_marker": false
+          },
+          "clock": 0,
+          "gamma": [
+            4,
+            3,
+            1
+          ],
+          "mark": 85888753026,
+          "origin": 41,
+          "raw": {
+            "clock": 0,
+            "coercive_case": "minus_shallow",
+            "joint": {
+              "after": [
+                6,
+                1,
+                5
+              ],
+              "before": [
+                4,
+                1,
+                35
+              ],
+              "correction": "64/63",
+              "imbalance": [
+                2,
+                -4
+              ],
+              "loss": 2,
+              "recharge": 6,
+              "signed_difference": -6
+            },
+            "letter": 2,
+            "live": true,
+            "mark": 277137,
+            "minus": {
+              "after_depth": [
+                1,
+                1
+              ],
+              "before_depth": [
+                3,
+                0
+              ],
+              "center_carry": 0,
+              "clock": 0,
+              "correction": "1",
+              "delta": 10,
+              "e": 40,
+              "letter": 2,
+              "mark": 96138,
+              "next_e": 30,
+              "pp_K": 0,
+              "pp_correction": "1",
+              "pp_min": 2,
+              "pp_recharge": 0,
+              "primitive": [
+                5,
+                5
+              ],
+              "recharge": 0,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 0,
+              "unwrapped": 120,
+              "vacuum_drive": "0",
+              "x": 41,
+              "y": 31
+            },
+            "pair_max": 7,
+            "plus": {
+              "correction": "64/63",
+              "force": "-31",
+              "pp_K": -62,
+              "pp_recharge": 5,
+              "recharge": 6,
+              "skew": 1,
+              "ternary_loss": 2
+            },
+            "resonance": [
+              {
+                "base": 1,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 40,
+                "target": 30,
+                "target_depth": 1
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 126,
+                "right": 2,
+                "signed_sum": 128,
+                "source": 42,
+                "source_depth": 1,
+                "target": 32,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": [
+                3,
+                0,
+                5
+              ],
+              "plus": [
+                1,
+                1,
+                7
+              ],
+              "primitive_max": 7,
+              "x": 41
+            },
+            "target": {
+              "minus": [
+                1,
+                1,
+                5
+              ],
+              "plus": [
+                5,
+                0,
+                1
+              ],
+              "primitive_max": 5,
+              "x": 31
+            }
+          },
+          "source": {
+            "phase": "1/5",
+            "raw": "41/5",
+            "winding": 8
+          },
+          "target": {
+            "phase": "4/5",
+            "raw": "124/5",
+            "winding": 24
+          },
+          "twist": "1/5",
+          "x": 41,
+          "y": 31
+        }
+      ],
+      "seed": 41,
+      "target": 31
+    }
+  ],
+  "histories": [
+    {
+      "centered_gamma": {
+        "-1": {
+          "integer_carry": 0,
+          "turns": "0"
+        },
+        "1": {
+          "integer_carry": 74,
+          "turns": "74/3"
+        }
+      },
+      "gamma": {
+        "A": 6,
+        "C": 37,
+        "H": 27,
+        "P": 64,
+        "n": 3,
+        "rows": [
+          [
+            373677,
+            1,
+            4,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            16,
+            9,
+            7
+          ],
+          [
+            496503,
+            3,
+            64,
+            27,
+            37
+          ]
+        ],
+        "word": [
+          2,
+          2,
+          2
+        ]
+      },
+      "m": 3,
+      "moving_degree": 27,
+      "p": 1,
+      "real_slope": "27/64",
+      "rows": [
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "target": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "2/3",
+                "raw": "2/3",
+                "winding": 0
+              },
+              "target": {
+                "phase": "2/3",
+                "raw": "8/3",
+                "winding": 2
+              },
+              "twist": "2/3"
+            }
+          },
+          "chirality": {
+            "form": "S",
+            "moving_ternary": "1/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 1,
+            "scale_before": 1,
+            "sector": "S",
+            "ternary_turn": "1/3",
+            "zero_marker": true
+          },
+          "clock": 0,
+          "gamma": [
+            4,
+            3,
+            1
+          ],
+          "mark": 757061,
+          "origin": 1,
+          "raw": {
+            "clock": 0,
+            "coercive_case": "steady",
+            "letter": 2,
+            "live": false,
+            "mark": 277137,
+            "minus": {
+              "center_carry": 0,
+              "clock": 0,
+              "correction": null,
+              "delta": 0,
+              "e": 0,
+              "letter": 2,
+              "mark": 96138,
+              "next_e": 0,
+              "pp_K": 0,
+              "pp_min": 2,
+              "recharge": null,
+              "status": "steady",
+              "unwrapped": 0,
+              "vacuum_drive": "0",
+              "x": 1,
+              "y": 1
+            },
+            "pair_max": 1,
+            "plus": {
+              "correction": "4/3",
+              "force": "-1",
+              "pp_K": -2,
+              "pp_recharge": 1,
+              "recharge": 2,
+              "skew": 1,
+              "ternary_loss": 1
+            },
+            "resonance": [
+              {
+                "carry": 0,
+                "case": "zero_source",
+                "source": 0,
+                "target": 0,
+                "target_depth": null
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 6,
+                "right": 2,
+                "signed_sum": 8,
+                "source": 2,
+                "source_depth": 0,
+                "target": 2,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            },
+            "target": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            }
+          },
+          "source": {
+            "phase": "1/3",
+            "raw": "1/3",
+            "winding": 0
+          },
+          "target": {
+            "phase": "1/3",
+            "raw": "4/3",
+            "winding": 1
+          },
+          "twist": "1/3",
+          "x": 1,
+          "y": 1
+        },
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "target": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "2/3",
+                "raw": "8/3",
+                "winding": 2
+              },
+              "target": {
+                "phase": "2/3",
+                "raw": "32/3",
+                "winding": 10
+              },
+              "twist": "8/3"
+            }
+          },
+          "chirality": {
+            "form": "S",
+            "moving_ternary": "1/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 1,
+            "scale_before": 1,
+            "sector": "S",
+            "ternary_turn": "1/3",
+            "zero_marker": true
+          },
+          "clock": 1,
+          "gamma": [
+            16,
+            9,
+            7
+          ],
+          "mark": 961187,
+          "origin": 1,
+          "raw": {
+            "clock": 1,
+            "coercive_case": "steady",
+            "letter": 2,
+            "live": false,
+            "mark": 307717,
+            "minus": {
+              "center_carry": 0,
+              "clock": 1,
+              "correction": null,
+              "delta": 0,
+              "e": 0,
+              "letter": 2,
+              "mark": 110212,
+              "next_e": 0,
+              "pp_K": 0,
+              "pp_min": 2,
+              "recharge": null,
+              "status": "steady",
+              "unwrapped": 0,
+              "vacuum_drive": "0",
+              "x": 1,
+              "y": 1
+            },
+            "pair_max": 1,
+            "plus": {
+              "correction": "4/3",
+              "force": "-1",
+              "pp_K": -2,
+              "pp_recharge": 1,
+              "recharge": 2,
+              "skew": 1,
+              "ternary_loss": 1
+            },
+            "resonance": [
+              {
+                "carry": 0,
+                "case": "zero_source",
+                "source": 0,
+                "target": 0,
+                "target_depth": null
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 6,
+                "right": 2,
+                "signed_sum": 8,
+                "source": 2,
+                "source_depth": 0,
+                "target": 2,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            },
+            "target": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            }
+          },
+          "source": {
+            "phase": "1/3",
+            "raw": "4/3",
+            "winding": 1
+          },
+          "target": {
+            "phase": "1/3",
+            "raw": "16/3",
+            "winding": 5
+          },
+          "twist": "4/3",
+          "x": 1,
+          "y": 1
+        },
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "target": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "2/3",
+                "raw": "32/3",
+                "winding": 10
+              },
+              "target": {
+                "phase": "2/3",
+                "raw": "128/3",
+                "winding": 42
+              },
+              "twist": "32/3"
+            }
+          },
+          "chirality": {
+            "form": "S",
+            "moving_ternary": "1/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 1,
+            "scale_before": 1,
+            "sector": "S",
+            "ternary_turn": "1/3",
+            "zero_marker": true
+          },
+          "clock": 2,
+          "gamma": [
+            64,
+            27,
+            37
+          ],
+          "mark": 1821182,
+          "origin": 1,
+          "raw": {
+            "clock": 2,
+            "coercive_case": "steady",
+            "letter": 2,
+            "live": false,
+            "mark": 376275,
+            "minus": {
+              "center_carry": 0,
+              "clock": 2,
+              "correction": null,
+              "delta": 0,
+              "e": 0,
+              "letter": 2,
+              "mark": 142842,
+              "next_e": 0,
+              "pp_K": 0,
+              "pp_min": 2,
+              "recharge": null,
+              "status": "steady",
+              "unwrapped": 0,
+              "vacuum_drive": "0",
+              "x": 1,
+              "y": 1
+            },
+            "pair_max": 1,
+            "plus": {
+              "correction": "4/3",
+              "force": "-1",
+              "pp_K": -2,
+              "pp_recharge": 1,
+              "recharge": 2,
+              "skew": 1,
+              "ternary_loss": 1
+            },
+            "resonance": [
+              {
+                "carry": 0,
+                "case": "zero_source",
+                "source": 0,
+                "target": 0,
+                "target_depth": null
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 6,
+                "right": 2,
+                "signed_sum": 8,
+                "source": 2,
+                "source_depth": 0,
+                "target": 2,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            },
+            "target": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            }
+          },
+          "source": {
+            "phase": "1/3",
+            "raw": "16/3",
+            "winding": 5
+          },
+          "target": {
+            "phase": "1/3",
+            "raw": "64/3",
+            "winding": 21
+          },
+          "twist": "16/3",
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "seed": 1,
+      "target": 1
+    },
+    {
+      "centered_gamma": {
+        "-1": {
+          "integer_carry": -162,
+          "turns": "-162/5"
+        },
+        "1": {
+          "integer_carry": 700,
+          "turns": "140"
+        }
+      },
+      "gamma": {
+        "A": 9,
+        "C": 269,
+        "H": 81,
+        "P": 512,
+        "n": 4,
+        "rows": [
+          [
+            373677,
+            1,
+            2,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            32,
+            9,
+            5
+          ],
+          [
+            496503,
+            3,
+            128,
+            27,
+            47
+          ],
+          [
+            646950,
+            4,
+            512,
+            81,
+            269
+          ]
+        ],
+        "word": [
+          1,
+          4,
+          2,
+          2
+        ]
+      },
+      "m": 5,
+      "moving_degree": 81,
+      "p": 1,
+      "real_slope": "81/512",
+      "rows": [
+        {
+          "a": 1,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "2/5",
+                "raw": "2/5",
+                "winding": 0
+              },
+              "target": {
+                "phase": "3/5",
+                "raw": "8/5",
+                "winding": 1
+              },
+              "twist": "2/5"
+            },
+            "1": {
+              "initial": {
+                "phase": "4/5",
+                "raw": "4/5",
+                "winding": 0
+              },
+              "target": {
+                "phase": "2/5",
+                "raw": "12/5",
+                "winding": 2
+              },
+              "twist": "0"
+            }
+          },
+          "chirality": {
+            "form": "A",
+            "moving_ternary": "1/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 1,
+            "sector": "A",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 0,
+          "gamma": [
+            2,
+            3,
+            1
+          ],
+          "mark": 1118256,
+          "origin": 3,
+          "raw": {
+            "clock": 0,
+            "coercive_case": "minus_exposed",
+            "joint": {
+              "after": [
+                3,
+                1,
+                1
+              ],
+              "before": [
+                3,
+                0,
+                1
+              ],
+              "correction": "4/3",
+              "imbalance": [
+                -1,
+                1
+              ],
+              "loss": 1,
+              "recharge": 2,
+              "signed_difference": 2
+            },
+            "letter": 1,
+            "live": true,
+            "mark": 277137,
+            "minus": {
+              "after_depth": [
+                2,
+                0
+              ],
+              "before_depth": [
+                1,
+                0
+              ],
+              "center_carry": 2,
+              "clock": 0,
+              "correction": "4/3",
+              "delta": -2,
+              "e": 2,
+              "letter": 1,
+              "mark": 96138,
+              "next_e": 4,
+              "pp_K": 2,
+              "pp_correction": "4/3",
+              "pp_min": 1,
+              "pp_recharge": 2,
+              "primitive": [
+                1,
+                1
+              ],
+              "recharge": 2,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 1,
+              "unwrapped": 8,
+              "vacuum_drive": "5/2",
+              "x": 3,
+              "y": 5
+            },
+            "pair_max": 1,
+            "plus": {
+              "correction": "1",
+              "force": "0",
+              "pp_K": 0,
+              "pp_recharge": 0,
+              "recharge": 0,
+              "skew": 0,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 6,
+                "right": 2,
+                "signed_sum": 8,
+                "source": 2,
+                "source_depth": 0,
+                "target": 4,
+                "target_depth": 0
+              },
+              {
+                "base": 1,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 4,
+                "target": 6,
+                "target_depth": 1
+              }
+            ],
+            "source": {
+              "minus": [
+                1,
+                0,
+                1
+              ],
+              "plus": [
+                2,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 3
+            },
+            "target": {
+              "minus": [
+                2,
+                0,
+                1
+              ],
+              "plus": [
+                1,
+                1,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 5
+            }
+          },
+          "source": {
+            "phase": "3/5",
+            "raw": "3/5",
+            "winding": 0
+          },
+          "target": {
+            "phase": "0",
+            "raw": "2",
+            "winding": 2
+          },
+          "twist": "1/5",
+          "x": 3,
+          "y": 5
+        },
+        {
+          "a": 4,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "3/5",
+                "raw": "8/5",
+                "winding": 1
+              },
+              "target": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "twist": "-24/5"
+            },
+            "1": {
+              "initial": {
+                "phase": "2/5",
+                "raw": "12/5",
+                "winding": 2
+              },
+              "target": {
+                "phase": "4/5",
+                "raw": "64/5",
+                "winding": 12
+              },
+              "twist": "28/5"
+            }
+          },
+          "chirality": {
+            "form": "D-",
+            "moving_ternary": "2/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 1,
+            "scale_after": 2,
+            "scale_before": 2,
+            "sector": "D",
+            "ternary_turn": "1/3",
+            "zero_marker": true
+          },
+          "clock": 1,
+          "gamma": [
+            32,
+            9,
+            5
+          ],
+          "mark": 1594001,
+          "origin": 3,
+          "raw": {
+            "clock": 1,
+            "coercive_case": "minus_shallow",
+            "letter": 4,
+            "live": false,
+            "mark": 307717,
+            "minus": {
+              "before_depth": [
+                2,
+                0
+              ],
+              "center_carry": -12,
+              "clock": 1,
+              "correction": "0",
+              "delta": 4,
+              "e": 4,
+              "letter": 4,
+              "mark": 110212,
+              "next_e": 0,
+              "pp_K": -12,
+              "pp_min": 2,
+              "recharge": null,
+              "status": "merger",
+              "unwrapped": 0,
+              "vacuum_drive": "-3",
+              "x": 5,
+              "y": 1
+            },
+            "pair_max": 1,
+            "plus": {
+              "correction": "16/9",
+              "force": "-7",
+              "pp_K": -14,
+              "pp_recharge": 1,
+              "recharge": 4,
+              "skew": 3,
+              "ternary_loss": 2
+            },
+            "resonance": [
+              {
+                "base": 1,
+                "carry": -12,
+                "carry_depth": 1,
+                "case": "merger",
+                "extra": null,
+                "left": 4,
+                "right": -4,
+                "signed_sum": 0,
+                "source": 4,
+                "source_depth": 0,
+                "target": 0,
+                "target_depth": null
+              },
+              {
+                "base": 0,
+                "carry": 14,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 18,
+                "right": 14,
+                "signed_sum": 32,
+                "source": 6,
+                "source_depth": 1,
+                "target": 2,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": [
+                2,
+                0,
+                1
+              ],
+              "plus": [
+                1,
+                1,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 5
+            },
+            "target": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            }
+          },
+          "source": {
+            "phase": "0",
+            "raw": "2",
+            "winding": 2
+          },
+          "target": {
+            "phase": "2/5",
+            "raw": "32/5",
+            "winding": 6
+          },
+          "twist": "2/5",
+          "x": 5,
+          "y": 1
+        },
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "target": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "4/5",
+                "raw": "64/5",
+                "winding": 12
+              },
+              "target": {
+                "phase": "1/5",
+                "raw": "256/5",
+                "winding": 51
+              },
+              "twist": "64/5"
+            }
+          },
+          "chirality": {
+            "form": "S",
+            "moving_ternary": "2/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 2,
+            "sector": "S",
+            "ternary_turn": "1/3",
+            "zero_marker": true
+          },
+          "clock": 2,
+          "gamma": [
+            128,
+            27,
+            47
+          ],
+          "mark": 3528492,
+          "origin": 3,
+          "raw": {
+            "clock": 2,
+            "coercive_case": "steady",
+            "letter": 2,
+            "live": false,
+            "mark": 376275,
+            "minus": {
+              "center_carry": 0,
+              "clock": 2,
+              "correction": null,
+              "delta": 0,
+              "e": 0,
+              "letter": 2,
+              "mark": 142842,
+              "next_e": 0,
+              "pp_K": 0,
+              "pp_min": 2,
+              "recharge": null,
+              "status": "steady",
+              "unwrapped": 0,
+              "vacuum_drive": "0",
+              "x": 1,
+              "y": 1
+            },
+            "pair_max": 1,
+            "plus": {
+              "correction": "4/3",
+              "force": "-1",
+              "pp_K": -2,
+              "pp_recharge": 1,
+              "recharge": 2,
+              "skew": 1,
+              "ternary_loss": 1
+            },
+            "resonance": [
+              {
+                "carry": 0,
+                "case": "zero_source",
+                "source": 0,
+                "target": 0,
+                "target_depth": null
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 6,
+                "right": 2,
+                "signed_sum": 8,
+                "source": 2,
+                "source_depth": 0,
+                "target": 2,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            },
+            "target": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            }
+          },
+          "source": {
+            "phase": "2/5",
+            "raw": "32/5",
+            "winding": 6
+          },
+          "target": {
+            "phase": "3/5",
+            "raw": "128/5",
+            "winding": 25
+          },
+          "twist": "32/5",
+          "x": 1,
+          "y": 1
+        },
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "target": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "1/5",
+                "raw": "256/5",
+                "winding": 51
+              },
+              "target": {
+                "phase": "4/5",
+                "raw": "1024/5",
+                "winding": 204
+              },
+              "twist": "256/5"
+            }
+          },
+          "chirality": {
+            "form": "S",
+            "moving_ternary": "2/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 2,
+            "sector": "S",
+            "ternary_turn": "1/3",
+            "zero_marker": true
+          },
+          "clock": 3,
+          "gamma": [
+            512,
+            81,
+            269
+          ],
+          "mark": 12527511,
+          "origin": 3,
+          "raw": {
+            "clock": 3,
+            "coercive_case": "steady",
+            "letter": 2,
+            "live": false,
+            "mark": 499497,
+            "minus": {
+              "center_carry": 0,
+              "clock": 3,
+              "correction": null,
+              "delta": 0,
+              "e": 0,
+              "letter": 2,
+              "mark": 204477,
+              "next_e": 0,
+              "pp_K": 0,
+              "pp_min": 2,
+              "recharge": null,
+              "status": "steady",
+              "unwrapped": 0,
+              "vacuum_drive": "0",
+              "x": 1,
+              "y": 1
+            },
+            "pair_max": 1,
+            "plus": {
+              "correction": "4/3",
+              "force": "-1",
+              "pp_K": -2,
+              "pp_recharge": 1,
+              "recharge": 2,
+              "skew": 1,
+              "ternary_loss": 1
+            },
+            "resonance": [
+              {
+                "carry": 0,
+                "case": "zero_source",
+                "source": 0,
+                "target": 0,
+                "target_depth": null
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 6,
+                "right": 2,
+                "signed_sum": 8,
+                "source": 2,
+                "source_depth": 0,
+                "target": 2,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            },
+            "target": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            }
+          },
+          "source": {
+            "phase": "3/5",
+            "raw": "128/5",
+            "winding": 25
+          },
+          "target": {
+            "phase": "2/5",
+            "raw": "512/5",
+            "winding": 102
+          },
+          "twist": "128/5",
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "seed": 3,
+      "target": 1
+    },
+    {
+      "centered_gamma": {
+        "-1": {
+          "integer_carry": 104,
+          "turns": "104/7"
+        },
+        "1": {
+          "integer_carry": 642,
+          "turns": "642/7"
+        }
+      },
+      "gamma": {
+        "A": 9,
+        "C": 373,
+        "H": 243,
+        "P": 512,
+        "n": 5,
+        "rows": [
+          [
+            373677,
+            1,
+            4,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            8,
+            9,
+            7
+          ],
+          [
+            496503,
+            3,
+            16,
+            27,
+            29
+          ],
+          [
+            646950,
+            4,
+            64,
+            81,
+            103
+          ],
+          [
+            897127,
+            5,
+            512,
+            243,
+            373
+          ]
+        ],
+        "word": [
+          2,
+          1,
+          1,
+          2,
+          3
+        ]
+      },
+      "m": 7,
+      "moving_degree": 243,
+      "p": 1,
+      "real_slope": "243/512",
+      "rows": [
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "1/7",
+                "raw": "8/7",
+                "winding": 1
+              },
+              "target": {
+                "phase": "3/7",
+                "raw": "24/7",
+                "winding": 3
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "3/7",
+                "raw": "10/7",
+                "winding": 1
+              },
+              "target": {
+                "phase": "4/7",
+                "raw": "32/7",
+                "winding": 4
+              },
+              "twist": "2/7"
+            }
+          },
+          "chirality": {
+            "form": "V",
+            "moving_ternary": "1/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 1,
+            "scale_before": 1,
+            "sector": "V",
+            "ternary_turn": "1/3",
+            "zero_marker": false
+          },
+          "clock": 0,
+          "gamma": [
+            4,
+            3,
+            1
+          ],
+          "mark": 9770406,
+          "origin": 9,
+          "raw": {
+            "clock": 0,
+            "coercive_case": "plus_exposed",
+            "joint": {
+              "after": [
+                4,
+                1,
+                1
+              ],
+              "before": [
+                4,
+                0,
+                5
+              ],
+              "correction": "16/15",
+              "imbalance": [
+                2,
+                -2
+              ],
+              "loss": 1,
+              "recharge": 4,
+              "signed_difference": -4
+            },
+            "letter": 2,
+            "live": true,
+            "mark": 277137,
+            "minus": {
+              "after_depth": [
+                1,
+                1
+              ],
+              "before_depth": [
+                3,
+                0
+              ],
+              "center_carry": 0,
+              "clock": 0,
+              "correction": "1",
+              "delta": 2,
+              "e": 8,
+              "letter": 2,
+              "mark": 96138,
+              "next_e": 6,
+              "pp_K": 0,
+              "pp_correction": "1",
+              "pp_min": 2,
+              "pp_recharge": 0,
+              "primitive": [
+                1,
+                1
+              ],
+              "recharge": 0,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 0,
+              "unwrapped": 24,
+              "vacuum_drive": "0",
+              "x": 9,
+              "y": 7
+            },
+            "pair_max": 5,
+            "plus": {
+              "correction": "16/15",
+              "force": "-7",
+              "pp_K": -14,
+              "pp_recharge": 3,
+              "recharge": 4,
+              "skew": 1,
+              "ternary_loss": 1
+            },
+            "resonance": [
+              {
+                "base": 1,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 8,
+                "target": 6,
+                "target_depth": 1
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 30,
+                "right": 2,
+                "signed_sum": 32,
+                "source": 10,
+                "source_depth": 0,
+                "target": 8,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": [
+                3,
+                0,
+                1
+              ],
+              "plus": [
+                1,
+                0,
+                5
+              ],
+              "primitive_max": 5,
+              "x": 9
+            },
+            "target": {
+              "minus": [
+                1,
+                1,
+                1
+              ],
+              "plus": [
+                3,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 7
+            }
+          },
+          "source": {
+            "phase": "2/7",
+            "raw": "9/7",
+            "winding": 1
+          },
+          "target": {
+            "phase": "0",
+            "raw": "4",
+            "winding": 4
+          },
+          "twist": "1/7",
+          "x": 9,
+          "y": 7
+        },
+        {
+          "a": 1,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "3/7",
+                "raw": "24/7",
+                "winding": 3
+              },
+              "target": {
+                "phase": "3/7",
+                "raw": "80/7",
+                "winding": 11
+              },
+              "twist": "8/7"
+            },
+            "1": {
+              "initial": {
+                "phase": "4/7",
+                "raw": "32/7",
+                "winding": 4
+              },
+              "target": {
+                "phase": "5/7",
+                "raw": "96/7",
+                "winding": 13
+              },
+              "twist": "0"
+            }
+          },
+          "chirality": {
+            "form": "A",
+            "moving_ternary": "1/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 1,
+            "sector": "A",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 1,
+          "gamma": [
+            8,
+            9,
+            7
+          ],
+          "mark": 15237956,
+          "origin": 9,
+          "raw": {
+            "clock": 1,
+            "coercive_case": "plus_next_exposed",
+            "joint": {
+              "after": [
+                3,
+                1,
+                5
+              ],
+              "before": [
+                4,
+                1,
+                1
+              ],
+              "correction": "10/9",
+              "imbalance": [
+                -2,
+                -1
+              ],
+              "loss": 2,
+              "recharge": 1,
+              "signed_difference": 1
+            },
+            "letter": 1,
+            "live": true,
+            "mark": 307717,
+            "minus": {
+              "after_depth": [
+                1,
+                0
+              ],
+              "before_depth": [
+                1,
+                1
+              ],
+              "center_carry": 2,
+              "clock": 1,
+              "correction": "10/9",
+              "delta": -4,
+              "e": 6,
+              "letter": 1,
+              "mark": 110212,
+              "next_e": 10,
+              "pp_K": 2,
+              "pp_correction": "10/9",
+              "pp_min": 1,
+              "pp_recharge": 1,
+              "primitive": [
+                1,
+                5
+              ],
+              "recharge": 1,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 2,
+              "unwrapped": 20,
+              "vacuum_drive": "11/2",
+              "x": 7,
+              "y": 11
+            },
+            "pair_max": 5,
+            "plus": {
+              "correction": "1",
+              "force": "0",
+              "pp_K": 0,
+              "pp_recharge": 0,
+              "recharge": 0,
+              "skew": 0,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 18,
+                "right": 2,
+                "signed_sum": 20,
+                "source": 6,
+                "source_depth": 1,
+                "target": 10,
+                "target_depth": 0
+              },
+              {
+                "base": 1,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 8,
+                "target": 12,
+                "target_depth": 1
+              }
+            ],
+            "source": {
+              "minus": [
+                1,
+                1,
+                1
+              ],
+              "plus": [
+                3,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 7
+            },
+            "target": {
+              "minus": [
+                1,
+                0,
+                5
+              ],
+              "plus": [
+                2,
+                1,
+                1
+              ],
+              "primitive_max": 5,
+              "x": 11
+            }
+          },
+          "source": {
+            "phase": "0",
+            "raw": "4",
+            "winding": 4
+          },
+          "target": {
+            "phase": "4/7",
+            "raw": "88/7",
+            "winding": 12
+          },
+          "twist": "4/7",
+          "x": 7,
+          "y": 11
+        },
+        {
+          "a": 1,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "3/7",
+                "raw": "80/7",
+                "winding": 11
+              },
+              "target": {
+                "phase": "4/7",
+                "raw": "256/7",
+                "winding": 36
+              },
+              "twist": "16/7"
+            },
+            "1": {
+              "initial": {
+                "phase": "5/7",
+                "raw": "96/7",
+                "winding": 13
+              },
+              "target": {
+                "phase": "1/7",
+                "raw": "288/7",
+                "winding": 41
+              },
+              "twist": "0"
+            }
+          },
+          "chirality": {
+            "form": "A",
+            "moving_ternary": "2/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": 0,
+            "scale_after": 1,
+            "scale_before": 2,
+            "sector": "A",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 2,
+          "gamma": [
+            16,
+            27,
+            29
+          ],
+          "mark": 35874681,
+          "origin": 9,
+          "raw": {
+            "clock": 2,
+            "coercive_case": "minus_exposed",
+            "joint": {
+              "after": [
+                5,
+                2,
+                1
+              ],
+              "before": [
+                3,
+                1,
+                5
+              ],
+              "correction": "16/15",
+              "imbalance": [
+                -1,
+                3
+              ],
+              "loss": 1,
+              "recharge": 4,
+              "signed_difference": 4
+            },
+            "letter": 1,
+            "live": true,
+            "mark": 376275,
+            "minus": {
+              "after_depth": [
+                4,
+                0
+              ],
+              "before_depth": [
+                1,
+                0
+              ],
+              "center_carry": 2,
+              "clock": 2,
+              "correction": "16/15",
+              "delta": -6,
+              "e": 10,
+              "letter": 1,
+              "mark": 142842,
+              "next_e": 16,
+              "pp_K": 2,
+              "pp_correction": "16/15",
+              "pp_min": 1,
+              "pp_recharge": 4,
+              "primitive": [
+                5,
+                1
+              ],
+              "recharge": 4,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 1,
+              "unwrapped": 32,
+              "vacuum_drive": "17/2",
+              "x": 11,
+              "y": 17
+            },
+            "pair_max": 5,
+            "plus": {
+              "correction": "1",
+              "force": "0",
+              "pp_K": 0,
+              "pp_recharge": 0,
+              "recharge": 0,
+              "skew": 0,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 30,
+                "right": 2,
+                "signed_sum": 32,
+                "source": 10,
+                "source_depth": 0,
+                "target": 16,
+                "target_depth": 0
+              },
+              {
+                "base": 2,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 12,
+                "target": 18,
+                "target_depth": 2
+              }
+            ],
+            "source": {
+              "minus": [
+                1,
+                0,
+                5
+              ],
+              "plus": [
+                2,
+                1,
+                1
+              ],
+              "primitive_max": 5,
+              "x": 11
+            },
+            "target": {
+              "minus": [
+                4,
+                0,
+                1
+              ],
+              "plus": [
+                1,
+                2,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 17
+            }
+          },
+          "source": {
+            "phase": "4/7",
+            "raw": "88/7",
+            "winding": 12
+          },
+          "target": {
+            "phase": "6/7",
+            "raw": "272/7",
+            "winding": 38
+          },
+          "twist": "8/7",
+          "x": 11,
+          "y": 17
+        },
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "4/7",
+                "raw": "256/7",
+                "winding": 36
+              },
+              "target": {
+                "phase": "5/7",
+                "raw": "768/7",
+                "winding": 109
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "1/7",
+                "raw": "288/7",
+                "winding": 41
+              },
+              "target": {
+                "phase": "0",
+                "raw": "128",
+                "winding": 128
+              },
+              "twist": "32/7"
+            }
+          },
+          "chirality": {
+            "form": "V",
+            "moving_ternary": "1/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 1,
+            "scale_before": 1,
+            "sector": "V",
+            "ternary_turn": "1/3",
+            "zero_marker": false
+          },
+          "clock": 3,
+          "gamma": [
+            64,
+            81,
+            103
+          ],
+          "mark": 117895686,
+          "origin": 9,
+          "raw": {
+            "clock": 3,
+            "coercive_case": "minus_next_exposed",
+            "joint": {
+              "after": [
+                3,
+                1,
+                7
+              ],
+              "before": [
+                5,
+                2,
+                1
+              ],
+              "correction": "28/27",
+              "imbalance": [
+                3,
+                1
+              ],
+              "loss": 3,
+              "recharge": 2,
+              "signed_difference": -2
+            },
+            "letter": 2,
+            "live": true,
+            "mark": 499497,
+            "minus": {
+              "after_depth": [
+                2,
+                1
+              ],
+              "before_depth": [
+                4,
+                0
+              ],
+              "center_carry": 0,
+              "clock": 3,
+              "correction": "1",
+              "delta": 4,
+              "e": 16,
+              "letter": 2,
+              "mark": 204477,
+              "next_e": 12,
+              "pp_K": 0,
+              "pp_correction": "1",
+              "pp_min": 2,
+              "pp_recharge": 0,
+              "primitive": [
+                1,
+                1
+              ],
+              "recharge": 0,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 0,
+              "unwrapped": 48,
+              "vacuum_drive": "0",
+              "x": 17,
+              "y": 13
+            },
+            "pair_max": 7,
+            "plus": {
+              "correction": "28/27",
+              "force": "-13",
+              "pp_K": -26,
+              "pp_recharge": 1,
+              "recharge": 2,
+              "skew": 1,
+              "ternary_loss": 3
+            },
+            "resonance": [
+              {
+                "base": 1,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 16,
+                "target": 12,
+                "target_depth": 1
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 54,
+                "right": 2,
+                "signed_sum": 56,
+                "source": 18,
+                "source_depth": 2,
+                "target": 14,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": [
+                4,
+                0,
+                1
+              ],
+              "plus": [
+                1,
+                2,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 17
+            },
+            "target": {
+              "minus": [
+                2,
+                1,
+                1
+              ],
+              "plus": [
+                1,
+                0,
+                7
+              ],
+              "primitive_max": 7,
+              "x": 13
+            }
+          },
+          "source": {
+            "phase": "6/7",
+            "raw": "272/7",
+            "winding": 38
+          },
+          "target": {
+            "phase": "6/7",
+            "raw": "832/7",
+            "winding": 118
+          },
+          "twist": "16/7",
+          "x": 17,
+          "y": 13
+        },
+        {
+          "a": 3,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "5/7",
+                "raw": "768/7",
+                "winding": 109
+              },
+              "target": {
+                "phase": "4/7",
+                "raw": "2048/7",
+                "winding": 292
+              },
+              "twist": "-256/7"
+            },
+            "1": {
+              "initial": {
+                "phase": "0",
+                "raw": "128",
+                "winding": 128
+              },
+              "target": {
+                "phase": "6/7",
+                "raw": "3072/7",
+                "winding": 438
+              },
+              "twist": "384/7"
+            }
+          },
+          "chirality": {
+            "form": "D+",
+            "moving_ternary": "1/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": -1,
+            "scale_after": 2,
+            "scale_before": 1,
+            "sector": "D",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 4,
+          "gamma": [
+            512,
+            243,
+            373
+          ],
+          "mark": 482998736,
+          "origin": 9,
+          "raw": {
+            "clock": 4,
+            "coercive_case": "plus_exposed",
+            "joint": {
+              "after": [
+                3,
+                1,
+                1
+              ],
+              "before": [
+                3,
+                1,
+                7
+              ],
+              "correction": "64/63",
+              "imbalance": [
+                1,
+                1
+              ],
+              "loss": 2,
+              "recharge": 6,
+              "signed_difference": 0
+            },
+            "letter": 3,
+            "live": true,
+            "mark": 707452,
+            "minus": {
+              "after_depth": [
+                2,
+                0
+              ],
+              "before_depth": [
+                2,
+                1
+              ],
+              "center_carry": -4,
+              "clock": 4,
+              "correction": "8/9",
+              "delta": 8,
+              "e": 12,
+              "letter": 3,
+              "mark": 314818,
+              "next_e": 4,
+              "pp_K": -20,
+              "pp_correction": "4/9",
+              "pp_min": 2,
+              "pp_recharge": 2,
+              "primitive": [
+                1,
+                1
+              ],
+              "recharge": 3,
+              "skew": 1,
+              "status": "live",
+              "ternary_loss": 2,
+              "unwrapped": 32,
+              "vacuum_drive": "-5",
+              "x": 13,
+              "y": 5
+            },
+            "pair_max": 7,
+            "plus": {
+              "correction": "8/7",
+              "force": "-15",
+              "pp_K": -30,
+              "pp_recharge": 1,
+              "recharge": 3,
+              "skew": 2,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": -4,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 36,
+                "right": -4,
+                "signed_sum": 32,
+                "source": 12,
+                "source_depth": 1,
+                "target": 4,
+                "target_depth": 0
+              },
+              {
+                "base": 1,
+                "carry": 6,
+                "carry_depth": 1,
+                "case": "resonance",
+                "extra": 0,
+                "left": 14,
+                "right": 2,
+                "signed_sum": 16,
+                "source": 14,
+                "source_depth": 0,
+                "target": 6,
+                "target_depth": 1
+              }
+            ],
+            "source": {
+              "minus": [
+                2,
+                1,
+                1
+              ],
+              "plus": [
+                1,
+                0,
+                7
+              ],
+              "primitive_max": 7,
+              "x": 13
+            },
+            "target": {
+              "minus": [
+                2,
+                0,
+                1
+              ],
+              "plus": [
+                1,
+                1,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 5
+            }
+          },
+          "source": {
+            "phase": "6/7",
+            "raw": "832/7",
+            "winding": 118
+          },
+          "target": {
+            "phase": "5/7",
+            "raw": "2560/7",
+            "winding": 365
+          },
+          "twist": "64/7",
+          "x": 13,
+          "y": 5
+        }
+      ],
+      "seed": 9,
+      "target": 5
+    },
+    {
+      "centered_gamma": {
+        "-1": {
+          "integer_carry": -324,
+          "turns": "-108"
+        },
+        "1": {
+          "integer_carry": 646,
+          "turns": "646/3"
+        }
+      },
+      "gamma": {
+        "A": 9,
+        "C": 161,
+        "H": 27,
+        "P": 512,
+        "n": 3,
+        "rows": [
+          [
+            373677,
+            1,
+            8,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            128,
+            9,
+            11
+          ],
+          [
+            496503,
+            3,
+            512,
+            27,
+            161
+          ]
+        ],
+        "word": [
+          3,
+          4,
+          2
+        ]
+      },
+      "m": 3,
+      "moving_degree": 27,
+      "p": 1,
+      "real_slope": "27/512",
+      "rows": [
+        {
+          "a": 3,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "0",
+                "raw": "4",
+                "winding": 4
+              },
+              "target": {
+                "phase": "2/3",
+                "raw": "32/3",
+                "winding": 10
+              },
+              "twist": "-4/3"
+            },
+            "1": {
+              "initial": {
+                "phase": "2/3",
+                "raw": "14/3",
+                "winding": 4
+              },
+              "target": {
+                "phase": "0",
+                "raw": "16",
+                "winding": 16
+              },
+              "twist": "2"
+            }
+          },
+          "chirality": {
+            "form": "D+",
+            "moving_ternary": "1/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": -1,
+            "scale_after": 2,
+            "scale_before": 1,
+            "sector": "D",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 0,
+          "gamma": [
+            8,
+            3,
+            1
+          ],
+          "mark": 48270221,
+          "origin": 13,
+          "raw": {
+            "clock": 0,
+            "coercive_case": "plus_exposed",
+            "joint": {
+              "after": [
+                3,
+                1,
+                1
+              ],
+              "before": [
+                3,
+                1,
+                7
+              ],
+              "correction": "64/63",
+              "imbalance": [
+                1,
+                1
+              ],
+              "loss": 2,
+              "recharge": 6,
+              "signed_difference": 0
+            },
+            "letter": 3,
+            "live": true,
+            "mark": 277137,
+            "minus": {
+              "after_depth": [
+                2,
+                0
+              ],
+              "before_depth": [
+                2,
+                1
+              ],
+              "center_carry": -4,
+              "clock": 0,
+              "correction": "8/9",
+              "delta": 8,
+              "e": 12,
+              "letter": 3,
+              "mark": 96138,
+              "next_e": 4,
+              "pp_K": -20,
+              "pp_correction": "4/9",
+              "pp_min": 2,
+              "pp_recharge": 2,
+              "primitive": [
+                1,
+                1
+              ],
+              "recharge": 3,
+              "skew": 1,
+              "status": "live",
+              "ternary_loss": 2,
+              "unwrapped": 32,
+              "vacuum_drive": "-5",
+              "x": 13,
+              "y": 5
+            },
+            "pair_max": 7,
+            "plus": {
+              "correction": "8/7",
+              "force": "-15",
+              "pp_K": -30,
+              "pp_recharge": 1,
+              "recharge": 3,
+              "skew": 2,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": -4,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 36,
+                "right": -4,
+                "signed_sum": 32,
+                "source": 12,
+                "source_depth": 1,
+                "target": 4,
+                "target_depth": 0
+              },
+              {
+                "base": 1,
+                "carry": 6,
+                "carry_depth": 1,
+                "case": "resonance",
+                "extra": 0,
+                "left": 14,
+                "right": 2,
+                "signed_sum": 16,
+                "source": 14,
+                "source_depth": 0,
+                "target": 6,
+                "target_depth": 1
+              }
+            ],
+            "source": {
+              "minus": [
+                2,
+                1,
+                1
+              ],
+              "plus": [
+                1,
+                0,
+                7
+              ],
+              "primitive_max": 7,
+              "x": 13
+            },
+            "target": {
+              "minus": [
+                2,
+                0,
+                1
+              ],
+              "plus": [
+                1,
+                1,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 5
+            }
+          },
+          "source": {
+            "phase": "1/3",
+            "raw": "13/3",
+            "winding": 4
+          },
+          "target": {
+            "phase": "1/3",
+            "raw": "40/3",
+            "winding": 13
+          },
+          "twist": "1/3",
+          "x": 13,
+          "y": 5
+        },
+        {
+          "a": 4,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "2/3",
+                "raw": "32/3",
+                "winding": 10
+              },
+              "target": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "twist": "-32"
+            },
+            "1": {
+              "initial": {
+                "phase": "0",
+                "raw": "16",
+                "winding": 16
+              },
+              "target": {
+                "phase": "1/3",
+                "raw": "256/3",
+                "winding": 85
+              },
+              "twist": "112/3"
+            }
+          },
+          "chirality": {
+            "form": "D-",
+            "moving_ternary": "2/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 1,
+            "scale_after": 2,
+            "scale_before": 2,
+            "sector": "D",
+            "ternary_turn": "1/3",
+            "zero_marker": true
+          },
+          "clock": 1,
+          "gamma": [
+            128,
+            9,
+            11
+          ],
+          "mark": 72547031,
+          "origin": 13,
+          "raw": {
+            "clock": 1,
+            "coercive_case": "minus_shallow",
+            "letter": 4,
+            "live": false,
+            "mark": 307717,
+            "minus": {
+              "before_depth": [
+                2,
+                0
+              ],
+              "center_carry": -12,
+              "clock": 1,
+              "correction": "0",
+              "delta": 4,
+              "e": 4,
+              "letter": 4,
+              "mark": 110212,
+              "next_e": 0,
+              "pp_K": -12,
+              "pp_min": 2,
+              "recharge": null,
+              "status": "merger",
+              "unwrapped": 0,
+              "vacuum_drive": "-3",
+              "x": 5,
+              "y": 1
+            },
+            "pair_max": 1,
+            "plus": {
+              "correction": "16/9",
+              "force": "-7",
+              "pp_K": -14,
+              "pp_recharge": 1,
+              "recharge": 4,
+              "skew": 3,
+              "ternary_loss": 2
+            },
+            "resonance": [
+              {
+                "base": 1,
+                "carry": -12,
+                "carry_depth": 1,
+                "case": "merger",
+                "extra": null,
+                "left": 4,
+                "right": -4,
+                "signed_sum": 0,
+                "source": 4,
+                "source_depth": 0,
+                "target": 0,
+                "target_depth": null
+              },
+              {
+                "base": 0,
+                "carry": 14,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 18,
+                "right": 14,
+                "signed_sum": 32,
+                "source": 6,
+                "source_depth": 1,
+                "target": 2,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": [
+                2,
+                0,
+                1
+              ],
+              "plus": [
+                1,
+                1,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 5
+            },
+            "target": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            }
+          },
+          "source": {
+            "phase": "1/3",
+            "raw": "40/3",
+            "winding": 13
+          },
+          "target": {
+            "phase": "2/3",
+            "raw": "128/3",
+            "winding": 42
+          },
+          "twist": "8/3",
+          "x": 5,
+          "y": 1
+        },
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "target": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "1/3",
+                "raw": "256/3",
+                "winding": 85
+              },
+              "target": {
+                "phase": "1/3",
+                "raw": "1024/3",
+                "winding": 341
+              },
+              "twist": "256/3"
+            }
+          },
+          "chirality": {
+            "form": "S",
+            "moving_ternary": "2/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 2,
+            "sector": "S",
+            "ternary_turn": "1/3",
+            "zero_marker": true
+          },
+          "clock": 2,
+          "gamma": [
+            512,
+            27,
+            161
+          ],
+          "mark": 157025777,
+          "origin": 13,
+          "raw": {
+            "clock": 2,
+            "coercive_case": "steady",
+            "letter": 2,
+            "live": false,
+            "mark": 376275,
+            "minus": {
+              "center_carry": 0,
+              "clock": 2,
+              "correction": null,
+              "delta": 0,
+              "e": 0,
+              "letter": 2,
+              "mark": 142842,
+              "next_e": 0,
+              "pp_K": 0,
+              "pp_min": 2,
+              "recharge": null,
+              "status": "steady",
+              "unwrapped": 0,
+              "vacuum_drive": "0",
+              "x": 1,
+              "y": 1
+            },
+            "pair_max": 1,
+            "plus": {
+              "correction": "4/3",
+              "force": "-1",
+              "pp_K": -2,
+              "pp_recharge": 1,
+              "recharge": 2,
+              "skew": 1,
+              "ternary_loss": 1
+            },
+            "resonance": [
+              {
+                "carry": 0,
+                "case": "zero_source",
+                "source": 0,
+                "target": 0,
+                "target_depth": null
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 6,
+                "right": 2,
+                "signed_sum": 8,
+                "source": 2,
+                "source_depth": 0,
+                "target": 2,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            },
+            "target": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            }
+          },
+          "source": {
+            "phase": "2/3",
+            "raw": "128/3",
+            "winding": 42
+          },
+          "target": {
+            "phase": "2/3",
+            "raw": "512/3",
+            "winding": 170
+          },
+          "twist": "128/3",
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "seed": 13,
+      "target": 1
+    },
+    {
+      "centered_gamma": {
+        "-1": {
+          "integer_carry": -16524,
+          "turns": "-5508/5"
+        },
+        "1": {
+          "integer_carry": 48526,
+          "turns": "48526/15"
+        }
+      },
+      "gamma": {
+        "A": 15,
+        "C": 16001,
+        "H": 243,
+        "P": 32768,
+        "n": 5,
+        "rows": [
+          [
+            373677,
+            1,
+            16,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            128,
+            9,
+            19
+          ],
+          [
+            496503,
+            3,
+            2048,
+            27,
+            185
+          ],
+          [
+            646950,
+            4,
+            8192,
+            81,
+            2603
+          ],
+          [
+            897127,
+            5,
+            32768,
+            243,
+            16001
+          ]
+        ],
+        "word": [
+          4,
+          3,
+          4,
+          2,
+          2
+        ]
+      },
+      "m": 15,
+      "moving_degree": 243,
+      "p": 1,
+      "real_slope": "243/32768",
+      "rows": [
+        {
+          "a": 4,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "8/15",
+                "raw": "68/15",
+                "winding": 4
+              },
+              "target": {
+                "phase": "4/5",
+                "raw": "64/5",
+                "winding": 12
+              },
+              "twist": "-4/5"
+            },
+            "1": {
+              "initial": {
+                "phase": "2/3",
+                "raw": "14/3",
+                "winding": 4
+              },
+              "target": {
+                "phase": "14/15",
+                "raw": "224/15",
+                "winding": 14
+              },
+              "twist": "14/15"
+            }
+          },
+          "chirality": {
+            "form": "D-",
+            "moving_ternary": "1/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 1,
+            "scale_after": 1,
+            "scale_before": 1,
+            "sector": "D",
+            "ternary_turn": "1/3",
+            "zero_marker": false
+          },
+          "clock": 0,
+          "gamma": [
+            16,
+            3,
+            1
+          ],
+          "mark": 4611184927026,
+          "origin": 69,
+          "raw": {
+            "clock": 0,
+            "coercive_case": "plus_exposed",
+            "joint": {
+              "after": [
+                3,
+                1,
+                7
+              ],
+              "before": [
+                3,
+                0,
+                595
+              ],
+              "correction": "256/255",
+              "imbalance": [
+                1,
+                1
+              ],
+              "loss": 1,
+              "recharge": 8,
+              "signed_difference": 0
+            },
+            "letter": 4,
+            "live": true,
+            "mark": 277137,
+            "minus": {
+              "after_depth": [
+                2,
+                1
+              ],
+              "before_depth": [
+                2,
+                0
+              ],
+              "center_carry": -12,
+              "clock": 0,
+              "correction": "16/17",
+              "delta": 56,
+              "e": 68,
+              "letter": 4,
+              "mark": 96138,
+              "next_e": 12,
+              "pp_K": -156,
+              "pp_correction": "4/17",
+              "pp_min": 2,
+              "pp_recharge": 2,
+              "primitive": [
+                17,
+                1
+              ],
+              "recharge": 4,
+              "skew": 2,
+              "status": "live",
+              "ternary_loss": 0,
+              "unwrapped": 192,
+              "vacuum_drive": "-39",
+              "x": 69,
+              "y": 13
+            },
+            "pair_max": 35,
+            "plus": {
+              "correction": "16/15",
+              "force": "-91",
+              "pp_K": -182,
+              "pp_recharge": 1,
+              "recharge": 4,
+              "skew": 3,
+              "ternary_loss": 1
+            },
+            "resonance": [
+              {
+                "base": 1,
+                "carry": -12,
+                "carry_depth": 1,
+                "case": "resonance",
+                "extra": 0,
+                "left": 68,
+                "right": -4,
+                "signed_sum": 64,
+                "source": 68,
+                "source_depth": 0,
+                "target": 12,
+                "target_depth": 1
+              },
+              {
+                "base": 0,
+                "carry": 14,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 210,
+                "right": 14,
+                "signed_sum": 224,
+                "source": 70,
+                "source_depth": 0,
+                "target": 14,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": [
+                2,
+                0,
+                17
+              ],
+              "plus": [
+                1,
+                0,
+                35
+              ],
+              "primitive_max": 35,
+              "x": 69
+            },
+            "target": {
+              "minus": [
+                2,
+                1,
+                1
+              ],
+              "plus": [
+                1,
+                0,
+                7
+              ],
+              "primitive_max": 7,
+              "x": 13
+            }
+          },
+          "source": {
+            "phase": "3/5",
+            "raw": "23/5",
+            "winding": 4
+          },
+          "target": {
+            "phase": "13/15",
+            "raw": "208/15",
+            "winding": 13
+          },
+          "twist": "1/15",
+          "x": 69,
+          "y": 13
+        },
+        {
+          "a": 3,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "4/5",
+                "raw": "64/5",
+                "winding": 12
+              },
+              "target": {
+                "phase": "2/15",
+                "raw": "512/15",
+                "winding": 34
+              },
+              "twist": "-64/15"
+            },
+            "1": {
+              "initial": {
+                "phase": "14/15",
+                "raw": "224/15",
+                "winding": 14
+              },
+              "target": {
+                "phase": "1/5",
+                "raw": "256/5",
+                "winding": 51
+              },
+              "twist": "32/5"
+            }
+          },
+          "chirality": {
+            "form": "D+",
+            "moving_ternary": "1/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": -1,
+            "scale_after": 2,
+            "scale_before": 1,
+            "sector": "D",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 1,
+          "gamma": [
+            128,
+            9,
+            19
+          ],
+          "mark": 5165976353276,
+          "origin": 69,
+          "raw": {
+            "clock": 1,
+            "coercive_case": "plus_exposed",
+            "joint": {
+              "after": [
+                3,
+                1,
+                1
+              ],
+              "before": [
+                3,
+                1,
+                7
+              ],
+              "correction": "64/63",
+              "imbalance": [
+                1,
+                1
+              ],
+              "loss": 2,
+              "recharge": 6,
+              "signed_difference": 0
+            },
+            "letter": 3,
+            "live": true,
+            "mark": 307717,
+            "minus": {
+              "after_depth": [
+                2,
+                0
+              ],
+              "before_depth": [
+                2,
+                1
+              ],
+              "center_carry": -4,
+              "clock": 1,
+              "correction": "8/9",
+              "delta": 8,
+              "e": 12,
+              "letter": 3,
+              "mark": 110212,
+              "next_e": 4,
+              "pp_K": -20,
+              "pp_correction": "4/9",
+              "pp_min": 2,
+              "pp_recharge": 2,
+              "primitive": [
+                1,
+                1
+              ],
+              "recharge": 3,
+              "skew": 1,
+              "status": "live",
+              "ternary_loss": 2,
+              "unwrapped": 32,
+              "vacuum_drive": "-5",
+              "x": 13,
+              "y": 5
+            },
+            "pair_max": 7,
+            "plus": {
+              "correction": "8/7",
+              "force": "-15",
+              "pp_K": -30,
+              "pp_recharge": 1,
+              "recharge": 3,
+              "skew": 2,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": -4,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 36,
+                "right": -4,
+                "signed_sum": 32,
+                "source": 12,
+                "source_depth": 1,
+                "target": 4,
+                "target_depth": 0
+              },
+              {
+                "base": 1,
+                "carry": 6,
+                "carry_depth": 1,
+                "case": "resonance",
+                "extra": 0,
+                "left": 14,
+                "right": 2,
+                "signed_sum": 16,
+                "source": 14,
+                "source_depth": 0,
+                "target": 6,
+                "target_depth": 1
+              }
+            ],
+            "source": {
+              "minus": [
+                2,
+                1,
+                1
+              ],
+              "plus": [
+                1,
+                0,
+                7
+              ],
+              "primitive_max": 7,
+              "x": 13
+            },
+            "target": {
+              "minus": [
+                2,
+                0,
+                1
+              ],
+              "plus": [
+                1,
+                1,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 5
+            }
+          },
+          "source": {
+            "phase": "13/15",
+            "raw": "208/15",
+            "winding": 13
+          },
+          "target": {
+            "phase": "2/3",
+            "raw": "128/3",
+            "winding": 42
+          },
+          "twist": "16/15",
+          "x": 13,
+          "y": 5
+        },
+        {
+          "a": 4,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "2/15",
+                "raw": "512/15",
+                "winding": 34
+              },
+              "target": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "twist": "-512/5"
+            },
+            "1": {
+              "initial": {
+                "phase": "1/5",
+                "raw": "256/5",
+                "winding": 51
+              },
+              "target": {
+                "phase": "1/15",
+                "raw": "4096/15",
+                "winding": 273
+              },
+              "twist": "1792/15"
+            }
+          },
+          "chirality": {
+            "form": "D-",
+            "moving_ternary": "2/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 1,
+            "scale_after": 2,
+            "scale_before": 2,
+            "sector": "D",
+            "ternary_turn": "1/3",
+            "zero_marker": true
+          },
+          "clock": 2,
+          "gamma": [
+            2048,
+            27,
+            185
+          ],
+          "mark": 6453011958756,
+          "origin": 69,
+          "raw": {
+            "clock": 2,
+            "coercive_case": "minus_shallow",
+            "letter": 4,
+            "live": false,
+            "mark": 376275,
+            "minus": {
+              "before_depth": [
+                2,
+                0
+              ],
+              "center_carry": -12,
+              "clock": 2,
+              "correction": "0",
+              "delta": 4,
+              "e": 4,
+              "letter": 4,
+              "mark": 142842,
+              "next_e": 0,
+              "pp_K": -12,
+              "pp_min": 2,
+              "recharge": null,
+              "status": "merger",
+              "unwrapped": 0,
+              "vacuum_drive": "-3",
+              "x": 5,
+              "y": 1
+            },
+            "pair_max": 1,
+            "plus": {
+              "correction": "16/9",
+              "force": "-7",
+              "pp_K": -14,
+              "pp_recharge": 1,
+              "recharge": 4,
+              "skew": 3,
+              "ternary_loss": 2
+            },
+            "resonance": [
+              {
+                "base": 1,
+                "carry": -12,
+                "carry_depth": 1,
+                "case": "merger",
+                "extra": null,
+                "left": 4,
+                "right": -4,
+                "signed_sum": 0,
+                "source": 4,
+                "source_depth": 0,
+                "target": 0,
+                "target_depth": null
+              },
+              {
+                "base": 0,
+                "carry": 14,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 18,
+                "right": 14,
+                "signed_sum": 32,
+                "source": 6,
+                "source_depth": 1,
+                "target": 2,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": [
+                2,
+                0,
+                1
+              ],
+              "plus": [
+                1,
+                1,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 5
+            },
+            "target": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            }
+          },
+          "source": {
+            "phase": "2/3",
+            "raw": "128/3",
+            "winding": 42
+          },
+          "target": {
+            "phase": "8/15",
+            "raw": "2048/15",
+            "winding": 136
+          },
+          "twist": "128/15",
+          "x": 5,
+          "y": 1
+        },
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "target": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "1/15",
+                "raw": "4096/15",
+                "winding": 273
+              },
+              "target": {
+                "phase": "4/15",
+                "raw": "16384/15",
+                "winding": 1092
+              },
+              "twist": "4096/15"
+            }
+          },
+          "chirality": {
+            "form": "S",
+            "moving_ternary": "2/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 2,
+            "sector": "S",
+            "ternary_turn": "1/3",
+            "zero_marker": true
+          },
+          "clock": 3,
+          "gamma": [
+            8192,
+            81,
+            2603
+          ],
+          "mark": 8908084933656,
+          "origin": 69,
+          "raw": {
+            "clock": 3,
+            "coercive_case": "steady",
+            "letter": 2,
+            "live": false,
+            "mark": 499497,
+            "minus": {
+              "center_carry": 0,
+              "clock": 3,
+              "correction": null,
+              "delta": 0,
+              "e": 0,
+              "letter": 2,
+              "mark": 204477,
+              "next_e": 0,
+              "pp_K": 0,
+              "pp_min": 2,
+              "recharge": null,
+              "status": "steady",
+              "unwrapped": 0,
+              "vacuum_drive": "0",
+              "x": 1,
+              "y": 1
+            },
+            "pair_max": 1,
+            "plus": {
+              "correction": "4/3",
+              "force": "-1",
+              "pp_K": -2,
+              "pp_recharge": 1,
+              "recharge": 2,
+              "skew": 1,
+              "ternary_loss": 1
+            },
+            "resonance": [
+              {
+                "carry": 0,
+                "case": "zero_source",
+                "source": 0,
+                "target": 0,
+                "target_depth": null
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 6,
+                "right": 2,
+                "signed_sum": 8,
+                "source": 2,
+                "source_depth": 0,
+                "target": 2,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            },
+            "target": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            }
+          },
+          "source": {
+            "phase": "8/15",
+            "raw": "2048/15",
+            "winding": 136
+          },
+          "target": {
+            "phase": "2/15",
+            "raw": "8192/15",
+            "winding": 546
+          },
+          "twist": "2048/15",
+          "x": 1,
+          "y": 1
+        },
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "target": {
+                "phase": "0",
+                "raw": "0",
+                "winding": 0
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "4/15",
+                "raw": "16384/15",
+                "winding": 1092
+              },
+              "target": {
+                "phase": "1/15",
+                "raw": "65536/15",
+                "winding": 4369
+              },
+              "twist": "16384/15"
+            }
+          },
+          "chirality": {
+            "form": "S",
+            "moving_ternary": "2/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 2,
+            "sector": "S",
+            "ternary_turn": "1/3",
+            "zero_marker": true
+          },
+          "clock": 4,
+          "gamma": [
+            32768,
+            243,
+            16001
+          ],
+          "mark": 13429388929781,
+          "origin": 69,
+          "raw": {
+            "clock": 4,
+            "coercive_case": "steady",
+            "letter": 2,
+            "live": false,
+            "mark": 707452,
+            "minus": {
+              "center_carry": 0,
+              "clock": 4,
+              "correction": null,
+              "delta": 0,
+              "e": 0,
+              "letter": 2,
+              "mark": 314818,
+              "next_e": 0,
+              "pp_K": 0,
+              "pp_min": 2,
+              "recharge": null,
+              "status": "steady",
+              "unwrapped": 0,
+              "vacuum_drive": "0",
+              "x": 1,
+              "y": 1
+            },
+            "pair_max": 1,
+            "plus": {
+              "correction": "4/3",
+              "force": "-1",
+              "pp_K": -2,
+              "pp_recharge": 1,
+              "recharge": 2,
+              "skew": 1,
+              "ternary_loss": 1
+            },
+            "resonance": [
+              {
+                "carry": 0,
+                "case": "zero_source",
+                "source": 0,
+                "target": 0,
+                "target_depth": null
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 6,
+                "right": 2,
+                "signed_sum": 8,
+                "source": 2,
+                "source_depth": 0,
+                "target": 2,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            },
+            "target": {
+              "minus": null,
+              "plus": [
+                1,
+                0,
+                1
+              ],
+              "primitive_max": 1,
+              "x": 1
+            }
+          },
+          "source": {
+            "phase": "2/15",
+            "raw": "8192/15",
+            "winding": 546
+          },
+          "target": {
+            "phase": "8/15",
+            "raw": "32768/15",
+            "winding": 2184
+          },
+          "twist": "8192/15",
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "seed": 69,
+      "target": 1
+    },
+    {
+      "centered_gamma": {
+        "-1": {
+          "integer_carry": 1386886,
+          "turns": "1386886/25"
+        },
+        "1": {
+          "integer_carry": 455076,
+          "turns": "455076/25"
+        }
+      },
+      "gamma": {
+        "A": 16,
+        "C": 920981,
+        "H": 531441,
+        "P": 65536,
+        "n": 12,
+        "rows": [
+          [
+            373677,
+            1,
+            2,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            8,
+            9,
+            5
+          ],
+          [
+            496503,
+            3,
+            16,
+            27,
+            23
+          ],
+          [
+            646950,
+            4,
+            32,
+            81,
+            85
+          ],
+          [
+            897127,
+            5,
+            64,
+            243,
+            287
+          ],
+          [
+            1303302,
+            6,
+            128,
+            729,
+            925
+          ],
+          [
+            1955250,
+            7,
+            512,
+            2187,
+            2903
+          ],
+          [
+            2992678,
+            8,
+            2048,
+            6561,
+            9221
+          ],
+          [
+            4628400,
+            9,
+            4096,
+            19683,
+            29711
+          ],
+          [
+            7180152,
+            10,
+            16384,
+            59049,
+            93229
+          ],
+          [
+            11113252,
+            11,
+            32768,
+            177147,
+            296071
+          ],
+          [
+            17096625,
+            12,
+            65536,
+            531441,
+            920981
+          ]
+        ],
+        "word": [
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1
+        ]
+      },
+      "m": 25,
+      "moving_degree": 531441,
+      "p": 1,
+      "real_slope": "531441/65536",
+      "rows": [
+        {
+          "a": 1,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "1/25",
+                "raw": "26/25",
+                "winding": 1
+              },
+              "target": {
+                "phase": "1/5",
+                "raw": "16/5",
+                "winding": 3
+              },
+              "twist": "2/25"
+            },
+            "1": {
+              "initial": {
+                "phase": "3/25",
+                "raw": "28/25",
+                "winding": 1
+              },
+              "target": {
+                "phase": "9/25",
+                "raw": "84/25",
+                "winding": 3
+              },
+              "twist": "0"
+            }
+          },
+          "chirality": {
+            "form": "A",
+            "moving_ternary": "1/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 1,
+            "sector": "A",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 0,
+          "gamma": [
+            2,
+            3,
+            1
+          ],
+          "mark": 4170904107,
+          "origin": 27,
+          "raw": {
+            "clock": 0,
+            "coercive_case": "minus_exposed",
+            "joint": {
+              "after": [
+                4,
+                1,
+                35
+              ],
+              "before": [
+                3,
+                0,
+                91
+              ],
+              "correction": "40/39",
+              "imbalance": [
+                -1,
+                2
+              ],
+              "loss": 1,
+              "recharge": 3,
+              "signed_difference": 3
+            },
+            "letter": 1,
+            "live": true,
+            "mark": 277137,
+            "minus": {
+              "after_depth": [
+                3,
+                0
+              ],
+              "before_depth": [
+                1,
+                0
+              ],
+              "center_carry": 2,
+              "clock": 0,
+              "correction": "40/39",
+              "delta": -14,
+              "e": 26,
+              "letter": 1,
+              "mark": 96138,
+              "next_e": 40,
+              "pp_K": 2,
+              "pp_correction": "40/39",
+              "pp_min": 1,
+              "pp_recharge": 3,
+              "primitive": [
+                13,
+                5
+              ],
+              "recharge": 3,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 1,
+              "unwrapped": 80,
+              "vacuum_drive": "41/2",
+              "x": 27,
+              "y": 41
+            },
+            "pair_max": 13,
+            "plus": {
+              "correction": "1",
+              "force": "0",
+              "pp_K": 0,
+              "pp_recharge": 0,
+              "recharge": 0,
+              "skew": 0,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 78,
+                "right": 2,
+                "signed_sum": 80,
+                "source": 26,
+                "source_depth": 0,
+                "target": 40,
+                "target_depth": 0
+              },
+              {
+                "base": 1,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 28,
+                "target": 42,
+                "target_depth": 1
+              }
+            ],
+            "source": {
+              "minus": [
+                1,
+                0,
+                13
+              ],
+              "plus": [
+                2,
+                0,
+                7
+              ],
+              "primitive_max": 13,
+              "x": 27
+            },
+            "target": {
+              "minus": [
+                3,
+                0,
+                5
+              ],
+              "plus": [
+                1,
+                1,
+                7
+              ],
+              "primitive_max": 7,
+              "x": 41
+            }
+          },
+          "source": {
+            "phase": "2/25",
+            "raw": "27/25",
+            "winding": 1
+          },
+          "target": {
+            "phase": "7/25",
+            "raw": "82/25",
+            "winding": 3
+          },
+          "twist": "1/25",
+          "x": 27,
+          "y": 41
+        },
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "1/5",
+                "raw": "16/5",
+                "winding": 3
+              },
+              "target": {
+                "phase": "3/5",
+                "raw": "48/5",
+                "winding": 9
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "9/25",
+                "raw": "84/25",
+                "winding": 3
+              },
+              "target": {
+                "phase": "6/25",
+                "raw": "256/25",
+                "winding": 10
+              },
+              "twist": "4/25"
+            }
+          },
+          "chirality": {
+            "form": "V",
+            "moving_ternary": "2/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 2,
+            "sector": "V",
+            "ternary_turn": "1/3",
+            "zero_marker": false
+          },
+          "clock": 1,
+          "gamma": [
+            8,
+            9,
+            5
+          ],
+          "mark": 5423767472,
+          "origin": 27,
+          "raw": {
+            "clock": 1,
+            "coercive_case": "minus_shallow",
+            "joint": {
+              "after": [
+                6,
+                1,
+                5
+              ],
+              "before": [
+                4,
+                1,
+                35
+              ],
+              "correction": "64/63",
+              "imbalance": [
+                2,
+                -4
+              ],
+              "loss": 2,
+              "recharge": 6,
+              "signed_difference": -6
+            },
+            "letter": 2,
+            "live": true,
+            "mark": 307717,
+            "minus": {
+              "after_depth": [
+                1,
+                1
+              ],
+              "before_depth": [
+                3,
+                0
+              ],
+              "center_carry": 0,
+              "clock": 1,
+              "correction": "1",
+              "delta": 10,
+              "e": 40,
+              "letter": 2,
+              "mark": 110212,
+              "next_e": 30,
+              "pp_K": 0,
+              "pp_correction": "1",
+              "pp_min": 2,
+              "pp_recharge": 0,
+              "primitive": [
+                5,
+                5
+              ],
+              "recharge": 0,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 0,
+              "unwrapped": 120,
+              "vacuum_drive": "0",
+              "x": 41,
+              "y": 31
+            },
+            "pair_max": 7,
+            "plus": {
+              "correction": "64/63",
+              "force": "-31",
+              "pp_K": -62,
+              "pp_recharge": 5,
+              "recharge": 6,
+              "skew": 1,
+              "ternary_loss": 2
+            },
+            "resonance": [
+              {
+                "base": 1,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 40,
+                "target": 30,
+                "target_depth": 1
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 126,
+                "right": 2,
+                "signed_sum": 128,
+                "source": 42,
+                "source_depth": 1,
+                "target": 32,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": [
+                3,
+                0,
+                5
+              ],
+              "plus": [
+                1,
+                1,
+                7
+              ],
+              "primitive_max": 7,
+              "x": 41
+            },
+            "target": {
+              "minus": [
+                1,
+                1,
+                5
+              ],
+              "plus": [
+                5,
+                0,
+                1
+              ],
+              "primitive_max": 5,
+              "x": 31
+            }
+          },
+          "source": {
+            "phase": "7/25",
+            "raw": "82/25",
+            "winding": 3
+          },
+          "target": {
+            "phase": "23/25",
+            "raw": "248/25",
+            "winding": 9
+          },
+          "twist": "2/25",
+          "x": 41,
+          "y": 31
+        },
+        {
+          "a": 1,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "3/5",
+                "raw": "48/5",
+                "winding": 9
+              },
+              "target": {
+                "phase": "11/25",
+                "raw": "736/25",
+                "winding": 29
+              },
+              "twist": "16/25"
+            },
+            "1": {
+              "initial": {
+                "phase": "6/25",
+                "raw": "256/25",
+                "winding": 10
+              },
+              "target": {
+                "phase": "18/25",
+                "raw": "768/25",
+                "winding": 30
+              },
+              "twist": "0"
+            }
+          },
+          "chirality": {
+            "form": "A",
+            "moving_ternary": "2/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": 0,
+            "scale_after": 1,
+            "scale_before": 2,
+            "sector": "A",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 2,
+          "gamma": [
+            16,
+            27,
+            23
+          ],
+          "mark": 8959049007,
+          "origin": 27,
+          "raw": {
+            "clock": 2,
+            "coercive_case": "plus_next_exposed",
+            "joint": {
+              "after": [
+                5,
+                1,
+                23
+              ],
+              "before": [
+                6,
+                1,
+                5
+              ],
+              "correction": "46/45",
+              "imbalance": [
+                -4,
+                -3
+              ],
+              "loss": 2,
+              "recharge": 1,
+              "signed_difference": 1
+            },
+            "letter": 1,
+            "live": true,
+            "mark": 376275,
+            "minus": {
+              "after_depth": [
+                1,
+                0
+              ],
+              "before_depth": [
+                1,
+                1
+              ],
+              "center_carry": 2,
+              "clock": 2,
+              "correction": "46/45",
+              "delta": -16,
+              "e": 30,
+              "letter": 1,
+              "mark": 142842,
+              "next_e": 46,
+              "pp_K": 2,
+              "pp_correction": "46/45",
+              "pp_min": 1,
+              "pp_recharge": 1,
+              "primitive": [
+                5,
+                23
+              ],
+              "recharge": 1,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 2,
+              "unwrapped": 92,
+              "vacuum_drive": "47/2",
+              "x": 31,
+              "y": 47
+            },
+            "pair_max": 23,
+            "plus": {
+              "correction": "1",
+              "force": "0",
+              "pp_K": 0,
+              "pp_recharge": 0,
+              "recharge": 0,
+              "skew": 0,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 90,
+                "right": 2,
+                "signed_sum": 92,
+                "source": 30,
+                "source_depth": 1,
+                "target": 46,
+                "target_depth": 0
+              },
+              {
+                "base": 1,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 32,
+                "target": 48,
+                "target_depth": 1
+              }
+            ],
+            "source": {
+              "minus": [
+                1,
+                1,
+                5
+              ],
+              "plus": [
+                5,
+                0,
+                1
+              ],
+              "primitive_max": 5,
+              "x": 31
+            },
+            "target": {
+              "minus": [
+                1,
+                0,
+                23
+              ],
+              "plus": [
+                4,
+                1,
+                1
+              ],
+              "primitive_max": 23,
+              "x": 47
+            }
+          },
+          "source": {
+            "phase": "23/25",
+            "raw": "248/25",
+            "winding": 9
+          },
+          "target": {
+            "phase": "2/25",
+            "raw": "752/25",
+            "winding": 30
+          },
+          "twist": "8/25",
+          "x": 31,
+          "y": 47
+        },
+        {
+          "a": 1,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "11/25",
+                "raw": "736/25",
+                "winding": 29
+              },
+              "target": {
+                "phase": "3/5",
+                "raw": "448/5",
+                "winding": 89
+              },
+              "twist": "32/25"
+            },
+            "1": {
+              "initial": {
+                "phase": "18/25",
+                "raw": "768/25",
+                "winding": 30
+              },
+              "target": {
+                "phase": "4/25",
+                "raw": "2304/25",
+                "winding": 92
+              },
+              "twist": "0"
+            }
+          },
+          "chirality": {
+            "form": "A",
+            "moving_ternary": "1/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 1,
+            "sector": "A",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 3,
+          "gamma": [
+            32,
+            81,
+            85
+          ],
+          "mark": 18048385032,
+          "origin": 27,
+          "raw": {
+            "clock": 3,
+            "coercive_case": "minus_exposed",
+            "joint": {
+              "after": [
+                4,
+                2,
+                35
+              ],
+              "before": [
+                5,
+                1,
+                23
+              ],
+              "correction": "70/69",
+              "imbalance": [
+                -3,
+                -2
+              ],
+              "loss": 1,
+              "recharge": 1,
+              "signed_difference": 1
+            },
+            "letter": 1,
+            "live": true,
+            "mark": 499497,
+            "minus": {
+              "after_depth": [
+                1,
+                0
+              ],
+              "before_depth": [
+                1,
+                0
+              ],
+              "center_carry": 2,
+              "clock": 3,
+              "correction": "70/69",
+              "delta": -24,
+              "e": 46,
+              "letter": 1,
+              "mark": 204477,
+              "next_e": 70,
+              "pp_K": 2,
+              "pp_correction": "70/69",
+              "pp_min": 1,
+              "pp_recharge": 1,
+              "primitive": [
+                23,
+                35
+              ],
+              "recharge": 1,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 1,
+              "unwrapped": 140,
+              "vacuum_drive": "71/2",
+              "x": 47,
+              "y": 71
+            },
+            "pair_max": 35,
+            "plus": {
+              "correction": "1",
+              "force": "0",
+              "pp_K": 0,
+              "pp_recharge": 0,
+              "recharge": 0,
+              "skew": 0,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 138,
+                "right": 2,
+                "signed_sum": 140,
+                "source": 46,
+                "source_depth": 0,
+                "target": 70,
+                "target_depth": 0
+              },
+              {
+                "base": 2,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 48,
+                "target": 72,
+                "target_depth": 2
+              }
+            ],
+            "source": {
+              "minus": [
+                1,
+                0,
+                23
+              ],
+              "plus": [
+                4,
+                1,
+                1
+              ],
+              "primitive_max": 23,
+              "x": 47
+            },
+            "target": {
+              "minus": [
+                1,
+                0,
+                35
+              ],
+              "plus": [
+                3,
+                2,
+                1
+              ],
+              "primitive_max": 35,
+              "x": 71
+            }
+          },
+          "source": {
+            "phase": "2/25",
+            "raw": "752/25",
+            "winding": 30
+          },
+          "target": {
+            "phase": "22/25",
+            "raw": "2272/25",
+            "winding": 90
+          },
+          "twist": "16/25",
+          "x": 47,
+          "y": 71
+        },
+        {
+          "a": 1,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "3/5",
+                "raw": "448/5",
+                "winding": 89
+              },
+              "target": {
+                "phase": "9/25",
+                "raw": "6784/25",
+                "winding": 271
+              },
+              "twist": "64/25"
+            },
+            "1": {
+              "initial": {
+                "phase": "4/25",
+                "raw": "2304/25",
+                "winding": 92
+              },
+              "target": {
+                "phase": "12/25",
+                "raw": "6912/25",
+                "winding": 276
+              },
+              "twist": "0"
+            }
+          },
+          "chirality": {
+            "form": "A",
+            "moving_ternary": "2/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": 0,
+            "scale_after": 1,
+            "scale_before": 2,
+            "sector": "A",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 4,
+          "gamma": [
+            64,
+            243,
+            287
+          ],
+          "mark": 42241181807,
+          "origin": 27,
+          "raw": {
+            "clock": 4,
+            "coercive_case": "minus_exposed",
+            "joint": {
+              "after": [
+                3,
+                3,
+                53
+              ],
+              "before": [
+                4,
+                2,
+                35
+              ],
+              "correction": "106/105",
+              "imbalance": [
+                -2,
+                -1
+              ],
+              "loss": 1,
+              "recharge": 1,
+              "signed_difference": 1
+            },
+            "letter": 1,
+            "live": true,
+            "mark": 707452,
+            "minus": {
+              "after_depth": [
+                1,
+                0
+              ],
+              "before_depth": [
+                1,
+                0
+              ],
+              "center_carry": 2,
+              "clock": 4,
+              "correction": "106/105",
+              "delta": -36,
+              "e": 70,
+              "letter": 1,
+              "mark": 314818,
+              "next_e": 106,
+              "pp_K": 2,
+              "pp_correction": "106/105",
+              "pp_min": 1,
+              "pp_recharge": 1,
+              "primitive": [
+                35,
+                53
+              ],
+              "recharge": 1,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 1,
+              "unwrapped": 212,
+              "vacuum_drive": "107/2",
+              "x": 71,
+              "y": 107
+            },
+            "pair_max": 53,
+            "plus": {
+              "correction": "1",
+              "force": "0",
+              "pp_K": 0,
+              "pp_recharge": 0,
+              "recharge": 0,
+              "skew": 0,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 210,
+                "right": 2,
+                "signed_sum": 212,
+                "source": 70,
+                "source_depth": 0,
+                "target": 106,
+                "target_depth": 0
+              },
+              {
+                "base": 3,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 72,
+                "target": 108,
+                "target_depth": 3
+              }
+            ],
+            "source": {
+              "minus": [
+                1,
+                0,
+                35
+              ],
+              "plus": [
+                3,
+                2,
+                1
+              ],
+              "primitive_max": 35,
+              "x": 71
+            },
+            "target": {
+              "minus": [
+                1,
+                0,
+                53
+              ],
+              "plus": [
+                2,
+                3,
+                1
+              ],
+              "primitive_max": 53,
+              "x": 107
+            }
+          },
+          "source": {
+            "phase": "22/25",
+            "raw": "2272/25",
+            "winding": 90
+          },
+          "target": {
+            "phase": "23/25",
+            "raw": "6848/25",
+            "winding": 273
+          },
+          "twist": "32/25",
+          "x": 71,
+          "y": 107
+        },
+        {
+          "a": 1,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "9/25",
+                "raw": "6784/25",
+                "winding": 271
+              },
+              "target": {
+                "phase": "1/5",
+                "raw": "4096/5",
+                "winding": 819
+              },
+              "twist": "128/25"
+            },
+            "1": {
+              "initial": {
+                "phase": "12/25",
+                "raw": "6912/25",
+                "winding": 276
+              },
+              "target": {
+                "phase": "11/25",
+                "raw": "20736/25",
+                "winding": 829
+              },
+              "twist": "0"
+            }
+          },
+          "chirality": {
+            "form": "A",
+            "moving_ternary": "1/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 1,
+            "sector": "A",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 5,
+          "gamma": [
+            128,
+            729,
+            925
+          ],
+          "mark": 109504278132,
+          "origin": 27,
+          "raw": {
+            "clock": 5,
+            "coercive_case": "minus_exposed",
+            "joint": {
+              "after": [
+                6,
+                4,
+                5
+              ],
+              "before": [
+                3,
+                3,
+                53
+              ],
+              "correction": "160/159",
+              "imbalance": [
+                -1,
+                4
+              ],
+              "loss": 1,
+              "recharge": 5,
+              "signed_difference": 5
+            },
+            "letter": 1,
+            "live": true,
+            "mark": 1050522,
+            "minus": {
+              "after_depth": [
+                5,
+                0
+              ],
+              "before_depth": [
+                1,
+                0
+              ],
+              "center_carry": 2,
+              "clock": 5,
+              "correction": "160/159",
+              "delta": -54,
+              "e": 106,
+              "letter": 1,
+              "mark": 508533,
+              "next_e": 160,
+              "pp_K": 2,
+              "pp_correction": "160/159",
+              "pp_min": 1,
+              "pp_recharge": 5,
+              "primitive": [
+                53,
+                5
+              ],
+              "recharge": 5,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 1,
+              "unwrapped": 320,
+              "vacuum_drive": "161/2",
+              "x": 107,
+              "y": 161
+            },
+            "pair_max": 53,
+            "plus": {
+              "correction": "1",
+              "force": "0",
+              "pp_K": 0,
+              "pp_recharge": 0,
+              "recharge": 0,
+              "skew": 0,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 318,
+                "right": 2,
+                "signed_sum": 320,
+                "source": 106,
+                "source_depth": 0,
+                "target": 160,
+                "target_depth": 0
+              },
+              {
+                "base": 4,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 108,
+                "target": 162,
+                "target_depth": 4
+              }
+            ],
+            "source": {
+              "minus": [
+                1,
+                0,
+                53
+              ],
+              "plus": [
+                2,
+                3,
+                1
+              ],
+              "primitive_max": 53,
+              "x": 107
+            },
+            "target": {
+              "minus": [
+                5,
+                0,
+                5
+              ],
+              "plus": [
+                1,
+                4,
+                1
+              ],
+              "primitive_max": 5,
+              "x": 161
+            }
+          },
+          "source": {
+            "phase": "23/25",
+            "raw": "6848/25",
+            "winding": 273
+          },
+          "target": {
+            "phase": "8/25",
+            "raw": "20608/25",
+            "winding": 824
+          },
+          "twist": "64/25",
+          "x": 107,
+          "y": 161
+        },
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "1/5",
+                "raw": "4096/5",
+                "winding": 819
+              },
+              "target": {
+                "phase": "3/5",
+                "raw": "12288/5",
+                "winding": 2457
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "11/25",
+                "raw": "20736/25",
+                "winding": 829
+              },
+              "target": {
+                "phase": "14/25",
+                "raw": "62464/25",
+                "winding": 2498
+              },
+              "twist": "256/25"
+            }
+          },
+          "chirality": {
+            "form": "V",
+            "moving_ternary": "2/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 2,
+            "sector": "V",
+            "ternary_turn": "1/3",
+            "zero_marker": false
+          },
+          "clock": 6,
+          "gamma": [
+            512,
+            2187,
+            2903
+          ],
+          "mark": 301737473862,
+          "origin": 27,
+          "raw": {
+            "clock": 6,
+            "coercive_case": "minus_next_exposed",
+            "joint": {
+              "after": [
+                4,
+                1,
+                305
+              ],
+              "before": [
+                6,
+                4,
+                5
+              ],
+              "correction": "244/243",
+              "imbalance": [
+                4,
+                2
+              ],
+              "loss": 5,
+              "recharge": 2,
+              "signed_difference": -2
+            },
+            "letter": 2,
+            "live": true,
+            "mark": 1610112,
+            "minus": {
+              "after_depth": [
+                3,
+                1
+              ],
+              "before_depth": [
+                5,
+                0
+              ],
+              "center_carry": 0,
+              "clock": 6,
+              "correction": "1",
+              "delta": 40,
+              "e": 160,
+              "letter": 2,
+              "mark": 844347,
+              "next_e": 120,
+              "pp_K": 0,
+              "pp_correction": "1",
+              "pp_min": 2,
+              "pp_recharge": 0,
+              "primitive": [
+                5,
+                5
+              ],
+              "recharge": 0,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 0,
+              "unwrapped": 480,
+              "vacuum_drive": "0",
+              "x": 161,
+              "y": 121
+            },
+            "pair_max": 61,
+            "plus": {
+              "correction": "244/243",
+              "force": "-121",
+              "pp_K": -242,
+              "pp_recharge": 1,
+              "recharge": 2,
+              "skew": 1,
+              "ternary_loss": 5
+            },
+            "resonance": [
+              {
+                "base": 1,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 160,
+                "target": 120,
+                "target_depth": 1
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 486,
+                "right": 2,
+                "signed_sum": 488,
+                "source": 162,
+                "source_depth": 4,
+                "target": 122,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": [
+                5,
+                0,
+                5
+              ],
+              "plus": [
+                1,
+                4,
+                1
+              ],
+              "primitive_max": 5,
+              "x": 161
+            },
+            "target": {
+              "minus": [
+                3,
+                1,
+                5
+              ],
+              "plus": [
+                1,
+                0,
+                61
+              ],
+              "primitive_max": 61,
+              "x": 121
+            }
+          },
+          "source": {
+            "phase": "8/25",
+            "raw": "20608/25",
+            "winding": 824
+          },
+          "target": {
+            "phase": "2/25",
+            "raw": "61952/25",
+            "winding": 2478
+          },
+          "twist": "128/25",
+          "x": 161,
+          "y": 121
+        },
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "3/5",
+                "raw": "12288/5",
+                "winding": 2457
+              },
+              "target": {
+                "phase": "4/5",
+                "raw": "36864/5",
+                "winding": 7372
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "14/25",
+                "raw": "62464/25",
+                "winding": 2498
+              },
+              "target": {
+                "phase": "16/25",
+                "raw": "188416/25",
+                "winding": 7536
+              },
+              "twist": "1024/25"
+            }
+          },
+          "chirality": {
+            "form": "V",
+            "moving_ternary": "2/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 2,
+            "sector": "V",
+            "ternary_turn": "1/3",
+            "zero_marker": false
+          },
+          "clock": 7,
+          "gamma": [
+            2048,
+            6561,
+            9221
+          ],
+          "mark": 855573923882,
+          "origin": 27,
+          "raw": {
+            "clock": 7,
+            "coercive_case": "plus_exposed",
+            "joint": {
+              "after": [
+                3,
+                2,
+                115
+              ],
+              "before": [
+                4,
+                1,
+                305
+              ],
+              "correction": "184/183",
+              "imbalance": [
+                2,
+                -1
+              ],
+              "loss": 1,
+              "recharge": 3,
+              "signed_difference": -3
+            },
+            "letter": 2,
+            "live": true,
+            "mark": 2514400,
+            "minus": {
+              "after_depth": [
+                1,
+                2
+              ],
+              "before_depth": [
+                3,
+                1
+              ],
+              "center_carry": 0,
+              "clock": 7,
+              "correction": "1",
+              "delta": 30,
+              "e": 120,
+              "letter": 2,
+              "mark": 1418767,
+              "next_e": 90,
+              "pp_K": 0,
+              "pp_correction": "1",
+              "pp_min": 2,
+              "pp_recharge": 0,
+              "primitive": [
+                5,
+                5
+              ],
+              "recharge": 0,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 0,
+              "unwrapped": 360,
+              "vacuum_drive": "0",
+              "x": 121,
+              "y": 91
+            },
+            "pair_max": 61,
+            "plus": {
+              "correction": "184/183",
+              "force": "-91",
+              "pp_K": -182,
+              "pp_recharge": 2,
+              "recharge": 3,
+              "skew": 1,
+              "ternary_loss": 1
+            },
+            "resonance": [
+              {
+                "base": 2,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 120,
+                "target": 90,
+                "target_depth": 2
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 366,
+                "right": 2,
+                "signed_sum": 368,
+                "source": 122,
+                "source_depth": 0,
+                "target": 92,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": [
+                3,
+                1,
+                5
+              ],
+              "plus": [
+                1,
+                0,
+                61
+              ],
+              "primitive_max": 61,
+              "x": 121
+            },
+            "target": {
+              "minus": [
+                1,
+                2,
+                5
+              ],
+              "plus": [
+                2,
+                0,
+                23
+              ],
+              "primitive_max": 23,
+              "x": 91
+            }
+          },
+          "source": {
+            "phase": "2/25",
+            "raw": "61952/25",
+            "winding": 2478
+          },
+          "target": {
+            "phase": "18/25",
+            "raw": "186368/25",
+            "winding": 7454
+          },
+          "twist": "512/25",
+          "x": 121,
+          "y": 91
+        },
+        {
+          "a": 1,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "4/5",
+                "raw": "36864/5",
+                "winding": 7372
+              },
+              "target": {
+                "phase": "6/25",
+                "raw": "557056/25",
+                "winding": 22282
+              },
+              "twist": "4096/25"
+            },
+            "1": {
+              "initial": {
+                "phase": "16/25",
+                "raw": "188416/25",
+                "winding": 7536
+              },
+              "target": {
+                "phase": "23/25",
+                "raw": "565248/25",
+                "winding": 22609
+              },
+              "twist": "0"
+            }
+          },
+          "chirality": {
+            "form": "A",
+            "moving_ternary": "2/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": 0,
+            "scale_after": 1,
+            "scale_before": 2,
+            "sector": "A",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 8,
+          "gamma": [
+            4096,
+            19683,
+            29711
+          ],
+          "mark": 2437867157667,
+          "origin": 27,
+          "raw": {
+            "clock": 8,
+            "coercive_case": "plus_shallow",
+            "joint": {
+              "after": [
+                4,
+                1,
+                391
+              ],
+              "before": [
+                3,
+                2,
+                115
+              ],
+              "correction": "136/135",
+              "imbalance": [
+                -1,
+                2
+              ],
+              "loss": 3,
+              "recharge": 3,
+              "signed_difference": 3
+            },
+            "letter": 1,
+            "live": true,
+            "mark": 3960702,
+            "minus": {
+              "after_depth": [
+                3,
+                0
+              ],
+              "before_depth": [
+                1,
+                2
+              ],
+              "center_carry": 2,
+              "clock": 8,
+              "correction": "136/135",
+              "delta": -46,
+              "e": 90,
+              "letter": 1,
+              "mark": 2386017,
+              "next_e": 136,
+              "pp_K": 2,
+              "pp_correction": "136/135",
+              "pp_min": 1,
+              "pp_recharge": 3,
+              "primitive": [
+                5,
+                17
+              ],
+              "recharge": 3,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 3,
+              "unwrapped": 272,
+              "vacuum_drive": "137/2",
+              "x": 91,
+              "y": 137
+            },
+            "pair_max": 23,
+            "plus": {
+              "correction": "1",
+              "force": "0",
+              "pp_K": 0,
+              "pp_recharge": 0,
+              "recharge": 0,
+              "skew": 0,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 270,
+                "right": 2,
+                "signed_sum": 272,
+                "source": 90,
+                "source_depth": 2,
+                "target": 136,
+                "target_depth": 0
+              },
+              {
+                "base": 1,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 92,
+                "target": 138,
+                "target_depth": 1
+              }
+            ],
+            "source": {
+              "minus": [
+                1,
+                2,
+                5
+              ],
+              "plus": [
+                2,
+                0,
+                23
+              ],
+              "primitive_max": 23,
+              "x": 91
+            },
+            "target": {
+              "minus": [
+                3,
+                0,
+                17
+              ],
+              "plus": [
+                1,
+                1,
+                23
+              ],
+              "primitive_max": 23,
+              "x": 137
+            }
+          },
+          "source": {
+            "phase": "18/25",
+            "raw": "186368/25",
+            "winding": 7454
+          },
+          "target": {
+            "phase": "2/25",
+            "raw": "561152/25",
+            "winding": 22446
+          },
+          "twist": "2048/25",
+          "x": 91,
+          "y": 137
+        },
+        {
+          "a": 2,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "6/25",
+                "raw": "557056/25",
+                "winding": 22282
+              },
+              "target": {
+                "phase": "18/25",
+                "raw": "1671168/25",
+                "winding": 66846
+              },
+              "twist": "0"
+            },
+            "1": {
+              "initial": {
+                "phase": "23/25",
+                "raw": "565248/25",
+                "winding": 22609
+              },
+              "target": {
+                "phase": "11/25",
+                "raw": "1703936/25",
+                "winding": 68157
+              },
+              "twist": "8192/25"
+            }
+          },
+          "chirality": {
+            "form": "V",
+            "moving_ternary": "1/3",
+            "orientation": 1,
+            "residue": 1,
+            "rug": 0,
+            "scale_after": 1,
+            "scale_before": 1,
+            "sector": "V",
+            "ternary_turn": "1/3",
+            "zero_marker": false
+          },
+          "clock": 9,
+          "gamma": [
+            16384,
+            59049,
+            93229
+          ],
+          "mark": 6867064201857,
+          "origin": 27,
+          "raw": {
+            "clock": 9,
+            "coercive_case": "minus_shallow",
+            "joint": {
+              "after": [
+                4,
+                1,
+                221
+              ],
+              "before": [
+                4,
+                1,
+                391
+              ],
+              "correction": "208/207",
+              "imbalance": [
+                2,
+                -2
+              ],
+              "loss": 2,
+              "recharge": 4,
+              "signed_difference": -4
+            },
+            "letter": 2,
+            "live": true,
+            "mark": 6246342,
+            "minus": {
+              "after_depth": [
+                1,
+                1
+              ],
+              "before_depth": [
+                3,
+                0
+              ],
+              "center_carry": 0,
+              "clock": 9,
+              "correction": "1",
+              "delta": 34,
+              "e": 136,
+              "letter": 2,
+              "mark": 3986073,
+              "next_e": 102,
+              "pp_K": 0,
+              "pp_correction": "1",
+              "pp_min": 2,
+              "pp_recharge": 0,
+              "primitive": [
+                17,
+                17
+              ],
+              "recharge": 0,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 0,
+              "unwrapped": 408,
+              "vacuum_drive": "0",
+              "x": 137,
+              "y": 103
+            },
+            "pair_max": 23,
+            "plus": {
+              "correction": "208/207",
+              "force": "-103",
+              "pp_K": -206,
+              "pp_recharge": 3,
+              "recharge": 4,
+              "skew": 1,
+              "ternary_loss": 2
+            },
+            "resonance": [
+              {
+                "base": 1,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 136,
+                "target": 102,
+                "target_depth": 1
+              },
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 414,
+                "right": 2,
+                "signed_sum": 416,
+                "source": 138,
+                "source_depth": 1,
+                "target": 104,
+                "target_depth": 0
+              }
+            ],
+            "source": {
+              "minus": [
+                3,
+                0,
+                17
+              ],
+              "plus": [
+                1,
+                1,
+                23
+              ],
+              "primitive_max": 23,
+              "x": 137
+            },
+            "target": {
+              "minus": [
+                1,
+                1,
+                17
+              ],
+              "plus": [
+                3,
+                0,
+                13
+              ],
+              "primitive_max": 17,
+              "x": 103
+            }
+          },
+          "source": {
+            "phase": "2/25",
+            "raw": "561152/25",
+            "winding": 22446
+          },
+          "target": {
+            "phase": "2/25",
+            "raw": "1687552/25",
+            "winding": 67502
+          },
+          "twist": "4096/25",
+          "x": 137,
+          "y": 103
+        },
+        {
+          "a": 1,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "18/25",
+                "raw": "1671168/25",
+                "winding": 66846
+              },
+              "target": {
+                "phase": "22/25",
+                "raw": "5046272/25",
+                "winding": 201850
+              },
+              "twist": "32768/25"
+            },
+            "1": {
+              "initial": {
+                "phase": "11/25",
+                "raw": "1703936/25",
+                "winding": 68157
+              },
+              "target": {
+                "phase": "8/25",
+                "raw": "5111808/25",
+                "winding": 204472
+              },
+              "twist": "0"
+            }
+          },
+          "chirality": {
+            "form": "A",
+            "moving_ternary": "1/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": 0,
+            "scale_after": 2,
+            "scale_before": 1,
+            "sector": "A",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 10,
+          "gamma": [
+            32768,
+            177147,
+            296071
+          ],
+          "mark": 18918836785757,
+          "origin": 27,
+          "raw": {
+            "clock": 10,
+            "coercive_case": "plus_next_exposed",
+            "joint": {
+              "after": [
+                3,
+                1,
+                1001
+              ],
+              "before": [
+                4,
+                1,
+                221
+              ],
+              "correction": "154/153",
+              "imbalance": [
+                -2,
+                -1
+              ],
+              "loss": 2,
+              "recharge": 1,
+              "signed_difference": 1
+            },
+            "letter": 1,
+            "live": true,
+            "mark": 9810232,
+            "minus": {
+              "after_depth": [
+                1,
+                0
+              ],
+              "before_depth": [
+                1,
+                1
+              ],
+              "center_carry": 2,
+              "clock": 10,
+              "correction": "154/153",
+              "delta": -52,
+              "e": 102,
+              "letter": 1,
+              "mark": 6583003,
+              "next_e": 154,
+              "pp_K": 2,
+              "pp_correction": "154/153",
+              "pp_min": 1,
+              "pp_recharge": 1,
+              "primitive": [
+                17,
+                77
+              ],
+              "recharge": 1,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 2,
+              "unwrapped": 308,
+              "vacuum_drive": "155/2",
+              "x": 103,
+              "y": 155
+            },
+            "pair_max": 77,
+            "plus": {
+              "correction": "1",
+              "force": "0",
+              "pp_K": 0,
+              "pp_recharge": 0,
+              "recharge": 0,
+              "skew": 0,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 306,
+                "right": 2,
+                "signed_sum": 308,
+                "source": 102,
+                "source_depth": 1,
+                "target": 154,
+                "target_depth": 0
+              },
+              {
+                "base": 1,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 104,
+                "target": 156,
+                "target_depth": 1
+              }
+            ],
+            "source": {
+              "minus": [
+                1,
+                1,
+                17
+              ],
+              "plus": [
+                3,
+                0,
+                13
+              ],
+              "primitive_max": 17,
+              "x": 103
+            },
+            "target": {
+              "minus": [
+                1,
+                0,
+                77
+              ],
+              "plus": [
+                2,
+                1,
+                13
+              ],
+              "primitive_max": 77,
+              "x": 155
+            }
+          },
+          "source": {
+            "phase": "2/25",
+            "raw": "1687552/25",
+            "winding": 67502
+          },
+          "target": {
+            "phase": "3/5",
+            "raw": "1015808/5",
+            "winding": 203161
+          },
+          "twist": "16384/25",
+          "x": 103,
+          "y": 155
+        },
+        {
+          "a": 1,
+          "centered": {
+            "-1": {
+              "initial": {
+                "phase": "22/25",
+                "raw": "5046272/25",
+                "winding": 201850
+              },
+              "target": {
+                "phase": "2/25",
+                "raw": "15204352/25",
+                "winding": 608174
+              },
+              "twist": "65536/25"
+            },
+            "1": {
+              "initial": {
+                "phase": "8/25",
+                "raw": "5111808/25",
+                "winding": 204472
+              },
+              "target": {
+                "phase": "24/25",
+                "raw": "15335424/25",
+                "winding": 613416
+              },
+              "twist": "0"
+            }
+          },
+          "chirality": {
+            "form": "A",
+            "moving_ternary": "2/3",
+            "orientation": -1,
+            "residue": 2,
+            "rug": 0,
+            "scale_after": 1,
+            "scale_before": 2,
+            "sector": "A",
+            "ternary_turn": "2/3",
+            "zero_marker": false
+          },
+          "clock": 11,
+          "gamma": [
+            65536,
+            531441,
+            920981
+          ],
+          "mark": 50645032019952,
+          "origin": 27,
+          "raw": {
+            "clock": 11,
+            "coercive_case": "minus_exposed",
+            "joint": {
+              "after": [
+                4,
+                2,
+                377
+              ],
+              "before": [
+                3,
+                1,
+                1001
+              ],
+              "correction": "232/231",
+              "imbalance": [
+                -1,
+                2
+              ],
+              "loss": 1,
+              "recharge": 3,
+              "signed_difference": 3
+            },
+            "letter": 1,
+            "live": true,
+            "mark": 15287682,
+            "minus": {
+              "after_depth": [
+                3,
+                0
+              ],
+              "before_depth": [
+                1,
+                0
+              ],
+              "center_carry": 2,
+              "clock": 11,
+              "correction": "232/231",
+              "delta": -78,
+              "e": 154,
+              "letter": 1,
+              "mark": 10716132,
+              "next_e": 232,
+              "pp_K": 2,
+              "pp_correction": "232/231",
+              "pp_min": 1,
+              "pp_recharge": 3,
+              "primitive": [
+                77,
+                29
+              ],
+              "recharge": 3,
+              "skew": 0,
+              "status": "live",
+              "ternary_loss": 1,
+              "unwrapped": 464,
+              "vacuum_drive": "233/2",
+              "x": 155,
+              "y": 233
+            },
+            "pair_max": 77,
+            "plus": {
+              "correction": "1",
+              "force": "0",
+              "pp_K": 0,
+              "pp_recharge": 0,
+              "recharge": 0,
+              "skew": 0,
+              "ternary_loss": 0
+            },
+            "resonance": [
+              {
+                "base": 0,
+                "carry": 2,
+                "carry_depth": 0,
+                "case": "separated",
+                "extra": 0,
+                "left": 462,
+                "right": 2,
+                "signed_sum": 464,
+                "source": 154,
+                "source_depth": 0,
+                "target": 232,
+                "target_depth": 0
+              },
+              {
+                "base": 2,
+                "carry": 0,
+                "case": "homogeneous",
+                "source": 156,
+                "target": 234,
+                "target_depth": 2
+              }
+            ],
+            "source": {
+              "minus": [
+                1,
+                0,
+                77
+              ],
+              "plus": [
+                2,
+                1,
+                13
+              ],
+              "primitive_max": 77,
+              "x": 155
+            },
+            "target": {
+              "minus": [
+                3,
+                0,
+                29
+              ],
+              "plus": [
+                1,
+                2,
+                13
+              ],
+              "primitive_max": 29,
+              "x": 233
+            }
+          },
+          "source": {
+            "phase": "3/5",
+            "raw": "1015808/5",
+            "winding": 203161
+          },
+          "target": {
+            "phase": "13/25",
+            "raw": "15269888/25",
+            "winding": 610795
+          },
+          "twist": "32768/25",
+          "x": 155,
+          "y": 233
+        }
+      ],
+      "seed": 27,
+      "target": 233
+    }
+  ],
+  "mirrors": [
+    {
+      "gamma": {
+        "A": 1,
+        "C": 1,
+        "H": 3,
+        "P": 2,
+        "n": 1,
+        "rows": [
+          [
+            373677,
+            1,
+            2,
+            3,
+            1
+          ]
+        ],
+        "word": [
+          1
+        ]
+      },
+      "left": [
+        11,
+        17
+      ],
+      "left_target": {
+        "phase": "4/5",
+        "raw": "34/5",
+        "winding": 6
+      },
+      "m": 5,
+      "p": 1,
+      "pair": {
+        "address": 104204306807663228834069165085211642800147205657263406249072347025500,
+        "at_zero": "-1/5",
+        "delta": -24,
+        "delta_code": 47,
+        "impulse": 1,
+        "marks": [
+          34773626,
+          582957581
+        ],
+        "normalized": -1,
+        "operands": [
+          34,
+          58
+        ],
+        "q": 5,
+        "uniform": "1/5"
+      },
+      "right": [
+        19,
+        29
+      ],
+      "right_target": {
+        "phase": "3/5",
+        "raw": "58/5",
+        "winding": 11
+      },
+      "sheet": {
+        "b": 3,
+        "coalesced": false,
+        "distances": [
+          "1/5",
+          "1/10"
+        ],
+        "gap_lower": "16/25",
+        "gap_upper": "2",
+        "left": "4/5",
+        "left_phase": "4/5",
+        "left_winding": 0,
+        "right": "-2/5",
+        "right_phase": "3/5",
+        "right_winding": -1,
+        "split": true,
+        "theta": "1/5",
+        "twist": "1/5"
+      },
+      "word": [
+        1
+      ]
+    },
+    {
+      "gamma": {
+        "A": 3,
+        "C": 5,
+        "H": 9,
+        "P": 8,
+        "n": 2,
+        "rows": [
+          [
+            373677,
+            1,
+            2,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            8,
+            9,
+            5
+          ]
+        ],
+        "word": [
+          1,
+          2
+        ]
+      },
+      "left": [
+        11,
+        17,
+        13
+      ],
+      "left_target": {
+        "phase": "4/5",
+        "raw": "104/5",
+        "winding": 20
+      },
+      "m": 5,
+      "p": 1,
+      "pair": {
+        "address": 2218022210649134288715583341069101225700050596316942395961489384839291240888394730136077109972575,
+        "at_zero": "-1/5",
+        "delta": -432,
+        "delta_code": 863,
+        "impulse": 3,
+        "marks": [
+          78318866,
+          2026035181796
+        ],
+        "normalized": -1,
+        "operands": [
+          104,
+          536
+        ],
+        "q": 5,
+        "uniform": "1/5"
+      },
+      "right": [
+        59,
+        89,
+        67
+      ],
+      "right_target": {
+        "phase": "1/5",
+        "raw": "536/5",
+        "winding": 107
+      },
+      "sheet": {
+        "b": 9,
+        "coalesced": false,
+        "distances": [
+          "0",
+          "1/5"
+        ],
+        "gap_lower": "0",
+        "gap_upper": "0",
+        "left": "14/5",
+        "left_phase": "4/5",
+        "left_winding": 2,
+        "right": "-4/5",
+        "right_phase": "1/5",
+        "right_winding": -1,
+        "split": false,
+        "theta": "1/5",
+        "twist": "1"
+      },
+      "word": [
+        1,
+        2
+      ]
+    },
+    {
+      "gamma": {
+        "A": 4,
+        "C": 19,
+        "H": 27,
+        "P": 16,
+        "n": 3,
+        "rows": [
+          [
+            373677,
+            1,
+            2,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            4,
+            9,
+            5
+          ],
+          [
+            496503,
+            3,
+            16,
+            27,
+            19
+          ]
+        ],
+        "word": [
+          1,
+          1,
+          2
+        ]
+      },
+      "left": [
+        71,
+        107,
+        161,
+        121
+      ],
+      "left_target": {
+        "phase": "4/7",
+        "raw": "1936/7",
+        "winding": 276
+      },
+      "m": 7,
+      "p": 1,
+      "pair": {
+        "address": 25248213255110987929308884258986296169690713498894924936616560677618355425066196157003960746921962833727699819975749425872517,
+        "at_zero": "-1/7",
+        "delta": -2592,
+        "delta_code": 5183,
+        "impulse": 5,
+        "marks": [
+          10952250685196,
+          6511485494462024
+        ],
+        "normalized": -1,
+        "operands": [
+          1936,
+          4528
+        ],
+        "q": 7,
+        "uniform": "1/7"
+      },
+      "right": [
+        167,
+        251,
+        377,
+        283
+      ],
+      "right_target": {
+        "phase": "6/7",
+        "raw": "4528/7",
+        "winding": 646
+      },
+      "sheet": {
+        "b": 27,
+        "coalesced": false,
+        "distances": [
+          "3/14",
+          "1/7"
+        ],
+        "gap_lower": "48/49",
+        "gap_upper": "2",
+        "left": "46/7",
+        "left_phase": "4/7",
+        "left_winding": 6,
+        "right": "-8/7",
+        "right_phase": "6/7",
+        "right_winding": -2,
+        "split": true,
+        "theta": "1/7",
+        "twist": "19/7"
+      },
+      "word": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "gamma": {
+        "A": 4,
+        "C": 29,
+        "H": 27,
+        "P": 16,
+        "n": 3,
+        "rows": [
+          [
+            373677,
+            1,
+            4,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            8,
+            9,
+            7
+          ],
+          [
+            496503,
+            3,
+            16,
+            27,
+            29
+          ]
+        ],
+        "word": [
+          2,
+          1,
+          1
+        ]
+      },
+      "left": [
+        169,
+        127,
+        191,
+        287
+      ],
+      "left_target": {
+        "phase": "0",
+        "raw": "656",
+        "winding": 656
+      },
+      "m": 7,
+      "p": 1,
+      "pair": {
+        "address": 104891594014672285606295889766472519075280233572573900110309501788605407560145529758986325,
+        "at_zero": "-1/7",
+        "delta": 3456,
+        "delta_code": 6912,
+        "impulse": 5,
+        "marks": [
+          7134348403587071,
+          246033237071
+        ],
+        "normalized": -1,
+        "operands": [
+          4592,
+          1136
+        ],
+        "q": 7,
+        "uniform": "1/7"
+      },
+      "right": [
+        41,
+        31,
+        47,
+        71
+      ],
+      "right_target": {
+        "phase": "2/7",
+        "raw": "1136/7",
+        "winding": 162
+      },
+      "sheet": {
+        "b": 27,
+        "coalesced": false,
+        "distances": [
+          "1/7",
+          "1/7"
+        ],
+        "gap_lower": "32/49",
+        "gap_upper": "2",
+        "left": "8",
+        "left_phase": "0",
+        "left_winding": 8,
+        "right": "2/7",
+        "right_phase": "2/7",
+        "right_winding": 0,
+        "split": true,
+        "theta": "1/7",
+        "twist": "29/7"
+      },
+      "word": [
+        2,
+        1,
+        1
+      ]
+    }
+  ],
+  "ranks": [
+    {
+      "aperture": 2,
+      "gamma": {
+        "A": 1,
+        "C": 1,
+        "H": 3,
+        "P": 2,
+        "n": 1,
+        "rows": [
+          [
+            373677,
+            1,
+            2,
+            3,
+            1
+          ]
+        ],
+        "word": [
+          1
+        ]
+      },
+      "gcd": 1,
+      "inactive": [],
+      "m": 5,
+      "p": 1,
+      "rank": 2
+    },
+    {
+      "aperture": 2,
+      "gamma": {
+        "A": 3,
+        "C": 5,
+        "H": 9,
+        "P": 8,
+        "n": 2,
+        "rows": [
+          [
+            373677,
+            1,
+            2,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            8,
+            9,
+            5
+          ]
+        ],
+        "word": [
+          1,
+          2
+        ]
+      },
+      "gcd": 5,
+      "inactive": [
+        1,
+        2
+      ],
+      "m": 5,
+      "p": 1,
+      "rank": 0
+    },
+    {
+      "aperture": 12,
+      "gamma": {
+        "A": 3,
+        "C": 5,
+        "H": 9,
+        "P": 8,
+        "n": 2,
+        "rows": [
+          [
+            373677,
+            1,
+            2,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            8,
+            9,
+            5
+          ]
+        ],
+        "word": [
+          1,
+          2
+        ]
+      },
+      "gcd": 5,
+      "inactive": [
+        5,
+        10
+      ],
+      "m": 25,
+      "p": 1,
+      "rank": 10
+    },
+    {
+      "aperture": 17,
+      "gamma": {
+        "A": 4,
+        "C": 19,
+        "H": 27,
+        "P": 16,
+        "n": 3,
+        "rows": [
+          [
+            373677,
+            1,
+            2,
+            3,
+            1
+          ],
+          [
+            411775,
+            2,
+            4,
+            9,
+            5
+          ],
+          [
+            496503,
+            3,
+            16,
+            27,
+            19
+          ]
+        ],
+        "word": [
+          1,
+          1,
+          2
+        ]
+      },
+      "gcd": 1,
+      "inactive": [],
+      "m": 35,
+      "p": 1,
+      "rank": 17
+    }
+  ],
+  "root_debt": {
+    "gamma": {
+      "A": 4,
+      "C": 19,
+      "H": 27,
+      "P": 16,
+      "n": 3,
+      "rows": [
+        [
+          373677,
+          1,
+          2,
+          3,
+          1
+        ],
+        [
+          411775,
+          2,
+          4,
+          9,
+          5
+        ],
+        [
+          496503,
+          3,
+          16,
+          27,
+          19
+        ]
+      ],
+      "word": [
+        1,
+        1,
+        2
+      ]
+    },
+    "input_modulus": 960,
+    "left": [
+      7,
+      11,
+      17,
+      13
+    ],
+    "paid": 6,
+    "right": [
+      967,
+      1451,
+      2177,
+      1633
+    ],
+    "signed_target_delta": 1620,
+    "target_depth": 3,
+    "target_modulus": 120,
+    "word": [
+      1,
+      1,
+      2
+    ]
+  },
+  "scope": "exact finite arithmetic and rational turns, no selected-limit or Collatz claim",
+  "singular": [
+    {
+      "dyadic_residue": 1,
+      "k": 2,
+      "left": [
+        1,
+        1
+      ],
+      "m": 1,
+      "odd_residue": 0,
+      "paid_selector": null,
+      "recovered_selector": 2,
+      "right": [
+        9,
+        7
+      ]
+    },
+    {
+      "dyadic_residue": 85,
+      "k": 8,
+      "left": [
+        85,
+        1
+      ],
+      "m": 1,
+      "odd_residue": 0,
+      "paid_selector": null,
+      "recovered_selector": 8,
+      "right": [
+        597,
+        7
+      ]
+    },
+    {
+      "dyadic_residue": 5592405,
+      "k": 24,
+      "left": [
+        5592405,
+        1
+      ],
+      "m": 1,
+      "odd_residue": 0,
+      "paid_selector": null,
+      "recovered_selector": 24,
+      "right": [
+        39146837,
+        7
+      ]
+    },
+    {
+      "dyadic_residue": 1365,
+      "k": 12,
+      "left": [
+        1365,
+        1
+      ],
+      "m": 5,
+      "odd_residue": 0,
+      "paid_selector": null,
+      "recovered_selector": 12,
+      "right": [
+        42325,
+        31
+      ]
+    }
+  ]
+}
