@@ -9,3 +9,7 @@ The 12 joined tips account for all 109 in-scope donor comparisons, 124 packets a
 The original planning head reached the 45-minute limit during Python 3.10 discovery. Its follow-up commit raised that job timeout to 60 minutes with the same validation scope. [Original plan run](https://github.com/femboy2112/SUCC/actions/runs/53090163140)
 
 The next stage routes the five frontiers from the archived sources and keeps the dated audit boundaries in view.
+
+## Stage 2 · Claim routes
+
+The [five generated frontiers](../../frontiers/README.md) route through the credited source statements and their next checks. The [current claim route](CLAIM_ROUTE.md) records the repeated local IDs and confirms the constraints on graph edges 210 and 217. The archive candidate head is `15a91e4bbafa37160bf77fee3a3611054e7149eb`. The open B14 ledger items are carried with their dated scope.
