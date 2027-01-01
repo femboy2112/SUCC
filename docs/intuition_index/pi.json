@@ -1,0 +1,717 @@
+[
+  {
+    "id": "ana-05",
+    "title": "Four poles behind a single density",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "BBP's four poles should have a simpler source atomization.",
+    "realization": "The rational BBP forcing has a Laplace density Q(x). Grouping terms in blocks gives exact radix powers 16ᵍ, a q-Gamma factor and Mellin derivatives.",
+    "limit": "The blocking factor occurs for other sources and cannot select the zero seed.",
+    "probe": "Keep the block size fixed, change the forcing and compare the common factor with the source-specific remainder. Then vary the seed alone.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L42-L42",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ANA-05"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "ana-06",
+    "title": "Which gamma belongs to BBP?",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "Euler–Mascheroni and π may be linked by source finite parts.",
+    "realization": "A weighted digamma finite part and a grouped logarithmic clock define distinct constants with explicit normalizations.",
+    "limit": "Giving both constants the same name can create a false identity.",
+    "probe": "Compute each finite part from its own subtraction rule at the same cutoff. Change the grouping and track which term moves.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L43-L43",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ANA-06"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "ana-07",
+    "title": "Does collision pressure force digits apart?",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "Signed field pressure ought to force digits to spread.",
+    "realization": "At depth k the collision energy splits into a sampling floor and an excess from repeated words. For N starts the lower bound is 16ᵏ/N−1.",
+    "limit": "The lower bound grows for overly fine partitions even on normal strings.",
+    "probe": "Match the number of starts and word depth across samples. Compare excess repeats after subtracting the floor at each depth.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L44-L44",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ANA-07"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "ana-08",
+    "title": "A Stoneham model for a π proof",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "Stoneham normality might be the reachable model of π proof.",
+    "realization": "Finite additive cycles and a bound on concentrated visits support the classical Stoneham argument. The matrix names this as a formalization target.",
+    "limit": "For BBP the denominator grid grows exponentially relative to the observed orbit. The same visit bound has no established transfer.",
+    "probe": "At each block compare the available orbit length with the cycle length. Count how much of the grid the argument can actually cover.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L45-L45",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ANA-08"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "ana-09",
+    "title": "Can the BBP recurrence certify its own digits?",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "π's BBP digit recurrence contains its own asymptotic proof route.",
+    "realization": "Exact transport links the original zero-seeded BBP source to the π orbit. Weyl’s criterion reduces normality to signed averages at each nonzero frequency.",
+    "limit": "A bound valid across all large epochs for the selected source remains open.",
+    "probe": "Fix a nonzero frequency and retain both endpoints and the tail error. Test any proposed bound against a coherent wrong seed with the same forcing.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L46-L46",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ANA-09"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "ana-10",
+    "title": "Spatial uniformity and the clock of real digits",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "Finite source/formula identity can stand in for real-circle Haar.",
+    "realization": "The spatial 2-adic recurrence is exact and the initial zero can be authenticated separately. Real time averages concern another measure.",
+    "limit": "Spatial Haar measure neither selects the initial state nor entails real-time equidistribution.",
+    "probe": "Compare averaging over starting states with averaging along the single zero orbit. Include a seed whose completed orbit is constant.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L47-L47",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ANA-10"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "ana-11",
+    "title": "Can prime rotations cancel a real phase?",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "Prime Frobenius rotations might produce real digit cancellation.",
+    "realization": "Under the local hypotheses, nonzero additive characters admit savings on balanced prime stages. The full phase also contains a signed real complement.",
+    "limit": "The covariance with the complement on the actual zero orbit remains unbounded by the local result.",
+    "probe": "Compare the signed sum with its true complement and with that factor permuted within each prime stage. Keep the local phases fixed.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L48-L48",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ANA-11"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "ana-12",
+    "title": "Parity after putting the winding back",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "Prime/local parity plus full winding should pin real π parity.",
+    "realization": "The full parity sign factors through odd-modulus residues, global winding and a tail correction. A local prime sign approaches balance under stated conditions.",
+    "limit": "The remaining prime and real factors can correlate. Local balance cannot control their signed product.",
+    "probe": "Tabulate signs before and after restoring the winding and tail, then condition the remaining factor on each prime sign.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L49-L49",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ANA-12"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "ana-13",
+    "title": "How deep can a digit observer read?",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "Growing word entropy/collision should reduce the normality theorem.",
+    "realization": "The Lambert-W depth criterion uses entropy and collisions. It suffices for normality, and the matrix records a finite certificate for 40,960 digits.",
+    "limit": "This growing-depth criterion is stronger than normality. A normal sequence can fail it.",
+    "probe": "Use a normal control with sparse repeated blocks. Compare fixed-length frequencies and the moving-depth collision statistic across those blocks.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L50-L50",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ANA-13"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "chiral-clock",
+    "title": "22:22, four poles and the step from 7 to 11",
+    "date": "2026-12-30",
+    "intuition": "The mirrored clock suggested four oriented poles built around 11. Look for a common arithmetic event in the BBP and Collatz readings.",
+    "realization": "The shortcut step takes 7 to 11. The denominator comparison 14 → 21 → 22 gives the signed correction −1/22 − (−1/21) = 1/462.",
+    "limit": "Starting values can vary to imitate a root for arbitrarily long finite windows modulo 77. That leaves the fixed-origin question open.",
+    "probe": "Choose one start before extending the window and retain its signed correction at every step.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-30/principia_chiralitatis_septenario_undenariae/PROVENANCE.md#L3-L7",
+        "blob": "4f97c321d7965d8d5c6c85ad189510aceab3dff1",
+        "label": "Clock and four-pole proposal"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-30/principia_chiralitatis_septenario_undenariae/README.md#L55-L88",
+        "blob": "0c616e46953cc14852d97a19347fef4b1cc89c51",
+        "label": "Denominator triangle and signed correction"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-30/principia_chiralitatis_septenario_undenariae/README.md#L245-L269",
+        "blob": "0c616e46953cc14852d97a19347fef4b1cc89c51",
+        "label": "Finite root shadowing"
+      }
+    ],
+    "topic": "pi",
+    "basis": "document",
+    "aliases": [
+      "22:22",
+      "7↔11",
+      "7<->11",
+      "11 poles",
+      "four poles of 11",
+      "BBP Collatz"
+    ]
+  },
+  {
+    "id": "circle-to-digits",
+    "title": "From circle through Gamma to digits",
+    "date": "2026-10-21",
+    "intuition": "Route the circle through Gamma, factorials and all prime-power clocks before reading digit transitions.",
+    "realization": "The manuscript develops exact digit transport and a growing binary period for the selected rational approximants.",
+    "limit": "A period of N² can coexist with a length-N Fourier average approaching one.",
+    "probe": "Test the proposed cancellation estimate against 1/(2^(N²)−1) and identify where the true joint arithmetic data enter.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-21/PI_GAMMA_PRIME_CARRY_BRIDGE.md#L7-L16",
+        "blob": "4bd560ccae3c0e8d64f807918f46b82fae7519d1",
+        "label": "Recorded route"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-21/PI_GAMMA_PRIME_CARRY_BRIDGE.md#L133-L160",
+        "blob": "4bd560ccae3c0e8d64f807918f46b82fae7519d1",
+        "label": "Long-period control"
+      }
+    ],
+    "topic": "pi",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "cosmic-fingerprint",
+    "title": "A star’s fingerprint against the CMB",
+    "date": "2026-11-02",
+    "intuition": "Separate a star’s light from a common background. Which observation would recover the source phase after subtraction?",
+    "realization": "For M terms, subtract 2M from each intensity at reference angles 0 and π/2. Half the two residuals give the real and imaginary parts of the matched sum.",
+    "limit": "Power measured without a reference loses phase. The calibrated reference itself needs growing bandwidth. This is an arithmetic model.",
+    "probe": "Rotate the source by a quarter turn. Verify that standalone power stays fixed while the two calibrated outputs rotate together.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L28-L28",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Cosmic fingerprint"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/c71b18dba200c2d227d9c084bbb9d8399f81ede3/research/2026-11-02/cosmic_fingerprint/PROOFS.md#L59-L88",
+        "blob": "b9f043f2715752cf5e3d53afa8ad648ac0291b84",
+        "label": "CF-02B and CF-03 · background subtraction and phase recovery"
+      }
+    ],
+    "topic": "pi",
+    "basis": "recovered lead",
+    "aliases": [
+      "CMB",
+      "cosmic microwave background",
+      "stars"
+    ]
+  },
+  {
+    "id": "cut-circle-oily",
+    "title": "Cut circle and Oily–Macaroni",
+    "date": "2026-10-28",
+    "intuition": "Mark a circle, open it at the chosen point and triangulate it. Compare the golden recursive path with a continuous logarithmic correction. The Oct 29 note explains the dish metaphor.",
+    "realization": "In a Farey–Gauss model the all-ones path selects 1/φ. The discrepancy between harmonic terms and Gauss digit tails yields γ, giving a defined contrast 1/φ−γ.",
+    "limit": "The pointed circle alone does not select the golden path, and other gradings can change the chosen reference.",
+    "probe": "Vary the mark, path or grading while holding the source fixed and compare the resulting scalar and mixed observations.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/f515096f499e11ee59fad5ea7c6b011ba4012bb2/research/2026-10-28/AUTHOR_ANALOGY_PROVENANCE_LEDGER.md#L502-L557",
+        "blob": "e1e516b57c755e35ac80cd463498edcb3ba26f45",
+        "label": "Author ledger, Concept 11"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-27/FAREY_GAUSS_GOLDEN_GAMMA_GENESIS.md#L5-L83",
+        "blob": "a6ce9c0f7d2946f2ea789451c57d947782ffd1d3",
+        "label": "Farey–Gauss realization and scope"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/f515096f499e11ee59fad5ea7c6b011ba4012bb2/research/2026-10-28/AUTHOR_ANALOGY_PROVENANCE_LEDGER.md#L560-L588",
+        "blob": "e1e516b57c755e35ac80cd463498edcb3ba26f45",
+        "label": "Oct 29 naming clarification"
+      }
+    ],
+    "topic": "pi",
+    "basis": "correction ledger",
+    "aliases": []
+  },
+  {
+    "id": "dancing-tails",
+    "title": "Where the infinite tails dance past each other",
+    "date": "2026-11-02",
+    "intuition": "Cut two infinite tails where they meet and glue neighboring windows. Can the Gamma structure force the remote end to agree?",
+    "realization": "For the specified family of signed measures, a finite set of linear observations determines the completed integral exactly when its weight lies in their span. Otherwise a smooth perturbation can leave all observations unchanged.",
+    "limit": "That counterexample uses a wider source class. Restricting the source to the authenticated four poles changes which alternatives are allowed.",
+    "probe": "Construct the perturbation, check every overlap, then test whether it still belongs to the original four-pole family.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L27-L27",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Gamma backdoor"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L30-L30",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Dancing tails"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/1bbc2b69d79a5c85df10459c13173563ca44bcd3/research/2026-11-02/causal_echo_tomography/PROOFS.md#L223-L249",
+        "blob": "657298716c1b2bd8e2f1d8b05ef76eca0e91145c",
+        "label": "CE-05B · weight span, counterexample and source restriction"
+      }
+    ],
+    "topic": "pi",
+    "basis": "recovered lead",
+    "aliases": []
+  },
+  {
+    "id": "fixed-origin",
+    "topic": "pi",
+    "date": "2026-12-30",
+    "basis": "editorial route",
+    "title": "The same film through different cuts",
+    "intuition": "Cut a computation anywhere, then reassemble it without changing who was there at the start.",
+    "realization": "With U₀=0 and U_(n+1)=16U_n+r(n+1), the segment forces obey F_ca=16^(c−b) F_ba+F_cb. Keep clock, conductor, winding, signed lanes and entry value with each segment.",
+    "limit": "Perfect local sewing can still use a displaced origin. A permutation of the cuts need not replay the same film.",
+    "probe": "Splice genuine segments, then inject a nonzero initial mark or permute segments while preserving lengths. Require the full replay to flag both changes.",
+    "aliases": [
+      "fixed origin",
+      "signed merger",
+      "clock history",
+      "compositional coherence"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-30/principia_compatibilitatis_chronologicae/MANUSCRIPT.md#L16-L66",
+        "label": "CC-01 marked source",
+        "blob": "ba659e5eee4cb3df397bfb860f628ce3c46fddf2"
+      }
+    ]
+  },
+  {
+    "id": "four-lanes",
+    "title": "Three contrasts and an anchor",
+    "date": "2026-12-26",
+    "intuition": "The count 3t + 4 = 3(t + 1) + 1 looks like a Collatz step. What produces the three and the one?",
+    "realization": "After fixing the aggregate of four lanes, three contrasts survive at each age, together with one anchor. Integral Walsh inversion retains congruence conditions modulo four.",
+    "limit": "An equal count leaves the dynamics unspecified.",
+    "probe": "Require a proposed map to commute with a second step and carry the integral congruences through that step.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-26/principia_rigiditatis_spectralis/PROVENANCE.md#L3-L11",
+        "blob": "a28ba1b36d539dde0e8bccb900c3c15ef86cb69e",
+        "label": "Author comparison with the Collatz count"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-26/principia_rigiditatis_spectralis/README.md#L72-L105",
+        "blob": "237ba608ebffa1ff8e54dbee30c476ce02b61305",
+        "label": "Ranks, contrasts and integral seams"
+      }
+    ],
+    "topic": "pi",
+    "basis": "document",
+    "aliases": [
+      "Walsh"
+    ]
+  },
+  {
+    "id": "genericity-uncle",
+    "title": "The uncle and the exceptional set",
+    "date": "2026-10-28",
+    "intuition": "The uncle analogy asks how an argument can stay correct in aggregate while evading a claim about a particular number.",
+    "realization": "Almost-everywhere normality allows exceptional points. Same-forcing seed changes can preserve finite observations while changing long-run behavior.",
+    "limit": "A full-measure conclusion by itself leaves membership of a named point undecided.",
+    "probe": "Test the exact step that uses U₀=0 against the coherent wrong seed and a control matching the observed prefix.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/f515096f499e11ee59fad5ea7c6b011ba4012bb2/research/2026-10-28/AUTHOR_ANALOGY_PROVENANCE_LEDGER.md#L654-L692",
+        "blob": "e1e516b57c755e35ac80cd463498edcb3ba26f45",
+        "label": "Author ledger, Concept 13"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/docs/PI_NORMALITY_FRONTIER.md#L33-L43",
+        "blob": "52261e9dc6638934054634fe90ee8ea2fe73e343",
+        "label": "XB-01 through XB-05 on seed blindness"
+      }
+    ],
+    "topic": "pi",
+    "basis": "correction ledger",
+    "aliases": []
+  },
+  {
+    "id": "har-01",
+    "title": "Positive and negative unit steps on a digit",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "Haar wavelet is a positive/negative unit SUCC.",
+    "realization": "Adjacent child labels give the difference I−S₁₆. Its 15 nonconstant characters yield sharp finite spectral bounds.",
+    "limit": "Differences along time telescope even for a constant, maximally biased path.",
+    "probe": "Apply both operators to a stream of zeros. Compare the time average of the difference with the child-label contrasts.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L56-L56",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix HAR-01"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "har-02",
+    "title": "Meet Haar measure from the wavelet side",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "Attack from Haar measure and wavelet sides until they connect.",
+    "realization": "On a de Bruijn graph, conditioning on past or future gives two edge currents. A graph gradient relates them and their energies agree under stationarity.",
+    "limit": "Equal energies can both be nonzero. Decay along the chosen π orbit remains open.",
+    "probe": "Compute the two currents on a biased periodic word and a π segment, retaining endpoint terms. Compare the common energy with zero.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L57-L57",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix HAR-02"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "har-03",
+    "title": "Can one conditioned digit determine whole words?",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "One conditioned digit might recursively force all future word frequencies.",
+    "realization": "Under stationarity the 16-child Haar projector conditions on the full future tail and yields a sharp descent bound in Wasserstein distance.",
+    "limit": "Uniform digit counts and even uniform pairs can occur on periodic sequences.",
+    "probe": "Use an order-two de Bruijn cycle. Compare the child distribution given one future digit with that given the next two.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L58-L58",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix HAR-03"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "har-04",
+    "title": "Could Euler’s constant be a digit eigenvalue?",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "16×16 Fourier/Gamma transition matrices might reveal Euler γ as eigenvalue.",
+    "realization": "Applying Gamma to the full transition operator with source weights can detect some nilpotent deviations from Haar.",
+    "limit": "The proposed finite γ eigenvalue failed. A nonuniform matrix can have Haar eigenvalues and trace.",
+    "probe": "Compare a Haar matrix with a valid nilpotent perturbation sharing its spectrum. Test which weighted matrix entries distinguish the pair.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L59-L59",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix HAR-04"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "har-06",
+    "title": "Can feedback predict the selected parity?",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "Feedback should pin selected parity, not just describe it.",
+    "realization": "Regressing the complement b on a nonconstant source sign a gives the fitted slope Cov(a,b)/Var(a).",
+    "limit": "The complement contains the target. A coherent wrong seed achieves zero loss with maximally biased digits.",
+    "probe": "Freeze features before seeing the target window. Compare forecasts on the original and coherent wrong seeds with the in-window fit.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L61-L61",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix HAR-06"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "har-07",
+    "title": "A two-fiber Haar contrast in the feedback gain",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "The Aphex coupling may itself be a signed Haar object.",
+    "realization": "For two populated sign classes with complement means u₊ and u₋, the slope β equals (u₊−u₋)/2. The absolute gap between parity mean P and β is at most the absolute mean of a.",
+    "limit": "The means use actual real parity. Decay of β over growing epochs has no source-only proof.",
+    "probe": "Predict the contrast without using the window’s real parity. Reveal the two conditional means afterward and score the error on both seed controls.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L62-L62",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix HAR-07"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "har-08",
+    "title": "An inverse-frequency pattern in 131,072 digits",
+    "topic": "pi",
+    "date": "2026-11-09",
+    "intuition": "A 131k π-digit inverse-frequency anomaly might be an actual phase law.",
+    "realization": "A preregistered 16×16 spectral analysis tested a fitted mode against a separate certified digit sample.",
+    "limit": "The fitted anomaly failed to replicate. Positivity of the source tail supplies no mixing theorem.",
+    "probe": "Fix the mode, direction and rejection threshold before opening a new disjoint block. Report the original failed replication alongside the result.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L63-L63",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix HAR-08"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "ordinal-threshold",
+    "title": "Which observations survive the ordinal threshold?",
+    "date": "2026-12-07",
+    "intuition": "As time grows, pull the packet apart at increasing depth. Could the observer preserve return information while losing exact positions?",
+    "realization": "At cutoff M(n) = 4n − floor(log₄ n), the circular error stays away from zero. For each fixed lag the return errors nevertheless vanish in density.",
+    "limit": "A growing lag and a frozen cutoff are different tests. The fixed-frequency equivalence leaves normality open.",
+    "probe": "Track one-step returns at n = 4ʲ − 1 and at interior points. Compare updating the cutoff at the second endpoint with keeping it frozen.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L42-L42",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Ordinal and oily macaroni"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/a354081ce4d1263d99c8b6797935aea8f863b82f/research/2026-12-07/ordinal_carrier/CRITICAL_PACKET.md#L19-L45",
+        "blob": "5081ec35cb37ec0d3352fed9e791e680072a8ba4",
+        "label": "Critical packet · persistent error, fixed lags and boundary jumps"
+      }
+    ],
+    "topic": "pi",
+    "basis": "recovered lead",
+    "aliases": []
+  },
+  {
+    "id": "pisot-orbit",
+    "title": "Constructive orbits and Pisot dynamics",
+    "date": "2026-10-28",
+    "intuition": "Generate a rooted orbit by iteration and ask how Pisot attractors encode recursive integer behavior. The ledger retracts a literal reading about well-ordering every circle point.",
+    "realization": "The seam odometer generates a constructive orbit. The Pisot dossier studies near-integer returns of powers separately.",
+    "limit": "Uniformity of the clock alone cannot decide the digit frequencies of a specified BBP trajectory.",
+    "probe": "Compare addition by the golden ratio with its sequence of powers and record which orbit the source actually selects.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/f515096f499e11ee59fad5ea7c6b011ba4012bb2/research/2026-10-28/AUTHOR_ANALOGY_PROVENANCE_LEDGER.md#L592-L653",
+        "blob": "e1e516b57c755e35ac80cd463498edcb3ba26f45",
+        "label": "Author ledger, Concept 12"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-27/POINTED_CIRCLE_SOLENOID_TWO_ADIC_CLOCK.md#L19-L51",
+        "blob": "870d27033fd7f9a411fbeba0d7249b42b2c90fc7",
+        "label": "Pointed solenoid and odometer"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-28/README_PISOT_HOPF_CLOCKS.md#L1-L11",
+        "blob": "c538bfa2a3bcbec2701183f82aa4867e6d0f40ff",
+        "label": "Pisot clock dossier and controls"
+      }
+    ],
+    "topic": "pi",
+    "basis": "correction ledger",
+    "aliases": []
+  },
+  {
+    "id": "pointed-zero",
+    "title": "The starting zero has an address",
+    "date": "2026-11-14",
+    "intuition": "The zero and the act that takes it to its successor belong to the problem. Replacing the seed can change the question.",
+    "realization": "The pointed model retains the distinguished seed and successor law. A rival seed can defeat an argument that forgets the starting point.",
+    "limit": "A seed change leaves the designated orbit untested.",
+    "probe": "Keep zero fixed and isolate a signed bound that uses the actual successor law.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-11-14/seed_source_rank/POINTED_ZERO_THEOREM.md#L3-L59",
+        "blob": "f6f6ad9602065e19c7548b38d9acc588396bfce1",
+        "label": "Author correction and the pointed-zero theorems"
+      }
+    ],
+    "topic": "pi",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "rotate-history",
+    "title": "Rotate the history into the initial conditions",
+    "date": "2026-11-02",
+    "intuition": "Instead of watching one selected orbit accumulate, vary the initial condition and view the whole history together. Could a coherent sequence now appear uniform?",
+    "realization": "For the BBP seed response, normalized intensity converges weakly to uniform measure even for a locked sequence. A moving Fourier frequency h(16ⁿ − 1) recovers the nth phase relative to the initial mark.",
+    "limit": "Fixed frequency tests can miss every new phase. Weak uniformity across seeds cannot decide normality along one orbit.",
+    "probe": "Compare a locked sequence and the selected one at fixed bandwidth, then move the frequency with n and retain the recovered phases.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L26-L26",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Rotate along causal effect"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L29-L29",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Causal history as initial conditions"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L31-L31",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Coherence versus equidistribution"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/0a69fe3d7260170248e2ef3bf1f1eb5de1b0c0f6/research/2026-11-02/causal_response_rotation/PROOFS.md#L98-L158",
+        "blob": "40aad365b05b073ca925505335e84cd7e74c22b0",
+        "label": "CR-03 and CR-04 · weak convergence and phase recovery"
+      }
+    ],
+    "topic": "pi",
+    "basis": "recovered lead",
+    "aliases": []
+  },
+  {
+    "id": "rug-cave",
+    "title": "The rug that ties the room together and the shadows in the cave",
+    "date": "2026-12-31",
+    "intuition": "An extra coordinate can connect three visible pieces. Ask which observation would reveal the missing direction.",
+    "realization": "In a specified coefficient family, a refit matches three force ticks and fails at every fresh fourth tick. With the fourth lane omitted, for ticks 1 through 4 the fourth residual is −32/1172325.",
+    "limit": "This distinguishes the stated family. A universal dimension law or cancellation estimate would need more.",
+    "probe": "Fix the three fitted ticks before choosing the fourth and compare the predicted signed residual with the withheld measurement.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-31/principia_dimensionis_discriminativae/PROVENANCE.md#L32-L35",
+        "blob": "d2a63dd6384af7de9a64025a386588c3b41e49d4",
+        "label": "Rug and cave author cues"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-31/principia_dimensionis_discriminativae/README.md#L360-L435",
+        "blob": "3c2352292e84a1f7f51bc5cd4d05f74915367823",
+        "label": "Held-out fourth-tick test"
+      }
+    ],
+    "topic": "pi",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "talisman-compass",
+    "topic": "pi",
+    "date": "2026-12-09",
+    "basis": "editorial route",
+    "title": "The Talisman as a read-only compass",
+    "intuition": "Follow the marked BBP source with a reversible phase register. What can a neighboring bank of primes add?",
+    "realization": "For a declared finite horizon and odd modulus M, A ↦ 16A + Dg(n) mod M is a permutation. The force and an initial mark select the path. Overlapping windows share the same origin.",
+    "limit": "Reversibility permits other seeds. The OT-08 estimate on repeated coarse fibres remains an additional source-specific obligation.",
+    "probe": "Recompute the reports with a changed seed and with one prime replaced. Test the same coarse multiplicity bound on the joint marked observations.",
+    "aliases": [
+      "Voyager",
+      "Janeway",
+      "Tuvok",
+      "bridge crew",
+      "AR compass",
+      "prime windows",
+      "OT-08"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-09/principia_transductionis/TALISMAN.md#L5-L18",
+        "label": "TR-01 register",
+        "blob": "62be14758288463de26c1e5585c1baef0ac7dbef"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-28/operation_talisman/MANUSCRIPT.md#L357-L369",
+        "label": "OT-08",
+        "blob": "ae43803130ee54be28eb2cd99c5f0465c0d48c24"
+      }
+    ]
+  },
+  {
+    "id": "two-steps",
+    "topic": "pi",
+    "date": "2026-11-02",
+    "basis": "editorial route",
+    "title": "One unit of error under doubling",
+    "intuition": "Can a comparison of unit steps and doubling expose the actual source?",
+    "realization": "For bounded input and integer b≥2 the entire sequence of finite tails dₙ=Tₙ−b^(−n−1)T_(2n+1) recovers T by contraction. At b=16 swapping difference and doubling exposes −16^(−n−2)r(2n+3).",
+    "limit": "The commutator sees the force and is blind to the seed. Whole-sequence recovery does not grant recovery from a finite prefix or equate ×2 and ×3.",
+    "probe": "Change only the seed and then only the force at 2n+3. Require detection of the second intervention at n and invariance under the first.",
+    "aliases": [
+      "unit-unit differential",
+      "×2→×3",
+      "2→3",
+      "DOUBLE-SUCC"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L25-L26",
+        "label": "Unit differential prompt",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-11-02/unit_unit_differential/PROOFS.md#L290-L350",
+        "label": "UU-07 recovery and commutator",
+        "blob": "11d92d954aa84f043bb01646fae907f46fcfa9d8"
+      }
+    ]
+  }
+]

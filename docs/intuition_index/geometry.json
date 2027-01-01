@@ -1,0 +1,530 @@
+[
+  {
+    "id": "alg-04",
+    "title": "Tile the harmonic, golden and Gamma triangles",
+    "topic": "geometry",
+    "date": "2026-11-09",
+    "intuition": "Tiling a harmonic/golden/Gamma triangle might expose arithmetic laws.",
+    "realization": "Gamma, beta and order-statistic models give positive triangle weights. Their moments summarize each grade of a source-labelled insertion process.",
+    "limit": "Different sources and composition rules can agree on finitely many moments.",
+    "probe": "Match two triangles on the recorded moments, then compare the weight of one specified two-step insertion path.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L28-L28",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ALG-04"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "alg-07",
+    "title": "Rotate from a line to a circle",
+    "topic": "geometry",
+    "date": "2026-11-09",
+    "intuition": "Circle/line/triangle may be related by arctan/Gaussian rotations.",
+    "realization": "Oriented Möbius and Cayley charts give exact coordinate changes. Seam terms track the chosen phase branch.",
+    "limit": "Coordinate covariance alone cannot identify the arithmetic or physical source law.",
+    "probe": "Carry a path across the chart seam and return by the inverse map. Compare its winding with the result after dropping the branch index.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L31-L31",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ALG-07"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "alg-08",
+    "title": "Curvature through an observer’s moving frame",
+    "topic": "geometry",
+    "date": "2026-11-09",
+    "intuition": "A finite observer's geometry can resemble Lorentz/curvature.",
+    "realization": "Transport in quaternion and SU(2) bases gives finite frame invariants and norm bounds for signed data.",
+    "limit": "Averaging over artificial frame changes can manufacture cancellation. Lorentz dynamics remain unestablished.",
+    "probe": "Compare one fixed frame, a source-determined frame and randomly rotated frames on the same data. Record which signed sums change.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L32-L32",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ALG-08"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "ana-02",
+    "title": "A small window between two clocks",
+    "topic": "geometry",
+    "date": "2026-11-09",
+    "intuition": "φ⁻¹−γ is a small boundary window of degrees of freedom.",
+    "realization": "The contrast φ⁻¹−γ compares golden and harmonic clocks in a chosen normalization. Positive source moments give exact inequalities.",
+    "limit": "The numerical gap depends on the clock convention. Its interpretation as a π phase or curvature has no invariant derivation.",
+    "probe": "Rescale one clock and recompute the inequalities and the gap. Identify which predictions survive the change of units.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L39-L39",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ANA-02"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "ana-03",
+    "title": "Triangles between Fibonacci returns",
+    "topic": "geometry",
+    "date": "2026-11-09",
+    "intuition": "Golden ratio governs finite circle gaps, triangles and discrete curvature.",
+    "realization": "Golden rotation has explicit Fibonacci return gaps. Triangle interpolation gives errors of order 1/Fₖ² in the stated construction.",
+    "limit": "No nonconstant continuous map intertwines this rotation with multiplication by 16 on the circle.",
+    "probe": "Follow the images of two nearby points under the proposed map. Test whether expansion by 16 is compatible with uniform continuity along rotation.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L40-L40",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ANA-03"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "boundary-arrow",
+    "title": "The arrow continues across a causal boundary",
+    "date": "2026-12-09",
+    "intuition": "Crossing a null boundary can change how a direction is read even when its displayed difference vanishes.",
+    "realization": "The difference W − K = FR vanishes at the crossing while its derivative retains 2κR. The metric remains regular in the stated coordinates.",
+    "limit": "The null shear, elliptic rotation and split boost have distinct generator laws.",
+    "probe": "Reverse the oriented traversal and compare derivatives at the same vanishing value.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-09/principia_transitus_nulli/THEOREMS.md#L3-L39",
+        "blob": "7fbd91cdd56076da09934fbd83080dda1ec4d279",
+        "label": "TN-01 and the boundary generators"
+      }
+    ],
+    "topic": "geometry",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "circle-twins",
+    "title": "Twins speaking algebra and trigonometry",
+    "date": "2026-10-11",
+    "intuition": "Give two specialists the same circle and instruments. Let their mathematical language change which experiments they choose.",
+    "realization": "The point and tangent descriptions translate. A calibrated relative message can align two finite records.",
+    "limit": "Smooth paths with different winding can agree on all sampled jets at finitely many times.",
+    "probe": "Insert a smooth extra turn between samples and test whether the proposed translator preserves winding.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-11/TWO_LANGUAGES_ONE_CIRCLE.md#L7-L14",
+        "blob": "273b2099729e0354cffea08d77ea29aea8aac564",
+        "label": "One circle in two languages"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-11/TWIN_OBSERVER_FIELD_INVARIANCE.md#L7-L13",
+        "blob": "f2eda5904f82f09897c22204c3c3a5c78bdb85c7",
+        "label": "Equal access condition"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-11/TWIN_OBSERVER_FIELD_INVARIANCE.md#L120-L130",
+        "blob": "f2eda5904f82f09897c22204c3c3a5c78bdb85c7",
+        "label": "Winding obstruction"
+      }
+    ],
+    "topic": "geometry",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "elliptic-window",
+    "title": "Slide the painted constraints across two clocks",
+    "date": "2026-12-19",
+    "intuition": "Slide one constraint against another. The chosen axis determines which part reads as signal. Split the clocks again and retain the history of each complete turn.",
+    "realization": "A specific Gaussian elliptic solenoid keeps two signed BBP lanes. Their sum recovers the original state, while deeper levels retain delayed states, forcing and both integer windings.",
+    "limit": "Two distinct forcing directions do not establish equidistribution or an identification with another arithmetic curve.",
+    "probe": "Reverse the forcing sign on the first step, then erase one integer winding. Check the original recurrence and the delayed reconstruction independently.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L50-L53",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Elliptic finger paint to Recursive splitting"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/4af2919504c6a619b20de03da0cccfd32991884f/research/2026-12-19/principia_elliptica_spectralis/ELLIPTIC_SOLENOID.md#L166-L190",
+        "blob": "51a74b96bd63e593701cc25466b17c9f4556fa2f",
+        "label": "ES-09–11 · corrected forcing sign and two lanes"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/4af2919504c6a619b20de03da0cccfd32991884f/research/2026-12-19/principia_elliptica_spectralis/ELLIPTIC_SOLENOID.md#L206-L226",
+        "blob": "51a74b96bd63e593701cc25466b17c9f4556fa2f",
+        "label": "Selected orbit · deeper levels and winding"
+      }
+    ],
+    "topic": "geometry",
+    "basis": "recovered lead",
+    "aliases": []
+  },
+  {
+    "id": "fellowship",
+    "title": "The fellowship and the Ring",
+    "date": "2026-12-11",
+    "intuition": "Follow the traveler, companion and unreliable guide. What exactly does the Ring make invisible to an observer?",
+    "realization": "The Ring is modeled by the kernel of an observation. Coherent aliasing and uninformative noise can both conceal information, with different conditional entropies.",
+    "limit": "The character assignments vary by note. A finite loss of visibility gives no asymptotic correlation bound.",
+    "probe": "Resolve signed sums by class at 3, 9 and 27 and compare coherent aliasing with noise.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-11/principia_societatis/README.md#L3-L18",
+        "blob": "6c7552f59e8d719a3395affdd1876d09080286ac",
+        "label": "The fellowship and the guide"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-11/principia_anuli/README.md#L5-L38",
+        "blob": "aca97a4856a3d47f338493c36183d189ecfaba2a",
+        "label": "The Ring, kernels and entropy"
+      }
+    ],
+    "topic": "geometry",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "matching-complement",
+    "title": "A complement that reaches beyond the visible region",
+    "topic": "geometry",
+    "date": "2026-09-04",
+    "intuition": "Given A inside B, construct C using the actual constraints of B on A. Which completions look identical through the available toolkit?",
+    "realization": "S=A∩C records overlap and B/(A+C) measures what both miss. With a positive definite quadratic cost on the hidden variables, minimization gives a Schur complement.",
+    "limit": "In finite dimensions matching A/S with the dual of C/S only forces equal dimensions of A and C. It cannot select a unique C.",
+    "probe": "In a plane fix A as the horizontal axis. Compare the vertical and diagonal complements before and after imposing orthogonality for the Euclidean inner product.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L96-L99",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Recovered chronology"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L290-L312",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Exact sequences, counterexample and repairs"
+      }
+    ],
+    "basis": "recovered lead",
+    "aliases": [
+      "complementary observable carry"
+    ]
+  },
+  {
+    "id": "moving-rest",
+    "title": "At rest in a moving frame",
+    "date": "2026-11-16",
+    "intuition": "Like the unattainability of absolute zero, can a phase keep moving in one frame while appearing to settle in another?",
+    "realization": "For x = π/16 consecutive radix phases differ by irrationality. Removing the source rotation leaves a tail phase tending to 1.",
+    "limit": "Nonzero motion gives no lower density of appreciable steps.",
+    "probe": "Count steps above a fixed threshold in the original frame and compare the rational fixed phase x = 1/15.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-11-16/defect_window_tomography/MOVING_FRAME_THIRD_LAW_INTERFEROMETRY.md#L3-L44",
+        "blob": "d9e04277b360fd428c08be491542241ba1d07cd9",
+        "label": "Moving frames and exact motion"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-11-16/defect_window_tomography/MOVING_FRAME_THIRD_LAW_INTERFEROMETRY.md#L178-L205",
+        "blob": "d9e04277b360fd428c08be491542241ba1d07cd9",
+        "label": "Threshold and density limitations"
+      }
+    ],
+    "topic": "geometry",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "observer-triangle",
+    "title": "One observer makes a triangle, two make a quadrilateral",
+    "date": "2026-11-14",
+    "intuition": "Two observers compare a common event by matching calibrated light paths. Which part of the geometry does their agreement determine?",
+    "realization": "Two opposite null directions determine a conformal class on a given plane. A timelike clock fixes the scale and gives the Lorentz form in the calibrated basis.",
+    "limit": "This reconstructs a form in 1+1 dimensions. Curvature and field dynamics need additional data.",
+    "probe": "Remove the clock, then one null ray, and exhibit the surviving families of forms.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-11-14/observational_gr/DERIVATION.md#L5-L36",
+        "blob": "644fabae28b1f9be50fc2f0046d0e1f3cc84d612",
+        "label": "OGR-01 on the observer construction and its hypotheses"
+      }
+    ],
+    "topic": "geometry",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "oily-boost",
+    "topic": "geometry",
+    "date": "2026-12-09",
+    "basis": "editorial route",
+    "title": "Zoom the clock and squeeze the tail",
+    "intuition": "A change of observer can preserve one scale while deforming the measure carried by it.",
+    "realization": "For v=−log t and λ>0, (N,v) ↦ (λN,v/λ) preserves Nv. With fixed lags the normalized positive packets have a controlled O(1/N) total variation error at fixed λ.",
+    "limit": "The kernel and Jacobian move. The full measure need not be invariant. A discrete comparison also needs a legal ratio of clock indices.",
+    "probe": "Use an admissible λ≠1, compare transported and native densities in y=Nv, then drop the Jacobian.",
+    "aliases": [
+      "Lorentz",
+      "relativity",
+      "light cone",
+      "Oily-Macaroni",
+      "FUCC to SUCC"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-09/principia_relativitatis/OILY_BOOST.md#L1-L20",
+        "label": "RV-09 transported measure",
+        "blob": "3c77fcd92da1b0ba58a948173c71845686f9fbe0"
+      }
+    ]
+  },
+  {
+    "id": "period-order",
+    "topic": "geometry",
+    "date": "2027-01-01",
+    "basis": "editorial route",
+    "title": "The top hat test for mixed periods",
+    "intuition": "When two constructions look alike through different coordinates, ask which history is invisible to the comparison.",
+    "realization": "For A=I+E₁₂ and B=I+E₂₃, AB and BA agree on both adjacent entries. Their (1,3) entries differ by one. A third coordinate detects the discarded order.",
+    "limit": "This verifies a unipotent calculation. A tensor comparison of arithmetic objects still owes rational maps, compatibility across places and numerical specialization.",
+    "probe": "Solve for one simultaneous pair of rational frame changes, then check the induced third entry and tensor product. Reject separately fitted local witnesses.",
+    "aliases": [
+      "tophat and monocle",
+      "arithmetic tensor curve",
+      "intertwiner",
+      "SUCCxFUCC~CUCC",
+      "Heisenberg",
+      "mixed-period coordinates",
+      "complementary observable carry"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/README.md#L111-L131",
+        "label": "NP-02 mixed carry",
+        "blob": "8891cabd20167bf4cb97cbe7d998afc1b1cea67f"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/README.md#L232-L257",
+        "label": "NP-05 comparison obligations",
+        "blob": "8891cabd20167bf4cb97cbe7d998afc1b1cea67f"
+      }
+    ]
+  },
+  {
+    "id": "phy-03",
+    "title": "A flattened shell at the horizon",
+    "topic": "geometry",
+    "date": "2026-11-09",
+    "intuition": "Horizon shell / pancaking might recover Lorentz geometry.",
+    "realization": "An observer might infer a metric from geodesic correlations and the transport of internal probes. This remains a geometric proposal.",
+    "limit": "A physical theory still needs covariance, conserved stress-energy, microcausality and independent tests.",
+    "probe": "Infer a metric in one frame and predict a held-out travel time in a second frame. Check whether both descriptions preserve the causal order.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L75-L75",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix PHY-03"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "phy-04",
+    "title": "Prime adjacency as a thermofield double",
+    "topic": "geometry",
+    "date": "2026-11-09",
+    "intuition": "ER=EPR may have arithmetic TFD/prime adjacency analogy.",
+    "realization": "Prime-local shifts, normalized zeta thermal states and tensor networks offer toy models for the proposed ER=EPR analogy.",
+    "limit": "A gravitational duality needs a physical state space, dynamics and a map of observables.",
+    "probe": "Fix the state and proposed geometry map. Predict a two-point correlation, then change prime adjacency while keeping the local thermal weights fixed.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L76-L76",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix PHY-04"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "phy-05",
+    "title": "From one object to a sheet and a volume",
+    "topic": "geometry",
+    "date": "2026-11-09",
+    "intuition": "One-object/sheet/volume SUCC calculus might encode all dimensions.",
+    "realization": "A typed monoid with higher successor functors is a proposed way to relate dimensions. The matrix records it as a sketch.",
+    "limit": "A literal one-object cartesian closed category collapses. Maps between dimensions still need coherence laws.",
+    "probe": "Build the smallest nontrivial square of two successor directions. Compare the two composites and check the proposed comparison maps around a cube.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L77-L77",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix PHY-05"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "prime-sphere",
+    "title": "Prime ladders on a common sphere",
+    "date": "2026-10-14",
+    "intuition": "Imagine prime-dependent ladders with one origin, a common boundary and motion linking the ladders.",
+    "realization": "The manuscript constructs Pascal valuations, prime transport and a model sphere. Two finite approximations reach the same limiting Gaussian law.",
+    "limit": "Sharing a boundary law does not identify the full joint arithmetic carrier or its signed form.",
+    "probe": "Check the actual transition maps between prime patches and transport the signed pairing on their overlap.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-14/PRIME_CATEGORICAL_SPHERE_GAMMA.md#L3-L7",
+        "blob": "f712dec0688b9d6dd2fe25cd8568f77158021c5a",
+        "label": "Author’s sphere proposal"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-14/PRIME_CATEGORICAL_SPHERE_GAMMA.md#L331-L376",
+        "blob": "f712dec0688b9d6dd2fe25cd8568f77158021c5a",
+        "label": "Two-sided limit and remaining identification"
+      }
+    ],
+    "topic": "geometry",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "sheet-pulse",
+    "title": "Send one pulse across the whole sheet",
+    "date": "2026-11-19",
+    "intuition": "Ask which prime observers see a common disturbance as a radix step.",
+    "realization": "A uniform sheet mode matches radix 16 modulo 7. A different mode supplies a match modulo 11 and 29, with the 11 match failing modulo 121.",
+    "limit": "The sheet spectral radius blocks the corresponding real linear intertwiner. Modular agreement alone cannot transport the whole source.",
+    "probe": "Feed the same chronological carry to both sides, testing 29 and 121 alongside 7 and 11.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-11-19/causal_jacobian_probe_lattice/SHEET_JACOBIAN.md#L5-L43",
+        "blob": "6d6149fec0e096a28af017e398434a28937a6c8b",
+        "label": "The uniform sheet, modular matches and obstruction"
+      }
+    ],
+    "topic": "geometry",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "signed-sheets",
+    "title": "Switch sheets without losing the integer",
+    "topic": "geometry",
+    "date": "2026-07-22",
+    "intuition": "Use 3x+1=3(x+2/3)−1 to move between signed frames. Ask whether the signs can rotate around a full circle while inverse paths still fit together.",
+    "realization": "The affine identity switches signs over the rationals. Recording the valuation word, phase and ray depth gives proposed data for testing whether merged paths agree.",
+    "limit": "The shift by 2/3 leaves the integer lattice. The proposed extension to arbitrary phases still needs a source-compatible return to integer states.",
+    "probe": "Take two paths to the same odd output. Compare their phases and offsets after transporting both to the same integral frame.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L61-L65",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Recovered chronology"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L128-L142",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Depth lost at a common successor"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L168-L180",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Phase proposal and attribution boundary"
+      }
+    ],
+    "basis": "recovered lead",
+    "aliases": []
+  },
+  {
+    "id": "skeleton-key",
+    "title": "The skeleton key and the fourth point",
+    "date": "2026-10-26",
+    "intuition": "Mark zero, one and infinity. What does a fourth point add that the triangle and its area cannot tell us?",
+    "realization": "A projective change fixes any ordered triple in standard position. A fourth mark leaves a cross-ratio. The extra rule λ ↦ 1/(1 + λ) selects the positive fixed point 1/φ.",
+    "limit": "Ideal quadrilaterals share area 2π across different cross-ratios. Geometry alone does not choose the golden value or identify it with Euler’s constant.",
+    "probe": "Move the fourth point from 1/2 to 1/φ. Compare area, cross-ratio and the fixed-point equation separately.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L15-L15",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Skeleton key"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-10-25/SEINFELD_FOUR_POINT_GOLDEN_KRONECKER.md#L5-L30",
+        "blob": "9848b9a77c2a7852f8ae3f0043727c248aadfabe",
+        "label": "Four-point SUCC · projective chart and extra selection rule"
+      }
+    ],
+    "topic": "geometry",
+    "basis": "recovered lead",
+    "aliases": []
+  },
+  {
+    "id": "wild-sphere",
+    "title": "A simple surface with a tangled exterior",
+    "date": "2026-10-14",
+    "intuition": "Ask how a finite observer could encounter a complicated embedding of an intrinsically simple space.",
+    "realization": "The Alexander horned sphere supplies an example. A finite nonabelian observer detects structure in a model of the exterior group.",
+    "limit": "Scalar winding loses the commutator obstruction. No arithmetic identification follows automatically.",
+    "probe": "Compare the same exterior words under abelianization and through the finite nonabelian representation.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-14/WILD_AMBIENT_META_SUCC.md#L5-L19",
+        "blob": "bf010bbe8b922de4e1ce733337288dea5c8c9cb9",
+        "label": "Wild embedding proposal"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-14/WILD_AMBIENT_META_SUCC.md#L118-L140",
+        "blob": "bf010bbe8b922de4e1ce733337288dea5c8c9cb9",
+        "label": "Finite observers and limits"
+      }
+    ],
+    "topic": "geometry",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "zoom-successor",
+    "title": "Zoom along the successor path",
+    "date": "2026-12-09",
+    "intuition": "Change the size of a step and compensate on the other axis. Which observations survive a change of frame?",
+    "realization": "In the positive Oily clock, scaling N by λ and v by 1/λ preserves Nv. The density also needs its Jacobian. At fixed positive λ the mismatch in total variation is O(1/N).",
+    "limit": "Real interpolation is an added operation. Actual clock pairs require λ = N′/N. This calculation gives no inverse for arbitrary negative steps.",
+    "probe": "Compare two actual clock ratios with and without the Jacobian. Track the error as N grows and as λ approaches zero.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L44-L44",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Zoom and successor path"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L55-L55",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Lorentz vibes"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-09/principia_relativitatis/OILY_BOOST.md#L3-L24",
+        "blob": "3c77fcd92da1b0ba58a948173c71845686f9fbe0",
+        "label": "RV-09 · boost of the clock and transported density"
+      }
+    ],
+    "topic": "geometry",
+    "basis": "recovered lead",
+    "aliases": []
+  }
+]

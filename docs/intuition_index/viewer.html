@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>SUCC · The intuition index</title>
+<style>
+:root{color-scheme:light;--paper:#f7f5ee;--ink:#1c302d;--soft:#4a625e;--line:#cbd3ca;--card:#fffefa;--accent:#a13718;--link:#06625d}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#112321;--ink:#f0f1e5;--soft:#b4c7c2;--line:#415956;--card:#182e2a;--accent:#ffae83;--link:#99e0d3}}
+*{box-sizing:border-box}body{margin:auto;padding:3.5rem 5% 5rem;max-width:1150px;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,"Helvetica Neue",Arial,sans-serif;overflow-wrap:anywhere}
+h1,h2,.title{font:normal 2rem/1.14 Georgia,serif;margin:.5rem 0}h1{font-size:clamp(2.45rem,7vw,4.7rem);letter-spacing:-.04em}h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+small,.meta,label{font-size:.82rem;color:var(--soft)}.eyebrow,b{color:var(--accent);font-weight:650}.eyebrow{font-size:.75rem;letter-spacing:.13em;text-transform:uppercase}
+a{color:var(--link);text-underline-offset:.2em}a:hover,a:focus-visible{color:var(--accent)}
+form{display:flex;flex-wrap:wrap;align-items:flex-end;margin:1rem -4px 0}form>*{margin:4px}label{flex:1;min-width:126px}label:first-child{flex:3;min-width:min(290px,100%)}
+input,select,button{color:inherit;background:var(--card);font:inherit;border-radius:6px;border:1px solid var(--line);padding:.65rem;min-height:44px}
+input,select{display:block;margin-top:4px;width:100%;font-size:1rem;color:var(--ink)}
+button,summary{cursor:pointer}button:hover{border-color:var(--link)}summary{padding:.55rem 0;color:var(--link)}
+#stats{margin:.75rem 0;color:var(--soft)}main{display:grid;grid-template-columns:minmax(235px,32%) minmax(0,1fr);gap:1.4rem;align-items:start}
+nav{border-top:1px solid var(--line);max-height:75vh;overflow:auto}
+nav a{display:block;padding:.85rem;text-decoration:none;border-bottom:1px solid var(--line);border-left:3px solid transparent}
+nav a[aria-current]{background:var(--card);border-left-color:var(--accent);color:var(--ink)}
+nav small{display:block;font-size:.76rem;margin-top:.2rem}
+article{border:1px solid var(--line);padding:clamp(1.1rem,3.6vw,2.5rem);border-radius:9px;background:var(--card)}
+article p{margin:.3rem 0 1.1rem}article .idea{font:1.28rem/1.52 Georgia,serif;color:var(--link);margin-top:1.1rem}
+hr{border:0;border-top:1px solid var(--line);margin:1.25rem 0}li{margin-bottom:.6rem}ul,ol{padding-left:1.35rem}code{font-size:.86rem}
+@media(max-width:690px){body{padding:1.6rem 4%}main{grid-template-columns:1fr;gap:.75rem}nav{max-height:12rem}form label{min-width:100px}form button{font-size:.84rem}label:first-child{flex-basis:100%}}
+</style>
+<header><div class="eyebrow">Observational SUCC &nbsp; / &nbsp; Research archive</div>
+<h1>The intuition index</h1>
+<div>Start with a picture. Follow the mathematics. Find the next test.</div>
+<details><summary>How to read the evidence</summary>
+<p>Card dates identify documents, editorial sources or recovered leads. Dates in the filter refer to occurrences. A lead is a search paraphrase without a transcript. R/Q and V/Q are excerpts preserved in a register. P is a paraphrase. Repeated mentions can share one source. Some repositories require access.</p>
+<p>Each card describes the result within its source’s scope. Reading paths suggest comparisons. They do not establish priority, influence or a theorem. Use the live SUCC ledger for current status.</p></details></header>
+<form id="filters">
+<label>Search<input id="query" type="search" placeholder="Picasso, U32, 22:22, signed carry…" autocomplete="off"></label>
+<label>Topic<select id="topic"><option value="">All topics</option></select></label>
+<label>Occurrence<select id="month"><option value="">All months</option></select></label>
+<button type="reset">Reset</button></form>
+<details id="guide"><summary>Follow a reading path</summary><div id="paths"></div></details>
+<div id="stats" role="status">Generate this view from the repository with <code>python scripts/intuition_index.py --html index.html</code>.</div>
+<main><nav aria-label="Matches" id="list"></nav><article id="detail" tabindex="-1"></article></main>
+<script type="application/json" id="archive"></script>
+<script>
+"use strict";
+const get=id=>document.getElementById(id);
+const seed=get("archive").textContent;
+if(seed){
+const db=JSON.parse(seed), cards=new Map(db.cards.map(c=>[c.id,c]));
+const query=get("query"), topic=get("topic"), month=get("month"), detail=get("detail"), list=get("list");
+const node=(tag,text,cls)=>{const el=document.createElement(tag);el.textContent=text;if(cls)el.className=cls;return el};
+const ext=(label,url)=>{const a=node("a",label);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a};
+const norm=s=>s.normalize("NFKC").toLowerCase().replace(/π/g,"pi").replace(/γ/g,"gamma").replace(/ζ/g,"zeta")
+.replace(/↔/g,"<->").replace(/→/g,"->").replace(/[–−]/g,"-").replace(/⋆/g,"*").replace(/×/g,"x");
+const options=(el,values)=>values.forEach(([id,name])=>el.add(new Option(name,id)));
+options(topic,Object.entries(db.topics));
+options(month,[...new Set(db.events.map(e=>e.day.slice(0,7)))].sort().map(m=>[m,m]));
+const linked=new Map(db.cards.map(c=>[c.id,[]]));
+for(const e of db.events) for(const id of e.cards) linked.get(id).push(e);
+function target(id,reset=false){
+ const a=node("a",cards.get(id).title);a.href="#"+id;
+ a.onclick=ev=>{
+  if(ev.metaKey||ev.ctrlKey||ev.shiftKey)return;
+  ev.preventDefault();
+  if(reset){query.value=topic.value=month.value="";get("guide").open=false}
+  if(location.hash!=="#"+id) location.hash=id;
+  render(id,true);
+  if(innerWidth<=690) detail.focus();
+ };
+ return a;
+}
+for(const t of db.trails){
+ const p=node("p","");p.append(node("b",t.name),node("br",""),t.why,node("br",""));
+ t.cards.forEach((i,n)=>p.append(n?" → ":"",target(i,true)));get("paths").append(p);
+}
+function render(prefer,scroll=false){
+ const terms=norm(query.value).split(/\s+/).filter(Boolean), hits=[];
+ for(const c of cards.values()){
+  if(topic.value && topic.value!==c.topic)continue;
+  const rows=linked.get(c.id).filter(e=>e.day.startsWith(month.value));
+  if(month.value&&!rows.length)continue;
+  const text=norm([c.id,c.title,...c.aliases].join(" "));
+  const other=norm([c.intuition,c.realization,c.limit,c.probe,...c.sources.map(s=>s.label+" "+s.url)].join(" "));
+  const dates=norm(rows.map(e=>e.id+" "+e.text).join(" "));
+  if(terms.every(w=>text.includes(w)||other.includes(w)||dates.includes(w)))
+   hits.push({c,rows,score:(query.value.toLowerCase()===c.id?100:0)+terms.reduce((s,w)=>s+(text.includes(w)?5:dates.includes(w)?3:1),0)});
+ }
+ hits.sort((a,b)=>b.score-a.score||(terms.length?a.c.id.localeCompare(b.c.id):
+  Number(b.c.id==="picasso")-Number(a.c.id==="picasso")||a.c.title.localeCompare(b.c.title)));
+ const selected=hits.find(h=>h.c.id===prefer)||hits[0];
+ get("stats").textContent=hits.length+" of "+cards.size+" entries · "+new Set(hits.flatMap(h=>h.rows.map(e=>e.id))).size+" dated references";
+ list.textContent="";detail.textContent="";
+ if(!selected){detail.append(node("h2","No matches"),node("p","Try fewer words or reset the filters."));return}
+ for(const h of hits){
+  const a=target(h.c.id);a.append(node("small",h.c.id+" · "+h.c.topic));
+  if(h===selected)a.setAttribute("aria-current","true");
+  list.append(a);
+ }
+ if(scroll){
+  const a=list.querySelector("[aria-current]");
+  list.scrollTop+=a.getBoundingClientRect().top-list.getBoundingClientRect().top-1;
+ }else list.scrollTop=0;
+ const {c,rows}=selected;
+ detail.append(node("div",c.topic+" / "+c.id,"eyebrow"),node("h2",c.title),
+  node("small",c.date+" · "+c.basis),node("p",c.intuition,"idea"));
+ for(const [title,key] of [["What survived","realization"],["Limit","limit"],["Try next","probe"]])
+  detail.append(node("b",title),node("p",c[key]));
+ detail.append(node("hr",""),node("b","Sources"));
+ const ul=node("ul","");
+ for(const s of c.sources){const li=node("li","");li.append(ext(s.label,s.url));ul.append(li)}
+ detail.append(ul);
+ if(rows.length){
+  detail.append(node("b","Dated references"));
+  const ol=node("ul","");
+  for(const e of rows){
+   const li=node("li",""),f=db.families[e.family],ref=f?ext(e.id,f.url+"#L"+e.line):node("span",e.id);
+   li.append(ref,node("small"," · "+e.kind+" · "+e.when),node("br",""),e.text);ol.append(li);
+  }
+  detail.append(ol);
+ }
+ if(c.aliases.length)detail.append(node("small","Search terms · "+c.aliases.join(" · ")));
+}
+get("filters").oninput=()=>render();
+get("filters").onsubmit=e=>e.preventDefault();
+get("filters").onreset=()=>{query.value=topic.value=month.value="";render("picasso",true)};
+window.onhashchange=()=>render(location.hash.slice(1),true);
+render(location.hash.slice(1)||"picasso",true);
+}
+</script>
+</html>

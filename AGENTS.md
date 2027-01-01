@@ -24,6 +24,8 @@ Recover the strongest mathematically faithful categorical interpretation. State 
 
 ## Where to look
 
+When an analogy or sketch returns, search the [intuition index](docs/intuition_index/README.md) by the original words and the mathematical object. Read the linked result, correction and open test before rebuilding it. Add a dated route for a new interpretation or counterexample and regenerate the index with `python scripts/intuition_index.py --write`.
+
 Start at the routing table in [README.md](README.md). For "what have we already proved about X", read docs/integration/main_xxxii/CURRENT_FRONTIER.md, then query docs/integration/main_xxxii/MASTER_THEOREM_REGISTRY.json and open the cited source line; check docs/integration/main_xxxii/CLAIM_AUDIT.md before quoting a status. Retrieve original statements with `python docs/principia/registry.py --pr <origin> <ID>`.
 
 ## Required validation
