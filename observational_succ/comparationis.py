@@ -54,6 +54,8 @@ class PrecisionLedger:
 def precision_ledger(j,d,p,k):
     """j is an integral log coordinate, not an arbitrary log coefficient."""
     _prime(p)
+    if not isinstance(j,int):
+        raise ValueError("integral log coordinate required; retain denominator separately")
     if not isinstance(d,int) or d<1 or not isinstance(k,int) or k<0:
         raise ValueError("positive degree and nonnegative depth required")
     s=min(k,vp(2*d,p)); m=p**k; j%=m
@@ -71,7 +73,7 @@ def one(n):
 
 
 def normalized(u,m):
-    if not u or m<2 or u[0]%m!=1:
+    if not isinstance(m,int) or not u or m<2 or any(not isinstance(x,int) for x in u) or u[0]%m!=1:
         raise ValueError("normalized unit and modulus >= 2 required")
     return tuple(x%m for x in u)
 
@@ -110,7 +112,8 @@ def factor_coordinates(u,m):
 
 def from_factors(a,m):
     n=len(a)-1; u=one(n)
-    if not a or a[0]!=0: raise ValueError("positive factor coordinates required")
+    if not isinstance(m,int) or m<2 or not a or a[0]!=0 or any(not isinstance(x,int) for x in a):
+        raise ValueError("integral positive factor coordinates and modulus >= 2 required")
     for d in range(1,n+1):
         if a[d]%m:
             factor=tuple(pow(a[d],i//d,m) if i%d==0 else 0 for i in range(n+1))

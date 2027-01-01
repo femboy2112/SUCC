@@ -121,7 +121,8 @@ def correction (s : Q → G) (a b : Q) : G :=
 theorem correction_kernel (q : G →* Q) (s : Q → G)
     (hs : ∀ a, q (s a) = a) (a b : Q) :
     q (correction s a b) = 1 := by
-  simp [correction, hs]
+  simp only [correction, map_mul, map_inv, hs]
+  group
 
 theorem correction_cocycle (s : Q → G) (a b c : Q) :
     correction s a b * correction s (a*b) c =

@@ -1,6 +1,7 @@
 import itertools
 import random
 import unittest
+from fractions import Fraction
 from observational_succ.comparationis import (
     vp, precision_ledger, mul, one, ghost, native, inverse,
     factor_coordinates, from_factors, ghost_by_factors, split_prime,
@@ -100,6 +101,9 @@ class ComparationisTests(unittest.TestCase):
         # Integer unit (1-t)^(-1) has j_p=1/p, not integral.
         for p in (2,3,5,7):
             self.assertEqual(ghost((1,)*(p+1),p)[p],1)
+            with self.assertRaises(ValueError): precision_ledger(Fraction(1,p),p,p,2)
+        with self.assertRaises(ValueError): ghost((1,0.5),2)
+        with self.assertRaises(ValueError): from_factors((0,Fraction(1,2)),2)
 
     def test_crt_common_source_and_absent_bounded_witness(self):
         for n in range(-100,101):
