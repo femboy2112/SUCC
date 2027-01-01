@@ -92,3 +92,5 @@ The native arithmetic replay compares exact log-prime exponent vectors in both o
 PYTHONPATH=. python docs/integration/ascensio_v/bbp_aperture.py --scale 1024 --tags 3
 PYTHONPATH=. python docs/integration/ascensio_v/bbp_aperture.py --scale 1177 --tags 3
 ~~~
+
+The reviewed Green aperture inequality gives a separate histogram loss bound. The fixed-width tent also transfers through the actual paid far mask under its stated transport and omission estimates. The masked tent and the OT-08 log-prime charge have different normalizations. [Green cell-uniformization review](../../integration/ascensio_v/LOCATOR_210.md) · [Fixed-width signed tent review](../../integration/ascensio_v/LOCATOR_217.md)
