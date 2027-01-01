@@ -700,3 +700,322 @@ native Gamma and RZ; authenticated separate raw BBP replay.
 Fixed-source restricted decoder cost, independent fresh entanglement,
 physical ER=EPR/gravity, recharge, RZ-R/RO-R/OT-08/Collatz OPEN.
 All carry retained.
+
+### 2026-12-31 — PRINCIPIA TRANSPORTATIONIS INVARIANTIS
+[Manuscript](../../research/2026-12-31/principia_transportationis_invariantis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_transportationis_invariantis/CLAIMS.md).
+Additive #1208 child. PROVED causal rebase composition of marked
+affine fibres, unchanged root index with explicit affine local
+selector, exact common/noncommon PP valuation and streaming report
+constraints matching global pullback. PROVED modular inverse unit
+transport and gcd cached-index residual. PROVED sharp max-plus
+initial original-index digit wallet and on-demand acquisition without
+future-letter oracle; one-digit-short controls retained. REFUTED
+universal indefinite closure from bounded unanchored residue even on
+the actual fixed point; exact paid-source inverse and finite forward
+restart require zero new external observations but arithmetic work
+not bounded. PROVED co-moving RZ pair equality invariant and
+fixed-aperture uniform-cohort purity comparison, separately actual
+native PP signed pair RZ currents and raw BBP Gamma affine rebasing.
+No joint physical source, fixed-source restricted decoder-cost or
+recharge bound, independent new EPR factors, Collatz, RZ-R/RO-R/OT-08,
+physical ER=EPR or gravity endpoint. All carry retained.
+
+### 2026-12-31 — PRINCIPIA RELAXATIONIS SPECTRALIS
+[Manuscript](../../research/2026-12-31/principia_relaxationis_spectralis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_relaxationis_spectralis/CLAIMS.md).
+Additive #1210 child. PROVED exact native vacuum-centered Gamma
+driven relaxation with q=3/4, signed carry and raw frames, maximal
+nontrivial vacuum run and explicit exit; exact common-minimum plus
+skew centered recharge telescope R_N>=N+1-b_0 on live prefixes.
+PROVED signed actual lag-one PP transfer and complete finite
+quadratic/L1, Laurent power and weighted lag identities with endpoints;
+native RZ pair congruence, anchor, chronology exclusions retained.
+REFUTED uniform finite silence-to-merger inference by unbounded
+finite aliases. PROVED finite liminf mean excitation iff eventual
+periodicity; summable state forcing compels merger. Exact certified
+finite basin H=4095 (2048 terminating traces); four necessary
+survivor excitation floors and sufficient finite signed mean hitting
+certificate, compulsory positive kick density. Fixed-source upper
+budget not established; no physical ER=EPR, gravity, independent
+new EPR, Collatz, RZ-R/RO-R/OT-08 endpoint. All carry retained.
+
+### 2026-12-31 — PRINCIPIA COERCIVITATIS VACUI
+[Manuscript](../../research/2026-12-31/principia_coercivitatis_vacui/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_coercivitatis_vacui/CLAIMS.md).
+Additive #1212 child. PROVED fixed-origin linear recharge envelope
+and exact harmonic/Euler finite part with rational log-clock
+cocycle and convergent relative-defect tail for every source;
+REFUTED finite relative defect as sufficient absolute exhaustion.
+PROVED native charge Dirichlet/Mellin and ordinary Abel zero
+strength iff merger, spectral trichotomy: merger=0, hypothetical
+escape [1,log2 3], nontrivial eventual cycle c>log2 3.
+PROVED live stripped-height log and reciprocal-pressure decomposition,
+escape reciprocal regularity Re(s)>0 and exact harmonic tail.
+Fixed-cut spectral strength invariant; all clock shift debt retained.
+Marked weighted RZ raw charge collisions, signed lag/exclusion
+ledger and exact finite unit-charge run; REFUTED zero pair current
+as zero budget using actual growth/vacuum aliases. Authenticated
+separate #307 Oily BBP comparison; no forced golden coefficient.
+Missing fixed-source upper coercivity, no universal Collatz,
+RZ-R/RO-R/OT-08, gravity or physical ER=EPR proof. All carry retained.
+
+### 2026-12-31 — PRINCIPIA COMPENSATIONIS PRIMITIVAE
+[Manuscript](../../research/2026-12-31/principia_compensationis_primitivae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_compensationis_primitivae/CLAIMS.md).
+Additive #1215 child. PROVED common-source CUCC minus/plus primitive
+pullback, exact author minus-one macro, complementary homogeneous
+Gamma and PP reference/charge, signed ternary resonance on both
+parity-selected rails with arbitrarily deep actual finite controls.
+PROVED joint product correction and recharge telescope, signed
+depth imbalance and shared reciprocal-pressure spectral lane.
+PROVED sharp two-clock full primitive coercivity
+(x-1)/8<=P<=3(x+1)/4 (233->175 equality), finite full-cofactor
+hitting certificate and capped primitive spectral trichotomy.
+PROVED finite joint CRT aperture and authenticated report aliases,
+marked joint RZ refinement/current/exclusion/debt preserving native
+raw parent pairs. REFUTED one-clock factor 8 and projected finite
+reports as full primitive budget. Fixed-origin global upper primitive
+coercivity, nontrivial cycle exclusion, Collatz, gravity/physical
+ER=EPR and RZ-R/RO-R/OT-08 remain OPEN. All carry retained.
+
+### 2026-12-31 — PRINCIPIA MACHINAE CAUSALIS
+[Manuscript](../../research/2026-12-31/principia_machinae_causalis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_machinae_causalis/CLAIMS.md).
+Additive #1217 child. PROVED exact maximal homogeneous A/V blocks,
+D step and raw-clock suspension; four homogeneous exits and coarsest
+four live chiral forms resolving target ternary sign (no extra
+independent dimension). PROVED absolute Gamma word codec from n,A,C,
+exact dyadic source cylinder and adjacent order commutator, marked
+affine composition. PROVED A-section return to A/D with complete
+mantissa cylinder and exact growth selector H>P by odd discreteness;
+partial D first return, arbitrary finite native D-avoidance controls,
+exact fixed-motif repeat lifetime and source-growth lower envelope.
+PROVED cumulative signed primitive compensation and exposure
+floor by block displacement/area, raw/stopped separated. Exact
+RZ within/cross, coarse-lag roof debt and chiral pair spectra with
+all original chronology; finite source aliases preserve reports
+not exposure. Adaptive fixed-origin upper coercivity, nontrivial
+cycle exclusion, Collatz, physical ER=EPR/gravity/dimension,
+RZ-R/RO-R/OT-08 remain OPEN. All carry retained.
+
+### 2026-12-31 — PRINCIPIA DIMENSIONIS DISCRIMINATIVAE
+[Manuscript](../../research/2026-12-31/principia_dimensionis_discriminativae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_dimensionis_discriminativae/CLAIMS.md).
+Additive #1219 child. PROVED relative minimal joint quotient and rank
+defect, canonical virtual-pole operator on hidden signed J*0
+differences; exact section-dependent causal composition seam and
+memory kernel, with native 3→5→1 versus D-reference 13→5 witness.
+PROVED one-bit 3→4 chiral refinement necessary/sufficient for the
+next ternary sign, not full causal closure: ten live source/target
+sector classes, rank 6, arbitrarily late native finite alias splits.
+PROVED order-carry affine Gamma cocycle and exact signed BBP
+four-pole rank across four forcing ticks; explicit three-lane
+annihilator, three-tick model null mutation and fresh holdout.
+No independent fourth physical dimension, fixed-origin coercivity,
+nontrivial cycle exclusion, Collatz, RH, RZ-R/RO-R/OT-08 promotion.
+Original source, chronology, signs, winding and carry retained.
+
+### 2026-12-31 — PRINCIPIA DIMENSIONIS DISCRIMINATIVAE II
+[Continuous causal Chebyshev](../../research/2026-12-31/principia_dimensionis_discriminativae_chebyshev/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_dimensionis_discriminativae_chebyshev/CLAIMS.md).
+Direct continuation of #1222 DD-01–08. PROVED exact native
+signed Chebyshev two-sheet defect, orientation decoder and
+conditional gap bounds; cumulative marked Gamma twist and
+circle-vs-deck behavioural quotient. Sharp generic inverse
+degree 2b^k vs b^k at endpoints; 4k+1 vs 4k binary label cost
+at radix 16. PROVED dual even/odd virtual pole rank and exact
+singular values |sin(2πhτ)|, infinite rank for non-half-turn,
+exact signed two-step composition seam. Literal BBP force
+n²r(n)→15/64 yields vanishing low-harmonic strength despite
+full finite rank and a critical n² aperture energy profile.
+REFUTED rank/profile as selected Fourier decay via same-force
+wrong-seed fixed-real and finite rational mutants. No
+identification of Collatz with a circle model, physical
+dimension, fixed-origin coercivity, Collatz/RH/RO-R/OT-08
+promotion. All prior source and carry preserved.
+
+### 2026-12-31 — PRINCIPIA INTERTEXTIONIS CAUSALIS
+[Manuscript](../../research/2026-12-31/principia_intertextionis_causalis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_intertextionis_causalis/CLAIMS.md).
+Direct additive #1222 child. PROVED native dyadic solenoid
+branch action, compact integer closure, clopen adaptive selector
+and exact commuting moving-frame map Z'=e(ηP)Z³ with P'=2^aP;
+signed continuous T₃/U₂ and root lookahead k+A. REFUTED total
+continuous dyadic extension at −1/3 by actual integer limits.
+PROVED complementary centered rotations τ±=ηP[1±(2^a−3)],
+plus homogeneous A, minus homogeneous V, D dual-driven; actual
+cubic-root ternary orientation and frame unscaling recover four
+chiral live forms, not full sector closure. Sharp paid-word
+precision at k≥2, distinct angular inverse degree. PROVED
+CRT-realized common-law grids and continuous uniform map limit,
+same-law mirror defect and exact finite virtual harmonic rank
+(m−gcd(m,C))/2 (not point-pair count); native phase aliases,
+phase-silence and cumulative-carry nulls retained. No fixed-origin
+equidistribution, primitive budget, cycle exclusion, Collatz,
+physical dimensionality or OT-08 endpoint. All raw carry retained.
+
+### 2026-12-31 — PRINCIPIA PRESSURAE INTERTEXTILIS
+[Manuscript](../../research/2026-12-31/principia_pressurae_intertextilis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_pressurae_intertextilis/CLAIMS.md).
+Exact #1225 child; cross-stack AC/impedance/CA pins retained.
+PROVED lifted Chebyshev normalized pressure W'=W+Q/3;
+three-place chord product |ΔW|∞|ΔW|₂|ΔW|₃=C_local
+and ordered dyadic/ternary triangle laws. Inherited AC uniform
+distinct-window bound implies conditional finite real geodesic
+length and comparable primitive admittance; raw cycles diverge.
+PROVED four-live-form signed pressure and variation balance with
+separate S; conditional pressure-weighted A majority, not time
+frequency. PROVED marked pressure/admittance/chord RZ transport
+and roof debts; exact unmasked continuum chord energy L³/3
+with interval correction and diagonal; conditional absolute mass
+convergence, not Fourier cancellation. REFUTED finite-word
+completeness as fixed-positive-origin completion using inherited
+sparse/stationary controls and same-word source alias. No
+existence/exclusion of nonrepeat, nontrivial cycle exclusion,
+selected normality or OT-08 claim. All carry retained.
+
+### 2026-12-31 — PRINCIPIA GEODAETICAE ORIGINIS
+[Manuscript](../../research/2026-12-31/principia_geodaeticae_originis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_geodaeticae_originis/CLAIMS.md).
+Exact #1228 child, pinned CA/AC cross-stack inputs. PROVED source
+rank/purchase exhaustion iff fixed positive origin on an infinite
+word; B=unspent source+canonical endpoint budget, exact purchase
+transfer and root gap B=0 or B≥4Q after first arrow. PROVED
+three-place chord budget slope 1−(P−H)/C_local; primitive
+gap E/Q=(x−1)/pair_max, raw (Q,E) fate channels, marked RZ
+product rule and diagonal. PROVED phaseful recursive Borwein
+sinc-product selectors of dyadic word cylinder and paid-grid
+rank-zero atom; independent exact rational box-CDF check.
+PROVED global/local cylinder intertwiner with ternary rank carry
+and three-word radix coherence, not product of canonical atoms.
+REFUTED unshifted plateau and atom saturation as stopping;
+signed −3 boundary alias and moving-origin sparse words preserved.
+First-hit integral series equals eventual-hit indicator; universal
+value one remains open, no Collatz or selected Fourier endpoint.
+All raw carry retained, full 27 history separately recorded.
+
+### 2026-12-31 — PRINCIPIA COMPLETITUDINIS BORWEINIANAE
+[Manuscript](../../research/2026-12-31/principia_completitudinis_borweinianae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_completitudinis_borweinianae/CLAIMS.md).
+Exact #1232 child. PROVED static terminal coefficient
+C=2^A−3^n x sufficient by prefix congruences, first hit iff last
+letter ≥4. PROVED carrier polynomial 0/1 spectrum, reverse ternary
+peeling and split convolution, canonical terminal suffix rank zero,
+origin-only first-hit exponent band (O(log n) candidate count).
+PROVED phaseful Borwein extraction of whole carrier polynomial and
+exact terminal catalogue J*0 coefficient identity as equivalent
+unresolved coverage target. OBSERVED standalone isolated pure
+reverse coefficient search constructs terminal forms for all 32
+odd x≤63 under common bounds and for 97; 27 found at (41,70)
+among 16 candidates without forward Collatz. 871 reverse resource
+unresolved; low-end static decode certifies it, explicitly native
+valuation-equivalent. Retain full suffix/prefix carry, budget,
+primitive endpoints and phaseful forms, independent native checks
+only afterward. No universal finite horizon, Collatz proof, or
+physical/selected spectral endpoint.
+
+### 2026-12-31 — PRINCIPIA EXHAUSTIONIS TERMINALIS
+[Manuscript](../../research/2026-12-31/principia_exhaustionis_terminalis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_exhaustionis_terminalis/CLAIMS.md).
+Exact #1234 child. PROVED inverse terminal transfer/weighted
+Gamma vacuum carry, greatest root-free invariant defect and
+exact finite causal cone (naive origin-height clip refuted).
+PROVED uniform fixed-depth binomial envelopes and polylog
+terminal growth asymptotic. Exact residue proofs mod27/729
+certify inverse branch flow and unconditional count lower
+bound C·X^(13/20), weighted C²·X^(13/10). CONDITIONAL:
+a genuine missing source implies a nonperiodic missing
+unit seed, all inverse descendants missing and distinct,
+same polynomial lower growth of actual defect; subcritical
+scaled liminf defect implies full terminal exhaustion.
+PROVED density-one finite strict descent from exact
+low-word shell census, not terminal density/coverage;
+minimal missing source must be a never-descending exception,
+m=3 or 7 mod12. No inference bounding actual defect by
+descent exceptions. All raw cone/coefficient/primitive
+carry and exact residue proof rows retained. No universal
+Collatz or selected spectral endpoint.
+
+### 2026-12-31 — PRINCIPIA INTERTEXTIONIS TERNARIAE
+[Manuscript](../../research/2026-12-31/principia_intertextionis_ternariae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_intertextionis_ternariae/CLAIMS.md).
+Exact #1236 child. PROVED finite phaseful ternary Borwein source
+cylinders/atoms; shared dyadic–ternary Gamma quotient without
+identifying source exhaustion with stopping; exact terminal trit
+carry lattice and local sinc-delta constraints, conjugate to CB
+reverse coefficient peeling; complete modular ternary unit lifts
+and two-row selection; universal dyadic carrier window permutation
+on all subsets, exact residual join preserving every removed
+coefficient. OBSERVED isolated source-only construction for 32
+odd origins ≤63, also 97 and 871, the latter (65,113) with four
+ternary rows joined to width-8 table; pure mode resource-unresolved
+under identical node/horizon caps. Full phase, source/target rank,
+prefix/suffix Gamma, signed purchases and primitive rails retained.
+Low-window decoder algebraically related to native valuation;
+no independent dynamical proof, universal finite horizon, global
+terminal exhaustion, Collatz or BBP endpoint.
+
+### 2026-12-31 — PRINCIPIA CONVERGENTIAE TERNARIAE
+[Manuscript](../../research/2026-12-31/principia_convergentiae_ternariae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_convergentiae_ternariae/CLAIMS.md).
+Exact #1238 child. PROVED coherent dyadic carrier inverse limit
+and exact residual shift; source-computable linear microclock
+aperture L=bitlength(x)+2n for prescribed n; signed rank Gamma
+convolution D=(C+H−P)/2 with shared ternary aperture, source rank
+exhaustion by bitlength(z) not terminal exhaustion; two residual
+three-place products recover primitive admittance. PROVED
+normalized rank carry approaches −z dyadically for every origin;
+via inherited PI-03 the real ledger separates root, hypothetical
+nonrepeat (finite positive limit), and non-root cycle (+infinity).
+Exact local root discriminator with primitive cap K, finite
+root/cap-exit/repeat horizon H_K≤4K via exhaustive full integer
+graph, stopping bound conditional on authentic cap and cycle
+exclusion. VERIFIED_FINITE graph K=1025: 905 root, 3196 exit, no
+cycle, H_K=57; 27 reaches root at 41, peak M=1025 refutes K=x².
+Full carry and phase tapes retained; no universal stopping
+horizon, diagonal closure, Collatz or BBP endpoint.
+
+### 2026-12-31 — PRINCIPIA COMPENSATIONIS VIRTUALIS
+[Manuscript](../../research/2026-12-31/principia_compensationis_virtualis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_compensationis_virtualis/CLAIMS.md).
+Exact #1240 child. PROVED signed microclock signal
+s_l=b_l+b_(l+1)-1 with integer rank at both poles, exact paired
+boundary debit and preserved neutral mass, lossless oriented
+decoder; four-state rank machine, finite positive/negative
+bursts, precise real compensation mantissa class, local
+universal burst compensation refuted by x=11. PROVED exact
+next nonneutral emission after v2(rank), sign determined
+by pole and depth parity, strict dyadic order increase;
+native primitive bound on renewal horizon and absolute/
+relative emission magnitude. Raw dyadic lane limits and
+ungrouped signed series converges at ANY odd prime iff
+finite root merger. Real nonrepeat tail would compel net
+activation (inherited PI-03), not full compensation. Exact
+weighted admittance connection retained; weighted closure
+alone loses positive residual on hypothetical escape.
+Full static tapes and finite census; no universal
+rank-merger theorem or global stopping bound.
+
+### 2026-12-31 — PRINCIPIA TRANSPORTATIONIS MANTISSAE
+[Manuscript](../../research/2026-12-31/principia_transportationis_mantissae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_transportationis_mantissae/CLAIMS.md).
+Exact #1242 child. PROVED positive-pole return mantle
+Gamma 2^(g+j)w=3^h u+2^g−1, exact chart gauge and signed
+carry; compensated return contracts primal rank by ≤3/4,
+failed return with depth loss amplifies mantle. PROVED
+ternary capacity gate: failed returns force d'=v3(2^g−1)<h,
+deep new ternary depth forces real compensation; CRT
+resonance saturation retains all carry. Exact full return
+cylinders, dual canonical mantle apertures and shared lift;
+finite source-lift exhaustion not stopping. Haar ensemble
+compensation mass ≈0.66936275 (exact enclosure, no fixed-origin
+independence). Every finite good/bad word at h=2 has positive
+lifts; fixed-origin motif copy count from exact valuation
+defect, full finite exit classification of h=j=2,g=1
+uncompensated rail. Conditional on inherited PI-03, global
+root iff cumulative signed tail liminf from one fixed
+reference is nonpositive. Static tapes 27/871 root at
+returns 17/27, mantle lift exhausts at return 1 in both.
+No universal cumulative compensation, Collatz proof or
+global finite horizon.
