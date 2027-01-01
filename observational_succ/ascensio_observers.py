@@ -33,7 +33,7 @@ class FiberRefinement:
 
     @property
     def collision(self) -> tuple[Hashable, Hashable] | None:
-        if len(self.classes) == 1:
+        if len(self.classes) < 2:
             return None
         return self.classes[0][1][0], self.classes[1][1][0]
 
