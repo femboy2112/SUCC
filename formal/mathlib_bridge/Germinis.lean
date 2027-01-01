@@ -45,6 +45,7 @@ termination_by n
 decreasing_by
   exact k.isLt
 
+omit [CharZero K] in
 theorem unitToEuler_relation (u : ℕ → K) : EulerRelation u (unitToEuler u) := by
   intro n
   have h : unitToEuler u n = scale n * u n - cross u (unitToEuler u) n := by
@@ -59,8 +60,9 @@ theorem eulerToUnit_relation (e : ℕ → K) : EulerRelation (eulerToUnit e) e :
     unfold cross
     rw [eulerToUnit]
   rw [h]
-  field_simp [scale_ne_zero n] <;> ring
+  field_simp [scale_ne_zero n]
 
+omit [CharZero K] in
 theorem euler_unique (u e f : ℕ → K)
     (he : EulerRelation u e) (hf : EulerRelation u f) : e = f := by
   funext n
@@ -148,6 +150,7 @@ theorem paper_laurent_roundtrip (g : LaurentChart K) :
 
 /-- Geometric factor (1-x*z)^(-1): the unnormalized positive
     coefficient array and its Euler logarithmic derivative coincide. -/
+omit [CharZero K] in
 theorem geometric_relation (x : K) :
     EulerRelation (fun n => x ^ (n+1)) (fun n => x ^ (n+1)) := by
   intro n
@@ -190,12 +193,14 @@ theorem native_paper_roundtrip (j : ℕ → K) :
   funext n
   unfold nativeToPaper paperToNative
   field_simp [scale_ne_zero n, two_ne_zero' (K := K)]
+  ring
 
 theorem paper_native_roundtrip (h : ℕ → K) :
     paperToNative (nativeToPaper h) = h := by
   funext n
   unfold nativeToPaper paperToNative
   field_simp [scale_ne_zero n, two_ne_zero' (K := K)]
+  ring
 
 theorem native_unit_intertwiner (u : ℕ → K) (n : ℕ) :
     paperToNative (paperLog u) n = 2 * unitToEuler u n := by
@@ -260,6 +265,7 @@ theorem odd_rail_range (m : ℤ) : (∃ r, oddRail r = m) ↔ m % 2 = 1 := by
 noncomputable def reflect (j : ℕ → K) : ℕ → K :=
   fun n => (-1 : K) ^ (n+1) * j n
 
+omit [CharZero K] in
 theorem reflection_intertwines (j : ℕ → K) :
     paperToNative (reflect j) = reflect (paperToNative j) := by
   funext n
@@ -271,6 +277,7 @@ def oddPart (j : ℕ → K) : ℕ → K := fun n =>
 def evenPart (j : ℕ → K) : ℕ → K := fun n =>
   if n % 2 = 0 then 0 else j n
 
+omit [CharZero K] in
 theorem parity_recovers (j : ℕ → K) (n : ℕ) :
     oddPart j n + evenPart j n = j n := by
   unfold oddPart evenPart
@@ -311,11 +318,13 @@ theorem marked_spectrum_inverse {m : ℕ} (x c : Fin m → K) :
   rw [← marked_spectrum_intertwiner, native_paper_roundtrip]
 
 /-- Nonformal pointwise identity on the same marked Cayley atom. -/
+omit [CharZero K] in
 theorem cayley_atom (x : K) (h : 1 - x ≠ 0) :
     (1 + x) / (1 - x) - 1 = 2 * (x / (1 - x)) := by
   field_simp [h] <;> ring
 
 /-- Laurent valuation at the seam is not part of the positive jet. -/
+omit [CharZero K] in
 theorem seam_kept (g : LaurentChart K) :
     (laurentToPaper g).1 = g.1 ∧ (laurentToPaper g).2.1 = g.2.1 :=
   ⟨rfl, rfl⟩

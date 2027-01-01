@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - name: Install pinned Lean 4.14.0
         run: |
           archive="$RUNNER_TEMP/lean-4.14.0-linux.tar.zst"
@@ -39,5 +41,23 @@ jobs:
           set -o pipefail
           lake env lean -DwarningAsError=true Germinis.lean | tee "$RUNNER_TEMP/germinis.lean.log"
           if grep -q 'sorryAx' "$RUNNER_TEMP/germinis.lean.log"; then exit 1; fi
+      - name: Reject altered factor-of-two normalization
+        working-directory: formal/mathlib_bridge
+        run: |
+          python - <<'PYTHON'
+          from pathlib import Path
+          s = Path("Germinis.lean").read_text()
+          a = "fun n => 2 * (scale n * j n)"
+          b = "fun n => 3 * (scale n * j n)"
+          assert s.count(a) == 1
+          Path("GerminisMutant.lean").write_text(s.replace(a,b))
+          PYTHON
+          trap 'rm -f GerminisMutant.lean' EXIT
+          if lake env lean -DwarningAsError=true GerminisMutant.lean > "$RUNNER_TEMP/germinis.mutant.log" 2>&1; then
+            echo "Normalization mutation unexpectedly compiled"
+            exit 1
+          fi
+          grep -q 'error: unsolved goals' "$RUNNER_TEMP/germinis.mutant.log"
+          echo "Factor-of-two mutation rejected by Lean"
       - name: Exact finite controls
         run: PYTHONPATH=. python tests/test_germinis.py -v
