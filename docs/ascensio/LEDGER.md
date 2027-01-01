@@ -896,3 +896,23 @@ prefix/suffix Gamma, signed purchases and primitive rails retained.
 Low-window decoder algebraically related to native valuation;
 no independent dynamical proof, universal finite horizon, global
 terminal exhaustion, Collatz or BBP endpoint.
+
+### 2026-12-31 — PRINCIPIA CONVERGENTIAE TERNARIAE
+[Manuscript](../../research/2026-12-31/principia_convergentiae_ternariae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_convergentiae_ternariae/CLAIMS.md).
+Exact #1238 child. PROVED coherent dyadic carrier inverse limit
+and exact residual shift; source-computable linear microclock
+aperture L=bitlength(x)+2n for prescribed n; signed rank Gamma
+convolution D=(C+H−P)/2 with shared ternary aperture, source rank
+exhaustion by bitlength(z) not terminal exhaustion; two residual
+three-place products recover primitive admittance. PROVED
+normalized rank carry approaches −z dyadically for every origin;
+via inherited PI-03 the real ledger separates root, hypothetical
+nonrepeat (finite positive limit), and non-root cycle (+infinity).
+Exact local root discriminator with primitive cap K, finite
+root/cap-exit/repeat horizon H_K≤4K via exhaustive full integer
+graph, stopping bound conditional on authentic cap and cycle
+exclusion. VERIFIED_FINITE graph K=1025: 905 root, 3196 exit, no
+cycle, H_K=57; 27 reaches root at 41, peak M=1025 refutes K=x².
+Full carry and phase tapes retained; no universal stopping
+horizon, diagonal closure, Collatz or BBP endpoint.
