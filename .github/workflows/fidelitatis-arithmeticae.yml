@@ -1,0 +1,34 @@
+name: Fidelitatis Arithmeticae draft kernel
+
+on:
+  pull_request:
+    paths:
+      - 'formal/FidelitatisArithmeticae.lean'
+      - 'tests/test_fidelitatis_arithmeticae.py'
+      - 'research/2027-01-01/fidelitatis_arithmeticae/**'
+      - '.github/workflows/fidelitatis-arithmeticae.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  first-kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean 4.14.0
+        run: |
+          archive="$RUNNER_TEMP/lean-4.14.0-linux.tar.zst"
+          curl --fail --silent --show-error --location https://github.com/leanprover/lean4/releases/download/v4.14.0/lean-4.14.0-linux.tar.zst -o "$archive"
+          echo "320f18e7d58271d95fced740522b5a5ed41b85b2af5bf0e8ab9a8dbc380e450a  $archive" | sha256sum --check
+          tar --zstd -xf "$archive" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-4.14.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Compile standalone interface and report axioms
+        run: |
+          lean --version
+          lean -DwarningAsError=true formal/FidelitatisArithmeticae.lean | tee "$RUNNER_TEMP/fidelitatis.lean.log"
+          if grep -q 'sorryAx' "$RUNNER_TEMP/fidelitatis.lean.log"; then exit 1; fi
+      - name: Exact finite controls
+        run: python tests/test_fidelitatis_arithmeticae.py -v

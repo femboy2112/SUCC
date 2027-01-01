@@ -1,0 +1,5705 @@
+{
+  "source": "openai/math/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.tex",
+  "blob": "95b6aaea7ba9958efe2ca483823c6eac683bb30f",
+  "sourceLines": 77172,
+  "roots": [
+    "archimedean:rank",
+    "archimedean:free"
+  ],
+  "algorithm": "Lexical reference inventory, not semantic dependency proof; attaches adjacent proofs and explicit proof headers where parseable; refs in prose/definitions and external papers may be missed.",
+  "nodeCount": 581,
+  "closureCount": 268,
+  "closure": [
+    {
+      "label": "arithmetic:systems",
+      "kind": "definition",
+      "start": 3015,
+      "end": 3046,
+      "labels": [
+        "arithmetic:systems"
+      ],
+      "refs": [],
+      "proofs": []
+    },
+    {
+      "label": "arithmetic:joint",
+      "kind": "theorem",
+      "start": 3072,
+      "end": 3104,
+      "labels": [
+        "arithmetic:joint"
+      ],
+      "refs": [
+        "arithmetic:input",
+        "arithmetic:models",
+        "arithmetic:horizontal",
+        "arithmetic:extensions",
+        "arithmetic:pairs",
+        "arithmetic:systems",
+        "arithmetic:universal",
+        "arithmetic:place-indicators"
+      ],
+      "proofs": [
+        [
+          17685,
+          17747
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:input",
+      "kind": "lemma",
+      "start": 3199,
+      "end": 3234,
+      "labels": [
+        "arithmetic:input"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          3236,
+          3368
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:marker-counts",
+      "kind": "lemma",
+      "start": 3506,
+      "end": 3514,
+      "labels": [
+        "arithmetic:marker-counts"
+      ],
+      "refs": [
+        "arithmetic:marker-volume"
+      ],
+      "proofs": [
+        [
+          3516,
+          3608
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:marker-literal",
+      "kind": "proposition",
+      "start": 3664,
+      "end": 3704,
+      "labels": [
+        "arithmetic:marker-literal",
+        "arithmetic:marker-basis"
+      ],
+      "refs": [
+        "arithmetic:marker-basis",
+        "arithmetic:marker-counts",
+        "arithmetic:marker-horizontal",
+        "arithmetic:input"
+      ],
+      "proofs": [
+        [
+          3706,
+          3849
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:marker-regular",
+      "kind": "definition",
+      "start": 3870,
+      "end": 3901,
+      "labels": [
+        "arithmetic:marker-regular"
+      ],
+      "refs": [
+        "arithmetic:marker-literal"
+      ],
+      "proofs": []
+    },
+    {
+      "label": "arithmetic:marker-tests",
+      "kind": "proposition",
+      "start": 3907,
+      "end": 3931,
+      "labels": [
+        "arithmetic:marker-tests",
+        "arithmetic:marker-penalty",
+        "arithmetic:marker-grid"
+      ],
+      "refs": [
+        "arithmetic:marker-volume",
+        "arithmetic:marker-penalty",
+        "arithmetic:marker-literal",
+        "arithmetic:marker-basis",
+        "arithmetic:marker-regular"
+      ],
+      "proofs": [
+        [
+          3933,
+          4360
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:marker-registers",
+      "kind": "proposition",
+      "start": 4378,
+      "end": 4391,
+      "labels": [
+        "arithmetic:marker-registers"
+      ],
+      "refs": [
+        "arithmetic:input",
+        "arithmetic:marker-regular"
+      ],
+      "proofs": []
+    },
+    {
+      "label": "arithmetic:cover-k",
+      "kind": "lemma",
+      "start": 4940,
+      "end": 4953,
+      "labels": [
+        "arithmetic:cover-k"
+      ],
+      "refs": [
+        "arithmetic:marker-literal",
+        "arithmetic:cover-volume"
+      ],
+      "proofs": [
+        [
+          4955,
+          4983
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cover-collision",
+      "kind": "lemma",
+      "start": 5102,
+      "end": 5115,
+      "labels": [
+        "arithmetic:cover-collision"
+      ],
+      "refs": [
+        "arithmetic:cover-cone",
+        "arithmetic:cover-k",
+        "arithmetic:cover-kernel"
+      ],
+      "proofs": [
+        [
+          5117,
+          5148
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cover-tiny",
+      "kind": "lemma",
+      "start": 5153,
+      "end": 5162,
+      "labels": [
+        "arithmetic:cover-tiny"
+      ],
+      "refs": [
+        "arithmetic:cover-cone",
+        "arithmetic:cover-kernel",
+        "arithmetic:marker-grid"
+      ],
+      "proofs": [
+        [
+          5164,
+          5200
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cover-diagonal",
+      "kind": "lemma",
+      "start": 5323,
+      "end": 5338,
+      "labels": [
+        "arithmetic:cover-diagonal"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          5340,
+          5378
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cover-match",
+      "kind": "lemma",
+      "start": 5387,
+      "end": 5393,
+      "labels": [
+        "arithmetic:cover-match"
+      ],
+      "refs": [
+        "arithmetic:cover-collision",
+        "arithmetic:cover-tiny",
+        "arithmetic:cover-k",
+        "arithmetic:cover-diagonal"
+      ],
+      "proofs": [
+        [
+          5395,
+          5433
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cover-deck",
+      "kind": "lemma",
+      "start": 5456,
+      "end": 5462,
+      "labels": [
+        "arithmetic:cover-deck"
+      ],
+      "refs": [
+        "arithmetic:cover-tiny",
+        "arithmetic:cover-k",
+        "arithmetic:cover-radius",
+        "arithmetic:cover-cost",
+        "arithmetic:cover-collision"
+      ],
+      "proofs": [
+        [
+          5464,
+          5596
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cover-mult",
+      "kind": "lemma",
+      "start": 5600,
+      "end": 5607,
+      "labels": [
+        "arithmetic:cover-mult"
+      ],
+      "refs": [
+        "arithmetic:cover-k",
+        "arithmetic:cover-match",
+        "arithmetic:cover-deck",
+        "arithmetic:cover-diagonal",
+        "arithmetic:marker-penalty",
+        "arithmetic:marker-tests"
+      ],
+      "proofs": [
+        [
+          5609,
+          5652
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cover-add",
+      "kind": "lemma",
+      "start": 5723,
+      "end": 5733,
+      "labels": [
+        "arithmetic:cover-add",
+        "arithmetic:cover-square"
+      ],
+      "refs": [
+        "arithmetic:cover-height"
+      ],
+      "proofs": [
+        [
+          5735,
+          5780
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cover-samples",
+      "kind": "proposition",
+      "start": 5793,
+      "end": 5817,
+      "labels": [
+        "arithmetic:cover-samples",
+        "arithmetic:cover-factor",
+        "arithmetic:cover-slot-rank"
+      ],
+      "refs": [
+        "arithmetic:cover-diagonal",
+        "arithmetic:cover-q",
+        "arithmetic:cover-k",
+        "arithmetic:cover-deck",
+        "arithmetic:cover-cost",
+        "arithmetic:cover-radius",
+        "arithmetic:cover-collision",
+        "arithmetic:cover-factor",
+        "arithmetic:cover-mult",
+        "arithmetic:marker-tests",
+        "arithmetic:cover-slot-rank",
+        "arithmetic:cover-volume",
+        "arithmetic:cover-add",
+        "arithmetic:cover-kernel"
+      ],
+      "proofs": [
+        [
+          5819,
+          6030
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cover-script",
+      "kind": "proposition",
+      "start": 6073,
+      "end": 6093,
+      "labels": [
+        "arithmetic:cover-script"
+      ],
+      "refs": [
+        "arithmetic:marker-registers",
+        "arithmetic:cover-equations",
+        "arithmetic:cover-add",
+        "arithmetic:cover-samples"
+      ],
+      "proofs": [
+        [
+          6095,
+          6203
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cover-rigidity",
+      "kind": "proposition",
+      "start": 6234,
+      "end": 6247,
+      "labels": [
+        "arithmetic:cover-rigidity"
+      ],
+      "refs": [
+        "arithmetic:cover-script",
+        "arithmetic:marker-regular"
+      ],
+      "proofs": []
+    },
+    {
+      "label": "arithmetic:cover-shift",
+      "kind": "lemma",
+      "start": 6626,
+      "end": 6632,
+      "labels": [
+        "arithmetic:cover-shift"
+      ],
+      "refs": [
+        "arithmetic:cover-script",
+        "arithmetic:cover-height",
+        "arithmetic:marker-tests"
+      ],
+      "proofs": [
+        [
+          6634,
+          6701
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:marker-join",
+      "kind": "proposition",
+      "start": 6732,
+      "end": 6766,
+      "labels": [
+        "arithmetic:marker-join",
+        "arithmetic:order-limit"
+      ],
+      "refs": [
+        "arithmetic:input",
+        "arithmetic:cover-script",
+        "arithmetic:marker-registers"
+      ],
+      "proofs": [
+        [
+          6768,
+          6966
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:frames",
+      "kind": "lemma",
+      "start": 7023,
+      "end": 7034,
+      "labels": [
+        "arithmetic:frames",
+        "arithmetic:multiplier"
+      ],
+      "refs": [
+        "arithmetic:input",
+        "arithmetic:marker-join",
+        "arithmetic:multiplier"
+      ],
+      "proofs": [
+        [
+          7036,
+          7158
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:fixed-marker",
+      "kind": "lemma",
+      "start": 7196,
+      "end": 7218,
+      "labels": [
+        "arithmetic:fixed-marker",
+        "arithmetic:principal"
+      ],
+      "refs": [
+        "arithmetic:frames",
+        "arithmetic:marker-tests",
+        "arithmetic:cover-rigidity",
+        "arithmetic:marker-counts",
+        "arithmetic:marker-join",
+        "arithmetic:cover-shift",
+        "arithmetic:principal"
+      ],
+      "proofs": [
+        [
+          7220,
+          7349
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:sample-marker",
+      "kind": "lemma",
+      "start": 7373,
+      "end": 7383,
+      "labels": [
+        "arithmetic:sample-marker"
+      ],
+      "refs": [
+        "arithmetic:fixed-marker",
+        "arithmetic:marker-literal"
+      ],
+      "proofs": [
+        [
+          7385,
+          7472
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:denominators",
+      "kind": "lemma",
+      "start": 7506,
+      "end": 7512,
+      "labels": [
+        "arithmetic:denominators",
+        "arithmetic:numerator"
+      ],
+      "refs": [
+        "arithmetic:frames",
+        "arithmetic:fixed-marker",
+        "arithmetic:numerator",
+        "arithmetic:multiplier",
+        "arithmetic:forward",
+        "arithmetic:reenter",
+        "arithmetic:principal",
+        "arithmetic:sample-marker"
+      ],
+      "proofs": [
+        [
+          7514,
+          7644
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:symmetry",
+      "kind": "lemma",
+      "start": 7695,
+      "end": 7706,
+      "labels": [
+        "arithmetic:symmetry",
+        "arithmetic:extreme"
+      ],
+      "refs": [
+        "arithmetic:denominators",
+        "arithmetic:forward",
+        "arithmetic:reenter",
+        "arithmetic:input"
+      ],
+      "proofs": [
+        [
+          7708,
+          7780
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:parts",
+      "kind": "lemma",
+      "start": 7791,
+      "end": 7801,
+      "labels": [
+        "arithmetic:parts"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          7803,
+          7920
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:visible",
+      "kind": "theorem",
+      "start": 7941,
+      "end": 7963,
+      "labels": [
+        "arithmetic:visible"
+      ],
+      "refs": [
+        "arithmetic:frames",
+        "arithmetic:fixed-marker",
+        "arithmetic:reenter",
+        "arithmetic:forward",
+        "arithmetic:denominators",
+        "arithmetic:parts"
+      ],
+      "proofs": [
+        [
+          7965,
+          8109
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:pulses",
+      "kind": "lemma",
+      "start": 8128,
+      "end": 8143,
+      "labels": [
+        "arithmetic:pulses"
+      ],
+      "refs": [
+        "arithmetic:input",
+        "arithmetic:symmetry",
+        "arithmetic:budget",
+        "arithmetic:visible"
+      ],
+      "proofs": [
+        [
+          8145,
+          8229
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:support",
+      "kind": "lemma",
+      "start": 8244,
+      "end": 8256,
+      "labels": [
+        "arithmetic:support"
+      ],
+      "refs": [
+        "arithmetic:pulses",
+        "arithmetic:visible"
+      ],
+      "proofs": [
+        [
+          8258,
+          8311
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:atlas",
+      "kind": "proposition",
+      "start": 8326,
+      "end": 8348,
+      "labels": [
+        "arithmetic:atlas"
+      ],
+      "refs": [
+        "arithmetic:symmetry",
+        "arithmetic:sample-marker",
+        "arithmetic:marker-tests",
+        "arithmetic:principal",
+        "arithmetic:fixed-marker"
+      ],
+      "proofs": [
+        [
+          8350,
+          8425
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:marker-pulse",
+      "kind": "proposition",
+      "start": 8427,
+      "end": 8456,
+      "labels": [
+        "arithmetic:marker-pulse"
+      ],
+      "refs": [
+        "arithmetic:atlas",
+        "arithmetic:support",
+        "arithmetic:sample-marker",
+        "arithmetic:forward"
+      ],
+      "proofs": [
+        [
+          8458,
+          8536
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:rigidity",
+      "kind": "lemma",
+      "start": 8562,
+      "end": 8589,
+      "labels": [
+        "arithmetic:rigidity"
+      ],
+      "refs": [
+        "arithmetic:pulses",
+        "arithmetic:visible",
+        "arithmetic:support"
+      ],
+      "proofs": [
+        [
+          8591,
+          8660
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:actors",
+      "kind": "lemma",
+      "start": 8664,
+      "end": 8677,
+      "labels": [
+        "arithmetic:actors"
+      ],
+      "refs": [
+        "arithmetic:input",
+        "arithmetic:pulses",
+        "arithmetic:support",
+        "arithmetic:visible"
+      ],
+      "proofs": [
+        [
+          8679,
+          8707
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:gauges",
+      "kind": "lemma",
+      "start": 8813,
+      "end": 8824,
+      "labels": [
+        "arithmetic:gauges"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          8826,
+          8852
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:seed",
+      "kind": "definition",
+      "start": 8856,
+      "end": 8888,
+      "labels": [
+        "arithmetic:seed"
+      ],
+      "refs": [
+        "arithmetic:gauges"
+      ],
+      "proofs": []
+    },
+    {
+      "label": "arithmetic:models",
+      "kind": "theorem",
+      "start": 8890,
+      "end": 8917,
+      "labels": [
+        "arithmetic:models",
+        "arithmetic:full"
+      ],
+      "refs": [
+        "arithmetic:operations",
+        "arithmetic:continuous",
+        "arithmetic:actors",
+        "arithmetic:invariants",
+        "arithmetic:normalize",
+        "arithmetic:criterion",
+        "arithmetic:full",
+        "arithmetic:joint",
+        "arithmetic:horizontal",
+        "arithmetic:extensions",
+        "arithmetic:pairs",
+        "arithmetic:input",
+        "arithmetic:systems",
+        "arithmetic:universal",
+        "arithmetic:place-indicators"
+      ],
+      "proofs": [
+        [
+          9214,
+          9329
+        ],
+        [
+          17685,
+          17747
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:reserve",
+      "kind": "lemma",
+      "start": 8934,
+      "end": 8943,
+      "labels": [
+        "arithmetic:reserve"
+      ],
+      "refs": [
+        "arithmetic:seed",
+        "arithmetic:support",
+        "arithmetic:actors"
+      ],
+      "proofs": [
+        [
+          8945,
+          8995
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:criterion",
+      "kind": "lemma",
+      "start": 8997,
+      "end": 9007,
+      "labels": [
+        "arithmetic:criterion",
+        "arithmetic:normalize"
+      ],
+      "refs": [
+        "arithmetic:seed",
+        "arithmetic:normalize",
+        "arithmetic:gauges"
+      ],
+      "proofs": [
+        [
+          9009,
+          9038
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:invariants",
+      "kind": "lemma",
+      "start": 9125,
+      "end": 9137,
+      "labels": [
+        "arithmetic:invariants"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          9139,
+          9210
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:operations",
+      "kind": "proposition",
+      "start": 9349,
+      "end": 9386,
+      "labels": [
+        "arithmetic:operations"
+      ],
+      "refs": [
+        "arithmetic:models",
+        "arithmetic:gauges"
+      ],
+      "proofs": [
+        [
+          9388,
+          9456
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:continuous",
+      "kind": "lemma",
+      "start": 9470,
+      "end": 9491,
+      "labels": [
+        "arithmetic:continuous"
+      ],
+      "refs": [
+        "arithmetic:operations"
+      ],
+      "proofs": [
+        [
+          9493,
+          9564
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:pure",
+      "kind": "theorem",
+      "start": 9580,
+      "end": 9599,
+      "labels": [
+        "arithmetic:pure"
+      ],
+      "refs": [
+        "arithmetic:actors",
+        "arithmetic:seeds"
+      ],
+      "proofs": [
+        [
+          9601,
+          9668
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:seeds",
+      "kind": "lemma",
+      "start": 9670,
+      "end": 9682,
+      "labels": [
+        "arithmetic:seeds"
+      ],
+      "refs": [
+        "arithmetic:actors"
+      ],
+      "proofs": [
+        [
+          9684,
+          9704
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:horizontal",
+      "kind": "theorem",
+      "start": 9755,
+      "end": 9796,
+      "labels": [
+        "arithmetic:horizontal",
+        "arithmetic:horizontal-interval",
+        "arithmetic:horizontal-packing"
+      ],
+      "refs": [
+        "arithmetic:actors",
+        "arithmetic:models",
+        "arithmetic:horizontal-interval",
+        "arithmetic:support"
+      ],
+      "proofs": [
+        [
+          9800,
+          10076
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:basis",
+      "kind": "lemma",
+      "start": 10080,
+      "end": 10093,
+      "labels": [
+        "arithmetic:basis"
+      ],
+      "refs": [
+        "arithmetic:horizontal-interval"
+      ],
+      "proofs": [
+        [
+          10095,
+          10111
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:steps",
+      "kind": "lemma",
+      "start": 10126,
+      "end": 10153,
+      "labels": [
+        "arithmetic:steps"
+      ],
+      "refs": [
+        "arithmetic:horizontal-interval",
+        "arithmetic:horizontal"
+      ],
+      "proofs": [
+        [
+          10155,
+          10246
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:integral",
+      "kind": "theorem",
+      "start": 10271,
+      "end": 10292,
+      "labels": [
+        "arithmetic:integral",
+        "arithmetic:dual-lattice"
+      ],
+      "refs": [
+        "arithmetic:horizontal",
+        "arithmetic:dual-lattice"
+      ],
+      "proofs": [
+        [
+          10294,
+          10343
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cube",
+      "kind": "definition",
+      "start": 10400,
+      "end": 10422,
+      "labels": [
+        "arithmetic:cube",
+        "arithmetic:shortform"
+      ],
+      "refs": [
+        "arithmetic:raw",
+        "arithmetic:insert",
+        "arithmetic:membrane",
+        "arithmetic:global-mask",
+        "arithmetic:local",
+        "arithmetic:palette",
+        "arithmetic:shortform",
+        "arithmetic:fees",
+        "arithmetic:cube-box"
+      ],
+      "proofs": [
+        [
+          12071,
+          12254
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:palette",
+      "kind": "proposition",
+      "start": 10452,
+      "end": 10468,
+      "labels": [
+        "arithmetic:palette"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          10470,
+          10717
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:divide",
+      "kind": "lemma",
+      "start": 10802,
+      "end": 10811,
+      "labels": [
+        "arithmetic:divide"
+      ],
+      "refs": [
+        "arithmetic:support"
+      ],
+      "proofs": [
+        [
+          10813,
+          10835
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:membrane",
+      "kind": "theorem",
+      "start": 10848,
+      "end": 10878,
+      "labels": [
+        "arithmetic:membrane",
+        "arithmetic:fees",
+        "arithmetic:cube-bound"
+      ],
+      "refs": [
+        "arithmetic:cornerform",
+        "arithmetic:local",
+        "arithmetic:local-arch",
+        "arithmetic:tubes",
+        "arithmetic:fees"
+      ],
+      "proofs": [
+        [
+          11865,
+          11925
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cube-box",
+      "kind": "lemma",
+      "start": 10999,
+      "end": 11019,
+      "labels": [
+        "arithmetic:cube-box"
+      ],
+      "refs": [
+        "arithmetic:cube-bound",
+        "arithmetic:marker-pulse",
+        "arithmetic:bin",
+        "arithmetic:support"
+      ],
+      "proofs": [
+        [
+          11021,
+          11095
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:koszul",
+      "kind": "lemma",
+      "start": 11155,
+      "end": 11174,
+      "labels": [
+        "arithmetic:koszul"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          11176,
+          11200
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:nerve",
+      "kind": "lemma",
+      "start": 11222,
+      "end": 11237,
+      "labels": [
+        "arithmetic:nerve"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          11239,
+          11278
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:local",
+      "kind": "proposition",
+      "start": 11294,
+      "end": 11316,
+      "labels": [
+        "arithmetic:local"
+      ],
+      "refs": [
+        "arithmetic:nerve",
+        "arithmetic:koszul"
+      ],
+      "proofs": [
+        [
+          11318,
+          11376
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:b-topos",
+      "kind": "lemma",
+      "start": 11434,
+      "end": 11444,
+      "labels": [
+        "arithmetic:b-topos"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          11446,
+          11495
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:tubes",
+      "kind": "lemma",
+      "start": 11549,
+      "end": 11558,
+      "labels": [
+        "arithmetic:tubes"
+      ],
+      "refs": [
+        "arithmetic:b-topos"
+      ],
+      "proofs": [
+        [
+          11560,
+          11659
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:raw",
+      "kind": "theorem",
+      "start": 11942,
+      "end": 11963,
+      "labels": [
+        "arithmetic:raw",
+        "arithmetic:shortform"
+      ],
+      "refs": [
+        "arithmetic:palette",
+        "arithmetic:fees",
+        "arithmetic:membrane",
+        "arithmetic:cube",
+        "arithmetic:insert",
+        "arithmetic:global-mask",
+        "arithmetic:local",
+        "arithmetic:shortform",
+        "arithmetic:cube-box"
+      ],
+      "proofs": [
+        [
+          12071,
+          12254
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:insert",
+      "kind": "lemma",
+      "start": 11994,
+      "end": 12004,
+      "labels": [
+        "arithmetic:insert"
+      ],
+      "refs": [
+        "arithmetic:cube-bound",
+        "arithmetic:membrane",
+        "arithmetic:cube-box",
+        "arithmetic:marker-pulse"
+      ],
+      "proofs": [
+        [
+          12006,
+          12069
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:pairbounds",
+      "kind": "lemma",
+      "start": 12273,
+      "end": 12279,
+      "labels": [
+        "arithmetic:pairbounds"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          12281,
+          12317
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:common",
+      "kind": "proposition",
+      "start": 12533,
+      "end": 12540,
+      "labels": [
+        "arithmetic:common"
+      ],
+      "refs": [
+        "arithmetic:seed",
+        "arithmetic:models",
+        "arithmetic:pure",
+        "arithmetic:pairbounds",
+        "arithmetic:palette",
+        "arithmetic:raw"
+      ],
+      "proofs": [
+        [
+          12542,
+          12562
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:boundary",
+      "kind": "theorem",
+      "start": 12644,
+      "end": 12669,
+      "labels": [
+        "arithmetic:boundary"
+      ],
+      "refs": [
+        "arithmetic:coherent"
+      ],
+      "proofs": [
+        [
+          12788,
+          12862
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:ghost",
+      "kind": "definition",
+      "start": 12924,
+      "end": 12932,
+      "labels": [
+        "arithmetic:ghost"
+      ],
+      "refs": [],
+      "proofs": []
+    },
+    {
+      "label": "arithmetic:window-loss",
+      "kind": "lemma",
+      "start": 12988,
+      "end": 12995,
+      "labels": [
+        "arithmetic:window-loss"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          12997,
+          13010
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cal",
+      "kind": "proposition",
+      "start": 13019,
+      "end": 13028,
+      "labels": [
+        "arithmetic:cal"
+      ],
+      "refs": [
+        "arithmetic:marker-volume",
+        "arithmetic:marker-counts"
+      ],
+      "proofs": [
+        [
+          13030,
+          13112
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:large-shift",
+      "kind": "lemma",
+      "start": 13121,
+      "end": 13134,
+      "labels": [
+        "arithmetic:large-shift"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          13136,
+          13185
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:sft",
+      "kind": "proposition",
+      "start": 13187,
+      "end": 13192,
+      "labels": [
+        "arithmetic:sft"
+      ],
+      "refs": [
+        "arithmetic:large-shift"
+      ],
+      "proofs": [
+        [
+          13194,
+          13226
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:denom",
+      "kind": "lemma",
+      "start": 13239,
+      "end": 13258,
+      "labels": [
+        "arithmetic:denom"
+      ],
+      "refs": [
+        "arithmetic:sft",
+        "arithmetic:window-loss"
+      ],
+      "proofs": [
+        [
+          13260,
+          13300
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:function-tubes",
+      "kind": "lemma",
+      "start": 13422,
+      "end": 13434,
+      "labels": [
+        "arithmetic:function-tubes"
+      ],
+      "refs": [
+        "arithmetic:marker-grid",
+        "arithmetic:denom"
+      ],
+      "proofs": [
+        [
+          13436,
+          13523
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:rewrite",
+      "kind": "lemma",
+      "start": 13535,
+      "end": 13543,
+      "labels": [
+        "arithmetic:rewrite"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          13545,
+          13558
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:bead",
+      "kind": "proposition",
+      "start": 13685,
+      "end": 13702,
+      "labels": [
+        "arithmetic:bead"
+      ],
+      "refs": [
+        "arithmetic:ghost",
+        "arithmetic:calculus",
+        "arithmetic:rewrite",
+        "arithmetic:denom",
+        "arithmetic:function-tubes",
+        "arithmetic:window-loss",
+        "arithmetic:cal"
+      ],
+      "proofs": [
+        [
+          13704,
+          13762
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:pv",
+      "kind": "theorem",
+      "start": 13815,
+      "end": 13824,
+      "labels": [
+        "arithmetic:pv"
+      ],
+      "refs": [],
+      "proofs": []
+    },
+    {
+      "label": "arithmetic:finite-cup",
+      "kind": "theorem",
+      "start": 13826,
+      "end": 13843,
+      "labels": [
+        "arithmetic:finite-cup"
+      ],
+      "refs": [
+        "arithmetic:bead",
+        "arithmetic:pv",
+        "arithmetic:ghost",
+        "arithmetic:boundary",
+        "arithmetic:denom",
+        "arithmetic:sft",
+        "arithmetic:divide",
+        "arithmetic:cal",
+        "arithmetic:corner-cohomology",
+        "arithmetic:membrane"
+      ],
+      "proofs": [
+        [
+          14055,
+          14100
+        ],
+        [
+          14102,
+          14143
+        ],
+        [
+          14147,
+          14208
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:cube-column",
+      "kind": "lemma",
+      "start": 14249,
+      "end": 14261,
+      "labels": [
+        "arithmetic:cube-column"
+      ],
+      "refs": [
+        "arithmetic:membrane",
+        "arithmetic:finite-cup",
+        "arithmetic:fees",
+        "arithmetic:divide",
+        "arithmetic:pv",
+        "arithmetic:models",
+        "arithmetic:operations"
+      ],
+      "proofs": [
+        [
+          14263,
+          14323
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:scalar-cube",
+      "kind": "lemma",
+      "start": 14330,
+      "end": 14346,
+      "labels": [
+        "arithmetic:scalar-cube"
+      ],
+      "refs": [
+        "arithmetic:cube-column"
+      ],
+      "proofs": [
+        [
+          14348,
+          14376
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:complex-cup",
+      "kind": "theorem",
+      "start": 14418,
+      "end": 14435,
+      "labels": [
+        "arithmetic:complex-cup"
+      ],
+      "refs": [],
+      "proofs": []
+    },
+    {
+      "label": "arithmetic:laurent",
+      "kind": "lemma",
+      "start": 15033,
+      "end": 15048,
+      "labels": [
+        "arithmetic:laurent"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          15050,
+          15118
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:pairs",
+      "kind": "proposition",
+      "start": 15122,
+      "end": 15129,
+      "labels": [
+        "arithmetic:pairs"
+      ],
+      "refs": [
+        "arithmetic:models",
+        "arithmetic:common",
+        "sec:arithmetic-complex-cup",
+        "arithmetic:cube-column",
+        "arithmetic:finite-cup",
+        "arithmetic:complex-cup",
+        "arithmetic:horizontal-interval",
+        "arithmetic:scalar-cube",
+        "arithmetic:bead",
+        "arithmetic:laurent",
+        "arithmetic:basis",
+        "arithmetic:palette"
+      ],
+      "proofs": [
+        [
+          15131,
+          15265
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:exact",
+      "kind": "lemma",
+      "start": 15305,
+      "end": 15318,
+      "labels": [
+        "arithmetic:exact",
+        "arithmetic:forget"
+      ],
+      "refs": [
+        "arithmetic:forget"
+      ],
+      "proofs": [
+        [
+          15320,
+          15359
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:strict",
+      "kind": "theorem",
+      "start": 15424,
+      "end": 15468,
+      "labels": [
+        "arithmetic:strict",
+        "arithmetic:strict-equations",
+        "arithmetic:strict-finite",
+        "arithmetic:strict-lattice"
+      ],
+      "refs": [],
+      "proofs": []
+    },
+    {
+      "label": "arithmetic:strict-propagation",
+      "kind": "lemma",
+      "start": 15674,
+      "end": 15683,
+      "labels": [
+        "arithmetic:strict-propagation"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          15685,
+          15726
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:strict-product",
+      "kind": "proposition",
+      "start": 15840,
+      "end": 15873,
+      "labels": [
+        "arithmetic:strict-product"
+      ],
+      "refs": [
+        "arithmetic:strict-finite",
+        "arithmetic:strict",
+        "arithmetic:steps"
+      ],
+      "proofs": [
+        [
+          15875,
+          15955
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:descent",
+      "kind": "lemma",
+      "start": 15967,
+      "end": 15984,
+      "labels": [
+        "arithmetic:descent"
+      ],
+      "refs": [
+        "arithmetic:strict-product",
+        "arithmetic:actors"
+      ],
+      "proofs": [
+        [
+          15986,
+          16142
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:available",
+      "kind": "proposition",
+      "start": 16155,
+      "end": 16183,
+      "labels": [
+        "arithmetic:available"
+      ],
+      "refs": [
+        "arithmetic:strict",
+        "arithmetic:descent",
+        "arithmetic:actors",
+        "arithmetic:strict-product",
+        "arithmetic:strict-propagation",
+        "arithmetic:models"
+      ],
+      "proofs": [
+        [
+          16185,
+          16276
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:columns",
+      "kind": "theorem",
+      "start": 16280,
+      "end": 16291,
+      "labels": [
+        "arithmetic:columns"
+      ],
+      "refs": [
+        "arithmetic:descent"
+      ],
+      "proofs": [
+        [
+          16499,
+          16523
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:strict-real",
+      "kind": "theorem",
+      "start": 16540,
+      "end": 16576,
+      "labels": [
+        "arithmetic:strict-real",
+        "arithmetic:tangent"
+      ],
+      "refs": [
+        "arithmetic:strict",
+        "arithmetic:real-residue",
+        "arithmetic:far-residue",
+        "arithmetic:pure",
+        "arithmetic:even",
+        "arithmetic:descent",
+        "arithmetic:input",
+        "arithmetic:actors",
+        "arithmetic:columns",
+        "arithmetic:tangent"
+      ],
+      "proofs": [
+        [
+          16894,
+          17082
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:real-residue",
+      "kind": "lemma",
+      "start": 16600,
+      "end": 16628,
+      "labels": [
+        "arithmetic:real-residue",
+        "arithmetic:far-residue"
+      ],
+      "refs": [
+        "arithmetic:strict-product",
+        "arithmetic:gauges",
+        "arithmetic:steps",
+        "arithmetic:strict",
+        "arithmetic:actors"
+      ],
+      "proofs": [
+        [
+          16630,
+          16745
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:even",
+      "kind": "lemma",
+      "start": 16766,
+      "end": 16775,
+      "labels": [
+        "arithmetic:even"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          16777,
+          16888
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:efface",
+      "kind": "lemma",
+      "start": 17494,
+      "end": 17506,
+      "labels": [
+        "arithmetic:efface"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          17508,
+          17526
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:extensions",
+      "kind": "theorem",
+      "start": 17530,
+      "end": 17556,
+      "labels": [
+        "arithmetic:extensions",
+        "arithmetic:universal"
+      ],
+      "refs": [
+        "sec:arithmetic-strict",
+        "arithmetic:exact",
+        "arithmetic:models",
+        "arithmetic:pure",
+        "arithmetic:efface",
+        "arithmetic:full",
+        "arithmetic:available",
+        "arithmetic:columns",
+        "arithmetic:real-residue",
+        "arithmetic:forget"
+      ],
+      "proofs": [
+        [
+          17558,
+          17681
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:arrows",
+      "kind": "theorem",
+      "start": 17889,
+      "end": 17914,
+      "labels": [
+        "arithmetic:arrows"
+      ],
+      "refs": [],
+      "proofs": []
+    },
+    {
+      "label": "arithmetic:place-indicators",
+      "kind": "lemma",
+      "start": 17932,
+      "end": 17936,
+      "labels": [
+        "arithmetic:place-indicators"
+      ],
+      "refs": [
+        "arithmetic:pairs",
+        "arithmetic:extensions"
+      ],
+      "proofs": [
+        [
+          17937,
+          17969
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:residual-invariants",
+      "kind": "lemma",
+      "start": 18350,
+      "end": 18356,
+      "labels": [
+        "arithmetic:residual-invariants"
+      ],
+      "refs": [
+        "arithmetic:models"
+      ],
+      "proofs": [
+        [
+          18358,
+          18409
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:residual-local",
+      "kind": "proposition",
+      "start": 18431,
+      "end": 18450,
+      "labels": [
+        "arithmetic:residual-local"
+      ],
+      "refs": [
+        "arithmetic:arrows",
+        "arithmetic:available"
+      ],
+      "proofs": [
+        [
+          18452,
+          18508
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:residual-Selmer",
+      "kind": "proposition",
+      "start": 18538,
+      "end": 18548,
+      "labels": [
+        "arithmetic:residual-Selmer"
+      ],
+      "refs": [
+        "arithmetic:residual-local",
+        "arithmetic:residual-invariants",
+        "sec:arithmetic-strict",
+        "arithmetic:integral",
+        "arithmetic:strict",
+        "arithmetic:strict-propagation",
+        "arithmetic:exact"
+      ],
+      "proofs": [
+        [
+          18550,
+          18794
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:residual-density",
+      "kind": "proposition",
+      "start": 18814,
+      "end": 18821,
+      "labels": [
+        "arithmetic:residual-density"
+      ],
+      "refs": [
+        "arithmetic:residual-invariants"
+      ],
+      "proofs": [
+        [
+          18823,
+          18864
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:placement",
+      "kind": "lemma",
+      "start": 19117,
+      "end": 19125,
+      "labels": [
+        "arithmetic:placement"
+      ],
+      "refs": [
+        "arithmetic:pulses"
+      ],
+      "proofs": [
+        [
+          19127,
+          19156
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:mobile",
+      "kind": "definition",
+      "start": 19211,
+      "end": 19231,
+      "labels": [
+        "arithmetic:mobile"
+      ],
+      "refs": [
+        "arithmetic:rigidity"
+      ],
+      "proofs": []
+    },
+    {
+      "label": "arithmetic:vanishing",
+      "kind": "lemma",
+      "start": 19276,
+      "end": 19288,
+      "labels": [
+        "arithmetic:vanishing"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          19290,
+          19322
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:tiling",
+      "kind": "lemma",
+      "start": 19324,
+      "end": 19329,
+      "labels": [
+        "arithmetic:tiling"
+      ],
+      "refs": [
+        "arithmetic:vanishing",
+        "arithmetic:placement",
+        "arithmetic:body",
+        "arithmetic:volume-pair",
+        "arithmetic:mobile",
+        "arithmetic:rigidity"
+      ],
+      "proofs": [
+        [
+          19331,
+          19467
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:independence",
+      "kind": "proposition",
+      "start": 19474,
+      "end": 19477,
+      "labels": [
+        "arithmetic:independence"
+      ],
+      "refs": [
+        "arithmetic:tiling"
+      ],
+      "proofs": [
+        [
+          19479,
+          19536
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:saturated",
+      "kind": "proposition",
+      "start": 19544,
+      "end": 19551,
+      "labels": [
+        "arithmetic:saturated"
+      ],
+      "refs": [
+        "arithmetic:independence"
+      ],
+      "proofs": [
+        [
+          19553,
+          19594
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:kunneth",
+      "kind": "theorem",
+      "start": 19611,
+      "end": 19629,
+      "labels": [
+        "arithmetic:kunneth",
+        "arithmetic:array-product"
+      ],
+      "refs": [
+        "arithmetic:saturated",
+        "arithmetic:array-product"
+      ],
+      "proofs": [
+        [
+          19631,
+          19691
+        ]
+      ]
+    },
+    {
+      "label": "arithmetic:kummer",
+      "kind": "lemma",
+      "start": 21578,
+      "end": 21592,
+      "labels": [
+        "arithmetic:kummer",
+        "arithmetic:kummer-lift"
+      ],
+      "refs": [
+        "arithmetic:kummer-lift"
+      ],
+      "proofs": [
+        [
+          21594,
+          21612
+        ]
+      ]
+    },
+    {
+      "label": "localization:leg-price",
+      "kind": "lemma",
+      "start": 30447,
+      "end": 30461,
+      "labels": [
+        "localization:leg-price"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          30462,
+          30476
+        ]
+      ]
+    },
+    {
+      "label": "localization:leg-box",
+      "kind": "lemma",
+      "start": 30833,
+      "end": 30837,
+      "labels": [
+        "localization:leg-box"
+      ],
+      "refs": [
+        "localization:F3-1",
+        "localization:F1-2"
+      ],
+      "proofs": [
+        [
+          30838,
+          30854
+        ]
+      ]
+    },
+    {
+      "label": "localization:joint-list",
+      "kind": "lemma",
+      "start": 30881,
+      "end": 30885,
+      "labels": [
+        "localization:joint-list"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          30886,
+          30897
+        ]
+      ]
+    },
+    {
+      "label": "localization:programs",
+      "kind": "proposition",
+      "start": 30911,
+      "end": 30916,
+      "labels": [
+        "localization:programs"
+      ],
+      "refs": [
+        "localization:F4-1"
+      ],
+      "proofs": [
+        [
+          30917,
+          30935
+        ]
+      ]
+    },
+    {
+      "label": "localization:prices",
+      "kind": "proposition",
+      "start": 31187,
+      "end": 31191,
+      "labels": [
+        "localization:prices"
+      ],
+      "refs": [
+        "localization:F2-2",
+        "localization:F2-3"
+      ],
+      "proofs": [
+        [
+          31192,
+          31255
+        ]
+      ]
+    },
+    {
+      "label": "localization:F7-1",
+      "kind": "lemma",
+      "start": 31373,
+      "end": 31385,
+      "labels": [
+        "localization:F7-1"
+      ],
+      "refs": [
+        "localization:F2-1"
+      ],
+      "proofs": [
+        [
+          31387,
+          31420
+        ]
+      ]
+    },
+    {
+      "label": "localization:F7-2",
+      "kind": "lemma",
+      "start": 31422,
+      "end": 31436,
+      "labels": [
+        "localization:F7-2"
+      ],
+      "refs": [
+        "localization:F6-2",
+        "localization:F2-2",
+        "localization:F2-3"
+      ],
+      "proofs": [
+        [
+          31438,
+          31471
+        ]
+      ]
+    },
+    {
+      "label": "localization:pin-window",
+      "kind": "lemma",
+      "start": 31479,
+      "end": 31489,
+      "labels": [
+        "localization:pin-window"
+      ],
+      "refs": [
+        "localization:F3-2"
+      ],
+      "proofs": [
+        [
+          31491,
+          31508
+        ]
+      ]
+    },
+    {
+      "label": "localization:F7-3",
+      "kind": "proposition",
+      "start": 31519,
+      "end": 31536,
+      "labels": [
+        "localization:F7-3",
+        "localization:delay-cover"
+      ],
+      "refs": [
+        "localization:F2-2",
+        "localization:leg-price",
+        "localization:F7-1"
+      ],
+      "proofs": [
+        [
+          31538,
+          31641
+        ]
+      ]
+    },
+    {
+      "label": "localization:F8-1",
+      "kind": "proposition",
+      "start": 31665,
+      "end": 31677,
+      "labels": [
+        "localization:F8-1"
+      ],
+      "refs": [
+        "localization:F7-3",
+        "localization:leg-box"
+      ],
+      "proofs": [
+        [
+          31679,
+          31765
+        ]
+      ]
+    },
+    {
+      "label": "localization:kunneth",
+      "kind": "lemma",
+      "start": 31780,
+      "end": 31807,
+      "labels": [
+        "localization:kunneth"
+      ],
+      "refs": [
+        "localization:F8-1",
+        "localization:programs"
+      ],
+      "proofs": [
+        [
+          31809,
+          31849
+        ]
+      ]
+    },
+    {
+      "label": "localization:formal",
+      "kind": "lemma",
+      "start": 31897,
+      "end": 31916,
+      "labels": [
+        "localization:formal"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          31918,
+          32022
+        ]
+      ]
+    },
+    {
+      "label": "localization:short",
+      "kind": "lemma",
+      "start": 32039,
+      "end": 32051,
+      "labels": [
+        "localization:short"
+      ],
+      "refs": [
+        "localization:formal"
+      ],
+      "proofs": [
+        [
+          32053,
+          32114
+        ]
+      ]
+    },
+    {
+      "label": "localization:release",
+      "kind": "lemma",
+      "start": 32154,
+      "end": 32173,
+      "labels": [
+        "localization:release"
+      ],
+      "refs": [
+        "localization:F2-3",
+        "localization:F2-1",
+        "localization:F2-2",
+        "localization:prices"
+      ],
+      "proofs": [
+        [
+          32175,
+          32241
+        ]
+      ]
+    },
+    {
+      "label": "localization:principal",
+      "kind": "lemma",
+      "start": 32262,
+      "end": 32281,
+      "labels": [
+        "localization:principal"
+      ],
+      "refs": [
+        "localization:parts",
+        "localization:release",
+        "localization:leg-price"
+      ],
+      "proofs": [
+        [
+          32283,
+          32338
+        ]
+      ]
+    },
+    {
+      "label": "localization:residual",
+      "kind": "lemma",
+      "start": 32384,
+      "end": 32400,
+      "labels": [
+        "localization:residual"
+      ],
+      "refs": [
+        "localization:F4-2"
+      ],
+      "proofs": [
+        [
+          32402,
+          32433
+        ]
+      ]
+    },
+    {
+      "label": "localization:slack",
+      "kind": "lemma",
+      "start": 32454,
+      "end": 32472,
+      "labels": [
+        "localization:slack"
+      ],
+      "refs": [
+        "localization:residual"
+      ],
+      "proofs": [
+        [
+          32474,
+          32515
+        ]
+      ]
+    },
+    {
+      "label": "localization:crossing",
+      "kind": "lemma",
+      "start": 32603,
+      "end": 32615,
+      "labels": [
+        "localization:crossing",
+        "localization:unary-crossing"
+      ],
+      "refs": [
+        "localization:residual",
+        "localization:wind"
+      ],
+      "proofs": [
+        [
+          32617,
+          32682
+        ]
+      ]
+    },
+    {
+      "label": "localization:polar-trace",
+      "kind": "proposition",
+      "start": 32712,
+      "end": 32746,
+      "labels": [
+        "localization:polar-trace",
+        "localization:trace-column",
+        "localization:residual-trace"
+      ],
+      "refs": [
+        "localization:trace-triangle",
+        "localization:depth-tails",
+        "localization:tate-line",
+        "localization:residual-trace",
+        "localization:residual",
+        "localization:generated-completion",
+        "localization:formal",
+        "localization:short",
+        "localization:release",
+        "localization:crossing",
+        "localization:trace-column",
+        "localization:kunneth"
+      ],
+      "proofs": [
+        [
+          33299,
+          33463
+        ]
+      ]
+    },
+    {
+      "label": "localization:generated-completion",
+      "kind": "lemma",
+      "start": 32810,
+      "end": 32818,
+      "labels": [
+        "localization:generated-completion"
+      ],
+      "refs": [
+        "localization:slack",
+        "localization:release"
+      ],
+      "proofs": [
+        [
+          32820,
+          32889
+        ]
+      ]
+    },
+    {
+      "label": "localization:depth-tails",
+      "kind": "lemma",
+      "start": 32950,
+      "end": 32963,
+      "labels": [
+        "localization:depth-tails"
+      ],
+      "refs": [
+        "localization:F7-3",
+        "localization:F2-2",
+        "localization:polar-trace",
+        "localization:trace-triangle",
+        "localization:tate-line",
+        "localization:residual-trace",
+        "localization:residual",
+        "localization:generated-completion",
+        "localization:formal",
+        "localization:short",
+        "localization:release",
+        "localization:crossing",
+        "localization:trace-column",
+        "localization:kunneth"
+      ],
+      "proofs": [
+        [
+          32965,
+          33051
+        ],
+        [
+          33299,
+          33463
+        ]
+      ]
+    },
+    {
+      "label": "localization:tate-line",
+      "kind": "lemma",
+      "start": 33126,
+      "end": 33131,
+      "labels": [
+        "localization:tate-line",
+        "localization:trace-slack"
+      ],
+      "refs": [
+        "localization:trace-triangle",
+        "localization:generated-completion",
+        "localization:depth-tails",
+        "localization:slack",
+        "localization:trace-slack",
+        "localization:residual"
+      ],
+      "proofs": [
+        [
+          33133,
+          33293
+        ]
+      ]
+    },
+    {
+      "label": "localization:forest",
+      "kind": "lemma",
+      "start": 33522,
+      "end": 33538,
+      "labels": [
+        "localization:forest",
+        "localization:forest-density",
+        "localization:powers"
+      ],
+      "refs": [
+        "localization:powers"
+      ],
+      "proofs": [
+        [
+          33540,
+          33571
+        ]
+      ]
+    },
+    {
+      "label": "localization:seam",
+      "kind": "lemma",
+      "start": 33596,
+      "end": 33613,
+      "labels": [
+        "localization:seam",
+        "localization:associate"
+      ],
+      "refs": [
+        "localization:associate",
+        "localization:forest-density"
+      ],
+      "proofs": [
+        [
+          33615,
+          33676
+        ]
+      ]
+    },
+    {
+      "label": "localization:activate",
+      "kind": "lemma",
+      "start": 33681,
+      "end": 33698,
+      "labels": [
+        "localization:activate"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          33700,
+          33757
+        ]
+      ]
+    },
+    {
+      "label": "localization:logarithm",
+      "kind": "lemma",
+      "start": 33769,
+      "end": 33785,
+      "labels": [
+        "localization:logarithm",
+        "localization:log-polar"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          33787,
+          33822
+        ]
+      ]
+    },
+    {
+      "label": "localization:generic",
+      "kind": "lemma",
+      "start": 33872,
+      "end": 33891,
+      "labels": [
+        "localization:generic"
+      ],
+      "refs": [
+        "localization:powers"
+      ],
+      "proofs": [
+        [
+          33893,
+          33942
+        ]
+      ]
+    },
+    {
+      "label": "localization:jump",
+      "kind": "lemma",
+      "start": 33971,
+      "end": 33985,
+      "labels": [
+        "localization:jump",
+        "localization:kummer-log"
+      ],
+      "refs": [
+        "localization:principal",
+        "localization:forest",
+        "localization:release",
+        "localization:logarithm",
+        "localization:crossing",
+        "localization:polar-trace",
+        "localization:kummer-log",
+        "localization:associate",
+        "localization:powers"
+      ],
+      "proofs": [
+        [
+          33987,
+          34217
+        ]
+      ]
+    },
+    {
+      "label": "localization:static-triangle",
+      "kind": "lemma",
+      "start": 34263,
+      "end": 34278,
+      "labels": [
+        "localization:static-triangle"
+      ],
+      "refs": [
+        "localization:forest",
+        "localization:seam",
+        "localization:generic"
+      ],
+      "proofs": [
+        [
+          34280,
+          34398
+        ]
+      ]
+    },
+    {
+      "label": "localization:gauge-injection",
+      "kind": "lemma",
+      "start": 34415,
+      "end": 34422,
+      "labels": [
+        "localization:gauge-injection"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          34424,
+          34438
+        ]
+      ]
+    },
+    {
+      "label": "localization:static",
+      "kind": "lemma",
+      "start": 34440,
+      "end": 34475,
+      "labels": [
+        "localization:static",
+        "localization:static-gauge"
+      ],
+      "refs": [
+        "localization:jump",
+        "localization:static-gauge",
+        "localization:static-triangle",
+        "localization:gauge-injection",
+        "localization:logarithm"
+      ],
+      "proofs": [
+        [
+          34477,
+          34572
+        ]
+      ]
+    },
+    {
+      "label": "localization:static-tiny",
+      "kind": "lemma",
+      "start": 34583,
+      "end": 34610,
+      "labels": [
+        "localization:static-tiny"
+      ],
+      "refs": [
+        "localization:generic",
+        "localization:release",
+        "localization:logarithm",
+        "localization:jump",
+        "localization:static",
+        "localization:F2-2",
+        "localization:activate"
+      ],
+      "proofs": [
+        [
+          34612,
+          34756
+        ]
+      ]
+    },
+    {
+      "label": "localization:polar-integral",
+      "kind": "lemma",
+      "start": 34796,
+      "end": 34815,
+      "labels": [
+        "localization:polar-integral"
+      ],
+      "refs": [
+        "localization:fuse",
+        "localization:static-tiny",
+        "localization:logarithm",
+        "localization:uniform-width",
+        "localization:forest",
+        "localization:generic",
+        "localization:F2-2"
+      ],
+      "proofs": [
+        [
+          35354,
+          35525
+        ]
+      ]
+    },
+    {
+      "label": "localization:leaf",
+      "kind": "lemma",
+      "start": 34854,
+      "end": 34873,
+      "labels": [
+        "localization:leaf",
+        "localization:leaf-length",
+        "localization:short-potential"
+      ],
+      "refs": [
+        "localization:leaf-length",
+        "localization:short-potential"
+      ],
+      "proofs": [
+        [
+          34875,
+          34925
+        ]
+      ]
+    },
+    {
+      "label": "localization:uniform-width",
+      "kind": "lemma",
+      "start": 34927,
+      "end": 34934,
+      "labels": [
+        "localization:uniform-width"
+      ],
+      "refs": [
+        "localization:generic",
+        "localization:leaf-length",
+        "localization:seam"
+      ],
+      "proofs": [
+        [
+          34936,
+          35022
+        ]
+      ]
+    },
+    {
+      "label": "localization:entropy",
+      "kind": "lemma",
+      "start": 35046,
+      "end": 35069,
+      "labels": [
+        "localization:entropy",
+        "localization:potential-pair",
+        "localization:carry"
+      ],
+      "refs": [
+        "localization:short-potential",
+        "localization:carry"
+      ],
+      "proofs": [
+        [
+          35071,
+          35101
+        ]
+      ]
+    },
+    {
+      "label": "localization:fuse",
+      "kind": "lemma",
+      "start": 35133,
+      "end": 35150,
+      "labels": [
+        "localization:fuse",
+        "localization:cell-bound"
+      ],
+      "refs": [
+        "localization:leaf",
+        "localization:uniform-width",
+        "localization:activate",
+        "localization:entropy",
+        "localization:seam",
+        "localization:static-triangle",
+        "localization:cell-bound",
+        "localization:carry",
+        "localization:leaf-length",
+        "localization:potential-pair",
+        "localization:polar-integral",
+        "localization:static-tiny",
+        "localization:logarithm",
+        "localization:forest",
+        "localization:generic",
+        "localization:F2-2"
+      ],
+      "proofs": [
+        [
+          35152,
+          35346
+        ],
+        [
+          35354,
+          35525
+        ]
+      ]
+    },
+    {
+      "label": "localization:polar",
+      "kind": "theorem",
+      "start": 35543,
+      "end": 35584,
+      "labels": [
+        "localization:polar",
+        "localization:polar-boundary",
+        "localization:split-data"
+      ],
+      "refs": [
+        "localization:funded",
+        "localization:prices",
+        "localization:polar-trace",
+        "localization:residual",
+        "localization:logarithm",
+        "localization:log-polar",
+        "localization:polar-integral",
+        "localization:release",
+        "localization:generic",
+        "localization:split-data",
+        "localization:principal",
+        "localization:slack",
+        "localization:F2-2",
+        "localization:F6-1",
+        "localization:jump",
+        "localization:generated-completion",
+        "localization:programs"
+      ],
+      "proofs": [
+        [
+          35588,
+          35815
+        ]
+      ]
+    },
+    {
+      "label": "localization:reseating",
+      "kind": "lemma",
+      "start": 35833,
+      "end": 35846,
+      "labels": [
+        "localization:reseating"
+      ],
+      "refs": [
+        "localization:polar-boundary",
+        "localization:funded",
+        "localization:crossing",
+        "localization:principal",
+        "localization:F8-1"
+      ],
+      "proofs": [
+        [
+          35848,
+          35868
+        ]
+      ]
+    },
+    {
+      "label": "localization:unary",
+      "kind": "proposition",
+      "start": 35919,
+      "end": 35938,
+      "labels": [
+        "localization:unary"
+      ],
+      "refs": [],
+      "proofs": []
+    },
+    {
+      "label": "localization:unary-windows",
+      "kind": "proposition",
+      "start": 35947,
+      "end": 35967,
+      "labels": [
+        "localization:unary-windows",
+        "localization:unary-residue"
+      ],
+      "refs": [
+        "localization:unary"
+      ],
+      "proofs": []
+    },
+    {
+      "label": "localization:unary-resolution",
+      "kind": "lemma",
+      "start": 36126,
+      "end": 36150,
+      "labels": [
+        "localization:unary-resolution",
+        "localization:unary-fiber"
+      ],
+      "refs": [
+        "localization:formal",
+        "localization:short",
+        "localization:unary-fiber",
+        "localization:leg-box",
+        "localization:depth-tails",
+        "localization:F7-3",
+        "localization:F2-2"
+      ],
+      "proofs": [
+        [
+          36152,
+          36241
+        ]
+      ]
+    },
+    {
+      "label": "localization:unary-open",
+      "kind": "lemma",
+      "start": 36263,
+      "end": 36275,
+      "labels": [
+        "localization:unary-open"
+      ],
+      "refs": [
+        "localization:unary-resolution",
+        "localization:unary-crossing",
+        "arithmetic:residual-local",
+        "localization:F2-2"
+      ],
+      "proofs": [
+        [
+          36277,
+          36466
+        ]
+      ]
+    },
+    {
+      "label": "localization:unary-crystalline",
+      "kind": "lemma",
+      "start": 36478,
+      "end": 36503,
+      "labels": [
+        "localization:unary-crystalline"
+      ],
+      "refs": [
+        "arithmetic:residual-Selmer",
+        "localization:unary-resolution",
+        "localization:slack",
+        "localization:F2-2",
+        "localization:unary-open",
+        "localization:F2-3"
+      ],
+      "proofs": [
+        [
+          36505,
+          36830
+        ]
+      ]
+    },
+    {
+      "label": "localization:unary-trace",
+      "kind": "lemma",
+      "start": 36880,
+      "end": 36893,
+      "labels": [
+        "localization:unary-trace"
+      ],
+      "refs": [
+        "localization:polar-trace",
+        "localization:unary-crystalline"
+      ],
+      "proofs": [
+        [
+          36895,
+          36921
+        ]
+      ]
+    },
+    {
+      "label": "localization:disk-forest",
+      "kind": "theorem",
+      "start": 37456,
+      "end": 37466,
+      "labels": [
+        "localization:disk-forest"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          37468,
+          37544
+        ]
+      ]
+    },
+    {
+      "label": "localization:invariant-column",
+      "kind": "proposition",
+      "start": 37920,
+      "end": 37931,
+      "labels": [
+        "localization:invariant-column"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          37933,
+          38008
+        ]
+      ]
+    },
+    {
+      "label": "localization:analytic-operations",
+      "kind": "proposition",
+      "start": 38042,
+      "end": 38062,
+      "labels": [
+        "localization:analytic-operations"
+      ],
+      "refs": [
+        "localization:F7-1",
+        "localization:F7-2",
+        "localization:F7-3",
+        "localization:F8-1",
+        "localization:X4-2",
+        "localization:delay-cover",
+        "localization:disk-forest",
+        "localization:leg-box",
+        "localization:invariant-column"
+      ],
+      "proofs": [
+        [
+          38064,
+          38125
+        ]
+      ]
+    },
+    {
+      "label": "localization:precision",
+      "kind": "lemma",
+      "start": 38339,
+      "end": 38347,
+      "labels": [
+        "localization:precision"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          38349,
+          38380
+        ]
+      ]
+    },
+    {
+      "label": "localization:disks",
+      "kind": "lemma",
+      "start": 38391,
+      "end": 38406,
+      "labels": [
+        "localization:disks"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          38408,
+          38447
+        ]
+      ]
+    },
+    {
+      "label": "localization:F1",
+      "kind": "proposition",
+      "start": 38520,
+      "end": 38534,
+      "labels": [
+        "localization:F1"
+      ],
+      "refs": [
+        "arithmetic:input",
+        "arithmetic:frames",
+        "arithmetic:actors",
+        "arithmetic:pulses"
+      ],
+      "proofs": [
+        [
+          38536,
+          38568
+        ]
+      ]
+    },
+    {
+      "label": "localization:F2",
+      "kind": "proposition",
+      "start": 38580,
+      "end": 38589,
+      "labels": [
+        "localization:F2"
+      ],
+      "refs": [
+        "arithmetic:support",
+        "localization:F1",
+        "arithmetic:reserve",
+        "arithmetic:models",
+        "arithmetic:operations"
+      ],
+      "proofs": [
+        [
+          38591,
+          38635
+        ]
+      ]
+    },
+    {
+      "label": "localization:F3",
+      "kind": "proposition",
+      "start": 38641,
+      "end": 38658,
+      "labels": [
+        "localization:F3"
+      ],
+      "refs": [
+        "localization:F2",
+        "localization:F1"
+      ],
+      "proofs": [
+        [
+          38660,
+          38749
+        ]
+      ]
+    },
+    {
+      "label": "localization:F4",
+      "kind": "proposition",
+      "start": 38759,
+      "end": 38788,
+      "labels": [
+        "localization:F4"
+      ],
+      "refs": [
+        "localization:F3"
+      ],
+      "proofs": [
+        [
+          38790,
+          38868
+        ]
+      ]
+    },
+    {
+      "label": "localization:displace",
+      "kind": "lemma",
+      "start": 39025,
+      "end": 39038,
+      "labels": [
+        "localization:displace"
+      ],
+      "refs": [
+        "localization:F8-1",
+        "localization:F7-3",
+        "localization:F2-2",
+        "localization:precision",
+        "diagonal:trace",
+        "meridian:two-thickness",
+        "localization:principal",
+        "meridian:seedcharge"
+      ],
+      "proofs": [
+        [
+          39040,
+          39095
+        ],
+        [
+          52792,
+          52923
+        ]
+      ]
+    },
+    {
+      "label": "localization:motion",
+      "kind": "lemma",
+      "start": 39233,
+      "end": 39252,
+      "labels": [
+        "localization:motion"
+      ],
+      "refs": [
+        "arithmetic:models"
+      ],
+      "proofs": [
+        [
+          39254,
+          39337
+        ]
+      ]
+    },
+    {
+      "label": "localization:path-cochains",
+      "kind": "definition",
+      "start": 39527,
+      "end": 39600,
+      "labels": [
+        "localization:path-cochains"
+      ],
+      "refs": [
+        "localization:F6-5",
+        "sec:localization-sections",
+        "sec:localization-cochains"
+      ],
+      "proofs": []
+    },
+    {
+      "label": "localization:word",
+      "kind": "lemma",
+      "start": 39635,
+      "end": 39653,
+      "labels": [
+        "localization:word"
+      ],
+      "refs": [
+        "localization:F7-1",
+        "localization:F7-2",
+        "localization:F8-1",
+        "localization:F6-4",
+        "localization:F6-5",
+        "localization:F2-3",
+        "localization:pin-window"
+      ],
+      "proofs": [
+        [
+          39655,
+          39742
+        ]
+      ]
+    },
+    {
+      "label": "localization:contacts",
+      "kind": "lemma",
+      "start": 39754,
+      "end": 39759,
+      "labels": [
+        "localization:contacts",
+        "localization:marking",
+        "localization:mark-sign"
+      ],
+      "refs": [
+        "localization:F7-3",
+        "localization:word",
+        "localization:F2-2",
+        "localization:F6-4",
+        "localization:marking",
+        "localization:mark-sign"
+      ],
+      "proofs": [
+        [
+          39761,
+          39894
+        ]
+      ]
+    },
+    {
+      "label": "localization:excision",
+      "kind": "lemma",
+      "start": 39900,
+      "end": 39928,
+      "labels": [
+        "localization:excision"
+      ],
+      "refs": [
+        "localization:contacts",
+        "localization:word"
+      ],
+      "proofs": [
+        [
+          39930,
+          39989
+        ]
+      ]
+    },
+    {
+      "label": "localization:fusion",
+      "kind": "proposition",
+      "start": 40011,
+      "end": 40025,
+      "labels": [
+        "localization:fusion"
+      ],
+      "refs": [
+        "localization:excision",
+        "localization:contacts",
+        "localization:F7-3"
+      ],
+      "proofs": [
+        [
+          40027,
+          40092
+        ]
+      ]
+    },
+    {
+      "label": "localization:marker",
+      "kind": "proposition",
+      "start": 40094,
+      "end": 40103,
+      "labels": [
+        "localization:marker"
+      ],
+      "refs": [
+        "localization:fusion",
+        "localization:F2-2",
+        "localization:F3-3"
+      ],
+      "proofs": [
+        [
+          40105,
+          40146
+        ]
+      ]
+    },
+    {
+      "label": "localization:scalars",
+      "kind": "definition",
+      "start": 40778,
+      "end": 40783,
+      "labels": [
+        "localization:scalars"
+      ],
+      "refs": [],
+      "proofs": []
+    },
+    {
+      "label": "localization:sample-depth",
+      "kind": "lemma",
+      "start": 40809,
+      "end": 40826,
+      "labels": [
+        "localization:sample-depth"
+      ],
+      "refs": [
+        "localization:disk-forest",
+        "localization:X3-1",
+        "localization:X3-3"
+      ],
+      "proofs": [
+        [
+          40828,
+          40863
+        ]
+      ]
+    },
+    {
+      "label": "localization:sample",
+      "kind": "proposition",
+      "start": 40879,
+      "end": 40916,
+      "labels": [
+        "localization:sample",
+        "localization:sample-v",
+        "localization:sample-disk",
+        "localization:sample-transfer"
+      ],
+      "refs": [
+        "localization:path-cochains",
+        "localization:sample-v",
+        "localization:scalars",
+        "localization:F6-1",
+        "localization:sample-order",
+        "localization:F2-3",
+        "localization:F3-3",
+        "localization:X5-1",
+        "localization:leg-box",
+        "localization:F6-4",
+        "localization:disk-forest",
+        "localization:sample-depth",
+        "localization:sample-transfer",
+        "localization:X4-1",
+        "localization:X2-2",
+        "localization:sample-disk",
+        "localization:word"
+      ],
+      "proofs": [
+        [
+          40918,
+          41227
+        ]
+      ]
+    },
+    {
+      "label": "localization:tail",
+      "kind": "proposition",
+      "start": 41277,
+      "end": 41298,
+      "labels": [
+        "localization:tail"
+      ],
+      "refs": [
+        "localization:fusion",
+        "localization:marker",
+        "localization:analytic-operations",
+        "localization:sample"
+      ],
+      "proofs": [
+        [
+          41300,
+          41397
+        ]
+      ]
+    },
+    {
+      "label": "localization:series",
+      "kind": "lemma",
+      "start": 41480,
+      "end": 41490,
+      "labels": [
+        "localization:series"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          41492,
+          41511
+        ]
+      ]
+    },
+    {
+      "label": "localization:bulk",
+      "kind": "proposition",
+      "start": 41731,
+      "end": 41737,
+      "labels": [
+        "localization:bulk"
+      ],
+      "refs": [
+        "localization:sample",
+        "localization:series"
+      ],
+      "proofs": [
+        [
+          41739,
+          41776
+        ]
+      ]
+    },
+    {
+      "label": "localization:finite",
+      "kind": "lemma",
+      "start": 43932,
+      "end": 43959,
+      "labels": [
+        "localization:finite"
+      ],
+      "refs": [
+        "localization:F5-4",
+        "localization:F6-3",
+        "localization:F8-1",
+        "localization:F7-1",
+        "localization:reseating",
+        "localization:F3-2",
+        "localization:F7-2",
+        "localization:tail",
+        "localization:path-cochains",
+        "localization:sample",
+        "localization:joint-list"
+      ],
+      "proofs": [
+        [
+          43961,
+          44035
+        ]
+      ]
+    },
+    {
+      "label": "localization:window-coordinates",
+      "kind": "lemma",
+      "start": 44329,
+      "end": 44351,
+      "labels": [
+        "localization:window-coordinates"
+      ],
+      "refs": [
+        "localization:formal",
+        "localization:short",
+        "localization:local-labels",
+        "localization:F7-3",
+        "localization:delay-cover",
+        "localization:residual",
+        "localization:crossing"
+      ],
+      "proofs": [
+        [
+          44353,
+          44439
+        ]
+      ]
+    },
+    {
+      "label": "localization:peel",
+      "kind": "lemma",
+      "start": 44441,
+      "end": 44475,
+      "labels": [
+        "localization:peel",
+        "localization:signal"
+      ],
+      "refs": [
+        "localization:window-coordinates",
+        "localization:signal"
+      ],
+      "proofs": [
+        [
+          44477,
+          44532
+        ]
+      ]
+    },
+    {
+      "label": "localization:pair-coordinates",
+      "kind": "lemma",
+      "start": 44545,
+      "end": 44561,
+      "labels": [
+        "localization:pair-coordinates",
+        "localization:pair-window",
+        "localization:normalized"
+      ],
+      "refs": [
+        "localization:polar",
+        "localization:local-labels",
+        "localization:local-edge",
+        "localization:window-coordinates",
+        "sec:localization-crossing",
+        "localization:crossing",
+        "localization:polar-boundary",
+        "localization:release",
+        "localization:polar-trace",
+        "localization:normalized"
+      ],
+      "proofs": [
+        [
+          44563,
+          44686
+        ]
+      ]
+    },
+    {
+      "label": "localization:chord",
+      "kind": "proposition",
+      "start": 44688,
+      "end": 44704,
+      "labels": [
+        "localization:chord"
+      ],
+      "refs": [
+        "localization:peel",
+        "localization:finite",
+        "localization:local-edge",
+        "localization:pair-window",
+        "localization:polar",
+        "localization:window-coordinates",
+        "localization:signal"
+      ],
+      "proofs": [
+        [
+          44706,
+          44735
+        ]
+      ]
+    },
+    {
+      "label": "localization:small",
+      "kind": "lemma",
+      "start": 44810,
+      "end": 44821,
+      "labels": [
+        "localization:small"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          44823,
+          44836
+        ]
+      ]
+    },
+    {
+      "label": "localization:external",
+      "kind": "lemma",
+      "start": 44862,
+      "end": 44875,
+      "labels": [
+        "localization:external"
+      ],
+      "refs": [
+        "localization:small",
+        "arithmetic:horizontal",
+        "arithmetic:operations",
+        "localization:F3-1"
+      ],
+      "proofs": [
+        [
+          44877,
+          44961
+        ]
+      ]
+    },
+    {
+      "label": "localization:rooms",
+      "kind": "proposition",
+      "start": 45009,
+      "end": 45028,
+      "labels": [
+        "localization:rooms"
+      ],
+      "refs": [
+        "arithmetic:models",
+        "localization:external",
+        "localization:small",
+        "arithmetic:operations",
+        "localization:blocks"
+      ],
+      "proofs": [
+        [
+          45030,
+          45136
+        ]
+      ]
+    },
+    {
+      "label": "localization:reserve",
+      "kind": "lemma",
+      "start": 45138,
+      "end": 45144,
+      "labels": [
+        "localization:reserve"
+      ],
+      "refs": [
+        "localization:external"
+      ],
+      "proofs": [
+        [
+          45146,
+          45159
+        ]
+      ]
+    },
+    {
+      "label": "localization:blocks",
+      "kind": "lemma",
+      "start": 45163,
+      "end": 45176,
+      "labels": [
+        "localization:blocks"
+      ],
+      "refs": [
+        "arithmetic:operations",
+        "arithmetic:gauges",
+        "localization:external"
+      ],
+      "proofs": [
+        [
+          45178,
+          45243
+        ]
+      ]
+    },
+    {
+      "label": "localization:paid",
+      "kind": "lemma",
+      "start": 45437,
+      "end": 45445,
+      "labels": [
+        "localization:paid"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          45447,
+          45522
+        ]
+      ]
+    },
+    {
+      "label": "localization:discard",
+      "kind": "lemma",
+      "start": 45555,
+      "end": 45563,
+      "labels": [
+        "localization:discard"
+      ],
+      "refs": [
+        "localization:rooms",
+        "localization:blocks"
+      ],
+      "proofs": [
+        [
+          45565,
+          45602
+        ]
+      ]
+    },
+    {
+      "label": "localization:energy",
+      "kind": "theorem",
+      "start": 45604,
+      "end": 45624,
+      "labels": [
+        "localization:energy"
+      ],
+      "refs": [
+        "localization:peel"
+      ],
+      "proofs": []
+    },
+    {
+      "label": "localization:creation",
+      "kind": "lemma",
+      "start": 45664,
+      "end": 45670,
+      "labels": [
+        "localization:creation"
+      ],
+      "refs": [
+        "arithmetic:horizontal"
+      ],
+      "proofs": [
+        [
+          45672,
+          45711
+        ]
+      ]
+    },
+    {
+      "label": "localization:budgets",
+      "kind": "lemma",
+      "start": 46031,
+      "end": 46040,
+      "labels": [
+        "localization:budgets"
+      ],
+      "refs": [
+        "localization:paid"
+      ],
+      "proofs": [
+        [
+          46042,
+          46096
+        ]
+      ]
+    },
+    {
+      "label": "localization:returns",
+      "kind": "lemma",
+      "start": 46195,
+      "end": 46208,
+      "labels": [
+        "localization:returns"
+      ],
+      "refs": [
+        "localization:rooms",
+        "localization:F3-1"
+      ],
+      "proofs": [
+        [
+          46210,
+          46242
+        ]
+      ]
+    },
+    {
+      "label": "localization:vertical",
+      "kind": "proposition",
+      "start": 46437,
+      "end": 46445,
+      "labels": [
+        "localization:vertical"
+      ],
+      "refs": [
+        "localization:gaps",
+        "localization:signal",
+        "localization:returns",
+        "localization:common-grade",
+        "localization:budgets",
+        "localization:local-edge",
+        "localization:F3-2",
+        "localization:endpoint"
+      ],
+      "proofs": [
+        [
+          46622,
+          46770
+        ]
+      ]
+    },
+    {
+      "label": "localization:common-grade",
+      "kind": "lemma",
+      "start": 46475,
+      "end": 46485,
+      "labels": [
+        "localization:common-grade"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          46487,
+          46538
+        ]
+      ]
+    },
+    {
+      "label": "localization:endpoint",
+      "kind": "lemma",
+      "start": 46580,
+      "end": 46597,
+      "labels": [
+        "localization:endpoint"
+      ],
+      "refs": [
+        "localization:energy",
+        "localization:vertical"
+      ],
+      "proofs": [
+        [
+          46599,
+          46609
+        ],
+        [
+          46772,
+          46785
+        ]
+      ]
+    },
+    {
+      "label": "diagonal:integral",
+      "kind": "lemma",
+      "start": 47392,
+      "end": 47409,
+      "labels": [
+        "diagonal:integral"
+      ],
+      "refs": [
+        "diagonal:Tate"
+      ],
+      "proofs": [
+        [
+          47411,
+          47443
+        ]
+      ]
+    },
+    {
+      "label": "diagonal:persistence",
+      "kind": "lemma",
+      "start": 47504,
+      "end": 47526,
+      "labels": [
+        "diagonal:persistence"
+      ],
+      "refs": [
+        "localization:formal",
+        "localization:short",
+        "localization:depth-tails",
+        "localization:F8-1",
+        "diagonal:integral",
+        "localization:polar-trace"
+      ],
+      "proofs": [
+        [
+          47528,
+          47629
+        ]
+      ]
+    },
+    {
+      "label": "diagonal:restriction",
+      "kind": "lemma",
+      "start": 47698,
+      "end": 47719,
+      "labels": [
+        "diagonal:restriction"
+      ],
+      "refs": [
+        "diagonal:integral",
+        "diagonal:parts",
+        "localization:principal",
+        "localization:F2-2",
+        "diagonal:persistence",
+        "localization:programs"
+      ],
+      "proofs": [
+        [
+          47721,
+          47793
+        ]
+      ]
+    },
+    {
+      "label": "meridian:stage-limit",
+      "kind": "lemma",
+      "start": 48574,
+      "end": 48582,
+      "labels": [
+        "meridian:stage-limit"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          48584,
+          48605
+        ]
+      ]
+    },
+    {
+      "label": "meridian:seed",
+      "kind": "proposition",
+      "start": 49715,
+      "end": 49751,
+      "labels": [
+        "meridian:seed"
+      ],
+      "refs": [
+        "localization:polar",
+        "localization:polar-integral",
+        "localization:jump",
+        "diagonal:persistence",
+        "localization:reseating"
+      ],
+      "proofs": [
+        [
+          49753,
+          49899
+        ]
+      ]
+    },
+    {
+      "label": "meridian:two-thickness",
+      "kind": "corollary",
+      "start": 49901,
+      "end": 49919,
+      "labels": [
+        "meridian:two-thickness"
+      ],
+      "refs": [
+        "meridian:seed",
+        "localization:polar-trace"
+      ],
+      "proofs": [
+        [
+          49921,
+          49935
+        ]
+      ]
+    },
+    {
+      "label": "meridian:seedcharge",
+      "kind": "lemma",
+      "start": 50030,
+      "end": 50037,
+      "labels": [
+        "meridian:seedcharge"
+      ],
+      "refs": [
+        "diagonal:restriction",
+        "localization:principal"
+      ],
+      "proofs": [
+        [
+          50039,
+          50056
+        ]
+      ]
+    },
+    {
+      "label": "meridian:fees",
+      "kind": "lemma",
+      "start": 50211,
+      "end": 50226,
+      "labels": [
+        "meridian:fees"
+      ],
+      "refs": [
+        "localization:F3-3",
+        "diagonal:persistence"
+      ],
+      "proofs": [
+        [
+          50228,
+          50254
+        ]
+      ]
+    },
+    {
+      "label": "meridian:samples",
+      "kind": "lemma",
+      "start": 50283,
+      "end": 50301,
+      "labels": [
+        "meridian:samples",
+        "meridian:sample-bound"
+      ],
+      "refs": [
+        "meridian:sample-bound",
+        "localization:bulk",
+        "meridian:fees",
+        "diagonal:restriction"
+      ],
+      "proofs": [
+        [
+          50303,
+          50385
+        ]
+      ]
+    },
+    {
+      "label": "meridian:kummer",
+      "kind": "lemma",
+      "start": 50502,
+      "end": 50517,
+      "labels": [
+        "meridian:kummer",
+        "meridian:kummer-value"
+      ],
+      "refs": [
+        "meridian:samples",
+        "localization:F3-2",
+        "localization:F3-3",
+        "localization:pin-window",
+        "localization:X4-2",
+        "localization:sample-transfer",
+        "meridian:kummer-value"
+      ],
+      "proofs": [
+        [
+          50519,
+          50608
+        ]
+      ]
+    },
+    {
+      "label": "meridian:expand",
+      "kind": "theorem",
+      "start": 50986,
+      "end": 51000,
+      "labels": [
+        "meridian:expand",
+        "meridian:expansion",
+        "meridian:contact-support"
+      ],
+      "refs": [
+        "localization:polar-trace",
+        "localization:unary-windows",
+        "localization:unary-open",
+        "meridian:kummer",
+        "diagonal:Tate",
+        "localization:unary-trace",
+        "meridian:contact-support",
+        "meridian:expansion",
+        "localization:F4-2",
+        "localization:programs"
+      ],
+      "proofs": [
+        [
+          51002,
+          51144
+        ]
+      ]
+    },
+    {
+      "label": "diagonal:data",
+      "kind": "definition",
+      "start": 51169,
+      "end": 51202,
+      "labels": [
+        "diagonal:data"
+      ],
+      "refs": [
+        "diagonal:restriction",
+        "meridian:seed",
+        "diagonal:parts",
+        "diagonal:persistence",
+        "diagonal:divisor"
+      ],
+      "proofs": []
+    },
+    {
+      "label": "diagonal:divisor",
+      "kind": "proposition",
+      "start": 51491,
+      "end": 51519,
+      "labels": [
+        "diagonal:divisor"
+      ],
+      "refs": [
+        "diagonal:data",
+        "arithmetic:input",
+        "diagonal:move"
+      ],
+      "proofs": [
+        [
+          51521,
+          51571
+        ]
+      ]
+    },
+    {
+      "label": "diagonal:grid",
+      "kind": "lemma",
+      "start": 51813,
+      "end": 51839,
+      "labels": [
+        "diagonal:grid"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          51841,
+          51899
+        ]
+      ]
+    },
+    {
+      "label": "diagonal:two-primes",
+      "kind": "lemma",
+      "start": 52155,
+      "end": 52171,
+      "labels": [
+        "diagonal:two-primes"
+      ],
+      "refs": [],
+      "proofs": [
+        [
+          52173,
+          52234
+        ]
+      ]
+    },
+    {
+      "label": "diagonal:division",
+      "kind": "lemma",
+      "start": 52254,
+      "end": 52278,
+      "labels": [
+        "diagonal:division"
+      ],
+      "refs": [
+        "diagonal:powers",
+        "localization:precision",
+        "localization:F3",
+        "localization:F4",
+        "diagonal:two-primes",
+        "diagonal:divisor",
+        "diagonal:grid",
+        "localization:disks",
+        "localization:displace",
+        "localization:motion"
+      ],
+      "proofs": [
+        [
+          52280,
+          52567
+        ]
+      ]
+    },
+    {
+      "label": "diagonal:trace",
+      "kind": "lemma",
+      "start": 52610,
+      "end": 52633,
+      "labels": [
+        "diagonal:trace"
+      ],
+      "refs": [
+        "diagonal:division",
+        "localization:displace",
+        "meridian:two-thickness",
+        "localization:principal",
+        "meridian:seedcharge"
+      ],
+      "proofs": [
+        [
+          52792,
+          52923
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:rank",
+      "kind": "theorem",
+      "start": 61916,
+      "end": 61927,
+      "labels": [
+        "archimedean:rank",
+        "archimedean:rank-formula"
+      ],
+      "refs": [
+        "archimedean:free",
+        "archimedean:coupon",
+        "archimedean:cycle-trace",
+        "archimedean:trace",
+        "archimedean:reading",
+        "archimedean:matching",
+        "archimedean:cycle",
+        "archimedean:reflected",
+        "archimedean:rank-formula",
+        "archimedean:reflection"
+      ],
+      "proofs": [
+        [
+          71880,
+          71976
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:free",
+      "kind": "corollary",
+      "start": 61929,
+      "end": 61937,
+      "labels": [
+        "archimedean:free"
+      ],
+      "refs": [
+        "archimedean:rank",
+        "archimedean:coupon",
+        "archimedean:cycle-trace",
+        "archimedean:trace",
+        "archimedean:reading",
+        "archimedean:matching",
+        "archimedean:cycle",
+        "archimedean:reflected",
+        "archimedean:rank-formula",
+        "archimedean:reflection"
+      ],
+      "proofs": [
+        [
+          71880,
+          71976
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:reflection",
+      "kind": "lemma",
+      "start": 61952,
+      "end": 61961,
+      "labels": [
+        "archimedean:reflection",
+        "archimedean:reflected"
+      ],
+      "refs": [
+        "arithmetic:pairs"
+      ],
+      "proofs": [
+        [
+          61963,
+          61994
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:balanced",
+      "kind": "proposition",
+      "start": 62071,
+      "end": 62084,
+      "labels": [
+        "archimedean:balanced",
+        "archimedean:reg",
+        "archimedean:Z"
+      ],
+      "refs": [
+        "archimedean:dual-ext",
+        "arithmetic:strict-real",
+        "archimedean:reg",
+        "arithmetic:pure",
+        "arithmetic:common",
+        "arithmetic:pairs"
+      ],
+      "proofs": [
+        [
+          62086,
+          62177
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:coupon",
+      "kind": "lemma",
+      "start": 62209,
+      "end": 62215,
+      "labels": [
+        "archimedean:coupon"
+      ],
+      "refs": [
+        "archimedean:lambda",
+        "archimedean:rank-formula",
+        "archimedean:reflection"
+      ],
+      "proofs": [
+        [
+          62217,
+          62272
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:residual",
+      "kind": "lemma",
+      "start": 62298,
+      "end": 62305,
+      "labels": [
+        "archimedean:residual"
+      ],
+      "refs": [
+        "archimedean:matrix",
+        "arithmetic:residual-local",
+        "archimedean:balanced",
+        "arithmetic:residual-Selmer",
+        "archimedean:dual-ext",
+        "archimedean:Z"
+      ],
+      "proofs": [
+        [
+          62307,
+          62368
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:rates",
+      "kind": "definition",
+      "start": 62396,
+      "end": 62428,
+      "labels": [
+        "archimedean:rates"
+      ],
+      "refs": [],
+      "proofs": []
+    },
+    {
+      "label": "archimedean:rapid",
+      "kind": "definition",
+      "start": 62537,
+      "end": 62575,
+      "labels": [
+        "archimedean:rapid"
+      ],
+      "refs": [
+        "arithmetic:estimate"
+      ],
+      "proofs": []
+    },
+    {
+      "label": "archimedean:tests",
+      "kind": "definition",
+      "start": 62609,
+      "end": 62647,
+      "labels": [
+        "archimedean:tests"
+      ],
+      "refs": [],
+      "proofs": []
+    },
+    {
+      "label": "archimedean:programs",
+      "kind": "proposition",
+      "start": 62730,
+      "end": 62742,
+      "labels": [
+        "archimedean:programs",
+        "archimedean:program-chain"
+      ],
+      "refs": [
+        "arithmetic:gauges"
+      ],
+      "proofs": [
+        [
+          62744,
+          62767
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:estimates",
+      "kind": "lemma",
+      "start": 62805,
+      "end": 62829,
+      "labels": [
+        "archimedean:estimates"
+      ],
+      "refs": [
+        "sec:localization-forest",
+        "localization:F2-2",
+        "arithmetic:operations",
+        "arithmetic:models",
+        "arithmetic:gauges",
+        "arithmetic:estimate",
+        "arithmetic:horizontal"
+      ],
+      "proofs": [
+        [
+          62831,
+          62913
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:tables",
+      "kind": "lemma",
+      "start": 62918,
+      "end": 62926,
+      "labels": [
+        "archimedean:tables"
+      ],
+      "refs": [
+        "archimedean:estimates",
+        "localization:F3",
+        "localization:F4",
+        "arithmetic:operations"
+      ],
+      "proofs": [
+        [
+          62928,
+          62994
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:betti",
+      "kind": "lemma",
+      "start": 62996,
+      "end": 63011,
+      "labels": [
+        "archimedean:betti"
+      ],
+      "refs": [
+        "arithmetic:operations",
+        "archimedean:estimates",
+        "arithmetic:gauges",
+        "arithmetic:horizontal"
+      ],
+      "proofs": [
+        [
+          63013,
+          63046
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:delay",
+      "kind": "lemma",
+      "start": 63110,
+      "end": 63169,
+      "labels": [
+        "archimedean:delay",
+        "archimedean:delay-bound",
+        "archimedean:delay-prefix"
+      ],
+      "refs": [
+        "localization:F2-2",
+        "archimedean:estimates",
+        "archimedean:tables",
+        "archimedean:delay-prefix",
+        "localization:F4",
+        "archimedean:delay-bound"
+      ],
+      "proofs": [
+        [
+          63171,
+          63278
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:return",
+      "kind": "proposition",
+      "start": 63306,
+      "end": 63333,
+      "labels": [
+        "archimedean:return",
+        "archimedean:recur"
+      ],
+      "refs": [
+        "archimedean:delay",
+        "archimedean:tables",
+        "localization:F3",
+        "localization:F4",
+        "archimedean:recur",
+        "localization:F2-2"
+      ],
+      "proofs": [
+        [
+          63335,
+          63505
+        ],
+        [
+          63508,
+          63657
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:chart",
+      "kind": "proposition",
+      "start": 63723,
+      "end": 63734,
+      "labels": [
+        "archimedean:chart"
+      ],
+      "refs": [
+        "archimedean:lifts",
+        "localization:trace-triangle",
+        "localization:depth-tails",
+        "localization:formal",
+        "localization:short",
+        "archimedean:residual",
+        "archimedean:boundary",
+        "archimedean:circle",
+        "localization:residual",
+        "localization:leg-box"
+      ],
+      "proofs": [
+        [
+          64299,
+          64376
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:lifts",
+      "kind": "lemma",
+      "start": 63745,
+      "end": 63756,
+      "labels": [
+        "archimedean:lifts"
+      ],
+      "refs": [
+        "archimedean:chart",
+        "localization:F2-1",
+        "localization:F3-2",
+        "localization:F3-3",
+        "localization:leg-price",
+        "arithmetic:integral",
+        "arithmetic:horizontal"
+      ],
+      "proofs": [
+        [
+          63758,
+          63819
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:conormal",
+      "kind": "lemma",
+      "start": 63866,
+      "end": 63886,
+      "labels": [
+        "archimedean:conormal",
+        "archimedean:conormal-cup",
+        "archimedean:conormal-log"
+      ],
+      "refs": [
+        "sec:localization-jump",
+        "localization:residual",
+        "localization:forest",
+        "localization:seam",
+        "archimedean:conormal-cup",
+        "localization:logarithm",
+        "localization:principal",
+        "sec:localization-cochains",
+        "localization:jump",
+        "localization:kummer-log",
+        "localization:polar-trace"
+      ],
+      "proofs": [
+        [
+          63888,
+          64064
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:circle",
+      "kind": "lemma",
+      "start": 64084,
+      "end": 64088,
+      "labels": [
+        "archimedean:circle"
+      ],
+      "refs": [
+        "archimedean:chart",
+        "localization:generated-completion",
+        "localization:depth-tails",
+        "localization:tate-line",
+        "localization:slack",
+        "localization:seam",
+        "archimedean:conormal"
+      ],
+      "proofs": [
+        [
+          64090,
+          64242
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:boundary",
+      "kind": "lemma",
+      "start": 64248,
+      "end": 64252,
+      "labels": [
+        "archimedean:boundary"
+      ],
+      "refs": [
+        "arithmetic:integral",
+        "localization:F3-3",
+        "localization:slack",
+        "archimedean:lifts"
+      ],
+      "proofs": [
+        [
+          64254,
+          64297
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:loose",
+      "kind": "proposition",
+      "start": 64388,
+      "end": 64399,
+      "labels": [
+        "archimedean:loose"
+      ],
+      "refs": [
+        "localization:depth-tails",
+        "diagonal:trace",
+        "localization:unary-fiber",
+        "localization:formal",
+        "localization:short",
+        "localization:residual",
+        "meridian:two-thickness",
+        "arithmetic:kunneth",
+        "localization:principal",
+        "localization:polar-trace",
+        "localization:F8-1"
+      ],
+      "proofs": [
+        [
+          64401,
+          64515
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:pairs",
+      "kind": "lemma",
+      "start": 64544,
+      "end": 64564,
+      "labels": [
+        "archimedean:pairs"
+      ],
+      "refs": [
+        "localization:polar-integral",
+        "archimedean:split",
+        "localization:static",
+        "localization:static-tiny",
+        "localization:gauge-injection",
+        "localization:F2-2",
+        "localization:principal",
+        "localization:F4-2"
+      ],
+      "proofs": [
+        [
+          64566,
+          64701
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:unary",
+      "kind": "proposition",
+      "start": 64733,
+      "end": 64755,
+      "labels": [
+        "archimedean:unary"
+      ],
+      "refs": [
+        "archimedean:programs",
+        "archimedean:layout",
+        "archimedean:lifts",
+        "archimedean:transfer",
+        "archimedean:loose",
+        "archimedean:auxiliary",
+        "archimedean:attached",
+        "archimedean:quotient",
+        "archimedean:window",
+        "archimedean:return",
+        "archimedean:recur"
+      ],
+      "proofs": [
+        [
+          65264,
+          65339
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:simple",
+      "kind": "lemma",
+      "start": 64783,
+      "end": 64792,
+      "labels": [
+        "archimedean:simple"
+      ],
+      "refs": [
+        "localization:leg-price",
+        "arithmetic:operations",
+        "arithmetic:horizontal"
+      ],
+      "proofs": [
+        [
+          64794,
+          64829
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:attached",
+      "kind": "lemma",
+      "start": 64837,
+      "end": 64842,
+      "labels": [
+        "archimedean:attached"
+      ],
+      "refs": [
+        "localization:F2-1"
+      ],
+      "proofs": [
+        [
+          64844,
+          64886
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:transfer",
+      "kind": "proposition",
+      "start": 64963,
+      "end": 64980,
+      "labels": [
+        "archimedean:transfer"
+      ],
+      "refs": [
+        "archimedean:delay",
+        "archimedean:simple",
+        "arithmetic:kunneth",
+        "archimedean:unary",
+        "archimedean:loose",
+        "archimedean:auxiliary",
+        "archimedean:attached",
+        "archimedean:quotient",
+        "archimedean:window",
+        "archimedean:return",
+        "archimedean:recur",
+        "archimedean:lifts"
+      ],
+      "proofs": [
+        [
+          64982,
+          65161
+        ],
+        [
+          65264,
+          65339
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:window",
+      "kind": "lemma",
+      "start": 65173,
+      "end": 65182,
+      "labels": [
+        "archimedean:window"
+      ],
+      "refs": [
+        "arithmetic:operations",
+        "arithmetic:gauges",
+        "localization:release"
+      ],
+      "proofs": [
+        [
+          65184,
+          65262
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:sen",
+      "kind": "lemma",
+      "start": 65378,
+      "end": 65391,
+      "labels": [
+        "archimedean:sen"
+      ],
+      "refs": [
+        "archimedean:programs",
+        "archimedean:transfer",
+        "archimedean:conormal",
+        "archimedean:simple",
+        "localization:F8-1",
+        "localization:F2-2",
+        "archimedean:window"
+      ],
+      "proofs": [
+        [
+          65393,
+          65511
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:halo",
+      "kind": "corollary",
+      "start": 65513,
+      "end": 65526,
+      "labels": [
+        "archimedean:halo"
+      ],
+      "refs": [
+        "archimedean:sen",
+        "sec:archimedean-conormal"
+      ],
+      "proofs": [
+        [
+          65528,
+          65537
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:precision",
+      "kind": "proposition",
+      "start": 65555,
+      "end": 65583,
+      "labels": [
+        "archimedean:precision"
+      ],
+      "refs": [
+        "archimedean:balanced",
+        "archimedean:tests",
+        "archimedean:layout",
+        "archimedean:unary",
+        "archimedean:estimates",
+        "archimedean:sen",
+        "archimedean:displace",
+        "archimedean:fixed-depth",
+        "archimedean:programs",
+        "archimedean:route"
+      ],
+      "proofs": [
+        [
+          67145,
+          67231
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:disk",
+      "kind": "lemma",
+      "start": 65710,
+      "end": 65727,
+      "labels": [
+        "archimedean:disk",
+        "archimedean:nuclear"
+      ],
+      "refs": [
+        "archimedean:rapid"
+      ],
+      "proofs": [
+        [
+          65729,
+          65895
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:fixed-depth",
+      "kind": "lemma",
+      "start": 66880,
+      "end": 66884,
+      "labels": [
+        "archimedean:fixed-depth",
+        "archimedean:capped"
+      ],
+      "refs": [
+        "archimedean:precision",
+        "archimedean:common-word",
+        "archimedean:sen",
+        "archimedean:delay",
+        "archimedean:return",
+        "archimedean:transfer",
+        "archimedean:operand",
+        "archimedean:recur",
+        "archimedean:capped"
+      ],
+      "proofs": [
+        [
+          66886,
+          67009
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:displace",
+      "kind": "lemma",
+      "start": 67052,
+      "end": 67060,
+      "labels": [
+        "archimedean:displace"
+      ],
+      "refs": [
+        "archimedean:return"
+      ],
+      "proofs": [
+        [
+          67062,
+          67143
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:words",
+      "kind": "lemma",
+      "start": 67443,
+      "end": 67455,
+      "labels": [
+        "archimedean:words"
+      ],
+      "refs": [
+        "localization:F7-1",
+        "localization:F7-3",
+        "meridian:stage-limit",
+        "archimedean:screen",
+        "arithmetic:operations",
+        "archimedean:rates",
+        "localization:F8-1"
+      ],
+      "proofs": [
+        [
+          67457,
+          67679
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:kernel",
+      "kind": "lemma",
+      "start": 67707,
+      "end": 67713,
+      "labels": [
+        "archimedean:kernel"
+      ],
+      "refs": [
+        "archimedean:words",
+        "archimedean:precision",
+        "archimedean:unary"
+      ],
+      "proofs": [
+        [
+          67715,
+          67772
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:seed",
+      "kind": "lemma",
+      "start": 67788,
+      "end": 67794,
+      "labels": [
+        "archimedean:seed"
+      ],
+      "refs": [
+        "archimedean:split",
+        "archimedean:words"
+      ],
+      "proofs": [
+        [
+          67796,
+          67827
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:letter",
+      "kind": "lemma",
+      "start": 67847,
+      "end": 67868,
+      "labels": [
+        "archimedean:letter"
+      ],
+      "refs": [
+        "archimedean:pairs",
+        "archimedean:words"
+      ],
+      "proofs": [
+        [
+          67870,
+          67924
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:green",
+      "kind": "proposition",
+      "start": 67935,
+      "end": 67960,
+      "labels": [
+        "archimedean:green"
+      ],
+      "refs": [
+        "archimedean:words",
+        "archimedean:kernel",
+        "archimedean:seed"
+      ],
+      "proofs": [
+        [
+          67962,
+          67977
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:evaluation",
+      "kind": "lemma",
+      "start": 68019,
+      "end": 68035,
+      "labels": [
+        "archimedean:evaluation"
+      ],
+      "refs": [
+        "archimedean:estimates",
+        "archimedean:lifts",
+        "archimedean:betti",
+        "archimedean:balanced"
+      ],
+      "proofs": [
+        [
+          68037,
+          68170
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:diagonal",
+      "kind": "lemma",
+      "start": 68184,
+      "end": 68195,
+      "labels": [
+        "archimedean:diagonal"
+      ],
+      "refs": [
+        "archimedean:words",
+        "archimedean:change-letter",
+        "localization:leg-price",
+        "localization:F2-3",
+        "archimedean:halo"
+      ],
+      "proofs": [
+        [
+          68197,
+          68342
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:pins",
+      "kind": "lemma",
+      "start": 68355,
+      "end": 68361,
+      "labels": [
+        "archimedean:pins"
+      ],
+      "refs": [
+        "archimedean:words",
+        "meridian:stage-limit",
+        "archimedean:diagonal",
+        "archimedean:evaluation"
+      ],
+      "proofs": [
+        [
+          68363,
+          68528
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:comparisons",
+      "kind": "proposition",
+      "start": 68538,
+      "end": 68551,
+      "labels": [
+        "archimedean:comparisons"
+      ],
+      "refs": [
+        "archimedean:seed",
+        "archimedean:letter",
+        "archimedean:green",
+        "archimedean:pins",
+        "archimedean:evaluation",
+        "archimedean:change-letter"
+      ],
+      "proofs": [
+        [
+          68553,
+          68610
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:opening",
+      "kind": "lemma",
+      "start": 68649,
+      "end": 68663,
+      "labels": [
+        "archimedean:opening",
+        "archimedean:two-boundaries"
+      ],
+      "refs": [
+        "diagonal:Tate",
+        "archimedean:words",
+        "localization:polar-trace",
+        "localization:unary-windows",
+        "localization:unary-resolution",
+        "archimedean:unary",
+        "arithmetic:kummer",
+        "archimedean:evaluation",
+        "localization:crossing",
+        "localization:unary-trace",
+        "archimedean:transfer",
+        "archimedean:programs"
+      ],
+      "proofs": [
+        [
+          68665,
+          68773
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:prism",
+      "kind": "lemma",
+      "start": 68801,
+      "end": 68808,
+      "labels": [
+        "archimedean:prism"
+      ],
+      "refs": [
+        "archimedean:seed",
+        "archimedean:words",
+        "meridian:expand",
+        "localization:F7-3",
+        "sec:localization-crossing",
+        "localization:unary-resolution",
+        "archimedean:two-boundaries"
+      ],
+      "proofs": [
+        [
+          68810,
+          68968
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:crossing",
+      "kind": "lemma",
+      "start": 68972,
+      "end": 68984,
+      "labels": [
+        "archimedean:crossing",
+        "archimedean:jump"
+      ],
+      "refs": [
+        "archimedean:comparisons",
+        "archimedean:diagonal",
+        "archimedean:evaluation",
+        "meridian:expand",
+        "archimedean:opening",
+        "archimedean:change-letter",
+        "sec:localization-crossing",
+        "archimedean:prism",
+        "archimedean:jump"
+      ],
+      "proofs": [
+        [
+          68986,
+          69122
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:schur",
+      "kind": "lemma",
+      "start": 69153,
+      "end": 69167,
+      "labels": [
+        "archimedean:schur",
+        "archimedean:schur-point"
+      ],
+      "refs": [
+        "archimedean:nuclear"
+      ],
+      "proofs": [
+        [
+          69169,
+          69229
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:continuation",
+      "kind": "lemma",
+      "start": 69233,
+      "end": 69249,
+      "labels": [
+        "archimedean:continuation"
+      ],
+      "refs": [
+        "archimedean:schur-point",
+        "archimedean:schur",
+        "archimedean:nuclear",
+        "archimedean:disk"
+      ],
+      "proofs": [
+        [
+          69251,
+          69356
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:analytic",
+      "kind": "proposition",
+      "start": 69361,
+      "end": 69382,
+      "labels": [
+        "archimedean:analytic",
+        "archimedean:actual",
+        "archimedean:final-row"
+      ],
+      "refs": [
+        "archimedean:coupon",
+        "archimedean:rates",
+        "archimedean:comparisons",
+        "archimedean:green",
+        "archimedean:continuation",
+        "archimedean:tests",
+        "archimedean:precision",
+        "archimedean:jump",
+        "archimedean:evaluation",
+        "archimedean:disk",
+        "archimedean:final-row",
+        "archimedean:actual"
+      ],
+      "proofs": [
+        [
+          69384,
+          69626
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:symbol",
+      "kind": "proposition",
+      "start": 69785,
+      "end": 69828,
+      "labels": [
+        "archimedean:symbol",
+        "archimedean:polar-trace",
+        "archimedean:trace"
+      ],
+      "refs": [],
+      "proofs": []
+    },
+    {
+      "label": "archimedean:reading",
+      "kind": "proposition",
+      "start": 70572,
+      "end": 70595,
+      "labels": [
+        "archimedean:reading",
+        "archimedean:numerical"
+      ],
+      "refs": [
+        "archimedean:symbol",
+        "localization:finite",
+        "archimedean:analytic",
+        "archimedean:evaluation",
+        "archimedean:rates",
+        "archimedean:tails",
+        "archimedean:actual",
+        "archimedean:numerical"
+      ],
+      "proofs": [
+        [
+          70597,
+          70691
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:insert",
+      "kind": "lemma",
+      "start": 70735,
+      "end": 70746,
+      "labels": [
+        "archimedean:insert"
+      ],
+      "refs": [
+        "archimedean:estimates",
+        "localization:reserve",
+        "localization:creation"
+      ],
+      "proofs": [
+        [
+          70748,
+          70771
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:traverse",
+      "kind": "lemma",
+      "start": 70821,
+      "end": 70838,
+      "labels": [
+        "archimedean:traverse"
+      ],
+      "refs": [
+        "archimedean:numerical",
+        "archimedean:insert",
+        "archimedean:reading",
+        "localization:paid",
+        "localization:blocks",
+        "localization:rooms"
+      ],
+      "proofs": [
+        [
+          70840,
+          70891
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:passive",
+      "kind": "lemma",
+      "start": 71031,
+      "end": 71049,
+      "labels": [
+        "archimedean:passive"
+      ],
+      "refs": [
+        "localization:budgets",
+        "archimedean:traverse",
+        "localization:reserve",
+        "archimedean:insert"
+      ],
+      "proofs": [
+        [
+          71051,
+          71113
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:terminal",
+      "kind": "lemma",
+      "start": 71208,
+      "end": 71220,
+      "labels": [
+        "archimedean:terminal"
+      ],
+      "refs": [
+        "localization:peel",
+        "localization:pair-coordinates",
+        "localization:F3-1",
+        "localization:F3-2",
+        "localization:chord",
+        "localization:pair-window",
+        "localization:budgets",
+        "localization:paid",
+        "localization:returns",
+        "localization:vertical",
+        "localization:signal"
+      ],
+      "proofs": [
+        [
+          71222,
+          71325
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:matching",
+      "kind": "theorem",
+      "start": 71359,
+      "end": 71363,
+      "labels": [
+        "archimedean:matching"
+      ],
+      "refs": [
+        "archimedean:rank-gap",
+        "archimedean:guard",
+        "archimedean:guarded",
+        "localization:blocks",
+        "localization:rooms",
+        "archimedean:discard",
+        "archimedean:terminal"
+      ],
+      "proofs": [
+        [
+          71754,
+          71803
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:span",
+      "kind": "lemma",
+      "start": 71380,
+      "end": 71391,
+      "labels": [
+        "archimedean:span"
+      ],
+      "refs": [
+        "arithmetic:residual-density"
+      ],
+      "proofs": [
+        [
+          71393,
+          71429
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:discard",
+      "kind": "lemma",
+      "start": 71525,
+      "end": 71533,
+      "labels": [
+        "archimedean:discard"
+      ],
+      "refs": [
+        "archimedean:terminal",
+        "archimedean:span",
+        "localization:discard",
+        "localization:blocks",
+        "archimedean:passive",
+        "localization:rooms"
+      ],
+      "proofs": [
+        [
+          71535,
+          71569
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:guard",
+      "kind": "lemma",
+      "start": 71626,
+      "end": 71634,
+      "labels": [
+        "archimedean:guard",
+        "archimedean:coordinates"
+      ],
+      "refs": [
+        "archimedean:insert",
+        "localization:small",
+        "localization:rooms",
+        "archimedean:span",
+        "localization:blocks",
+        "archimedean:coordinates"
+      ],
+      "proofs": [
+        [
+          71636,
+          71750
+        ]
+      ]
+    },
+    {
+      "label": "archimedean:cycle",
+      "kind": "lemma",
+      "start": 71842,
+      "end": 71850,
+      "labels": [
+        "archimedean:cycle",
+        "archimedean:cycle-trace"
+      ],
+      "refs": [
+        "archimedean:trace",
+        "archimedean:cycle-trace"
+      ],
+      "proofs": [
+        [
+          71852,
+          71878
+        ]
+      ]
+    }
+  ],
+  "unresolvedRefs": [
+    "sec:arithmetic-complex-cup",
+    "arithmetic:reenter",
+    "arithmetic:forward",
+    "arithmetic:marker-horizontal",
+    "arithmetic:marker-volume",
+    "arithmetic:cover-height",
+    "arithmetic:cover-equations",
+    "arithmetic:cover-q",
+    "arithmetic:cover-cost",
+    "arithmetic:cover-radius",
+    "arithmetic:cover-volume",
+    "arithmetic:cover-kernel",
+    "arithmetic:cover-cone",
+    "arithmetic:budget",
+    "sec:arithmetic-strict",
+    "arithmetic:calculus",
+    "arithmetic:cornerform",
+    "arithmetic:local-arch",
+    "arithmetic:corner-cohomology",
+    "arithmetic:coherent",
+    "arithmetic:global-mask",
+    "arithmetic:bin",
+    "archimedean:rank-gap",
+    "archimedean:guarded",
+    "localization:F3-1",
+    "localization:F3-2",
+    "localization:local-labels",
+    "localization:wind",
+    "localization:F4-2",
+    "localization:F2-2",
+    "localization:F2-1",
+    "localization:gaps",
+    "localization:local-edge",
+    "sec:localization-crossing",
+    "localization:trace-triangle",
+    "localization:F4-1",
+    "localization:F1-2",
+    "localization:F2-3",
+    "localization:funded",
+    "localization:F6-1",
+    "localization:parts",
+    "localization:F5-4",
+    "localization:F6-3",
+    "localization:sample-order",
+    "localization:F3-3",
+    "localization:X5-1",
+    "localization:F6-4",
+    "localization:X4-1",
+    "localization:X2-2",
+    "localization:F6-5",
+    "localization:F6-2",
+    "localization:X3-1",
+    "localization:X3-3",
+    "sec:localization-sections",
+    "sec:localization-cochains",
+    "localization:X4-2",
+    "sec:localization-forest",
+    "arithmetic:estimate",
+    "archimedean:tails",
+    "archimedean:dual-ext",
+    "sec:localization-jump",
+    "archimedean:matrix",
+    "archimedean:change-letter",
+    "diagonal:Tate",
+    "archimedean:auxiliary",
+    "archimedean:quotient",
+    "arithmetic:body",
+    "arithmetic:volume-pair",
+    "diagonal:parts",
+    "diagonal:powers",
+    "diagonal:move",
+    "archimedean:layout",
+    "archimedean:screen",
+    "archimedean:split",
+    "sec:archimedean-conormal",
+    "archimedean:route",
+    "archimedean:common-word",
+    "archimedean:operand",
+    "archimedean:lambda"
+  ],
+  "externalCitationKeysInProofSpan": [
+    "Converse",
+    "archimedeanDupont",
+    "Mixed",
+    "Signed",
+    "Heights",
+    "Density",
+    "Leading",
+    "localSilverman",
+    "Artin",
+    "S3",
+    "S2",
+    "independenceChen",
+    "arcJensen",
+    "arcGottlieb",
+    "archimedeanChords",
+    "edgesDM"
+  ],
+  "sections": [
+    {
+      "line": 61870,
+      "title": "\\section{Logarithmic coefficients at infinity}"
+    },
+    {
+      "line": 62015,
+      "title": "\\section{Systems with a basis of comparison columns}"
+    },
+    {
+      "line": 62372,
+      "title": "\\section{Exact equations and analytic precision}"
+    },
+    {
+      "line": 63665,
+      "title": "\\section{The compact comparison at one variable}"
+    },
+    {
+      "line": 64707,
+      "title": "\\section{Using the period columns with prescribed estimates}"
+    },
+    {
+      "line": 65541,
+      "title": "\\section{Primitives for a simultaneous list of periods}"
+    },
+    {
+      "line": 67237,
+      "title": "\\section{A relative lift for the complex logarithmic derivative}"
+    },
+    {
+      "line": 67981,
+      "title": "\\section{Reading the lift on the real path}"
+    },
+    {
+      "line": 68616,
+      "title": "\\section{Opening an Euler factor on the real path}"
+    },
+    {
+      "line": 69126,
+      "title": "\\section{Continuing the arithmetic identity to zero}"
+    },
+    {
+      "line": 69640,
+      "title": "\\section{Matched pairs in complex logarithmic coefficients}"
+    },
+    {
+      "line": 70499,
+      "title": "\\section{Testing a polynomial at the actual comparison}"
+    },
+    {
+      "line": 70695,
+      "title": "\\section{From a numerical zero to an energy kernel}"
+    },
+    {
+      "line": 71329,
+      "title": "\\section{Varying the transports of a vanishing relation}"
+    },
+    {
+      "line": 71809,
+      "title": "\\section{Recovering the characters by adjacent transpositions}"
+    }
+  ]
+}
