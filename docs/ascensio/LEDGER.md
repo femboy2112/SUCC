@@ -822,3 +822,22 @@ near-threshold compatibility as infinite rational lock. OPEN native
 diagonal identification or source-sensitive exclusion of the two-place
 limit split; Collatz, cycles, OT-08 and physical ER=EPR remain open.
 All carry retained, including exact finite witnesses and aliases.
+
+### PRINCIPIA DENOMINATORIS PRIMITIVI (2026-12-31)
+
+Additive #1229 child. PROVED exact cyclic bipolar denominator
+module order 3^i, paid carry extension and deterministic quotient
+trit, inverse integer suffix credit equals canceled 3-depth.
+PROVED fixed-origin primitive-relative price exponential gap
+(3/4)^i, full pole 2^-i, joint (3/8)^i; capped rational lattice
+relative price bound and polynomial thresholds. PROVED restored
+full-pole price P_i Pi_i/H_i=Q_i Pi_i recovers AC nonrepeat
+pressure criterion; exact marked RZ relative price/refined
+residue screen, removed debt and finite nonzero residue return
+horizon, full-order clocks distinct. REFUTED finite raw capacity
+by root and every raw word, independent input necessity by
+deterministic extension, projected letter decoder by two native
+paths to 5; moving source arbitrary integer cancellation. OPEN
+native diagonal identification or source-sensitive suffix-credit
+constraint, nonrepeat exclusion, cycles, Collatz, OT-08, physical
+ER=EPR. All earlier marked carry retained.
