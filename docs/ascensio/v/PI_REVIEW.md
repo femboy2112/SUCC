@@ -76,7 +76,7 @@ Let \(B_\delta\) use the old charge with partners restricted by \(\|k(U_{m+H}-U_
 \log Q+\log(1+\epsilon_X).
 \]
 
-Every schedule with \(\log(1/\delta_X)=o(\log M)\) preserves the normalized full OT-08 condition. For example \(Q=\lceil\log M\rceil\) is admissible at large \(M\). If the already removed RD classes have averaged log charge \(o(\log M)\) at the original normalization, their aperture intersection does as well by monotonicity. For each start the inequality \(\log(1+x+y)\le\log(1+x)+\log(1+y)\) then shows that the aperture residual alone is sufficient and necessary for the same normalized condition. Check the original removal estimates and their quantifiers before making this substitution. [RD-10 on its pinned branch](https://github.com/femboy2112/SUCC/blob/f4fcdb71b9d9cd73b88fc361f8aa7669acbb0c54/research/2026-12-31/principia_realizationis_defectus/CLAIMS.md#L18)
+Every schedule with \(\log(1/\delta_X)=o(\log M)\) preserves the normalized full OT-08 condition. For example \(Q=\lceil\log M\rceil\) is admissible at large \(M\). If the already removed RD classes have averaged log charge \(o(\log M)\) at the original normalization, their aperture intersection does as well by monotonicity. For each start the inequality \(\log(1+x+y)\le\log(1+x)+\log(1+y)\) then shows that the aperture residual alone is sufficient and necessary for the same normalized condition. Check the original removal estimates and their quantifiers before making this substitution. [RD-10 on its pinned branch](https://github.com/femboy2112/SUCC/blob/f4fcdb71b9d9cd73b88fc361f8aa7669acbb0c54/research/2026-12-31/principia_realizationis_defectus/CLAIMS.md#L17)
 
 ## Controls and remaining estimate
 
