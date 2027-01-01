@@ -1,0 +1,146 @@
+{
+ "256": {
+  "actual": {
+   "K": 32,
+   "raw": 0,
+   "proximity_counts": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "runs": 0,
+   "maxrun": 0,
+   "thin_run_tails": [
+    0,
+    0,
+    0
+   ],
+   "upper_scores": [
+    {
+     "j": 1,
+     "full_square_upper": 256,
+     "ambiguous_bins": 0
+    },
+    {
+     "j": 2,
+     "full_square_upper": 256,
+     "ambiguous_bins": 0
+    },
+    {
+     "j": 3,
+     "full_square_upper": 256,
+     "ambiguous_bins": 0
+    }
+   ],
+   "hit_tests": 480
+  },
+  "lock": {
+   "K": 32,
+   "raw": 480,
+   "proximity_counts": [
+    480,
+    480,
+    480,
+    480
+   ],
+   "runs": 160,
+   "maxrun": 5,
+   "thin_run_tails": [
+    320,
+    192,
+    96
+   ],
+   "upper_scores": [
+    {
+     "j": 1,
+     "full_square_upper": 2048,
+     "ambiguous_bins": 0
+    },
+    {
+     "j": 2,
+     "full_square_upper": 2048,
+     "ambiguous_bins": 0
+    },
+    {
+     "j": 3,
+     "full_square_upper": 2048,
+     "ambiguous_bins": 0
+    }
+   ],
+   "hit_tests": 480
+  }
+ },
+ "512": {
+  "actual": {
+   "K": 32,
+   "raw": 0,
+   "proximity_counts": [
+    2,
+    0,
+    0,
+    0
+   ],
+   "runs": 2,
+   "maxrun": 1,
+   "thin_run_tails": [
+    0,
+    0,
+    0
+   ],
+   "upper_scores": [
+    {
+     "j": 1,
+     "full_square_upper": 512,
+     "ambiguous_bins": 0
+    },
+    {
+     "j": 2,
+     "full_square_upper": 512,
+     "ambiguous_bins": 0
+    },
+    {
+     "j": 3,
+     "full_square_upper": 512,
+     "ambiguous_bins": 0
+    }
+   ],
+   "hit_tests": 2912
+  },
+  "lock": {
+   "K": 32,
+   "raw": 2912,
+   "proximity_counts": [
+    2912,
+    2912,
+    2912,
+    2912
+   ],
+   "runs": 416,
+   "maxrun": 13,
+   "thin_run_tails": [
+    2496,
+    2112,
+    1760
+   ],
+   "upper_scores": [
+    {
+     "j": 1,
+     "full_square_upper": 8192,
+     "ambiguous_bins": 0
+    },
+    {
+     "j": 2,
+     "full_square_upper": 8192,
+     "ambiguous_bins": 0
+    },
+    {
+     "j": 3,
+     "full_square_upper": 8192,
+     "ambiguous_bins": 0
+    }
+   ],
+   "hit_tests": 2912
+  }
+ }
+}

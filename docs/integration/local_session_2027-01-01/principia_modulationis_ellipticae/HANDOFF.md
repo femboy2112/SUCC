@@ -1,0 +1,9 @@
+# Integration handoff — after Leah authorizes and Ascensio integration stabilizes
+
+1. Reconfirm repo main, AGENTS.md and pinned ancestors. Preserve ELLIPTICA SPECTRALIS (#309 exact sources, sign erratum) rather than creating duplicate incompatible CM/solenoid implementations. Reconcile IC private packet if/when its ancestry is landed.
+2. Bring the local ME packet into a new research directory, not touching historical sources. Use standard library probe.py as independent arithmetic replay against the current native compiler, carrier and RZ APIs. Keep original raw/completed status separately; reject missing orientation/denominator/carry.
+3. Formalize source atom inverse-cover conditional shape rigidity, finite Gaussian reduction/Smith forms, Haar shell comparison and integer-rail primitive multiplicity before any global claim. Reuse existing elliptic solenoid, Gaussian and TLICA source machinery.
+4. Add a paid two-lane floor/seam API and report the sum quotient's kernel-coset allocations at native lag mask, not a free sampled transverse phase. Preserve the old native scalar RZ result, distinguish raw and completed, and compare against actual source aliases. Add sum/contrast/recovery deck bit and shear-gauge adversaries.
+5. Implement a calibrated Weil pairing verification on chosen available torsion bases only if field access exists. State whether a result is classical theorem application, exact coordinate check, direct computation, or unavailable. No inference from bad reduction at 2 or finite point counts into physical curvature.
+6. Investigate a separate source-forced bound of nonzero transverse kernel-coset pressure. Include diagonal-counting obstruction to normalized all-pair joint estimates. Require a genuine new bound rather than equivalent collision count. If unresolved, record exact missing edge.
+7. Run repo-required provenance, catalog generation and validation, verify statuses. No automatic publish/merge presumed by this handoff.

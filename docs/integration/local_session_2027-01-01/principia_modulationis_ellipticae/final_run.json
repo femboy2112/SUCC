@@ -1,0 +1,291 @@
+{
+  "status": "PASS",
+  "counts": {
+    "gaussian_digit_carry_cases": 3528,
+    "primitive_character_multiset_cases": 180,
+    "full_gaussian_primitive_shell_cases": 254,
+    "exact_two_sheet_haar_parseval_cases": 127,
+    "sum_rotated_contrast_residues": 87380,
+    "finite_curve_point_cm_checks": 3728,
+    "finite_component_character_pairs": 8192,
+    "literal_bbp_two_lane_ticks_in_four_replays": 384,
+    "literal_bbp_marked_pairs": 566
+  },
+  "mutation_controls": {
+    "drop_lane_changes_original_force": true,
+    "cyclic_four_refuted": true,
+    "sum_quotient_noninjective": true,
+    "two_chiral_reads_need_deck_bit": true,
+    "positive_twist_changes_finite_count": true,
+    "omitting_seam_changes_actual_word": true,
+    "joint_equality_is_not_sum_equality": true
+  },
+  "compiler": {
+    "C": [
+      "0",
+      "-1/8",
+      "0",
+      "-1/16",
+      "0",
+      "-1/32",
+      "0",
+      "-1/64"
+    ],
+    "D": [
+      "1/4",
+      "1/8",
+      "0",
+      "-1/16",
+      "-1/16",
+      "-1/32",
+      "0",
+      "1/64"
+    ]
+  },
+  "finite_fields": [
+    {
+      "p": 3,
+      "base_points": 4,
+      "extension": true,
+      "points": 16,
+      "chi_Tminus": -1,
+      "T0_is_double": false,
+      "rational_pi_kernel_sizes": [
+        2,
+        4,
+        8,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "p": 5,
+      "base_points": 8,
+      "extension": false,
+      "points": 8,
+      "chi_Tminus": 1,
+      "T0_is_double": true,
+      "rational_pi_kernel_sizes": [
+        2,
+        4,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "p": 7,
+      "base_points": 8,
+      "extension": true,
+      "points": 64,
+      "chi_Tminus": -1,
+      "T0_is_double": false,
+      "rational_pi_kernel_sizes": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ]
+    },
+    {
+      "p": 11,
+      "base_points": 12,
+      "extension": true,
+      "points": 144,
+      "chi_Tminus": -1,
+      "T0_is_double": false,
+      "rational_pi_kernel_sizes": [
+        2,
+        4,
+        8,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "p": 13,
+      "base_points": 8,
+      "extension": false,
+      "points": 8,
+      "chi_Tminus": 1,
+      "T0_is_double": true,
+      "rational_pi_kernel_sizes": [
+        2,
+        4,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "p": 17,
+      "base_points": 16,
+      "extension": false,
+      "points": 16,
+      "chi_Tminus": 1,
+      "T0_is_double": true,
+      "rational_pi_kernel_sizes": [
+        2,
+        4,
+        8,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "p": 19,
+      "base_points": 20,
+      "extension": true,
+      "points": 400,
+      "chi_Tminus": -1,
+      "T0_is_double": false,
+      "rational_pi_kernel_sizes": [
+        2,
+        4,
+        8,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "p": 29,
+      "base_points": 40,
+      "extension": false,
+      "points": 40,
+      "chi_Tminus": 1,
+      "T0_is_double": true,
+      "rational_pi_kernel_sizes": [
+        2,
+        4,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "p": 31,
+      "base_points": 32,
+      "extension": true,
+      "points": 1024,
+      "chi_Tminus": -1,
+      "T0_is_double": false,
+      "rational_pi_kernel_sizes": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ]
+    },
+    {
+      "p": 37,
+      "base_points": 40,
+      "extension": false,
+      "points": 40,
+      "chi_Tminus": 1,
+      "T0_is_double": true,
+      "rational_pi_kernel_sizes": [
+        2,
+        4,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "p": 41,
+      "base_points": 32,
+      "extension": false,
+      "points": 32,
+      "chi_Tminus": 1,
+      "T0_is_double": true,
+      "rational_pi_kernel_sizes": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        32
+      ]
+    },
+    {
+      "p": 43,
+      "base_points": 44,
+      "extension": true,
+      "points": 1936,
+      "chi_Tminus": -1,
+      "T0_is_double": false,
+      "rational_pi_kernel_sizes": [
+        2,
+        4,
+        8,
+        16,
+        16,
+        16
+      ]
+    }
+  ],
+  "actual_sum_collision_witnesses": [
+    {
+      "k": 4,
+      "a": 3,
+      "b": 16,
+      "z": [
+        25572617290405305641,
+        -83524772955022275513
+      ],
+      "x": -57952155664616969872
+    },
+    {
+      "k": 4,
+      "a": 6,
+      "b": 11,
+      "z": [
+        24387925054986,
+        -79655354785530
+      ],
+      "x": -55267429730544
+    },
+    {
+      "k": 4,
+      "a": 7,
+      "b": 14,
+      "z": [
+        99893035918515189,
+        -326268643140110421
+      ],
+      "x": -226375607221595232
+    },
+    {
+      "k": 4,
+      "a": 8,
+      "b": 14,
+      "z": [
+        99893030336556804,
+        -326268624908429188
+      ],
+      "x": -226375594571872384
+    },
+    {
+      "k": 4,
+      "a": 9,
+      "b": 14,
+      "z": [
+        99892941025222649,
+        -326268333201529465
+      ],
+      "x": -226375392176306816
+    }
+  ]
+}
