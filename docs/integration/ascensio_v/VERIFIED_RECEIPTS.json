@@ -1,0 +1,857 @@
+{
+  "archives": [
+    {
+      "compressed_bytes": 878850,
+      "compressed_digest_evidence": "checksum parts",
+      "compressed_sha256": "1d466148e07ec7a22ff241c1ef7f4bf605bf277c7f2738afc5ca5fdc42f6eeb8",
+      "head": "24c56ff02888738c8f394caacff51f2a33202be1",
+      "packed_json_sha256": null,
+      "parts": 4,
+      "path": "research/2026-12-31/principia_geometriae_inferentiae/selected_holdout.json.gz",
+      "pr": 1207,
+      "raw_bytes": 3447505,
+      "raw_sha256": "56718edc427852feaee105a6c00072a85378cd0e9c01f02fc63febadff58c755",
+      "receipt_path": "research/2026-12-31/principia_geometriae_inferentiae/RECEIPT.json"
+    },
+    {
+      "compressed_bytes": 1696800,
+      "compressed_digest_evidence": "checksum parts",
+      "compressed_sha256": "8ef77c9fbdddf4b3643a4be2cc127bd5a27c46a85848b1e996d745bda9a12782",
+      "head": "9f02d4de5a6903310a9ccf65b78f3d7aa48fbe64",
+      "packed_json_sha256": null,
+      "parts": 8,
+      "path": "research/2026-12-31/principia_identificationis_causalis/native_m8.json.xz",
+      "pr": 1209,
+      "raw_bytes": 10853312,
+      "raw_sha256": "d982349fc25cd00d9993af2373a35e1d179d419c190c75bc62efc44a8f112d18",
+      "receipt_path": "research/2026-12-31/principia_identificationis_causalis/RECEIPT.json"
+    },
+    {
+      "compressed_bytes": 408605,
+      "compressed_digest_evidence": "checksum parts",
+      "compressed_sha256": "a5765cbad263d7fb827beac591bcf0394e98ed48efff8cfac969d8f7de1ccd75",
+      "head": "332e7dc292118d970553e4ee99bf849515eae220",
+      "packed_json_sha256": null,
+      "parts": 5,
+      "path": "research/2026-12-31/principia_decodificationis_bipolaris/carry.json.gz",
+      "pr": 1211,
+      "raw_bytes": 6051947,
+      "raw_sha256": "30fd6395c1d4b62f08c68d98ce1219c8f24a8069d56436c72af721913e6f8f9a",
+      "receipt_path": "research/2026-12-31/principia_decodificationis_bipolaris/RECEIPT.json"
+    },
+    {
+      "compressed_bytes": 1059852,
+      "compressed_digest_evidence": "aggregate and checksum parts",
+      "compressed_sha256": "4a1296417007128fe16217571bdf89640ff02a155b92ac6e1e5201cb304356a4",
+      "head": "5ad47f224f8a3ed146e6b938a7c066f73233298d",
+      "packed_json_sha256": null,
+      "parts": 12,
+      "path": "research/2026-12-31/principia_completionis_spectralis/carry.json.gz",
+      "pr": 1213,
+      "raw_bytes": 9152633,
+      "raw_sha256": "2a7e76311ef880f0a7416d4cd2f9d5c48578f30cdeb02fff4b2e0d3ef8b94037",
+      "receipt_path": "research/2026-12-31/principia_completionis_spectralis/RECEIPT.json"
+    },
+    {
+      "compressed_bytes": 58964,
+      "compressed_digest_evidence": "aggregate and checksum parts",
+      "compressed_sha256": "9372ad20a380a4f7690abc15afe51f90753b024e5c3b356f66e46e256aa91ceb",
+      "head": "c2177e46bed420cc04a03690b6435f311993d127",
+      "packed_json_sha256": null,
+      "parts": 2,
+      "path": "research/2026-12-31/principia_identitatis_spectralis/carry.b64",
+      "pr": 1214,
+      "raw_bytes": 770402,
+      "raw_sha256": "17a59dd029663417c6cc490d13d1c33ce8273ddec1b72e7a19e672ec5ff9ebec",
+      "receipt_path": "research/2026-12-31/principia_identitatis_spectralis/RECEIPT.json"
+    },
+    {
+      "compressed_bytes": 213519,
+      "compressed_digest_evidence": "aggregate and checksum parts",
+      "compressed_sha256": "2d79956743bbe8b24030f90291867b15e613d795bd450750851d509b286f3098",
+      "head": "ac0e02f001a8a1bc3eeb7fde1b0c8484b3442abc",
+      "packed_json_sha256": null,
+      "parts": 5,
+      "path": "research/2026-12-31/principia_conservationis_spectralis/carry.b64",
+      "pr": 1216,
+      "raw_bytes": 1003578,
+      "raw_sha256": "461e809ab3af934809c6815758ab3b71765a4241fbe8916a145bc7ec66f7f716",
+      "receipt_path": "research/2026-12-31/principia_conservationis_spectralis/RECEIPT.json"
+    },
+    {
+      "compressed_bytes": 199773,
+      "compressed_digest_evidence": "aggregate and checksum parts",
+      "compressed_sha256": "97a7f965e1f795cbd05d6fe124bed72e6a04f96423bfee5eca3b6c3b6f92e8b9",
+      "head": "cce722f9a8733a61c6fbe61c363e96ea58c95a88",
+      "packed_json_sha256": null,
+      "parts": 5,
+      "path": "research/2026-12-31/principia_rigiditatis_adelicae/carry.b64",
+      "pr": 1218,
+      "raw_bytes": 933542,
+      "raw_sha256": "18709e06a8da953efb95e656b54412440ec379366c37c553fb5a0580e9cc0066",
+      "receipt_path": "research/2026-12-31/principia_rigiditatis_adelicae/RECEIPT.json"
+    },
+    {
+      "compressed_bytes": 160250,
+      "compressed_digest_evidence": "aggregate and checksum parts",
+      "compressed_sha256": "65d8cd3d146eab94621e3932d64c02c6e817ecbabd6960c0649c5afbad94c21e",
+      "head": "de2a854b0f76e14ec0b1357d2e988c2882f4ff72",
+      "packed_json_sha256": null,
+      "parts": 4,
+      "path": "research/2026-12-31/principia_clausurae_spectralis/carry.b64",
+      "pr": 1220,
+      "raw_bytes": 1188540,
+      "raw_sha256": "5470b04290a985842419df46a4f028c608c8f9714c8df9b4b5ebb10ab6f2db86",
+      "receipt_path": "research/2026-12-31/principia_clausurae_spectralis/RECEIPT.json"
+    },
+    {
+      "compressed_bytes": 1086370,
+      "compressed_digest_evidence": "aggregate and checksum parts",
+      "compressed_sha256": "93bad1ff02e9e4c3d7e7c803a906ae3870f7f399e1cd82c96269eb62af4fb52b",
+      "head": "f4fcdb71b9d9cd73b88fc361f8aa7669acbb0c54",
+      "packed_json_sha256": "97ed9e487320e5634a9d1f2da0aa48cb7f25c24ef3c3b70f7643109cd16d107f",
+      "parts": 16,
+      "path": "research/2026-12-31/principia_realizationis_defectus/carry.b64",
+      "pr": 1224,
+      "raw_bytes": 19608554,
+      "raw_sha256": "52ddb93493bb6526aaf09f32ef340d76e911d032d19c30c8f6857fe95ccfea54",
+      "receipt_path": "research/2026-12-31/principia_realizationis_defectus/RECEIPT.json"
+    },
+    {
+      "compressed_bytes": 373842,
+      "compressed_digest_evidence": "aggregate and checksum parts",
+      "compressed_sha256": "50d8c467bf0079f3d4a455266ee848375daaede1d14c9c64e1f9bb7d4b081673",
+      "head": "5640604fb84809861f0f5277914678681ac5b620",
+      "packed_json_sha256": null,
+      "parts": 8,
+      "path": "research/2026-12-31/principia_terminorum_virtualium/carry.b64",
+      "pr": 1227,
+      "raw_bytes": 1143943,
+      "raw_sha256": "fab9fdd677430c259ac750f69b4a07742f2505712e30d59edbf46eb663334208",
+      "receipt_path": "research/2026-12-31/principia_terminorum_virtualium/RECEIPT.json"
+    },
+    {
+      "compressed_bytes": 1126138,
+      "compressed_digest_evidence": "aggregate and checksum parts",
+      "compressed_sha256": "ad51169b91785be6e7e6010316370e147dfecb4ed07b23d3f415bdede297a63e",
+      "head": "a26a75765a61fc90f106748bd5f05d8903f09304",
+      "packed_json_sha256": null,
+      "parts": 24,
+      "path": "research/2026-12-31/principia_implicationis_virtualis/carry.b64",
+      "pr": 1230,
+      "raw_bytes": 6691456,
+      "raw_sha256": "ca338c3bc0734a985a2bf16764aeb072e3c6e07189fe11b6412d629a85453022",
+      "receipt_path": "research/2026-12-31/principia_implicationis_virtualis/RECEIPT.json"
+    }
+  ],
+  "manifests": [
+    {
+      "files": 10,
+      "head": "757457110f1c16fc24a16e255fead2949ce7b6e4",
+      "manifest_sha256": "98e40218d1351b352bce417dcee8357107c4c499b129a5f162845c1f5591d24e",
+      "path": "research/2026-12-27/principia_quarticae_causalis/SHA256SUMS",
+      "pr": 1147
+    },
+    {
+      "files": 9,
+      "head": "61ad633498eef9f91140d938247fdfa2faf1c008",
+      "manifest_sha256": "8d4dc223da99181946a9ad33e8b43fab0fc98b10213592bfe626752f7aad7698",
+      "path": "research/2026-12-27/principia_coercivitatis_quarticae/SHA256SUMS",
+      "pr": 1150
+    },
+    {
+      "files": 9,
+      "head": "aca7719f02f743898dd315e803325955f0e061ad",
+      "manifest_sha256": "9803fb72a90d288a7b0242ee025840d859e2c0eb0e368609a4188ef930424f78",
+      "path": "research/2026-12-27/principia_diagrammatum_virtualium/SHA256SUMS",
+      "pr": 1152
+    },
+    {
+      "files": 9,
+      "head": "c445a2a014304dad90b77685015ee92fa87ae143",
+      "manifest_sha256": "b427529bdc5a821d9b9bcf7770431e8ccb7d070a12165103bd71fb01eba478d6",
+      "path": "research/2026-12-27/principia_conservationis_trinitariae/SHA256SUMS",
+      "pr": 1154
+    },
+    {
+      "files": 9,
+      "head": "ea8a615293824ddc130e2b6c4d44bbfb312003a1",
+      "manifest_sha256": "c65c23c0d61e837b6da855e7b434c497a67976778033eb449c25a33de102de9e",
+      "path": "research/2026-12-27/principia_fluxus_trinitarii/SHA256SUMS",
+      "pr": 1155
+    },
+    {
+      "files": 9,
+      "head": "05ad08b71664a25a7622c2653a240071eb72415d",
+      "manifest_sha256": "27568a3385af11de922cf6e7ffc68ca97473b0f12874d1e4c2a75fa450c33014",
+      "path": "research/2026-12-27/principia_scalarum_bipolarium/SHA256SUMS",
+      "pr": 1156
+    },
+    {
+      "files": 8,
+      "head": "be16bfbd56c77619bb5f54def4f7f15fb6714a69",
+      "manifest_sha256": "16b0597b4a9395ed7d7ab76de255395034755a544144f3d11133f84e0d1389a5",
+      "path": "research/2026-12-27/principia_reticuli_pascaliani/SHA256SUMS",
+      "pr": 1157
+    },
+    {
+      "files": 8,
+      "head": "2723ebf04b352b906e980fb95dce0251319c27f8",
+      "manifest_sha256": "2ea2c4c5d3d0e64828f8a6237e1fdf9a7dbf5ea22924cc2077a95c8d586a37be",
+      "path": "research/2026-12-27/principia_solenoidis_fibonacciani/SHA256SUMS",
+      "pr": 1158
+    },
+    {
+      "files": 8,
+      "head": "a342333c5482f41d7ecd2e5d874eb810292619b1",
+      "manifest_sha256": "872a5398930ffea884712afbd1b38a2fd9794acb188c5c02f6cb6bad98895014",
+      "path": "research/2026-12-27/principia_geometriae_pisotianae_adelicae/SHA256SUMS",
+      "pr": 1159
+    },
+    {
+      "files": 8,
+      "head": "20432c63d52233c048c4c4156003a5c736a0f23f",
+      "manifest_sha256": "aa800c9bf075f30b49240f86f7693da728466074edcc893d35f314def79254cd",
+      "path": "research/2026-12-27/principia_mensurae_continuae/SHA256SUMS",
+      "pr": 1160
+    },
+    {
+      "files": 10,
+      "head": "63ad984011ffe18940cdc5d719256dbf80535e53",
+      "manifest_sha256": "3246a2e4f86052d433756cff8f0e11beeaab45627f7d24859cb2d6a30c7f6bc2",
+      "path": "research/2026-12-27/principia_exhaustionis_spectralis/SHA256SUMS",
+      "pr": 1161
+    },
+    {
+      "files": 8,
+      "head": "b119836f8e6c7b883ba055cfc390c3f83e6f2c95",
+      "manifest_sha256": "04f77579093529cd13ede0871d78d777cedd7220ca9db09ad8ce3b38125a02d6",
+      "path": "research/2026-12-27/principia_innovationis_pisotianae/SHA256SUMS",
+      "pr": 1162
+    },
+    {
+      "files": 8,
+      "head": "bf25155f1bd776f197b24ecd3c6c61cce9266a4c",
+      "manifest_sha256": "8030d12940bbac750997f04b9178223cd7c7a3f49ef0fa1a20a7e86b8cc71d27",
+      "path": "research/2026-12-28/principia_evaporationis_arithmeticae/SHA256SUMS",
+      "pr": 1163
+    },
+    {
+      "files": 7,
+      "head": "3f2cf4de8515416bad960d564e7b88f24a334336",
+      "manifest_sha256": "57184083c36062131cd8215f63f8033faad7c513aaf82b21a1f0a5bd8c0c9b36",
+      "path": "research/2026-12-28/operation_talisman/SHA256SUMS",
+      "pr": 1164
+    },
+    {
+      "files": 6,
+      "head": "3c90897bc85f5c1de16e27f3f30d3e207cf7a145",
+      "manifest_sha256": "e699abe4c6420af4c737815f7d1943a349b4fff7aa5430f7a7748f59ce28186b",
+      "path": "research/2026-12-28/principia_rigiditatis_extensionis/SHA256SUMS",
+      "pr": 1165
+    },
+    {
+      "files": 6,
+      "head": "345a6b023fdc09d04c2b4d6e1db69327b2312b53",
+      "manifest_sha256": "ce48ac04fde35dbb6e576ffc817135564eb11b57d0e80a8425245a9e15d05353",
+      "path": "research/2026-12-28/principia_memoriae_transversalis/SHA256SUMS",
+      "pr": 1166
+    },
+    {
+      "files": 6,
+      "head": "fbda07ca03e58a9967eef2e5f2a38ba52803e3d5",
+      "manifest_sha256": "fc9bd9da886ff52b776289d8d228f43df41e7be7596af83b39808d98a05b8782",
+      "path": "research/2026-12-28/principia_tensoris_causalis/SHA256SUMS",
+      "pr": 1167
+    },
+    {
+      "files": 6,
+      "head": "df540196a20860489e368a0da9bb27af3412f98d",
+      "manifest_sha256": "4be14f55e7d1c2d2119ad6a50b733f4f66be6168627a7f4562fea1bfcbaa83cc",
+      "path": "research/2026-12-28/principia_rigiditatis_longitudinalis/SHA256SUMS",
+      "pr": 1168
+    },
+    {
+      "files": 6,
+      "head": "4cde87c2b5e70af23279ca1a1c7fba2fa9785564",
+      "manifest_sha256": "05db6a9089b7036bdd31d22761a2ed9429f589d027c802569ee2f0f1ef6c0be0",
+      "path": "research/2026-12-28/principia_conservationis_historiae/SHA256SUMS",
+      "pr": 1169
+    },
+    {
+      "files": 9,
+      "head": "5d7b4d23d1010a6cbd6ca7cd6cdb334b0c92d286",
+      "manifest_sha256": "f0e647ba649310e9ce3e8d08b918b89c9e65e43816e87ac9c24217eba734e0c3",
+      "path": "research/2026-12-28/principia_pressionis_existentialis/SHA256SUMS",
+      "pr": 1170
+    },
+    {
+      "files": 6,
+      "head": "82a1549fa583d1c062c096c2eaa2ac078c85e627",
+      "manifest_sha256": "fdc973cfcaaffa8f30fe57196f5422181eba456688bb652b4b5d7ae3d49a2c40",
+      "path": "research/2026-12-28/principia_innovationis_observabilis/SHA256SUMS",
+      "pr": 1171
+    },
+    {
+      "files": 9,
+      "head": "de244257e10980a00e0dce5f9d2a13ad4c315cc5",
+      "manifest_sha256": "4effa3ff28aa73bcf6729bf6c9489ff5a0c7e2467e2c333fdf47bb778b64c234",
+      "path": "research/2026-12-28/principia_logarithmi_existentialis/SHA256SUMS",
+      "pr": 1172
+    },
+    {
+      "files": 9,
+      "head": "4c0298caddb57e69119af04a7428dcf2b721ee3d",
+      "manifest_sha256": "364b3f90ba8a031f082cb380954fbcaa11c9e6f55912800a827005ab0cb91108",
+      "path": "research/2026-12-28/principia_cohaerentiae_logarithmicae/SHA256SUMS",
+      "pr": 1173
+    },
+    {
+      "files": 6,
+      "head": "96a9aaead98b440836b97a446974000844b76d5f",
+      "manifest_sha256": "75fc0db0c0177167c8217fde8923a3d95563c08f5d47a320cbd40f5048a50559",
+      "path": "research/2026-12-28/principia_geometriae_causalis/SHA256SUMS",
+      "pr": 1174
+    },
+    {
+      "files": 9,
+      "head": "397d7cb41947419b1c2f44277ecd179fb9c8ff4a",
+      "manifest_sha256": "e6c55965843276a597d0049fdb9705d1095b8519730ee627ae00be8878663615",
+      "path": "research/2026-12-28/principia_crescentiae_pascalianae/SHA256SUMS",
+      "pr": 1175
+    },
+    {
+      "files": 9,
+      "head": "292aabf3ef85354f2fa746568413404352693b49",
+      "manifest_sha256": "8f57854d6129c6e7ba1ee37775898270e457d09101b946315cad5cfb658d67dc",
+      "path": "research/2026-12-28/principia_factorizationis_existentialis/SHA256SUMS",
+      "pr": 1176
+    },
+    {
+      "files": 9,
+      "head": "b85d4fb36ee1a207bd99c3fa59eabf184a10cc0d",
+      "manifest_sha256": "300cc55c5c834476d0ccbab5bdaf24025a111550a637379d1081764aa898b943",
+      "path": "research/2026-12-28/principia_realizationis_computationalis/SHA256SUMS",
+      "pr": 1177
+    },
+    {
+      "files": 9,
+      "head": "a2fdfef45f6c7fbb9b4a498c34c9ea69fe2e1f76",
+      "manifest_sha256": "1e713f576e2bff01db8a06caad46a4cd18217d6c48b2a09ff872850fe8970280",
+      "path": "research/2026-12-28/principia_irreductibilitatis_recursivae/SHA256SUMS",
+      "pr": 1178
+    },
+    {
+      "files": 9,
+      "head": "a30ba14784040c39af3172c84bc9d74223eb4987",
+      "manifest_sha256": "b2e5b672bf4224888f07a26739d4ba42169b0c76d4edfd50b9c85b574f91144a",
+      "path": "research/2026-12-28/principia_activationis_epistemicae/SHA256SUMS",
+      "pr": 1179
+    },
+    {
+      "files": 11,
+      "head": "4cefb03fb31eaa0e6f001eff582522ffe3f44752",
+      "manifest_sha256": "58d2a343ef5f4309b73c9640b8e5d26b94a172a583902f6ed3aab4fa99852350",
+      "path": "research/2026-12-28/principia_holographiae_arithmeticae/SHA256SUMS",
+      "pr": 1180
+    },
+    {
+      "files": 11,
+      "head": "2308b1426491f19342362d59da571fe1533fe3c8",
+      "manifest_sha256": "ba724a498d2f169aa50b2b137e16ea6c80ae8b60a4ee454b2f6af16eefc2ec83",
+      "path": "research/2026-12-29/principia_fluxus_solenoidalis/SHA256SUMS",
+      "pr": 1181
+    },
+    {
+      "files": 11,
+      "head": "5d495af1843223d2d39b44c3b00674045f42ada3",
+      "manifest_sha256": "2eaeba3d7a6080439b5d5ea9f385a9fd7de2e9268aff20aefd83199bc862b7fe",
+      "path": "research/2026-12-29/principia_redistributionis_causalis/SHA256SUMS",
+      "pr": 1182
+    },
+    {
+      "files": 11,
+      "head": "cb94599fb6843a6851b9e80d29b28206851d371f",
+      "manifest_sha256": "96c3565afced07cfef0d317b9dc08fe92093354870ae94e49b4aa2457e9fabaf",
+      "path": "research/2026-12-29/principia_aperturae_bernoullianae/SHA256SUMS",
+      "pr": 1183
+    },
+    {
+      "files": 12,
+      "head": "28696ed30e1ca3d9a83bd0b7f058eba2e6b4cbcb",
+      "manifest_sha256": "259db20ea81c6d624f2a4a5301119ef762f07d67bba4aaac27bd75ee6eda7fb0",
+      "path": "research/2026-12-30/principia_transcendentiae_observatoris/SHA256SUMS",
+      "pr": 1184
+    },
+    {
+      "files": 12,
+      "head": "384dd11f8fe6f9187e9b7d3ea4b54ae0cf0747d5",
+      "manifest_sha256": "88ff6a64e39316484a631925da5cd43ab8fc943da1ebc857fd2bf78144978e76",
+      "path": "research/2026-12-30/principia_compositionis_causalis/SHA256SUMS",
+      "pr": 1185
+    },
+    {
+      "files": 10,
+      "head": "cc3b639b14de62000f94d9256a1cef50d7d36992",
+      "manifest_sha256": "4e2a36d3c23bc42b6a92840199f62b786b2373a32255e357d66adf0d4cff235b",
+      "path": "research/2026-12-30/principia_compatibilitatis_chronologicae/SHA256SUMS",
+      "pr": 1186
+    },
+    {
+      "files": 10,
+      "head": "535defcd941efe06e4b7856d8a6e1404542d01fd",
+      "manifest_sha256": "f10e65243807739eb3a7a4a1cee2a99b39c7ecaaa51fddb50fb09540db1ad8f7",
+      "path": "research/2026-12-30/principia_rigiditatis_originis/SHA256SUMS",
+      "pr": 1187
+    },
+    {
+      "files": 13,
+      "head": "269a0f8aeb59538df96cd18372093324357be8d2",
+      "manifest_sha256": "a208b4c9d9169e46b2ff16c3a6f3decd6ecad1882caa650d56c755a6e9a10f0f",
+      "path": "research/2026-12-30/principia_exhaustionis_congruentiarum/SHA256SUMS",
+      "pr": 1188
+    },
+    {
+      "files": 11,
+      "head": "26a90e349cb55ce73a2519c506edc743ce0b156f",
+      "manifest_sha256": "9b7f43706ada8f6098788b90a14a34674d250a3f46415d7758e45a33b7f14e5e",
+      "path": "research/2026-12-30/principia_reciprocitatis_langlandsianae/SHA256SUMS",
+      "pr": 1189
+    },
+    {
+      "files": 14,
+      "head": "fe44ea592d12bcb0040125b98d1edfaa6f52462f",
+      "manifest_sha256": "9f5e1a9747edb55e4c6ff840d06fae7ded97236a505b77ee1d3a7f42a7af718f",
+      "path": "research/2026-12-30/principia_transversalitatis_originis/SHA256SUMS",
+      "pr": 1190
+    },
+    {
+      "files": 15,
+      "head": "f1bcf0c01db73cfce814f8a2478cc1d9a63408fd",
+      "manifest_sha256": "52db31a72ba9b2e24f914d381648568a2f19da05416f7324ec85ca1a644ef0f1",
+      "path": "research/2026-12-30/principia_coercivitatis_selectoris/SHA256SUMS",
+      "pr": 1191
+    },
+    {
+      "files": 9,
+      "head": "582d76ded6d237a83932aa93ec66cc32767d8e7a",
+      "manifest_sha256": "3f3b3ee810bc4af4d913f44d1235c83286cbdd7f6cb55c7801d4cf2cf5fcf633",
+      "path": "research/2026-12-30/principia_functionis_riemann_zappa/SHA256SUMS",
+      "pr": 1192
+    },
+    {
+      "files": 9,
+      "head": "61ec845aa6085e3cd9017cab2aa704dda66eb764",
+      "manifest_sha256": "9401445078cc41caf7058e6510116419f65df0e9104807ec9d7070efbbb0c00b",
+      "path": "research/2026-12-30/principia_renormalizationis_horizontis_bipolaris/SHA256SUMS",
+      "pr": 1193
+    },
+    {
+      "files": 6,
+      "head": "a52e517a4af15780e38d91b23b0be99502fb4cb3",
+      "manifest_sha256": "5aebcac5f197642846832d937090eb35597706f2b0cb8c6f461281e3e2478689",
+      "path": "research/2026-12-30/principia_chiralitatis_septenario_undenariae/SHA256SUMS",
+      "pr": 1194
+    },
+    {
+      "files": 5,
+      "head": "f1f29f76f44cd616f8b97a03fe4762c802868187",
+      "manifest_sha256": "b7373522dd043d559309e6e21f91969de995635efa1cc61609689e16087d6dec",
+      "path": "research/2026-12-30/principia_differentialis_observatoris/SHA256SUMS",
+      "pr": 1195
+    },
+    {
+      "files": 9,
+      "head": "30226101ffa222867318334ad8f68be9519b4e66",
+      "manifest_sha256": "f262ad050843923406b06b63d408b6efdbd9e43d6819ae2c98c9efdaccba78a0",
+      "path": "research/2026-12-30/principia_recyclationis_horizontis/SHA256SUMS",
+      "pr": 1196
+    },
+    {
+      "files": 7,
+      "head": "308fcdbde302422a24750c70917b0f2f05283294",
+      "manifest_sha256": "222a77e28d2ddba37560c2d0f3f3778aaa01a8bfc514a25a73720b02d1891b96",
+      "path": "research/2026-12-30/principia_matricis_chiralis_ferroviariae/SHA256SUMS",
+      "pr": 1197
+    },
+    {
+      "files": 12,
+      "head": "204c0e5c0efe80a173dc40a97e676669c28856f3",
+      "manifest_sha256": "a67aa0e358f43cbdfb716b8e7e4126dfc5b01cfd49a90ceb8fc8ab2a78d30649",
+      "path": "research/2026-12-30/principia_exterioris_solenoidis/SHA256SUMS",
+      "pr": 1198
+    },
+    {
+      "files": 11,
+      "head": "e5e39be1b218b36b47d25addce9b8f7baf4c5c39",
+      "manifest_sha256": "c084512d33aa66e982fbe13cf775b4ec5b2432ab8dc05875f2e55b1db6991db2",
+      "path": "research/2026-12-30/principia_pontium_entanglementi/SHA256SUMS",
+      "pr": 1199
+    },
+    {
+      "files": 13,
+      "head": "f40c93cf50a05445d0d96ffd7ec412dda66c029f",
+      "manifest_sha256": "6a1edf54683d87b7aebdbb461daff9d6c05932dfccf8a481bea6035181c5e437",
+      "path": "research/2026-12-30/principia_radiationis_causalis/SHA256SUMS",
+      "pr": 1200
+    },
+    {
+      "files": 11,
+      "head": "9b882ab6968005b933448ffafd6a80c8e8bb5a4a",
+      "manifest_sha256": "1ee93d8cea3bb947aae164c1523a80366406beab9ae37d72a80a27531ee86fe3",
+      "path": "research/2026-12-30/principia_pontium_perfectorum/SHA256SUMS",
+      "pr": 1201
+    },
+    {
+      "files": 11,
+      "head": "e8ed25ae59004503351c0eefd891558ce91ad96b",
+      "manifest_sha256": "053d39e870306096693f0263d82fa3470c1ce0bbe358c6e5eade3aff49f3a83a",
+      "path": "research/2026-12-30/principia_horizontum_reconstructionis/SHA256SUMS",
+      "pr": 1202
+    },
+    {
+      "files": 9,
+      "head": "bd1e7c81ca75b7de90e54f55f98722ac99700e0c",
+      "manifest_sha256": "ebea3e43363c026f44a3cb854fb1ae04f6bb9f5d5cadfe679ed4d7f9b4815115",
+      "path": "research/2026-12-31/principia_fluxus_cohaerentis/SHA256SUMS",
+      "pr": 1203
+    },
+    {
+      "files": 9,
+      "head": "265bdcb7928231e8804c3e0daaf8691cd8ce4044",
+      "manifest_sha256": "d826bd1a898f868dd68aa57f6cb26773b00ab220547d488ce4f2f4c72be6fe6d",
+      "path": "research/2026-12-31/principia_horizontum_geminorum/SHA256SUMS",
+      "pr": 1204
+    },
+    {
+      "files": 11,
+      "head": "8b93502972e3f22ccf6e8576852ea226fae3eb0c",
+      "manifest_sha256": "34d35e781e681d9b442d93ed1fce8f0b3d31788832afed2c99a2aa3d4145bb84",
+      "path": "research/2026-12-31/principia_inferentiae_causalis/SHA256SUMS",
+      "pr": 1205
+    },
+    {
+      "files": 9,
+      "head": "70d9fbfaf4e1cf0fe66f95f29e8cba3e750b18a8",
+      "manifest_sha256": "8ffae0ab13a171fec20ac11ab56838763447fc2fc47401b0c75f1440fc7d89b1",
+      "path": "research/2026-12-31/principia_dynamices_pontium/SHA256SUMS",
+      "pr": 1206
+    },
+    {
+      "files": 16,
+      "head": "24c56ff02888738c8f394caacff51f2a33202be1",
+      "manifest_sha256": "4c375c8f0cf053f64d00c71d77cc3856f8b39f2c1f7446046fd46d2521f0b33d",
+      "path": "research/2026-12-31/principia_geometriae_inferentiae/SHA256SUMS",
+      "pr": 1207
+    },
+    {
+      "files": 9,
+      "head": "6a948a4f8f47085ccf3226f667f87989e26e239a",
+      "manifest_sha256": "f30b0fad99058ca09606daf67694223b6982a9347da546dd9d1e7d9e3fcb6c1c",
+      "path": "research/2026-12-31/principia_decoherentiae_observatoris/SHA256SUMS",
+      "pr": 1208
+    },
+    {
+      "files": 20,
+      "head": "9f02d4de5a6903310a9ccf65b78f3d7aa48fbe64",
+      "manifest_sha256": "920f5db8033cad6fdc2b2906a7b4dc341254b72642720e52114ee23f0e130993",
+      "path": "research/2026-12-31/principia_identificationis_causalis/SHA256SUMS",
+      "pr": 1209
+    },
+    {
+      "files": 9,
+      "head": "5893431fd228323e4c68fe383da916928e975858",
+      "manifest_sha256": "deae488565ffbdcacb7de7a413129ded27e65c331671d4455fba0705647dfa48",
+      "path": "research/2026-12-31/principia_transportationis_invariantis/SHA256SUMS",
+      "pr": 1210
+    },
+    {
+      "files": 15,
+      "head": "332e7dc292118d970553e4ee99bf849515eae220",
+      "manifest_sha256": "5496e5da957525dc023e23b947f17e6a7b7b0906edbe1a4d148eb27b6e13ee7b",
+      "path": "research/2026-12-31/principia_decodificationis_bipolaris/SHA256SUMS",
+      "pr": 1211
+    },
+    {
+      "files": 9,
+      "head": "332e7dc292118d970553e4ee99bf849515eae220",
+      "manifest_sha256": "f30b0fad99058ca09606daf67694223b6982a9347da546dd9d1e7d9e3fcb6c1c",
+      "path": "research/2026-12-31/principia_decoherentiae_observatoris/SHA256SUMS",
+      "pr": 1211
+    },
+    {
+      "files": 9,
+      "head": "332e7dc292118d970553e4ee99bf849515eae220",
+      "manifest_sha256": "8ffae0ab13a171fec20ac11ab56838763447fc2fc47401b0c75f1440fc7d89b1",
+      "path": "research/2026-12-31/principia_dynamices_pontium/SHA256SUMS",
+      "pr": 1211
+    },
+    {
+      "files": 9,
+      "head": "332e7dc292118d970553e4ee99bf849515eae220",
+      "manifest_sha256": "d826bd1a898f868dd68aa57f6cb26773b00ab220547d488ce4f2f4c72be6fe6d",
+      "path": "research/2026-12-31/principia_horizontum_geminorum/SHA256SUMS",
+      "pr": 1211
+    },
+    {
+      "files": 10,
+      "head": "de603c9c84ee66f19dc3f7da2a1ed4a538bdb605",
+      "manifest_sha256": "b4c545c4f276085d52f54a77a0d691649360745caba01459a0cc9f9a4fdbf7f5",
+      "path": "research/2026-12-31/principia_relaxationis_spectralis/SHA256SUMS",
+      "pr": 1212
+    },
+    {
+      "files": 21,
+      "head": "5ad47f224f8a3ed146e6b938a7c066f73233298d",
+      "manifest_sha256": "ab49a673d6dd0cc6adbf8b1f105ad87cff708015579ee5d9d5dc3d07d0c2e6f2",
+      "path": "research/2026-12-31/principia_completionis_spectralis/SHA256SUMS",
+      "pr": 1213
+    },
+    {
+      "files": 11,
+      "head": "c2177e46bed420cc04a03690b6435f311993d127",
+      "manifest_sha256": "0bcff6b18c9520705d946d3faad020df1dcb2f39098176ed1c4a4cac322f4dbc",
+      "path": "research/2026-12-31/principia_identitatis_spectralis/SHA256SUMS",
+      "pr": 1214
+    },
+    {
+      "files": 10,
+      "head": "82b77ca4d9bd27ead2a91cd3388f30067042f18e",
+      "manifest_sha256": "4f62413282207db19032d18f63edbb35fe36b839148aee60e7d4d66c7f3cc840",
+      "path": "research/2026-12-31/principia_coercivitatis_vacui/SHA256SUMS",
+      "pr": 1215
+    },
+    {
+      "files": 14,
+      "head": "ac0e02f001a8a1bc3eeb7fde1b0c8484b3442abc",
+      "manifest_sha256": "54782d8354eb7fd20882383bdc846b91a3ca4620c57f52e2c1683773e86470c1",
+      "path": "research/2026-12-31/principia_conservationis_spectralis/SHA256SUMS",
+      "pr": 1216
+    },
+    {
+      "files": 10,
+      "head": "30b20b392c8250ad31f81af66939dc8355a3553a",
+      "manifest_sha256": "7294c158c6eaeecd8b6d88be3eb1ba164f3854f5d66b256fdabfe35e345c2afa",
+      "path": "research/2026-12-31/principia_compensationis_primitivae/SHA256SUMS",
+      "pr": 1217
+    },
+    {
+      "files": 14,
+      "head": "cce722f9a8733a61c6fbe61c363e96ea58c95a88",
+      "manifest_sha256": "754bd203d888e7dbbb0ac9789dcbf815821824be97151bfa3a508d8b565ad04a",
+      "path": "research/2026-12-31/principia_rigiditatis_adelicae/SHA256SUMS",
+      "pr": 1218
+    },
+    {
+      "files": 10,
+      "head": "65c4f57268de24c6a67b4e493d39aa81ac2ee457",
+      "manifest_sha256": "9e9c7260ad5260bce2ef394262885f38edad5786b0b97f274cca29d9f8eb99a8",
+      "path": "research/2026-12-31/principia_machinae_causalis/SHA256SUMS",
+      "pr": 1219
+    },
+    {
+      "files": 14,
+      "head": "de2a854b0f76e14ec0b1357d2e988c2882f4ff72",
+      "manifest_sha256": "a320788f3f92afc7e218e30708a5d87d51bde573bf0b158af9d7ae5d35baba31",
+      "path": "research/2026-12-31/principia_clausurae_spectralis/SHA256SUMS",
+      "pr": 1220
+    },
+    {
+      "files": 10,
+      "head": "03636bd68bbe5a28c1a453319f208546e112c71c",
+      "manifest_sha256": "bc851059d984480e11fd53c286d35217953e7d092b61fd048a00d98f7cc73b5f",
+      "path": "research/2026-12-31/principia_impedantiae_causalis/SHA256SUMS",
+      "pr": 1221
+    },
+    {
+      "files": 9,
+      "head": "257ea2a3e75dd57f83a4d4aa0980b625227f2b54",
+      "manifest_sha256": "9c96eb441bea7c5ae074fa458bc390b7bb4ca596e3f1a88c138b742c775bea84",
+      "path": "research/2026-12-31/principia_dimensionis_discriminativae/SHA256SUMS",
+      "pr": 1222
+    },
+    {
+      "files": 8,
+      "head": "257ea2a3e75dd57f83a4d4aa0980b625227f2b54",
+      "manifest_sha256": "e2a2a01d3813a008cee14a0c3d99c362e57665d8ef7e6449b054988642433259",
+      "path": "research/2026-12-31/principia_dimensionis_discriminativae_chebyshev/SHA256SUMS",
+      "pr": 1222
+    },
+    {
+      "files": 10,
+      "head": "42378cc0e7c94bd2addcc9109408f85ebb7c30fe",
+      "manifest_sha256": "4dfb9c2d1206d1450c29adc896425dbd67f1bbf02cfefc72e67fa39340531e5a",
+      "path": "research/2026-12-31/principia_admittantiae_causalis/SHA256SUMS",
+      "pr": 1223
+    },
+    {
+      "files": 27,
+      "head": "f4fcdb71b9d9cd73b88fc361f8aa7669acbb0c54",
+      "manifest_sha256": "29d8f63e7f6f4cf210859aac8769d4241e6c22a700214175b0cb8a43e1e14454",
+      "path": "research/2026-12-31/principia_realizationis_defectus/SHA256SUMS",
+      "pr": 1224
+    },
+    {
+      "files": 8,
+      "head": "76f9ac644b524d111ffbafa1d94d11c92dc1d984",
+      "manifest_sha256": "0e06d90d5a7cd1125d82c4311a95a8f74025549fdef109bc0ed1dbc36dd4c40b",
+      "path": "research/2026-12-31/principia_intertextionis_causalis/SHA256SUMS",
+      "pr": 1225
+    },
+    {
+      "files": 10,
+      "head": "5fbbb1aba2558c025339b51bcd8f748ef0d5d69e",
+      "manifest_sha256": "99b6c1bca29179c26d6b320c16a88841a507ca6c3658eaf1dd0faec6ee0f2ae1",
+      "path": "research/2026-12-31/principia_convergentiae_adelicae/SHA256SUMS",
+      "pr": 1226
+    },
+    {
+      "files": 19,
+      "head": "5640604fb84809861f0f5277914678681ac5b620",
+      "manifest_sha256": "6beb53979a0e1448ac4c1f61506d963df7d775f40c5e97518e90f3e1b2f781bf",
+      "path": "research/2026-12-31/principia_terminorum_virtualium/SHA256SUMS",
+      "pr": 1227
+    },
+    {
+      "files": 8,
+      "head": "bac1065874172e1fb56140efdf92edf57d3fb34f",
+      "manifest_sha256": "e9d963f69b4528beeb54961ce40aab81afd31d056d3396dff959ba2525b59d88",
+      "path": "research/2026-12-31/principia_pressurae_intertextilis/SHA256SUMS",
+      "pr": 1228
+    },
+    {
+      "files": 10,
+      "head": "2058479baa73e29681a3fd62f06a6a2d4261fa5e",
+      "manifest_sha256": "dfad95340f5b836d9503127ff07565a8571db3b72b58ee04d6e9e32a8ea81f0c",
+      "path": "research/2026-12-31/principia_rigiditatis_communis/SHA256SUMS",
+      "pr": 1229
+    },
+    {
+      "files": 35,
+      "head": "a26a75765a61fc90f106748bd5f05d8903f09304",
+      "manifest_sha256": "064508c93172a581e35167e800089fdcc40543246baee35ea5c04bf3b605e689",
+      "path": "research/2026-12-31/principia_implicationis_virtualis/SHA256SUMS",
+      "pr": 1230
+    },
+    {
+      "files": 10,
+      "head": "5817371397cb8ec82babe1f61e963d25243765b6",
+      "manifest_sha256": "27c4f4ac679e35d3d667d983d691698f6d3f737c9e9d394da4b31dfc07024d2c",
+      "path": "research/2026-12-31/principia_denominatoris_primitivi/SHA256SUMS",
+      "pr": 1231
+    },
+    {
+      "files": 9,
+      "head": "f587de299834925a6d0d2376f21a2e44d2abe249",
+      "manifest_sha256": "64f2b7ecdd5b41ebad6380c35c475be9a35d6410ea1cc059a83696959d844b22",
+      "path": "research/2026-12-31/principia_geodaeticae_originis/SHA256SUMS",
+      "pr": 1232
+    },
+    {
+      "files": 10,
+      "head": "e3d05b12429d731294300ec27396daeb02a2529e",
+      "manifest_sha256": "3ccdb3eb8ef2d2d7888e5f991776543408c2d40b5335d833b84a10e300a878a6",
+      "path": "research/2026-12-31/principia_compensationis_retrogradae/SHA256SUMS",
+      "pr": 1233
+    },
+    {
+      "files": 11,
+      "head": "07acf0efcabda75610ee4c06fda1746380e93568",
+      "manifest_sha256": "e1133624267e208d3555095a2d8039a62523bbe71a50d980bacfdbec2ab43eeb",
+      "path": "research/2026-12-31/principia_completitudinis_borweinianae/SHA256SUMS",
+      "pr": 1234
+    },
+    {
+      "files": 10,
+      "head": "2778131190d34bd35244f6b930061d4d0e66f8fd",
+      "manifest_sha256": "a2193e05d9e40a1e55e3248a3c69b9d814ff08d9ce6a438ed98f8ce301bc5ed7",
+      "path": "research/2026-12-31/principia_resonantiae_retrogradae/SHA256SUMS",
+      "pr": 1235
+    },
+    {
+      "files": 12,
+      "head": "54289b559ad756175ef29a984abbe7fcb75b71eb",
+      "manifest_sha256": "088ed73dc783324e2694229206dc51b4e478e144ad7e4bdb72456a538cb16f60",
+      "path": "research/2026-12-31/principia_exhaustionis_terminalis/SHA256SUMS",
+      "pr": 1236
+    },
+    {
+      "files": 10,
+      "head": "4c5e4671f236123cf333d63c802b6861b623dd78",
+      "manifest_sha256": "a6ce7ca69e331f480e653ecc29be69045e41eddc697b45e6aed132a87ed08a81",
+      "path": "research/2026-12-31/principia_transportationis_residuorum/SHA256SUMS",
+      "pr": 1237
+    },
+    {
+      "files": 12,
+      "head": "b5b8dea0a3291fed7c741e1562a118f10692a16c",
+      "manifest_sha256": "49e08b5c31303dfda93a152918df1b0b6a78e49d6f99dd364801a14074f525f8",
+      "path": "research/2026-12-31/principia_intertextionis_ternariae/SHA256SUMS",
+      "pr": 1238
+    },
+    {
+      "files": 11,
+      "head": "f63c2550a4f910b5c52cc7e945a03a4a2227cb05",
+      "manifest_sha256": "b36de31675d360c7672ba866a564005c9652738b73386680e4f1652ad2283cd5",
+      "path": "research/2026-12-31/principia_reflexionis_causalis/SHA256SUMS",
+      "pr": 1239
+    },
+    {
+      "files": 13,
+      "head": "87e2f9d0eafc747409db71b29ec039abe9407c36",
+      "manifest_sha256": "5ed13cce63b23ead0d05d5ce1758a6dfaa21e86677da84453186cfc78b959f8b",
+      "path": "research/2026-12-31/principia_convergentiae_ternariae/SHA256SUMS",
+      "pr": 1240
+    },
+    {
+      "files": 11,
+      "head": "5f438176f1d0e4fc1541728018214238a8194783",
+      "manifest_sha256": "b1d1f0138b574ffa6112528f049f5d50ef8de26734a1d01e2fda44453c7f9d73",
+      "path": "research/2026-12-31/principia_adiabaticitatis_causalis/SHA256SUMS",
+      "pr": 1241
+    },
+    {
+      "files": 15,
+      "head": "8b151fca8f86c8af3bb187bd870f91310a5faadc",
+      "manifest_sha256": "3757a96d1bcca67ec7698137a2f1d0689e6ca933d2fc596e5c43faf2a411012a",
+      "path": "research/2026-12-31/principia_compensationis_virtualis/SHA256SUMS",
+      "pr": 1242
+    },
+    {
+      "files": 11,
+      "head": "0702872232b6c87e52e3ad1b6f9d63f4667e51a3",
+      "manifest_sha256": "8c0469bb7a236f2b1655dfd6a479e49f875edcc9ca0dfd2912097ca0d03289a4",
+      "path": "research/2026-12-31/principia_curvaturae_primitivae/SHA256SUMS",
+      "pr": 1243
+    },
+    {
+      "files": 17,
+      "head": "ea7e350bfc3a46442a9e0e5629bf54ff50b4c2cd",
+      "manifest_sha256": "ff540de913e1a919555536279978e5196b2691de89fdcf2f695c95ef095f3d16",
+      "path": "research/2026-12-31/principia_transportationis_mantissae/SHA256SUMS",
+      "pr": 1244
+    },
+    {
+      "files": 11,
+      "head": "3457a2720f57a1c0792036e118df2aca9a7cd107",
+      "manifest_sha256": "61efb9d14147e1c30f42800116c8559253e19345b38cdd82cd7184ae3bd4e72b",
+      "path": "research/2026-12-31/principia_dissipationis_ternariae/SHA256SUMS",
+      "pr": 1245
+    },
+    {
+      "files": 11,
+      "head": "04c51392ed3984362d8493528b6d0fc9f9dcc656",
+      "manifest_sha256": "a077af231f9f003883300d9a5c47c1c20fdf296e40816c73141ceb3aa27ac43e",
+      "path": "research/2026-12-31/principia_conductantiae_primitivae/SHA256SUMS",
+      "pr": 1246
+    }
+  ],
+  "totals": {
+    "archives": 11,
+    "checksums": 1064,
+    "manifest_occurrences": 100,
+    "manifests": 97,
+    "parts": 93,
+    "raw_bytes": 60845412
+  }
+}
