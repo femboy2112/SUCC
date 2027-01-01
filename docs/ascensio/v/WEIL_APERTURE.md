@@ -92,3 +92,20 @@ The checker reruns the directed entries and verifies the residual with integer d
 ~~~sh
 OPENBLAS_NUM_THREADS=1 python docs/integration/ascensio_v/weil_residual.py --full-length 7/5
 ~~~
+
+## Direct certificate at full length $147/100$
+
+A fresh extended-precision proposal allows the exact check farther along the same source era. The active shifts are still $2,3,4$. The rational tail check bounds the odd images below $10^{-16}$ uniformly through full length $3/2$. At that length the first omitted exponent is $38+1/4$. The positive exponential series gives $e^3>20$, $e^2>7$ and $e^{1/4}>5/4$, so the bound with the two denominator factors exceeding $19/20$ remains below the debit.
+
+At $147/100$ the factor entries use scale $2^{68}$ and a reserved matrix margin of $10^{-15}$. Direct integer dot products give even and odd residual upper bounds below $1.1\cdot 10^{-18}$. Each rejects the zero factor on an exact diagonal entry. Both Schur blocks exceed $9.98\cdot10^{-16}I$. In the same continuum reduction this gives
+
+$$
+Q(f,f)\ge\left(10^{-14}+\frac{16}{5}(9.98\cdot10^{-16})\right)\lVert f\rVert_2^2
+\ge 1.31\cdot10^{-14}\lVert f\rVert_2^2 .
+$$
+
+The larger aperture gives a smaller lower bound than the direct certificate through $7/5$. This establishes both stated fixed-aperture bounds, including shorter translated supports in each range. The factor calculation still shares the pinned outward interval generator. [Exact extended receipt](../../integration/ascensio_v/weil_extension_147_reference.json)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 python docs/integration/ascensio_v/weil_residual.py --full-length 147/100
+~~~

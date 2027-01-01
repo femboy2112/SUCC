@@ -2,6 +2,9 @@
 from fractions import Fraction as Q
 from math import factorial
 
+if not __debug__:
+    raise RuntimeError("Run the exact tail guards with assertions enabled")
+
 
 def log_ratio_bounds(x):
     """Bound log(x) on [1,2] by a positive atanh series."""
@@ -33,6 +36,7 @@ pi_low, pi_high = 16*lone - 4*uptwo, 16*upone - 4*lotwo
 assert pi_low * 1100 > 3455
 assert pi_high < Q(22,7)
 assert log_bounds(4)[1] < Q(139,100) < log_bounds(5)[0]
+assert Q(3,2) < log_bounds(5)[0]
 assert log_bounds(6)[0] > Q(139,100) and log_bounds(6)[1] < Q(9,5)
 _, ln2_high = log_bounds(2)
 ln32_low, _ = log_bounds(32)
@@ -62,3 +66,11 @@ assert Q(17,2)*6 > 3 and 2*(6-Q(139,100)) > 3
 image_tail = Q(139,50) / (20**13 * Q(19,20)**2)
 assert image_tail < Q(1,10**16)
 print("image tail below", image_tail, "exact; approximate bound", float(image_tail))
+
+# Uniform through L=3/2. The first omitted exponent is at least
+# 38+1/4, and e^(38+1/4) > (e^3)^12 * 7 * (5/4).
+assert sum(Q(2**j, factorial(j)) for j in range(6)) > 7
+assert Q(17,2) * (6-Q(3,2)) == 38+Q(1,4)
+extended_image = 3 / (20**12 * 7 * Q(5,4) * Q(19,20)**2)
+assert extended_image < Q(1,10**16)
+print("image tail through full length 3/2 below", extended_image)
