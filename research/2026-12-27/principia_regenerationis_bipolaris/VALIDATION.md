@@ -1,0 +1,9 @@
+# Validation
+
+Parent 1a395672904e05a4c9be0b84f63856109a16fe35; existing draft #1138. Additive packet and one test; no production/imported source changed.
+
+- Source-pinned partial mirror: 123 ancestral Git blob hashes checked, including eight NB parent files individually fetched at immutable parent; SOURCE_BLOBS.txt.
+- Direct exact probe PASS: 200 growth classifier checks, 2,786 exact fixed-source motif repetition checks (actual literal replay at bound and one beyond), 762 forward/backward cylinder checks, 200 independently enumerated ternary inverse valence controls, 1,041 moving reverse-depth increments, 20 finite cap counts compared against literal forward enumeration, 24 arbitrary finite repetitive-family controls. Fixed-source 27 zero-quotient growth tail, exact two-center Gamma lanes/inverse/fractional roundtrip, 66 paid depth-two Talisman turns at epoch 7 including 0/9 alias, raw native full 27 trajectory and mixed-word receipts.
+- 500,000 odd first-successor candidates through 1,000,001 tested with finite stopping-time equality budget; 499,998 exact rooted clock results, 2 rejected without needing further time. First equality hits 3 and 41; only 41 passes full suffix gate. Independent original-source scan through 10001 gives 27,109,437,1749,6997. Twelve rail witnesses replayed. These are exact finite tests, not a global uniqueness claim for suffixes outside aperture.
+- All 36 recovered/local tests PASS in 27.544s; both foundational probes exit 0. Archive provenance verifier blocked by missing provenance/IMPORT_MANIFEST.json in this partial mirror (earlier full-clone TLS failure, no bypass). Full repository validation and CI not claimed.
+- Derived proofs RB-01–06 at stated quantifiers. No claim of full Collatz termination, infinite-growth exclusion or universality from finite observations. Remaining aperiodic regeneration obstruction explicitly recorded.

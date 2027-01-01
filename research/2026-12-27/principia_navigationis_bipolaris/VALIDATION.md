@@ -1,0 +1,10 @@
+# Validation
+
+Parent 431f2648fc371748f0272d0b6b6cc10a3963a691; research branch draft #1138. Additive packet and one test only. No production or imported source changed.
+
+- Source-pinned partial mirror: 115 ancestral Git blob hashes checked, including eight NC parent files independently fetched at the immutable parent. See SOURCE_BLOBS.txt.
+- Exact direct probe PASS: 1,600 paired transport checks; all five ternary cancellation regimes (including 24 exact cancellations and 92 extra-depth cases); 499 macro blocks against literal forward division and inverse replay; 432 macro phase classes and signed Newton refinements; 432 independent bracket controls; 1,215 joint binary/ternary gate controls; 707 finite mismatch-budget controls; 350 bounded macro zipper decisions independently matched to literal root decisions (156 successes). 32 minimum-frontier values each checked against all smaller odd sources by literal division. Root terminal and unbounded depth-recharge families calibrated; growing all-one words sampled up to 64 mismatches. All are finite tests.
+- Both native ordered Oily-Macaroni signals, exact cross-charge Gamma recurrence/inverse/fractional roundtrip, macro Newton Gamma recurrence, 1,066 paid depth-two Talisman turns at epoch 7 (including 0/9 underpaid alias), marked affine replay, raw macro and selected prefix receipts. No external numeric dependencies or floating point.
+- Recovered/local suite passed 35 tests in 26.805s, then 35 tests in 28.134s after adding macro zipper and raw turns. After final stronger independent literal decision and 0/9 alias controls, the direct probe and its unittest wrapper reran successfully (wrapper 0.960s).
+- Both recovered foundational scripts exit 0. Archive provenance verifier blocked by missing provenance/IMPORT_MANIFEST.json in this partial mirror (previous full clone TLS failure; no bypass). Full repository archival/CI sweep not claimed.
+- Root termination is equivalent to finite mismatch exhaustion / divergence of the minimum-source frontier. Neither proved. Genuine varying-source regeneration and equal-depth charge cancellation controls defeat simplistic monotone defect arguments.

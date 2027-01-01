@@ -1,0 +1,74 @@
+{
+  "status": "PASS: finite exact controls (not a termination proof)",
+  "words": 781,
+  "root_words": 30,
+  "legal_lifts": 2343,
+  "composition_cuts": 3711,
+  "actual_prefixes": 2520,
+  "native_gamma_prefixes": 210,
+  "all_one_seeds": 60,
+  "splits": [
+    {
+      "N": 2,
+      "arch_energy": "1",
+      "norm2": "2",
+      "norm3": "1",
+      "scaled_energy": "4"
+    },
+    {
+      "N": 3,
+      "arch_energy": "2/3",
+      "norm2": "1",
+      "norm3": "3",
+      "scaled_energy": "6"
+    },
+    {
+      "N": 6,
+      "arch_energy": "1/3",
+      "norm2": "2",
+      "norm3": "3",
+      "scaled_energy": "12"
+    },
+    {
+      "N": 12,
+      "arch_energy": "1/6",
+      "norm2": "4",
+      "norm3": "3",
+      "scaled_energy": "24"
+    },
+    {
+      "N": 72,
+      "arch_energy": "1/36",
+      "norm2": "8",
+      "norm3": "9",
+      "scaled_energy": "144"
+    }
+  ],
+  "talisman_epoch": 7,
+  "talisman_contacts": [
+    [
+      0,
+      -9,
+      true,
+      true
+    ],
+    [
+      1,
+      -24,
+      true,
+      false
+    ],
+    [
+      2,
+      5,
+      false,
+      false
+    ]
+  ],
+  "negative_controls": [
+    "off-carrier denominator 5",
+    "nonzero augmentation",
+    "shallow ternary contact",
+    "exhausted binary deck with nonzero endpoint"
+  ]
+}
