@@ -59,7 +59,11 @@ At $H=1,g=3$ the difference is exactly 6. In every other case $\theta\ge32/3$ ma
 
 Use raw landing clocks for consecutive conductance links. Use the actual paid raw word to locate each complete return. At a live landing $j$, the toll uses source $j-1$ and target $j$. The complete return ends at $j$, with a start determined by the preceding completed return in the same raw history. Preserve the raw and return products, all primitive rails and the signed delta in their original coordinates.
 
-The native [conductance window](https://github.com/femboy2112/SUCC/blob/04c51392ed3984362d8493528b6d0fc9f9dcc656/observational_succ/talisman_primitive_conductance.py) reports complete links and the links crossing just one boundary of the closed raw interval $[s,t]$. It omits the case $i<s\le t<j$ for a known link $(i,j)$. A spanning link belongs in the boundary ledger while its gross, net and toll stay outside the complete-link product. The same rule applies when $s=t$. Keep the initial interval before the first live landing, the terminal observed interval after the last one and the entire observed interval for an event-free prefix. Classify these against the stated trace horizon.
+The native [conductance window](https://github.com/femboy2112/SUCC/blob/04c51392ed3984362d8493528b6d0fc9f9dcc656/observational_succ/talisman_primitive_conductance.py) reports complete links and the links crossing just one boundary of the closed raw interval $[s,t]$. It omits the case $i<s\le t<j$ for a known link $(i,j)$. A spanning link belongs in the boundary ledger while its gross, net and toll stay outside the complete-link product. The same rule applies when $s=t$. For each cut the paired ledger reports the inside-cut clocks and the full original link, including both primitive endpoints and the later incoming primitive. On each raw arrow $\theta_i=2^{a_i}/3$ gives
+$$
+\theta_i r_{i+1}-r_i=(4-2^{a_i})/6.
+$$
+Multiplying by $Q_i$ makes these drives telescope. A complete return carries the same weighted difference $Q_{\rm start}\,\mathrm{net}$. Between two live landings the return product is $Q_j/Q_i$. Nonaligned cut ends keep the exact raw product and the product of only the complete returns as distinct fields. Keep the initial interval before the first live landing, the terminal observed interval after the last one and the entire observed interval for an event-free prefix. Classify these against the stated trace horizon.
 
 For origin 18207 the first two live landings are 7 and 15. They are $25925\to4861$ and $2597\to487$. The positive primitives give $u_7=5$, $v^-_{15}=433$ and $u_{15}=1$. Thus gross is $433/5$, net is $1/5$ and toll is $433$, exactly. The same paid link is complete in $[7,15]$, incoming in $[8,15]$, outgoing in $[7,14]$ and spanning in $[8,14]$. It also spans the degenerate cut $[10,10]$. Only the complete window includes its product.
 
@@ -101,4 +105,11 @@ Run the replay from an integrated checkout containing both donor modules. Add `-
 
 ~~~sh
 PYTHONPATH=. python docs/integration/ascensio_v/collatz_intervals.py
+~~~
+
+Emit a complete ledger for the spanning cut and the separate event-free first-hit control.
+
+~~~sh
+PYTHONPATH=. python docs/integration/ascensio_v/collatz_intervals.py --cut 18207 15 8 14
+PYTHONPATH=. python docs/integration/ascensio_v/collatz_intervals.py --cut 871 65 0 65
 ~~~
