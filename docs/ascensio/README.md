@@ -14,6 +14,8 @@ Leah intends to build mathematics categorically from above. Her intuition often 
 | 6 | [Unitary representations and spectra](SPECTRUM.md) | Which measure, domains and degrees of freedom support the operator? |
 | 7 | [Least exceptional seeds and the BBP deck](FRONTIERS.md) | Which comparison can the selected source actually pay for? |
 
+**Pinned π campaign.** [OPERATION TALISMAN](OPERATION_TALISMAN.md) fixes a prescribed moving-scale entropy route, builds the common overlap carry chart, and identifies the still-open selected upper charge bound. Preserve TARGET PS as the canonical endpoint.
+
 **Next results on the selected paths.** The [twelve-step exclusion](SUFFIX.md) leaves exactly 602 locally resistant valuation words. On the BBP side, compare [an obstruction across nested blocks](DECK.md), [a cost at every depth](JETS.md) and [a faster mixing construction](MIXING.md). All three concern the translation prescribed by the native binary clock on a complete block. They leave other matchings available.
 
 Two extensions use extra information from the same source. [The spectral window](WINDOW.md) prices how large a prime bank must be to see a moving operator. [Ternary contact](PREFIX.md) bounds how far a proposed late suffix can imitate a trajectory reaching 1. The [locator audit](../integration/ascensio/LOCATORS.md) recovers the four historical registry sources and identifies the 28 graph destinations requiring review.

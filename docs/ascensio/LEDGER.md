@@ -69,3 +69,126 @@ lean formal/AscensioAffine.lean
 ```
 
 [First place to resume](FRONTIERS.md) · [Validation and integration handoff](HANDOFF.md)
+
+## OPERATION TALISMAN — pinned π research campaign (2026-12-28)
+
+Follow [the single proof strategy](OPERATION_TALISMAN.md) and [OT-01–08](../../research/2026-12-28/operation_talisman/MANUSCRIPT.md). OT-01–06 derive exact common-source affine frame transport, overflow carry, prime-resolved pair-denominator/fiber coercivity, logarithmic charge accounting, and literal-force exact-return repulsion. OT-07 is a conditional all-clock implication using the prescribed moving aperture. OT-08 alone remains the proposed selected upper-bound obligation; no normality result or status promotion. A bank-preserving tiny-positive-force locked comparison pays the lower charge while deliberately failing the original source law. The finite bank and aperture replays are calibration, not asymptotic evidence. Keep the fixed-width TARGET PS as the final proof criterion. Future analogy-driven work should name its precise edge to the pinned charge gate, or remain a separately archived instrument.
+
+### PRINCIPIA RIGIDITATIS EXTENSIONIS (Talisman round 2)
+
+[RE-01–06](../../research/2026-12-28/principia_rigiditatis_extensionis/MANUSCRIPT.md):
+exact digit-cylinder/enclosure transport, rational contact depth,
+exponentially sparse exceptional entry grid (candidate count only),
+one-grid multi-window counting, same-literal-force + historical
+conductor positive-density reset control, and fixed rational shift
+invariance of the charge gate. RE-06/OT-08 remains **OPEN**: exclude
+the authentic original prefix from the exceptional set, not merely most
+anchors. Refuted: uniform charge exhaustion over arbitrary entries
+with correct local history marks, literal future forcing and no future
+conductor inflation. No normality result. This is a refinement of the
+pinned campaign, not a competing proof strategy.
+
+### PRINCIPIA MEMORIAE TRANSVERSALIS (Talisman round 3)
+
+[MT-01–06](../../research/2026-12-28/principia_memoriae_transversalis/MANUSCRIPT.md):
+uniform all-lag and higher finite-difference bank-denominator
+retention; at-most-three-port chronological locator; arbitrary
+fiber relative recovery with extended charge bridge; exact
+completion seam threshold and subextensive information leakage;
+prime-resolved cross-ratio conditional-memory identity and
+near-stationary innovation criterion. Same-literal-force, historical
+entry conductor de Bruijn reset refutes uniform remote-memory
+exhaustion even with balanced short words on a positive-density
+slice; its whole-overlap remote memory is extensive. This is not
+a fixed-source counterexample. MT-06/OT-08 remains **OPEN**.
+Seam leakage is not total complementary memory; a finite state
+can be reused. No independent selected upper estimate or π proof.
+
+### PRINCIPIA TENSORIS CAUSALIS (Talisman round 4)
+
+[TC-01–07](../../research/2026-12-28/principia_tensoris_causalis/MANUSCRIPT.md):
+Gamma origin current, common-horizon affine transport and
+exact interval/CRT joint gluing, paid Talisman dyadic
+localization and metric guard, all-carry return packets,
+shared four-lane normalized source flux, positive short-return
+pressure upper envelope and growing-chain criterion, exact
+spectral Gram and causal tangent tensor. TC-06 refutes
+transverse conservation/positivity/small-total-current as
+sufficient longitudinal controls: same-force wrong entry
+and a marked reset tape with zero initial and terminal
+normalized defect, arbitrarily small variation and repeated
+high pressure. Not the literal original source; no result
+of π normality. TC-07/OT-08 stays **OPEN**: selected
+longitudinal short-return pressure or hot-chain exclusion.
+
+### PRINCIPIA RIGIDITATIS LONGITUDINALIS (Talisman round 5)
+
+[RL-01–06](../../research/2026-12-28/principia_rigiditatis_longitudinalis/MANUSCRIPT.md):
+exact Gamma lag transport and completion-tail difference,
+Bernoulli Green/zeta diagonal and second-difference tent,
+all-branch subdivision and signed root-of-unity alias Ward
+identity. At prescribed scales, forcing/endpoint remainder is
+o(1); selected signed alias excess remains OPEN. Exact
+harmonic rank debt with gamma-1 renormalization is equivalent
+to OT-08; real time stretch is retained separately, and zeta(2)
+square-energy finiteness cannot control the harmonic debt.
+Same literal tape changed-entry locks refute local longitudinal
+coercivity from these Ward/error controls. Scale-selected duplicated
+word controls distinguish pressure from marginal entropy. No
+normality proof, no irrational quantization theorem. Pin the original
+OT-08; RL-04* sufficient, RL-05* equivalent, both unpaid.
+
+### PRINCIPIA CONSERVATIONIS HISTORIAE (Talisman round 6)
+
+[CH-01–07](../../research/2026-12-28/principia_conservationis_historiae/MANUSCRIPT.md):
+exact history-preserving mixed-radix atom refinement and
+Gamma/Talisman diagonal with all winding and signed impulses.
+Direct primary digit correction is binary and forces an oriented
+lower-end contact at the deepest prescribed depth. Positive
+literal BBP forcing and conductor growth prove O(N/log X)
+common contact starts and o(1) direct seam/initial projection threshold entropy.
+Not the MT completion seam, not erasure of accumulated primary
+carry. CH-05 conditions on a declared accessible partition and
+splits revealed complementary information from direct overflow;
+selected carried-readout innovation is equivalent to OT-08 and
+OPEN. CH-06 exact cross-child harmonic release minus ordinal
+compression, retaining clock-time release separately. CH-07
+positive full-grid seam, historically admissible wrong-entry lock,
+and mutation controls. The lock refutes history-preservation plus
+small direct seam entropy as sufficient for selected exhaustion.
+No normality or physical quantization result.
+
+### PRINCIPIA INNOVATIONIS OBSERVABILIS (Talisman round 7)
+
+[IO-01–07](../../research/2026-12-28/principia_innovationis_observabilis/MANUSCRIPT.md):
+exact signed observable residual, nested conditional projection
+and positive occupied-prefix character Gram; selected conditional
+quadratic mean is equivalent to OT-08. Prime-pair signed Ward
+identity has nonnegative subfiber correction and paid self diagonal;
+uniform o(1) error, NOT a PSD deletion graph. Stable transcript
+prediction gain ≤2H(T) across the whole ladder; CH and MT frame
+transports paid quantitatively in L². Exact prequential Brier
+regret on sewn completed history, O(M/N) normalized learning cost,
+not the actual predictive advantage. Quadratic suffix localization,
+hot-word lower bound, positive seam and historical wrong-entry
+controls, explicit clock-leakage and signed-graph falsifiers.
+Mean original-source prefix predictor gain / quadratic bias
+IO-05** / IO-02* remains OPEN, equivalent to OT-08.
+No proof of pi normality or algorithmic randomness.
+
+### PRINCIPIA GEOMETRIAE CAUSALIS (Talisman round 8)
+
+[GC-01–07](../../research/2026-12-28/principia_geometriae_causalis/MANUSCRIPT.md):
+paid common-target alignment, cyclic symmetry-band projections
+commuting with causal suffix projections, exact orthogonal
+birth-energy census and discrete weighted Hamming geodesics
+on atom subsets, with terminal residual retained. Positive band
+lifetime measures and equivalent early-birth/terminal transport
+gate GC-04**. Uniform Lipschitz lifetime-frame error paid by
+CH/MT transcripts, boundary and signed prime subtraction;
+do not treat raw signed ledgers as measures of positive energy.
+Exact overlapping chart merge Ward law and shared-mark drift.
+Delayed de Bruijn symmetry threshold and historically legal
+wrong-entry lock separate local consistency from selected
+exhaustion. No arbitrary-chart flatness or physical GR metric.
+OT-08 OPEN, no normality proof.
