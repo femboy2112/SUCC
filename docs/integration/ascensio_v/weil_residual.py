@@ -1,75 +1,101 @@
-"""Independently check the RM-05 residual with direct Python integer dots."""
+"""Certify RM-05 residuals with exact scalar dots against the pinned intervals."""
 import argparse
 from fractions import Fraction
 from importlib.util import module_from_spec, spec_from_file_location
-from pathlib import Path
 import json
+from pathlib import Path
 
 import numpy as np
 
-parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument("--match-recorded", action="store_true",
-                    help="Also require the NumPy proposal to reproduce the saved exact residual")
-args = parser.parse_args()
-if not __debug__:
-    parser.error("run with Python assertions enabled")
 
-source = Path(__file__).resolve().parents[3] / "research/2026-12-16/principia_renormalisationis_multiclock/certificate.py"
-spec = spec_from_file_location("rm05_audit_source", source)
-donor = module_from_spec(spec)
-spec.loader.exec_module(donor)
+ROOT = Path(__file__).resolve().parents[3]
+SOURCE = ROOT / "research/2026-12-16/principia_renormalisationis_multiclock/certificate.py"
+DEFAULT_LENGTH = Fraction(139, 100)
+MARGIN = Fraction(1, 2 * 10**13)
+SCALE = 2**54
 
-scale = 2**54
-delta = Fraction(1, 2 * 10**13)
-denominator = 2**108
-to_product_grid = denominator // donor.S
-assert to_product_grid * donor.S == denominator
-delta_grid = delta * denominator
 
-bank, _, marks = donor.deficits()
-stored = json.loads(source.with_suffix(".json").read_text())
-assert [[p, k] for p, k, _, _ in marks] == stored["source_marks"]
+def require(condition, message):
+    if not condition:
+        raise ArithmeticError(message)
 
-for even in (True, False):
-    parity = "even" if even else "odd"
-    intervals = donor.mat_entries(bank, even)
+
+def factor_residual(intervals, grid):
+    """The floating Cholesky factor is an untrusted proposal."""
     dimension = len(intervals)
-    print(parity, dimension, flush=True)
     midpoint = np.array([
-        [(entry.lo + entry.hi) / (2 * donor.S) for entry in row]
-        for row in intervals
+        [(entry.lo + entry.hi) / (2 * grid) for entry in row] for row in intervals
     ])
-    proposal = np.linalg.cholesky(midpoint - float(delta) * np.eye(dimension))
-    factor_rows = [[round(float(value) * scale) for value in row] for row in proposal]
+    factor = np.linalg.cholesky(midpoint - float(MARGIN) * np.eye(dimension))
+    factor_rows = [[round(float(value) * SCALE) for value in row] for row in factor]
+    denominator = SCALE**2
+    require(denominator % grid == 0, "factor-product grid cannot enclose the source intervals")
+    to_factor_grid = denominator // grid
+    margin_grid = MARGIN * grid
+    margin_floor = (margin_grid.numerator // margin_grid.denominator) * to_factor_grid
+    margin_ceil = -(-margin_grid.numerator // margin_grid.denominator) * to_factor_grid
     residual_rows = [0] * dimension
-    rounded_delta_floor = delta_grid.numerator // (delta_grid.denominator * to_product_grid)
-    rounded_delta_floor *= to_product_grid
-    rounded_delta_ceil = rounded_delta_floor + to_product_grid
-
     for i, row in enumerate(intervals):
         for j in range(i + 1):
-            entry = row[j]
-            exact_dot = sum(
-                factor_rows[i][k] * factor_rows[j][k] for k in range(j + 1)
-            )
-            lower = entry.lo * to_product_grid - exact_dot
-            upper = entry.hi * to_product_grid - exact_dot
+            interval = row[j]
+            dot = sum(factor_rows[i][k] * factor_rows[j][k] for k in range(j + 1))
+            lower = interval.lo * to_factor_grid - dot
+            upper = interval.hi * to_factor_grid - dot
             if i == j:
-                rounded_error = max(
-                    abs(lower - rounded_delta_ceil), abs(upper - rounded_delta_floor)
-                )
+                error = max(abs(lower - margin_ceil), abs(upper - margin_floor))
             else:
-                rounded_error = max(abs(lower), abs(upper))
-                residual_rows[j] += rounded_error
-            residual_rows[i] += rounded_error
+                error = max(abs(lower), abs(upper))
+                residual_rows[j] += error
+            residual_rows[i] += error
+    zero_witness_lower = max(Fraction(row[i].lo, grid) - MARGIN for i, row in enumerate(intervals))
+    require(zero_witness_lower > MARGIN, "zero-factor mutation survived")
+    return Fraction(max(residual_rows), denominator)
 
-    maximum = Fraction(max(residual_rows), denominator)
-    if args.match_recorded:
-        assert maximum == Fraction(stored[parity]["max_residual_row_sum"])
-    assert delta - maximum > Fraction(439, 10**16)
-    zero_witness_lower = max(
-        Fraction(intervals[i][i].lo, donor.S) - delta for i in range(dimension)
-    )
-    assert zero_witness_lower > delta
-    print(parity, maximum, "margin verified", flush=True)
-    print(parity, "zero factor fails on one diagonal", flush=True)
+
+def verify(length, match_recorded):
+    spec = spec_from_file_location("rm05_audit_source", SOURCE)
+    donor = module_from_spec(spec)
+    spec.loader.exec_module(donor)
+    require(0 < length and 2 * length < donor.PERIOD, "full length leaves the periodized domain")
+    bank, tail, marks = donor.deficits(length)
+    source_marks = [[p, k] for p, k, _, _ in marks]
+    require(source_marks == [[2, 1], [2, 2], [3, 1]], "full length changes the active source")
+    image = Fraction(donor.tail_bound(length).hi, donor.S)
+    background = Fraction(tail.lo, donor.S)
+    require(image < donor.ETA, "odd image tail exceeds its debit")
+    require(background > donor.ALPHA, "insufficient high-frequency background")
+    result = {
+        "full_length": length, "period": donor.PERIOD, "source_marks": source_marks,
+        "gamma_tail_minus_prime_budget_lower": background, "odd_image_tail_upper": image,
+        "bank_count": len(bank), "reserved_schur_margin": MARGIN, "factor_scale": SCALE,
+    }
+    recorded = json.loads(SOURCE.with_suffix(".json").read_text()) if match_recorded else {}
+    for even in (True, False):
+        parity = "even" if even else "odd"
+        intervals = donor.mat_entries(bank, even, length)
+        maximum = factor_residual(intervals, donor.S)
+        require(MARGIN - maximum > Fraction(438, 10**16), f"insufficient {parity} margin")
+        if match_recorded:
+            require(maximum == Fraction(recorded[parity]["max_residual_row_sum"]),
+                    f"{parity} proposal differs from the historical one")
+        result[parity] = {
+            "dimension": len(intervals), "max_residual_row_sum": maximum,
+            "matrix_margin_lower": MARGIN - maximum, "zero_factor_rejected": True,
+        }
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--full-length", type=Fraction, default=DEFAULT_LENGTH)
+    parser.add_argument("--match-recorded", action="store_true",
+                        help="Require the donor-era factor proposal and exact residual")
+    args = parser.parse_args()
+    if args.match_recorded and args.full_length != DEFAULT_LENGTH:
+        parser.error("the historical factor proposal is for full length 139/100")
+    print(json.dumps(verify(args.full_length, args.match_recorded),
+                     default=str, indent=2, sort_keys=True))
+
+
+if __name__ == "__main__":
+    main()

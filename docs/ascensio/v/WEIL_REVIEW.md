@@ -72,7 +72,7 @@ Q(f,f)\ \ge\bigl(g+(16/5)s\bigr)\|f\|_2^2
 \ \ge\ (1.5\cdot10^{-13})\|f\|_2^2 .
 $$
 
-Every shorter translated interval is included by containment. Translation preserves the Gamma and prime parts and multiplies the two pole charges by reciprocal factors. Extending past this aperture requires a new certificate or a uniform argument controlling signed source activations and changes of bank. Cofinal positivity remains open.
+Every shorter translated interval is included by containment. Translation preserves the Gamma and prime parts and multiplies the two pole charges by reciprocal factors. A [fresh directed certificate](WEIL_APERTURE.md) improves the support length to $7/5$ with the same lower bound. Changing the active bank still requires new signed source estimates. Cofinal positivity remains open.
 
 From an installed clean checkout run the finite signed-form controls, rational tail calculation and direct residual recomputation. Use `--match-recorded` with the recorded NumPy configuration to request exact agreement with the saved residual fractions. A new factor proposal is assessed by the same exact row-sum margin.
 
