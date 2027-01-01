@@ -918,3 +918,28 @@ distinct prefixes, order-one shifts and actual-head exceptions finite
 on hypothetical nonrepeat, normalized distortion product telescopes.
 OPEN small-shift renewal coercivity, nonlinear global conjugacy,
 Collatz/cycles, OT-08, physical ER=EPR. All carry retained.
+
+### PRINCIPIA ADIABATICITATIS CAUSALIS (2026-12-31)
+
+Additive #1239 child. PROVED signed normalized rail factor F_i=2^b
+3^-d u, actual frontier max(d,0), 3^d>=2^(i+1)/(x0+1).
+PROVED signed vacuum binary exit b_i=A_exit+min(a_exit,lambda)
+before next live resonance, b_j-b_i>=a_j-1>=3^c_j; REFUTED
+homogeneous zero-carry live renewal; exact v2(K) witness. PROVED
+reduced renewal quotient N/L=2^Delta_b 3^(-Delta_d)_+ (u_j/g) /
+(3^(Delta_d)_+ (u_i/g)), odd nonzero numerator gap and quantum
+1/(L+1). PROVED fixed-origin log-gain tail sum of quantum
+<=(10/3)AC harmonic_tail(m), crossing links separately marked;
+bounded denominator renewals finite, L escapes on hypothetical
+nonrepeat infinite live chain, <800 actual head exceptions;
+bounded primitive implies forward ternary advance→infinity and
+zero raw event density conditionally. PROVED retreat forces pure
+primitive cost L=u_i/g and late u_j/u_i<1/16; exact depletion
+and complementary recharge lower law, saturated actual 106→108
+u_i=24576u_j+1. PROVED local downcrossing-or-gap bound and moving
+origin alias refuting an origin-uniform positive shift gap.
+PROVED marked quantum/signed-quantum RZ before/after pair transport
+with full raw/coarse/roof carry and conditional absolute convergence.
+OPEN upper bound on primitive replenishment and sparse high-capacity
+renewal, Collatz/nontrivial cycles, OT-08, physical ER=EPR.
+All carry retained.
