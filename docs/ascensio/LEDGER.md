@@ -895,3 +895,26 @@ Actual second-resonance negative-carry backward clock witness retained.
 OPEN native dynamics/reflection conjugacy or source-sensitive lower
 renewal cost, unweighted exhaustion, Collatz/cycles, OT-08, physical ER=EPR.
 All carry retained.
+
+### PRINCIPIA REFLEXIONIS CAUSALIS (2026-12-31)
+
+Additive #1237 child. PROVED exact compatible joint residual progression
+R=a+Lq, S=b+Mq=alpha(R+delta), delta=K/(H*3^c), common-rank
+pullback and affine composition. Actual three-revelation six-rank
+images 3 and 2, no unmodified circle composition. PROVED paired
+partial isometry and exact Fourier kernel delta_(j=k mod d)
+exp(2pi i(bj/n-ak/m))/sqrt(LM), completed parity phase involution
+and explicit four-term dual; unique commuting dual, not global
+Collatz conjugacy. PROVED exact four parity HS block/commutator
+criteria; REFUTED naive raw parity commutation (actual 768→0 formal
+boundary, squared commutator 12). PROVED signed Mellin shifts s+h,
+odd h exchanges parity, completed reflection lowers 1-s-h; exact
+Gamma factors, common head, zero masks, and convolution coherence.
+PROVED polar residue scaling at 1 and zero-support rule at 0; actual
+cell 2 carries no comparison rank-zero pole. PROVED marked dual
+rank lift on before/after Ping-Pong/RZ pair products and all debt.
+PROVED uniform relative shift variation <=(3/2)(9*2^40-7) on
+distinct prefixes, order-one shifts and actual-head exceptions finite
+on hypothetical nonrepeat, normalized distortion product telescopes.
+OPEN small-shift renewal coercivity, nonlinear global conjugacy,
+Collatz/cycles, OT-08, physical ER=EPR. All carry retained.
