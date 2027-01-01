@@ -739,3 +739,39 @@ all original chronology; finite source aliases preserve reports
 not exposure. Adaptive fixed-origin upper coercivity, nontrivial
 cycle exclusion, Collatz, physical ER=EPR/gravity/dimension,
 RZ-R/RO-R/OT-08 remain OPEN. All carry retained.
+
+### 2026-12-31 — PRINCIPIA DIMENSIONIS DISCRIMINATIVAE
+[Manuscript](../../research/2026-12-31/principia_dimensionis_discriminativae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_dimensionis_discriminativae/CLAIMS.md).
+Additive #1219 child. PROVED relative minimal joint quotient and rank
+defect, canonical virtual-pole operator on hidden signed J*0
+differences; exact section-dependent causal composition seam and
+memory kernel, with native 3→5→1 versus D-reference 13→5 witness.
+PROVED one-bit 3→4 chiral refinement necessary/sufficient for the
+next ternary sign, not full causal closure: ten live source/target
+sector classes, rank 6, arbitrarily late native finite alias splits.
+PROVED order-carry affine Gamma cocycle and exact signed BBP
+four-pole rank across four forcing ticks; explicit three-lane
+annihilator, three-tick model null mutation and fresh holdout.
+No independent fourth physical dimension, fixed-origin coercivity,
+nontrivial cycle exclusion, Collatz, RH, RZ-R/RO-R/OT-08 promotion.
+Original source, chronology, signs, winding and carry retained.
+
+### 2026-12-31 — PRINCIPIA DIMENSIONIS DISCRIMINATIVAE II
+[Continuous causal Chebyshev](../../research/2026-12-31/principia_dimensionis_discriminativae_chebyshev/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_dimensionis_discriminativae_chebyshev/CLAIMS.md).
+Direct continuation of #1222 DD-01–08. PROVED exact native
+signed Chebyshev two-sheet defect, orientation decoder and
+conditional gap bounds; cumulative marked Gamma twist and
+circle-vs-deck behavioural quotient. Sharp generic inverse
+degree 2b^k vs b^k at endpoints; 4k+1 vs 4k binary label cost
+at radix 16. PROVED dual even/odd virtual pole rank and exact
+singular values |sin(2πhτ)|, infinite rank for non-half-turn,
+exact signed two-step composition seam. Literal BBP force
+n²r(n)→15/64 yields vanishing low-harmonic strength despite
+full finite rank and a critical n² aperture energy profile.
+REFUTED rank/profile as selected Fourier decay via same-force
+wrong-seed fixed-real and finite rational mutants. No
+identification of Collatz with a circle model, physical
+dimension, fixed-origin coercivity, Collatz/RH/RO-R/OT-08
+promotion. All prior source and carry preserved.
