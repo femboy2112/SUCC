@@ -835,3 +835,23 @@ signed −3 boundary alias and moving-origin sparse words preserved.
 First-hit integral series equals eventual-hit indicator; universal
 value one remains open, no Collatz or selected Fourier endpoint.
 All raw carry retained, full 27 history separately recorded.
+
+### 2026-12-31 — PRINCIPIA COMPLETITUDINIS BORWEINIANAE
+[Manuscript](../../research/2026-12-31/principia_completitudinis_borweinianae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_completitudinis_borweinianae/CLAIMS.md).
+Exact #1232 child. PROVED static terminal coefficient
+C=2^A−3^n x sufficient by prefix congruences, first hit iff last
+letter ≥4. PROVED carrier polynomial 0/1 spectrum, reverse ternary
+peeling and split convolution, canonical terminal suffix rank zero,
+origin-only first-hit exponent band (O(log n) candidate count).
+PROVED phaseful Borwein extraction of whole carrier polynomial and
+exact terminal catalogue J*0 coefficient identity as equivalent
+unresolved coverage target. OBSERVED standalone isolated pure
+reverse coefficient search constructs terminal forms for all 32
+odd x≤63 under common bounds and for 97; 27 found at (41,70)
+among 16 candidates without forward Collatz. 871 reverse resource
+unresolved; low-end static decode certifies it, explicitly native
+valuation-equivalent. Retain full suffix/prefix carry, budget,
+primitive endpoints and phaseful forms, independent native checks
+only afterward. No universal finite horizon, Collatz proof, or
+physical/selected spectral endpoint.
