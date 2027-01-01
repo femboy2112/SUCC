@@ -877,3 +877,22 @@ m=3 or 7 mod12. No inference bounding actual defect by
 descent exceptions. All raw cone/coefficient/primitive
 carry and exact residue proof rows retained. No universal
 Collatz or selected spectral endpoint.
+
+### 2026-12-31 — PRINCIPIA INTERTEXTIONIS TERNARIAE
+[Manuscript](../../research/2026-12-31/principia_intertextionis_ternariae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_intertextionis_ternariae/CLAIMS.md).
+Exact #1236 child. PROVED finite phaseful ternary Borwein source
+cylinders/atoms; shared dyadic–ternary Gamma quotient without
+identifying source exhaustion with stopping; exact terminal trit
+carry lattice and local sinc-delta constraints, conjugate to CB
+reverse coefficient peeling; complete modular ternary unit lifts
+and two-row selection; universal dyadic carrier window permutation
+on all subsets, exact residual join preserving every removed
+coefficient. OBSERVED isolated source-only construction for 32
+odd origins ≤63, also 97 and 871, the latter (65,113) with four
+ternary rows joined to width-8 table; pure mode resource-unresolved
+under identical node/horizon caps. Full phase, source/target rank,
+prefix/suffix Gamma, signed purchases and primitive rails retained.
+Low-window decoder algebraically related to native valuation;
+no independent dynamical proof, universal finite horizon, global
+terminal exhaustion, Collatz or BBP endpoint.
