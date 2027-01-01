@@ -994,3 +994,32 @@ SG SS and total RZ linear conservation, Gamma-weighted absolute
 pair bounds; all old CP/AD marks and zero/steady/roof carry
 retained. OPEN unweighted recurrent reserve coercivity, Collatz
 cycles/divergence, OT-08 and physical EHHS.
+
+### PRINCIPIA CONDUCTANTIAE PRIMITIVAE (2026-12-31)
+
+Additive #1245 child. PROVED actual raw live regeneration
+u+d=K v, K=2^(a+p'-p)3^r, d signed primitive unit, r actual
+uncapped extra depth. Exact local minimum input K-d and depletion
+K-d-1; toll infimum sign-specific. PROVED sharp unweighted cost
+u/v>=47 and u-v>=46 (actual 4017→3013→565→53, 47→1);
+sharp depth toll 2^(3^h+1)3^r-(2^(3^h)+1)/3^(h+1)
+attainable on actual paid histories for all positive h,r.
+PROVED complete paid-prefix CRT minimum and constructing origin;
+fixed X saturates minimum once 2P>X, no uniform upper bound.
+PROVED inter-live gross refill R=U_net*T>=47 U_net; strictly
+positive net link requires gross integer increment >=46u_i+94;
+m complete links product max(1,R)>=47^m/u_first. Actual CP
+125→133 net 3.604× hides >1556× gross refill and >432× toll.
+PROVED actual newly unlocked clock source-sensitive charge floor
+D>= (5/2)c_s/(x_s+1), exact parity/ternary corrected D*T/c_s
+independent of a's leading dyadic scale. REFUTED origin-uniform
+weighted minimum per live regeneration via actual same-prefix
+family a=4+18k, y=55, D→0, T→infinity, D*T→55/36; changing
+origins not fixed-origin counterexample. PROVED fixed-origin
+weighted log-toll cap on distinct original anchors
+<=7*2^40 X CP shell moment2(m), vanishing tails. PROVED
+marked unweighted toll, gross refill and Gamma-priced toll
+RZ pair motion with inherited DT mixed ground carry and
+raw/coarse/roof debt. OPEN native upper bound on cumulative
+unweighted gross refill / positive CP frame supply, Collatz/cycles,
+OT-08 and physical EHHS. All carry retained.
