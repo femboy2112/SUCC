@@ -1,0 +1,427 @@
+[
+  {
+    "id": "alg-02",
+    "title": "Retracing a forward path",
+    "topic": "dynamics",
+    "date": "2026-11-09",
+    "intuition": "Looking backward/forward should produce coherent inverse paths.",
+    "realization": "Finite transition identities record the carry at each composition and the boundary terms left by reversal.",
+    "limit": "A commuting square on a finite domain cannot supply a global inverse.",
+    "probe": "Compose the forward and reverse maps in both orders at interior and boundary states. Repeat after restoring the carry register.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L26-L26",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ALG-02"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "chaos-observer",
+    "title": "A regular signal inside chaos",
+    "date": "2026-10-12",
+    "intuition": "Can a rooted observer see deterministic motion on a chaotic carrier while retaining a nonconstant report?",
+    "realization": "A two-state phase alternates exactly on the specified logistic invariant set after exclusion of the boundary preimages.",
+    "limit": "Different trajectories give the same phase. A fixed point rules out an everywhere-defined binary flip.",
+    "probe": "Include the excluded fixed point and check whether a proposed global phase assignment can satisfy the flip law.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-12/MISIUREWICZ_PHASE_CHAOTIC_QUOTIENT.md#L7-L11",
+        "blob": "90a6bc26a7017fe0706a66a5d81492eba6798bd5",
+        "label": "Observer question"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-12/MISIUREWICZ_PHASE_CHAOTIC_QUOTIENT.md#L80-L111",
+        "blob": "90a6bc26a7017fe0706a66a5d81492eba6798bd5",
+        "label": "Phase construction and fixed point"
+      }
+    ],
+    "topic": "dynamics",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "clock-drift",
+    "topic": "dynamics",
+    "date": "2026-12-19",
+    "basis": "editorial route",
+    "title": "Oily–Macaroni has two watches",
+    "intuition": "Two constructions can converge to the same number and disagree more and more about elapsed time.",
+    "realization": "The Farey–Gauss and BBP packet approximations to φ⁻¹−γ have defects +1/(2n) and −7/(16n) up to O(n⁻²). Their accumulated difference is (15/16) log n + C + O(1/n).",
+    "limit": "Substituting the shared endpoint erases an unbounded history. Neither drift nor non-recurrence proves uniform distribution.",
+    "probe": "Compare both accumulated clocks before reducing modulo one. After subtracting the logarithmic drift, bound the residual and test the winding on the elliptic lift.",
+    "aliases": [
+      "oily macaroni",
+      "elliptic finger paint",
+      "two clocks",
+      "analytic place",
+      "decompression"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-19/principia_elliptica_spectralis/ELLIPTIC_SOLENOID.md#L128-L146",
+        "label": "ES-05 and ES-06",
+        "blob": "51a74b96bd63e593701cc25466b17c9f4556fa2f"
+      }
+    ]
+  },
+  {
+    "id": "clock-inheritance",
+    "title": "Hand the entire history to the next observer",
+    "date": "2026-11-17",
+    "intuition": "At each Dirac clock mark, pass on the previous observer’s measurements and failed tests. Ask what the new observer can distinguish.",
+    "realization": "On the positive BBP Mellin measure, adding 1, u and u² in turn gives ranks 1 → 2 → 3. Each new direction has positive residual norm after projecting onto its predecessors.",
+    "limit": "Observable rank measures distinguishable functions. Algebraic independence of evaluated constants requires a different argument.",
+    "probe": "Run the same ascent on the locked control and check whether the signed winding separates it from the target.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-11-17/causal_clock_scrambling/ORDINAL_MELLIN_GAMMA_OBSERVER_ASCENT.md#L3-L70",
+        "blob": "8658858c42419847e51e183f225efea76072d0a5",
+        "label": "Observer succession and positive Mellin ranks"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-11-17/causal_clock_scrambling/ORDINAL_MELLIN_GAMMA_OBSERVER_ASCENT.md#L204-L238",
+        "blob": "8658858c42419847e51e183f225efea76072d0a5",
+        "label": "Locked source control"
+      }
+    ],
+    "topic": "dynamics",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "crayon-fold",
+    "topic": "dynamics",
+    "date": "2026-12-31",
+    "basis": "editorial route",
+    "title": "The crayon drawing behind four forms and ten transitions",
+    "intuition": "A fold hides which way a point faces until the next turn. The virtual pole describes how lost orientation affects a later observation.",
+    "realization": "On the unit circle write z=X+iY. After z ↦ e^(2πiτ) z^b the mirrors give real reports differing by −2 sin(2πτ) Y U_(b−1)(X). Recover Y when its coefficient is nonzero.",
+    "limit": "At a half-turn or a zero of U the test loses sensitivity. Coincident phases can still have distinct winding histories.",
+    "probe": "Hold X fixed, flip Y, then compare a quarter-turn with a half-turn. Keep the lifted winding even when the phases coincide.",
+    "aliases": [
+      "crayons",
+      "finger paint",
+      "4→10",
+      "Chebyshev",
+      "chiral",
+      "hidden orientation",
+      "complementary observable carry",
+      "Chebyshev axis"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-31/principia_dimensionis_discriminativae_chebyshev/README.md#L5-L73",
+        "label": "DDC-01 mirror test",
+        "blob": "0c1253fafb61bfaff6c3e823ff60d1f7e36dbf0e"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-31/principia_dimensionis_discriminativae_chebyshev/README.md#L88-L120",
+        "label": "DDC-02 winding",
+        "blob": "0c1253fafb61bfaff6c3e823ff60d1f7e36dbf0e"
+      }
+    ]
+  },
+  {
+    "id": "dirac-clock",
+    "title": "The continuum from a clock of Dirac deltas",
+    "date": "2026-10-16",
+    "intuition": "Shrink the tick length and integrate the marked successor events to realize continuous time.",
+    "realization": "Weighting the normalized comb h∑δₙₕ gives the real-place Gamma factor in the continuum limit.",
+    "limit": "A fixed mesh introduces imaginary-period replicas. Convergence fails uniformly across all heights.",
+    "probe": "Compare a fixed positive real σ with σ+4πi/h. The sampled factor repeats while the target decays.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-16/DIRAC_SUCC_GAMMA_CONTINUUM.md#L3-L21",
+        "blob": "7c2fe20e9492e8ac30b3390e9087e9686166c4ed",
+        "label": "Dirac proposal and normalization"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-16/DIRAC_SUCC_GAMMA_CONTINUUM.md#L73-L88",
+        "blob": "7c2fe20e9492e8ac30b3390e9087e9686166c4ed",
+        "label": "Moving-height counterexample"
+      }
+    ],
+    "topic": "dynamics",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "dynamic-horizon",
+    "title": "A horizon that has to keep moving",
+    "topic": "dynamics",
+    "date": "2026-09-23",
+    "intuition": "A horizon must update what a local observer can distinguish as the underlying process evolves.",
+    "realization": "A later formulation separates encoding, evolution, observation and reconstruction. For a deterministic update F and report r, evolution on reports exists exactly when r(x)=r(y) implies r(Fx)=r(Fy).",
+    "limit": "A single coincident report leaves future agreement open. The September lead survives as a paraphrase. The formal model comes from a later reconstruction.",
+    "probe": "Construct two states with identical present reports but distinct next reports. Add one history coordinate and repeat the test on every equal-report pair.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L106-L108",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Recovered chronology"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L110-L111",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Recovered chronology · continuation"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L343-L349",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "September lead and later formal model"
+      }
+    ],
+    "basis": "recovered lead",
+    "aliases": []
+  },
+  {
+    "id": "freezing-signs",
+    "title": "Rotations freezing into a sign",
+    "date": "2026-10-28",
+    "intuition": "As finer clocks agree, look for a limit that locks their readouts to the sign −1.",
+    "realization": "For each prime p the compatible residues pᵏ−1 represent −1 in the inverse limit. A solenoid also records winding through compatible residues.",
+    "limit": "Convergence in a p-adic metric does not imply convergence of the corresponding real phases.",
+    "probe": "Transport one explicit sequence in both metrics and check which observer can still recover its winding.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/f515096f499e11ee59fad5ea7c6b011ba4012bb2/research/2026-10-28/AUTHOR_ANALOGY_PROVENANCE_LEDGER.md#L273-L302",
+        "blob": "e1e516b57c755e35ac80cd463498edcb3ba26f45",
+        "label": "Author ledger, Concept 05"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-27/POINTED_CIRCLE_SOLENOID_TWO_ADIC_CLOCK.md#L5-L34",
+        "blob": "870d27033fd7f9a411fbeba0d7249b42b2c90fc7",
+        "label": "Solenoid memory and the cut"
+      }
+    ],
+    "topic": "dynamics",
+    "basis": "correction ledger",
+    "aliases": []
+  },
+  {
+    "id": "gamma-sheet",
+    "title": "Gamma as a continuum sheet folded back to a value",
+    "date": "2026-10-28",
+    "intuition": "Spread factorial data over a continuum, compare it with its reflection, then recover a readable quantity.",
+    "realization": "The Mellin integral interpolates factorials. A separate exact skew-product conjugacy multiplies each fiber by Γ(n+1+it)/n! while retaining n.",
+    "limit": "Reflection, contour rotation and interpolation have distinct hypotheses. Integer data and radii alone can miss phase.",
+    "probe": "Replay the phase mutation from FGF-6 and identify which added positive-source condition rules it out.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/f515096f499e11ee59fad5ea7c6b011ba4012bb2/research/2026-10-28/AUTHOR_ANALOGY_PROVENANCE_LEDGER.md#L303-L346",
+        "blob": "e1e516b57c755e35ac80cd463498edcb3ba26f45",
+        "label": "Author ledger, Concept 06"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/b8e147d8d53d4c3bd2e48d1f0ad06f3e59bf1b21/research/2026-10-16/FACTORIAL_GAMMA_FUCC_SUCC.md#L11-L63",
+        "blob": "418efb859190225a8e5074741467d4e16f7f9c25",
+        "label": "FGF-1 on the factorial and Gamma dynamics"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/b8e147d8d53d4c3bd2e48d1f0ad06f3e59bf1b21/research/2026-10-16/FACTORIAL_GAMMA_FUCC_SUCC.md#L203-L233",
+        "blob": "418efb859190225a8e5074741467d4e16f7f9c25",
+        "label": "FGF-6 on phase ambiguity"
+      }
+    ],
+    "topic": "dynamics",
+    "basis": "correction ledger",
+    "aliases": [
+      "Gamma globally Dirac locally"
+    ]
+  },
+  {
+    "id": "har-05",
+    "title": "The Aphex formula as a pinbed controller",
+    "topic": "dynamics",
+    "date": "2026-11-09",
+    "intuition": "A playful Aphex equation could animate the pinbed.",
+    "realization": "Assigning a gain, residual and authenticated source gives a deterministic quadratic descent rule for the proposed controller.",
+    "limit": "The interpretation of the original formula is unverified. A smaller loss gives no arithmetic mixing guarantee.",
+    "probe": "Vary the gain on a periodic input and record both loss and word frequencies. Check whether loss can decrease while the bias persists.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L60-L60",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix HAR-05"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": [
+      "Aphex Twin"
+    ]
+  },
+  {
+    "id": "inside-out",
+    "title": "Turn a value into an operation and back",
+    "date": "2026-10-26",
+    "intuition": "Run the arithmetic step forward, then look backward through the possible paths. What would distinguish the path actually taken from an average over all branches?",
+    "realization": "On finite Fourier sums, inverse averaging after pullback gives the identity. Reversing that order deletes modes outside 16ℤ. Mode 8 reads branch parity.",
+    "limit": "Parity forgets which of eight branches was used. Even a full branch digit can differ from the integer carry when the forcing crosses a boundary.",
+    "probe": "Choose two distinct even branches with the same remainder. Try reconstruction with parity, then with the digit, remainder and original forcing.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L19-L19",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Virtual paths"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L21-L22",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Inside out to Inverse averaging"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/0c306a889f425418c29cbea3193205fb80c0575e/research/2026-10-26/LAMBDA_INSIDE_OUT_SOURCE_DUALITY.md#L36-L84",
+        "blob": "1c73bed404e5d4b2c8cf37ceb08712fa50b7197d",
+        "label": "Inside-out duality · operators, selected branch and integer carry"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/0c306a889f425418c29cbea3193205fb80c0575e/research/2026-10-26/LAMBDA_INSIDE_OUT_SOURCE_DUALITY.md#L118-L124",
+        "blob": "1c73bed404e5d4b2c8cf37ceb08712fa50b7197d",
+        "label": "The parity observation"
+      }
+    ],
+    "topic": "dynamics",
+    "basis": "recovered lead",
+    "aliases": [
+      "turn math inside out",
+      "virtual paths"
+    ]
+  },
+  {
+    "id": "matrix-walk",
+    "title": "One external step updates a whole matrix",
+    "date": "2026-10-25",
+    "intuition": "Let the external observer advance once while the internal state retains a matrix of arithmetic representations.",
+    "realization": "Each step of the four-pole source adds a rank-one outer product to the Fourier Gram matrix.",
+    "limit": "A rank-one update can be redundant. Positivity alone cannot force the selected phases to cancel.",
+    "probe": "Compare the actual and changed-seed matrices and test whether the new vector adds rank or changes the normalized off-diagonal terms.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-25/SUCC_INTERNAL_MATRIX_WALK.md#L3-L10",
+        "blob": "d8646db3a428ea1d5ea1ed41541a1e3511ec7459",
+        "label": "Author’s proposal and source"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-25/SUCC_INTERNAL_MATRIX_WALK.md#L24-L42",
+        "blob": "d8646db3a428ea1d5ea1ed41541a1e3511ec7459",
+        "label": "Rank-one update"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-25/SUCC_INTERNAL_MATRIX_WALK.md#L190-L197",
+        "blob": "d8646db3a428ea1d5ea1ed41541a1e3511ec7459",
+        "label": "Required signed estimate"
+      }
+    ],
+    "topic": "dynamics",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "paths-to-infinity",
+    "title": "Infinity depends on the path",
+    "date": "2026-10-28",
+    "intuition": "Use the natural numbers as a minimal probe. Leah clarified that −1 denotes the input s and −1/12 the continued value.",
+    "realization": "Reflection transports the convergent ζ(2) evaluation to ζ(−1) = −ζ(2)/(2π²).",
+    "limit": "The Euler product at −1 diverges. Its formal factors alone cannot supply that value.",
+    "probe": "Carry the normalization through reflection and test on one prime power whether the resulting change of weights stays bounded.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/f515096f499e11ee59fad5ea7c6b011ba4012bb2/research/2026-10-28/AUTHOR_ANALOGY_PROVENANCE_LEDGER.md#L171-L232",
+        "blob": "e1e516b57c755e35ac80cd463498edcb3ba26f45",
+        "label": "Author ledger, Concept 03"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-12-14/principia_chebyshevi/THEOREMS.md#L5-L21",
+        "blob": "0885193a0006fc9ea3a0470b5695d8fab19984b4",
+        "label": "CH-01 on reflection and the prime bank"
+      }
+    ],
+    "topic": "dynamics",
+    "basis": "correction ledger",
+    "aliases": []
+  },
+  {
+    "id": "phy-01",
+    "title": "Ephemeral paths in a virtual field",
+    "topic": "dynamics",
+    "date": "2026-11-09",
+    "intuition": "Virtual field supports BBP-like forms as ephemeral intermediate states.",
+    "realization": "Source-conditioned measures on finite histories represent ensembles of possible paths and the records they can leave.",
+    "limit": "These models do not establish physical vacuum energy, quantum amplitudes or entanglement.",
+    "probe": "Construct a classical ensemble with the same record frequencies. Specify a measurable prediction that distinguishes the field interpretation from that control.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L73-L73",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix PHY-01"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "phy-02",
+    "title": "Does observing a path change its future?",
+    "topic": "dynamics",
+    "date": "2026-11-09",
+    "intuition": "Observing/realizing a path shifts future probability.",
+    "realization": "A Bayesian update changes the conditional law. A specified intervention can also change the transition rule and produce backaction within the model.",
+    "limit": "Physical backaction requires an independently defined causal intervention.",
+    "probe": "Hold the pre-observation state fixed. Compare the intervention with passive conditioning and with a sham intervention under the same transition law.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L74-L74",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix PHY-02"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "powerset-paint",
+    "title": "Sixteen subsets behind five counts",
+    "date": "2026-12-26",
+    "intuition": "Read the four lanes as a powerset. Which identities disappear when a viewer keeps only how many lanes are present?",
+    "realization": "The rank counts 1, 4, 6, 4, 1 are the self-convolution of 1, 2, 1. Walsh contrasts distinguish subsets within a rank.",
+    "limit": "The histogram alone cannot recover the subset labels.",
+    "probe": "Choose two different pairs of lanes, match their ranks and identify the first signed contrast that distinguishes them.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-26/principia_potestatis_spectralis/PROVENANCE.md#L3-L9",
+        "blob": "6dffba7fe42ced9d979dc3e15e55aafcbc050486",
+        "label": "Powerset proposal"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-26/principia_potestatis_spectralis/README.md#L4-L36",
+        "blob": "1811e67d11cf69049a3c283d08da063d4632715c",
+        "label": "PTX-01 on ranks and labels"
+      }
+    ],
+    "topic": "dynamics",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "previous-h",
+    "title": "The previous H on the walk",
+    "date": "2026-07-21",
+    "intuition": "Try to join each nonbase H state to its immediate predecessor.",
+    "realization": "A meeting with any strictly smaller H is sufficient for induction. Comparing the two affine histories determines the order of the starting states.",
+    "limit": "The existence of a lower meeting for every H remains open in this dossier.",
+    "probe": "For each proposed meeting check both actual trajectories, their endpoints and the strict lower-source sign.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/collatz/blob/920d152de959d8cd8c5e6bcc4828d6bee2d9a5e0/research/abh_macro_tree/POINTED_COLLATZ_COMB_SYNTHESIS.md#L457-L485",
+        "blob": "550abb7a6c4c356d195bb254b0b3abca1dfd1264",
+        "label": "Lower-H coalescence criterion"
+      }
+    ],
+    "topic": "dynamics",
+    "basis": "document",
+    "aliases": []
+  }
+]

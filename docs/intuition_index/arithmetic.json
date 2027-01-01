@@ -1,0 +1,647 @@
+[
+  {
+    "id": "alg-01",
+    "title": "A unit step and a prime step",
+    "topic": "arithmetic",
+    "date": "2026-11-09",
+    "intuition": "SUCC moves a natural unit. FUCC multiplies by a prime.",
+    "realization": "On finite supports, prime-exponent coordinates turn multiplication into shifts. A carry diagram records how additive successor acts in those coordinates.",
+    "limit": "For unbounded operators an intertwiner must respect the domains and preserve the arithmetic source.",
+    "probe": "Compare the two routes on basis states that cross the truncation boundary. Track which missing prime factors prevent agreement.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L25-L25",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ALG-01"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "alg-03",
+    "title": "Pascal rows from repeated differences",
+    "topic": "arithmetic",
+    "date": "2026-11-09",
+    "intuition": "Pascal is the finite actualization of recursive successor differences.",
+    "realization": "Expanding (I−S)ᵐ gives signed binomial rows. Its Fourier multiplier quantifies which frequencies the difference suppresses.",
+    "limit": "A small filtered coefficient can come from the multiplier even when the input remains nonuniform.",
+    "probe": "Keep a biased distribution fixed and vary the difference order. Compare the raw mode with its output divided by the nonzero multiplier.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L27-L27",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ALG-03"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "alg-05",
+    "title": "Prime atoms beneath a composite radix",
+    "topic": "arithmetic",
+    "date": "2026-11-09",
+    "intuition": "The source's composite radix hides prime-local atoms.",
+    "realization": "The four BBP poles yield three exact channels with offsets 3, 4 and 5. A prime character description applies under the stated local hypotheses.",
+    "limit": "The local description leaves the sign of the real complementary factor undetermined.",
+    "probe": "At a prime’s first occurrence, hold its local residue fixed and vary the other congruences. Recompute the global winding and sign.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L29-L29",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ALG-05"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "alg-06",
+    "title": "Tiling residues with units and nonunits",
+    "topic": "arithmetic",
+    "date": "2026-11-09",
+    "intuition": "Source moments and totient/cototient form a finite-field tiling.",
+    "realization": "The Chinese remainder theorem and characters on the units give finite residue identities and certificates for the source primes.",
+    "limit": "Transfer to the real circle needs estimates uniform in the conductor.",
+    "probe": "Compare the true representatives with an even-only control over growing moduli. Measure each fixed odd marginal alongside real parity.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L30-L30",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ALG-06"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "algebra-on-clocks",
+    "title": "Is p-adic interpolation algebra on clocks?",
+    "date": "2026-10-11",
+    "intuition": "Reconstruct an interpolated function from compatible finite arithmetic clocks.",
+    "realization": "Mahler coefficients give a forward-difference expansion of continuous p-adic functions. Compatible unit clocks encode finite multiplicative motion.",
+    "limit": "Zeta moments still require Kummer congruences and the proper Euler factor and torsion branch.",
+    "probe": "Vary the branch or remove the Euler correction and retest the congruences.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-11/MAHLER_SUCC_CLOCK_KUMMER.md#L3-L7",
+        "blob": "7c095fa3ccce6d6bf3653057d2ffe7e2fad64123",
+        "label": "Original question and reconstruction"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-11/MAHLER_SUCC_CLOCK_KUMMER.md#L124-L129",
+        "blob": "7c095fa3ccce6d6bf3653057d2ffe7e2fad64123",
+        "label": "Interpolation obligations"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "ana-01",
+    "title": "The gap between a harmonic sum and a logarithm",
+    "topic": "arithmetic",
+    "date": "2026-11-09",
+    "intuition": "Euler–Mascheroni is finite harmonic versus continuous Gamma discrepancy.",
+    "realization": "Subtracting the logarithmic term exposes a finite part linked to the Gamma and digamma identities and the pole of ζ.",
+    "limit": "A convergent finite part gives no estimate for digit mixing.",
+    "probe": "Change the initial seed while keeping the harmonic correction fixed. Test whether the proposed digit estimate even sees the change.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/idea_provenance/IDEA_TO_THEOREM_MATRIX.md#L38-L38",
+        "blob": "c7b6553c9d1a97892ed935e605ce6bca30f03233",
+        "label": "Idea-to-theorem matrix ANA-01"
+      }
+    ],
+    "basis": "November matrix",
+    "aliases": []
+  },
+  {
+    "id": "carried-germ",
+    "title": "Pass the seed of a function from A to B to C",
+    "date": "2026-11-16",
+    "intuition": "Give the next observer enough local information to predict a defect before taking another measurement.",
+    "realization": "Analytic continuation along a specified concatenation of paths transports the germ in stages and gives the same result as the full path.",
+    "limit": "A value or a finite jet can miss higher orders. Continuation can depend on the path.",
+    "probe": "Give B the same order-m jet of zero and of (t − a)^(m+1) at a, then compare predictions away from a.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-11-16/defect_window_tomography/TRANSPORTED_GERMS_AND_JETS.md#L3-L21",
+        "blob": "845511991f64f4405cdd003f5e1360ba9fe1ac72",
+        "label": "Transported germ proposal"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-11-16/defect_window_tomography/TRANSPORTED_GERMS_AND_JETS.md#L174-L206",
+        "blob": "845511991f64f4405cdd003f5e1360ba9fe1ac72",
+        "label": "Limits of the transport data"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "decompression",
+    "title": "Unwrap the Oily–Macaroni packet",
+    "date": "2026-10-26",
+    "intuition": "Can a logarithmic reference unpack arithmetic couplings that were compressed into the offset 1/φ − γ?",
+    "realization": "With the specified packet grading, the odd-grade covariance with the squared log displacement from φ⁻², multiplied by 8n, tends to −8(1/φ − γ)/27.",
+    "limit": "The coefficient depends on the grading and center. Centering at 1 − γ removes the leading term.",
+    "probe": "Keep the ungraded source fixed. Change the packet labels and the logarithmic center separately, then compare the leading coefficients.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L18-L18",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Oily–Macaroni"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L36-L36",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Log N"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L46-L46",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · What is / what could be"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L49-L49",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Decompression"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/a8c7c85b7a1900d422090f1757c174e7aac69f44/research/2026-10-26/OILY_TOTIENT_THIRD_SHADOW.md#L159-L179",
+        "blob": "92ae8269d8f47c47eab529090cad94d4107ac745",
+        "label": "Oily totient · covariance and changed center"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "recovered lead",
+    "aliases": [
+      "Oily Macaroni",
+      "φ⁻¹−γ"
+    ]
+  },
+  {
+    "id": "dephased-pascal",
+    "title": "Two different tens in Pascal’s triangle",
+    "topic": "arithmetic",
+    "date": "2026-08-21",
+    "intuition": "Ask which additive and multiplicative histories disappear when a structured construction is replaced by a bare integer.",
+    "realization": "Both C(5,2) and C(10,1) equal 10. Their Gaussian binomial polynomials have degrees 6 and 9. Evaluating at q=1 erases that distinction.",
+    "limit": "The extra grading cannot be read from 10 alone. Its usefulness depends on a rule for choosing the representation from the source.",
+    "probe": "Try to generate the correct grading from the integer alone, then repeat with the row and column retained.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L70-L70",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Recovered chronology"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L201-L211",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "August draft and grading collision"
+      }
+    ],
+    "basis": "recovered lead",
+    "aliases": []
+  },
+  {
+    "id": "dirt-legos",
+    "title": "Dirt, math Legos and the missing mass",
+    "date": "2026-11-18",
+    "intuition": "Build from arithmetic dirt what a polished proof assembles from blocks. Track the paths behind a zero to see which cancellations or multiplicities actually survive.",
+    "realization": "On the four Gaussian integers of norm two, each fourth power equals −4. Squaring the sum gives 256. Summing only the four squares gives 64. For second powers, the corresponding totals are 0 and 16.",
+    "limit": "Discarding cross terms can destroy or fabricate mass. Repeating a path label adds no independent direction.",
+    "probe": "Recompute both powers with and without cross terms. Compare the cancelling shell with norm three, where the lattice has no points.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L33-L33",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Borrowed cancellation"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L35-L35",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Differentiate integers"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L37-L37",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Inside-out null information"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L39-L40",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Correlated zero chain to Dirt versus math Legos"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/a354081ce4d1263d99c8b6797935aea8f863b82f/research/2026-11-24/principia_math_of_math/COUPLING_MASS.md#L38-L61",
+        "blob": "1ee9c2e457b152c4fc6493ea9035b8606365c3b4",
+        "label": "T22 · both errors from dropping cross terms"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/a354081ce4d1263d99c8b6797935aea8f863b82f/research/2026-11-24/principia_math_of_math/KNOWLEDGE_VOLUME.md#L34-L84",
+        "blob": "c224e905e14688e5b1e75b05f86750c6e0aa3928",
+        "label": "Path rank, conditioning and zero cycles"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "recovered lead",
+    "aliases": [
+      "dirt versus math Legos",
+      "Lego bricks",
+      "correlated zeros"
+    ]
+  },
+  {
+    "id": "factorial-spiral",
+    "title": "The factorial and Gamma spiral",
+    "date": "2026-10-16",
+    "intuition": "Map the factorial successor on natural numbers into dynamics on a complex Gamma curve.",
+    "realization": "Keeping n in the state gives a conjugacy through the multiplier Γ(n+1+it)/n!. Prime dilation adds the multinomial carry (pn)!/(n!)ᵖ.",
+    "limit": "Dropping the index already conflates 0! and 1!. Interpolation at the integers alone leaves the continuation ambiguous.",
+    "probe": "Compare the two initial states and check the prime-dilation square one valuation at a time.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-16/FACTORIAL_GAMMA_FUCC_SUCC.md#L11-L59",
+        "blob": "418efb859190225a8e5074741467d4e16f7f9c25",
+        "label": "Proposed diagram and conjugacy"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-16/FACTORIAL_GAMMA_FUCC_SUCC.md#L463-L493",
+        "blob": "418efb859190225a8e5074741467d4e16f7f9c25",
+        "label": "Prime-dilation carries"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "fibonacci-89",
+    "title": "Fibonacci inside 1/89",
+    "date": "2026-09-16",
+    "intuition": "Ask how the Fibonacci coefficients in 1/89 connect addition and multiplication on the natural numbers.",
+    "realization": "The weighted Fibonacci series has denominator det(10I−C)=89 for the companion matrix C. Bounded coefficients permit exact recovery.",
+    "limit": "Carries change the displayed digits. The map (u,v) ↦ u+10v mod 89 loses a direction without a height bound.",
+    "probe": "Decode the box of height four, then test the collision (0,−4) and (−1,5) at height five.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SmartAlgebra/blob/b234fd634e3a5325a115b2f3957d573810eebb12/research/additive_multiplicative_transport/CORE.md#L456-L462",
+        "blob": "d305fb5a420f9dc88abdcf1444f5cc8c9cdeefc0",
+        "label": "Preserved user prompts"
+      },
+      {
+        "url": "https://github.com/femboy2112/project-euler/blob/dd1905d6a4f11a85d9ec408789fabe16e00bb3ac/research/additive_multiplicative_transport/CASE_STUDY.md#L9-L25",
+        "blob": "4c209e189b4f106d7e345c2461591bead241c0f2",
+        "label": "Decimal series and carries"
+      },
+      {
+        "url": "https://github.com/femboy2112/SmartAlgebra/blob/b234fd634e3a5325a115b2f3957d573810eebb12/research/additive_multiplicative_transport/CORE.md#L217-L241",
+        "blob": "d305fb5a420f9dc88abdcf1444f5cc8c9cdeefc0",
+        "label": "Sharp height bound"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "gamma-ice",
+    "title": "Climb the ice by moving the foothold",
+    "date": "2026-11-16",
+    "intuition": "Move the observation window as the radix clock accelerates so a small lift stays visible.",
+    "realization": "A forward fractional shift log₁₆(1 + 16⁻ⁿg) yields an averaged phase zₙ(x)/(1 − 2πix). Its sensitivity to the lift survives as n increases.",
+    "limit": "The instrument requires exponentially fine fractional timing. The original integer observations do not supply it for free.",
+    "probe": "Compare deck shifts of the lift under fixed and adaptive windows, with a locked phase as a control.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-11-16/defect_window_tomography/ADAPTIVE_GAMMA_ICE_CLIMB.md#L3-L57",
+        "blob": "523dacd286ced10388810e7e9f0ab0377b42e5c8",
+        "label": "Adaptive Gamma window and its cost"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "ingredients",
+    "title": "The ingredients are here. Where is the recipe?",
+    "date": "2026-12-07",
+    "intuition": "Combine local arithmetic views, null information and J*0 without throwing away what one view leaves invisible.",
+    "realization": "The archive’s elementary example is 1/3 + 4/5 = 17/15. A fractional observer sees 2/15. Retaining the integer 1 alongside it recovers the sum.",
+    "limit": "The arithmetic illustrates a required bookkeeping step. The archived screenshot was read by OCR, so its original punctuation remains uncertain.",
+    "probe": "Pass 2/15 and 17/15 through the same fractional readout. Ask which extra coordinate restores the original input.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L41-L41",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Chronology · Ingredients/recipe"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/FINGER_PAINT_CHRONOLOGY.md#L109-L111",
+        "blob": "e7d500420b3f48f771bf280099b8f969417a7dc6",
+        "label": "Recipe · OCR qualification and explicit integer seam"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/0c306a889f425418c29cbea3193205fb80c0575e/research/2026-10-26/LAMBDA_INSIDE_OUT_SOURCE_DUALITY.md#L70-L84",
+        "blob": "1c73bed404e5d4b2c8cf37ceb08712fa50b7197d",
+        "label": "A working instance of a digit and a separate carry"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "recovered lead",
+    "aliases": [
+      "recipe",
+      "cooking",
+      "ingredients"
+    ]
+  },
+  {
+    "id": "lcm-crests",
+    "title": "Successor time and prime-power crests",
+    "date": "2026-10-05",
+    "intuition": "Compare ordinary successor steps with the moments when divisibility memory changes.",
+    "realization": "Logarithmic edge lengths sum to log n. LCM memory increments by log p exactly at powers of p.",
+    "limit": "The factorial history and a completed real-place Gamma factor require different parameter choices.",
+    "probe": "At a prime power and a product of distinct primes compare the change in LCM with the full factorial increment.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/FuckingRH/blob/b21d762313deb6b8181ccd80100db4d01edaa606/research/aletheia_2026-10-05/SUCCESSOR_LCM_MEMORY.md#L6-L34",
+        "blob": "caa9e4209cbba06b89fbd13eccca4c3e0711c6e3",
+        "label": "Logarithmic proper time"
+      },
+      {
+        "url": "https://github.com/femboy2112/FuckingRH/blob/b21d762313deb6b8181ccd80100db4d01edaa606/research/aletheia_2026-10-05/SUCCESSOR_LCM_MEMORY.md#L109-L145",
+        "blob": "caa9e4209cbba06b89fbd13eccca4c3e0711c6e3",
+        "label": "Cumulative divisibility memory"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "document",
+    "aliases": [
+      "Chebyshev",
+      "LCM creases",
+      "prime powers"
+    ]
+  },
+  {
+    "id": "log-clock",
+    "topic": "arithmetic",
+    "date": "2027-01-01",
+    "basis": "editorial route",
+    "title": "The time marks underneath the Dirac rail",
+    "intuition": "Read generalized Chebyshev as stepping into a bookkept frame. What do ticks determine about the clock that produced them?",
+    "realization": "With q=2π and fixed units, A(t)=q^t has integer marks in ℚ(q). Its derivative at zero is log q, recovered by the analytic limit of n(q^(1/n)−1).",
+    "limit": "Coupling a generator to every mark does not supply a polynomial over a specified field. For q=2 all rational-time marks are algebraic while log 2 is transcendental.",
+    "probe": "Specify the time unit and field. Exhibit an actual comparison entry or polynomial for the generator and run the same inference on the q=2 control.",
+    "aliases": [
+      "log(2pi)",
+      "log(2π)",
+      "causal-computational-history",
+      "bookkeeping time",
+      "Dirac delta",
+      "J*0",
+      "Chebyshev",
+      "log(2 pi)",
+      "generalized Chebyshev",
+      "algebraic dependence"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/README.md#L171-L200",
+        "label": "NP-04 clock",
+        "blob": "8891cabd20167bf4cb97cbe7d998afc1b1cea67f"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/README.md#L241-L252",
+        "label": "Arithmetic test",
+        "blob": "8891cabd20167bf4cb97cbe7d998afc1b1cea67f"
+      }
+    ]
+  },
+  {
+    "id": "missing-place",
+    "title": "Two omissions that look like a complete atlas",
+    "date": "2026-09-03",
+    "intuition": "Observe the same rational number at every place. Ask what disappears when a partial observation is mistaken for a complete one.",
+    "realization": "At −360/77 the finite product of local norms is 77/360. The real factor restores the product to one. An unspecified place remains distinct from one whose local norm is one.",
+    "limit": "At 2, deleting both the real and the 2-adic factors leaves a product of one. Checking the output alone misses both omissions.",
+    "probe": "Withhold a nontrivial place, a trivial place and a cancelling pair in turn. Compare the product with the list of supported places.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SmartAlgebra/blob/7c9147831f2c514d959e13ad1479b7d2bef06d8b/docs/RESEARCH_LEDGER.md#L67-L91",
+        "blob": "4e3957d7d9664d9cf7c0b49466232125c8b09048",
+        "label": "Product formula with cancelling omissions"
+      },
+      {
+        "url": "https://github.com/femboy2112/SmartAlgebra/blob/7c9147831f2c514d959e13ad1479b7d2bef06d8b/docs/RESEARCH_LEDGER.md#L147-L149",
+        "blob": "4e3957d7d9664d9cf7c0b49466232125c8b09048",
+        "label": "Restrictions on partial observations"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "pascal-turn",
+    "title": "Turn Pascal’s triangle a quarter turn",
+    "date": "2026-10-14",
+    "intuition": "Read successor objects of different unit lengths through a rotated Pascal triangle and ask where Gamma appears.",
+    "realization": "Fixing the count instead of the time gives N(t)≥n iff Tₙ≤t. Independent Bernoulli trials at the appropriate scaling lead to Gamma waiting times.",
+    "limit": "The count identity needs only ordered events. The waiting-time law needs additional assumptions and leaves the completed factor unidentified.",
+    "probe": "Allow dependent arrivals or tied events. Test which statements still follow from the ordered times alone.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-14/PASCAL_ROTATED_GAMMA_BULK.md#L5-L9",
+        "blob": "37a9b65f0a5eb2252be08f39bab2475d1a537216",
+        "label": "Rotated Pascal proposal"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2026-10-14/PASCAL_ROTATED_GAMMA_BULK.md#L115-L169",
+        "blob": "37a9b65f0a5eb2252be08f39bab2475d1a537216",
+        "label": "Counting and waiting time"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "document",
+    "aliases": [
+      "quarter turn",
+      "rotation"
+    ]
+  },
+  {
+    "id": "path-integrals",
+    "title": "When do the two path integrals agree?",
+    "date": "2026-09-16",
+    "intuition": "Compare additive and multiplicative paths and ask exactly which integrals can agree.",
+    "realization": "The divisor increments of successive positive rational ratios telescope to the divisor of the endpoint ratio. A Hermitian form descends precisely when the discarded kernel lies in its radical.",
+    "limit": "Endpoint agreement forgets the order of the path. A positive projection can conceal a negative direction.",
+    "probe": "Check the mixed pairing on every discarded direction. If it survives, retain the kernel block and its Schur correction.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SmartAlgebra/blob/b234fd634e3a5325a115b2f3957d573810eebb12/research/additive_multiplicative_transport/CORE.md#L456-L462",
+        "blob": "d305fb5a420f9dc88abdcf1444f5cc8c9cdeefc0",
+        "label": "Preserved user prompts"
+      },
+      {
+        "url": "https://github.com/femboy2112/SmartAlgebra/blob/b234fd634e3a5325a115b2f3957d573810eebb12/research/additive_multiplicative_transport/CORE.md#L28-L42",
+        "blob": "d305fb5a420f9dc88abdcf1444f5cc8c9cdeefc0",
+        "label": "Divisor transport"
+      },
+      {
+        "url": "https://github.com/femboy2112/SmartAlgebra/blob/b234fd634e3a5325a115b2f3957d573810eebb12/research/additive_multiplicative_transport/CORE.md#L371-L410",
+        "blob": "d305fb5a420f9dc88abdcf1444f5cc8c9cdeefc0",
+        "label": "Q1 and Q2 on descent and correction"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "document",
+    "aliases": []
+  },
+  {
+    "id": "prime-birth",
+    "title": "Three channels meet at a prime",
+    "date": "2026-11-08",
+    "intuition": "Watch the real phase and the local prime residue meet as a pole enters the sum. Keep the slip between their carries.",
+    "realization": "The common first pole gives an exact recurrence for the phase difference, including a signed difference of two integer carries.",
+    "limit": "The radix filter is bounded away from zero. The recurrence alone gives no cancellation of the unweighted sum.",
+    "probe": "Sum the signed slips on a fresh segment of the literal zero orbit and retain both endpoints.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-11-08/prime_birth_carry/THEOREMS.md#L29-L90",
+        "blob": "04ba5cc97cc7c36469b785c9a34618d0692e7f8c",
+        "label": "PBC-01 and PBC-02 on coalescence and carry"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "document",
+    "aliases": [
+      "prime activation",
+      "self sieving"
+    ]
+  },
+  {
+    "id": "prime-checkpoint",
+    "title": "Can a larger prime watch the smaller clocks?",
+    "topic": "arithmetic",
+    "date": "2026-09-03",
+    "intuition": "Ask whether primes such as 13 can serve as higher-resolution frames for smaller prime cycles, with a real clock for comparison.",
+    "realization": "Writing Mₙ=lcm(1,…,n), the jump log(Mₙ/Mₙ₋₁) is Λ(n). It marks log n with a prime-power weight. A circle of length log X has frequencies 2πr/log X.",
+    "limit": "The finite-field embedding requires its own compatibility test. Periodic wraparound changes the operator relative to truncating a translation.",
+    "probe": "For q=13 compare orders 3, 4 and 5 in the group of order 12. At the edge of a log interval compare wrapping with extension by zero.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L90-L90",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Recovered chronology"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L92-L95",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Recovered chronology · continuation"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L259-L280",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "September checkpoints, logarithmic comb and circle"
+      }
+    ],
+    "basis": "recovered lead",
+    "aliases": []
+  },
+  {
+    "id": "prime-multiset",
+    "title": "From a bag of primes to the real place",
+    "topic": "arithmetic",
+    "date": "2026-08-25",
+    "intuition": "Replace a subset of primes by a multiset to allow repeated factors. Ask how a continuous Gamma relation enters the same construction.",
+    "realization": "Multiplicities encode integers. The completed zeta factor uses Γℝ(s)=π^(−s/2)Γ(s/2), while Γ(s)/Γ(s−1)=s−1 recovers the preceding integer for integer s≥2.",
+    "limit": "The recurrence does not by itself select the real-place factor. Prime multiplicities alone supply no choice of Fourier normalization.",
+    "probe": "Compare 6 and 12, which have the same prime support. Then vary the real Gaussian scale while keeping the finite prime data fixed.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L74-L74",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Recovered chronology"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L78-L80",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Recovered chronology · continuation"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L213-L226",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Multisets and completion"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/02e918358ad858b82979c1c4dfcae6a2dedbfc04/research/2027-01-01/principia_nexus_periodorum/PREDECESSOR_CHRONOLOGY.md#L241-L246",
+        "blob": "a4810f3d5bf8dec9c3e47c8a41180b1a4ac09244",
+        "label": "Gamma as a relation"
+      }
+    ],
+    "basis": "recovered lead",
+    "aliases": []
+  },
+  {
+    "id": "theta-mass",
+    "topic": "arithmetic",
+    "date": "2026-11-24",
+    "basis": "editorial route",
+    "title": "What weighs more than the pieces?",
+    "intuition": "Can a missing contribution live entirely between paths?",
+    "realization": "On the norm-two Gaussian shell the fourth powers of ±1±i all equal −4. The square of the sum is 256. Summing individual energies gives 64 and loses 192 from pairings.",
+    "limit": "Discarding pairings can also create mass. In the second-power imaginary channel the full square vanishes while the diagonal sum is 16.",
+    "probe": "Use the same four points for both channels and require one compression rule to preserve both totals without retuning.",
+    "aliases": [
+      "cross terms",
+      "coupling mass",
+      "correlation",
+      "Gaussian theta",
+      "complementary observable carry"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-11-24/principia_math_of_math/COUPLING_MASS.md#L38-L61",
+        "label": "T22 and its opposite control",
+        "blob": "1ee9c2e457b152c4fc6493ea9035b8606365c3b4"
+      }
+    ]
+  },
+  {
+    "id": "zero-tangents",
+    "title": "Dirac marks on the J*0 rail",
+    "date": "2026-12-26",
+    "intuition": "Keep a different oriented zero for each marked spectral contribution. A vanishing value can still carry a direction and a scale.",
+    "realization": "The marked path C_J(at) − I has value zero and tangent 2aJ at zero. Higher derivatives recover signed moments, with total mass retained separately.",
+    "limit": "A scalar period alone does not recover all the marks or their orientation.",
+    "probe": "Reverse the orientation and check that odd jets flip while even jets and the separately retained mass agree.",
+    "sources": [
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-26/principia_emissionis_spectralis/PROVENANCE.md#L3-L15",
+        "blob": "00a9dc65c423ded8600495f0a54838ac4989faeb",
+        "label": "Author link between Dirac atoms and J*0"
+      },
+      {
+        "url": "https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/research/2026-12-26/principia_emissionis_spectralis/README.md#L109-L132",
+        "blob": "69343be2bc96f6f78689197abac3ca157ac343b5",
+        "label": "ES-02 on marked paths and moments"
+      }
+    ],
+    "topic": "arithmetic",
+    "basis": "document",
+    "aliases": [
+      "J*0",
+      "Dirac delta",
+      "J⋆0",
+      "1dd+2dd+3dd",
+      "integer comb"
+    ]
+  }
+]

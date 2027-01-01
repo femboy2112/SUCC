@@ -13,6 +13,7 @@ Follow [Principia Grupporum Topologicorum](docs/ascensio/README.md) from marked 
 | Positive integers, signed histories, real and local fields | [Affine action and lifts](docs/ascensio/AFFINE.md) · [Gamma, Talisman and CUCC](docs/ascensio/OBSERVERS.md) |
 | Harmonic analysis, Green operators and auxiliary matter models | [Representations](docs/ascensio/SPECTRUM.md) |
 | What changed for Collatz and π | [Selected-source estimates](docs/ascensio/FRONTIERS.md) · [Proof ledger, obstructions and queue](docs/ascensio/LEDGER.md) |
+| Leah’s analogies, corrections and open questions | [Intuition index](docs/intuition_index/README.md) · [Reading paths](docs/intuition_index/index.md) · [Chronology](docs/intuition_index/timeline.md) |
 | Research ancestry and replay | [Integration DAG](docs/integration/ascensio/README.md) · [Source registry](docs/principia/REGISTRY.md) · [Bookset](docs/wiki/Home.md) |
 
 **Open** · Universal Collatz capture, base-16 normality of π, the SUCC route to RH and physical realization. Earlier numbered editions below retain their historical scope.
