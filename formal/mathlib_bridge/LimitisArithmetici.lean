@@ -1,6 +1,7 @@
+import Mathlib.Tactic
+
 /-! Scalar interfaces of LIMITIS ARITHMETICI, not the analytic integral or
 arithmetic independence theorem. -/
-import Mathlib.Tactic
 
 namespace SUCC.LimitisArithmetici
 
@@ -32,6 +33,16 @@ theorem affine_composition (y c e : K) :
 
 theorem affine_inverse (y c : K) : (y+c)-c = y := by ring
 
+/-- Shared pole-independent logarithmic jet cancels in an odd reflected row. -/
+theorem odd_reflected_row (j m n : K) :
+    (j + m) - (j + n) = m - n := by ring
+
+/-- An even reflected row doubles the common jet and retains both shifts. -/
+theorem even_reflected_row (j m n : K) :
+    (j + m) + (j + n) = 2*j + m + n := by ring
+
+#print axioms odd_reflected_row
+#print axioms even_reflected_row
 #print axioms signed_transfer
 #print axioms forced_block
 #print axioms qsum_cocycle
