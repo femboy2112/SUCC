@@ -876,3 +876,22 @@ transport and conditional absolute convergence, paid lookahead.
 OPEN unweighted new-clock renewal exhaustion, analytic
 operator intertwiner, Collatz/cycles, OT-08, physical ER=EPR.
 All carry retained.
+
+### PRINCIPIA TRANSPORTATIONIS RESIDUORUM (2026-12-31)
+
+Additive #1235 child. PROVED exact signed residual block affine cocycle,
+valuation modes including second resonance, conditional mixed CRT
+compatibility and new-trit density 2^-a 3^-m in the paid Gamma word fibre.
+PROVED m equals backward accessible-frontier retreat; original-clock
+primitive/Gamma pricing with finite lifetime multiplicity and fixed-origin
+distinct-window logarithmic cap. PROVED normalized signed transport
+F_j-F_i=Q_i K/H and finite total variation (9*2^40-7)x on distinct prefixes;
+marked separate signed and old-clock-price Zappa with full chronology,
+lookahead, four sign products, roof debt and conditional convergence.
+PROVED exact six-cell offset CRT character map, unitary periodic lift and
+phase-bearing fibre injection, constructed even/odd Poisson–Mellin
+completed periodic reflection, polar residues and scalar normalization.
+Actual second-resonance negative-carry backward clock witness retained.
+OPEN native dynamics/reflection conjugacy or source-sensitive lower
+renewal cost, unweighted exhaustion, Collatz/cycles, OT-08, physical ER=EPR.
+All carry retained.
