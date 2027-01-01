@@ -2,6 +2,7 @@
 from fractions import Fraction as Q
 from itertools import product
 import json
+from math import prod
 
 from observational_succ.ascensio_observers import JointFamily, gamma
 from observational_succ.cucc import Context
@@ -82,14 +83,15 @@ def carry_and_phase_control():
     # Coherence on the |00>, |11> support is a declared input. Z acts
     # diagonally and X flips, so each simultaneous product can be evaluated
     # exactly on the same two prepared states.
-    def expectation(left, right, coherence):
-        density = ((Q(1, 2), coherence), (coherence, Q(1, 2)))
+    def expectation(left, right, population, coherence):
+        density = ((population, coherence), (coherence, 1 - population))
         return sum(((-1) ** (a * ((left == "Z") + (right == "Z")))) * density[i][a]
                    for a, i in product((0, 1), repeat=2)
                    if (a ^ (left == "X"), a ^ (right == "X")) == (i, i))
 
     records = {
-        name: {a + b: str(expectation(a, b, coherence)) for a, b in product("ZX", repeat=2)}
+        name: {a + b: str(expectation(a, b, Q(1, 2), coherence))
+               for a, b in product("ZX", repeat=2)}
         for name, coherence in (("coherent", Q(1, 2)), ("dephased", Q(0)),
                                 ("opposite_phase", Q(-1, 2)))
     }
@@ -100,8 +102,18 @@ def carry_and_phase_control():
     require(records["coherent"] == {"ZZ": "1", "ZX": "0", "XZ": "0", "XX": "1"} and
             records["dephased"]["XX"] == "0" and records["opposite_phase"]["XX"] == "-1",
             "unmarked phase or dephasing")
+    # The selector is the already fixed joint X read. The new preparation
+    # changes the population and retains the independent sign control.
+    held_out = (Q(16, 25), Q(9, 25))
+    coherence = Q(12, 25)
+    require(coherence**2 == prod(held_out), "nonpure held-out input")
+    signed = tuple(expectation("X", "X", held_out[0], sign * coherence) for sign in (1, 0, -1))
+    require(signed == (Q(24, 25), Q(0), Q(-24, 25)), "failed held-out phase prediction")
+    require(signed[0]**2 == modular_bit(held_out)["two_sided_xx_squared"],
+            "held-out native transition strength disagrees")
     return {"affine_carries": list(map(str, carries)), "signed_gamma": [list(map(str, lane)) for lane in lanes],
-            "prepared_model_expectations": records}
+            "prepared_model_expectations": records,
+            "held_out_populations": held_out, "held_out_signed_XX": signed}
 
 
 def main():
