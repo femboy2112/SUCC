@@ -1,0 +1,166 @@
+{
+  "examples": {
+    "A_then_B": [
+      [
+        43,
+        65,
+        49,
+        37
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        5,
+        23
+      ]
+    ],
+    "B_A_B": [
+      [
+        9,
+        7,
+        11,
+        17,
+        13
+      ],
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        7,
+        29,
+        103
+      ]
+    ],
+    "long_B": [
+      [
+        129,
+        97,
+        73,
+        55
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        7,
+        37
+      ]
+    ],
+    "regated": {
+      "a": 2,
+      "difference": 1,
+      "even_endpoint": 52,
+      "even_forward": [
+        52,
+        26,
+        13
+      ],
+      "odd_endpoint": 53,
+      "sibling": 69,
+      "sibling_a": 4,
+      "source": 17,
+      "y": 13
+    }
+  },
+  "fixed_scope": {
+    "edges": 8192,
+    "independent_maximal_runs": 768,
+    "literal_histories": 256,
+    "paid_histories": 32,
+    "random_triples": 256,
+    "rank_cap_inclusive": 80
+  },
+  "joint_affine_group": 23100,
+  "native_bank": {
+    "epoch": 4,
+    "formal_comparison": [
+      [
+        1,
+        0
+      ],
+      [
+        258,
+        128
+      ],
+      [
+        257,
+        128
+      ],
+      [
+        289,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "modulus": 385
+  },
+  "seed": 20261227,
+  "seven_powers": [
+    {
+      "B_order": 2,
+      "R_order": 3,
+      "commutator_order": 7,
+      "enumerated_affine_group": 42,
+      "enumerated_slopes": 6,
+      "group_order": 42,
+      "modulus": 7
+    },
+    {
+      "B_order": 14,
+      "R_order": 21,
+      "commutator_order": 49,
+      "enumerated_affine_group": 2058,
+      "enumerated_slopes": 42,
+      "group_order": 2058,
+      "modulus": 49
+    },
+    {
+      "B_order": 98,
+      "R_order": 147,
+      "commutator_order": 343,
+      "enumerated_slopes": 294,
+      "group_order": 100842,
+      "modulus": 343
+    },
+    {
+      "B_order": 686,
+      "R_order": 1029,
+      "commutator_order": 2401,
+      "enumerated_slopes": 2058,
+      "group_order": 4941258,
+      "modulus": 2401
+    }
+  ],
+  "subcritical_windows": {
+    "AB": {
+      "equal_sources": 0,
+      "growing_sources": 0,
+      "nondecreasing_sources": 0,
+      "subcritical_rank_exit_pairs": 4516
+    },
+    "BA": {
+      "equal_sources": 0,
+      "growing_sources": 0,
+      "nondecreasing_sources": 0,
+      "subcritical_rank_exit_pairs": 2258
+    }
+  },
+  "universal_termination_proved": false
+}
