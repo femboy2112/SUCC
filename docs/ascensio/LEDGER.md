@@ -968,3 +968,29 @@ retained; only pole-charge summability proved on distinct history.
 OPEN fixed-origin unweighted positive frame supply, repeated reserve
 release accounting, sparse forward renewal, Collatz/cycles, OT-08,
 physical ER=EPR/EHHS. All carry retained.
+
+### PRINCIPIA DISSIPATIONIS TERNARIAE (2026-12-31)
+
+Additive #1243 child. PROVED complete inverse N rank rail
+x_(k+1)=4x_k+1 with every third atom ground; parity-normalized
+dyadic weights 3/2^(a+a mod2), exact six-cell ground fractions
+1/21,4/21,16/21 and unrestricted reverse residual <=(20/21)^L.
+Declared inverse routing, not forward stochastic law. PROVED
+coherent ternary ground rank r_d mod3^d, exact depth mass;
+native signed reserve h gives deep ground period 3^(h-1),
+CP ternary reserve release is ratio of periods, saturated actual
+125→133 assist 729→81. PROVED Gamma unit affine residual,
+packet charge c_k=Q_k/3 and exact paid inverse intertwiner
+P(s,t)=Q_s/Q_t*2^-odd_letters. PROVED shared signed reference
+suffix stops at origin, ground OR chiral turn; positive CP
+reference stops 217,7 disprove all-ground interpretation.
+PROVED arbitrary nonvacuum future per-clock weighted historical
+reuse bound c_s(3L+4) (reference), (3/2)c_s(3L+4) (packets),
+L=bitlength(x_s-1); distinct-origin all-anchor Gamma-weighted
+reserve exposure <=(7/2)2^40 x0 CP shell moment2(m), vanishing
+tails. REFUTED absorption alone bounds forward raw emission:
+steady 1 emits (4/3)^n-1. PROVED marked ground/survivor GG GS
+SG SS and total RZ linear conservation, Gamma-weighted absolute
+pair bounds; all old CP/AD marks and zero/steady/roof carry
+retained. OPEN unweighted recurrent reserve coercivity, Collatz
+cycles/divergence, OT-08 and physical EHHS.
