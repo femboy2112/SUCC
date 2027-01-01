@@ -82,3 +82,9 @@ $$
 Pair the matched terms and bound unmatched averages by the range. This supplies a quantitative **sufficient** route to the [BBP first cover](FRONTIERS.md). Conversely a large discrepancy gives a lower bound on the missed fraction. If the grammar is unconstrained readout matching, proving small deficiency can cost the entire conjecture. On the Collatz side one meeting can serve multiple seeds. Use capacity one only on the injective shifts proved in ASC-F1. Requiring an injection of *all* predecessors into their successors would reject $3,10\to5$ even though they meet. Here connectivity needs exact coverage of **every** source, whereas BBP tolerates a vanishing proportion but charges repeated witnesses. This difference blocks a common shortcut.
 
 The length-one translation on the radix solenoid is the precise change of sheets suggested by a shortcut across arithmetic frames. For $i(t)_j=t/16^j\bmod1$, $M x=16x$ and $D x=x+i(1)$, direct evaluation gives $MDM^{-1}=D^{16}$. On the three-place lift a lattice translation instead changes the gauge while fixing the entire solenoid point. Neither arrow supplies a chronological transport. The [binary displacement law and real dispersion estimate](FRONTIERS.md) test that missing implication on the original zero-seeded source.
+
+**Native merger measurement (Talisman).**
+[PRINCIPIA COERCIVITATIS SELECTORIS](../../research/2026-12-30/principia_coercivitatis_selectoris/MANUSCRIPT.md)
+provides a word-independent regularized circular rank-volume,
+an exact coercivity law for all translated apertures, and a literal
+four-pole completion drift bound. RO-R and OT-08 remain open.

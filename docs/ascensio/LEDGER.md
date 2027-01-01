@@ -501,3 +501,202 @@ hot bad-node mass bounds from literal original-zero, signed
 four-pole source with all carry. Do not substitute candidate
 averages, unconditioned fourth moments or a claimed external
 theorem identification.
+### PRINCIPIA TRANSVERSALITATIS ORIGINIS (Talisman round 24)
+
+[TO-01–07](../../research/2026-12-30/principia_transversalitatis_originis/MANUSCRIPT.md):
+PROVED marked affine reverse word permutation under Haar, exact
+coarse future-grid census and unique odd-grid predecessor when
+the future is exact; REFUTED pointwise use of the Haar conditional
+branch law on the historical grid. PROVED literal four-pole reverse
+selector from descendant and segment: t=(Y-g)/rho = Dv+s,
+w=(-D^-1 s) mod M, A=(s+Dw)/M, R=s, winding=w-v.
+PROVED J*0 current coefficient, exact reverse mean/variance,
+signed 2-primary determinant and Fourier shells, bitwise factor
+telescoping, signed-tilt mean-one capital. PROVED whole-epoch
+centered exponential upper/lower concentration on Haar and
+native anchored fibers with paid full-epoch atom discrepancy,
+exp(-Omega(B^(3/5)/log B)) at fixed excess. Selected capital
+gate TO-R equiv RO-R, OPEN; actual modular selector does not
+inherit the ensemble mean. PROVED hostile same-force tagged
+marker control with high intermittent congestion, zero seams
+and logarithmic maximum equality ridge; REFUTED relying on
+ridge/seam exclusion alone. All full original/modified force
+histories distinct. The next lamp is source-sensitive multi-cell
+control of the native reverse coefficient/capital. RO-R/CC-R/
+OT-08 OPEN, no normality claim.
+
+TO finite OBSERVED: B=16384,32768 native long charges
+1917/2048,943/1024, exact Haar mean 1891/2048; tagged
+6171/256,49351/2048, lock 1891/8 both. Native and tagged
+maximum ridges 4 in both epochs, no seams; tagged exact
+capital >=2^544 and 2^1090, native in [1,2) and [1/2,1).
+All 189 focused tests PASS; independent reduced-phase oracle
+agrees with full-carry primary counts/capital/ridges. Flat
+altered-source control rejects all 256 literal segment checks.
+No extrapolation to TO-R.
+
+### PRINCIPIA COERCIVITATIS SELECTORIS (Talisman round 25)
+
+[Manuscript](../../research/2026-12-30/principia_coercivitatis_selectoris/MANUSCRIPT.md)
+| [Claims](../../research/2026-12-30/principia_coercivitatis_selectoris/CLAIMS.md).
+Direct additive child of TO #1190. PROVED CS-01..05 exact marked
+circular rank-volume selector: q=ceil(L/M), eta=q/(ML),
+C_B=q/(BL) sum 1/(s_q+eta), normalized Jensen floor M/(M+1)
+and positive squared defect. One actual geometric readout without
+word equality inputs bounds every translated aperture's long and
+off-diagonal charge by 4 C_B (q=1), otherwise <2+8 C_B; also
+bounds signed TO J*0 merger total variation and selected capital.
+Four-pole positive moment tail drift pays all rank-order switches
+and cyclic seams: C_B(completed)/C_B(raw)=1+O(B^(-7/4)).
+CS-R: native original-zero C_B<=B^o(1) is sufficient for
+RO-R/CC-R/OT-08, not necessary and not proved. The two-sided-seam
+cluster refutes converse at the raw word grid. Native versus
+wrong-origin/altered-force histories remain distinct. See receipts
+for exact finite quantities; no finite result promoted to CS-R.
+
+CS finite CORROBORATED: B=16384,32768,65536 native C_B about
+4.883091,4.921678,4.900087; corresponding long charges
+1917/2048,943/1024,7889/8192. Exact score interval endpoints
+and pair counts agree between full-carry GMP and an independent
+modular Python scan; third full-carry Python pass agrees on first
+epoch. At B=16384 tagged C_B≈114.975439 (zero seams),
+lock≈252.000244 (all +1 seams); globally zero-origin altered-force
+flat at B=256 C_B≈208.446042. Native finite bound <19.533 is
+strictly below tagged actual charge 6171/256; no global CS-R
+promotion. 196 focused tests passed.
+
+### PRINCIPIA FUNCTIONIS RIEMANN–ZAPPA (RZ-01–07)
+
+[Research and exact replay](../../research/2026-12-30/principia_functionis_riemann_zappa/MANUSCRIPT.md). The native TO low-bit character shell assigns +2^(j−1) to unresolved surviving pairs and −2^(j−1) to their first split. Its pairwise absolute charge is exactly the previous normalized collision mass. For the fixed global atlas, W_B=sum_(j<d) f_j and |F_B−mu_B|≤W_B≤d[F_B+M(2H+1)/L]; the CS rank-volume bound independently controls the terminal charge. An unconditional counting floor W_B≥d−(M−1)(2H+1)/L gives a nonnegative abscissa and a paid baseline. RZ-R (subpower positive horizon variation) is equivalent to RO-R on the declared scales, hence sufficient for the inherited CC/OT route. RZ-R and OT-08 remain OPEN. The lag/epoch Dirichlet spectrum has a proved convergence region; continuation and any Euler product or relation to ζ zeros are not established. The determinant cuts are exact from the unwrapped literal source; unrelated comparisons and odd-character cuts are not conflated.
+
+
+### PRINCIPIA PONTIUM ENTANGLEMENTI (ET-01–07)
+
+[Research packet](../../research/2026-12-30/principia_pontium_entanglementi/README.md)
+· [Claim ledger](../../research/2026-12-30/principia_pontium_entanglementi/CLAIMS.md).
+Additive child of #1192, #1193/#1196 pinned read-only sisters. PROVED
+canonical reversible natural marked J*0 rail (signed raw payload separate),
+declared graph isometry and exact finite Rényi-2 deficit collision law,
+quadratic Haar frame differential, exact excluded chronology debt, and
+simultaneously optimal prefix Schmidt tensor bonds. Complete marked
+first-separation tape reconstructs the occupied equivalence tree up to
+report relabeling. REFUTED scalar all-lag/all-aperture spectral determination
+of even terminal min-cut: two eight-mark controls have identical entire
+signed and positive spectra but ranks 4 vs 3. Computational-basis purity
+also aliases a dephased separable state and coherent Bell encoding; paired
+phase quadratures distinguish the typed maximally-correlated states.
+PROVED two-mark deficient bond levels count binary/ternary horizons;
+native PP/Gamma carry and RHB/RH silent recharge controls paid. ET-R
+harmonic effective-rank deficit is equivalent to RZ-R on the original atlas,
+not an independent upper bound. ET-B nonlocal source-specific sublinear
+recharge and ET-G physical geometric realization OPEN, as are RHB-R,
+RO-R and OT-08. No physical ER=EPR, normality or Collatz proof.
+
+### 2026-12-30 — PRINCIPIA PONTIUM PERFECTORUM
+[Manuscript](../../research/2026-12-30/principia_pontium_perfectorum/README.md)
+· [Claim ledger](../../research/2026-12-30/principia_pontium_perfectorum/CLAIMS.md).
+Additive child of #1199; #1196/#1198 pinned read-only. PROVED finite odd-deck
+coherent threshold erasure, signed exterior Weyl representation with explicit
+radical, exact complete collision charge/leakage and canonical fidelity bounds.
+PROVED flat Rényi area law for arbitrary finite four-valent perfect-tensor
+trees via capacitated Hall orientation and exact inverse leaf-labeled topology
+from complete entropy-one splits. N-encoded J*0 rail retains all raw carries.
+REFUTED naive native full-deck uniform pad: original cofinal RZ conductor
+annihilates the first Smith coordinate eventually at every fixed q>1;
+C≥q, F_e≤1/q for the declared decoder, unit-slope erased share leaks the
+first secret coordinate. Full native repair, temporal channel, cyclic area,
+source-specific sublinear recharge, physical ER=EPR and Hawking dynamics
+remain OPEN. No Collatz, normality, RO-R, OT-08 or RHB-R endpoint promoted.
+
+### 2026-12-30 — PRINCIPIA HORIZONTUM RECONSTRUCTIONIS
+[Manuscript](../../research/2026-12-30/principia_horizontum_reconstructionis/README.md)
+· [Claim ledger](../../research/2026-12-30/principia_horizontum_reconstructionis/CLAIMS.md).
+Additive #1201 child, #1196/#1198/#1200 read-only. PROVED raw and separately
+paid ternary source births, exact CRT-primary Gamma injection and Fourier-dual
+uniform character fiber with signed native phase and reversible N rail.
+Two birth fibers construct a full-deck coherent pad with declared Fourier
+preparation, not empirical raw uniformity; PF-3 persists. PROVED mixed-radix
+carry-gated perfect-tensor refinement, fixed-tree area increment k log 3, and
+four-sector old/new layer purity (q²+1)²/(4q⁴) in the gauge-fixed model.
+PROVED actual fixed-valuation PP mask channel, relative lattice correction
+capacity with censor, RAD signed contrast and complete marked RZ joint
+purity/entropy dynamics retaining raw and completed carry. Joint source-native
+intertwiner, fixed-source sublinear recharge, RZ-R, RO-R, OT-08, Collatz and
+physical ER=EPR/Hawking remain OPEN. No physical state inferred from integers.
+
+### 2026-12-31 — PRINCIPIA FLUXUS COHAERENTIS
+[Manuscript](../../research/2026-12-31/principia_fluxus_cohaerentis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_fluxus_cohaerentis/CLAIMS.md).
+Additive #1202 child. PROVED odd-radix four-state carry transducer equals
+two independent binary kernels with eigenvalue 1/b, exact all-Renyi
+temporal spectrum for arbitrary digit-layer subsets of phase-free affine
+tensor by crossed carry support, separate interleaved Smith chains, and
+contiguous separator CMI screening. PROVED signed ESX exterior-phase
+prefix spectrum from carry/character sectors; balanced unit phase gives
+rank 3^(4m), unbounded temporal entropy despite unchanged port perfectness.
+REFUTED phase-independent carry-only area law and raw-source uniform
+transfer. PROVED full chronological Gamma character birth section and
+coherent preparation intertwiner with mixed-radix carry, preserving
+signed force, phase and reversible N marks. Native RZ/PP carry report
+controls retained; joint fixed-source PP/Gamma/RZ dynamics, recharge,
+physical ER=EPR/Hawking, RZ-R/RO-R/OT-08 and Collatz remain OPEN.
+
+### 2026-12-31 — PRINCIPIA HORIZONTUM GEMINORUM (EHHS)
+[Manuscript](../../research/2026-12-31/principia_horizontum_geminorum/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_horizontum_geminorum/CLAIMS.md).
+Additive #1203 child. PROVED exact non-flat TFD of Fluxus spectrum,
+dimensionless modular KMS/mirror and logical CHSH witness; recursive
+two-sided threshold-tree recovery and all-Renyi weighted min-cut with
+one nonmaximal central link, inverse labeled geometry from complete
+purities, and routed radiation authorization transition. Natural
+Gamma preparation and all signed marks retained; modular mirror not
+unitary for biased link. REFUTED classical dephasing as coherent
+substitute and phase-insensitive unique bridge identification from
+scalar spectra. PROVED conditional Schmidt-rank resource necessity
+for independently retained Bell factors and actual dimension moves;
+native PP correction capacity recorded but factor freshness not
+established. Physical ER=EPR/Hawking/gravity, joint fixed-source
+transport/recharge and RZ-R/RO-R/OT-08/Collatz remain OPEN.
+
+### 2026-12-31 — PRINCIPIA DYNAMICES PONTIUM
+[Manuscript](../../research/2026-12-31/principia_dynamices_pontium/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_dynamices_pontium/CLAIMS.md).
+Additive #1204 child. PROVED exact Gamma-reference modular fractional-linear
+gap recurrence q'=q/3, r'=(1+2r)/(2+r), positive saturating gap entropy,
+and signed carry-cut insertion/merger law; actual raw birth phases and
+separate Smith clocks retained. PROVED constructed marked reversible
+report transport with explicit returned difference-message subsystem,
+joint intermediate Schmidt spectrum, complete signed/lagged temporal
+purity current and RZ aperture law with full chronology debt; exact
+EHHS weighted boundary state-function motion. Native PP, raw/completed
+Gamma reports separately authenticated; no unified physical source map.
+PROVED Collatz finite valuation-word cylinder modulo 2^(A+1), sharp
+bipolar terminal report ambiguity 2^min(A,d-1), full affine inverse and
+arbitrarily long finite observation aliases. REFUTED universal projected
+closure even with valuation and separate old/increment marginals as
+sufficient statistics. No fixed-source decoder-cost bound, independent
+fresh EPR generation, RZ-R, RO-R, OT-08, Collatz closure, physical ER=EPR
+or gravitational dynamics promoted. All carry retained.
+
+### 2026-12-31 — PRINCIPIA DECOHERENTIAE OBSERVATORIS
+[Manuscript](../../research/2026-12-31/principia_decoherentiae_observatoris/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_decoherentiae_observatoris/CLAIMS.md).
+Additive #1206 child. PROVED native PP signed Gamma impulse inverse
+D_j=4D_(j-1)-2b_j, first nonzero recovers full paid valuation word;
+silent constant clock requires anchor or two exact past differences.
+PROVED every finite positive valuation word cylinder, exact nested
+CRT pullback of any marked finite state or transverse reports,
+endpoint ambiguity in both primes, sharp conditional rank drop
+gcd(R,L'/L), no-future-letter criterion and complete exact integer
+inverse from paid signed PP difference and clock. Code decoders
+do not see seed marks/terminal oracle; paid exact difference is
+unbounded observation, finite report closure remains conditional.
+PROVED branch real Zeno power conjugacy and finite adelic CRT
+precision-shift diagram, finite signed N rail prefix code;
+REFUTED continuous global real endpoint and candidate selection
+by fibre spectrum alone. PROVED analytic Gamma/Hurwitz-zeta
+Mellin transform of whole unresolved progression, distinct from
+native Gamma and RZ; authenticated separate raw BBP replay.
+Fixed-source restricted decoder cost, independent fresh entanglement,
+physical ER=EPR/gravity, recharge, RZ-R/RO-R/OT-08/Collatz OPEN.
+All carry retained.
