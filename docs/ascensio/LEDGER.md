@@ -795,3 +795,23 @@ same-law mirror defect and exact finite virtual harmonic rank
 phase-silence and cumulative-carry nulls retained. No fixed-origin
 equidistribution, primitive budget, cycle exclusion, Collatz,
 physical dimensionality or OT-08 endpoint. All raw carry retained.
+
+### 2026-12-31 — PRINCIPIA PRESSURAE INTERTEXTILIS
+[Manuscript](../../research/2026-12-31/principia_pressurae_intertextilis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_pressurae_intertextilis/CLAIMS.md).
+Exact #1225 child; cross-stack AC/impedance/CA pins retained.
+PROVED lifted Chebyshev normalized pressure W'=W+Q/3;
+three-place chord product |ΔW|∞|ΔW|₂|ΔW|₃=C_local
+and ordered dyadic/ternary triangle laws. Inherited AC uniform
+distinct-window bound implies conditional finite real geodesic
+length and comparable primitive admittance; raw cycles diverge.
+PROVED four-live-form signed pressure and variation balance with
+separate S; conditional pressure-weighted A majority, not time
+frequency. PROVED marked pressure/admittance/chord RZ transport
+and roof debts; exact unmasked continuum chord energy L³/3
+with interval correction and diagonal; conditional absolute mass
+convergence, not Fourier cancellation. REFUTED finite-word
+completeness as fixed-positive-origin completion using inherited
+sparse/stationary controls and same-word source alias. No
+existence/exclusion of nonrepeat, nontrivial cycle exclusion,
+selected normality or OT-08 claim. All carry retained.
