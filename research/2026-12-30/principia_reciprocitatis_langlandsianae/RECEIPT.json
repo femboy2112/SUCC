@@ -1,0 +1,343 @@
+{
+  "flat": {
+    "B": 512,
+    "L": 16,
+    "M": 256,
+    "carry_digest": "6b8ce53c5435cb7a2330a8e9e5d90917b6d178f13a2cf3102970796266bf4779",
+    "completed": {
+      "bad_budget": "68757/2048",
+      "bound": "40458203125/134217728",
+      "energy": "261/8",
+      "increments": [
+        "61/256",
+        "277/512",
+        "583/512",
+        "329/256",
+        "119/64",
+        "223/64",
+        "503/64",
+        "487/32"
+      ],
+      "level_digest": "df4bf662a916cc9eda618ae05bade2f2e9d2db2f2ff3b2dd706e5f58cc770a3e",
+      "maxrel_square_sum": "6",
+      "node_digest": "0ddff6af6920cdcfb4997ce37feb4c5a24b090aa5054f5dbd034002d5c5e0fc6"
+    },
+    "correction_digest": "01753f49b478534b5cebb9d72cd4d9a87530089099f2cfe03c1f4b94947dfae9",
+    "long_charge": "255/16",
+    "nonzero": 844,
+    "pair_digest": "4944c608898337c658e603c7c1d1f194590bf6bc8daa0e32472369323a17f064",
+    "prefix": 159,
+    "raw": {
+      "bad_budget": "68757/2048",
+      "bound": "40458203125/134217728",
+      "energy": "261/8",
+      "increments": [
+        "61/256",
+        "277/512",
+        "583/512",
+        "329/256",
+        "119/64",
+        "223/64",
+        "503/64",
+        "487/32"
+      ],
+      "level_digest": "df4bf662a916cc9eda618ae05bade2f2e9d2db2f2ff3b2dd706e5f58cc770a3e",
+      "maxrel_square_sum": "6",
+      "node_digest": "054fd02a900ea532f35f25d02696e35ee3cc7f5bb5904be75432b241333f5782"
+    },
+    "seams": 1,
+    "target_digest": "a637fa36320e9d6a4ecd6ab47ae5204bdd2148052979ad81973071535e024abc"
+  },
+  "scales": [
+    {
+      "B": 512,
+      "H": 2,
+      "L": 16,
+      "M": 256,
+      "clock_checks": 32,
+      "clock_digest": "42a21e52299580f7517b0ff103cdafb03a1a0cc340e91c3c113f2efe4a7df436",
+      "fiber_digest": "8d3e83a9847b179ef0e7ccd411ef7aba1e1ece7eb121fcbf329eac406b5ebf2f",
+      "lock": {
+        "carry_digest": "9ecca1ffaf8a9d2e9a87a113639deebc35dbf75b86faeee4e452e987064efa0c",
+        "completed": {
+          "bad_budget": "252",
+          "bound": "105078125/65536",
+          "energy": "256",
+          "increments": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "level_digest": "15da4c7fcc2e8ced5289edb7ba8799cb870f9f8a4cce0e60ac27c780b9db969d",
+          "maxrel_square_sum": "6",
+          "node_digest": "631908ff886aec7fe04b00d3b9ef2c01280204afbd8f00a5283714b7dea691ba"
+        },
+        "long_charge": "182",
+        "pair_digest": "52af2baf8978e6d1a2cf1d26a9bbe895d3cf7466c7162327ef5dc524e2b7a12b",
+        "raw": {
+          "bad_budget": "252",
+          "bound": "105078125/65536",
+          "energy": "256",
+          "increments": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "level_digest": "15da4c7fcc2e8ced5289edb7ba8799cb870f9f8a4cce0e60ac27c780b9db969d",
+          "maxrel_square_sum": "6",
+          "node_digest": "501b46c82acc38736e28d5be82ef8968229c30c83a674a0a24db6346b8084a53"
+        },
+        "seams": 512
+      },
+      "native": {
+        "carry_digest": "366e6de445c5ea7a4ed55dec4c615e69e940801806b546ce97b23e2663f3f7f9",
+        "completed": {
+          "bad_budget": "12665/1024",
+          "bound": "11747265625/67108864",
+          "energy": "131/8",
+          "increments": [
+            "99/2048",
+            "233/2048",
+            "117/512",
+            "63/128",
+            "61/64",
+            "237/128",
+            "31/8",
+            "125/16"
+          ],
+          "level_digest": "295a895d4e2919a64b074ada820f5182e160b2a2074cc349341cfa3901e24854",
+          "maxrel_square_sum": "109/25",
+          "node_digest": "cfcec4b359fb3471d394c34eafb95f480b5294950e1964162e1de9875e0a7866"
+        },
+        "long_charge": "1/4",
+        "pair_digest": "15e2b5980300a5671bbdf78aa134f3f36e522c52d66904c752c275fff25a274c",
+        "raw": {
+          "bad_budget": "12665/1024",
+          "bound": "11747265625/67108864",
+          "energy": "131/8",
+          "increments": [
+            "99/2048",
+            "233/2048",
+            "117/512",
+            "63/128",
+            "61/64",
+            "237/128",
+            "31/8",
+            "125/16"
+          ],
+          "level_digest": "295a895d4e2919a64b074ada820f5182e160b2a2074cc349341cfa3901e24854",
+          "maxrel_square_sum": "109/25",
+          "node_digest": "cfcec4b359fb3471d394c34eafb95f480b5294950e1964162e1de9875e0a7866"
+        },
+        "seams": 0
+      }
+    },
+    {
+      "B": 2048,
+      "H": 2,
+      "L": 16,
+      "M": 256,
+      "clock_checks": 32,
+      "clock_digest": "fdfaebf3bc1029045131f48a0dbda2773cbb33c23f6142862232287be8346a81",
+      "fiber_digest": "4f1c0d3695f56517e9497a714f53749d35adcd38d25692a0797642be88cb17e7",
+      "lock": {
+        "carry_digest": "d9302585e3d4e3cf26551204917caaed54a1b50164a05470d812005c3f0ee4b3",
+        "completed": {
+          "bad_budget": "252",
+          "bound": "105078125/65536",
+          "energy": "256",
+          "increments": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "level_digest": "15da4c7fcc2e8ced5289edb7ba8799cb870f9f8a4cce0e60ac27c780b9db969d",
+          "maxrel_square_sum": "6",
+          "node_digest": "05826ba93175120a0a1fb178a0138e7b8a512eb9c1ba81830076dcd521dd07a0"
+        },
+        "long_charge": "182",
+        "pair_digest": "de258265a5882694243d68da70528d0de36a26d85575e6c19ee66af974df44de",
+        "raw": {
+          "bad_budget": "252",
+          "bound": "105078125/65536",
+          "energy": "256",
+          "increments": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "level_digest": "15da4c7fcc2e8ced5289edb7ba8799cb870f9f8a4cce0e60ac27c780b9db969d",
+          "maxrel_square_sum": "6",
+          "node_digest": "786eb64455ec4867e44300c93e0d590481205ca365c70acede10050a91dede8a"
+        },
+        "seams": 2048
+      },
+      "native": {
+        "carry_digest": "b9e0e0cc7230d95b80a9c978b17812021970754c7014876aeb02d9fe97712fef",
+        "completed": {
+          "bad_budget": "104081/8192",
+          "bound": "95056640625/536870912",
+          "energy": "1071/64",
+          "increments": [
+            "41/512",
+            "289/2048",
+            "437/2048",
+            "119/256",
+            "1047/1024",
+            "519/256",
+            "1011/256",
+            "1003/128"
+          ],
+          "level_digest": "e031466b750c523a3fa8ae0ac36713d71e5a057dbbca1774b6760bf6c6c7fc87",
+          "maxrel_square_sum": "430/81",
+          "node_digest": "0b52a33d746f25bb57f20eeb672b6dd986e3bcc6476956a3f0549277386808cd"
+        },
+        "long_charge": "37/64",
+        "pair_digest": "dbfc80c7b4ac093d899261a8d60164bd977c2797b6df792aaaf19bb24ed8088c",
+        "raw": {
+          "bad_budget": "104081/8192",
+          "bound": "95056640625/536870912",
+          "energy": "1071/64",
+          "increments": [
+            "41/512",
+            "289/2048",
+            "437/2048",
+            "119/256",
+            "1047/1024",
+            "519/256",
+            "1011/256",
+            "1003/128"
+          ],
+          "level_digest": "e031466b750c523a3fa8ae0ac36713d71e5a057dbbca1774b6760bf6c6c7fc87",
+          "maxrel_square_sum": "430/81",
+          "node_digest": "0b52a33d746f25bb57f20eeb672b6dd986e3bcc6476956a3f0549277386808cd"
+        },
+        "seams": 0
+      }
+    },
+    {
+      "B": 16384,
+      "H": 2,
+      "L": 64,
+      "M": 256,
+      "native": {
+        "carry_digest": "c9e248ac98d95ecd46ddf58d9cd74c1cb8106fa8f1576a862af968a8c0d04771",
+        "completed": {
+          "bad_budget": "35337/32768",
+          "bound": "231403515625/2147483648",
+          "energy": "10243/2048",
+          "increments": [
+            "579/32768",
+            "3583/131072",
+            "7973/131072",
+            "1085/8192",
+            "4085/16384",
+            "8277/16384",
+            "8101/8192",
+            "8273/4096"
+          ],
+          "level_digest": "3746449890f59f40bf3c392cdc94ac0a1ac36aac25006b9f9387e3671ec3c05c",
+          "maxrel_square_sum": "1157/289",
+          "node_digest": "3f88077d2cd049f1df45d285d2cea5d68d870ce8c5b78cc2a5d3bf4f20379caf"
+        },
+        "long_charge": "1917/2048",
+        "pair_digest": "7912d1fa00f3f3a306f5957373be24579a770f3f5d2c559df6597d6c1bf34be6",
+        "raw": {
+          "bad_budget": "35337/32768",
+          "bound": "231403515625/2147483648",
+          "energy": "10243/2048",
+          "increments": [
+            "579/32768",
+            "3583/131072",
+            "7973/131072",
+            "1085/8192",
+            "4085/16384",
+            "8277/16384",
+            "8101/8192",
+            "8273/4096"
+          ],
+          "level_digest": "3746449890f59f40bf3c392cdc94ac0a1ac36aac25006b9f9387e3671ec3c05c",
+          "maxrel_square_sum": "1157/289",
+          "node_digest": "3f88077d2cd049f1df45d285d2cea5d68d870ce8c5b78cc2a5d3bf4f20379caf"
+        },
+        "seams": 0
+      }
+    }
+  ],
+  "source_digest": "8a247d4c9aa3e6cf41fb3f330ad9423b991bacb1fc0550ab81bd04899397c393",
+  "toy": {
+    "codes": [
+      {
+        "S": 16,
+        "d": 4,
+        "digest": "5c322566ce3b508084c6eaffee525ed1ef441c5d0543a0c41107b6d32d099b63",
+        "distinct": 16,
+        "moments": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "period": 256
+      },
+      {
+        "S": 64,
+        "d": 8,
+        "digest": "940b61ce3d3d084127ed209c8a7dfa8064d210245c66b813146a6fa814214847",
+        "distinct": 256,
+        "moments": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "period": 8192
+      }
+    ],
+    "lane_checks": 4,
+    "lane_digest": "e81f8e386c8e518f6caffb6d6775eaff74acd9c22f1971ab36fe7906a0f439af",
+    "symbolic_period_bounds": [
+      {
+        "S": 1024,
+        "column_digest": "7feb3f03c727bd3c45344493956e2f11e04abd25b956fba272ccba9a92947cd7",
+        "completed_charge_lower": "8/3",
+        "d": 24,
+        "period": 6291456
+      },
+      {
+        "S": 2048,
+        "column_digest": "58370497276dae5e73cf059b2dcf7675d3068650eb31890b7a4082d65794c375",
+        "completed_charge_lower": "128",
+        "d": 32,
+        "period": 33554432
+      },
+      {
+        "S": 4096,
+        "column_digest": "fc6562c36e333c8213584abecb9f14426e6be651d673efdb5acbd489a28d47b8",
+        "completed_charge_lower": "4194304/3",
+        "d": 48,
+        "period": 201326592
+      }
+    ]
+  }
+}

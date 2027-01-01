@@ -1,0 +1,116 @@
+{
+  "scales": [
+    {
+      "B": 4096,
+      "D_bits": 35462,
+      "E_bits": 7380,
+      "H": 2,
+      "K": 32,
+      "L": 32,
+      "M": 256,
+      "S_bits": 28082,
+      "anchor_count": 98,
+      "bank_count": 105,
+      "grid_atoms_bits": 140,
+      "grid_discrepancy_bits": 27942,
+      "haar_bound": "1",
+      "local_atoms_bits": 133,
+      "lock_digest": "5664bdf40b398206f28893a84ada8f1a76ab0c82e941b1ffd9eca026125dea02",
+      "lock_margin": true,
+      "results": {
+        "anchored_lock": {
+          "carry_digest": "2c1e829ae5a0fd3ac5ef622477387082fbec3c204551a38000397d52e4f689b5",
+          "charge": "256",
+          "completed_sq": 131072,
+          "completion_carries": 4096,
+          "completion_digest": "f412acac7e39faaee6a4fbe80c7c4b6a3bd10d8a369cb206d6f2a808712361a7",
+          "histogram_digest": "afb9b7dbe9a8d299fe005e7226e4eb8b181f787bf74f90dfe61075882f5074c6",
+          "long": 111360,
+          "long_charge": "435/2",
+          "max_occupancy": 32,
+          "pair_digest": "727ea0667277688a3193a15894c5031890fb1edfc70ea2a04aef4150f2d5d8b0",
+          "short": 15616,
+          "total": 131072
+        },
+        "native": {
+          "carry_digest": "f56bbeabd9359f17011826343fcc475582487d0058aee07a206f4b5b4a006ea6",
+          "charge": "2273/256",
+          "completed_sq": 4546,
+          "completion_carries": 0,
+          "completion_digest": "914b95f1e979fbadda254d886178733f83ec8030462e38754182faa85ba9df49",
+          "fresh_digest": "428c2ad4a1142a8dfcedc22ebc67d6e46897c417d60e4d6d5d8da4726e400e35",
+          "fresh_marks": 465,
+          "fresh_pairs": 173,
+          "histogram_digest": "d4719b07b85fbe98cd50dd36b83593c51513c1c07dfcc882a1544c3c18b82179",
+          "long": 400,
+          "long_charge": "25/32",
+          "max_occupancy": 3,
+          "pair_digest": "374185b69369272333ec26f4040f9704dcbc83537743a4cd68209edb26f9e524",
+          "short": 50,
+          "total": 4546
+        }
+      },
+      "typical_charge_bound": "0"
+    },
+    {
+      "B": 8192,
+      "D_bits": 70813,
+      "E_bits": 14503,
+      "H": 2,
+      "K": 64,
+      "L": 32,
+      "M": 256,
+      "S_bits": 56311,
+      "anchor_count": 178,
+      "bank_count": 184,
+      "grid_atoms_bits": 141,
+      "grid_discrepancy_bits": 56170,
+      "haar_bound": "1",
+      "local_atoms_bits": 133,
+      "lock_digest": "d9d3910862957f4004633860f8823d02af011616391a07338006e749f9d69c3d",
+      "lock_margin": true,
+      "results": {
+        "anchored_lock": {
+          "carry_digest": "d7296e24021e96535468d20859c4934099dc5ef5768d16b6466f207bdc2c2ff0",
+          "charge": "256",
+          "completed_sq": 262144,
+          "completion_carries": 8192,
+          "completion_digest": "61218b382d0dfe2bdda3946a1c4276111899953179564dd1206065d23dac8a25",
+          "histogram_digest": "60f154112b7d095f53464b9205812f9f18e6a56702ceac3e1bf1fed5534aa7e2",
+          "long": 222720,
+          "long_charge": "435/2",
+          "max_occupancy": 32,
+          "pair_digest": "e3ded96d3509d9195eca4a4251ebfd6c82f6104f5949623c1b3767941d70026e",
+          "short": 31232,
+          "total": 262144
+        },
+        "native": {
+          "carry_digest": "f7d5a320fafe3f0ed946bf2b4134fcbf17cff9429a31f2219c460ff7090cb4dd",
+          "charge": "573/64",
+          "completed_sq": 9168,
+          "completion_carries": 0,
+          "completion_digest": "8c9393d8a6549aca2a38d915c22602bcd3382ec02d6130c8a30653c3f25110b5",
+          "fresh_digest": "d84d8342cb00550c022ecc6f6a1a13ea24e1e97dd35c8a708b244847a459f9e9",
+          "fresh_marks": 954,
+          "fresh_pairs": 355,
+          "histogram_digest": "9c12c0fa12cf7c4bb9e35a6f507c571478decef0a66c66ed4fed329e6a732b2c",
+          "long": 852,
+          "long_charge": "213/256",
+          "max_occupancy": 4,
+          "pair_digest": "5379c5a61888caaecce5cf7c0d1df8e51448b4055a5d83e7fef55bec8c63a709",
+          "short": 124,
+          "total": 9168
+        }
+      },
+      "typical_charge_bound": "0"
+    }
+  ],
+  "tower_digest": "70bcd6c3b81a23ce22040480ac0276443627185da38adebccba6033188eef8b5",
+  "toy": {
+    "atoms": 4369,
+    "digest": "af2cbc6939216abef6ea9d0471050b58099596be9ba23436f9e43664f495f0be",
+    "grid_count": 257,
+    "grid_size": 65537,
+    "measure": "1/256"
+  }
+}

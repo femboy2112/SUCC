@@ -192,3 +192,308 @@ Delayed de Bruijn symmetry threshold and historically legal
 wrong-entry lock separate local consistency from selected
 exhaustion. No arbitrary-chart flatness or physical GR metric.
 OT-08 OPEN, no normality proof.
+### PRINCIPIA PRESSIONIS EXISTENTIALIS (Talisman round 7)
+
+[PE-01–07](../../research/2026-12-28/principia_pressionis_existentialis/MANUSCRIPT.md):
+PROVED LOCAL marked Dirac convolutional neutral current, literal
+Gamma/Talisman affine residual and origin inverse, exact 16-child
+Bernoulli Green energy and conditional pressure variance Ward law.
+Conditional pressure sum equivalent to the unchanged OT-08 entropy
+gate under its inherited hypotheses. Direct primary pressure budget
+and carried-readout discrepancy absolute O(1/log X) over the whole
+ladder; paid interior transport and terminal cost O(d^2/N).
+Pooled-vs-conditional alias, winding and bank mutations, historically
+legal wrong entry and positive seam controls. PE-07 / OT-08 actual
+fixed-source selected upper bound remains OPEN. No physical claim.
+
+### PRINCIPIA LOGARITHMI EXISTENTIALIS (Talisman round 8)
+
+[LE-01–08](../../research/2026-12-28/principia_logarithmi_existentialis/MANUSCRIPT.md):
+PROVED LOCAL multiplicative Euler-convolution J, prime-power log and
+valuation Gamma currents; branch-winding ledger and sigma>1 arithmetic
+Gibbs Hilbert representation. Exact radix-subgroup compression retains
+the nonreturning exit cost and all native stride carry. Returning log
+cycle generator A=(1/8)log(I+c Delta); normalized inverse log pressure
+dominates PE with positive contact correction comparable to the
+quadratic conditional bias of IO-02; log Ward and completed-history
+causal score retain CH/PE/MT boundaries. Equivalent OT-08 gate, not a
+new fixed-source bound. LE-08 remains OPEN. No physical claim, main
+merge or normality proof.
+
+### PRINCIPIA COHAERENTIAE LOGARITHMICAE (Talisman round 9)
+
+[CL-01–08](../../research/2026-12-28/principia_cohaerentiae_logarithmicae/MANUSCRIPT.md):
+PROVED LOCAL affine knowledge functor, exact Euclidean floor-sum
+recognition and absorbing true refinement, balanced lattice comparator
+with explicit unproved selected occupation bound. Native signed Gamma,
+origin, Talisman locator and full completion carry give conditional
+decoder; wrong entry still decodes. Exact LE metric P+G+V=K separates
+marginal statistical pressure, structural gain and unresolved error.
+Complete structural decoder requires input entropy >= d log16-o(d)
+if OT-08 holds; o(d) complete-tag entropy instead forces maximal
+average P. Fixed-query discovery debt does not control moving ladder.
+Explicit normal de Bruijn stage countermodel to growing-aperture
+exhaustion; no BBP substitution. OT-08 remains OPEN.
+
+### PRINCIPIA CRESCENTIAE PASCALIANAE (Talisman round 10)
+
+[CP-01–08](../../research/2026-12-28/principia_crescentiae_pascalianae/MANUSCRIPT.md):
+PROVED finite integer Dirac root zero with nonzero weighted trace;
+position-resolved Pascal factorization and native PCP uniform
+integer-residue/parity-word bijection. Distinguish squared-mass
+collision growth (sufficient, not necessary) from mass-weighted
+Pascal growth exactly equivalent to OT-08. Exact cyclotomic signed
+pair score with inverse parent size and diagonal. PROVED paid short
+and high-return exceptional lag estimate on prescribed full bank;
+only source-specific signed long-lag cancellation OPEN. Native
+Gamma pair lift, all signed lanes, entry/primary/complement/winding,
+MT endpoint/threshold and CH terminal carry; prefix/suffix root-order
+boundary O(M/N) retained. No selected exhaustion or physical claim.
+
+### PRINCIPIA FACTORIZATIONIS EXISTENTIALIS (Talisman round 11)
+
+[FE-01–07](../../research/2026-12-28/principia_factorizationis_existentialis/MANUSCRIPT.md):
+PROVED Dirichlet Gamma square root, complementary factors, arbitrary
+unit hyperbolic gauges and uniform near-symmetric negative-leg debt.
+Positive divisor disintegration gives a true Hermitian isometry and
+difference of squares over the same carried lag marks; no new
+independent samples. Native Talisman ratio xi^h=xi^(ab) yields bilinear
+root transport. PROVED hyperbola rank cap min(r,R,C,2floor sqrt(N-1))
+and exact Frobenius bound on signed dephased cells, sufficient for
+OT-08 if source-conditioned decay holds. Nonreturn-only rank-one
+phase alignment refutes automatic cancellation. Origin, diagonal,
+exception lags, both signed legs and all raw/completion carry retained.
+FE-07 / OT-08 actual selected long-lag decay OPEN.
+
+### PRINCIPIA REALIZATIONIS COMPUTATIONALIS (Talisman round 12)
+
+[RC-01–07](../../research/2026-12-28/principia_realizationis_computationalis/MANUSCRIPT.md):
+PROVED typed integer J generating functional, positive continuous
+BBP moment density, unique bounded tail (not anchor), signed Pascal
+Newton exact brackets O_K(n^(-K-2)), Gamma cut sewing. All-order
+positive Hankel minors exclude finite stationary linear realization
+of forcing, raw lift and tail, not finite programs or exact-seed
+rank-one completion. Four signed lane recovery. Rational functional
+countercontrol refutes automatic normality. PROVED mixed-tail
+curvature, strict endpoint carry and conditional zero-continuation
+certificate, smooth Fourier squared completion debt O(X^(-14/5))
+on the prescribed window. Raw Fourier bound (R) would suffice for
+CP-03/OT-08 by Fejer collision majorization; (R) and authentic
+signed contraction remain OPEN. No selected mixing claim.
+
+### PRINCIPIA IRREDUCTIBILITATIS RECURSIVAE (Talisman round 13)
+
+[IR-01–07](../../research/2026-12-28/principia_irreductibilitatis_recursivae/MANUSCRIPT.md):
+PROVED weighted pole cokernel, constructive rational primitives
+iff complete signatures vanish; integer polynomial quotient
+Q[x]/(x^8-16), all blocks 4h and Pascal F(16) preserve obstruction,
+analytic geometric pole trains. Exact harmonic seams: individual
+Euler–Mascheroni offsets with common term cancel at P(1)=0;
+Pascal F(1) distinct from F(16). PROVED positive balanced
+non-telescoping rational-null adversary realizes 4, refuting
+local-only dephasing. Native Gamma division with full carry,
+active prime Pascal annihilator, collision formula and exact
+whole-dual complementary-weight average K/N when separated.
+Actual real character remains distinguished zero twist; paid
+recursive transport preserves zero, synthetic alignment refutes
+automatic selected cancellation. Certified finite selected
+Fourier bands; selected focusing / OT-08 OPEN.
+
+### PRINCIPIA ACTIVATIONIS EPISTEMICAE (Talisman round 14)
+
+[AE-01–07](../../research/2026-12-28/principia_activationis_epistemicae/MANUSCRIPT.md):
+PROVED GO rebirth on RC J functional, strictly decreasing positive
+birth gaps, discrete derivative cancellation and alias-safe
+growing-aperture birth energy O(K^2/N^2), O(B^(-6/5)) for prescribed
+comparable birth window. Exact finite prefix near-lock sandwich and
+signed running score; whole-dual diagonal K/L not selected history.
+Gamma/Talisman pays inherited origin, terminal and all carry; same
+forcing finite lock refutes throwing away origin. PROVED chronological
+reflected birth DFT chirp corridor, inverse-square leakage and exact
+origin-overlap necessity; slower age gives narrow aggregate corridor
+and sufficient authentic AE-R to RC/CP/OT-08. AE-R remains OPEN; no
+fixed-origin selected decay or normality proof.
+
+### PRINCIPIA HOLOGRAPHIAE ARITHMETICAE (Talisman round 15)
+
+[HA-01–07](../../research/2026-12-28/principia_holographiae_arithmeticae/MANUSCRIPT.md):
+PROVED Bernoulli-zeta finite boundary differences, complete marked
+Pascal inversion and paid four-lane Gamma cut transport. Exact
+native odd-conductor phase residue recovery vs raw-word fiber
+ambiguity; Prouhet kernel preserves nonzero positional history.
+REFUTED automatic cancellation of hidden phase products. PROVED
+local polynomial observer report with Bernoulli Gram inverse,
+two-sector product bound and native birth Taylor leakage
+O(B^(-1/5)) summed on prescribed schedule. Whole-dual moment
+trace KR/N=O(B^(-1/20)) when separated, collision multiplicity
+paid; authentic zero twist not selected by average. HA-R resolved
+origin energy M^{o(1)} would suffice for RC/CP/OT-08; HA-R OPEN.
+Full historical origin, both projection sectors, signed lanes,
+terminal and completed-word carry retained. No normality proof.
+
+### PRINCIPIA FLUXUS SOLENOIDALIS (Talisman round 16)
+
+[FS-01–07](../../research/2026-12-29/principia_fluxus_solenoidalis/MANUSCRIPT.md):
+PROVED ternary contrast/Haar depth shells; fixed affine 16 transport
+preserves ramification depth while expanding real character frequency.
+Native Talisman unwrapped primary/complement Eisenstein chart, signed
+Gamma and age bridge, exact occupation cap and character-descent iff
+conductor divisibility. REFUTED pure 3-cover recovery of nonthree
+conductor character. Mixed CRT repair, exact empirical polynomial
+shells, signed overlap and rank-increment dual trace; no selected
+Haar inference. PROVED weaker sufficient FS-R: summed block mean plus
+weighted affine slope, weight O(B^(-1/5)), higher squared birth debt
+O(1) at HA scale. HA-R implies FS-R; authentic FS-R OPEN. RC/CP/OT-08
+conditional only; all signed force, origin, winding, complement,
+mixed terminal, dispersion and completion carry preserved.
+
+### PRINCIPIA REDISTRIBUTIONIS CAUSALIS (Talisman round 17)
+
+[RD-01–06](../../research/2026-12-29/principia_redistributionis_causalis/MANUSCRIPT.md):
+PROVED native four-pole character cocycle and covariant tail
+translation, compulsory nonconstant raw block contrast
+V(w)>=(N-1)/(289N) V(q). Positive Beta slope, exact chord lower
+bound and HA scale summed contrast Omega(B^(1/5)). PROVED signed
+pair-space completion identity; exact real compensating origin
+saturates order and cancels all completed contrast, REFUTING
+entry-uniform extensive transfer. Native rational finite wrong-origin
+control retained. PROVED near-perfect coherence run/root-cage
+bridge and historical conductor exceptional-count screen. Selection
+not inferred from cardinality. RD-R/FS-R/OT-08 remain OPEN.
+
+### PRINCIPIA APERTURAE BERNOULLIANAE (Talisman round 18)
+
+[AB-01–07](../../research/2026-12-29/principia_aperturae_bernoullianae/MANUSCRIPT.md):
+PROVED affine integer boundary transfer, orthogonal digit wavefront
+and Bernoulli/GCD shifted overlap kernel; independent overlapping
+mask product REFUTED. PROVED root-run sewing, narrow centered
+mixed-lattice intersection and historical-grid certified counts.
+Native 5-mod-8 complementary prime product and classical PNT-AP
+give exponential historical complement; literal four-lane
+denominators odd. PROVED moderate-coherence Haar exponential
+tail (reverse martingale), polynomial-component grid correction
+and growing-aperture candidate exceptional-fraction bound.
+AB-R sufficient for RC-06/CP-03, not selected by grid count;
+actual AB-R/FS-R/OT-08 OPEN. All carry and terminal block retained.
+
+### PRINCIPIA TRANSCENDENTIAE OBSERVATORIS (Talisman round 19)
+
+[TR-01–07](../../research/2026-12-30/principia_transcendentiae_observatoris/MANUSCRIPT.md):
+PROVED odd cofinal historical tower and Gamma-dual completion,
+Zeno metric and Haar orthogonal wavefront budget. PROVED exact
+all-coarse-coset first/fourth block energy moments, native
+two-class prime reserve, strong integrated exhaustion and
+transverse annihilation through half-history. PROVED rational
+same-force lock exists in every coarse bank-compatible fiber
+for paid horizon, REFUTING uniform pointwise compactness
+from coarse congruence plus common force, not a fixed
+authentic counterhistory. Return-clock group merges give
+exact signed selected shell release, reproducing-kernel
+evaluation cost and sufficient TR-R+ -> RC/CP/OT-08.
+Selected TR-R+, AB-R, FS-R and OT-08 OPEN. Terminal and all
+carry retained.
+
+### PRINCIPIA COMPOSITIONIS CAUSALIS (Talisman round 20)
+
+[CO-01–07](../../research/2026-12-30/principia_compositionis_causalis/MANUSCRIPT.md):
+PROVED directed character *-algebra universal closure and equivariant
+projection, unresolved operands can have a resolved relation; averaging
+as algebra homomorphism REFUTED. PROVED exact conductor revelation
+clock independent of chronological translate, all signed pair orbits
+released once, equivalent to TR group partitions including initial bank.
+Native 5-mod-8 common blocker prime from PNT-AP/log-product forces all
+short-lag release in a B-o(B) terminal relative strip, original raw
+primitive p-mark explicit; no uniform single-cut assertion. Exact
+conditional m-th energy moments for m<=16, higher diagonal formula
+REFUTED by base-16 equal-cardinality carry at m=17. PROVED same-force
+rational locks preserving all late 5-mod-8 prime marks plus early
+congruence and bank, REFUTING local primitive nonreturn as selected
+coercivity. Three fresh literal negative signed releases, locks nearly
+maximal; finite only. Authentic CO-R / TR-R+ and OT-08 OPEN.
+
+### PRINCIPIA COMPATIBILITATIS CHRONOLOGICAE (Talisman round 21)
+
+[CC-01–06](../../research/2026-12-30/principia_compatibilitatis_chronologicae/MANUSCRIPT.md):
+PROVED marked affine chronological composition, normalized rational
+origin and odd inverse-clock origin with separate integer winding debt,
+exact signed defect cocycle and unique gluing of full marked histories.
+REFUTED dual congruence implying chronological gluing. PROVED natural
+restriction/averaging square iff the averaged subgroup is transported
+bijectively (C/F=D/E); arbitrary re-centered cuts need signed mask
+correction. PROVED time-block variance and signed two-axis sewing.
+Single global dyadic chronological atlas with full aperture and
+O(B^-3/20) explicit crop edge cost suffices for all inherited overlap
+windows; exact signed late shell guard CC-R -> RC-06/CP-03 -> OT-08.
+PROVED fixed rational origin cannot sustain persistent all-clock
+near-lock, but REFUTED qualitative irrationality/coherence implying
+small average energy (nonnative sparse-digit control).
+CC-R, CO-R, TR-R+ and OT-08 OPEN. No selected cancellation claim.
+
+### PRINCIPIA RIGIDITATIS ORIGINIS (Talisman round 22)
+
+[RO-01–07](../../research/2026-12-30/principia_rigiditatis_originis/MANUSCRIPT.md):
+PROVED two-sided fixed-origin atlas Fejer/word-collision equivalence,
+unwrapped raw quotient and signed lag congruence with exact seam flow,
+paid diagonal/short lags. Integer RO-R equivalent to CC-R, sufficient
+via RC-06/CP-03 for OT-08. PROVED global zero-origin old-grid
+flat-force controllability with unchanged historical denominator
+tower, leading birth residues, all late primitive anchors and native
+bank residues. Positive modified force, all polynomial asymptotic
+jets and each fixed-order eventual moment sign preserved (not full
+Hausdorff condition). Explicit coherent sparse completed source
+REFUTES those invariants implying CC-R. Altered force is separately
+marked and native exact Gamma rejects it; not a pi counterexample.
+PROVED rational degree-(2,4) seven-jet source rigidity, sharp six-jet
+alias and analytic moment-density rigidity; old-grid exponential
+precision boundary. Authentic RO-R/CC-R/CO-R/TR-R+/OT-08 OPEN.
+Fresh literal B=2048 certified positive signed release REFUTES
+the blanket nonpositive-merger inference, though B=1024 is
+negative and the magnitude is small. One-sided subpower target
+remains authoritative; finite signs do not predict convergence.
+
+### PRINCIPIA EXHAUSTIONIS CONGRUENTIARUM (Talisman round 23)
+
+[EC-01–06](../../research/2026-12-30/principia_exhaustionis_congruentiarum/MANUSCRIPT.md):
+PROVED separated raw affine radix-word product law and equality
+graph rank probability M^(-rank), exact half-open grid ceiling
+census, odd-grid time rebasing with cell-length rather than
+epoch-length discrepancy. PROVED uniform conditional O(1)
+collision exhaustion outside a superpolynomially rare set once
+log S>(log16+delta)L, exact long-lag expectation tending to one
+and conditional L² variance O(Mh/B) plus full epoch grid debt
+on native late-anchored fibers. PROVED same-force nonzero-entry
+maximal raw lock with all completion seam carries +1, preserving
+all declared bank/early/late anchor residues; REFUTED inference
+from rare exceptions or local anchor agreement to selected
+pointwise exhaustion. Native matched-lag winding transport,
+signed tail cages and fresh-prime residual congruences;
+nonzero exact residual does NOT imply distinct raw bins.
+Fresh B=4096,8192 long charges 25/32 and 213/256, vs exact
+Haar expectation 435/512 and anchored-lock 435/2 both.
+RO-R/EC-06, CC-R and OT-08 OPEN: deterministic source-specific
+escape from high-congestion return cylinders, not another
+candidate average. Langlands source/audit and structural comparison
+[here](../../research/2026-12-30/principia_exhaustionis_congruentiarum/LANGlands.md);
+no reciprocity theorem or classical identification imported.
+
+### PRINCIPIA RECIPROCITATIS LANGLANDSIANAE (child of Talisman round 23)
+
+[RL-01–06](../../research/2026-12-30/principia_reciprocitatis_langlandsianae/MANUSCRIPT.md):
+PROVED exact weighted mod-8 character transform of native Gamma,
+Kummer order/return relation and prime-power carry, marked
+prefix-coarsening identity, and dyadic quadratic charge budget.
+PROVED conditional RL-R => RO-R => CC-R => OT-08; every target
+remains OPEN. PROVED single fixed zero-origin altered-force
+source with all fixed-order linear Gaussian/Rademacher moment
+limits and raw long collision concentration by a power:
+REFUTED generic low-degree/fixed-order charge-moment transfer,
+even with flat source jets and chronological marks. Not a
+counterexample to exact BBP or the external full code axioms.
+Native fresh B=16384 long charge 1917/2048 (TESTED MODEL).
+[Exact receipt](../../research/2026-12-30/principia_reciprocitatis_langlandsianae/RECEIPT.json);
+[validation and limitations](../../research/2026-12-30/principia_reciprocitatis_langlandsianae/VALIDATION.md).
+Obstruction RL-06: derive selected conditional prefix bias and
+hot bad-node mass bounds from literal original-zero, signed
+four-pole source with all carry. Do not substitute candidate
+averages, unconditioned fourth moments or a claimed external
+theorem identification.
