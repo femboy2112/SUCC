@@ -858,3 +858,21 @@ on these cases. PROVED chosen open clock-path Green trace
 (1-1/m^2)/6=-2(1-1/m^2)zeta(-1) and inverse-square lag second
 difference. OPEN source-sensitive equality-case renewal constraint,
 Collatz, cycles, OT-08 and physical EHHS/ER=EPR. All carry retained.
+
+### PRINCIPIA RESONANTIAE RETROGRADAE (2026-12-31)
+
+Additive #1233 child. PROVED equality-case signed primitive
+residual R=2^b u+d, capped reveal and zero residual. PROVED exact
+CRT revelation cylinder with mixed support 2^a 3^(c+s),
+full odd-carrier density and finite counts, distinct-window
+CRT/AC shell tail (41J+246)2^-J. PROVED uniform summability
+of joint exponential charge: primitive <=2952, distinct
+fixed-origin Gamma <=246*2^40*x. PROVED finite per-clock
+nonzero integer-accessibility deadline. PROVED exact six-cell
+CRT refinement, 1/6 normalization equals completed zeta
+Lambda(-1)/pi=Lambda(2)/pi; two local Euler factors at s=2
+are not that coupling. PROVED marked exponential-charge RZ
+transport and conditional absolute convergence, paid lookahead.
+OPEN unweighted new-clock renewal exhaustion, analytic
+operator intertwiner, Collatz/cycles, OT-08, physical ER=EPR.
+All carry retained.
