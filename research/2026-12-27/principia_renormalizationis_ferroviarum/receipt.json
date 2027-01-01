@@ -1,0 +1,101 @@
+{
+  "density": {
+    "lower": "9733162749037089/36028797018963968",
+    "rank_cutoff": 20,
+    "upper": "29199488247144035/108086391056891904"
+  },
+  "fixed_screen": {
+    "Lmax": 256,
+    "heads": [
+      1
+    ],
+    "pairs": 32640
+  },
+  "holdout": {
+    "contracting": 32841,
+    "expanding": 12159,
+    "fixed": 0,
+    "heads": 45000,
+    "hi": 149999,
+    "lo": 15001,
+    "nonpositive_clock": 7677,
+    "resonant": 7320
+  },
+  "resonance": [
+    {
+      "head": "13",
+      "k": 0,
+      "next_head": "3",
+      "next_tail_time": 1,
+      "w": 0
+    },
+    {
+      "head": "45",
+      "k": 1,
+      "next_head": "7",
+      "next_tail_time": 1,
+      "w": -1
+    },
+    {
+      "head": "1293",
+      "k": 4,
+      "next_head": "63",
+      "next_tail_time": 1,
+      "w": -4
+    },
+    {
+      "head": "688747533",
+      "k": 16,
+      "next_head": "262143",
+      "next_tail_time": 1,
+      "w": -16
+    },
+    {
+      "head": "54938941124680199754525585428493",
+      "k": 64,
+      "next_head": "73786976294838206463",
+      "next_tail_time": 1,
+      "w": -64
+    },
+    {
+      "head": "188642953243817330744333965782600298650851385476413457745551373",
+      "k": 128,
+      "next_head": "1361129467683753853853498429727072845823",
+      "next_tail_time": 1,
+      "w": -128
+    }
+  ],
+  "windows": [
+    {
+      "certified_nonroot_heads": 2693,
+      "first_unresolved": [
+        27,
+        31,
+        55,
+        73,
+        703,
+        937,
+        1249,
+        1407,
+        1665,
+        1819,
+        1875,
+        1915
+      ],
+      "macro_cap": 12,
+      "max_certified_odd_time": 94,
+      "max_first_selected_macro_wait": 12,
+      "odd_value_bound": 8193,
+      "unresolved_count": 38
+    },
+    {
+      "certified_nonroot_heads": 10923,
+      "first_unresolved": [],
+      "macro_cap": 64,
+      "max_certified_odd_time": 113,
+      "max_first_selected_macro_wait": 21,
+      "odd_value_bound": 32769,
+      "unresolved_count": 0
+    }
+  ]
+}

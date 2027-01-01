@@ -1,0 +1,203 @@
+{
+  "example": {
+    "W": [
+      "8",
+      "8",
+      "8",
+      "224/27",
+      "256/27",
+      "4096/243"
+    ],
+    "d": [
+      "0",
+      "0",
+      "8/27",
+      "32/27",
+      "1792/243"
+    ],
+    "gamma": [
+      "1",
+      "2/3",
+      "4/9",
+      "16/27",
+      "128/81",
+      "2048/243"
+    ],
+    "ranks": [
+      1,
+      1,
+      2,
+      3,
+      4
+    ],
+    "states": [
+      7,
+      11,
+      17,
+      13,
+      5,
+      1
+    ]
+  },
+  "finite_loops": {
+    "all": 340,
+    "integer": 4,
+    "negative": 23,
+    "noninteger_positive": 313,
+    "positive": 317
+  },
+  "ghost": {
+    "denominator": 7,
+    "fixed": "5/7",
+    "integer_cycle": false,
+    "numerator": 5,
+    "orbit": [
+      "5/7",
+      "11/7",
+      "5/7"
+    ],
+    "positive": true,
+    "resonance_ratio": "16/9"
+  },
+  "holdout": {
+    "free": 5117,
+    "jet_degree": 4,
+    "max_rank": 11,
+    "peak": 9038141,
+    "repeat_seen": 174,
+    "seed": 202612271149,
+    "source_count": 384,
+    "turns": 12288,
+    "vertices": 7171
+  },
+  "hostile": [
+    {
+      "k": 2,
+      "rank_impulse": 1,
+      "ratio": "2/3",
+      "source": 1,
+      "vertex": "2/3",
+      "vertex_per_source": "2/3"
+    },
+    {
+      "k": 4,
+      "rank_impulse": 3,
+      "ratio": "14/9",
+      "source": 5,
+      "vertex": "14/3",
+      "vertex_per_source": "14/15"
+    },
+    {
+      "k": 8,
+      "rank_impulse": 7,
+      "ratio": "254/21",
+      "source": 85,
+      "vertex": "254/3",
+      "vertex_per_source": "254/255"
+    },
+    {
+      "k": 16,
+      "rank_impulse": 15,
+      "ratio": "65534/45",
+      "source": 21845,
+      "vertex": "65534/3",
+      "vertex_per_source": "65534/65535"
+    },
+    {
+      "k": 32,
+      "rank_impulse": 31,
+      "ratio": "4294967294/93",
+      "source": 1431655765,
+      "vertex": "4294967294/3",
+      "vertex_per_source": "4294967294/4294967295"
+    },
+    {
+      "k": 64,
+      "rank_impulse": 63,
+      "ratio": "2635249153387078802/27",
+      "source": 6148914691236517205,
+      "vertex": "18446744073709551614/3",
+      "vertex_per_source": "18446744073709551614/18446744073709551615"
+    },
+    {
+      "k": 128,
+      "rank_impulse": 127,
+      "ratio": "340282366920938463463374607431768211454/381",
+      "source": 113427455640312821154458202477256070485,
+      "vertex": "340282366920938463463374607431768211454/3",
+      "vertex_per_source": "340282366920938463463374607431768211454/340282366920938463463374607431768211455"
+    }
+  ],
+  "native": [
+    {
+      "J": 4,
+      "end": 1,
+      "h": 1,
+      "q_final": 0,
+      "vertices": 4
+    },
+    {
+      "J": 6,
+      "end": 1,
+      "h": 7,
+      "q_final": 0,
+      "vertices": 4
+    },
+    {
+      "J": 11,
+      "end": 175,
+      "h": 31,
+      "q_final": 0,
+      "vertices": 4
+    },
+    {
+      "J": 10,
+      "end": 103,
+      "h": 55,
+      "q_final": 0,
+      "vertices": 4
+    },
+    {
+      "J": 10,
+      "end": 29,
+      "h": 127,
+      "q_final": 0,
+      "vertices": 4
+    },
+    {
+      "J": 11,
+      "end": 11,
+      "h": 255,
+      "q_final": 0,
+      "vertices": 4
+    },
+    {
+      "J": 17,
+      "end": 621229,
+      "h": 10087,
+      "q_final": 0,
+      "vertices": 4
+    }
+  ],
+  "order_control": {
+    "B12": 4,
+    "B21": 6
+  },
+  "root_series": {
+    "block": [
+      "2048/243"
+    ],
+    "period": 1,
+    "prefix": [
+      "1",
+      "2/3",
+      "4/9",
+      "16/27",
+      "128/81"
+    ],
+    "radius_power": "3/4",
+    "ratio": "4/3",
+    "root": true,
+    "start": 5
+  }
+}

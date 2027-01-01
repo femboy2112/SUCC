@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 300" role="img" aria-label="Two closed rational diagrams, only one integer-admissible">
+<rect width="870" height="300" rx="12" fill="#f8fafc"/>
+<defs><marker id="g" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#0f766e"/></marker><marker id="o" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#b45309"/></marker></defs>
+<g font-family="DejaVu Sans, sans-serif" font-size="14" fill="#0f172a">
+<text x="24" y="29" font-size="17" font-weight="bold">Closed diagrams: 2-adic consistency is not integer membership</text>
+<path d="M435 48 V272" stroke="#cbd5e1"/>
+<text x="218" y="63" text-anchor="middle" font-weight="bold" fill="#92400e">Rational ghost (1, 3)</text>
+<path d="M114 147 C114 75 322 75 322 147" fill="none" stroke="#b45309" stroke-width="2.5" marker-end="url(#o)"/>
+<path d="M322 153 C322 225 114 225 114 153" fill="none" stroke="#b45309" stroke-width="2.5" marker-end="url(#o)"/>
+<circle cx="114" cy="150" r="6" fill="#b45309"/><circle cx="322" cy="150" r="6" fill="#b45309"/>
+<text x="100" y="154" text-anchor="end">5/7</text><text x="336" y="154">11/7</text>
+<text x="218" y="116" text-anchor="middle">k=1</text><text x="218" y="191" text-anchor="middle">k=3</text>
+<text x="218" y="254" text-anchor="middle">(16 − 9)x = 5; 7 does not divide 5</text>
+<text x="652" y="63" text-anchor="middle" font-weight="bold" fill="#0f766e">Integer root (2)</text>
+<path d="M652 198 C516 198 516 93 652 93 C788 93 788 198 659 198" fill="none" stroke="#0f766e" stroke-width="2.5" marker-end="url(#g)"/>
+<circle cx="652" cy="198" r="6" fill="#0f766e"/>
+<text x="652" y="145" text-anchor="middle">k=2</text><text x="652" y="223" text-anchor="middle">1</text>
+<text x="652" y="254" text-anchor="middle">(4 − 3)x = 1; integer gate passes</text>
+</g></svg>
