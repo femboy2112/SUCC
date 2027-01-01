@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - 'formal/mathlib_bridge/Comparationis.lean'
+      - 'formal/mathlib_bridge/LimitisArithmetici.lean'
+      - 'research/2027-01-01/principia_limitis_arithmetici/**'
       - 'observational_succ/comparationis.py'
       - 'tests/test_comparationis.py'
       - 'research/2027-01-01/principia_comparationis/**'
@@ -40,6 +42,7 @@ jobs:
         run: |
           set -o pipefail
           lake env lean -DwarningAsError=true Comparationis.lean | tee "$RUNNER_TEMP/comparationis.lean.log"
-          if grep -q sorryAx "$RUNNER_TEMP/comparationis.lean.log"; then exit 1; fi
+          lake env lean -DwarningAsError=true LimitisArithmetici.lean | tee "$RUNNER_TEMP/limitis.lean.log"
+          if grep -q sorryAx "$RUNNER_TEMP/comparationis.lean.log" "$RUNNER_TEMP/limitis.lean.log"; then exit 1; fi
       - name: Replay all local modular controls
         run: PYTHONPATH=. python tests/test_comparationis.py -v
