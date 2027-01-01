@@ -551,7 +551,7 @@
         "docs/COLLATZ_FRONTIER.md RO-22"
       ],
       "line": 5,
-      "obligation": "Prove coverage on each actual positive integer. Representatives of every finite residue class need not certify the same integer.\n\nThe Ascensio V route matches paid live events to complete returns at the actual accelerated arrow index. Account for gross refill on complete links, both boundary intervals, and a possible live-free tail on one origin. Run `python docs/integration/ascensio_v/probes.py` from the repository root. The paths 195→293→55 and 1041→781→293→55 share a final arrow but start their returns at different clocks. Dropping the guard produces 341 finite violations. The local paid-return comparison leaves cycle exclusion and injective escape open.",
+      "obligation": "Prove coverage on each actual positive integer. Representatives of every finite residue class need not certify the same integer.\n\nThe paid live-return comparison gives the sharp bound 16r′ + 6 ≤ 3r at the actual event clocks. Control gross refill on one fixed origin, including both boundary intervals and any live-free tail. Run `python docs/integration/ascensio_v/collatz_intervals.py` from the repository root. The paths 195→293→55 and 1041→781→293→55 share a final arrow but start their returns at different clocks. Dropping the guard produces 341 finite violations. Cycle exclusion and injective escape remain open.",
       "page": "COLLATZ",
       "references": [
         "docs/integration/main_xxxi/FRONTIER.md",
@@ -559,7 +559,8 @@
         "docs/ascensio/v/COLLATZ.md",
         "docs/ascensio/SUFFIX.md",
         "docs/ascensio/PREFIX.md",
-        "docs/integration/ascensio_v/REPLAY.md"
+        "docs/integration/ascensio_v/REPLAY.md",
+        "docs/ascensio/v/COLLATZ_PAID_REVIEW.md"
       ],
       "source": "docs/COLLATZ_FRONTIER.md",
       "status": "OPEN",
@@ -569,14 +570,15 @@
       "anchor": "Physical realization and the ability of any finite implementation to observe every distinction remain open.",
       "claims": [],
       "line": 11,
-      "obligation": "Specify which observations a finite implementation can perform and check joint availability on one carrier.\n\nThe Ascensio V route asks for a common lift with one marked witness, or colliding histories with an explicit distinguishing continuation and its cost. In each descent check include availability and the successor report. Run `python docs/integration/ascensio_v/probes.py` from the repository root. Its parity fixtures have identical proper marginals and disjoint triple support. The finite quotient requires a declared menu and carrier. Physical joint access and realization of compatible inverse-limit points remain separate open obligations.",
+      "obligation": "Specify which observations a finite implementation can perform and check joint availability on one carrier.\n\nThe finite review returns a source witness for each common lift and an explicit collision with a distinguishing continuation when descent fails. The auxiliary alphabet bound assumes a helper that knows the realized history. Run `python docs/integration/ascensio_v/observer_review.py` from the repository root to check parity, availability and cost on the declared menu. The parity fixtures have identical proper marginals and disjoint triple support. Physical joint access and realization of compatible inverse-limit points remain separate open obligations.",
       "page": "CUCC_OBJECTIVE",
       "references": [
         "docs/integration/main_xxx/CLAIM_AUDIT.md",
         "docs/ascensio/ASCENSIO_V.md",
         "docs/CATEGORICAL_OBSERVER_ATLAS.md",
         "docs/ascensio/OBSERVERS.md",
-        "docs/integration/ascensio_v/REPLAY.md"
+        "docs/integration/ascensio_v/REPLAY.md",
+        "docs/ascensio/v/OBSERVER_REVIEW.md"
       ],
       "source": "docs/CUCC.md",
       "status": "OPEN_FOR_PHYSICAL_REALIZATION",
@@ -588,13 +590,14 @@
         "research/2026-12-13/principia_pontis_dynamica/README.md PD-02"
       ],
       "line": 11,
-      "obligation": "Distinguish the fixed-background model from physical identification. A source calibration and self-consistent response remain due.\n\nThe Ascensio V route fixes the preparation, paid channel, recovered algebra, phase convention and independent factors. Run `python -m unittest discover -s tests -p test_talisman_ehhs.py` on an integrated donor checkout. The modular-bit test compares the coherent state with a dephased preparation under the same witness, and the weighted-cut test challenges reconstruction with a changed spectrum and degenerate central bonds. The checks establish finite preparation and reconstruction behavior on their stated models. The native calibrated response and physical identification remain due.",
+      "obligation": "Distinguish the fixed-background model from physical identification. A source calibration and self-consistent response remain due.\n\nThe prepared-state review fixes the preparation, supplied joint channel and two tensor factors. Run `python docs/integration/ascensio_v/observer_review.py` to compare coherent, dephased and opposite-phase states at identical marginal populations, including the held-out biased preparation. The signed test retains the opposite phase when squared strength agrees. The native reconstruction check is `python -m unittest discover -s tests -p test_talisman_ehhs.py`. Physical preparation, calibration and response remain open.",
       "page": "GEOMETRY_EHHS",
       "references": [
         "docs/GEOMETRY_FRONTIER.md",
         "docs/ascensio/ASCENSIO_V.md",
         "docs/integration/main_xxxi/FRONTIER.md",
-        "tests/test_talisman_ehhs.py"
+        "tests/test_talisman_ehhs.py",
+        "docs/ascensio/v/OBSERVER_REVIEW.md"
       ],
       "source": "docs/EHHS_PONTIS_FRONTIER.md",
       "status": "NOT_CLAIMED",
@@ -611,14 +614,15 @@
         "docs/principia/CHRONOLOGICAL_DEBT.md CD-03"
       ],
       "line": 5,
-      "obligation": "Bound the selected distant carry pairs at fixed width 1/16 for every sufficiently large integer shell. TARGET PS is equivalent to normality. The coherent work bound alone does not supply it.\n\nThe Ascensio V route asks for the ordered, per-start, log-prime-weighted RD residual on the literal zero entry with the original OT-08 normalization. A tag gives an information comparison on the full partition. The residual bound and OT-07 coverage and transfer remain due. Run `python docs/integration/ascensio_v/probes.py` from the repository root. The 1024 fixture leaves 450 of 516 residuals outside the fine mode-three near-return arc, and the wrong entry 1/3 is a separate control.",
+      "obligation": "Bound the selected distant carry pairs at fixed width 1/16 for every sufficiently large integer shell. TARGET PS is equivalent to normality. The coherent work bound alone does not supply it.\n\nThe Ascensio V aperture comparison retains the ordered orientations and log-prime weights at the original OT-08 normalization. The bound for the authentic literal-zero selected residual, OT-07 coverage and transfer remain due. Run `python docs/integration/ascensio_v/bbp_aperture.py` from the repository root. The 1024 fixture leaves 450 of 516 residuals outside the fine mode-three near-return arc, and the wrong entry 1/3 is a separate control.",
       "page": "PI_NORMALITY",
       "references": [
         "docs/principia/PROOF_SPINE.md",
         "docs/principia/CHRONOLOGICAL_DEBT.md",
         "docs/integration/main_xxxii/CURRENT_FRONTIER.md",
         "docs/ascensio/v/PI.md",
-        "docs/integration/ascensio_v/REPLAY.md"
+        "docs/integration/ascensio_v/REPLAY.md",
+        "docs/ascensio/v/PI_REVIEW.md"
       ],
       "source": "docs/PI_NORMALITY_FRONTIER.md",
       "status": "OPEN",
@@ -639,13 +643,15 @@
       "anchor": "No SUCC result proves RH",
       "claims": [],
       "line": 19,
-      "obligation": "The SUCC approach still requires source-derived completed Weil positivity.\n\nThe Ascensio V route asks for the native signed Weil form on every admissible two-moment-zero compactly supported test function. Keep prime powers, Gamma, support and mixed signs on a common normalization. Run `python docs/integration/ascensio_v/probes.py` from the repository root. The zero hidden diagonal and nonzero mixed term pass a scalar-only Schur check yet give a negative direction. The RM-05 replay verifies its pinned finite residual checker. The image-tail enclosure, analytic reduction and finite-to-continuum lift require independent review, and positivity on the full domain remains open.",
+      "obligation": "The SUCC approach still requires source-derived completed Weil positivity on the full admissible domain.\n\nThe reviewed RM-05 analytic lift and directed residual certify conductor-one positivity through full support length 3/2 on the stated two-moment-zero finite Gamma-energy domain. Run `python docs/integration/ascensio_v/weil_residual.py --full-length 3/2` for the smaller-gap certificate. The rational witness for the original-gap lower model and the hidden mixed-term control both remain in the review. Source-derived cofinal positivity and RH remain open.",
       "page": "RH",
       "references": [
         "docs/integration/main_xxxii/CURRENT_FRONTIER.md",
         "docs/ascensio/v/WEIL.md",
         "research/2026-12-11/principia_circuitus/WEIL.md",
-        "docs/integration/ascensio_v/REPLAY.md"
+        "docs/integration/ascensio_v/REPLAY.md",
+        "docs/ascensio/v/WEIL_REVIEW.md",
+        "docs/ascensio/v/WEIL_APERTURE.md"
       ],
       "source": "docs/RH_HANDOFF.md",
       "status": "NO",
