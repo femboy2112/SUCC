@@ -24167,7 +24167,7 @@
     "claim_supplements_scanned": 216,
     "registered_claim_rows": 2117,
     "registered_namespace_count": 180,
-    "source_documents_found": 6532
+    "source_documents_found": 6534
   },
   "index_scope": "CURRENT_CHECKOUT_ONLY",
   "not_a_proof_checker": true,
@@ -62010,6 +62010,12 @@
       "title": "PRINCIPIA FIDELITATIS ARITHMETICAE"
     },
     {
+      "path": "research/2027-01-01/principia_comparationis/README.md",
+      "sha256": "695ecfbfc63f11671db4a46bc5b426f18d1c3e3114960e48549b0b62311d79ef",
+      "size": 15735,
+      "title": "PRINCIPIA COMPARATIONIS"
+    },
+    {
       "path": "research/2027-01-01/principia_germinis/README.md",
       "sha256": "4d81a3042dc92d42e2c17a656cb0e353cf643208dddce745371a30dc42e9088d",
       "size": 18059,
@@ -63262,6 +63268,12 @@
       "sha256": "aa0c9df39ba2f5e7cfdccda32f54e5cfc3fec33509019d1f83998e4301ff5a3a",
       "size": 5909,
       "title": "Source-bound kernel observations"
+    },
+    {
+      "path": "formal/mathlib_bridge/Comparationis.lean",
+      "sha256": "6cd01f9ffac19d852823f1261a38fa224da8d4a41aebba2c587c36ab28fdd2a6",
+      "size": 4947,
+      "title": ""
     },
     {
       "path": "formal/mathlib_bridge/Germinis.lean",

@@ -1,0 +1,45 @@
+name: Comparationis prime observer defect accounting
+
+on:
+  pull_request:
+    paths:
+      - 'formal/mathlib_bridge/Comparationis.lean'
+      - 'observational_succ/comparationis.py'
+      - 'tests/test_comparationis.py'
+      - 'research/2027-01-01/principia_comparationis/**'
+      - '.github/workflows/comparationis.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comparationis-kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Install pinned Lean
+        run: |
+          archive="$RUNNER_TEMP/lean-4.14.0-linux.tar.zst"
+          curl --fail --silent --show-error --location https://github.com/leanprover/lean4/releases/download/v4.14.0/lean-4.14.0-linux.tar.zst -o "$archive"
+          echo "320f18e7d58271d95fced740522b5a5ed41b85b2af5bf0e8ab9a8dbc380e450a  $archive" | sha256sum --check
+          tar --zstd -xf "$archive" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-4.14.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Restore pinned Mathlib
+        working-directory: formal/mathlib_bridge
+        run: |
+          lean --version
+          lake exe cache get
+          git -C .lake/packages/mathlib rev-parse HEAD | grep -Fx 4bbdccd9c5f862bf90ff12f0a9e2c8be032b9a84
+          git diff --exit-code -- lake-manifest.json lakefile.toml lean-toolchain
+      - name: Verify exact formal kernel and axiom inventories
+        working-directory: formal/mathlib_bridge
+        run: |
+          set -o pipefail
+          lake env lean -DwarningAsError=true Comparationis.lean | tee "$RUNNER_TEMP/comparationis.lean.log"
+          if grep -q sorryAx "$RUNNER_TEMP/comparationis.lean.log"; then exit 1; fi
+      - name: Replay all local modular controls
+        run: PYTHONPATH=. python tests/test_comparationis.py -v
