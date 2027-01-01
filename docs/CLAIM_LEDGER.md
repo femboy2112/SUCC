@@ -1,5 +1,9 @@
 # Research claim ledger
 
+## Draft donor · PRINCIPIA DIFFERENTIALIS OBSERVATORIS, 2026-12-30
+
+[Packet and proofs](../research/2026-12-30/principia_differentialis_observatoris/README.md) · [Local claim ledger, controls and limits](../research/2026-12-30/principia_differentialis_observatoris/CLAIMS.md) · [Learning geometry proposal](../research/2026-12-30/principia_differentialis_observatoris/NOUS.md). DO-01–07: CLASSICAL / PROVED LOCAL on declared domains (first jet, joint rank/innovation, exact finite differences and retained arithmetic carry). DO-08: HYPOTHESIS, no training run. No source-rigidity or global theorem promotion.
+
 ## Main XXXII · Bibliotheca Alexandrina integration and audit, 2026-12-19
 
 Main XXXII lands the 41 research PRs #933–#973 (59 Principia packets, PR heads merged unchanged) and records an independent audit of the whole archive. **No status is promoted.** Donor files stay byte-frozen; the audit's corrections are an overlay.
