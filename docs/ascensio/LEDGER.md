@@ -805,3 +805,20 @@ preserve signed spectra, shift absolute identity, alter admittance.
 OPEN native common-mode rigidity, positive completion obstruction,
 cycle exclusion, Collatz, physical ER=EPR, unweighted RZ/OT-08.
 All carry retained.
+
+### PRINCIPIA RIGIDITATIS COMMUNIS (2026-12-31)
+
+Additive #1226 child. PROVED exact dual minus-shadow common-mode
+transport, finite positive rational valuation locking, complete
+shadow lattice and exponential bounded-shadow denominator price.
+PROVED exact terminal anchor denominators, primitive numerator law,
+max bipolar denominator 3^n, nonzero rail bound 2^n/(x+1),
+sharp order k=1 finite compatibility and nonextendability near threshold.
+PROVED conditional all-real positive shadow cone/minimal sublinear
+threshold on nonrepeat, and unconditional summability of reciprocal
+denominator RZ (separate frozen and transport terms). REFUTED
+denominator decay as escape discriminator (raw 1 control) and static
+near-threshold compatibility as infinite rational lock. OPEN native
+diagonal identification or source-sensitive exclusion of the two-place
+limit split; Collatz, cycles, OT-08 and physical ER=EPR remain open.
+All carry retained, including exact finite witnesses and aliases.
