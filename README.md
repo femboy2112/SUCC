@@ -2,6 +2,8 @@
 
 ## Start with lawful transformations
 
+The [current frontier pages](docs/frontiers/README.md) link each selected-source question to its proof boundary, failed shortcut and next check.
+
 Follow [Principia Grupporum Topologicorum](docs/ascensio/README.md) from marked categories to integers, topological groupoids and joint observation. On the way, a seed disappears in the solenoid, two marked reports recover the carry with their addresses and common payload, and the order of an observation can determine whether it is possible on a given prime bank.
 
 | To work on | Entry point |

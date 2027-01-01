@@ -1,5 +1,7 @@
 # Principia Grupporum Topologicorum
 
+The current [Ascensio V campaign](ASCENSIO_V.md) brings the selected BBP, Collatz, signed Weil, observer and prepared-geometry questions together. Follow the [five frontier routes](../frontiers/README.md) and use the [pinned claim locators](../integration/ascensio_v/CLAIM_ROUTE.md) when local labels repeat.
+
 **Which arrows survive a change of observer, and which of them were actually performed?** Start with a lawful operation. Keep its domain, the record of its use and every correction needed to compose it. Choose a representation only after stating which arrows and observations it must preserve.
 
 Leah intends to build mathematics categorically from above. Her intuition often starts in $\mathbb N$, causal degrees of freedom and constructive arithmetic. Treat analogies, sketches and finger-paint mathematics as probes. Recover the strongest faithful universal statement, return to the original arithmetic and either prove the statement there or identify the failed map. [Maintainer orientation](../../AGENTS.md) · [proof discipline](../METHOD.md) · [claim and research queue](LEDGER.md).

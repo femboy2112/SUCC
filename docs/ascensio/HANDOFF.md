@@ -1,5 +1,7 @@
 # Ascensio handoff
 
+For the current state of Ascensio V use its [restart record](../integration/ascensio_v/PROGRESS.md) and [live claim route](../integration/ascensio_v/CLAIM_ROUTE.md). The historical handoff below retains its own checkout and proof scope.
+
 **Next campaign** · [Ascensio V · The selected source](ASCENSIO_V.md) coordinates the research branches after #1137. Start with the [integration plan and replay checks](../integration/ascensio_v/README.md). The record below covers Ascensio I–IV.
 
 [Read the construction](README.md) · [Check scope and next work](LEDGER.md) · [Open the archive audit](../integration/ascensio/README.md)

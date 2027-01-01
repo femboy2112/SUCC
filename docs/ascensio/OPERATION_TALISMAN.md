@@ -1,5 +1,7 @@
 # OPERATION TALISMAN — the pinned π campaign
 
+The [selected-source π workstream](v/PI.md) tracks OT-08 at the original per-start normalization and locates the finite fine-aperture counterexample. The [π frontier](../frontiers/PI_NORMALITY.md) routes to the endpoint criterion and its remaining estimate.
+
 **Research proposal, not a proof of normality.** Maintainer request, 2026-12-28:
 pin one strategy and let Leah's bottom-up arithmetic / geometric analogies
 continue to inform it. Intake main is

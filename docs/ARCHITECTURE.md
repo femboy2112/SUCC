@@ -2,6 +2,8 @@
 
 ## Category-first implementation route
 
+The [Ascensio V implementation contract](ascensio/ASCENSIO_V.md#a-concrete-implementation-contract) ties these interfaces to source witnesses, signed carry and observed availability. The [live claim route](integration/ascensio_v/CLAIM_ROUTE.md) identifies the source of each active comparison.
+
 | Contract | Code | Read together |
 |---|---|---|
 | Lawful instruments → beliefs → paths | [Operational Yoneda](../observational_succ/operational_yoneda_descent.py), [finite functors](../observational_succ/yoneda.py) | [AG-1–3](ascensio/README.md), [quotient proofs](../formal/Ascensio.lean) |
