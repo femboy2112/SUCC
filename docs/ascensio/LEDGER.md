@@ -855,3 +855,25 @@ valuation-equivalent. Retain full suffix/prefix carry, budget,
 primitive endpoints and phaseful forms, independent native checks
 only afterward. No universal finite horizon, Collatz proof, or
 physical/selected spectral endpoint.
+
+### 2026-12-31 — PRINCIPIA EXHAUSTIONIS TERMINALIS
+[Manuscript](../../research/2026-12-31/principia_exhaustionis_terminalis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_exhaustionis_terminalis/CLAIMS.md).
+Exact #1234 child. PROVED inverse terminal transfer/weighted
+Gamma vacuum carry, greatest root-free invariant defect and
+exact finite causal cone (naive origin-height clip refuted).
+PROVED uniform fixed-depth binomial envelopes and polylog
+terminal growth asymptotic. Exact residue proofs mod27/729
+certify inverse branch flow and unconditional count lower
+bound C·X^(13/20), weighted C²·X^(13/10). CONDITIONAL:
+a genuine missing source implies a nonperiodic missing
+unit seed, all inverse descendants missing and distinct,
+same polynomial lower growth of actual defect; subcritical
+scaled liminf defect implies full terminal exhaustion.
+PROVED density-one finite strict descent from exact
+low-word shell census, not terminal density/coverage;
+minimal missing source must be a never-descending exception,
+m=3 or 7 mod12. No inference bounding actual defect by
+descent exceptions. All raw cone/coefficient/primitive
+carry and exact residue proof rows retained. No universal
+Collatz or selected spectral endpoint.
