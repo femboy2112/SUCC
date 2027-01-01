@@ -3120,3 +3120,23 @@ Use the [proof, evidence and obstruction ledger](ascensio/LEDGER.md) for AG-1–
 - DV-03 PROVED LOCAL: emergent pullback pole p=−C/3ⁿ, exact binary contact and ternary recession; pullback of two terminal anchors yields affine coordinate, adelic displacement and relative 5/7/11 sign seam. Real coalescence/dispersion dichotomy uses inherited injective occupation theorem; does not exclude either survivor.
 - DV-04–05 PROVED LOCAL: finite Fourier vertex and covector conservation with legal paid binary gate, full affine frame phases and CRT dual transport; exact cyclic count and character amplitude. Naively closing shifted frames creates 23 apparent residues at the (2,3), M=23 ghost whose physical trace vanishes. Genuine finite traces are not integer cycles.
 - DV-06 PROVED LOCAL: exact native rectangular Gamma dressing and constant paid Talisman integer lanes; signed cleared anchor pair supplies endpoint residues, and QC-02's real band/rank recovers full carry. No source prediction or free payload acquisition. DV-07 OPEN: actual raw-time pole occupation, high-altitude recurrence and nonroot cycle exclusion. No physical Feynman field theory or universal mathematical conjecture inferred.
+
+### PRINCIPIA CHIRALITATIS SEPTENARIO-UNDENARIAE (2026-12-30) — CSU-01–05, CSU-R
+
+Additive draft on Ascensio main `52ae61d2`; read-only RHB #1193 at `61ec845a`. [Packet](../research/2026-12-30/principia_chiralitatis_septenario_undenariae/README.md) · [Claims](../research/2026-12-30/principia_chiralitatis_septenario_undenariae/CLAIMS.md) · [Validation](../research/2026-12-30/principia_chiralitatis_septenario_undenariae/VALIDATION.md).
+
+- CSU-01–02 PROVED LOCAL: marked actual BBP denominator atlas, native 14→21→22 carry triangle and same-rail self-similarity on its exact cylinder; uncancelled simultaneous 7/11 poles at row k=2. Rail exit 11→17 is retained.
+- CSU-03 PROVED LOCAL: four complementary CRT orientation cosets of the order-15 radix clock modulo 77; exact carry-character update and nonunit ports. Four sectors are not four distinct spectral poles.
+- CSU-04 PROVED LOCAL: mixed AB/BA center ±1 source, full signed cylinders, exact geometric 2-adic encoding; an infinite mixed-block source cannot be eventually periodic. No real/2-adic limit identification assumed.
+- CSU-05 PROVED LOCAL / REFUTED finite-only merger: arbitrary finite lag-one root-shadow family defeats mod-77 equality and even equal valuation-letter prefixes. Seven focused exact test groups and deterministic receipt; repository gates not claimed.
+- CSU-R OPEN: fixed-source all-chart signed carry pricing toward RHB recharge bound. Collatz, π normality and RH remain OPEN.
+
+
+### PRINCIPIA MATRICIS CHIRALIS FERROVIARIAE (2026-12-30) — MCF-01–07, MCF-R
+
+Additive child of CSU #1194 at `a52e517a`. [Packet](../research/2026-12-30/principia_matricis_chiralis_ferroviariae/README.md) · [Claims](../research/2026-12-30/principia_matricis_chiralis_ferroviariae/CLAIMS.md) · [Validation](../research/2026-12-30/principia_matricis_chiralis_ferroviariae/VALIDATION.md).
+
+- MCF-01–02 PROVED LOCAL: exact all-carry tape cylinder; maximal constant rail length floor((v2((2^a-3)n-1)-1)/a), root singularity separated; corrected inverse-fiber tower and typed frame rebase, chart labels qualified by parity.
+- MCF-03–04 PROVED LOCAL: homogeneous sectors (r mod2,V mod2) and full CRT phase; (+,-) cannot occur on a lone homogeneous constant rail; stripped prime-port carry cocycle K, all nonunit valuations retained, actual 7→11 sector displacement (+,-) with carry 22/21.
+- MCF-05–06 PROVED LOCAL: exact signed BBP summand ratios with symbolic radix powers, rational switch factorization and conditional real occupation envelope; two operator-valued four-sector matrices and Walsh blocks. Finite BBP weight and actual-sector shifts are endpoint gauges; nontrivial homogeneous root-step sector and residue aliases do not certify nonmerger.
+- MCF-07 / MCF-R OPEN: synchronized primitive-tick lag comparison and source-derived recharge/height bound. No Collatz, π normality or RH proof. Five exact new test groups and seven parent groups passed; receipt repeated; full repository gates not certified.

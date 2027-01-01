@@ -1,0 +1,100 @@
+{
+  "7_to_11": {
+    "actual_shift": [
+      0,
+      1
+    ],
+    "carry": "22/21",
+    "carry_port": {
+      "units": [
+        5,
+        9
+      ],
+      "vals": [
+        -1,
+        1
+      ]
+    },
+    "homogeneous_phase": [
+      1,
+      1,
+      13
+    ],
+    "rank": [
+      1,
+      1,
+      1
+    ],
+    "state_chars": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "stripped_state_sectors": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "unit_chars": [
+      1,
+      -1
+    ],
+    "units": [
+      1,
+      8
+    ],
+    "valuations": [
+      1,
+      -1
+    ],
+    "weight": [
+      "7/11",
+      -1
+    ]
+  },
+  "grid_first_letter_counts": {
+    "1": 4096,
+    "10": 8,
+    "11": 4,
+    "12": 2,
+    "13": 1,
+    "14": 1,
+    "2": 2047,
+    "3": 1024,
+    "4": 512,
+    "5": 256,
+    "6": 128,
+    "7": 64,
+    "8": 32,
+    "9": 16
+  },
+  "grid_run_sector_counts": {
+    "(0, 0)": 1929,
+    "(0, 1)": 0,
+    "(1, 0)": 2288,
+    "(1, 1)": 3974
+  },
+  "parent_comparison": true,
+  "scope": {
+    "frame_grid": 1023,
+    "pole_chart_pairs": 16380,
+    "pole_seed_grid": 4095,
+    "rail_256bit_holdout": 384,
+    "rail_grid": 8191,
+    "root_shadow_lengths": 64,
+    "short_words": 340,
+    "tower_checks": 1500,
+    "transfer_seed_grid": 511,
+    "word_replays": 1020
+  }
+}
