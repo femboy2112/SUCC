@@ -1318,3 +1318,8 @@ OT-08 and physical EHHS. All carry retained.
 | AV-EHHS-01 | **TESTED MODEL.** Coherent, dephased and opposite-phase preparations with equal populations give distinct $XX$ expectations in the fixed two-factor model. [Four-cell replay](v/OBSERVER_REVIEW.md#prepared-state-phase-control) | Equal reduced data and squared strengths leave the phase uncertain. Physical realization and independent preparation remain due. |
 
 Named Lean coverage consists of `twoReportObstruction`, `auxiliaryInjective` and `paidReturnRankBound`. The Collatz declaration assumes the scale and signed-carry bounds. The arithmetic sources, interval certificates and aperture transfer have their separately listed paper and executable checks.
+
+
+## Constructional zero traces — 2027-01-01 (additive research packet)
+
+[PRINCIPIA VESTIGIORUM NULLORUM](../../research/2027-01-01/principia_vestigiorum_nullorum/README.md) adds the observation-kernel invariance criterion, periodic spectral blind-space decomposition, finite jet hierarchy, and a native exact rational-carry lift on original BBP dyadic zero-return fibers (VN-01–04). The alternating next-depth character follows from the previously proved BC zero-anchor/isometry on its declared domain; it is not an independent source or real angular coercivity. [Claim ledger](../../research/2027-01-01/principia_vestigiorum_nullorum/CLAIMS.md), finite exact receipt, full carry journal, and hostile controls are packet-local. OT-08, RO-R, pi normality, Collatz, RH and physical realization remain OPEN. The Nous design companion is a bounded research proposal, not a private-implementation claim.
