@@ -13,3 +13,7 @@ The next stage routes the five frontiers from the archived sources and keeps the
 ## Stage 2 · Claim routes
 
 The [five generated frontiers](../../frontiers/README.md) route through the credited source statements and their next checks. The [current claim route](CLAIM_ROUTE.md) records the repeated local IDs and confirms the constraints on graph edges 210 and 217. The archive candidate head is `15a91e4bbafa37160bf77fee3a3611054e7149eb`. The open B14 ledger items are carried with their dated scope.
+
+## Stage 3 · Independent proof and arithmetic review
+
+The preceding claim-route head is `47061f00a9947544551efd74f7d4d4ee997c7d15`. The [finite observer review](../../ascensio/v/OBSERVER_REVIEW.md), [BBP aperture theorem](../../ascensio/v/PI_REVIEW.md), [paid Collatz review](../../ascensio/v/COLLATZ_PAID_REVIEW.md), and [signed Weil support checks](../../ascensio/v/WEIL_APERTURE.md) record the exact domains and hostile controls. The remaining selected-source estimates are linked from those proofs. The prepared-state phase result is a finite model.
