@@ -761,3 +761,25 @@ source response from finite reports. OPEN incompatible fixed-source
 lower pressure, upper raw budget, adaptive escape/cycle exclusion,
 Collatz, Turing universality, physical ER=EPR, unweighted RZ-R/RO-R/
 OT-08. All carry retained.
+
+### 2026-12-31 — PRINCIPIA ADMITTANTIAE CAUSALIS
+[Manuscript](../../research/2026-12-31/principia_admittantiae_causalis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_admittantiae_causalis/CLAIMS.md).
+Additive #1221 child. PROVED exact low-word dyadic aperture census,
+high-word Gamma compression, distinct native window future injection
+with explicit last-k boundary, uniform O(X^(39/40)) occupancy and
+reciprocal height cap K=171954853/2150997<80 with exact tails.
+PROVED total normalized Gamma pressure <3x(2^40-1) for every distinct
+source prefix (supersedes n^1/9 upper envelope); infinite nonrepeat
+Q->0 pointwise, p-summability p>39/40, density-one dyadic deficit
+for gamma<40/39. Raw real Gamma series converges iff nonrepeat;
+2-adic sum always -x with /3 normalization; no diagonal conclusion.
+PROVED pair-primitive admittance sum<960 distinct, normalized QP
+bounds, opposite-rail signed transport and coalescence/finite variation
+on nonrepeat; weighted RZ absolute convergence even s=0, with
+primitive lookahead and original transport/roof debts. REFUTED universal
+post-zero source-digit rebound by arbitrary-length native neutral
+families with vanishing normalized mass, varying origin. OPEN
+source-sensitive divergent lower pressure or incompatible completion,
+nontrivial cycle exclusion, Collatz, unweighted RZ/OT-08, physical
+ER=EPR. All carry retained.
