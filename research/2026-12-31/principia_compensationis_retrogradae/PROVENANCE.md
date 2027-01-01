@@ -1,0 +1,7 @@
+# Provenance
+
+Direct parent #1231, 5817371397cb8ec82babe1f61e963d25243765b6, research/principia-denominatoris-primitivi-2026-12-31. Verified parent's 10-file SHA256 manifest; 192 inherited Git blob SHA-1 pins authenticated before edits (182 parent source pins plus ten added paths and ledger replacement). Source-matched dependency mirror, not entire checkout. No archive/imported theorem edited. Non-main stacked draft per AGENTS.md.
+
+Native dependencies: talisman_primitive_denominator (capacity_trace, reverse_capacity, capacity_zappa and prior signed source), talisman_adelic_convergence (vp), talisman_causal_machine (Gamma and native natural addresses), talisman_causal_admittance (AC-03 distinct-shell, AC-04 normalization and AC-05 primitive admittance). New natural namespaces 56–57. CR-01/02 derive from exact affine difference and elementary 3-adic valuation identity. CR-03 uses independent reverse plus-arrow integer construction. CR-04 uses explicitly inherited shell bounds and positive cycle carry. CR-05 retains all original PP/RZ report events and denominator screen. CR-06 supplies self-contained path Laplacian, distance and Mellin/Bernoulli comparison; no external protected score/data or physical experiment. Chosen open path and continuum scaling disclosed, not a new intrinsic physical metric.
+
+Compact receipt hashes each exact record; --full streams the same raw histories in JSONL. All parent marks and source identity remain attached; no historical data replaced or deleted.

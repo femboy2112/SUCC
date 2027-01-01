@@ -1,0 +1,407 @@
+{
+  "counts": {
+    "aliases": {
+      "count": 5,
+      "digest": "6c18d32cd21c7e08ae0abe303889769fca8494bde35560695b3cf99c3d10ac8e"
+    },
+    "histories": {
+      "count": 7,
+      "digest": "802ce129f57faa2fe24eb7e1bd7f43078d0a836d5a4260e964bff98c1a012d82"
+    },
+    "homogeneous": {
+      "count": 5,
+      "digest": "7accbbcd0a0f37e6906c69d96a2289bdefb361caa819c11b76465a2f5fd09455"
+    },
+    "offsets": {
+      "count": 1024,
+      "digest": "084b7392f8d3378f5c91ee18ddb27afabac71b28df464db9525f784daaecd81e"
+    },
+    "origins": {
+      "count": 1024,
+      "digest": "910b93aab1eed41603ac9390be8b2716f204ce81d54791d587ebbb322d1b632f"
+    },
+    "paths": {
+      "count": 64,
+      "digest": "52d3f948e8c1b4fb87660ef1e654e147b622041f4bbac3d39a877c25dd5f11f4"
+    },
+    "resonances": {
+      "count": 8,
+      "digest": "2d56b75f0652c9274ca84b91e855d20660611d5cf29b30c6e097478a0657bdc9"
+    },
+    "words": {
+      "count": 1364,
+      "digest": "35d08a7ffb77c83a2c51ca0d478a7085128f32262f4ffe26a515bc41b51152b0"
+    }
+  },
+  "details": [
+    {
+      "digest": "66ce9eb05530f6b20173549635ed551682a6de59c595bf1c5308d16f9d16fa93",
+      "kind": "resonances",
+      "summary": {
+        "a": 4,
+        "cross": 1,
+        "k": 3,
+        "new": 3,
+        "old": 1,
+        "origin": 4165,
+        "rebased_anchor": -5,
+        "shared": 1,
+        "terminal": 55,
+        "unlocked": 1
+      }
+    },
+    {
+      "digest": "cb4f4fd7ed4aaf5c909dc879f57e6e779852245056b403090622452575101f02",
+      "kind": "resonances",
+      "summary": {
+        "a": 7,
+        "cross": 0,
+        "k": 3,
+        "new": 3,
+        "old": 1,
+        "origin": 2009,
+        "rebased_anchor": 43,
+        "shared": 1,
+        "terminal": 53,
+        "unlocked": 1
+      }
+    },
+    {
+      "digest": "1e9ee5adc21a6400870d0ca4e334903e5718bd0b1b049f8feb9a5363a58900e3",
+      "kind": "resonances",
+      "summary": {
+        "a": 4,
+        "cross": 1,
+        "k": 8,
+        "new": 8,
+        "old": 1,
+        "origin": 4194565,
+        "rebased_anchor": -5,
+        "shared": 1,
+        "terminal": 13123,
+        "unlocked": 6
+      }
+    },
+    {
+      "digest": "7c3e53d4798981bcaf7a93d1c9f50695bcf448b2863ebe7462cfeac96747248d",
+      "kind": "resonances",
+      "summary": {
+        "a": 7,
+        "cross": 0,
+        "k": 8,
+        "new": 8,
+        "old": 1,
+        "origin": 67103633,
+        "rebased_anchor": 43,
+        "shared": 1,
+        "terminal": 13121,
+        "unlocked": 6
+      }
+    },
+    {
+      "digest": "b63731e4312b3e6476c811c8a53a04470215aa2ee02c838ad62a1658d7631470",
+      "kind": "resonances",
+      "summary": {
+        "a": 4,
+        "cross": 1,
+        "k": 16,
+        "new": 16,
+        "old": 1,
+        "origin": 137438954753,
+        "rebased_anchor": -5,
+        "shared": 1,
+        "terminal": 86093443,
+        "unlocked": 14
+      }
+    },
+    {
+      "digest": "939d01b9bac607b69eff4a2893ab81dd3c5e3d73138a64ee170fe0aa364d1338",
+      "kind": "resonances",
+      "summary": {
+        "a": 7,
+        "cross": 0,
+        "k": 16,
+        "new": 16,
+        "old": 1,
+        "origin": 1125899893466033,
+        "rebased_anchor": 43,
+        "shared": 1,
+        "terminal": 86093441,
+        "unlocked": 14
+      }
+    },
+    {
+      "digest": "6c9da9e6f1b619b326718a1dfaeb6ee03baf818f68e2ef726c87f298f885aa4b",
+      "kind": "resonances",
+      "summary": {
+        "a": 4,
+        "cross": 1,
+        "k": 32,
+        "new": 32,
+        "old": 1,
+        "origin": 604462909807314718231985,
+        "rebased_anchor": -5,
+        "shared": 1,
+        "terminal": 3706040377703683,
+        "unlocked": 30
+      }
+    },
+    {
+      "digest": "7aafdc523a0dcea627b6a03be1ff59c3cd71fdf0f38e88f82cfb42d9af5b681c",
+      "kind": "resonances",
+      "summary": {
+        "a": 7,
+        "cross": 0,
+        "k": 32,
+        "new": 32,
+        "old": 1,
+        "origin": 77371252455336245826900679,
+        "rebased_anchor": 43,
+        "shared": 1,
+        "terminal": 3706040377703681,
+        "unlocked": 30
+      }
+    },
+    {
+      "digest": "9990061b918ba63d0e05fba8a49e57ecbf664a0032a56dfc9c5ddbfc5b908661",
+      "kind": "homogeneous",
+      "summary": {
+        "final_shared_path": {
+          "distance_sum": 0,
+          "green_trace": "0",
+          "normalized_trace": "0",
+          "rz2": "0",
+          "size": 0,
+          "unordered_pairs": 0
+        },
+        "k": 1,
+        "origin": 3
+      }
+    },
+    {
+      "digest": "575e91a4b74349b41814ce83dfae59611318d7667fcacd2f19baf9690e173349",
+      "kind": "homogeneous",
+      "summary": {
+        "final_shared_path": {
+          "distance_sum": 4,
+          "green_trace": "4/3",
+          "normalized_trace": "4/27",
+          "rz2": "9/4",
+          "size": 3,
+          "unordered_pairs": 3
+        },
+        "k": 4,
+        "origin": 31
+      }
+    },
+    {
+      "digest": "af8c0858ed9a7728cd031bee0d182fd5070222c259ac63a6b595dd2bd3ff68bb",
+      "kind": "homogeneous",
+      "summary": {
+        "final_shared_path": {
+          "distance_sum": 220,
+          "green_trace": "20",
+          "normalized_trace": "20/121",
+          "rz2": "3586319/254016",
+          "size": 11,
+          "unordered_pairs": 55
+        },
+        "k": 12,
+        "origin": 8191
+      }
+    },
+    {
+      "digest": "3cf82b65dc23f8f602f1e6f1147b993eeeddd2ddac4e1496311f5daf2f7fa331",
+      "kind": "homogeneous",
+      "summary": {
+        "final_shared_path": {
+          "distance_sum": 4960,
+          "green_trace": "160",
+          "normalized_trace": "160/961",
+          "rz2": "249434823919965027461489839/5424658191543895143840000",
+          "size": 31,
+          "unordered_pairs": 465
+        },
+        "k": 32,
+        "origin": 8589934591
+      }
+    },
+    {
+      "digest": "913084900effa34ca7a55a66559ee948f274f735de820eeb1c6ebfbe23bbb3c3",
+      "kind": "homogeneous",
+      "summary": {
+        "final_shared_path": {
+          "distance_sum": 41664,
+          "green_trace": "1984/3",
+          "normalized_trace": "1984/11907",
+          "rz2": "9874087611501819206833143167731352597612052260109311/100848123033636087997367694484465137604544378496000",
+          "size": 63,
+          "unordered_pairs": 1953
+        },
+        "k": 64,
+        "origin": 36893488147419103231
+      }
+    },
+    {
+      "digest": "81afac5a7fe463ab63529fb416b94b716e46785b744c42ea7fda6225c44f5bb2",
+      "kind": "histories",
+      "summary": {
+        "cross_max": 0,
+        "n": 12,
+        "pairs": 132,
+        "shared_max": 11,
+        "spectrum_digest": "bf03e600f5d53180eacc3d968eeff19660537a485e994d0fb27c842d4f5a0f81",
+        "traffic": "0",
+        "unlocked_max": 0,
+        "variation": "0",
+        "x": 1
+      }
+    },
+    {
+      "digest": "fc679fbc2ac2a46f9ad495f5527b9af642d2201d3bf09b51c495710a82d122ef",
+      "kind": "histories",
+      "summary": {
+        "cross_max": 0,
+        "n": 24,
+        "pairs": 552,
+        "shared_max": 3,
+        "spectrum_digest": "71531420e8b27ed3ae7f095f9f5d7aebee3f10b29440cf07b8aa60f25c8464d4",
+        "traffic": "30655984105063325643473/26349614364467506487375",
+        "unlocked_max": 0,
+        "variation": "30655984105063325643473/26349614364467506487375",
+        "x": 27
+      }
+    },
+    {
+      "digest": "6451e8271f273b9ee31842377ccb7afda255bc68d07fa7772d33e5bd8cf40183",
+      "kind": "histories",
+      "summary": {
+        "cross_max": 1,
+        "n": 24,
+        "pairs": 552,
+        "shared_max": 4,
+        "spectrum_digest": "a307c1ff01c99f9892407bef08aa2fb2719fd6a33d54e3577d0e24ef59341218",
+        "traffic": "1410070808519312778438481622618170690235927069567/66272579231913193243852728562887328119146002227275",
+        "unlocked_max": 0,
+        "variation": "1393769596065269439797760252906477828811958061517/66272579231913193243852728562887328119146002227275",
+        "x": 703
+      }
+    },
+    {
+      "digest": "95b208f576223997fc8223e1640aa0c25e98a99b9703218f15ce270f76b38bf0",
+      "kind": "histories",
+      "summary": {
+        "cross_max": 0,
+        "n": 24,
+        "pairs": 552,
+        "shared_max": 4,
+        "spectrum_digest": "eda11028e4e4f79ee8dfefaf19ef723985d58fab7088d41289ef41fc4757dfe5",
+        "traffic": "7312109023504737460414961115981040145500534352684773532662/1420535819506761477366122573772911390895042964087807884496753",
+        "unlocked_max": 0,
+        "variation": "7312109023504737460414961115981040145500534352684773532662/1420535819506761477366122573772911390895042964087807884496753",
+        "x": 6171
+      }
+    },
+    {
+      "digest": "81c875d73483cef0a2c586d81a405bd494dd14e9f3cb1b356841123c5d0d518e",
+      "kind": "histories",
+      "summary": {
+        "cross_max": 1,
+        "n": 48,
+        "pairs": 2256,
+        "shared_max": 5,
+        "spectrum_digest": "101435d24b88eb038e898e2c660da68b9777a2f23e8ef6a925c8a22be7670f42",
+        "traffic": "418322581575391440492682269595825048067813683892869446708169684514868662017104536823255418461799093106676670617246673862324682322059766/131088000229913653660500683523201733026757838772841700110623936914940437252973446606264081422682522299262058343645144388596926951501580975",
+        "unlocked_max": 0,
+        "variation": "414252123472101770014503368625126653982012587466022961813908654787552647395590410198673528647041240568214837804577624539776910881676766/131088000229913653660500683523201733026757838772841700110623936914940437252973446606264081422682522299262058343645144388596926951501580975",
+        "x": 10087
+      }
+    },
+    {
+      "digest": "a4e02815392c9500e1d1b2e85373949503be7981887de16bf232f4f641d4ed31",
+      "kind": "histories",
+      "summary": {
+        "cross_max": 1,
+        "n": 48,
+        "pairs": 2256,
+        "shared_max": 4,
+        "spectrum_digest": "50913cd783bdadeb1479b4f3daba11fb9f6a6ab59e12bb6566d150e519536860",
+        "traffic": "180773640436531249805791207824733171539762702771424804290470311239/215452309414076477643383858515323735558479090773901908328772480875",
+        "unlocked_max": 0,
+        "variation": "111542918926190002521734618077086197489567585240908442491420477/134071132180508075695945151534115579065637268683199694044040125",
+        "x": 99991
+      }
+    },
+    {
+      "digest": "66b060a05ea5f00a125c9dd822d688190d14544a08dfd1663853d515c7a14a3e",
+      "kind": "histories",
+      "summary": {
+        "cross_max": 1,
+        "n": 64,
+        "pairs": 4032,
+        "shared_max": 7,
+        "spectrum_digest": "1b4acb754c1f3cd0cf161e2ed3941c406adea5b439aa126ef9d49f6d33af1ada",
+        "traffic": "318880485305061227484132435660481676082511757258801100290564490312342366143193360884553145878805818507546822323504881088127131462135530663743013027156796251821926649962196802492941438710125323257532115692719635004195895348648362757965245310554246102133376057765199967384326810584220382151180569959223704559783297/8207146157744331282598385074621838021390443916963612876437419884979476806757539367510532997093587170339535792743926255082167150826825560693887140311698814429723932902909448906217676066710223701543884152401475350630774774939364266333336995817673853573707790012325244752486111585723812761109407668292924523161662040225",
+        "unlocked_max": 3,
+        "variation": "169815495639197267582695736284807639597466930441489318339856567737116528526058721380525425063255652252689359851038130031428603146338312663913382026192834235562140957574796530013034909295452992803769864744027543564331037404865873263684161118638088802887531287351049047471857481030239584383574691819113737317/4402915359979202180221263540420287423977655670166590077628853712397418437296364181127192300398042240288262955475691893138039027356547109807144195145584542490138129332471536747963818012858426691586903163016723926596119685962265678958958260212788582590215070486648255003107906567932011839263620436212301654573425",
+        "x": 837799
+      }
+    },
+    {
+      "digest": "e271a74b44311eb0856017218543f3042846892b0e8ce45540a6ca1ee6a1a904",
+      "kind": "aliases",
+      "summary": {
+        "alias": 573308955,
+        "n": 8,
+        "same_credit": true,
+        "same_weights": false,
+        "x": 27
+      }
+    },
+    {
+      "digest": "2958d7ce20e1ac79d7f0df45faf15dc920dfeea296cf34beda0a244e701e1851",
+      "kind": "aliases",
+      "summary": {
+        "alias": 55037657791,
+        "n": 12,
+        "same_credit": true,
+        "same_weights": false,
+        "x": 703
+      }
+    },
+    {
+      "digest": "1e8edc90805c5bb491736654930c6ce40de6a639005dd6251713529706bc556f",
+      "kind": "aliases",
+      "summary": {
+        "alias": 10567230167067,
+        "n": 16,
+        "same_credit": true,
+        "same_weights": false,
+        "x": 6171
+      }
+    },
+    {
+      "digest": "65544d36592e8828e82036e43d9036f77a2be1963c67ce93b3a080e75eb0ced4",
+      "kind": "aliases",
+      "summary": {
+        "alias": 26418075412327,
+        "n": 16,
+        "same_credit": true,
+        "same_weights": false,
+        "x": 10087
+      }
+    },
+    {
+      "digest": "4589ee7b891611d228c3b20f7883a479475be6213328ab33d7c4f9c1c1759a0d",
+      "kind": "aliases",
+      "summary": {
+        "alias": 97387593163655335,
+        "n": 24,
+        "same_credit": true,
+        "same_weights": false,
+        "x": 837799
+      }
+    }
+  ],
+  "quick": false
+}

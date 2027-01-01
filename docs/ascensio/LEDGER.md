@@ -841,3 +841,20 @@ paths to 5; moving source arbitrary integer cancellation. OPEN
 native diagonal identification or source-sensitive suffix-credit
 constraint, nonrepeat exclusion, cycles, Collatz, OT-08, physical
 ER=EPR. All earlier marked carry retained.
+
+### PRINCIPIA COMPENSATIONIS RETROGRADAE (2026-12-31)
+
+Additive #1231 child. PROVED exact terminal anchor rebasing and
+3-depth v3(a-b_eta), exact shared integer suffix min(c,r), retired
+and newly unlocked older clock partition; exponentially costly
+cross-overlap letter bound. PROVED moving-origin fixed a=4,7
+resonance families give arbitrarily large new credit but only
+one shared clock, no identity of shared shadow values. PROVED
+zero-masked live vector balance, distinct-window log harmonic
+primitive/Gamma weighted variation, marked traffic and exponential
+cross-overlap budget. PROVED masked variation/traffic finite iff
+nonrepeat or eventual 1; marked credit-admittance RZ convergence
+on these cases. PROVED chosen open clock-path Green trace
+(1-1/m^2)/6=-2(1-1/m^2)zeta(-1) and inverse-square lag second
+difference. OPEN source-sensitive equality-case renewal constraint,
+Collatz, cycles, OT-08 and physical EHHS/ER=EPR. All carry retained.
