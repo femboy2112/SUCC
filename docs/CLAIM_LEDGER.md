@@ -1,5 +1,7 @@
 # Research claim ledger
 
+The [Ascensio V claim route](integration/ascensio_v/CLAIM_ROUTE.md) records the live boundaries and path-qualified locators through donor #1246. Donor status and a reviewed implication have distinct sources.
+
 ## Draft donor · PRINCIPIA DIFFERENTIALIS OBSERVATORIS, 2026-12-30
 
 [Packet and proofs](../research/2026-12-30/principia_differentialis_observatoris/README.md) · [Local claim ledger, controls and limits](../research/2026-12-30/principia_differentialis_observatoris/CLAIMS.md) · [Learning geometry proposal](../research/2026-12-30/principia_differentialis_observatoris/NOUS.md). DO-01–07: CLASSICAL / PROVED LOCAL on declared domains (first jet, joint rank/innovation, exact finite differences and retained arithmetic carry). DO-08: HYPOTHESIS, no training run. No source-rigidity or global theorem promotion.

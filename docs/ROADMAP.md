@@ -2,6 +2,8 @@
 
 ## Current priorities after Ascensio
 
+Use the [Ascensio V research queue](ascensio/ASCENSIO_V.md#one-research-queue) with the [five generated frontier pages](frontiers/README.md). The queue connects each current estimate to an authentic source, a retained counterexample and a next check.
+
 Use the [dependency-aware queue](ascensio/LEDGER.md). First bound selected transport with all source marks, then ask whether a representation estimate descends to that source. The chronology, cohomology, finite spectra and new reserve estimates are separated in the [treatise](ascensio/README.md). The earlier roadmap below records its own edition.
 
 ## Current research frontier · Main XXXI (2026-12-15)

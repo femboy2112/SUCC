@@ -1,5 +1,7 @@
 # Ascensio proof ledger and research handoff
 
+Use the [Ascensio V claim route](../integration/ascensio_v/CLAIM_ROUTE.md) for current obligations and path-qualified donor IDs. The archive brings in 109 comparison origins through #1246. Their source labels record donor scope, and an explicit review governs any live promotion.
+
 [Read the construction](README.md) · [Git comparisons](../integration/ascensio/DAG.json) · [Archive review](../integration/ascensio/README.md) · [Historical audit](../integration/main_xxxii/PROOF_INTEGRITY_AUDIT.md) · [Source lookup](../principia/REGISTRY.md)
 
 Status applies to **the stated implication on its declared domain**. A check of an example is TESTED MODEL. PROVED LOCAL means a paper derivation, potentially with named classical inputs or an exact finite certificate. Formal coverage is limited to the named declarations. Imported claims keep their own provenance. In particular the words “proved” inside the 119 intake PRs remain donor labels unless a specific argument is checked here. No assertion of publication priority.
