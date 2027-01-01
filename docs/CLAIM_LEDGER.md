@@ -3142,3 +3142,7 @@ Additive child of CSU #1194 at `a52e517a`. [Packet](../research/2026-12-30/princ
 - MCF-03–04 PROVED LOCAL: homogeneous sectors (r mod2,V mod2) and full CRT phase; (+,-) cannot occur on a lone homogeneous constant rail; stripped prime-port carry cocycle K, all nonunit valuations retained, actual 7→11 sector displacement (+,-) with carry 22/21.
 - MCF-05–06 PROVED LOCAL: exact signed BBP summand ratios with symbolic radix powers, rational switch factorization and conditional real occupation envelope; two operator-valued four-sector matrices and Walsh blocks. Finite BBP weight and actual-sector shifts are endpoint gauges; nontrivial homogeneous root-step sector and residue aliases do not certify nonmerger.
 - MCF-07 / MCF-R OPEN: synchronized primitive-tick lag comparison and source-derived recharge/height bound. No Collatz, π normality or RH proof. Five exact new test groups and seven parent groups passed; receipt repeated; full repository gates not certified.
+
+## Ascensio V · Selected-source reviews
+
+The [path-qualified Ascensio V verdicts](ascensio/LEDGER.md#ascensio-v--reviewed-selected-source-deductions) record the finite auxiliary alphabet, the BBP aperture comparison, the sharp paid Collatz return and the fixed-aperture signed certificate. The linked prepared-state result is a model control. The global Collatz, π normality, native RH and physical realization obligations remain open on their stated domains.

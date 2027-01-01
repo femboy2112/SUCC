@@ -25,6 +25,20 @@ def _exact(x: int | Q) -> Q:
 
 
 @dataclass(frozen=True)
+class FiberRefinement:
+    """One old report and its target classes, with all marked histories."""
+
+    report: tuple[Hashable, ...]
+    classes: tuple[tuple[Hashable, tuple[Hashable, ...]], ...]
+
+    @property
+    def collision(self) -> tuple[Hashable, Hashable] | None:
+        if len(self.classes) < 2:
+            return None
+        return self.classes[0][1][0], self.classes[1][1][0]
+
+
+@dataclass(frozen=True)
 class JointFamily:
     """Nonempty marked carrier, possibly empty family of deterministic readouts."""
 
@@ -49,6 +63,30 @@ class JointFamily:
     @property
     def image(self):
         return frozenset(v for _, v in self.rows)
+
+    def lifts(self, report: tuple[Hashable, ...]) -> tuple[Hashable, ...]:
+        """Witnesses for the joint report on this marked source."""
+        if type(report) is not tuple or len(report) != len(self.names):
+            raise ValueError("joint report must match the observation columns")
+        return tuple(world for world, values in self.rows if values == report)
+
+    def refine(self, target: Mapping[Hashable, Hashable]) -> tuple[FiberRefinement, ...]:
+        """Enumerate the exact target split of each old report.
+
+        The index of a target class is an auxiliary symbol decoded using the
+        old report. The largest class count is the required alphabet size
+        for a helper with access to the realized world.
+        """
+        if target.keys() != dict(self.rows).keys():
+            raise ValueError("wrong target domain")
+        splits: dict[tuple[Hashable, ...], dict[Hashable, list[Hashable]]] = {}
+        for world, report in self.rows:
+            bucket = splits.setdefault(report, {})
+            bucket.setdefault(target[world], []).append(world)
+        return tuple(
+            FiberRefinement(report, tuple((value, tuple(worlds)) for value, worlds in bucket.items()))
+            for report, bucket in splits.items()
+        )
 
     def restrict(self, *names: str) -> JointFamily:
         indices = tuple(self.names.index(n) for n in names)

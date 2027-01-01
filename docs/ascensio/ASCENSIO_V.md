@@ -1,5 +1,7 @@
 # Ascensio V · The selected source
 
+[Finite observer review](v/OBSERVER_REVIEW.md) · [BBP aperture comparison](v/PI_REVIEW.md) · [Paid Collatz review](v/COLLATZ_PAID_REVIEW.md) · [Signed Weil and RM-05 review](v/WEIL_REVIEW.md)
+
 **Campaign plan** · Research intake through [#1246](https://github.com/femboy2112/SUCC/pull/1246) against [Ascensio IV](https://github.com/femboy2112/SUCC/commit/52ae61d28721afcf42dc6316aaab008d1ef2da91). The intake records draft work as of 2026-12-31. The [reviewed ledger](LEDGER.md) and its cited audits continue to govern theorem status.
 
 **Which differences between histories survive the observations we can actually make, and what does one selected history do with those differences over time?**

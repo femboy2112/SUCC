@@ -1,6 +1,8 @@
 # π normality and selected carry
 
 [Ascensio V](../ASCENSIO_V.md) · [Pinned comparisons](../../integration/ascensio_v/README.md) · [Reproduction](../../integration/ascensio_v/REPLAY.md)
+[Reviewed result · Coarse descendant apertures and exact partition cost](PI_REVIEW.md)
+
 
 **Review plan.** The proposed arguments and selected computations below carry no new mainline proof status. Check each donor claim in its original scope.
 
