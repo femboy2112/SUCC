@@ -739,3 +739,20 @@ all original chronology; finite source aliases preserve reports
 not exposure. Adaptive fixed-origin upper coercivity, nontrivial
 cycle exclusion, Collatz, physical ER=EPR/gravity/dimension,
 RZ-R/RO-R/OT-08 remain OPEN. All carry retained.
+
+### 2026-12-31 — PRINCIPIA DIMENSIONIS DISCRIMINATIVAE
+[Manuscript](../../research/2026-12-31/principia_dimensionis_discriminativae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_dimensionis_discriminativae/CLAIMS.md).
+Additive #1219 child. PROVED relative minimal joint quotient and rank
+defect, canonical virtual-pole operator on hidden signed J*0
+differences; exact section-dependent causal composition seam and
+memory kernel, with native 3→5→1 versus D-reference 13→5 witness.
+PROVED one-bit 3→4 chiral refinement necessary/sufficient for the
+next ternary sign, not full causal closure: ten live source/target
+sector classes, rank 6, arbitrarily late native finite alias splits.
+PROVED order-carry affine Gamma cocycle and exact signed BBP
+four-pole rank across four forcing ticks; explicit three-lane
+annihilator, three-tick model null mutation and fresh holdout.
+No independent fourth physical dimension, fixed-origin coercivity,
+nontrivial cycle exclusion, Collatz, RH, RZ-R/RO-R/OT-08 promotion.
+Original source, chronology, signs, winding and carry retained.
