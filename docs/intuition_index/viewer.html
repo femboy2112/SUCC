@@ -7,15 +7,15 @@
 <style>
 :root{color-scheme:light;--paper:#f7f5ee;--ink:#1c302d;--soft:#4a625e;--line:#cbd3ca;--card:#fffefa;--accent:#a13718;--link:#06625d}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#112321;--ink:#f0f1e5;--soft:#b4c7c2;--line:#415956;--card:#182e2a;--accent:#ffae83;--link:#99e0d3}}
-*{box-sizing:border-box}body{margin:auto;padding:3.5rem 5% 5rem;max-width:1150px;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+*{box-sizing:border-box}body{margin:auto;padding:3.5rem 5% 5rem;max-width:1150px;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,"Helvetica Neue",Arial,sans-serif;overflow-wrap:anywhere}
 h1,h2,.title{font:normal 2rem/1.14 Georgia,serif;margin:.5rem 0}h1{font-size:clamp(2.45rem,7vw,4.7rem);letter-spacing:-.04em}h2{font-size:clamp(1.8rem,4vw,2.6rem)}
-small,.meta,label{font-size:.82rem;color:var(--soft)}.eyebrow,b{color:var(--accent);font-weight:650}.eyebrow{font-size:.75rem;letter-spacing:.19em;text-transform:uppercase}
+small,.meta,label{font-size:.82rem;color:var(--soft)}.eyebrow,b{color:var(--accent);font-weight:650}.eyebrow{font-size:.75rem;letter-spacing:.13em;text-transform:uppercase}
 a{color:var(--link);text-underline-offset:.2em}a:hover,a:focus-visible{color:var(--accent)}
-form{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin-top:1.6rem}label{flex:1;min-width:130px}label:first-child{flex:3;min-width:min(290px,100%)}
+form{display:flex;flex-wrap:wrap;align-items:flex-end;margin:1rem -4px 0}form>*{margin:4px}label{flex:1;min-width:126px}label:first-child{flex:3;min-width:min(290px,100%)}
 input,select,button{color:inherit;background:var(--card);font:inherit;border-radius:6px;border:1px solid var(--line);padding:.65rem;min-height:44px}
 input,select{display:block;margin-top:4px;width:100%;font-size:1rem;color:var(--ink)}
 button,summary{cursor:pointer}button:hover{border-color:var(--link)}summary{padding:.55rem 0;color:var(--link)}
-#stats{margin:1rem 0;color:var(--soft)}main{display:grid;grid-template-columns:minmax(235px,32%) minmax(0,1fr);gap:1.4rem;align-items:start}
+#stats{margin:.75rem 0;color:var(--soft)}main{display:grid;grid-template-columns:minmax(235px,32%) minmax(0,1fr);gap:1.4rem;align-items:start}
 nav{border-top:1px solid var(--line);max-height:75vh;overflow:auto}
 nav a{display:block;padding:.85rem;text-decoration:none;border-bottom:1px solid var(--line);border-left:3px solid transparent}
 nav a[aria-current]{background:var(--card);border-left-color:var(--accent);color:var(--ink)}
@@ -23,7 +23,7 @@ nav small{display:block;font-size:.76rem;margin-top:.2rem}
 article{border:1px solid var(--line);padding:clamp(1.1rem,3.6vw,2.5rem);border-radius:9px;background:var(--card)}
 article p{margin:.3rem 0 1.1rem}article .idea{font:1.28rem/1.52 Georgia,serif;color:var(--link);margin-top:1.1rem}
 hr{border:0;border-top:1px solid var(--line);margin:1.25rem 0}li{margin-bottom:.6rem}ul,ol{padding-left:1.35rem}code{font-size:.86rem}
-@media(max-width:690px){body{padding:1.6rem 4%}main{grid-template-columns:1fr;gap:.75rem}nav{max-height:12rem}form label{min-width:120px}form button{font-size:.84rem}label:first-child{flex-basis:100%}}
+@media(max-width:690px){body{padding:1.6rem 4%}main{grid-template-columns:1fr;gap:.75rem}nav{max-height:12rem}form label{min-width:100px}form button{font-size:.84rem}label:first-child{flex-basis:100%}}
 </style>
 <header><div class="eyebrow">Observational SUCC &nbsp; / &nbsp; Research archive</div>
 <h1>The intuition index</h1>
@@ -84,10 +84,11 @@ function render(prefer,scroll=false){
   if(terms.every(w=>text.includes(w)||other.includes(w)||dates.includes(w)))
    hits.push({c,rows,score:(query.value.toLowerCase()===c.id?100:0)+terms.reduce((s,w)=>s+(text.includes(w)?5:dates.includes(w)?3:1),0)});
  }
- hits.sort((a,b)=>b.score-a.score||a.c.id.localeCompare(b.c.id));
+ hits.sort((a,b)=>b.score-a.score||(terms.length?a.c.id.localeCompare(b.c.id):
+  Number(b.c.id==="picasso")-Number(a.c.id==="picasso")||a.c.title.localeCompare(b.c.title)));
  const selected=hits.find(h=>h.c.id===prefer)||hits[0];
  get("stats").textContent=hits.length+" of "+cards.size+" entries · "+new Set(hits.flatMap(h=>h.rows.map(e=>e.id))).size+" dated references";
- list.replaceChildren();detail.replaceChildren();
+ list.textContent="";detail.textContent="";
  if(!selected){detail.append(node("h2","No matches"),node("p","Try fewer words or reset the filters."));return}
  for(const h of hits){
   const a=target(h.c.id);a.append(node("small",h.c.id+" · "+h.c.topic));
@@ -96,7 +97,7 @@ function render(prefer,scroll=false){
  }
  if(scroll){
   const a=list.querySelector("[aria-current]");
-  list.scrollTop+=a.getBoundingClientRect().top-list.getBoundingClientRect().top-40;
+  list.scrollTop+=a.getBoundingClientRect().top-list.getBoundingClientRect().top-1;
  }else list.scrollTop=0;
  const {c,rows}=selected;
  detail.append(node("div",c.topic+" / "+c.id,"eyebrow"),node("h2",c.title),
