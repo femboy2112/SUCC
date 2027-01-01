@@ -1,0 +1,124 @@
+{
+  "by_q": [
+    {
+      "charts": 16,
+      "counts": {
+        "blind_but_fixed_output_known": 0,
+        "blind_source": 0,
+        "fixed_blind_dimension_positive": 0,
+        "nonzero_operator": 0,
+        "nonzero_source": 0,
+        "nonzero_square": 0,
+        "one_way_nonzero": 0,
+        "operator_nonzero_source_zero": 0,
+        "pairs": 256,
+        "rank_saturated": 256,
+        "two_way_nonzero": 0
+      },
+      "q": 0
+    },
+    {
+      "charts": 32,
+      "counts": {
+        "blind_but_fixed_output_known": 0,
+        "blind_source": 84,
+        "first_moment_1": 336,
+        "fixed_blind_dimension_positive": 84,
+        "nonzero_operator": 444,
+        "nonzero_source": 336,
+        "nonzero_square": 0,
+        "one_way_nonzero": 120,
+        "operator_nonzero_source_zero": 108,
+        "pairs": 1024,
+        "rank_saturated": 700,
+        "two_way_nonzero": 324
+      },
+      "q": 1
+    },
+    {
+      "charts": 24,
+      "counts": {
+        "blind_but_fixed_output_known": 102,
+        "blind_source": 126,
+        "first_moment_2": 220,
+        "first_moment_3": 2,
+        "fixed_blind_dimension_positive": 24,
+        "nonzero_operator": 222,
+        "nonzero_source": 222,
+        "nonzero_square": 24,
+        "one_way_nonzero": 48,
+        "operator_nonzero_source_zero": 0,
+        "pairs": 576,
+        "rank_saturated": 294,
+        "two_way_nonzero": 174
+      },
+      "q": 2
+    },
+    {
+      "charts": 8,
+      "counts": {
+        "blind_but_fixed_output_known": 12,
+        "blind_source": 12,
+        "first_moment_3": 12,
+        "fixed_blind_dimension_positive": 0,
+        "nonzero_operator": 12,
+        "nonzero_source": 12,
+        "nonzero_square": 0,
+        "one_way_nonzero": 0,
+        "operator_nonzero_source_zero": 0,
+        "pairs": 64,
+        "rank_saturated": 28,
+        "two_way_nonzero": 12
+      },
+      "q": 3
+    },
+    {
+      "charts": 1,
+      "counts": {
+        "blind_but_fixed_output_known": 0,
+        "blind_source": 0,
+        "fixed_blind_dimension_positive": 0,
+        "nonzero_operator": 0,
+        "nonzero_source": 0,
+        "nonzero_square": 0,
+        "one_way_nonzero": 0,
+        "operator_nonzero_source_zero": 0,
+        "pairs": 1,
+        "rank_saturated": 1,
+        "two_way_nonzero": 0
+      },
+      "q": 4
+    }
+  ],
+  "counts": {
+    "atlases": 9,
+    "blind_but_fixed_output_known": 114,
+    "blind_source": 222,
+    "clock_rows": 80,
+    "echo_probes": 84,
+    "first_moment_1": 336,
+    "first_moment_2": 220,
+    "first_moment_3": 14,
+    "fixed_blind_dimension_positive": 108,
+    "marked_pairs": 236,
+    "no_shell_change_nonzero_gap": 68,
+    "nonzero_operator": 678,
+    "nonzero_source": 570,
+    "nonzero_square": 24,
+    "one_way_nonzero": 168,
+    "operator_nonzero_source_zero": 108,
+    "order_seam_rows": 37,
+    "pairs": 1921,
+    "rail_journals": 108,
+    "rank_saturated": 1279,
+    "rejected_controls": 5,
+    "restoration_nonzero": 126,
+    "shell_change_pairs": 112,
+    "two_way_nonzero": 510
+  },
+  "gzip_bytes": 1126138,
+  "gzip_sha256": "ad51169b91785be6e7e6010316370e147dfecb4ed07b23d3f415bdede297a63e",
+  "parts": 24,
+  "raw_bytes": 6691456,
+  "raw_sha256": "ca338c3bc0734a985a2bf16764aeb072e3c6e07189fe11b6412d629a85453022"
+}
