@@ -66,5 +66,7 @@ if __name__ == "__main__":
     parser.add_argument("evidence", type=Path)
     parser.add_argument("--root", type=Path, default=Path.cwd())
     args = parser.parse_args()
+    if not __debug__:
+        parser.error("the pinned interval generator requires assertions enabled")
     witness = json.loads(args.evidence.read_text(encoding="utf-8"))
     print(json.dumps(check(args.root.resolve(), witness), indent=2, sort_keys=True))

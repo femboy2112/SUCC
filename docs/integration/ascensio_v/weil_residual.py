@@ -126,6 +126,8 @@ def main():
     parser.add_argument("--match-recorded", action="store_true",
                         help="Require the donor-era factor proposal and exact residual")
     args = parser.parse_args()
+    if not __debug__:
+        parser.error("the pinned interval generator requires assertions enabled")
     if args.match_recorded and args.full_length != DEFAULT_LENGTH:
         parser.error("the historical factor proposal is for full length 139/100")
     print(json.dumps(verify(args.full_length, args.match_recorded),
