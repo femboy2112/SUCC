@@ -1,6 +1,8 @@
 # The SUCC route to the completed Weil form
 
 [Ascensio V](../ASCENSIO_V.md) · [Pinned comparisons](../../integration/ascensio_v/README.md) · [Reproduction](../../integration/ascensio_v/REPLAY.md)
+[Reviewed result · Signed-form descent and the bounded RM-05 reserve](WEIL_REVIEW.md)
+
 
 **Review plan.** The proposed arguments and selected computations below carry no new mainline proof status. Check each donor claim in its original scope.
 
