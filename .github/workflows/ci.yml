@@ -22,7 +22,8 @@ jobs:
     # PR #349 recorded the inherited 25-minute limit expiring on Python 3.10;
     # the full 9,677-test suite plus the source replays below exceeded it there.
     # Preserve every check while allowing the full mathematical suite to finish.
-    timeout-minutes: 45
+    # PR #1247 reached the 45-minute limit during Python 3.10 discovery.
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
