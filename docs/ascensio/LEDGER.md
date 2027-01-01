@@ -943,3 +943,28 @@ with full raw/coarse/roof carry and conditional absolute convergence.
 OPEN upper bound on primitive replenishment and sparse high-capacity
 renewal, Collatz/nontrivial cycles, OT-08, physical ER=EPR.
 All carry retained.
+
+### PRINCIPIA CURVATURAE PRIMITIVAE (2026-12-31)
+
+Additive #1241 child. PROVED N rank/Gamma paid affine pole transport,
+p_a=1/(2^a-3), Z_next=Z+Q_next(p_old-p_new), tangent isometry and
+exact quadratic work; signed branch exchange defect, not intrinsic
+physical curvature. PROVED distinct-window normalized pole and
+source-prefix absolute work tails. PROVED exact live cofactor gain
+U=(Z_j/Z_i)(R_j/R_i)G V=E*3^D/2^B, with raw homogeneous expansion G,
+bipolar local depth release V and separately retained port correction.
+Actual 124→132 source live link gains >3.6 while G=6561/16384<1 and
+V=9, normalized |E-1|<10^-32. PROVED signed log current and positive
+Gram stress covariance with dual primitive projection; exact formal
+log arguments and certified intervals. PROVED unweighted positive
+primitive/frame variation equivalence up to vanishing AD tail, retreat
+cost bounded by initial primitive times positive frame supply/error.
+PROVED source-normalized Gamma-weighted positive primitive influx and
+projected pressure via exact squared-bitlength AC shell moment tail.
+REFUTED origin-uniform work-only recharge bound by same-paid-word
+moving origins with fixed 59049/16384 frame gain and E→1. PROVED
+marked rational recharge/pole RZ pair motion, all old spectra/debt
+retained; only pole-charge summability proved on distinct history.
+OPEN fixed-origin unweighted positive frame supply, repeated reserve
+release accounting, sparse forward renewal, Collatz/cycles, OT-08,
+physical ER=EPR/EHHS. All carry retained.
