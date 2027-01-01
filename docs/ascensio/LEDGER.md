@@ -775,3 +775,23 @@ wrong-seed fixed-real and finite rational mutants. No
 identification of Collatz with a circle model, physical
 dimension, fixed-origin coercivity, Collatz/RH/RO-R/OT-08
 promotion. All prior source and carry preserved.
+
+### 2026-12-31 — PRINCIPIA INTERTEXTIONIS CAUSALIS
+[Manuscript](../../research/2026-12-31/principia_intertextionis_causalis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_intertextionis_causalis/CLAIMS.md).
+Direct additive #1222 child. PROVED native dyadic solenoid
+branch action, compact integer closure, clopen adaptive selector
+and exact commuting moving-frame map Z'=e(ηP)Z³ with P'=2^aP;
+signed continuous T₃/U₂ and root lookahead k+A. REFUTED total
+continuous dyadic extension at −1/3 by actual integer limits.
+PROVED complementary centered rotations τ±=ηP[1±(2^a−3)],
+plus homogeneous A, minus homogeneous V, D dual-driven; actual
+cubic-root ternary orientation and frame unscaling recover four
+chiral live forms, not full sector closure. Sharp paid-word
+precision at k≥2, distinct angular inverse degree. PROVED
+CRT-realized common-law grids and continuous uniform map limit,
+same-law mirror defect and exact finite virtual harmonic rank
+(m−gcd(m,C))/2 (not point-pair count); native phase aliases,
+phase-silence and cumulative-carry nulls retained. No fixed-origin
+equidistribution, primitive budget, cycle exclusion, Collatz,
+physical dimensionality or OT-08 endpoint. All raw carry retained.
