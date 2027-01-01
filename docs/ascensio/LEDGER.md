@@ -937,3 +937,26 @@ weighted admittance connection retained; weighted closure
 alone loses positive residual on hypothetical escape.
 Full static tapes and finite census; no universal
 rank-merger theorem or global stopping bound.
+
+### 2026-12-31 — PRINCIPIA TRANSPORTATIONIS MANTISSAE
+[Manuscript](../../research/2026-12-31/principia_transportationis_mantissae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_transportationis_mantissae/CLAIMS.md).
+Exact #1242 child. PROVED positive-pole return mantle
+Gamma 2^(g+j)w=3^h u+2^g−1, exact chart gauge and signed
+carry; compensated return contracts primal rank by ≤3/4,
+failed return with depth loss amplifies mantle. PROVED
+ternary capacity gate: failed returns force d'=v3(2^g−1)<h,
+deep new ternary depth forces real compensation; CRT
+resonance saturation retains all carry. Exact full return
+cylinders, dual canonical mantle apertures and shared lift;
+finite source-lift exhaustion not stopping. Haar ensemble
+compensation mass ≈0.66936275 (exact enclosure, no fixed-origin
+independence). Every finite good/bad word at h=2 has positive
+lifts; fixed-origin motif copy count from exact valuation
+defect, full finite exit classification of h=j=2,g=1
+uncompensated rail. Conditional on inherited PI-03, global
+root iff cumulative signed tail liminf from one fixed
+reference is nonpositive. Static tapes 27/871 root at
+returns 17/27, mantle lift exhausts at return 1 in both.
+No universal cumulative compensation, Collatz proof or
+global finite horizon.
