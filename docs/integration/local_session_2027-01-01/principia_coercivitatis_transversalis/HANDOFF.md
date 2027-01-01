@@ -1,0 +1,11 @@
+# Integration handoff (only after Leah authorizes repo writes)
+
+PRINCIPIA COERCIVITATIS TRANSVERSALIS: preserve CT-01–05, scripts, exact receipt, and carry tape under a distinct dated research directory. Before touching the repo, recover current branch/commit and existing parallel work; transplant additively and compare ES, RZ, CS, OT and prior local ME/IC donors for duplication or notation conflicts. Do not replace canonical RZ or Talisman gates. Reproduce python probe.py; verify SHA256SUMS for the received packet, then retain independent replay results.
+
+1. Formalize the anisotropic projection/Haar increment and the short-pair correction, specifying diagonal counting. The meaningful extra aperture is K≈B^(1/20−δ), not full Gaussian M.
+2. Implement transverse conditional rank-volume (frozen raw tags during scalar completion) and compare CT-5 with inherited CS. Keep raw, completed, and tag-gauge views distinct.
+3. Promote the hidden-prime-birth lemma: the C/D atoms cancel ±1/p at the second birth; the scalar birth at u+1 and transverse birth at 2u+1 generate the two distinct projective stages. Verify CT-6/7/8 and CT-9, **do not claim a new independent prime budget**. Do not identify Gaussian torsion or RZ low-bit and odd-primary cuts.
+4. Attack CT-G/CT-R with original-zero signed quotient dynamics and a genuinely quantitative complementary angular return-packing law. Prefer a proof that bounds compression at the polynomial K aperture, not a relabeling of F_B. Try comparing several paid cuts with explicit nonoverlap accounting, actual carry segments, and source-selected return cylinders in each stage. Do not use prime rank alone: full local prime reveal is already saturated. Actual lower bound on a rational denominator is not a lower bound on real spacing.
+5. Keep hard controls: same-force wrong-origin lock, exact-prefix/jet impostor, scalar-locked transversal array, lost seam, deleted reflected birth. Define pass/fail before extrapolating. If no bound, name which rate/packing inequality remains missing. RO-R/CC-R/OT-08 open until the selected uniform estimate is proved. No RH or Collatz endpoint migration.
+
+No autonomous push or merge is authorized for this local round.
