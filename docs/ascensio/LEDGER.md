@@ -783,3 +783,25 @@ families with vanishing normalized mass, varying origin. OPEN
 source-sensitive divergent lower pressure or incompatible completion,
 nontrivial cycle exclusion, Collatz, unweighted RZ/OT-08, physical
 ER=EPR. All carry retained.
+
+### 2026-12-31 — PRINCIPIA CONVERGENTIAE ADELICAE
+[Manuscript](../../research/2026-12-31/principia_convergentiae_adelicae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_convergentiae_adelicae/CLAIMS.md).
+Additive #1223 child. PROVED exact dyadic-source/odd ternary-endpoint
+canonical fiber bijection, integer rank equality/simultaneous exhaustion,
+exact mixed-radix digit transport. PROVED complete local-product
+ledgers for normalized primitive rails and signed increments; on
+nonrepeat real/Q2 diagonal compatibility iff antisymmetric rational
+linear mode (sum -2), common-mode algebraic defect rank one, universal
+polynomial class (v-u) modulo constants. PROVED exact other-prime
+divergence of raw Gamma/antisym series, no full adelic convergence.
+REFUTED static compatibility sufficiency by positive monotone CRT
+surrogate with nonzero Gamma recurrence defect; sparse aperiodic
+genuine finite Gamma words converge in R and Q2 but fail positive
+integer source stabilization. PROVED signed weighted RZ Q2 convergence
+and conditional real absolute convergence; exact offdiag+diag
+antisymmetric square 4 at s=0 on nonrepeat. Matched native aliases
+preserve signed spectra, shift absolute identity, alter admittance.
+OPEN native common-mode rigidity, positive completion obstruction,
+cycle exclusion, Collatz, physical ER=EPR, unweighted RZ/OT-08.
+All carry retained.
