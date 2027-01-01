@@ -18,6 +18,8 @@ The [five generated frontiers](../../frontiers/README.md) route through the cred
 
 The preceding claim-route head is `47061f00a9947544551efd74f7d4d4ee997c7d15`. The [finite observer review](../../ascensio/v/OBSERVER_REVIEW.md), [BBP aperture theorem](../../ascensio/v/PI_REVIEW.md), [paid Collatz review](../../ascensio/v/COLLATZ_PAID_REVIEW.md), and [signed Weil support checks](../../ascensio/v/WEIL_APERTURE.md) record the exact domains and hostile controls. The remaining selected-source estimates are linked from those proofs. The prepared-state phase result is a finite model.
 
+The first review topic stopped at the mathematics catalog freshness check. Regeneration after the added proof pages restores the catalog on the same topic. The original run remains recorded. [Initial review CI](https://github.com/femboy2112/SUCC/actions/runs/53100053561)
+
 ## Stage 4 · Verification handoff
 
 The reviewed source head `039e7c501c06290e5c286f2ef1fd1339e953de5b` is registered against the claim-route head. The donor assembly remains pinned at `3df410c0e2002ecaa2e25917c1abd3d2e3e0712e`. The closeout records independent calculation, the full Git source checks, scoped donor replays and the exact landing checklist. Check the main push after each accepted merge. The resulting default-branch commit and its check runs are recorded in the closeout pull request.
