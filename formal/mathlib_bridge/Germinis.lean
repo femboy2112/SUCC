@@ -148,7 +148,7 @@ theorem paper_laurent_roundtrip (g : LaurentChart K) :
   rcases g with ⟨r, a, j⟩
   simp only [laurentToPaper, paperToLaurent, paper_roundtrip]
 
-/-- Geometric factor (1-x*z)^(-1): the unnormalized positive
+/- Geometric factor (1-x*z)^(-1): the unnormalized positive
     coefficient array and its Euler logarithmic derivative coincide. -/
 omit [CharZero K] in
 theorem geometric_relation (x : K) :
@@ -172,6 +172,7 @@ theorem geometric_relation (x : K) :
   rw [Nat.cast_succ]
   ring
 
+omit [CharZero K] in
 theorem geometric_paper (x : K) :
     paperLog (fun n => x ^ (n+1)) = (fun n => x ^ (n+1) / scale n) := by
   have he := euler_unique _ _ _ (unitToEuler_relation (fun n => x ^ (n+1)))
@@ -317,13 +318,14 @@ theorem marked_spectrum_inverse {m : ℕ} (x c : Fin m → K) :
     nativeToPaper (spectralNative x c) = spectralPaper x c := by
   rw [← marked_spectrum_intertwiner, native_paper_roundtrip]
 
-/-- Nonformal pointwise identity on the same marked Cayley atom. -/
+/- Nonformal pointwise identity on the same marked Cayley atom. -/
 omit [CharZero K] in
 theorem cayley_atom (x : K) (h : 1 - x ≠ 0) :
     (1 + x) / (1 - x) - 1 = 2 * (x / (1 - x)) := by
-  field_simp [h] <;> ring
+  field_simp [h]
+  ring
 
-/-- Laurent valuation at the seam is not part of the positive jet. -/
+/- Laurent valuation at the seam is not part of the positive jet. -/
 omit [CharZero K] in
 theorem seam_kept (g : LaurentChart K) :
     (laurentToPaper g).1 = g.1 ∧ (laurentToPaper g).2.1 = g.2.1 :=
