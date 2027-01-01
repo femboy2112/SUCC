@@ -1019,3 +1019,286 @@ reference is nonpositive. Static tapes 27/871 root at
 returns 17/27, mantle lift exhausts at return 1 in both.
 No universal cumulative compensation, Collatz proof or
 global finite horizon.
+### 2026-12-31 — PRINCIPIA IMPEDANTIAE CAUSALIS
+[Manuscript](../../research/2026-12-31/principia_impedantiae_causalis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_impedantiae_causalis/CLAIMS.md).
+Additive #1219 child. PROVED arbitrary finite valuation language
+surjectivity, positive-source completion iff canonical residue
+stabilizes, mixed-radix source-digit quotient exhaustion; REFUTED
+finite language completeness implies fixed-integer infinite freedom
+by explicit bounded aperiodic changing word, and digit exhaustion
+implies merger. PROVED exact +1 relative response/Gamma carry and
+PP squared impedance; distinct-rank adaptive Gamma mass O_x(n^1/6),
+sharpened by two mod-6 ternary sign ranks to O_x(n^1/9), density-one
+cumulative dyadic deficit beyond any gamma<8/9 times log2 clock.
+PROVED necessary cycle rank screen, quadratic primitive exposure
+floor, complementary finite squared susceptibility on nonrepeat,
+stopped finiteness-pair fate criterion. PROVED exact response-weighted
+RZ product rule, transport/roof debts and conditional absolute s>=2
+summability, original pairs preserved. Native aliases distinguish
+source response from finite reports. OPEN incompatible fixed-source
+lower pressure, upper raw budget, adaptive escape/cycle exclusion,
+Collatz, Turing universality, physical ER=EPR, unweighted RZ-R/RO-R/
+OT-08. All carry retained.
+
+### 2026-12-31 — PRINCIPIA ADMITTANTIAE CAUSALIS
+[Manuscript](../../research/2026-12-31/principia_admittantiae_causalis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_admittantiae_causalis/CLAIMS.md).
+Additive #1221 child. PROVED exact low-word dyadic aperture census,
+high-word Gamma compression, distinct native window future injection
+with explicit last-k boundary, uniform O(X^(39/40)) occupancy and
+reciprocal height cap K=171954853/2150997<80 with exact tails.
+PROVED total normalized Gamma pressure <3x(2^40-1) for every distinct
+source prefix (supersedes n^1/9 upper envelope); infinite nonrepeat
+Q->0 pointwise, p-summability p>39/40, density-one dyadic deficit
+for gamma<40/39. Raw real Gamma series converges iff nonrepeat;
+2-adic sum always -x with /3 normalization; no diagonal conclusion.
+PROVED pair-primitive admittance sum<960 distinct, normalized QP
+bounds, opposite-rail signed transport and coalescence/finite variation
+on nonrepeat; weighted RZ absolute convergence even s=0, with
+primitive lookahead and original transport/roof debts. REFUTED universal
+post-zero source-digit rebound by arbitrary-length native neutral
+families with vanishing normalized mass, varying origin. OPEN
+source-sensitive divergent lower pressure or incompatible completion,
+nontrivial cycle exclusion, Collatz, unweighted RZ/OT-08, physical
+ER=EPR. All carry retained.
+
+### 2026-12-31 — PRINCIPIA CONVERGENTIAE ADELICAE
+[Manuscript](../../research/2026-12-31/principia_convergentiae_adelicae/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_convergentiae_adelicae/CLAIMS.md).
+Additive #1223 child. PROVED exact dyadic-source/odd ternary-endpoint
+canonical fiber bijection, integer rank equality/simultaneous exhaustion,
+exact mixed-radix digit transport. PROVED complete local-product
+ledgers for normalized primitive rails and signed increments; on
+nonrepeat real/Q2 diagonal compatibility iff antisymmetric rational
+linear mode (sum -2), common-mode algebraic defect rank one, universal
+polynomial class (v-u) modulo constants. PROVED exact other-prime
+divergence of raw Gamma/antisym series, no full adelic convergence.
+REFUTED static compatibility sufficiency by positive monotone CRT
+surrogate with nonzero Gamma recurrence defect; sparse aperiodic
+genuine finite Gamma words converge in R and Q2 but fail positive
+integer source stabilization. PROVED signed weighted RZ Q2 convergence
+and conditional real absolute convergence; exact offdiag+diag
+antisymmetric square 4 at s=0 on nonrepeat. Matched native aliases
+preserve signed spectra, shift absolute identity, alter admittance.
+OPEN native common-mode rigidity, positive completion obstruction,
+cycle exclusion, Collatz, physical ER=EPR, unweighted RZ/OT-08.
+All carry retained.
+
+### PRINCIPIA RIGIDITATIS COMMUNIS (2026-12-31)
+
+Additive #1226 child. PROVED exact dual minus-shadow common-mode
+transport, finite positive rational valuation locking, complete
+shadow lattice and exponential bounded-shadow denominator price.
+PROVED exact terminal anchor denominators, primitive numerator law,
+max bipolar denominator 3^n, nonzero rail bound 2^n/(x+1),
+sharp order k=1 finite compatibility and nonextendability near threshold.
+PROVED conditional all-real positive shadow cone/minimal sublinear
+threshold on nonrepeat, and unconditional summability of reciprocal
+denominator RZ (separate frozen and transport terms). REFUTED
+denominator decay as escape discriminator (raw 1 control) and static
+near-threshold compatibility as infinite rational lock. OPEN native
+diagonal identification or source-sensitive exclusion of the two-place
+limit split; Collatz, cycles, OT-08 and physical ER=EPR remain open.
+All carry retained, including exact finite witnesses and aliases.
+
+### PRINCIPIA DENOMINATORIS PRIMITIVI (2026-12-31)
+
+Additive #1229 child. PROVED exact cyclic bipolar denominator
+module order 3^i, paid carry extension and deterministic quotient
+trit, inverse integer suffix credit equals canceled 3-depth.
+PROVED fixed-origin primitive-relative price exponential gap
+(3/4)^i, full pole 2^-i, joint (3/8)^i; capped rational lattice
+relative price bound and polynomial thresholds. PROVED restored
+full-pole price P_i Pi_i/H_i=Q_i Pi_i recovers AC nonrepeat
+pressure criterion; exact marked RZ relative price/refined
+residue screen, removed debt and finite nonzero residue return
+horizon, full-order clocks distinct. REFUTED finite raw capacity
+by root and every raw word, independent input necessity by
+deterministic extension, projected letter decoder by two native
+paths to 5; moving source arbitrary integer cancellation. OPEN
+native diagonal identification or source-sensitive suffix-credit
+constraint, nonrepeat exclusion, cycles, Collatz, OT-08, physical
+ER=EPR. All earlier marked carry retained.
+
+### PRINCIPIA COMPENSATIONIS RETROGRADAE (2026-12-31)
+
+Additive #1231 child. PROVED exact terminal anchor rebasing and
+3-depth v3(a-b_eta), exact shared integer suffix min(c,r), retired
+and newly unlocked older clock partition; exponentially costly
+cross-overlap letter bound. PROVED moving-origin fixed a=4,7
+resonance families give arbitrarily large new credit but only
+one shared clock, no identity of shared shadow values. PROVED
+zero-masked live vector balance, distinct-window log harmonic
+primitive/Gamma weighted variation, marked traffic and exponential
+cross-overlap budget. PROVED masked variation/traffic finite iff
+nonrepeat or eventual 1; marked credit-admittance RZ convergence
+on these cases. PROVED chosen open clock-path Green trace
+(1-1/m^2)/6=-2(1-1/m^2)zeta(-1) and inverse-square lag second
+difference. OPEN source-sensitive equality-case renewal constraint,
+Collatz, cycles, OT-08 and physical EHHS/ER=EPR. All carry retained.
+
+### PRINCIPIA RESONANTIAE RETROGRADAE (2026-12-31)
+
+Additive #1233 child. PROVED equality-case signed primitive
+residual R=2^b u+d, capped reveal and zero residual. PROVED exact
+CRT revelation cylinder with mixed support 2^a 3^(c+s),
+full odd-carrier density and finite counts, distinct-window
+CRT/AC shell tail (41J+246)2^-J. PROVED uniform summability
+of joint exponential charge: primitive <=2952, distinct
+fixed-origin Gamma <=246*2^40*x. PROVED finite per-clock
+nonzero integer-accessibility deadline. PROVED exact six-cell
+CRT refinement, 1/6 normalization equals completed zeta
+Lambda(-1)/pi=Lambda(2)/pi; two local Euler factors at s=2
+are not that coupling. PROVED marked exponential-charge RZ
+transport and conditional absolute convergence, paid lookahead.
+OPEN unweighted new-clock renewal exhaustion, analytic
+operator intertwiner, Collatz/cycles, OT-08, physical ER=EPR.
+All carry retained.
+
+### PRINCIPIA TRANSPORTATIONIS RESIDUORUM (2026-12-31)
+
+Additive #1235 child. PROVED exact signed residual block affine cocycle,
+valuation modes including second resonance, conditional mixed CRT
+compatibility and new-trit density 2^-a 3^-m in the paid Gamma word fibre.
+PROVED m equals backward accessible-frontier retreat; original-clock
+primitive/Gamma pricing with finite lifetime multiplicity and fixed-origin
+distinct-window logarithmic cap. PROVED normalized signed transport
+F_j-F_i=Q_i K/H and finite total variation (9*2^40-7)x on distinct prefixes;
+marked separate signed and old-clock-price Zappa with full chronology,
+lookahead, four sign products, roof debt and conditional convergence.
+PROVED exact six-cell offset CRT character map, unitary periodic lift and
+phase-bearing fibre injection, constructed even/odd Poisson–Mellin
+completed periodic reflection, polar residues and scalar normalization.
+Actual second-resonance negative-carry backward clock witness retained.
+OPEN native dynamics/reflection conjugacy or source-sensitive lower
+renewal cost, unweighted exhaustion, Collatz/cycles, OT-08, physical ER=EPR.
+All carry retained.
+
+### PRINCIPIA REFLEXIONIS CAUSALIS (2026-12-31)
+
+Additive #1237 child. PROVED exact compatible joint residual progression
+R=a+Lq, S=b+Mq=alpha(R+delta), delta=K/(H*3^c), common-rank
+pullback and affine composition. Actual three-revelation six-rank
+images 3 and 2, no unmodified circle composition. PROVED paired
+partial isometry and exact Fourier kernel delta_(j=k mod d)
+exp(2pi i(bj/n-ak/m))/sqrt(LM), completed parity phase involution
+and explicit four-term dual; unique commuting dual, not global
+Collatz conjugacy. PROVED exact four parity HS block/commutator
+criteria; REFUTED naive raw parity commutation (actual 768→0 formal
+boundary, squared commutator 12). PROVED signed Mellin shifts s+h,
+odd h exchanges parity, completed reflection lowers 1-s-h; exact
+Gamma factors, common head, zero masks, and convolution coherence.
+PROVED polar residue scaling at 1 and zero-support rule at 0; actual
+cell 2 carries no comparison rank-zero pole. PROVED marked dual
+rank lift on before/after Ping-Pong/RZ pair products and all debt.
+PROVED uniform relative shift variation <=(3/2)(9*2^40-7) on
+distinct prefixes, order-one shifts and actual-head exceptions finite
+on hypothetical nonrepeat, normalized distortion product telescopes.
+OPEN small-shift renewal coercivity, nonlinear global conjugacy,
+Collatz/cycles, OT-08, physical ER=EPR. All carry retained.
+
+### PRINCIPIA ADIABATICITATIS CAUSALIS (2026-12-31)
+
+Additive #1239 child. PROVED signed normalized rail factor F_i=2^b
+3^-d u, actual frontier max(d,0), 3^d>=2^(i+1)/(x0+1).
+PROVED signed vacuum binary exit b_i=A_exit+min(a_exit,lambda)
+before next live resonance, b_j-b_i>=a_j-1>=3^c_j; REFUTED
+homogeneous zero-carry live renewal; exact v2(K) witness. PROVED
+reduced renewal quotient N/L=2^Delta_b 3^(-Delta_d)_+ (u_j/g) /
+(3^(Delta_d)_+ (u_i/g)), odd nonzero numerator gap and quantum
+1/(L+1). PROVED fixed-origin log-gain tail sum of quantum
+<=(10/3)AC harmonic_tail(m), crossing links separately marked;
+bounded denominator renewals finite, L escapes on hypothetical
+nonrepeat infinite live chain, <800 actual head exceptions;
+bounded primitive implies forward ternary advance→infinity and
+zero raw event density conditionally. PROVED retreat forces pure
+primitive cost L=u_i/g and late u_j/u_i<1/16; exact depletion
+and complementary recharge lower law, saturated actual 106→108
+u_i=24576u_j+1. PROVED local downcrossing-or-gap bound and moving
+origin alias refuting an origin-uniform positive shift gap.
+PROVED marked quantum/signed-quantum RZ before/after pair transport
+with full raw/coarse/roof carry and conditional absolute convergence.
+OPEN upper bound on primitive replenishment and sparse high-capacity
+renewal, Collatz/nontrivial cycles, OT-08, physical ER=EPR.
+All carry retained.
+
+### PRINCIPIA CURVATURAE PRIMITIVAE (2026-12-31)
+
+Additive #1241 child. PROVED N rank/Gamma paid affine pole transport,
+p_a=1/(2^a-3), Z_next=Z+Q_next(p_old-p_new), tangent isometry and
+exact quadratic work; signed branch exchange defect, not intrinsic
+physical curvature. PROVED distinct-window normalized pole and
+source-prefix absolute work tails. PROVED exact live cofactor gain
+U=(Z_j/Z_i)(R_j/R_i)G V=E*3^D/2^B, with raw homogeneous expansion G,
+bipolar local depth release V and separately retained port correction.
+Actual 124→132 source live link gains >3.6 while G=6561/16384<1 and
+V=9, normalized |E-1|<10^-32. PROVED signed log current and positive
+Gram stress covariance with dual primitive projection; exact formal
+log arguments and certified intervals. PROVED unweighted positive
+primitive/frame variation equivalence up to vanishing AD tail, retreat
+cost bounded by initial primitive times positive frame supply/error.
+PROVED source-normalized Gamma-weighted positive primitive influx and
+projected pressure via exact squared-bitlength AC shell moment tail.
+REFUTED origin-uniform work-only recharge bound by same-paid-word
+moving origins with fixed 59049/16384 frame gain and E→1. PROVED
+marked rational recharge/pole RZ pair motion, all old spectra/debt
+retained; only pole-charge summability proved on distinct history.
+OPEN fixed-origin unweighted positive frame supply, repeated reserve
+release accounting, sparse forward renewal, Collatz/cycles, OT-08,
+physical ER=EPR/EHHS. All carry retained.
+
+### PRINCIPIA DISSIPATIONIS TERNARIAE (2026-12-31)
+
+Additive #1243 child. PROVED complete inverse N rank rail
+x_(k+1)=4x_k+1 with every third atom ground; parity-normalized
+dyadic weights 3/2^(a+a mod2), exact six-cell ground fractions
+1/21,4/21,16/21 and unrestricted reverse residual <=(20/21)^L.
+Declared inverse routing, not forward stochastic law. PROVED
+coherent ternary ground rank r_d mod3^d, exact depth mass;
+native signed reserve h gives deep ground period 3^(h-1),
+CP ternary reserve release is ratio of periods, saturated actual
+125→133 assist 729→81. PROVED Gamma unit affine residual,
+packet charge c_k=Q_k/3 and exact paid inverse intertwiner
+P(s,t)=Q_s/Q_t*2^-odd_letters. PROVED shared signed reference
+suffix stops at origin, ground OR chiral turn; positive CP
+reference stops 217,7 disprove all-ground interpretation.
+PROVED arbitrary nonvacuum future per-clock weighted historical
+reuse bound c_s(3L+4) (reference), (3/2)c_s(3L+4) (packets),
+L=bitlength(x_s-1); distinct-origin all-anchor Gamma-weighted
+reserve exposure <=(7/2)2^40 x0 CP shell moment2(m), vanishing
+tails. REFUTED absorption alone bounds forward raw emission:
+steady 1 emits (4/3)^n-1. PROVED marked ground/survivor GG GS
+SG SS and total RZ linear conservation, Gamma-weighted absolute
+pair bounds; all old CP/AD marks and zero/steady/roof carry
+retained. OPEN unweighted recurrent reserve coercivity, Collatz
+cycles/divergence, OT-08 and physical EHHS.
+
+### PRINCIPIA CONDUCTANTIAE PRIMITIVAE (2026-12-31)
+
+Additive #1245 child. PROVED actual raw live regeneration
+u+d=K v, K=2^(a+p'-p)3^r, d signed primitive unit, r actual
+uncapped extra depth. Exact local minimum input K-d and depletion
+K-d-1; toll infimum sign-specific. PROVED sharp unweighted cost
+u/v>=47 and u-v>=46 (actual 4017→3013→565→53, 47→1);
+sharp depth toll 2^(3^h+1)3^r-(2^(3^h)+1)/3^(h+1)
+attainable on actual paid histories for all positive h,r.
+PROVED complete paid-prefix CRT minimum and constructing origin;
+fixed X saturates minimum once 2P>X, no uniform upper bound.
+PROVED inter-live gross refill R=U_net*T>=47 U_net; strictly
+positive net link requires gross integer increment >=46u_i+94;
+m complete links product max(1,R)>=47^m/u_first. Actual CP
+125→133 net 3.604× hides >1556× gross refill and >432× toll.
+PROVED actual newly unlocked clock source-sensitive charge floor
+D>= (5/2)c_s/(x_s+1), exact parity/ternary corrected D*T/c_s
+independent of a's leading dyadic scale. REFUTED origin-uniform
+weighted minimum per live regeneration via actual same-prefix
+family a=4+18k, y=55, D→0, T→infinity, D*T→55/36; changing
+origins not fixed-origin counterexample. PROVED fixed-origin
+weighted log-toll cap on distinct original anchors
+<=7*2^40 X CP shell moment2(m), vanishing tails. PROVED
+marked unweighted toll, gross refill and Gamma-priced toll
+RZ pair motion with inherited DT mixed ground carry and
+raw/coarse/roof debt. OPEN native upper bound on cumulative
+unweighted gross refill / positive CP frame supply, Collatz/cycles,
+OT-08 and physical EHHS. All carry retained.

@@ -1,0 +1,380 @@
+{
+  "counts": {
+    "aliases": {
+      "count": 5,
+      "digest": "0ec0b2585a42e201a82c0eda3e78714ec574f4f031269fdbd1941d415c0eff34"
+    },
+    "counts": {
+      "count": 48,
+      "digest": "708e11e8daa1c40867cc4fe95d70a76619d523be754036ad4e76f1563bf2cf9e"
+    },
+    "density": {
+      "count": 32,
+      "digest": "1b7776fc19129ef02a37f64c8f473efb543fd4770578d4579f047dfd76660eb5"
+    },
+    "families": {
+      "count": 8,
+      "digest": "261a6945db6df1cf10dcf590c272b635b8272f4d92174ffd2c70f0a2fbec38aa"
+    },
+    "histories": {
+      "count": 8,
+      "digest": "0595790e4d4684fd8752856b85930dfbb0cd4226a90849d2b0e0e07e56ccf733"
+    },
+    "origins": {
+      "count": 1024,
+      "digest": "152feb73ea2966d8a195b4aca1384d89e208436b7dc9a011f4d8b05606adea22"
+    },
+    "six_lifts": {
+      "count": 64,
+      "digest": "6281ef19e9fe1eaa252d7d52ede693801c72aac890ecd5bdcfcdddaa7088f3e6"
+    },
+    "words": {
+      "count": 1364,
+      "digest": "39c2525eee177cdf1e9e412b4a3e336a9853b77376ba4e75e4ec05c45cb11ca7"
+    },
+    "zeta": {
+      "count": 1,
+      "digest": "b9af545a4ee2c393f16a89ca0a028722194bd8fec05437c6019cbbc1e965e5fc"
+    }
+  },
+  "details": [
+    {
+      "digest": "92b0897546f3e2fa35149dfd41a4420e95a45a207dd56ea4d4f4b3d7a9923934",
+      "kind": "density",
+      "summary": {
+        "J": 7,
+        "coarse": "1/84",
+        "primitive_cap": "1599/32",
+        "r": 1,
+        "s": 1
+      }
+    },
+    {
+      "digest": "5e203960b28c7ffc492a0f9a350fd0f91bacd20cf56c552a87658aedae0787bd",
+      "kind": "density",
+      "summary": {
+        "J": 11,
+        "coarse": "1/2268",
+        "primitive_cap": "2091/512",
+        "r": 1,
+        "s": 4
+      }
+    },
+    {
+      "digest": "316484ca904670da623e5e6309765d2046a64f75da1cf1e8ca0a34445a35113f",
+      "kind": "density",
+      "summary": {
+        "J": 14,
+        "coarse": "1/18396",
+        "primitive_cap": "615/1024",
+        "r": 2,
+        "s": 1
+      }
+    },
+    {
+      "digest": "90b83074e69fe003c48c928311628787b9e04610d9be5f431cb41c312fa725b6",
+      "kind": "density",
+      "summary": {
+        "J": 34,
+        "coarse": "1/14495514516",
+        "primitive_cap": "615/536870912",
+        "r": 3,
+        "s": 1
+      }
+    },
+    {
+      "digest": "1110b564605a10c670769272c0e17c90c199b58c7e2afd2ce933cbe7c0a89771",
+      "kind": "families",
+      "summary": {
+        "a": 5,
+        "c": 1,
+        "charge": 128,
+        "eta": -1,
+        "k": 8,
+        "origin": 4193965,
+        "relative": "128/69979",
+        "target": 13121,
+        "unlocked": 6
+      }
+    },
+    {
+      "digest": "6189c214a236ec952358ede685daf91325c0f7c66ea9e22430446477d8e81d30",
+      "kind": "families",
+      "summary": {
+        "a": 4,
+        "c": 1,
+        "charge": 128,
+        "eta": 1,
+        "k": 8,
+        "origin": 4194565,
+        "relative": "128/17497",
+        "target": 13123,
+        "unlocked": 6
+      }
+    },
+    {
+      "digest": "47e980076974918563982ee5c5dc343a7b75ce5d7834399d1485cbb5f1077cea",
+      "kind": "families",
+      "summary": {
+        "a": 11,
+        "c": 2,
+        "charge": 1024,
+        "eta": -1,
+        "k": 9,
+        "origin": 536857259,
+        "relative": "1024/13436587",
+        "target": 39365,
+        "unlocked": 6
+      }
+    },
+    {
+      "digest": "f6f5e5417d9da78c3bccd31d34781fa2900ec9bf471ee32facf456a483781b73",
+      "kind": "families",
+      "summary": {
+        "a": 10,
+        "c": 2,
+        "charge": 1024,
+        "eta": 1,
+        "k": 9,
+        "origin": 16777639,
+        "relative": "1024/3359317",
+        "target": 39367,
+        "unlocked": 6
+      }
+    },
+    {
+      "digest": "0f10496d16f583a51d105eecd965ae5507703da74dd45b2f6b3816381ef15f79",
+      "kind": "families",
+      "summary": {
+        "a": 29,
+        "c": 3,
+        "charge": 524288,
+        "eta": -1,
+        "k": 10,
+        "origin": 576455871096671941,
+        "relative": "524288/10567140682411",
+        "target": 118097,
+        "unlocked": 6
+      }
+    },
+    {
+      "digest": "54b5ef5b75fb31de9de4e0878092e382a66fa5462ddd1a8f38fd5e39fb70621f",
+      "kind": "families",
+      "summary": {
+        "a": 28,
+        "c": 3,
+        "charge": 524288,
+        "eta": 1,
+        "k": 10,
+        "origin": 1125909440449309,
+        "relative": "524288/2641829909845",
+        "target": 118099,
+        "unlocked": 6
+      }
+    },
+    {
+      "digest": "ae07bef54afec24857e1a2294946a1f8aa58e020bc7e514fdacd1a2fa47d2e13",
+      "kind": "families",
+      "summary": {
+        "a": 83,
+        "c": 4,
+        "charge": 70368744177664,
+        "eta": -1,
+        "k": 11,
+        "origin": 40564704712507472717638704013447,
+        "relative": "70368744177664/571085273878301085592233618091",
+        "target": 354293,
+        "unlocked": 6
+      }
+    },
+    {
+      "digest": "dc334aa97063fcb5a2f326b1133968a5f1d37c19ce31688691d13f6738c49e46",
+      "kind": "families",
+      "summary": {
+        "a": 82,
+        "c": 4,
+        "charge": 70368744177664,
+        "eta": 1,
+        "k": 11,
+        "origin": 316913544547650070141799227577,
+        "relative": "70368744177664/142772124420121681150841541973",
+        "target": 354295,
+        "unlocked": 6
+      }
+    },
+    {
+      "digest": "ea14bbb2dbbd044cec8ff2a0ef857c159c4f7442cfc1eb53d62b6441dc7068ad",
+      "kind": "histories",
+      "summary": {
+        "moment": "0",
+        "n": 12,
+        "pairs": 132,
+        "revelations": 0,
+        "spectrum_digest": "bf03e600f5d53180eacc3d968eeff19660537a485e994d0fb27c842d4f5a0f81",
+        "x": 1
+      }
+    },
+    {
+      "digest": "938e67db585dd901117f15fd4c78d60ab79a3dca0025cf95c7c842e3125180f8",
+      "kind": "histories",
+      "summary": {
+        "moment": "0",
+        "n": 32,
+        "pairs": 992,
+        "revelations": 0,
+        "spectrum_digest": "bf03e600f5d53180eacc3d968eeff19660537a485e994d0fb27c842d4f5a0f81",
+        "x": 27
+      }
+    },
+    {
+      "digest": "f36e67a7ad37c31d8c7d3e6cde957aece777ad4c9f4fa28678b93e047228a4cb",
+      "kind": "histories",
+      "summary": {
+        "moment": "114080/4206169",
+        "n": 24,
+        "pairs": 552,
+        "revelations": 2,
+        "spectrum_digest": "69076a7c1d864abb488b86cfaa5d3434ee1c3ce4f80ad1a34ec1d1f66458525c",
+        "x": 18207
+      }
+    },
+    {
+      "digest": "18b37eb88a776f5cad2c5bd7fcbef404ca5a86d90737812b731d764d231d04a7",
+      "kind": "histories",
+      "summary": {
+        "moment": "38288/5139571",
+        "n": 32,
+        "pairs": 992,
+        "revelations": 2,
+        "spectrum_digest": "bf03e600f5d53180eacc3d968eeff19660537a485e994d0fb27c842d4f5a0f81",
+        "x": 23679
+      }
+    },
+    {
+      "digest": "dcf4ea3931c463645370d9a324bd768373aae44d82729dd89dcafb28c2e0ee3f",
+      "kind": "histories",
+      "summary": {
+        "moment": "62240/2103409",
+        "n": 24,
+        "pairs": 552,
+        "revelations": 2,
+        "spectrum_digest": "b0ebf8f0ae3aaf1612de3eb0618223540e77fe8fc5ff05354976313897b37139",
+        "x": 20487
+      }
+    },
+    {
+      "digest": "8f02a0a0f8f4e8fdc7142570e0d4cb9a1b61869db846a6d80e5c680c3550c4af",
+      "kind": "histories",
+      "summary": {
+        "moment": "114080/4206169",
+        "n": 32,
+        "pairs": 992,
+        "revelations": 2,
+        "spectrum_digest": "69076a7c1d864abb488b86cfaa5d3434ee1c3ce4f80ad1a34ec1d1f66458525c",
+        "x": 27311
+      }
+    },
+    {
+      "digest": "9f04513865cdab877bb870ade5fd45cf194aaa1353cb2441e9a85f1317a4ba41",
+      "kind": "histories",
+      "summary": {
+        "moment": "57048/2103409",
+        "n": 32,
+        "pairs": 992,
+        "revelations": 2,
+        "spectrum_digest": "fd9ea36c5ee800a1e3a623db14d73ea944eef86d377ffdabe3ee2d6ab7a0d4e3",
+        "x": 30731
+      }
+    },
+    {
+      "digest": "1b371546af6cd0d53fcbac2f11bb1f5c1af1374119542fcf9bd467c0e7c8d6ff",
+      "kind": "histories",
+      "summary": {
+        "moment": "16/17000929",
+        "n": 64,
+        "pairs": 4032,
+        "revelations": 1,
+        "spectrum_digest": "bf03e600f5d53180eacc3d968eeff19660537a485e994d0fb27c842d4f5a0f81",
+        "x": 837799
+      }
+    },
+    {
+      "digest": "859d0782b519d5890719af6a4634910a917d04d12a931f499322242e7911b970",
+      "kind": "aliases",
+      "summary": {
+        "alias": 573308955,
+        "n": 8,
+        "same_unlock": true,
+        "same_weights": true,
+        "x": 27
+      }
+    },
+    {
+      "digest": "c23f71ae55144d20decb5e8f1aa91e6bed1b64b1fe547e1d7ff4d3db77305de7",
+      "kind": "aliases",
+      "summary": {
+        "alias": 55037657791,
+        "n": 12,
+        "same_unlock": true,
+        "same_weights": true,
+        "x": 703
+      }
+    },
+    {
+      "digest": "11af2aaa06ae420d50430a9d3f5b1523cc16681536b5d8f44016b5cbf15dbcd6",
+      "kind": "aliases",
+      "summary": {
+        "alias": 55037675295,
+        "n": 8,
+        "same_unlock": true,
+        "same_weights": false,
+        "x": 18207
+      }
+    },
+    {
+      "digest": "638ab9f7b319d7d115414a91da1b0bed8df1095884ec3aeb1b7b914fece4fb5b",
+      "kind": "aliases",
+      "summary": {
+        "alias": 165112991751,
+        "n": 8,
+        "same_unlock": true,
+        "same_weights": false,
+        "x": 20487
+      }
+    },
+    {
+      "digest": "ff651e4c96074d6eb0917cd30a06b5af003a97b28756e37263b800b57fd68269",
+      "kind": "aliases",
+      "summary": {
+        "alias": 275188312751,
+        "n": 8,
+        "same_unlock": true,
+        "same_weights": false,
+        "x": 27311
+      }
+    },
+    {
+      "digest": "e40d513676a37e0ad310e3139bc9f9181c00a684ca06e810f210d6b6d9864080",
+      "kind": "zeta",
+      "summary": {
+        "completed_2_over_pi": "1/6",
+        "completed_minus1_over_pi": "1/6",
+        "euler_factors_at_2": [
+          "4/3",
+          "9/8"
+        ],
+        "euler_product_2_3": "3/2",
+        "gamma_minus_half_over_sqrt_pi": "-2",
+        "inverse_joint_mass": "6",
+        "joint_refinement_mass": "1/6",
+        "local_norms": [
+          "1/2",
+          "1/3"
+        ],
+        "zeta2_over_pi_squared": "1/6",
+        "zeta_minus1": "-1/12"
+      }
+    }
+  ],
+  "quick": false
+}
