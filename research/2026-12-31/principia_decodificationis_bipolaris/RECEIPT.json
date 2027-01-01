@@ -1,0 +1,21 @@
+{
+  "gzip_bytes": 408605,
+  "raw_bytes": 6051947,
+  "sha256": "30fd6395c1d4b62f08c68d98ce1219c8f24a8069d56436c72af721913e6f8f9a",
+  "summary": {
+    "compatible": {
+      "compatible": 104,
+      "diagonal": 36,
+      "distinct_same_K": 2,
+      "distinct_unequal_K": 66
+    },
+    "counterexamples": 16,
+    "heldout_sources": 72,
+    "ordered_pair_count": 1296,
+    "pair_translations": 312,
+    "partial_union_fibres": 17,
+    "partial_union_rows": 225,
+    "rejected": 1192,
+    "words": 36
+  }
+}

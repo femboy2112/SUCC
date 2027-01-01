@@ -1,0 +1,306 @@
+{
+  "status": "PASS: exact finite checks; no universal Collatz termination asserted",
+  "word_cylinders": 85,
+  "short_coefficient_witnesses": 20,
+  "moduli": 167,
+  "residue_vertices": 15922,
+  "actual_edge_witnesses": 54490,
+  "max_lift": 8201557,
+  "polynomial_windows": [
+    {
+      "g": [
+        -2,
+        1,
+        0,
+        1
+      ],
+      "p": 2,
+      "order": 2,
+      "floor": 1,
+      "rank": 2
+    },
+    {
+      "g": [
+        -2,
+        1,
+        0,
+        1
+      ],
+      "p": 3,
+      "order": 8,
+      "floor": 0,
+      "rank": 2
+    },
+    {
+      "g": [
+        -2,
+        1,
+        0,
+        1
+      ],
+      "p": 5,
+      "order": 24,
+      "floor": 0,
+      "rank": 2
+    },
+    {
+      "g": [
+        -2,
+        1,
+        0,
+        1
+      ],
+      "p": 7,
+      "order": 42,
+      "floor": 0,
+      "rank": 2
+    },
+    {
+      "g": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "p": 2,
+      "order": 4,
+      "floor": 0,
+      "rank": 2
+    },
+    {
+      "g": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "p": 3,
+      "order": 4,
+      "floor": 0,
+      "rank": 2
+    },
+    {
+      "g": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "p": 5,
+      "order": 4,
+      "floor": 0,
+      "rank": 2
+    },
+    {
+      "g": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "p": 7,
+      "order": 4,
+      "floor": 0,
+      "rank": 2
+    },
+    {
+      "g": [
+        0,
+        0,
+        -2,
+        1,
+        0,
+        1
+      ],
+      "p": 2,
+      "order": 2,
+      "floor": 3,
+      "rank": 4
+    },
+    {
+      "g": [
+        0,
+        0,
+        -2,
+        1,
+        0,
+        1
+      ],
+      "p": 3,
+      "order": 8,
+      "floor": 2,
+      "rank": 4
+    },
+    {
+      "g": [
+        0,
+        0,
+        -2,
+        1,
+        0,
+        1
+      ],
+      "p": 5,
+      "order": 24,
+      "floor": 2,
+      "rank": 4
+    },
+    {
+      "g": [
+        0,
+        0,
+        -2,
+        1,
+        0,
+        1
+      ],
+      "p": 7,
+      "order": 42,
+      "floor": 2,
+      "rank": 4
+    },
+    {
+      "g": [
+        0,
+        0,
+        -1,
+        3,
+        -3,
+        1
+      ],
+      "p": 2,
+      "order": 4,
+      "floor": 2,
+      "rank": 4
+    },
+    {
+      "g": [
+        0,
+        0,
+        -1,
+        3,
+        -3,
+        1
+      ],
+      "p": 3,
+      "order": 3,
+      "floor": 2,
+      "rank": 4
+    },
+    {
+      "g": [
+        0,
+        0,
+        -1,
+        3,
+        -3,
+        1
+      ],
+      "p": 5,
+      "order": 5,
+      "floor": 2,
+      "rank": 4
+    },
+    {
+      "g": [
+        0,
+        0,
+        -1,
+        3,
+        -3,
+        1
+      ],
+      "p": 7,
+      "order": 7,
+      "floor": 2,
+      "rank": 4
+    },
+    {
+      "g": [
+        -1,
+        0,
+        0,
+        1
+      ],
+      "p": 2,
+      "order": 3,
+      "floor": 0,
+      "rank": 2
+    },
+    {
+      "g": [
+        -1,
+        0,
+        0,
+        1
+      ],
+      "p": 3,
+      "order": 3,
+      "floor": 0,
+      "rank": 2
+    },
+    {
+      "g": [
+        -1,
+        0,
+        0,
+        1
+      ],
+      "p": 5,
+      "order": 3,
+      "floor": 0,
+      "rank": 2
+    },
+    {
+      "g": [
+        -1,
+        0,
+        0,
+        1
+      ],
+      "p": 7,
+      "order": 3,
+      "floor": 0,
+      "rank": 2
+    }
+  ],
+  "integral_joint_lattices": [
+    {
+      "low_coefficients": 0,
+      "taylor_orders": 6,
+      "tail_floor": 100,
+      "index": 1
+    },
+    {
+      "low_coefficients": 3,
+      "taylor_orders": 4,
+      "tail_floor": 0,
+      "index": 1
+    },
+    {
+      "low_coefficients": 6,
+      "taylor_orders": 6,
+      "tail_floor": 0,
+      "index": 1
+    },
+    {
+      "low_coefficients": 0,
+      "taylor_orders": 8,
+      "tail_floor": 1000,
+      "index": 1
+    },
+    {
+      "low_coefficients": 4,
+      "taylor_orders": 6,
+      "tail_floor": 500,
+      "index": 1
+    }
+  ],
+  "talisman_epoch": 7,
+  "hostile_controls": [
+    "hub-edge ablation leaves 16/19 vertices",
+    "projected path cannot be sewn at its unequal integer lifts",
+    "two-component block graph has full finite cyclic windows",
+    "native unwrapped target and premature admission rejected"
+  ]
+}

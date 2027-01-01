@@ -1,0 +1,118 @@
+{
+  "all_one_shadows": [
+    {
+      "depth": 8,
+      "forbidden_wait_through": 8,
+      "index": "255"
+    },
+    {
+      "depth": 16,
+      "forbidden_wait_through": 16,
+      "index": "65535"
+    },
+    {
+      "depth": 32,
+      "forbidden_wait_through": 32,
+      "index": "4294967295"
+    },
+    {
+      "depth": 64,
+      "forbidden_wait_through": 64,
+      "index": "18446744073709551615"
+    },
+    {
+      "depth": 128,
+      "forbidden_wait_through": 128,
+      "index": "340282366920938463463374607431768211455"
+    }
+  ],
+  "windows": [
+    {
+      "B": 1000,
+      "annihilated": 307,
+      "cap": 4,
+      "first_hits": 814,
+      "first_unresolved": [
+        13,
+        15,
+        19,
+        23,
+        31,
+        35,
+        45,
+        47,
+        51,
+        55,
+        61,
+        63
+      ],
+      "free_generators": 186,
+      "latest_hit": 4,
+      "max_certified_power": 18,
+      "optimal_annihilated": 463,
+      "optimal_max_power": 27
+    },
+    {
+      "B": 1000,
+      "annihilated": 589,
+      "cap": 12,
+      "first_hits": 970,
+      "first_unresolved": [
+        13,
+        15,
+        23,
+        35,
+        45,
+        51,
+        55,
+        79,
+        163,
+        223,
+        247,
+        319
+      ],
+      "free_generators": 30,
+      "latest_hit": 12,
+      "max_certified_power": 34,
+      "optimal_annihilated": 914,
+      "optimal_max_power": 63
+    },
+    {
+      "B": 4096,
+      "annihilated": 2208,
+      "cap": 12,
+      "first_hits": 3973,
+      "first_unresolved": [
+        13,
+        15,
+        23,
+        35,
+        45,
+        51,
+        55,
+        79,
+        163,
+        223,
+        247,
+        319
+      ],
+      "free_generators": 123,
+      "latest_hit": 12,
+      "max_certified_power": 48,
+      "optimal_annihilated": 3758,
+      "optimal_max_power": 72
+    },
+    {
+      "B": 4096,
+      "annihilated": 4096,
+      "cap": 60,
+      "first_hits": 4096,
+      "first_unresolved": [],
+      "free_generators": 0,
+      "latest_hit": 51,
+      "max_certified_power": 96,
+      "optimal_annihilated": 4096,
+      "optimal_max_power": 96
+    }
+  ]
+}

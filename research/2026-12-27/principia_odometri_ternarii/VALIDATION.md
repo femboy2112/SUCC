@@ -1,0 +1,7 @@
+# Validation
+
+Immutable parent aa890a6fb69fd4821e580aab254aa4f4af631ad7 on open draft #1138 (base 52ae61d28721afcf42dc6316aaab008d1ef2da91). Eight additive files only; no inherited sources modified. Source-pinned partial mirror; 139 ancestral Git blob hashes recomputed against local bytes, including eight HF files independently retrieved at the immutable parent. See SOURCE_BLOBS.txt.
+
+- Direct exact probe PASS; regenerated receipt byte-identical. 1,000 literal address checks, 840 ternary permutation/index checks, 112 valuation isometries, 48 marked clock checks, 280 finite count/exact weight checks, 1,248 explicit positive integer CRT seam controls, 100 nested-branch checks, 1,024 independent bounded inverse-tree candidates. Nine Gamma rail/stride controls, four Newton lanes, 34 paid quotient turns and 18 paid actual rail-point turns (including 0/9 alias at depth 2, epoch 7); full signed/raw history retained.
+- All 38 recovered/local unittest-discovery tests PASS (30.394s); focused wrapper rerun after final paid-point probe addition PASS (0.106s). Both foundational scripts exit 0. Archive provenance verifier blocked because provenance/IMPORT_MANIFEST.json is absent from the partial mirror following the earlier full-checkout TLS failure. Full-repository archival verification/CI not claimed.
+- OT-01–07 statements established only at their stated quantifiers; finite test counts are not universal proofs. Inverse-fiber atlas does not prove root coverage. Between-fiber navigation remains the global obstruction.

@@ -1,0 +1,187 @@
+{
+  "flat": {
+    "B": 256,
+    "L": 8,
+    "M": 256,
+    "capital_floor_log2": 32,
+    "charge": "93",
+    "digest": "807236cb61c5046fe3294d88a98ce31ccdab66966194ecf83650d07f196f9c47",
+    "native_segment_rejections": 256
+  },
+  "scales": [
+    {
+      "B": 16384,
+      "H": 2,
+      "K": 64,
+      "L": 64,
+      "M": 256,
+      "S_bits": 112026,
+      "code_period": 6,
+      "code_tag_digits": 4,
+      "coded": {
+        "capital_floor_log2": 544,
+        "capital_gt_one": true,
+        "charge": "6171/256",
+        "checkpoints": 19,
+        "class_floor_log2": [
+          545,
+          470
+        ],
+        "longest_ridge": [
+          4,
+          [
+            0,
+            6,
+            4
+          ]
+        ],
+        "mu": "1891/2048",
+        "ordered_long": 98736,
+        "reverse_digest": "7e8dd444fc2e6abe3083ff2f4a85597686e14e8d5705e3e269d500ac35d4965f",
+        "score_digest": "b369b650116c00c5253ae9b7195271909af8949d195dbd989878dfa56949a0a0",
+        "seam_digest": "757b6813d80e060261365439f4e892c920430ea0a6397520f77d6de053efb5c7",
+        "seams": 0,
+        "source_digest": "4cf6cebfe49360c1d9a1c57411583dc4e47285b5853238650624fbb9e588ed08"
+      },
+      "fiber_digest": "b628db0e47855ed90433031b7b98ec0ac966e71fa0f9e62c14ba2523a1b1b608",
+      "late": 353,
+      "lock": {
+        "capital_floor_log2": 4289,
+        "capital_gt_one": true,
+        "charge": "1891/8",
+        "checkpoints": 19,
+        "class_floor_log2": [
+          4290,
+          4165
+        ],
+        "longest_ridge": [
+          16383,
+          [
+            0,
+            1,
+            16383
+          ]
+        ],
+        "mu": "1891/2048",
+        "ordered_long": 968192,
+        "reverse_digest": "61c99fc9c9b9cd6dff8f2e366862d8f0c4398296bcc6ac79d18231f91c338de5",
+        "score_digest": "6d9b0f7fb182f14adbd5f464352c42698a87fc91c8124820450c105051a2d8a9",
+        "seam_digest": "591dfdf8eaad7db08b04d46d1d03784c55f423cf6cef407563ab8445fdb6e78f",
+        "seams": 16384,
+        "source_digest": "881f9610725e8dc65fd99ad5961b1d26c4a586e6f94f05bd01c68301fdd04d18"
+      },
+      "native": {
+        "capital_floor_log2": 0,
+        "capital_gt_one": true,
+        "charge": "1917/2048",
+        "checkpoints": 35,
+        "class_floor_log2": [
+          -1,
+          0
+        ],
+        "longest_ridge": [
+          4,
+          [
+            10122,
+            21,
+            4
+          ]
+        ],
+        "mu": "1891/2048",
+        "ordered_long": 3834,
+        "reverse_digest": "f4c62e584c445b821a28fcde53f7bdc1a786f52d5074179401a33e1ea87502a8",
+        "score_digest": "46979faff82e76cfc29b6a483a86c8e13c519a9c12c5ac14991cd0a8eebe73ce",
+        "seam_digest": "2db87ed53ba31e69b58595b9b627626223709403822f8d744182e7c915b302d6",
+        "seams": 0,
+        "source_digest": "fcc63cb40b93ec56fc312a244e4ab2790a56b389a60d0966607178eb7b4d6ac1"
+      }
+    },
+    {
+      "B": 32768,
+      "H": 2,
+      "K": 64,
+      "L": 64,
+      "M": 256,
+      "S_bits": 224802,
+      "code_period": 6,
+      "code_tag_digits": 4,
+      "coded": {
+        "capital_floor_log2": 1090,
+        "capital_gt_one": true,
+        "charge": "49351/2048",
+        "checkpoints": 35,
+        "class_floor_log2": [
+          1091,
+          941
+        ],
+        "longest_ridge": [
+          4,
+          [
+            0,
+            6,
+            4
+          ]
+        ],
+        "mu": "1891/2048",
+        "ordered_long": 197404,
+        "reverse_digest": "b7412b75f1e1841ee1d8eed033be986dd73cae63aabb64aa5cf954141c798d0d",
+        "score_digest": "b06dc2e892804d1ea55147ed878d11157b4e4ac3b4763537294bd1933b35cba6",
+        "seam_digest": "9f343a19e75db199af77912bf80c5b4b9f7460d93f283dccc6cae4af8dfa2e11",
+        "seams": 0,
+        "source_digest": "d3ca7cff8d0d8bdde37920eb5d5eba1046b4e4d5f7a77d87ac48bfecf49782c6"
+      },
+      "fiber_digest": "3ea2fccd08d3099a124f2fc70127e7ad867d7b88c8a275ae9e065b629015d9cd",
+      "late": 644,
+      "lock": {
+        "capital_floor_log2": 8580,
+        "capital_gt_one": true,
+        "charge": "1891/8",
+        "checkpoints": 35,
+        "class_floor_log2": [
+          8581,
+          8331
+        ],
+        "longest_ridge": [
+          32767,
+          [
+            0,
+            1,
+            32767
+          ]
+        ],
+        "mu": "1891/2048",
+        "ordered_long": 1936384,
+        "reverse_digest": "a04cb183e5acae7e95921d209970bba3eae26f09ff3d47406d54a810a739583b",
+        "score_digest": "e8b9433630ec5fa7f07a9cbf17335f8dbb6d4ab72084e6e7d8d4d9fea7a93229",
+        "seam_digest": "30f2d606c0cea069631e9de4b606d3a2840daa2bd7b35864f7625d87cab34c95",
+        "seams": 32768,
+        "source_digest": "13128d22966506eadd9847c6009a86d2fdfb8c482ebf44c76f9ceaeca2741288"
+      },
+      "native": {
+        "capital_floor_log2": -1,
+        "capital_gt_one": false,
+        "charge": "943/1024",
+        "checkpoints": 67,
+        "class_floor_log2": [
+          -1,
+          -1
+        ],
+        "longest_ridge": [
+          4,
+          [
+            18958,
+            44,
+            4
+          ]
+        ],
+        "mu": "1891/2048",
+        "ordered_long": 7544,
+        "reverse_digest": "86a7771b02a04a4fe31fb3ea8e00533d92fa2bbee5fd85f1786b20105c9811ef",
+        "score_digest": "211d085b1fc2c17554a02e37fd01fe618b8b3294f6979949df83f37794ba3164",
+        "seam_digest": "fa982051acbc4e63e2dfdb48ed8608572890aceaf006a7a83dda1921d64eb27c",
+        "seams": 0,
+        "source_digest": "0a11aa5880f2f4923f9616efe1a3a5b337f7bb244270e163f690231dfcac90fd"
+      }
+    }
+  ]
+}

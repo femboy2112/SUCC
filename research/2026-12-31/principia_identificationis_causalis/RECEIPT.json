@@ -1,0 +1,97 @@
+{
+  "acquisition": {
+    "after_target_cost": "2",
+    "before_target_cost": null,
+    "cheap": [
+      "grant",
+      "keepx"
+    ],
+    "cheap_value": "1/5",
+    "compiled_macro_birth": "1",
+    "complementarity": [
+      1,
+      1,
+      3
+    ],
+    "expensive": [
+      "stop",
+      null
+    ],
+    "gain": 1,
+    "macro_gain": 0,
+    "paid_macro_birth": "2",
+    "rank_after": 4,
+    "rank_before": 3,
+    "short": [
+      "stop",
+      null
+    ]
+  },
+  "decoder": {
+    "C": [
+      31,
+      85
+    ],
+    "collision_words": [
+      [
+        1,
+        3,
+        3
+      ],
+      [
+        2,
+        4,
+        1
+      ]
+    ],
+    "endpoint_mod27": 11,
+    "minimum_pair_precision": 2,
+    "sharp_classes": 28,
+    "universal_precision": "K-1",
+    "words": 511
+  },
+  "packet_sha256": {
+    "experiment": "8c192638c34adaf0c335b89641500bac34364b0fd5a94c562fffd950e93512d0",
+    "native_m8": "d982349fc25cd00d9993af2373a35e1d179d419c190c75bc62efc44a8f112d18",
+    "selected": "7cac2955f3a9c41f27779127da68e35b959ee201b8ebe773201a1cc9e0b0d924"
+  },
+  "scope": "finite paid operation models and retrospective chronological arithmetic charts",
+  "training": {
+    "base_rank": 3,
+    "base_risk": "1051/2346",
+    "extra": [
+      1,
+      2
+    ],
+    "price": "1/20",
+    "rows": 48,
+    "selected_rank": 25,
+    "selected_risk": "67/240"
+  },
+  "transfer7": {
+    "base_coverage": "1",
+    "base_frozen": "3183067/6421002",
+    "base_risk": "162443/338688",
+    "baseline_covered_fallback": "863034593/1444725450",
+    "paired_base": "18253909/37608726",
+    "paired_rows": 246,
+    "paired_selected": "34549/55350",
+    "rows": 336,
+    "selected_coverage": "41/56",
+    "selected_risk": "20160826877/47342655360",
+    "unpaid_both": 0
+  },
+  "transfer8": {
+    "base_coverage": "25/32",
+    "base_frozen": "57305191/114660750",
+    "base_risk": "15170767/30976500",
+    "baseline_covered_fallback": "16719776197/25798668750",
+    "paired_base": "13806919/27212818",
+    "paired_rows": 267,
+    "paired_selected": "85987/120150",
+    "rows": 480,
+    "selected_coverage": "89/160",
+    "selected_risk": "2422539503/5881075200",
+    "unpaid_both": 105
+  }
+}

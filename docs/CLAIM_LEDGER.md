@@ -1,5 +1,9 @@
 # Research claim ledger
 
+## Draft donor · PRINCIPIA DIFFERENTIALIS OBSERVATORIS, 2026-12-30
+
+[Packet and proofs](../research/2026-12-30/principia_differentialis_observatoris/README.md) · [Local claim ledger, controls and limits](../research/2026-12-30/principia_differentialis_observatoris/CLAIMS.md) · [Learning geometry proposal](../research/2026-12-30/principia_differentialis_observatoris/NOUS.md). DO-01–07: CLASSICAL / PROVED LOCAL on declared domains (first jet, joint rank/innovation, exact finite differences and retained arithmetic carry). DO-08: HYPOTHESIS, no training run. No source-rigidity or global theorem promotion.
+
 ## Main XXXII · Bibliotheca Alexandrina integration and audit, 2026-12-19
 
 Main XXXII lands the 41 research PRs #933–#973 (59 Principia packets, PR heads merged unchanged) and records an independent audit of the whole archive. **No status is promoted.** Donor files stay byte-frozen; the audit's corrections are an overlay.
@@ -3083,3 +3087,56 @@ Use the [proof, evidence and obstruction ledger](ascensio/LEDGER.md) for AG-1–
 [ASC-F6](ascensio/SUFFIX.md) gives a sharp bounded-lookback test on isolated (12, 19) suffixes. [ASC-F5](ascensio/DECK.md), [ASC-F7](ascensio/JETS.md) and [ASC-F8](ascensio/MIXING.md) obstruct fast real deck realization by the synchronized binary permutation. **PROVED LOCAL** in the exact domains of the [ledger](ascensio/LEDGER.md). The earlier selected prefix and the possibility of slow or differently matched real convergence remain open.
 
 [AS-5](ascensio/WINDOW.md) controls moving spectra in the full permutation action with sharp worst-case order under a first-moment budget. [ASC-F9](ascensio/PREFIX.md) constrains earlier ternary contact through the first repeat under the stated least-source floor. Both are PROVED LOCAL in those domains. Neither supplies a universal descent or a selected-source spectral gap. [Historical source locations](integration/ascensio/LOCATORS.md) are separate from proof status.
+
+### PRINCIPIA TRINITATIS TRIADICAE (2026-12-27)
+
+[TT-01–07](../research/2026-12-27/principia_trinitatis_triadicae/README.md) gives a scoped arithmetic chart over the unramified cubic extension of Q_3, with exact AX2 common-witness and signed carry reconstruction (PROVED LOCAL), finite Gamma conjugation (PROVED LOCAL), the sharp asymmetric Talisman exponent aperture (PROVED LOCAL), and the exact realized fixed-word Gamma seed-depth kernel (PROVED LOCAL). Scalar additive collapse and unrestricted ternary replacement of other prime masks are REFUTED by rank and legal CRT counterpairs; 3-adic ambient fixed points do not imply positive integer cycles (e.g. 1/5 for word (3)). Selected-source affordable mask/height control remains OPEN, as do Collatz, π normality and RH on the SUCC route. The packet includes proofs, finite controls and validation limitations.
+
+### PRINCIPIA EXCLUSIONIS UMBRARUM (2026-12-27)
+
+[EU-01–08](../research/2026-12-27/principia_exclusionis_umbrarum/README.md) identifies the marked cyclic return cokernel over Z[1/2] with R/(2^V−3^n); the original forcing class has order q=|2^V−3^n|/gcd(2^V−3^n,C). PROVED LOCAL: every rotation and complete integral-shape Gamma tape retains this odd denominator debt; paid raw Talisman rejection occurs first at min_{p|q} b(p,1+v_p(C)), and paid exact-gcd normalization reduces the required prime depth to one. Finite congruence solubility is equivalent to a genuine legal CRT shadow and yields an exact least seed and real separation bound. Repetition shielding and its precise removal are PROVED LOCAL. Uniform finite bank + real floor + bounded exponent alphabet + primitive word is REFUTED as sufficient ghost exclusion by an explicit arbitrary-bank high-floor family over {1,2}; the families vary with the bank/floor, not one fixed source. Selected-source adaptive admission and true integer (q=1) nontrivial cycle exclusion, nonperiodic Collatz, π normality and RH on the SUCC route remain OPEN. Stacked on TRINITATIS TRIADICAE #1146; no donor claim upgraded. The packet records exact probes and partial-checkout limitations.
+## PRINCIPIA QUARTICAE CAUSALIS · marked Klein-quartic Collatz and seven seam
+
+[Research dossier](../research/2026-12-27/principia_quarticae_causalis/README.md) · [KQC-01–09 ledger](../research/2026-12-27/principia_quarticae_causalis/CLAIMS.md) · [prime seam](../research/2026-12-27/principia_quarticae_causalis/PRIME_SEAM.md).
+
+- KQC-01–04 PROVED LOCAL / CLASSICAL inputs: exact triangle sinc deficit and separate algebraic/topological obstructions; faithful surface completion; marked modular correspondences through X(7·6ⁿ); carry-preserving first-hit inverse tree. Neither geometric closure nor a continuum of virtual histories implies Collatz termination.
+- KQC-05–07 PROVED LOCAL: paid common-word prime-sector CRT pullback; native slope character identity χ₇=χ₅χ₁₁, full pair projections and joint affine group order 46200; seven-power clock and full carry decoding under the stated interval bound. Native base-seven branch group is solvable, not the simple 168-element surface group.
+- KQC-08 PROVED LOCAL on supplied constant-precision integral lanes and admitted integer payloads: Gamma naturality and exact Talisman residue port. KQC-09 OPEN: selected-source coercivity and genuine source transfer. No global Collatz, π normality, RH or physical realization claim.
+
+## PRINCIPIA COERCIVITATIS QUARTICAE · source-marked geometric occupation and paid carry budget
+
+[Research dossier](../research/2026-12-27/principia_coercivitatis_quarticae/README.md) · [QC-01–07 ledger](../research/2026-12-27/principia_coercivitatis_quarticae/CLAIMS.md). Stacked research follow-up to #1147.
+
+- QC-01 PROVED LOCAL: marked (not quotient-invariant) upper-half-plane tilt A=y/h=1+C/(3^i x) increases exactly by 1/(3h) per accelerated arrow. A declared uniform ceiling gives strict finite altitude occupation. Genuine cycle repeated-lap and arbitrary high-altitude escape remain separate open channels.
+- QC-02–03 PROVED LOCAL: sharp odd-band modulus criterion M>floor((ceil(Rx)−1−x)/2), exact rank/endpoint full-word recovery on a known source; native 5/7/11 full-bank admission is cubic-root in band capacity instead of linear for seven alone. Gamma/Talisman paid constant-depth transport, no hidden source prediction.
+- QC-04–05 PROVED LOCAL: at most three consecutive (12,19) crossing gaps under ASC-F1–2; three cannot start before cut 111. Complete depth-24 ancestor search excludes 8708/362404 ordered pairs; 353696 survive, all 49 carry-residue pairs modulo seven represented. No actual exceptional-prefix witness.
+- QC-06–07 PROVED LOCAL: order-three seven holonomy and exact fixed-word repetition count floor((v2(E)−1)/m) for nonzero signed defect E; exact local candidate progression with all-cut signed bounds and optional paid seam. Missing actual prefix and high-altitude recurrence remain OPEN; no universal Collatz, π normality, RH or physical realization.
+
+## PRINCIPIA DIAGRAMMATUM VIRTUALIUM · marked arithmetic Ward identities and emergent poles
+
+[Research dossier](../research/2026-12-27/principia_diagrammatum_virtualium/README.md) · [DV-01–07 ledger](../research/2026-12-27/principia_diagrammatum_virtualium/CLAIMS.md) · [exact worldline](../research/2026-12-27/principia_diagrammatum_virtualium/worldline.svg). Stacked on #1150 with read-only #1148/#1149 inputs.
+
+- DV-01–02 PROVED LOCAL: marked affine retarded contraction, frame-change boundary Ward identity, localized current coboundary, positive constant-frame interval [−1,0]; exact finite raw flux relation and conditional inherited charge-sector exclusion. Frame currents are not raw occupation.
+- DV-03 PROVED LOCAL: emergent pullback pole p=−C/3ⁿ, exact binary contact and ternary recession; pullback of two terminal anchors yields affine coordinate, adelic displacement and relative 5/7/11 sign seam. Real coalescence/dispersion dichotomy uses inherited injective occupation theorem; does not exclude either survivor.
+- DV-04–05 PROVED LOCAL: finite Fourier vertex and covector conservation with legal paid binary gate, full affine frame phases and CRT dual transport; exact cyclic count and character amplitude. Naively closing shifted frames creates 23 apparent residues at the (2,3), M=23 ghost whose physical trace vanishes. Genuine finite traces are not integer cycles.
+- DV-06 PROVED LOCAL: exact native rectangular Gamma dressing and constant paid Talisman integer lanes; signed cleared anchor pair supplies endpoint residues, and QC-02's real band/rank recovers full carry. No source prediction or free payload acquisition. DV-07 OPEN: actual raw-time pole occupation, high-altitude recurrence and nonroot cycle exclusion. No physical Feynman field theory or universal mathematical conjecture inferred.
+
+### PRINCIPIA CHIRALITATIS SEPTENARIO-UNDENARIAE (2026-12-30) — CSU-01–05, CSU-R
+
+Additive draft on Ascensio main `52ae61d2`; read-only RHB #1193 at `61ec845a`. [Packet](../research/2026-12-30/principia_chiralitatis_septenario_undenariae/README.md) · [Claims](../research/2026-12-30/principia_chiralitatis_septenario_undenariae/CLAIMS.md) · [Validation](../research/2026-12-30/principia_chiralitatis_septenario_undenariae/VALIDATION.md).
+
+- CSU-01–02 PROVED LOCAL: marked actual BBP denominator atlas, native 14→21→22 carry triangle and same-rail self-similarity on its exact cylinder; uncancelled simultaneous 7/11 poles at row k=2. Rail exit 11→17 is retained.
+- CSU-03 PROVED LOCAL: four complementary CRT orientation cosets of the order-15 radix clock modulo 77; exact carry-character update and nonunit ports. Four sectors are not four distinct spectral poles.
+- CSU-04 PROVED LOCAL: mixed AB/BA center ±1 source, full signed cylinders, exact geometric 2-adic encoding; an infinite mixed-block source cannot be eventually periodic. No real/2-adic limit identification assumed.
+- CSU-05 PROVED LOCAL / REFUTED finite-only merger: arbitrary finite lag-one root-shadow family defeats mod-77 equality and even equal valuation-letter prefixes. Seven focused exact test groups and deterministic receipt; repository gates not claimed.
+- CSU-R OPEN: fixed-source all-chart signed carry pricing toward RHB recharge bound. Collatz, π normality and RH remain OPEN.
+
+
+### PRINCIPIA MATRICIS CHIRALIS FERROVIARIAE (2026-12-30) — MCF-01–07, MCF-R
+
+Additive child of CSU #1194 at `a52e517a`. [Packet](../research/2026-12-30/principia_matricis_chiralis_ferroviariae/README.md) · [Claims](../research/2026-12-30/principia_matricis_chiralis_ferroviariae/CLAIMS.md) · [Validation](../research/2026-12-30/principia_matricis_chiralis_ferroviariae/VALIDATION.md).
+
+- MCF-01–02 PROVED LOCAL: exact all-carry tape cylinder; maximal constant rail length floor((v2((2^a-3)n-1)-1)/a), root singularity separated; corrected inverse-fiber tower and typed frame rebase, chart labels qualified by parity.
+- MCF-03–04 PROVED LOCAL: homogeneous sectors (r mod2,V mod2) and full CRT phase; (+,-) cannot occur on a lone homogeneous constant rail; stripped prime-port carry cocycle K, all nonunit valuations retained, actual 7→11 sector displacement (+,-) with carry 22/21.
+- MCF-05–06 PROVED LOCAL: exact signed BBP summand ratios with symbolic radix powers, rational switch factorization and conditional real occupation envelope; two operator-valued four-sector matrices and Walsh blocks. Finite BBP weight and actual-sector shifts are endpoint gauges; nontrivial homogeneous root-step sector and residue aliases do not certify nonmerger.
+- MCF-07 / MCF-R OPEN: synchronized primitive-tick lag comparison and source-derived recharge/height bound. No Collatz, π normality or RH proof. Five exact new test groups and seven parent groups passed; receipt repeated; full repository gates not certified.

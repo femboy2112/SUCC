@@ -1,0 +1,154 @@
+{
+  "alias": [
+    {
+      "C": 5,
+      "V": 4,
+      "epoch": 0,
+      "gamma": [
+        0,
+        1,
+        5
+      ],
+      "impulses": [
+        0,
+        1,
+        2
+      ],
+      "n": 2,
+      "ports": [
+        13,
+        2
+      ],
+      "source_id": "alias-A",
+      "states": [
+        19,
+        29,
+        11
+      ],
+      "word": [
+        1,
+        3
+      ]
+    },
+    {
+      "C": 11,
+      "V": 4,
+      "epoch": 0,
+      "gamma": [
+        0,
+        1,
+        11
+      ],
+      "impulses": [
+        0,
+        1,
+        8
+      ],
+      "n": 2,
+      "ports": [
+        3,
+        8
+      ],
+      "source_id": "alias-B",
+      "states": [
+        29,
+        11,
+        17
+      ],
+      "word": [
+        3,
+        1
+      ]
+    }
+  ],
+  "gamma_precision_length_8": [
+    [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  ],
+  "literal_holdout_turns": 4608,
+  "literal_holdout_words": 384,
+  "maximum_holdout_seed_bits": 282,
+  "paid_talisman": [
+    {
+      "before_birth_rejected": true,
+      "birth": 2,
+      "depth": 1,
+      "raw_carry_residue": 2
+    },
+    {
+      "before_birth_rejected": true,
+      "birth": 7,
+      "depth": 2,
+      "raw_carry_residue": 5
+    },
+    {
+      "before_birth_rejected": true,
+      "birth": 11,
+      "depth": 3,
+      "raw_carry_residue": 5
+    },
+    {
+      "before_birth_rejected": true,
+      "birth": 61,
+      "depth": 4,
+      "raw_carry_residue": 5
+    }
+  ],
+  "quotient_checks": 4375,
+  "selected_roots_depth_8": [
+    82,
+    1767
+  ],
+  "shallow_normalized_pair": [
+    1,
+    2
+  ],
+  "sigma_family": [
+    {
+      "C": 1,
+      "V": 1,
+      "altitude_lower_bound": 1,
+      "k": 0,
+      "n": 1,
+      "source": 3,
+      "terminal": 5
+    },
+    {
+      "C": 1,
+      "V": 13,
+      "altitude_lower_bound": 2048,
+      "k": 1,
+      "n": 1,
+      "source": 13653,
+      "terminal": 5
+    },
+    {
+      "C": 1267650600228229401462406129,
+      "V": 97,
+      "altitude_lower_bound": 2361183241434822606848,
+      "k": 2,
+      "n": 13,
+      "source": 301700842854318597556215362901,
+      "terminal": 3035591
+    }
+  ],
+  "substituted_holdouts": 128
+}

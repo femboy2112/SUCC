@@ -1,0 +1,354 @@
+{
+  "cases": [
+    {
+      "I": [
+        480,
+        1544
+      ],
+      "N": 1065,
+      "X": 3072,
+      "authentic_unwrapped_sha256": "b6decba7fe720b0188c1cfa6058671305c882af4dff2e2fd4937ebdd9e69ae64",
+      "locator_period": 227046,
+      "locator_primes": [
+        3833,
+        3793
+      ],
+      "max_deleted_fraction": "1/11",
+      "max_offdiag_missing_weight": 24,
+      "off_schedule": {
+        "authentic": {
+          "charge_cross_ratio_memory": 24.946866783,
+          "completed_endpoint_sha256": "2ad0701837bb807f4e96f0b7f7e53a1b49ecdaa012a9db760110e3131467c448",
+          "completion_depth": 0,
+          "innovation": [
+            2.651321625,
+            1.370936555,
+            0.170718416,
+            0.011715164,
+            0.001301685,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "local_deficit": 1.345898188,
+          "occupied_words": 1065,
+          "raw_word_sha256": "cff7c300252296fc56dca84c8145b94e0496c6816e3d18c5631839aff396abbe",
+          "remote_increment": [
+            0.0,
+            1.280296181,
+            2.48008069,
+            2.639099337,
+            2.649558245,
+            2.650568105,
+            2.651415967,
+            2.650835393,
+            2.650995949,
+            2.6506951,
+            2.650891433
+          ],
+          "remote_memory": 24.954436401,
+          "total_deficit": 26.300334589,
+          "unwrapped_completion_carry_sha256": "eb7d324343f33160036dae60a3abf7f0005c07fca56a08c17f8ca6d4bc391253",
+          "word_sha256": "ab5e4afe91e8137ea4ba4384f10857fdf976512b9455a9bcb11f2f1bcc8eedf4"
+        },
+        "comparison": {
+          "charge_cross_ratio_memory": 25.297966542,
+          "completed_endpoint_sha256": "1059f1aea5ad56a90f01a393e8e8612bacfa24a3c386e98f8bda539ede4697af",
+          "completion_depth": 0,
+          "innovation": [
+            2.683127841,
+            1.359925618,
+            0.1345903,
+            0.014318533,
+            0.001301685,
+            0.001301685,
+            0.001301685,
+            0.001301685,
+            0.001301685,
+            0.001301685,
+            0.001301685
+          ],
+          "local_deficit": 0.996772094,
+          "occupied_words": 1065,
+          "raw_word_sha256": "bd99ab2b640ce8350f8020055b81941acb564695de02aee8867b5ee783317a44",
+          "remote_increment": [
+            0.0,
+            1.323106882,
+            2.548142328,
+            2.668442768,
+            2.681688384,
+            2.681719427,
+            2.680870983,
+            2.680545887,
+            2.679735515,
+            2.679097264,
+            2.680213059
+          ],
+          "remote_memory": 25.303562495,
+          "total_deficit": 26.300334589,
+          "unwrapped_completion_carry_sha256": "7d182915ed1c2b8b774ad39e9766b7aea2065fc4e2569fa5bac2f6a8e907fb7e",
+          "word_sha256": "21281c5e3301732a5b0f4f7d34764540fa729e1ea1f73e1d07cfcf0d15b2264e"
+        },
+        "comparison_unwrapped_sha256": "b5d782cd23697b481e058f80298622fe2fe30be615c553e3ba53008894cde3e1",
+        "controlled_memory": 27.725887222,
+        "controlled_starts": 256,
+        "d": 12,
+        "entry_complement_bits": 3907,
+        "entry_conductor_bits": 4165,
+        "entry_shift_sha256": "957051d49c511c066a4f5c7d27de33b19b518eeb1c244b5f5a76dc1f2df8d2cd",
+        "full_window_memory_floor": 5.971479232,
+        "k": 1,
+        "local_two_word_uniform": true,
+        "order": 2
+      },
+      "ports": 22,
+      "prescribed": {
+        "M": 16,
+        "complete_cells_sha256": "9e27df7cc0e6b472fe947fc476db671222bef66515fa42cfa50217c040a6ef0a",
+        "mean_log1p_charge": 0.688969941,
+        "raw_cells_sha256": "9e27df7cc0e6b472fe947fc476db671222bef66515fa42cfa50217c040a6ef0a",
+        "seam_threshold_histogram": {
+          "0": 1065
+        }
+      },
+      "weight_total": 264
+    },
+    {
+      "I": [
+        960,
+        3108
+      ],
+      "N": 2149,
+      "X": 6144,
+      "authentic_unwrapped_sha256": "b140c2924064c5891f568683f2c8ea92772be34edbcb4d097c5bbf4937992fa2",
+      "locator_period": 916804,
+      "locator_primes": [
+        7673,
+        7649
+      ],
+      "max_deleted_fraction": "1/15",
+      "max_offdiag_missing_weight": 39,
+      "off_schedule": {
+        "authentic": {
+          "charge_cross_ratio_memory": 24.936096416,
+          "completed_endpoint_sha256": "f76b726aba677a9a253006b9e91d1b123d4fe3d163f9d18dd79315f7369ded03",
+          "completion_depth": 0,
+          "innovation": [
+            2.713077952,
+            1.852818277,
+            0.311118729,
+            0.021932996,
+            0.002580352,
+            0.001290176,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "local_deficit": 0.662044004,
+          "occupied_words": 2149,
+          "raw_word_sha256": "5a10f4c2d64002d9decee833bc8ff14a485ce4746f8b76e6c78df6ecb0be578b",
+          "remote_increment": [
+            0.0,
+            0.860052037,
+            2.401881995,
+            2.690910987,
+            2.710338752,
+            2.711220231,
+            2.712773015,
+            2.712502254,
+            2.712286818,
+            2.712283759,
+            2.712012919
+          ],
+          "remote_memory": 24.936262767,
+          "total_deficit": 25.59830677,
+          "unwrapped_completion_carry_sha256": "82c177f4c2ae5b805d765cb39f9eed48a8672686a30ecb13ac2eb13759ad17ee",
+          "word_sha256": "68b9f7bd4006b71ec607e32ee2dbb6dafcbf3c93067cfa8ba74a9787bccd7b44"
+        },
+        "comparison": {
+          "charge_cross_ratio_memory": 25.61338215,
+          "completed_endpoint_sha256": "db4c38ee868de93751cca9a948130d34bb969162f5bf6d4a5efab409d3ddbbdc",
+          "completion_depth": 0,
+          "innovation": [
+            2.738784997,
+            1.557967993,
+            0.190407551,
+            0.015027357,
+            0.00169178,
+            0.001046692,
+            0.001046692,
+            0.001046692,
+            0.001046692,
+            0.001046692,
+            0.001046692
+          ],
+          "local_deficit": 0.374585616,
+          "occupied_words": 1637,
+          "raw_word_sha256": "e48a2ffc1f6b5ad6af1b860a6f3efbc66d1f8d0991f44fa4efc68bc858cd06c7",
+          "remote_increment": [
+            0.0,
+            1.180700606,
+            2.548556437,
+            2.723853143,
+            2.736994201,
+            2.737728757,
+            2.737756651,
+            2.737850002,
+            2.737701897,
+            2.737707189,
+            2.737489414
+          ],
+          "remote_memory": 25.616338296,
+          "total_deficit": 25.990923912,
+          "unwrapped_completion_carry_sha256": "5dfff199af01f34e5e6f7aa4344e4bcdd15f6fc1c81f0908a7a185eb84d522b9",
+          "word_sha256": "d47ea3e49d41fafab63f66f62f0f703f69cba0dc0910194b707b3ede87be1458"
+        },
+        "comparison_unwrapped_sha256": "428f4f3f28c354112d48805988a7a826193d4e5b7abe488bcffbb594d854d2dc",
+        "controlled_memory": 27.725887222,
+        "controlled_starts": 768,
+        "d": 12,
+        "entry_complement_bits": 7723,
+        "entry_conductor_bits": 8298,
+        "entry_shift_sha256": "8ab04fd3cb66db167a4832cc0ccdd6f0269f6330cc0c24b29b14a1991d789416",
+        "full_window_memory_floor": 9.21540628,
+        "k": 1,
+        "local_two_word_uniform": true,
+        "order": 2
+      },
+      "ports": 45,
+      "prescribed": {
+        "M": 16,
+        "complete_cells_sha256": "983f135105001d5abd26ea3fcda12adb0fdeb3e303c83b15186909d770f701c9",
+        "mean_log1p_charge": 0.68976287,
+        "raw_cells_sha256": "983f135105001d5abd26ea3fcda12adb0fdeb3e303c83b15186909d770f701c9",
+        "seam_threshold_histogram": {
+          "0": 2149
+        }
+      },
+      "weight_total": 585
+    },
+    {
+      "I": [
+        1591,
+        5136
+      ],
+      "N": 3546,
+      "X": 10240,
+      "authentic_unwrapped_sha256": "9842ef0172e3b2bf82f3fb1a6501c379d62ef0f38e29ded692555ad637e5acf5",
+      "locator_period": 2521743,
+      "locator_primes": [
+        12713,
+        12697
+      ],
+      "max_deleted_fraction": "1/34",
+      "max_offdiag_missing_weight": 28,
+      "off_schedule": {
+        "authentic": {
+          "charge_cross_ratio_memory": 24.756515609,
+          "completed_endpoint_sha256": "a2cb2166b37799f9f491b127ef596bbc156dc2c7973a1f80e01dc240fc075067",
+          "completion_depth": 0,
+          "innovation": [
+            2.741796123,
+            2.153696821,
+            0.472863443,
+            0.030493785,
+            0.002736622,
+            0.000781892,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "local_deficit": 0.341327625,
+          "occupied_words": 3546,
+          "raw_word_sha256": "a716611017692b22ba72c64622172ac686b17fa3509219a2242d3999077a97f9",
+          "remote_increment": [
+            0.0,
+            0.588048977,
+            2.268978239,
+            2.711256684,
+            2.739132725,
+            2.741037345,
+            2.741811799,
+            2.741709945,
+            2.741709945,
+            2.741224619,
+            2.741251278
+          ],
+          "remote_memory": 24.756161556,
+          "total_deficit": 25.09748918,
+          "unwrapped_completion_carry_sha256": "d36573ff4152efda50891187a03133ae9f1b95b9ad8741bda1498cc785c9b4df",
+          "word_sha256": "946a175cc2c3b9ef260ffe8c711613e133038a705393853344f97dc3e073087d"
+        },
+        "comparison": {
+          "charge_cross_ratio_memory": 25.424285285,
+          "completed_endpoint_sha256": "6f9bf283576db3064aaf1a63f27a1e2b2c1546777556886e751e7acd0a3d6805",
+          "completion_depth": 0,
+          "innovation": [
+            2.749559208,
+            1.745819035,
+            0.29529436,
+            0.022666258,
+            0.003889939,
+            0.001153317,
+            0.000762371,
+            0.000762371,
+            0.000762371,
+            0.000762371,
+            0.000762371
+          ],
+          "local_deficit": 0.253953205,
+          "occupied_words": 2522,
+          "raw_word_sha256": "b1cc3333dbfc04d2797d1c6bf54445e3f3e8ad2b56e3b195e1e5c96f6a91daa2",
+          "remote_increment": [
+            0.0,
+            1.003849991,
+            2.454285477,
+            2.727018384,
+            2.745702395,
+            2.748564082,
+            2.748885809,
+            2.749068594,
+            2.749074695,
+            2.748999445,
+            2.749046079
+          ],
+          "remote_memory": 25.424494951,
+          "total_deficit": 25.678448156,
+          "unwrapped_completion_carry_sha256": "0206b27e1375eb361c36523932abddc45d7453b3b63a33e9ca172d01eeb06a84",
+          "word_sha256": "014a740c8ffd9cb532b3ff433ab2eda2c813d5ff80ff1d6d0c1ba02ccd8fab50"
+        },
+        "comparison_unwrapped_sha256": "86d7bc8d6ca2d285a8e4ec4dff25d27b09f0648af4756d7fc474748c199f967b",
+        "controlled_memory": 27.725887222,
+        "controlled_starts": 1280,
+        "d": 12,
+        "entry_complement_bits": 12919,
+        "entry_conductor_bits": 13837,
+        "entry_shift_sha256": "3e0011cb7f0dedae5acf066e1eb4af5eaa01a8d5867bf1d56bb34e9402b84f81",
+        "full_window_memory_floor": 9.315069301,
+        "k": 1,
+        "local_two_word_uniform": true,
+        "order": 2
+      },
+      "ports": 68,
+      "prescribed": {
+        "M": 16,
+        "complete_cells_sha256": "e3aa4b6dc2f5675db8e8a9e1fd39659b370f3893a5b83f871072f1efa8c67877",
+        "mean_log1p_charge": 0.691346562,
+        "raw_cells_sha256": "e3aa4b6dc2f5675db8e8a9e1fd39659b370f3893a5b83f871072f1efa8c67877",
+        "seam_threshold_histogram": {
+          "0": 3546
+        }
+      },
+      "weight_total": 952
+    }
+  ],
+  "parent": "3c90897bc85f5c1de16e27f3f30d3e207cf7a145",
+  "scope": "finite exact arithmetic; logs descriptive; no normality result"
+}

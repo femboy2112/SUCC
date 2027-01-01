@@ -1,0 +1,7 @@
+# Provenance
+
+Direct parent #1233, e3d05b12429d731294300ec27396daeb02a2529e, research/principia-compensationis-retrogradae-2026-12-31. Parent 10-file SHA256 manifest verified; 202 carried Git blob pins authenticated before editing ledger (192 inherited pins, ten added source files and one ledger replacement). Source-matched dependency mirror, not whole checkout. Non-main stacked draft per AGENTS.md. No archived or imported theorem modified.
+
+Native dependencies: CR-01/02 terminal rebase/overlap; DP-02 exact reverse-integer suffix; AC-03 distinct-window shell count, AC-04 fixed-origin Gamma normalization, AC-05 primitive admittance; full prior Ping-Pong and RZ event tree through retrograde_zappa. New exact residue proof uses integer CRT and elementary counting; RR-03/04 explicit geometric and polynomial sums; RR-05 elementary raw growth and suffix divisibility. Namespaces 58–59 mark original accessible clocks and resonance events. RR-06 uses classical completed zeta functional equation and special values (also derived in CR-06), normalization by pi, exact local prime norms and CRT child masses; not a claim to derive analytic continuation from Collatz. No exterior physical experiment or inference from spectral analogy.
+
+Every complete raw record can be regenerated/streamed; compact deterministic digests preserve complete carry verification. Actual source, signs, caps, zero residual, primitive factorization, parent PP/RZ events, lookahead and all pair debt retained.

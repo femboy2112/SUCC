@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720">
+<title>Bipolar staircases and the seven-seam boundary</title>
+<desc>Examples of actual Collatz steps, a formal affine commutator and re-gated sibling comparison, with cycles of the two generators modulo seven.</desc>
+<defs>
+ <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#ffa36b"/></marker>
+ <marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#52d6bd"/></marker>
+ <marker id="g" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#b5c3dd"/></marker>
+ <style>text{font-family:DejaVu Sans,sans-serif;fill:#eaf0ff} .h{font-size:26px;font-weight:bold}.s{font-size:15px;fill:#afbfdb}.n{font-size:20px;font-weight:bold;text-anchor:middle}.am{fill:#ffa36b}.bm{fill:#52d6bd}.edge{fill:none;stroke-width:2.8}.panel{fill:#132136;stroke:#354663;stroke-width:1.3}.node{fill:#21354e;stroke:#8ca5cb;stroke-width:1.2}</style>
+</defs>
+<rect width="1000" height="720" fill="#0b1424"/>
+<text x="35" y="42" class="h">Bipolar stairways &amp; the seven seam</text>
+<text x="35" y="67" class="s">A: a=1, centered at −1 • B: a=2, centered at +1 • exact odd-state histories</text>
+<rect x="30" y="90" width="940" height="240" rx="14" class="panel"/>
+<text x="50" y="119" font-size="18">Switching: one expansion, two contractions</text>
+<path d="M115 200L270 152" stroke="#ffa36b" marker-end="url(#a)" class="edge"/>
+<path d="M314 152L470 186" stroke="#52d6bd" marker-end="url(#b)" class="edge"/><path d="M514 186L670 211" stroke="#52d6bd" marker-end="url(#b)" class="edge"/>
+<g class="n"><text x="90" y="207">43</text><text x="292" y="150">65</text><text x="492" y="190">49</text><text x="698" y="220">37</text></g>
+<text x="187" y="161" class="am" font-size="15">A · 1</text><text x="385" y="157" class="bm" font-size="15">B · 2</text><text x="584" y="190" class="bm" font-size="15">B · 2</text>
+<text x="762" y="160" class="s">27/32 gain</text><text x="762" y="184" class="s">Δx = −6</text>
+<path d="M50 243H950" stroke="#354663"/>
+<text x="50" y="270" font-size="16">Contraction stairs</text>
+<g class="n"><text x="235" y="298">129</text><text x="405" y="298">97</text><text x="575" y="298">73</text><text x="745" y="298">55</text></g>
+<path d="M268 291H374" stroke="#52d6bd" marker-end="url(#b)" class="edge"/><path d="M430 291H544" stroke="#52d6bd" marker-end="url(#b)" class="edge"/><path d="M600 291H714" stroke="#52d6bd" marker-end="url(#b)" class="edge"/>
+<text x="824" y="298" class="s">next A</text>
+<rect x="30" y="345" width="600" height="340" rx="14" class="panel"/>
+<text x="50" y="375" font-size="19">Lawful source-paired comparison</text>
+<text x="50" y="399" class="s">Sibling R(x)=4x+1; exponent re-gates from 2 to 4.</text>
+<g class="n"><rect x="70" y="430" width="70" height="44" rx="9" class="node"/><text x="105" y="458">17</text>
+<rect x="250" y="430" width="70" height="44" rx="9" class="node"/><text x="285" y="458">13</text>
+<rect x="490" y="430" width="70" height="44" rx="9" class="node"/><text x="525" y="458">53</text>
+<rect x="70" y="550" width="70" height="44" rx="9" class="node"/><text x="105" y="578">69</text>
+<rect x="250" y="550" width="70" height="44" rx="9" class="node"/><text x="285" y="578">26</text>
+<rect x="490" y="550" width="70" height="44" rx="9" class="node"/><text x="525" y="578">52</text></g>
+<path d="M140 452H244" stroke="#52d6bd" marker-end="url(#b)" class="edge"/><path d="M140 550L247 474" stroke="#52d6bd" marker-end="url(#b)" class="edge"/>
+<path d="M320 452H484" stroke="#b5c3dd" stroke-dasharray="7 5" marker-end="url(#g)" class="edge"/><path d="M105 474V544" stroke="#b5c3dd" stroke-dasharray="7 5" marker-end="url(#g)" class="edge"/>
+<path d="M285 550V480" stroke="#b5c3dd" marker-end="url(#g)" class="edge"/><path d="M490 572H326" stroke="#b5c3dd" marker-end="url(#g)" class="edge"/>
+<path d="M525 478V544" stroke="#ffa36b" stroke-dasharray="4 5" class="edge"/>
+<text x="179" y="443" class="bm" font-size="15">T₂</text><text x="164" y="517" class="bm" font-size="15">T₄</text>
+<text x="392" y="443" class="s">R</text><text x="114" y="515" class="s">R</text>
+<text x="335" y="529" class="s">even halves</text><text x="536" y="514" class="am" font-size="17">+1</text>
+<text x="50" y="630" class="s">Dashed arrows mark sibling relations; even arrows are forward.</text>
+<text x="50" y="653" class="s">Formal comparison uses the marked converses of the even arrows.</text>
+<rect x="645" y="345" width="325" height="340" rx="14" class="panel"/>
+<text x="665" y="375" font-size="19">Formal affine seam mod 7</text>
+<text x="665" y="412" font-size="16" class="am">R: x ↦ 4x+1 · order 3</text>
+<text x="665" y="445" font-size="17">(0 1 5) (3 6 4) (2)</text>
+<text x="665" y="485" font-size="16" class="bm">B: x ↦ 2−x · order 2</text>
+<text x="665" y="518" font-size="17">(0 2) (3 6) (4 5) (1)</text>
+<path d="M665 538H950" stroke="#354663"/>
+<text x="665" y="570" font-size="17">[R,B]: x ↦ x+1</text>
+<text x="665" y="600" font-size="17">(0 1 2 3 4 5 6)</text>
+<text x="665" y="630" class="s">Order 7 • affine group of size 42</text>
+<text x="665" y="653" class="s">Not a performed odd-state loop.</text>
+</svg>

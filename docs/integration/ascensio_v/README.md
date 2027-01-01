@@ -1,5 +1,7 @@
 # Ascensio V · Integration and acceptance
 
+[Archive acceptance](ARCHIVE.md) · [Live intake and Git pins](LIVE_INTAKE.json) · [Restart record](PROGRESS.md)
+
 [Campaign overview](../../ascensio/ASCENSIO_V.md) · [Pinned intake](intake.json) · [Reproduction](REPLAY.md) · [Previous archive](../ascensio/README.md)
 
 **Objective.** Preserve all unique research after Ascensio IV, reconcile the five active frontiers and get a clean, reproducible main. Deliver the best justified mathematics even where a global estimate stays open. This record is a plan and a frozen comparison set. No donor has been joined by this packet.
