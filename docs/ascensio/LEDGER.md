@@ -815,3 +815,23 @@ completeness as fixed-positive-origin completion using inherited
 sparse/stationary controls and same-word source alias. No
 existence/exclusion of nonrepeat, nontrivial cycle exclusion,
 selected normality or OT-08 claim. All carry retained.
+
+### 2026-12-31 — PRINCIPIA GEODAETICAE ORIGINIS
+[Manuscript](../../research/2026-12-31/principia_geodaeticae_originis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_geodaeticae_originis/CLAIMS.md).
+Exact #1228 child, pinned CA/AC cross-stack inputs. PROVED source
+rank/purchase exhaustion iff fixed positive origin on an infinite
+word; B=unspent source+canonical endpoint budget, exact purchase
+transfer and root gap B=0 or B≥4Q after first arrow. PROVED
+three-place chord budget slope 1−(P−H)/C_local; primitive
+gap E/Q=(x−1)/pair_max, raw (Q,E) fate channels, marked RZ
+product rule and diagonal. PROVED phaseful recursive Borwein
+sinc-product selectors of dyadic word cylinder and paid-grid
+rank-zero atom; independent exact rational box-CDF check.
+PROVED global/local cylinder intertwiner with ternary rank carry
+and three-word radix coherence, not product of canonical atoms.
+REFUTED unshifted plateau and atom saturation as stopping;
+signed −3 boundary alias and moving-origin sparse words preserved.
+First-hit integral series equals eventual-hit indicator; universal
+value one remains open, no Collatz or selected Fourier endpoint.
+All raw carry retained, full 27 history separately recorded.
