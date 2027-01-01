@@ -739,3 +739,25 @@ all original chronology; finite source aliases preserve reports
 not exposure. Adaptive fixed-origin upper coercivity, nontrivial
 cycle exclusion, Collatz, physical ER=EPR/gravity/dimension,
 RZ-R/RO-R/OT-08 remain OPEN. All carry retained.
+
+### 2026-12-31 — PRINCIPIA IMPEDANTIAE CAUSALIS
+[Manuscript](../../research/2026-12-31/principia_impedantiae_causalis/README.md)
+· [Claim ledger](../../research/2026-12-31/principia_impedantiae_causalis/CLAIMS.md).
+Additive #1219 child. PROVED arbitrary finite valuation language
+surjectivity, positive-source completion iff canonical residue
+stabilizes, mixed-radix source-digit quotient exhaustion; REFUTED
+finite language completeness implies fixed-integer infinite freedom
+by explicit bounded aperiodic changing word, and digit exhaustion
+implies merger. PROVED exact +1 relative response/Gamma carry and
+PP squared impedance; distinct-rank adaptive Gamma mass O_x(n^1/6),
+sharpened by two mod-6 ternary sign ranks to O_x(n^1/9), density-one
+cumulative dyadic deficit beyond any gamma<8/9 times log2 clock.
+PROVED necessary cycle rank screen, quadratic primitive exposure
+floor, complementary finite squared susceptibility on nonrepeat,
+stopped finiteness-pair fate criterion. PROVED exact response-weighted
+RZ product rule, transport/roof debts and conditional absolute s>=2
+summability, original pairs preserved. Native aliases distinguish
+source response from finite reports. OPEN incompatible fixed-source
+lower pressure, upper raw budget, adaptive escape/cycle exclusion,
+Collatz, Turing universality, physical ER=EPR, unweighted RZ-R/RO-R/
+OT-08. All carry retained.
