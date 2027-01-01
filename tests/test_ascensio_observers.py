@@ -45,6 +45,24 @@ class JointTests(unittest.TestCase):
         b = masked_family(3, ((13, 1),), {"one": 5})
         self.assertEqual(a.join(b), masked_family(3, ((11, 1), (13, 1)), {"one": 5}))
 
+    def test_refinement_keeps_all_marked_witnesses(self):
+        family = JointFamily(Context("finite fixture", "v1", "tokens"), ("q",),
+                             ((0, ("a",)), (1, ("a",)), (2, ("b",)), (3, ("a",))))
+        self.assertEqual(family.lifts(("a",)), (0, 1, 3))
+        self.assertEqual(family.lifts(("unknown",)), ())
+        with self.assertRaises(ValueError):
+            family.lifts(("a", "b"))
+        with self.assertRaises(ValueError):
+            family.refine({0: "enabled"})
+        target = {0: "enabled", 1: "unavailable", 2: "unavailable", 3: "enabled"}
+        left, right = family.refine(target)
+        self.assertEqual(left.classes, (("enabled", (0, 3)), ("unavailable", (1,))))
+        self.assertEqual(left.collision, (0, 1))
+        self.assertIsNone(right.collision)
+        for fiber in (left, right):
+            for value, worlds in fiber.classes:
+                self.assertTrue(all(target[w] == value for w in worlds))
+
 
 class GammaTests(unittest.TestCase):
     def test_original_zero_and_signed_reciprocal_boundary(self):
