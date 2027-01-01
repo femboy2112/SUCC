@@ -24167,7 +24167,7 @@
     "claim_supplements_scanned": 216,
     "registered_claim_rows": 2117,
     "registered_namespace_count": 180,
-    "source_documents_found": 6528
+    "source_documents_found": 6532
   },
   "index_scope": "CURRENT_CHECKOUT_ONLY",
   "not_a_proof_checker": true,
@@ -62004,6 +62004,18 @@
       "title": "Validation"
     },
     {
+      "path": "research/2027-01-01/fidelitatis_arithmeticae/RECONSTRUCTION.md",
+      "sha256": "18b9374c41a67b95f587a7ad2aec258fbe95a6ad78a4d7694946332870aa0f3e",
+      "size": 18544,
+      "title": "PRINCIPIA FIDELITATIS ARITHMETICAE"
+    },
+    {
+      "path": "research/2027-01-01/principia_germinis/README.md",
+      "sha256": "4d81a3042dc92d42e2c17a656cb0e353cf643208dddce745371a30dc42e9088d",
+      "size": 18059,
+      "title": "PRINCIPIA GERMINIS"
+    },
+    {
       "path": "research/rh_observer_extension/README.md",
       "sha256": "da780b8dc3d4ef6119f21a25ae257c46fce354231cd93eea84acd17a926ec9be",
       "size": 3387,
@@ -62892,6 +62904,12 @@
       "title": "VOYAGER I: universal observational trace and finite-refutation compactness"
     },
     {
+      "path": "formal/FidelitatisArithmeticae.lean",
+      "sha256": "3ec14189cf8b6183149730ad43705b903aa97965890b9427c94fcdd558ac5a7e",
+      "size": 3945,
+      "title": ""
+    },
+    {
       "path": "formal/ForgeGameCertificates.lean",
       "sha256": "14a93d89ae1e8095f5a9925ada75864236f3f11efc43f6ae4d70a3d8c6d8a0a4",
       "size": 10142,
@@ -63244,6 +63262,12 @@
       "sha256": "aa0c9df39ba2f5e7cfdccda32f54e5cfc3fec33509019d1f83998e4301ff5a3a",
       "size": 5909,
       "title": "Source-bound kernel observations"
+    },
+    {
+      "path": "formal/mathlib_bridge/Germinis.lean",
+      "sha256": "ef6b7aeac860474613bf2443abe7b7c05ebb0e7878ef735b5b1ddb225de50969",
+      "size": 12040,
+      "title": ""
     },
     {
       "path": "formal/mathlib_bridge/MasonStothersBridge.lean",
