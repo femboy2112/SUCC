@@ -11,6 +11,15 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[3]
 SOURCE = ROOT / "research/2026-12-16/principia_renormalisationis_multiclock/certificate.py"
 DEFAULT_LENGTH = Fraction(139, 100)
+DEFAULT_GAP = Fraction(1, 10**14)
+# Full length: analytic gap, reserved Schur margin, required certified
+# matrix margin, and whether the untrusted proposal uses extended precision.
+CERTIFICATES = {
+    DEFAULT_LENGTH: (DEFAULT_GAP, Fraction(1, 2 * 10**13), Fraction(438, 10**16), False),
+    Fraction(7, 5): (DEFAULT_GAP, Fraction(1, 2 * 10**13), Fraction(438, 10**16), False),
+    Fraction(147, 100): (DEFAULT_GAP, Fraction(1, 10**15), Fraction(998, 10**18), True),
+    Fraction(3, 2): (Fraction(1, 10**16), Fraction(5, 10**17), Fraction(486, 10**19), True),
+}
 
 
 def require(condition, message):
@@ -75,6 +84,8 @@ def verify(length, match_recorded):
     spec = spec_from_file_location("rm05_audit_source", SOURCE)
     donor = module_from_spec(spec)
     spec.loader.exec_module(donor)
+    gap, margin, required_margin, extended = CERTIFICATES[length]
+    donor.GAP = gap
     require(0 < length and 2 * length < donor.PERIOD, "full length leaves the periodized domain")
     bank, tail, marks = donor.deficits(length)
     source_marks = [[p, k] for p, k, _, _ in marks]
@@ -83,14 +94,14 @@ def verify(length, match_recorded):
     background = Fraction(tail.lo, donor.S)
     require(image < donor.ETA, "odd image tail exceeds its debit")
     require(background > donor.ALPHA, "insufficient high-frequency background")
-    extended = length > Fraction(7, 5)
-    margin = Fraction(1, 10**15) if extended else Fraction(1, 2 * 10**13)
-    required_margin = Fraction(998, 10**18) if extended else Fraction(438, 10**16)
     result = {
         "full_length": length, "period": donor.PERIOD, "source_marks": source_marks,
         "gamma_tail_minus_prime_budget_lower": background, "odd_image_tail_upper": image,
         "bank_count": len(bank), "reserved_schur_margin": margin,
     }
+    if gap != DEFAULT_GAP:
+        result.update(alpha=donor.ALPHA, analytic_gap_paid_in_lower_form=gap,
+                      odd_image_tail_debit=donor.ETA)
     recorded = json.loads(SOURCE.with_suffix(".json").read_text()) if match_recorded else {}
     for even in (True, False):
         parity = "even" if even else "odd"
@@ -110,7 +121,8 @@ def verify(length, match_recorded):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--full-length", type=Fraction, default=DEFAULT_LENGTH)
+    parser.add_argument("--full-length", type=Fraction, choices=CERTIFICATES,
+                        default=DEFAULT_LENGTH)
     parser.add_argument("--match-recorded", action="store_true",
                         help="Require the donor-era factor proposal and exact residual")
     args = parser.parse_args()

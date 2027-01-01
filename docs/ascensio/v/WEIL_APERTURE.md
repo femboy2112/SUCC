@@ -109,3 +109,50 @@ The larger aperture gives a smaller lower bound than the direct certificate thro
 ~~~sh
 OPENBLAS_NUM_THREADS=1 python docs/integration/ascensio_v/weil_residual.py --full-length 147/100
 ~~~
+
+## A failing lower model at full length \(3/2\)
+
+Keep the original Fourier floor $13/4$, four image rungs and target analytic gap $g=10^{-14}$. At length $3/2$, an exact rational vector in the leading 39 even deficit coordinates, with later coordinates zero, has normalized $S$-Rayleigh enclosure
+
+$$
+\left[
+-\frac{1503863969001}{79228162514264337593543950336},
+-\frac{93991497935}{4951760157141521099596496896}
+\right].
+$$
+
+Both endpoints are negative. The witness checks $S$ before subtracting a factor-verification reserve. The $g$ debit is already in its positive base $A$, as in the RM-05 lower model for $Q-gI$. The exact sign refutes positivity of this four-image lower model at the specified gap. It leaves the sign of the completed form and the availability of a different lower model open. The witness can be checked directly from its rational vector and the first 39 entries of the authenticated bank, with no floating factor proposal.
+
+The witness also tests two distinct changes at this endpoint.
+
+| Even lower model | Exact verdict for the same rational vector |
+|---|---|
+| Fifth positive image retained, original gap | Upper Rayleigh endpoint is negative and equals `-46995119721/2475880078570760549798248448`. |
+| Four images retained, gap reduced to $10^{-15}$ | Lower Rayleigh endpoint is positive and equals `74661715682991/39614081257132168796771975168`. |
+
+The fifth positive image leaves the original-gap lower-model obstruction in place. The reduced gap removes this witness. A full-matrix factor proposal with reduced gap and reserved matrix margin $10^{-15}$ failed, so this single witness supplies no positivity certificate at the reduced gap.
+
+### A positive certificate at the smaller target gap
+
+At full length $3/2$, keeping $P=6$, $\alpha=13/4$, the same three marked prime powers, four images, and the same odd debit, set the analytic gap to $g=10^{-16}$. The upper bound on the omitted odd images is $5811530282717/79228162514264337593543950336<10^{-16}$. A distinct exact directed residual computation at reserve $\delta=5\cdot10^{-17}$, with factor scale $2^{68}$ and direct integer scalar dots, verifies both parities. Both zero factors are rejected.
+
+| Parity | Dimension | Exact maximum residual row sum |
+|---|---:|---:|
+| Even | 337 | $29494397014387298990275/21778071482940061661655974875633165533184$ |
+| Odd | 340 | $86472824439840904016141/87112285931760246646623899502532662132736$ |
+
+Both residuals are below $1.4\cdot10^{-18}$. Consequently $S\succeq 4.86\cdot10^{-17} I$ for the new lower model, and $A>16/5$ gives
+
+$$
+Q(f,f)\ge \left(10^{-16}+\frac{16}{5}(4.86\cdot10^{-17})\right)\|f\|_2^2
+\ge 2.55\cdot10^{-16}\|f\|_2^2.
+$$
+
+The result covers every translated supporting interval of full length at most $3/2$ on the fixed-source finite Gamma-energy domain. The negative witness remains valid for the earlier lower model at the original gap $10^{-14}$, with either four or five positive even images. The local source estimate extends to this aperture, and cofinal positivity remains open.
+
+[Exact reduced-gap certificate receipt](../../integration/ascensio_v/weil_extension_3_2_reference.json) · [Rational original-gap witness](../../integration/ascensio_v/weil_original_gap_witness.json)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 python docs/integration/ascensio_v/weil_residual.py --full-length 3/2
+python docs/integration/ascensio_v/weil_original_gap.py docs/integration/ascensio_v/weil_original_gap_witness.json
+~~~
