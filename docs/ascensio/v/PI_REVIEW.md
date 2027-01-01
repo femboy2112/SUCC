@@ -86,7 +86,7 @@ Every schedule with \(\log(1/\delta_X)=o(\log M)\) preserves the normalized full
 
 The remaining estimate uses the original prime weights, both pair orientations, literal carry and winding, and the completed shift on the authentic source. Bound the resulting residual in a predeclared coarse aperture uniformly as the all-integer scale grows. The entropy comparison pays the partition change. Acquisition of the descendant read and asymptotic cancellation among the retained pairs remain separate obligations. [Pi workstream](PI.md)
 
-The native arithmetic replay compares exact log-prime exponent vectors in both orientations. Its radius-(1/3) controls are finite coarse apertures. At (X=1024), of 1,032 ordered residual pairs 348 share a tag and 736 lie within the aperture. Each per-start count in the replay is an exponent of its displayed prime, whose logarithm supplies the weight. The optional detail report retains the signed pair carry and raw phases used for each cut.
+The native arithmetic replay compares exact log-prime exponent vectors in both orientations. Its radius-$1/3$ controls are finite coarse apertures. At $X=1024$, of 1,032 ordered residual pairs 348 share a tag and 736 lie within the aperture. Each per-start count in the replay is an exponent of its displayed prime, whose logarithm supplies the weight. The optional detail report retains the signed pair carry and raw phases used for each cut.
 
 ~~~sh
 PYTHONPATH=. python docs/integration/ascensio_v/bbp_aperture.py --scale 1024 --tags 3
