@@ -6,6 +6,7 @@ Follow [Principia Grupporum Topologicorum](docs/ascensio/README.md) from marked 
 
 | To work on | Entry point |
 |---|---|
+| Ascensio V · The selected source | [Research plan](docs/ascensio/ASCENSIO_V.md) · [Integration sequence and pinned intake](docs/integration/ascensio_v/README.md) |
 | The architecture and executable maps | [Foundations](docs/FOUNDATIONS.md) · [Operational spine](docs/ARCHITECTURE.md) · [Observer atlas](docs/CATEGORICAL_OBSERVER_ATLAS.md) |
 | Positive integers, signed histories, real and local fields | [Affine action and lifts](docs/ascensio/AFFINE.md) · [Gamma, Talisman and CUCC](docs/ascensio/OBSERVERS.md) |
 | Harmonic analysis, Green operators and auxiliary matter models | [Representations](docs/ascensio/SPECTRUM.md) |
