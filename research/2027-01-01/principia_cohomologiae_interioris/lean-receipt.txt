@@ -1,0 +1,10 @@
+'CUCCCohomologia.exact_relative' depends on axioms: [propext, Quot.sound]
+'CUCCCohomologia.move_relative' depends on axioms: [propext, Quot.sound]
+'CUCCCohomologia.carry_reconstruction' depends on axioms: [propext, Quot.sound]
+'CUCCCohomologia.finite_exact_boundary' depends on axioms: [propext]
+'CUCCCohomologia.sew' depends on axioms: [propext, Quot.sound]
+'CUCCCohomologia.reverse' depends on axioms: [propext, Quot.sound]
+'CUCCCohomologia.elliptic_correction' depends on axioms: [propext, Quot.sound]
+'CUCCCohomologia.response_eliminate' depends on axioms: [propext, Quot.sound]
+'CUCCCohomologia.response_injective' depends on axioms: [propext, Quot.sound]
+'CUCCCohomologia.dyadic_collision' does not depend on any axioms
