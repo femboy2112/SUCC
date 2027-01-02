@@ -125,8 +125,8 @@ set_option synthInstance.maxHeartbeats 500000
 set_option maxHeartbeats 5000000
 variable {k V W Z B : Type*} [Field k]
   [AddCommGroup V] [Module k V] [FiniteDimensional k V]
-  [AddCommGroup W] [Module k W] [FiniteDimensional k W]
-  [AddCommGroup Z] [Module k Z] [FiniteDimensional k Z]
+  [AddCommGroup W] [Module k W]
+  [AddCommGroup Z] [Module k Z]
   [AddCommGroup B] [Module k B] [FiniteDimensional k B]
 
 /-- Rank of a joint observation equals primary rank plus complementary
@@ -255,7 +255,9 @@ theorem block_rank (E : V →ₗ[k] W) (S : V →ₗ[k] Z) (d : B →ₗ[k] Z) :
   change Module.finrank k (LinearMap.range E) +
       Module.finrank k (LinearMap.range (q.comp (S.domRestrict (LinearMap.ker E)))) +
       Module.finrank k (LinearMap.range d) = Module.finrank k (LinearMap.range M) at he
-  change Module.finrank k (LinearMap.range M) = _
+  change Module.finrank k (LinearMap.range M) =
+      Module.finrank k (LinearMap.range E) + Module.finrank k (LinearMap.range d) +
+      Module.finrank k (LinearMap.range (q.comp (S.domRestrict (LinearMap.ker E))))
   omega
 
 end FiniteRank
