@@ -1,0 +1,386 @@
+{
+  "actual_rational_relation_generators_checked": 1024,
+  "all_prime_rank": 172,
+  "compatible_tower_reduction_rows": 23900,
+  "duplicate_source_controls": 11659,
+  "exhaustive_color_grids": {
+    "1:2": {
+      "independent_colors": 4,
+      "prime_rank": 2
+    },
+    "1:3": {
+      "independent_colors": 9,
+      "prime_rank": 2
+    },
+    "1:5": {
+      "independent_colors": 25,
+      "prime_rank": 2
+    },
+    "1:7": {
+      "independent_colors": 49,
+      "prime_rank": 2
+    },
+    "2:2": {
+      "independent_colors": 8,
+      "prime_rank": 3
+    },
+    "2:3": {
+      "independent_colors": 27,
+      "prime_rank": 3
+    },
+    "2:5": {
+      "independent_colors": 125,
+      "prime_rank": 3
+    },
+    "2:7": {
+      "independent_colors": 343,
+      "prime_rank": 3
+    },
+    "3:2": {
+      "independent_colors": 16,
+      "prime_rank": 4
+    },
+    "3:3": {
+      "independent_colors": 81,
+      "prime_rank": 4
+    },
+    "3:5": {
+      "independent_colors": 625,
+      "prime_rank": 4
+    },
+    "3:7": {
+      "independent_colors": 2401,
+      "prime_rank": 4
+    }
+  },
+  "explicit_guard_inverse_cells": 361,
+  "exterior_rank_carry_checks": 151,
+  "independent_relation_basis_rank": 852,
+  "integral_right_inverse_rows": 172,
+  "kummer_root_action_monomial_checks": 16866,
+  "native_marks": 512,
+  "path_generators": 1024,
+  "residual_relation_checks": 32768,
+  "residual_split_checks": 5504,
+  "scope": "Actual rational Kummer path/linear-comparison transport and split residue characters, supported by number-theoretic proof. Tensor guard computations on fixed Kummer orbit module. No arbitrary actual-period relation lift, no reduction of complex periods, no proof of transcendence.",
+  "signed_winding_rows": 8192,
+  "source_locked_mutation_controls": 8,
+  "tensor_guard_cases": [
+    {
+      "degrees": [
+        1
+      ],
+      "ell": 2,
+      "full_rank": 2,
+      "rank": 2
+    },
+    {
+      "degrees": [
+        1
+      ],
+      "ell": 3,
+      "full_rank": 2,
+      "rank": 2
+    },
+    {
+      "degrees": [
+        1
+      ],
+      "ell": 5,
+      "full_rank": 2,
+      "rank": 2
+    },
+    {
+      "degrees": [
+        1
+      ],
+      "ell": 7,
+      "full_rank": 2,
+      "rank": 2
+    },
+    {
+      "degrees": [
+        1
+      ],
+      "ell": 11,
+      "full_rank": 2,
+      "rank": 2
+    },
+    {
+      "degrees": [
+        3
+      ],
+      "ell": 2,
+      "full_rank": 4,
+      "rank": 2
+    },
+    {
+      "degrees": [
+        3
+      ],
+      "ell": 3,
+      "full_rank": 4,
+      "rank": 3
+    },
+    {
+      "degrees": [
+        3
+      ],
+      "ell": 5,
+      "full_rank": 4,
+      "rank": 4
+    },
+    {
+      "degrees": [
+        3
+      ],
+      "ell": 7,
+      "full_rank": 4,
+      "rank": 4
+    },
+    {
+      "degrees": [
+        3
+      ],
+      "ell": 11,
+      "full_rank": 4,
+      "rank": 4
+    },
+    {
+      "degrees": [
+        1,
+        1
+      ],
+      "ell": 2,
+      "full_rank": 4,
+      "rank": 4
+    },
+    {
+      "degrees": [
+        1,
+        1
+      ],
+      "ell": 3,
+      "full_rank": 4,
+      "rank": 4
+    },
+    {
+      "degrees": [
+        1,
+        1
+      ],
+      "ell": 5,
+      "full_rank": 4,
+      "rank": 4
+    },
+    {
+      "degrees": [
+        1,
+        1
+      ],
+      "ell": 7,
+      "full_rank": 4,
+      "rank": 4
+    },
+    {
+      "degrees": [
+        1,
+        1
+      ],
+      "ell": 11,
+      "full_rank": 4,
+      "rank": 4
+    },
+    {
+      "degrees": [
+        2,
+        1
+      ],
+      "ell": 2,
+      "full_rank": 6,
+      "rank": 4
+    },
+    {
+      "degrees": [
+        2,
+        1
+      ],
+      "ell": 3,
+      "full_rank": 6,
+      "rank": 6
+    },
+    {
+      "degrees": [
+        2,
+        1
+      ],
+      "ell": 5,
+      "full_rank": 6,
+      "rank": 6
+    },
+    {
+      "degrees": [
+        2,
+        1
+      ],
+      "ell": 7,
+      "full_rank": 6,
+      "rank": 6
+    },
+    {
+      "degrees": [
+        2,
+        1
+      ],
+      "ell": 11,
+      "full_rank": 6,
+      "rank": 6
+    },
+    {
+      "degrees": [
+        2,
+        2
+      ],
+      "ell": 2,
+      "full_rank": 9,
+      "rank": 4
+    },
+    {
+      "degrees": [
+        2,
+        2
+      ],
+      "ell": 3,
+      "full_rank": 9,
+      "rank": 9
+    },
+    {
+      "degrees": [
+        2,
+        2
+      ],
+      "ell": 5,
+      "full_rank": 9,
+      "rank": 9
+    },
+    {
+      "degrees": [
+        2,
+        2
+      ],
+      "ell": 7,
+      "full_rank": 9,
+      "rank": 9
+    },
+    {
+      "degrees": [
+        2,
+        2
+      ],
+      "ell": 11,
+      "full_rank": 9,
+      "rank": 9
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "ell": 2,
+      "full_rank": 8,
+      "rank": 8
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "ell": 3,
+      "full_rank": 8,
+      "rank": 8
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "ell": 5,
+      "full_rank": 8,
+      "rank": 8
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "ell": 7,
+      "full_rank": 8,
+      "rank": 8
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "ell": 11,
+      "full_rank": 8,
+      "rank": 8
+    },
+    {
+      "degrees": [
+        2,
+        1,
+        1
+      ],
+      "ell": 2,
+      "full_rank": 12,
+      "rank": 8
+    },
+    {
+      "degrees": [
+        2,
+        1,
+        1
+      ],
+      "ell": 3,
+      "full_rank": 12,
+      "rank": 12
+    },
+    {
+      "degrees": [
+        2,
+        1,
+        1
+      ],
+      "ell": 5,
+      "full_rank": 12,
+      "rank": 12
+    },
+    {
+      "degrees": [
+        2,
+        1,
+        1
+      ],
+      "ell": 7,
+      "full_rank": 12,
+      "rank": 12
+    },
+    {
+      "degrees": [
+        2,
+        1,
+        1
+      ],
+      "ell": 11,
+      "full_rank": 12,
+      "rank": 12
+    }
+  ],
+  "tensor_guard_coefficient_rows": 225
+}
