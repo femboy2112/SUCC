@@ -1,0 +1,155 @@
+# PRINCIPIA DESCENSUS COMPARATIONIS — multiplicative norm, carried comparison, and discrete relation descent
+
+2027-01-01. Successor to [DISCRIMINATIONIS ARITHMETICAE](../principia_discriminationis_arithmeticae/README.md) (DA), [NULLITATIS DIFFERENTIALIS](../principia_nullitatis_differentialis/README.md) (ND), [DETERMINANTIUM REFLEXORUM](../principia_localizationis_hilbertianae/DETERMINANTIUM_REFLEXORUM.md) (DR) and [LOCALIZATIONIS HILBERTIANAE](../principia_localizationis_hilbertianae/README.md) (LH), same draft #1259 at parent 9ff7ed86c412e50c5d5b537192bf107e69909f6c.
+
+Leah's new intervention was to isolate the Pi factor and use the exact pole cancellation rather than conflate the even and odd log sums. This packet derives a true arithmetic norm relation, its preserved anti-norm operation, a native SUCC finite-difference realization of DA-03's relation test, an exact carried half-lattice comparison, and adverse controls. We distinguish descent through a **known relation** from descent through the **actual complete relation ideal**. The latter remains unpaid, as does proof of XXIX's actual comparison/leading length machinery. No historical priority for classical reflection, and no claim about external access or authorship.
+
+## DC-01. Actual pole cancellation and neutral-unit/source normalization
+
+Retain DR's H=ell²(N_{>0}), D e_n=e_n/n, F(z)=det₂(I+zD)=e^(−γz)/Gamma(1+z), entire normalized F(0)=1,F'(0)=0. The source partial products are
+
+    F_N(z) = e^(−z H_N) product_(n≤N)(1+z/n),
+    H_N = sum_(n≤N) 1/n.
+
+Use reflection R z=−z *before* projection to the diagonal. Euler reflection gives E(z)=F(z)F(−z)=sin(πz)/(πz), O(z)=F(z)/F(−z) meromorphic, with E(0)=O(0)=1. Their logarithmic derivatives are
+
+    E'/E = π cot(πz) − 1/z = −2z sum_(n≥1) 1/(n²−z²),
+    O'/O = −2γ − ψ(1+z) − ψ(1−z)
+         = 2 sum_(k≥1) ζ(2k+1) z^(2k)   (|z|<1).
+
+Here ψ=Gamma'/Gamma. The series start at z¹ and z² respectively, reproducing the rank-2 and rank-3 determinant energies. The pole in E'/E cancels because the normalized reflected meromorphic factors have matching Laurent residues; irrationality by itself does not cancel poles. This is a full-cochain rational identity termwise for E_N'/E_N and O_N'/O_N using DA-01 forms. Away from zeros/poles additional branch data is required; on the real half-pair no sign ambiguity, U=F(1/2)>0,V=F(−1/2)>0. For a general pointed nonzero meromorphic germ f=a z^r U_f, U_f(0)=1, retain the integer order r, leading coefficient a, and the unit U_f. Reflection sends (r,a,U_f) to (r,(-1)^r a,U_f(-z)); normalizing a logarithmic derivative removes r/z, not the source/leading scalar ledger. Norm/ratio square roots are unique on normalized analytic units, not necessarily on arbitrary coefficients/rings.
+
+At the actual anchors,
+
+    U=2 e^(−γ/2)/sqrt(π),   V=e^(γ/2)/sqrt(π),
+    UV=2/π,               U/V=2 e^(−γ),
+    γ=log2 − log U + log V,
+    ℓ=log(2π)=log4 − log U − log V.
+
+The coordinate change from log U,log V to γ,ℓ is invertible affine over the field containing log2, with linear determinant 2; e.g. log U=(log8−γ−ℓ)/2, log V=(log2+γ−ℓ)/2. All actual polynomial relations in either logarithmic coordinate pair are transported *bijectively* by substitution of this invertible map. This is true relation covariance, not invariance of an identical polynomial under moving points. It does not assert their algebraic independence.
+
+Paper XXIX's M contains 2πi (Tate comparison), algebraic i, and log q for positive rational q (Kummer). Therefore c=UV=2/π∈M is an actual arithmetic relation on the *multiplicative* pair. But log c=log4−ℓ is not known to lie in M; if the paper's rank theorem holds it does not. Exponentiation/logarithm is not a field homomorphism or an algebraic base change, and cannot be used to move that multiplicative relation into a logarithmic polynomial relation with coefficients in M.
+
+## DC-02. The actual norm relation and its anti-norm quotient
+
+Over a characteristic-zero field K containing c (take K=M) put A=K[u^(±1),v^(±1)], J0=(uv−c). The norm locus quotient is exactly K[u^(±1)], with the explicit comparison reducing u^i v^j to c^j u^(i−j), including negative exponents. This is a proved universal integral graph after inverting c; no reduction of the actual complex scalar or arbitrary period modulo a prime is involved.
+
+The operation T_q: u↦q u, v↦q^(-1)v for q∈K^× is an automorphism of A fixing J0, hence descends on the known norm quotient. The relative Euler difference D_-=u∂_u−v∂_v is a K-derivation with D_-(uv−c)=0 and it commutes with reduction: its value on reduced u^i v^j is (i−j)c^j u^(i−j). D_+=u∂_u+v∂_v fails since D_+(uv−c)=2uv reduces to 2c≠0. This is the first actual relation preserved by a native opposed movement; retain the full norm coordinate, do not merely suppress it.
+
+At the actual evaluation u=U,v=V, extra polynomial relations could exist. The kernel of K[u^(±1)]→K[U^(±1)] is either zero (U transcendental over K) or generated by an irreducible minimal polynomial with nonzero constant term. In the second case D_- cannot descend: applying it to a minimal polynomial P(u) gives uP'(u), nonzero at a nonzero root in characteristic zero. Equivalently a K-derivation sending U→U exists iff U is transcendental over K. Since U²=c(2e^(−γ)), this is equivalent to e^(−γ) transcending K, not to γ transcending K. We do not assert either from the constructed quotient.
+
+An explicit contrary control: take any nonzero c in K, u0=2,v0=c/2. J0 holds, and T_q preserves J0 for every q. The additional true relation u−2=0 does not survive T_3 at that point. Thus norm-quotient automorphism is not the automorphism of every evaluated comparison. The extra ideal must be tested. If one chooses q positive rational, the actual logarithmic readings transform under norm quotient coordinates by
+
+    γ_q=γ−2 log q,   ℓ_q=ℓ,
+
+with 2 log q∈M. This is a candidate fixed-relation switch for the gamma direction. At the level of actual charts the transported equation is P(γ_q+2log q,ℓ_q)=0 whenever P(γ,ℓ)=0. Invariance of the **unchanged** P would need a genuine guard/comparison-lift theorem. The known norm condition alone only proves covariance. Similarly scaling both u,v modifies the known norm coefficient c, so is not a fixed-c anti move; do not assume a second independent switch from the same norm fiber.
+
+## DC-03. Discrete-to-continuum relation lowering without differentiation oracle
+
+Let x,y be actual values, I=ker(K[X,Y]→K[x,y]), char K=0. Define τ_h P(X,Y)=P(X+h,Y) for nonzero h∈K, Δ_h=τ_h−1. For degree d, Δ_h^(d+1)P=0 and on this polynomial space
+
+    ∂_X P = (1/h) sum_(k=1)^d (-1)^(k+1) Δ_h^k P / k.
+
+Proof: finite Taylor gives τ_h=exp(h∂_X) on the degree filtration; all series truncate, so log(1+Δ_h)=h∂_X. Conversely τ_h=exp(h∂_X) finite. No limiting process, no real division by an apparent zero, no infinite memory. Denominators h and 1..d are paid; over good residue p>d and h nonzero the finite calculation works, though a universal independence conclusion is characteristic zero (e.g. X^p−X is translation-invariant over F_p).
+
+Consequently I is τ_h-stable iff ∂_X-stable. For one variable, if a proper actual relation ideal is stable under a single nonzero translation, choose nonconstant polynomial of minimal degree. Its forward difference is a nonzero smaller-degree relation, contradiction. With two independent directions (or the two coordinate translations) same proof gives I=0. One anti-direction-translation suffices for γ over K(ℓ) if the whole evaluated ideal with the other channel fixed really descends; it does not establish ℓ's independence alone. For fixed candidate P degree d in γ, even fewer assumptions suffice: evaluate the *same coefficient polynomial* at γ+jh,ℓ for j=0..d. All zero implies the specialized univariate polynomial is identically zero, by Vandermonde or finite differences. For a two-coordinate degree-d candidate use (d+1)^2 joint grid to isolate coefficients (degree bound each variable). This requires actual lawful common witnesses for those evaluations, not generating generic points.
+
+Our anti-norm q gives h=−2log q∈M; composition T_q^j exactly yields integer-clock shifts in the logarithmic coordinate chart. DC-02 proves the chart action on the norm quotient. DC-03 exactly realizes DA-03's one-rank-lowering operation using that SUCC clock if the comparison is fixed-relation equivariant. This is an equivalent sufficient descent target, not a proof of invariance. For the observed arithmetic relation ideal, transporting coefficients and the polynomial along a chart change is legal but tautological. Keeping the polynomial fixed is the decisive extra property. Distinguish it from the exact two-clock secant of DA-04, which also failed to preserve a numerical zero relation under naive limiting projection.
+
+## DC-04. Retain the actual prime carry of the Pi-norm
+
+For the *unchanged* finite determinant, write U_N=F_N(1/2),V_N=F_N(−1/2). The full pair is
+
+    U_N=e^(−H_N/2) product_(n≤N) (2n+1)/(2n),
+    V_N=e^( H_N/2) product_(n≤N) (2n−1)/(2n).
+
+Thus rational norm and shifted odd factor are
+
+    C_N=U_N V_N=(2N+1) binom(2N,N)^2 / 16^N,
+    R_N=U_N/V_N=(2N+1)e^(−H_N).
+
+The C_N identity follows by multiplying the two odd products and expanding factorials. The R_N identity telescopes exactly; intermediate cancellation preserves the two source factors for each n. Separate an exponential coordinate r∈Q (e^r) from the signed rational factor; do not take p-valuations of an exponential real number. On positive rational factors ν_p converts the two multiplicative lanes into integer coordinates (a_p,b_p). Norm/ratio gives (n_p,d_p)=(a_p+b_p,a_p−b_p), with image precisely n_p≡d_p mod 2 componentwise. Inverse (n_p+d_p)/2,(n_p−d_p)/2 integral on that image. Preserve the parity lattice even at p=2; signed rational factors also require a common sign bit because simultaneous sign reversal lies in the kernel of the multiplicative norm/ratio map. In the rational-exponential ledger, rational exponential weights are additive, no irrational p-adic evaluation. This is the actual SUCC/FUCC norm-ratio matched comparison (valuation and additive exponential ledger jointly retain source). The finite log values are exactly rational linear combinations of log positive rationals and rational trace terms. Their token kernel gives a faithful rational-linear zero test: after clearing rational denominators, a zero log token is equivalent to r+log t=0 with r∈Q,t∈Q_{>0}; if r≠0 then e^(−r) is transcendental by classical Hermite–Lindemann, so r=0,t=1. No additional assertion over M: every finite log belongs to M by its Kummer periods.
+
+Kummer's theorem / Legendre's formula gives
+
+    ν_p(C_N) = ν_p(2N+1)+2 c_p(N,N)−4N 1_(p=2),
+    ν_2(C_N) = 2 s_2(N)−4N,
+
+where c_p counts carries in N+N base p (prove using sum of floors for factorials, or digit-sum evaluation), and s_2 is the binary digit sum. For dyadic unit normalize U2_N=2^(−ν_2(C_N)) C_N. It equals (2N+1) times the square of the odd unit of binom(2N,N), so
+
+    U2_N ≡ 2N+1 mod 8
+
+because every odd integer squares to 1 mod 8. Thus C_N converges in R to 2/π but ν_2(C_N)→−∞; the raw sequence cannot converge in Q_2. Even its valuation-renormalized units cycle modulo 8 on the full chronological sequence, so no full-sequence 2-adic limit there either. Subsequence restrictions are extra marks, not permission to erase chronology. This is a concrete genuine reason a naive real-to-residue limit of our actual norm is not an arithmetic comparison.
+
+The real log tail satisfies
+
+    1/[4(N+1)] ≤ log(C_N/(2/π)) ≤ 1/[4N(1−1/(4(N+1)^2))].
+
+Indeed sum_(n>N) −log(1−1/(4n²)) lies between sum 1/(4n²) and that sum divided by 1−1/(4(N+1)^2); use integral comparison. Meanwhile the reduced dyadic denominator alone is 2^(4N−2s_2(N)). Real precision log(1/epsilon)=O(log N), raw log height ≥(4N−2s_2(N))log2. This fails the naive LH-03 smallness vs height gate; even the arithmetic-carry normalization is not an uncharged approximation. Operand graphs can reduce coefficient sizes but the volume of all added operands must be accounted for. This is a negative result for direct scalar cutoff reduction, not a general obstruction to the paper's arithmetic leading lengths.
+
+## DC-05. The exact carried half-lattice comparison and reflection/shift square
+
+Use the adjacent Gamma shift on the very same finite source. For any half-integer z∈1/2+Z, F_N(z),F(z) nonzero, with potentially negative rational sign (retain it). Direct telescoping in n gives the genuine discrete SUCC shift
+
+    F_N(z+1)/F_N(z)=e^(−H_N)(N+1+z)/(z+1),
+    F(z+1)/F(z)=e^(−γ)/(z+1).
+
+Reflection R and shift T satisfy RTR=T^(-1) on the half-grid. The exact norm/ratio square follows by putting a_N(z)=F_N(z+1)/F_N(z):
+
+    E_N(z+1)/E_N(z)=a_N(z)/a_N(−z−1)
+                   = −z(N+1+z)/[(z+1)(N−z)],
+    O_N(z+1)/O_N(z)=a_N(z)a_N(−z−1)
+                   = −e^(−2H_N)(N+1+z)(N−z)/[z(z+1)].
+
+The same source and matching boundary commute. At infinity the norm shift becomes −z/(z+1) (matching sine), ratio shift becomes −e^(−2γ)/[z(z+1)]. Every intermediate finite sign, numerator, denominator and exponential weight is preserved. Exact route equality is a true cochain cocycle on the source; it is not independent movements of arbitrary period numbers.
+
+Define γ_N*=H_N−log(N+1/2)=log2−log R_N, ℓ_N=log4−log C_N. Both are actual finite cutoff Kummer-plus-trace readings. For z=k−1/2, k∈Z, define rational signed factors g_z,q_(N,z) by
+
+    g_(−1/2)=q_(N,−1/2)=1,
+    g_(z+1)=(z+1)g_z,                g_z=Gamma(1+z)/sqrt(π),
+    q_(N,z+1)=[(N+1+z)/(N+1/2)]q_(N,z).
+
+For negative k use exact inverse products (never zero on half-grid). Therefore by the finite shift and the anchor identity,
+
+    F_N(z)=e^(−zγ_N*) sqrt(C_N/2) q_(N,z)/g_z.
+
+Sign of this expression is exactly sign of q/g. At fixed z, q_(N,z)→1 as a finite product of ratios. At z=±1/2 q=1 exactly. The finite exact comparison is visible after clearing the *paid* rational endpoint carry:
+
+    L_N(z)=log|F_N(z)|+log|g_z|−log|q_(N,z)|
+          = −zγ_N* − (ℓ_N−log2)/2.
+
+At infinity L(z)=log|F(z)|+log|g_z|=−zγ−(ℓ−log2)/2. Thus every half-grid log and every fixed finite product polynomial in those logs can be expressed in the two original coordinates with explicit known rational-log coefficients. The affine row matrix of two distinct z,z' has determinant (z−z')/2, nonzero; there is a common comparison presentation over M including any finite half-grid and the two original anchors. This is a truly source-preserving relation covariance on the entire original marked half-lattice, not just the two samples. The coefficient paths g_z,q_(N,z) are genuine rational Kummer operands. The correction at finite N is exact before taking limits, not a discarded tail. At all finite N the evaluated logs still belong to M; the actual relation ideal may vary with N and does not follow the affine row rank.
+
+For any finite collection of marked readings, add formal linear operand equations L_z+zG+(L−log2)/2=0 with unit pivot in L_z, augmented source/valuation ledger from the above q/g. Their quotient is the free polynomial algebra in G,L; after actual evaluation quotient by the actual relation ideal. At good odd primes one can reduce fixed rational matrices/operands, not the values G,L,log2 in M. This gives an explicit native counterpart of a *piece* of the fixed common operand presentation of XXIX. The original half-grid actual values are tied by these equations; independence of new transports at a fixed relation is not obtained by moving z.
+
+## DC-06. Strong hostile control: same pole cancellation and arbitrarily high hidden jets, dependent anchor
+
+A candidate proof using only reflected norm, zeros, finitely many normalized derivatives, analytic shift law, and half-grid formal rank must reject the following gauge control.
+
+For integer m≥1 set β_j=product_(1≤k≤m,k≠j) (−k²)/(j²−k²), j=1..m. Lagrange interpolation at 0 gives sum β_j j^(2r)=1 for r=0,0 for 1≤r<m. Let
+
+    h_m(z)= z−sum_(j=1)^m β_j sin(2π j z)/(2π j).
+
+Then h_m odd entire, h_m(z+1)=h_m(z)+1, h_m(z)=O(z^(2m+1)) near 0, h_m(k+1/2)=k+1/2. For arbitrary real c0 form F_c(z)=F(z)exp(c0 h_m(z)). This is entire, has the same exact zeros with multiplicities, same F(0), same jets through order 2m, same reflected norm since h_m odd, and the same form of shift law with γ_c=γ−c0. At both half anchors the multiplicative formulas hold with γ replaced by γ_c. Taking c0=2log q realizes the apparent anti-norm q-clock analytically at the half-pair, even preserving arbitrarily many paid origin derivatives and keeping the Taylor coefficients in M when q is positive rational: it is still a source mutation at the higher odd jets. By picking c0=γ or γ−ℓ one forces γ_c=0 or γ_c=ℓ respectively: obvious actual algebraic dependence of the corresponding pair. The pole cancellation and arbitrary finite jet witness still hold. This is a calibrated family of explicit adversaries, not a deformation preserving the original determinant: the higher odd jets and global growth/source generally change. Full original product fixes every factor; its all-order germ cannot be freely replaced. Even all coefficients of original normalized log Taylor expansion belong to paper's M (ζ(k), k≥2), but the actual point evaluation is not a finite algebraic field operation. The hostile family need not preserve all those coefficients. It exposes precisely the risk of mistaking finite local indistinguishability/functional shape for arithmetic identity of the actual carrier.
+
+A second independent adverse control from DA-05 remains active: original native log-height telescope converges to log2 in M yet naive local residues see infinite signal. Our actual half-grid q/g boundary products preserve that type of cancellation. They do not prove the impossibility of an extra unknown polynomial relation.
+
+## DC-07. Reconstruct XXIX with the norm quotient and discrete discriminator
+
+Source pinned: [Paper XXIX actual matching section](https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.tex#L71316), same blob 95b6aaea7ba9958efe2ca483823c6eac683bb30f rechecked, and DA-06 exact sections. In degree one, trivial/Tate rows provide two coordinates (anti-reflection character and invariant dimension). Our norm/ratio transformation on logarithmic coordinates is directly the invertible sum/detail matrix, and native forms DA-01 give the residue weights. The common half-grid q/g relations and signed shift square supply actual rational operand diagrams and base changes, not only local pole identities.
+
+* Reading: given a hypothetical nonzero P(γ,ℓ)=0 with actual M coefficients, our affine map DC-01 transports the polynomial exactly to log U,log V, and DC-05 embeds both in a fixed marked comparison diagram. The top-degree polynomial remains nonzero. Kummer corrections from q/g are actual rational logs, not arbitrary substitutions. Still needed: incorporate the actual unrelated M coefficient diagrams, integrate closed top cochains on an arithmetic energy tower with all comparison primitives and top pairing symbols. Our half-lattice is only a subdiagram.
+* Guard: paper uses a preceding hinge and a right inverse on the **same** operand kernel to spread the vanishing among the full generated coefficient room. This would give a relation-preserving family of top readings, not merely a coordinate reparametrization. DC-02's norm quotient anti action and DC-03's fixed-coefficient translation represent a candidate sufficient native realization of that guard for γ, not a claimed identification with their Galois color. We have proved actual norm covariance and fixed equations for q/g, not fixed-relation descent on the full scalar ideal.
+* Terminal/discard: use independently switchable matched slots and remove passive images only by common-input cochains. Anti Euler differentiates the norm relation to zero (proved); common Euler fails at fixed norm. The even/invariant direction must instead be observed with its actual Tate coefficient; paper's η has invariant nonzero baseline and no adjacent-switch contrast. Our norm relation is tied to the actual coefficient c, whose logarithm is not an authorized static M coefficient. For both directions need an actual comparison treatment beyond the one-dimensional anti-norm torus; DA-01 and DR-04 handle formal two-channel separation only.
+* Rank contradiction: paper claims equality of energy and leading arithmetic rank and nonincrease under reduction for its interior block B; a nonzero top tensor in residue (with density for all fixed diagrams and common selector) would contradict this. DC-04 rigorously shows why scalar cutoff reduction fails in our native dyadic prime, even after unit normalization. Fixed integral graph pivots and chargeable parity/rational boundary masks are necessary, not enough to recover the leading-length theorem. Do not reduce actual gamma, logπ, c, or arbitrary M entries as if rational.
+* Conclusion: conditional on their matching theorem, DA/DR mean-detail separation rules out every nonzero relation, and the invertible coordinate change recovers rank 2. Alternative sufficient native route for the single γ question would be actual relation-ideal stability under the rational anti-norm shift with ℓ fixed, i.e. the *unchanged* P at each legal comparison, then DC-03's finite Newton lowering. To prove both constants independent need the second direction (or equivalent full top matching). Neither conclusion is asserted independently here.
+
+This refines the earlier "undetermined or true" question: the fixed actual norm relation is now disclosed, but the arithmetic **logarithmic** relation ideal has not been shown to coincide with the freely generated coordinate chart. The paper's claimed theorem supplies exactly the kind of actual zero-reflection missing from our native construction; its correctness hasn't been independently certified in this series.
+
+## DC-08. Validation and next verdict-changing probe
+
+Run python probe.py > fresh.json and compare with receipt.json; standard library Python, exact Fraction (no approximate real or p-adic exponential substitutions). Finite checks use the source product separately from central binomial, factorial/carry identity, unit/phase, signed half-grid comparisons and route loops, norm quotient monomial reduction and anti torus clock, Newton finite log shift, high-order gauge moments, finite rational prime-token rank. The probe tests 512 native prefixes (all prime ledgers retained for the selected primes); q/g uses fixed original N, both negative and positive half-indices. A first run exposed inadvertent float creation from empty products at the neutral half-grid anchor; corrected both empty products to rational 1 before rerunning. The exact rerun is the receipt. No full Lean/SUCC test suite or general actual-period proof.
+
+Disclosed: DC-01 identities/covariance, DC-02 known norm quotient descent only, DC-03 exact discrete ideal criterion, DC-04 prime carry/limit obstruction, DC-05 common half-grid comparison, DC-06 hostile family. DC-07 conditional paper reconstruction. UNVERIFIED: source-preserving actual comparison guard, second nontrivial fixed-relation switch, leading arithmetic length equality, arbitrary coefficient-period closure. Retain the scope as a theorem/probe gap, not a claim of impossibility or final transcendence proof.
+
+Next experiment: take a fixed-degree proposed relation in γ over M(ℓ), with its finite actual coefficient diagram, and construct a common comparison lift of the anti-norm q-clock at q,q^-1 with fixed original operands and same numerical zero guard. Distinguish exact q/g unit rescaling (chart covariance) from actual coefficient-fixed descent; run against the additional relation on rational norm points, high-order gauge, finite-period and source telescope controls. Use all factorial cells and prove the associated block leading-rank/length bound with paid parity and endpoint carries. If the anti operation descends, the finite-difference minimal-degree argument settles γ over M(ℓ). For both constants, the actual invariant Tate/elliptic channel needs its own guard consistent with the norm coefficient. Do not take the easy route of redefining M to contain gamma or logc, or pretending the logarithm of every period is a period.
