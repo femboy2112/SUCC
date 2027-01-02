@@ -1,0 +1,618 @@
+{
+  "adjacent_switch_checks": 21780,
+  "chain_field_checks": 7770,
+  "cm_orientation_checks": 2624,
+  "composite_ring_exhaustions": 128,
+  "determinant_operand_checks": 600,
+  "direct_sum_cases": [
+    {
+      "depth": 1,
+      "equation_rank": 13,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 2,
+      "virtual_terminal_rank": 6,
+      "visible_source_rank": 7
+    },
+    {
+      "depth": 1,
+      "equation_rank": 13,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 3,
+      "virtual_terminal_rank": 4,
+      "visible_source_rank": 9
+    },
+    {
+      "depth": 1,
+      "equation_rank": 13,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 5,
+      "virtual_terminal_rank": 2,
+      "visible_source_rank": 11
+    },
+    {
+      "depth": 1,
+      "equation_rank": 13,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 7,
+      "virtual_terminal_rank": 1,
+      "visible_source_rank": 12
+    },
+    {
+      "depth": 1,
+      "equation_rank": 13,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 11,
+      "virtual_terminal_rank": 1,
+      "visible_source_rank": 12
+    },
+    {
+      "depth": 2,
+      "equation_rank": 26,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 2,
+      "virtual_terminal_rank": 6,
+      "visible_source_rank": 7
+    },
+    {
+      "depth": 2,
+      "equation_rank": 26,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 3,
+      "virtual_terminal_rank": 4,
+      "visible_source_rank": 9
+    },
+    {
+      "depth": 2,
+      "equation_rank": 26,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 5,
+      "virtual_terminal_rank": 2,
+      "visible_source_rank": 11
+    },
+    {
+      "depth": 2,
+      "equation_rank": 26,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 7,
+      "virtual_terminal_rank": 1,
+      "visible_source_rank": 12
+    },
+    {
+      "depth": 2,
+      "equation_rank": 26,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 11,
+      "virtual_terminal_rank": 1,
+      "visible_source_rank": 12
+    },
+    {
+      "depth": 8,
+      "equation_rank": 104,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 2,
+      "virtual_terminal_rank": 6,
+      "visible_source_rank": 7
+    },
+    {
+      "depth": 8,
+      "equation_rank": 104,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 3,
+      "virtual_terminal_rank": 4,
+      "visible_source_rank": 9
+    },
+    {
+      "depth": 8,
+      "equation_rank": 104,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 5,
+      "virtual_terminal_rank": 2,
+      "visible_source_rank": 11
+    },
+    {
+      "depth": 8,
+      "equation_rank": 104,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 7,
+      "virtual_terminal_rank": 1,
+      "visible_source_rank": 12
+    },
+    {
+      "depth": 8,
+      "equation_rank": 104,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 11,
+      "virtual_terminal_rank": 1,
+      "visible_source_rank": 12
+    },
+    {
+      "depth": 32,
+      "equation_rank": 416,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 2,
+      "virtual_terminal_rank": 6,
+      "visible_source_rank": 7
+    },
+    {
+      "depth": 32,
+      "equation_rank": 416,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 3,
+      "virtual_terminal_rank": 4,
+      "visible_source_rank": 9
+    },
+    {
+      "depth": 32,
+      "equation_rank": 416,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 5,
+      "virtual_terminal_rank": 2,
+      "visible_source_rank": 11
+    },
+    {
+      "depth": 32,
+      "equation_rank": 416,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 7,
+      "virtual_terminal_rank": 1,
+      "visible_source_rank": 12
+    },
+    {
+      "depth": 32,
+      "equation_rank": 416,
+      "kernel_dim": 13,
+      "m": 13,
+      "p": 11,
+      "virtual_terminal_rank": 1,
+      "visible_source_rank": 12
+    },
+    {
+      "depth": 1,
+      "equation_rank": 47,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 2,
+      "virtual_terminal_rank": 23,
+      "visible_source_rank": 24
+    },
+    {
+      "depth": 1,
+      "equation_rank": 47,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 3,
+      "virtual_terminal_rank": 15,
+      "visible_source_rank": 32
+    },
+    {
+      "depth": 1,
+      "equation_rank": 47,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 5,
+      "virtual_terminal_rank": 9,
+      "visible_source_rank": 38
+    },
+    {
+      "depth": 1,
+      "equation_rank": 47,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 7,
+      "virtual_terminal_rank": 6,
+      "visible_source_rank": 41
+    },
+    {
+      "depth": 1,
+      "equation_rank": 47,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 11,
+      "virtual_terminal_rank": 4,
+      "visible_source_rank": 43
+    },
+    {
+      "depth": 2,
+      "equation_rank": 94,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 2,
+      "virtual_terminal_rank": 23,
+      "visible_source_rank": 24
+    },
+    {
+      "depth": 2,
+      "equation_rank": 94,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 3,
+      "virtual_terminal_rank": 15,
+      "visible_source_rank": 32
+    },
+    {
+      "depth": 2,
+      "equation_rank": 94,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 5,
+      "virtual_terminal_rank": 9,
+      "visible_source_rank": 38
+    },
+    {
+      "depth": 2,
+      "equation_rank": 94,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 7,
+      "virtual_terminal_rank": 6,
+      "visible_source_rank": 41
+    },
+    {
+      "depth": 2,
+      "equation_rank": 94,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 11,
+      "virtual_terminal_rank": 4,
+      "visible_source_rank": 43
+    },
+    {
+      "depth": 8,
+      "equation_rank": 376,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 2,
+      "virtual_terminal_rank": 23,
+      "visible_source_rank": 24
+    },
+    {
+      "depth": 8,
+      "equation_rank": 376,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 3,
+      "virtual_terminal_rank": 15,
+      "visible_source_rank": 32
+    },
+    {
+      "depth": 8,
+      "equation_rank": 376,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 5,
+      "virtual_terminal_rank": 9,
+      "visible_source_rank": 38
+    },
+    {
+      "depth": 8,
+      "equation_rank": 376,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 7,
+      "virtual_terminal_rank": 6,
+      "visible_source_rank": 41
+    },
+    {
+      "depth": 8,
+      "equation_rank": 376,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 11,
+      "virtual_terminal_rank": 4,
+      "visible_source_rank": 43
+    },
+    {
+      "depth": 32,
+      "equation_rank": 1504,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 2,
+      "virtual_terminal_rank": 23,
+      "visible_source_rank": 24
+    },
+    {
+      "depth": 32,
+      "equation_rank": 1504,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 3,
+      "virtual_terminal_rank": 15,
+      "visible_source_rank": 32
+    },
+    {
+      "depth": 32,
+      "equation_rank": 1504,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 5,
+      "virtual_terminal_rank": 9,
+      "visible_source_rank": 38
+    },
+    {
+      "depth": 32,
+      "equation_rank": 1504,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 7,
+      "virtual_terminal_rank": 6,
+      "visible_source_rank": 41
+    },
+    {
+      "depth": 32,
+      "equation_rank": 1504,
+      "kernel_dim": 47,
+      "m": 47,
+      "p": 11,
+      "virtual_terminal_rank": 4,
+      "visible_source_rank": 43
+    },
+    {
+      "depth": 1,
+      "equation_rank": 113,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 2,
+      "virtual_terminal_rank": 56,
+      "visible_source_rank": 57
+    },
+    {
+      "depth": 1,
+      "equation_rank": 113,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 3,
+      "virtual_terminal_rank": 37,
+      "visible_source_rank": 76
+    },
+    {
+      "depth": 1,
+      "equation_rank": 113,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 5,
+      "virtual_terminal_rank": 22,
+      "visible_source_rank": 91
+    },
+    {
+      "depth": 1,
+      "equation_rank": 113,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 7,
+      "virtual_terminal_rank": 16,
+      "visible_source_rank": 97
+    },
+    {
+      "depth": 1,
+      "equation_rank": 113,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 11,
+      "virtual_terminal_rank": 10,
+      "visible_source_rank": 103
+    },
+    {
+      "depth": 2,
+      "equation_rank": 226,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 2,
+      "virtual_terminal_rank": 56,
+      "visible_source_rank": 57
+    },
+    {
+      "depth": 2,
+      "equation_rank": 226,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 3,
+      "virtual_terminal_rank": 37,
+      "visible_source_rank": 76
+    },
+    {
+      "depth": 2,
+      "equation_rank": 226,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 5,
+      "virtual_terminal_rank": 22,
+      "visible_source_rank": 91
+    },
+    {
+      "depth": 2,
+      "equation_rank": 226,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 7,
+      "virtual_terminal_rank": 16,
+      "visible_source_rank": 97
+    },
+    {
+      "depth": 2,
+      "equation_rank": 226,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 11,
+      "virtual_terminal_rank": 10,
+      "visible_source_rank": 103
+    },
+    {
+      "depth": 8,
+      "equation_rank": 904,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 2,
+      "virtual_terminal_rank": 56,
+      "visible_source_rank": 57
+    },
+    {
+      "depth": 8,
+      "equation_rank": 904,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 3,
+      "virtual_terminal_rank": 37,
+      "visible_source_rank": 76
+    },
+    {
+      "depth": 8,
+      "equation_rank": 904,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 5,
+      "virtual_terminal_rank": 22,
+      "visible_source_rank": 91
+    },
+    {
+      "depth": 8,
+      "equation_rank": 904,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 7,
+      "virtual_terminal_rank": 16,
+      "visible_source_rank": 97
+    },
+    {
+      "depth": 8,
+      "equation_rank": 904,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 11,
+      "virtual_terminal_rank": 10,
+      "visible_source_rank": 103
+    },
+    {
+      "depth": 32,
+      "equation_rank": 3616,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 2,
+      "virtual_terminal_rank": 56,
+      "visible_source_rank": 57
+    },
+    {
+      "depth": 32,
+      "equation_rank": 3616,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 3,
+      "virtual_terminal_rank": 37,
+      "visible_source_rank": 76
+    },
+    {
+      "depth": 32,
+      "equation_rank": 3616,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 5,
+      "virtual_terminal_rank": 22,
+      "visible_source_rank": 91
+    },
+    {
+      "depth": 32,
+      "equation_rank": 3616,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 7,
+      "virtual_terminal_rank": 16,
+      "visible_source_rank": 97
+    },
+    {
+      "depth": 32,
+      "equation_rank": 3616,
+      "kernel_dim": 113,
+      "m": 113,
+      "p": 11,
+      "virtual_terminal_rank": 10,
+      "visible_source_rank": 103
+    }
+  ],
+  "odd_rail_boundary_checks": 8,
+  "scope": "Finite arithmetic modules, exact rank and bounded rational controls only. Actual-period guard, density and leading rank transfer remain open.",
+  "serial_switch_counterexample": {
+    "disjoint_room_A": [
+      0,
+      1,
+      1
+    ],
+    "disjoint_room_B": [
+      0,
+      0,
+      1
+    ],
+    "first_swapped": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "last_swapped": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "original": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  "shear_controls": [
+    {
+      "approx_rank": 1,
+      "epsilon": "1/2",
+      "height_bound": 4,
+      "real_rank": 2
+    },
+    {
+      "approx_rank": 1,
+      "epsilon": "1/10",
+      "height_bound": 12,
+      "real_rank": 2
+    },
+    {
+      "approx_rank": 1,
+      "epsilon": "1/100",
+      "height_bound": 102,
+      "real_rank": 2
+    },
+    {
+      "approx_rank": 1,
+      "epsilon": "1/1000",
+      "height_bound": 1002,
+      "real_rank": 2
+    },
+    {
+      "approx_rank": 1,
+      "epsilon": "1/10000",
+      "height_bound": 10002,
+      "real_rank": 2
+    }
+  ],
+  "tail_bound_cases": 40,
+  "torsion_pairing_checks": 1210
+}

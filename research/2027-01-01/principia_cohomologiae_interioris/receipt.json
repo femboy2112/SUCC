@@ -1,0 +1,230 @@
+{
+  "actual_EC_colors": [
+    {
+      "combined_endpoint_sha256": "2943ae434d17c9e3b99a680de05b71bd3aef3c99a4e6eeebcd6d6c587b3a228c",
+      "compiler_sha256": "8bbfe0dd78bb483982b48ceeedf37d1ac28d064aa8a81b67ca6d1a428a47e5f9",
+      "det": -2,
+      "occurrence_sha256": "7e292725b38dfb5dffe82585d24ab57863fda5f33c1170a0b13f8e22b2ec8abc",
+      "occurrences": 422,
+      "p": 13,
+      "q": 17,
+      "relative_paths": 18,
+      "relative_sha256": "c06bf946764d70022fb370085c33ed2f40cd8a7fbd7c2d6ea28b073f6c4370ba",
+      "response_matrix": [
+        [
+          -1,
+          0
+        ],
+        [
+          -34,
+          2
+        ]
+      ],
+      "xi_endpoint_denominator_bits": 139
+    },
+    {
+      "combined_endpoint_sha256": "51aaf514f02aa83e2cb994d154c994261d00402fa712d1a0918403c0a434516b",
+      "compiler_sha256": "81dc505c5aade0da7e7d3fd796d7fdcb045514a07d47b9e813a4fef1f8637f32",
+      "det": -2,
+      "occurrence_sha256": "d0d5c79171df501d2c79a4659e8daf995b70c4793632eb656e830b411996431c",
+      "occurrences": 1076,
+      "p": 23,
+      "q": 29,
+      "relative_paths": 24,
+      "relative_sha256": "5e05503a7176ab26768efff46c77276c07bd18749d4311d15f4dcaa3ff82df74",
+      "response_matrix": [
+        [
+          -1,
+          0
+        ],
+        [
+          -58,
+          2
+        ]
+      ],
+      "xi_endpoint_denominator_bits": 282
+    },
+    {
+      "combined_endpoint_sha256": "85730fac10c25e19db86a53a212280a2591f0732e13625716c69b34aa83dab2d",
+      "compiler_sha256": "fa4864320b9c108317497cc80b94e04f02ce43e9e62c4eefbe253ff423a6e3b6",
+      "det": -2,
+      "occurrence_sha256": "053952cee6dfc3d0cbf4bc7a9b91457947de6f9b6d67e1fb6a922a44e99049a1",
+      "occurrences": 2206,
+      "p": 41,
+      "q": 43,
+      "relative_paths": 32,
+      "relative_sha256": "29ee54ae3128719e5ab52b3d026d43613a0f60fed5afdf3087917fa498e79f5a",
+      "response_matrix": [
+        [
+          -1,
+          0
+        ],
+        [
+          -86,
+          2
+        ]
+      ],
+      "xi_endpoint_denominator_bits": 467
+    },
+    {
+      "combined_endpoint_sha256": "19a00d47a53b6ef760f9028144ad9bb0d51458561e6c95408efd4ee2ec07fe54",
+      "compiler_sha256": "c86ff530b6e641503e6a145ad34d4b9fd8825f6682af6477b883f4d7a4dbe284",
+      "det": -2,
+      "occurrence_sha256": "fed1454e52ce9a6c7604afb401e880832a8211c54b4154c2503775f837c13237",
+      "occurrences": 3982,
+      "p": 53,
+      "q": 59,
+      "relative_paths": 38,
+      "relative_sha256": "96a8491971a0c9e32871b1c59f8e74a7084a35d0e59bb18bc2ea915b97906ef0",
+      "response_matrix": [
+        [
+          -1,
+          0
+        ],
+        [
+          -118,
+          2
+        ]
+      ],
+      "xi_endpoint_denominator_bits": 695
+    },
+    {
+      "combined_endpoint_sha256": "dc458938c6425a76ae19dafeb00f83f8d74821355c1ef94ab7ecb32fb006d9f2",
+      "compiler_sha256": "0020ca0454d84e2b269094a6c13f5c8d688d5087fb25cbcc5782a04461ea4c58",
+      "det": -2,
+      "occurrence_sha256": "ff229a1b7cb32cad1267f7806f64f88103f06c8c15c4d233c480a707272727f9",
+      "occurrences": 6924,
+      "p": 73,
+      "q": 79,
+      "relative_paths": 48,
+      "relative_sha256": "a326a9b562fae0c23b667e8f4f3c116644a9dfcb13eb01d358d5d6a5b4e7b03b",
+      "response_matrix": [
+        [
+          -1,
+          0
+        ],
+        [
+          -158,
+          2
+        ]
+      ],
+      "xi_endpoint_denominator_bits": 996
+    },
+    {
+      "combined_endpoint_sha256": "0d26ff32ede0bbf66aa3d5221280fc0a0f5a691b14405ac1c887e5dffac7cc06",
+      "compiler_sha256": "40251e1b6b26cc5bbaf6758a7bc6a9c5f05ed810b1e80ccd7b9079713f537524",
+      "det": -2,
+      "occurrence_sha256": "7ec2f9ab621099257bab3d005a7139bdaa34b46b7923b62386efd290b15fa4ef",
+      "occurrences": 11092,
+      "p": 97,
+      "q": 101,
+      "relative_paths": 56,
+      "relative_sha256": "bb33f4db532b75ccd52fac31b33c490a360257e08aa56c77025eb518cbdee005",
+      "response_matrix": [
+        [
+          -1,
+          0
+        ],
+        [
+          -202,
+          2
+        ]
+      ],
+      "xi_endpoint_denominator_bits": 1345
+    }
+  ],
+  "checks": 47897,
+  "clock_weights": [
+    496125,
+    2500470000,
+    40007520000,
+    4480842240000,
+    71693475840000,
+    10323860520960000
+  ],
+  "counts": {
+    "actual_color_determinant": 6,
+    "actual_color_gamma": 6,
+    "actual_color_xi": 6,
+    "actual_color_z": 6,
+    "actual_edge_cap_sewing": 12,
+    "actual_edge_prime_ratio": 12,
+    "actual_endpoint_cap": 12,
+    "actual_endpoint_integral_exponents": 12,
+    "actual_endpoint_prime_product": 12,
+    "actual_relative_coordinate": 216,
+    "actual_source_semilocal": 648,
+    "color_inverse": 23514,
+    "combined_endpoint_height": 6,
+    "dyadic_color_collision": 24,
+    "elliptic_cech": 1,
+    "elliptic_cech_mutant": 1,
+    "elliptic_det": 1,
+    "elliptic_numeric_diagnostic": 1,
+    "elliptic_tate_relation": 1,
+    "fast_zero_color_unit": 36,
+    "fast_zero_real_bound": 12,
+    "fresh_prime_selection": 6,
+    "mixed_det": 1,
+    "mixed_lower_block": 1,
+    "mixed_switch_nilpotent": 1,
+    "mixed_trace_baseline": 1,
+    "mixed_upper_block": 1,
+    "modular_exact_fiber_count": 13763,
+    "modular_exact_witness": 6928,
+    "native_mixed_gamma": 6,
+    "native_mixed_section": 6,
+    "occurrence_collapse": 18,
+    "receipt": 200,
+    "receipt_mutation": 1400,
+    "relative_exact_move": 200,
+    "relative_normal": 200,
+    "relative_reconstruct": 200,
+    "relative_reverse": 200,
+    "relative_sew": 200,
+    "torsion_cap_mutation": 5,
+    "torsion_exact_order": 5,
+    "torsion_local_input": 5,
+    "torsion_not_integrally_exact": 5
+  },
+  "elliptic_numeric_only": {
+    "A": "5.244115108584239620929679179782238827366",
+    "AB_plus_4pi_abs": "0.0",
+    "B": "-2.396280469471184414879844984560647756454"
+  },
+  "exact_checks": 47896,
+  "journal_sha256": "4a6dd571f3f0b2753cf003694b7f68a0c07c98f061170baf923a9272ed26f388",
+  "status": "actual geometric mixed sector; exact finite algebra; actual Galois stationarity theorem in manuscript; no general comparison zero-lift",
+  "torsion": [
+    {
+      "endpoint": 5,
+      "exact_order": 4,
+      "exponent": 4,
+      "prime": 2
+    },
+    {
+      "endpoint": 10,
+      "exact_order": 9,
+      "exponent": 9,
+      "prime": 3
+    },
+    {
+      "endpoint": 26,
+      "exact_order": 25,
+      "exponent": 25,
+      "prime": 5
+    },
+    {
+      "endpoint": 50,
+      "exact_order": 49,
+      "exponent": 49,
+      "prime": 7
+    },
+    {
+      "endpoint": 122,
+      "exact_order": 121,
+      "exponent": 121,
+      "prime": 11
+    }
+  ]
+}

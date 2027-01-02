@@ -1,0 +1,381 @@
+{
+  "counts": {
+    "actual_X_endpoint": 10,
+    "actual_Xi_square_endpoint": 10,
+    "actual_Y_endpoint": 10,
+    "actual_boundary_X_small": 10,
+    "actual_boundary_Y_small": 10,
+    "actual_compensated_null": 40,
+    "actual_escaping_unit_difference": 36,
+    "actual_fast_zero_unit": 40,
+    "actual_fixed_switch_X": 10,
+    "actual_fixed_switch_Y": 10,
+    "actual_gamma_unit": 40,
+    "actual_grid_phase": 830,
+    "actual_inverse_p_endpoint": 10,
+    "actual_log_residue_rows": 10,
+    "actual_new_xi_unit": 36,
+    "actual_phase_gauge_invariant": 40,
+    "actual_phase_loop": 40,
+    "actual_residue_image": 50,
+    "actual_sewn_cap": 20,
+    "actual_sewn_log_edge": 20,
+    "actual_xi_unit": 40,
+    "cycle_invariant": 280,
+    "duplicate_limit_actual_path": 10,
+    "duplicate_limit_actual_raw_relation": 10,
+    "duplicate_limit_unit_obstruction": 40,
+    "full_log_connection_pullback": 248,
+    "full_torus_basis_inverse": 248,
+    "fundamental_cycle": 4046,
+    "gamma_actual_forward": 1,
+    "gamma_compensated_forward": 1,
+    "gamma_reverse_retained_pin": 20,
+    "holonomy_mutant": 280,
+    "log_phase_composition": 1,
+    "log_phase_inverse": 1,
+    "log_residue_commute": 1,
+    "log_residue_nilpotent": 1,
+    "newton_exact_actual_grid": 60,
+    "original_filtered_line_untwist": 20,
+    "original_occurrence": 30,
+    "original_paired_factorial": 270,
+    "original_semilocal_integrality": 40,
+    "phase_chart_fee": 10,
+    "phase_recover": 280,
+    "prior_occurrence_digest": 8,
+    "random_actual_pullback": 250,
+    "random_chart_inverse": 250,
+    "random_torus_inverse": 250,
+    "reverse_edge_cycle": 1126,
+    "small_prime_mutant_nonzero_coeff": 4,
+    "small_prime_polynomial_mutant": 4,
+    "stationary_gauge_guard": 1,
+    "stationary_tate_guard": 1,
+    "top_grid_factorial": 270,
+    "tree_gauge_reconstruct": 280,
+    "uniform_norm_lower": 300,
+    "unit_grid_isometry": 240
+  },
+  "cutoffs": [
+    {
+      "actual_switches": [
+        {
+          "13": -17,
+          "17": -1
+        },
+        {
+          "13": 1
+        }
+      ],
+      "cap_fees_bits": [
+        185,
+        186
+      ],
+      "duplicate_gamma_raw": {
+        "13": "1",
+        "17": "-1"
+      },
+      "numeric_errors": [
+        "1.726601738e-33",
+        "3.993789105e-35",
+        "5.615672036e-26"
+      ],
+      "occurrence_count": 422,
+      "occurrence_sha256": "7e292725b38dfb5dffe82585d24ab57863fda5f33c1170a0b13f8e22b2ec8abc",
+      "p": 13,
+      "path_sha256": "ee3df776bcbf41d9e4191a9d78a828cd8c5999be5ebc25faf0c94b19210b7915",
+      "phase_chart_inf_norm": 45,
+      "q": 17,
+      "weight": 60031125
+    },
+    {
+      "actual_switches": [
+        {
+          "23": -29,
+          "29": -1
+        },
+        {
+          "23": 1
+        }
+      ],
+      "cap_fees_bits": [
+        359,
+        364
+      ],
+      "duplicate_gamma_raw": {
+        "23": "1",
+        "29": "-1"
+      },
+      "numeric_errors": [
+        "5.797618749e-56",
+        "7.980755699e-58",
+        "9.820821275e-45"
+      ],
+      "occurrence_count": 1076,
+      "occurrence_sha256": "d0d5c79171df501d2c79a4659e8daf995b70c4793632eb656e830b411996431c",
+      "p": 23,
+      "path_sha256": "d8a61718c193d543379e48f5e197bdefb50f9e51250ca02005da1c387bff9824",
+      "phase_chart_inf_norm": 84,
+      "q": 29,
+      "weight": 302556870000
+    },
+    {
+      "actual_switches": [
+        {
+          "41": -43,
+          "43": -1
+        },
+        {
+          "41": 1
+        }
+      ],
+      "cap_fees_bits": [
+        584,
+        587
+      ],
+      "duplicate_gamma_raw": {
+        "41": "1",
+        "43": "-1"
+      },
+      "numeric_errors": [
+        "3.942027351e-82",
+        "3.685544254e-84",
+        "2.147421993e-78"
+      ],
+      "occurrence_count": 2206,
+      "occurrence_sha256": "053952cee6dfc3d0cbf4bc7a9b91457947de6f9b6d67e1fb6a922a44e99049a1",
+      "p": 41,
+      "path_sha256": "e8a9eee90ea9d475f92abc4c53a796745e140eeca02ba533346bcd22dbff16b2",
+      "phase_chart_inf_norm": 131,
+      "q": 43,
+      "weight": 4840909920000
+    },
+    {
+      "actual_switches": [
+        {
+          "53": -59,
+          "59": -1
+        },
+        {
+          "53": 1
+        }
+      ],
+      "cap_fees_bits": [
+        866,
+        856
+      ],
+      "duplicate_gamma_raw": {
+        "53": "1",
+        "59": "-1"
+      },
+      "numeric_errors": [
+        "5.247203795e-112",
+        "3.589670388e-114",
+        "8.333295921e-101"
+      ],
+      "occurrence_count": 3982,
+      "occurrence_sha256": "fed1454e52ce9a6c7604afb401e880832a8211c54b4154c2503775f837c13237",
+      "p": 53,
+      "path_sha256": "a8d72b30a02a77a0246fe5610cc02d784b06ca622ea1e71910129cfb38820064",
+      "phase_chart_inf_norm": 187,
+      "q": 59,
+      "weight": 542181911040000
+    },
+    {
+      "actual_switches": [
+        {
+          "73": -79,
+          "79": -1
+        },
+        {
+          "73": 1
+        }
+      ],
+      "cap_fees_bits": [
+        1222,
+        1219
+      ],
+      "duplicate_gamma_raw": {
+        "73": "1",
+        "79": "-1"
+      },
+      "numeric_errors": [
+        "2.501287664e-149",
+        "1.281431277e-151",
+        "3.915564399e-138"
+      ],
+      "occurrence_count": 6924,
+      "occurrence_sha256": "ff229a1b7cb32cad1267f7806f64f88103f06c8c15c4d233c480a707272727f9",
+      "p": 73,
+      "path_sha256": "c269eb33004fbc901816ac68151b8faeae67c992b08777d5d35c8284cfb23caa",
+      "phase_chart_inf_norm": 258,
+      "q": 79,
+      "weight": 95424016343040000
+    },
+    {
+      "actual_switches": [
+        {
+          "97": -101,
+          "101": -1
+        },
+        {
+          "97": 1
+        }
+      ],
+      "cap_fees_bits": [
+        1636,
+        1628
+      ],
+      "duplicate_gamma_raw": {
+        "101": "-1",
+        "97": "1"
+      },
+      "numeric_errors": [
+        "2.295494319e-190",
+        "9.214542396e-193",
+        "6.626184003e-183"
+      ],
+      "occurrence_count": 11092,
+      "occurrence_sha256": "7ec2f9ab621099257bab3d005a7139bdaa34b46b7923b62386efd290b15fa4ef",
+      "p": 97,
+      "path_sha256": "47f1f982ba553270b92006f1b41aef44e693dce5a5f32ff63a480eb5a5507249",
+      "phase_chart_inf_norm": 340,
+      "q": 101,
+      "weight": 13741058353397760000
+    },
+    {
+      "actual_switches": [
+        {
+          "113": -127,
+          "127": -1
+        },
+        {
+          "113": 1
+        }
+      ],
+      "cap_fees_bits": [
+        2132,
+        2135
+      ],
+      "duplicate_gamma_raw": {
+        "113": "1",
+        "127": "-1"
+      },
+      "numeric_errors": [
+        "6.639485595e-221",
+        "8.852647461e-220",
+        "9.587042556e-213"
+      ],
+      "occurrence_count": 17260,
+      "occurrence_sha256": "51dc6324b8910b269557e50a481fe897afbfc5c7b932463cb69c32d8af579bfa",
+      "p": 113,
+      "path_sha256": "9e1e8a5ed5d4047e113c0dd92d6c546a4be81aeabae5bcd94532c03588a2e883",
+      "phase_chart_inf_norm": 434,
+      "q": 127,
+      "weight": 60460656754950144000000
+    },
+    {
+      "actual_switches": [
+        {
+          "149": -151,
+          "151": -1
+        },
+        {
+          "149": 1
+        }
+      ],
+      "cap_fees_bits": [
+        2612,
+        2615
+      ],
+      "duplicate_gamma_raw": {
+        "149": "1",
+        "151": "-1"
+      },
+      "numeric_errors": [
+        "2.213161865e-221",
+        "6.196853222e-219",
+        "0.0"
+      ],
+      "occurrence_count": 24160,
+      "occurrence_sha256": "d7a8125b4949d9a5194df617851f3d76ed952a37f192a35fdd094cf0fd69bba6",
+      "p": 149,
+      "path_sha256": "e8f4a76c38c9cbaac56f246c9b9a649ae32c0dcbe0841693c9b98545bd19114e",
+      "phase_chart_inf_norm": 524,
+      "q": 151,
+      "weight": 967370508079202304000000
+    },
+    {
+      "actual_switches": [
+        {
+          "157": -163,
+          "163": -1
+        },
+        {
+          "157": 1
+        }
+      ],
+      "cap_fees_bits": [
+        2858,
+        2868
+      ],
+      "duplicate_gamma_raw": {
+        "157": "1",
+        "163": "-1"
+      },
+      "numeric_errors": [
+        "6.639485595e-221",
+        "7.082117968e-220",
+        "8.852647461e-221"
+      ],
+      "occurrence_count": 28046,
+      "occurrence_sha256": "4f7e77febab798c0003a812b855779b214ef84abe2d7fdeefa989157130d0550",
+      "p": 157,
+      "path_sha256": "f5ee9afabd49418b19459a7c25e4e823a4433b90e72bc71b2d4275e0006462e5",
+      "phase_chart_inf_norm": 571,
+      "q": 163,
+      "weight": 15477928129267236864000000
+    },
+    {
+      "actual_switches": [
+        {
+          "199": -211,
+          "211": -1
+        },
+        {
+          "199": 1
+        }
+      ],
+      "cap_fees_bits": [
+        3860,
+        3873
+      ],
+      "duplicate_gamma_raw": {
+        "199": "1",
+        "211": "-1"
+      },
+      "numeric_errors": [
+        "2.213161865e-221",
+        "1.504950068e-218",
+        "0.0"
+      ],
+      "occurrence_count": 46454,
+      "occurrence_sha256": "9209f2bf291a732d07e0a98e2785504991654300fab765e230bfffaf91933945",
+      "p": 199,
+      "path_sha256": "fd1fa123318aeb6780543cb6f801ec45ca35d9bffa13f63d6dac8f45646f7cea",
+      "phase_chart_inf_norm": 751,
+      "q": 211,
+      "weight": 247646850068275789824000000
+    }
+  ],
+  "exact_checks": 10204,
+  "journal_sha256": "f7eaef5e0bc75d7f763fa184f7c30577114b4d7e708042cc133f3055fef7be22",
+  "numeric_diagnostics": {
+    "all_source_bounds_pass": true,
+    "chart_endpoint_checks": true,
+    "precision": 220
+  },
+  "source_occurrences": 141622,
+  "status": "actual toric log boundary; uniform finite-degree phase probes; mixed terminal arithmetic guard OPEN"
+}

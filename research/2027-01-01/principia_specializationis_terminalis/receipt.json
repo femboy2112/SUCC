@@ -1,0 +1,275 @@
+{
+  "counts": {
+    "actual_color_g_operator": 8,
+    "actual_color_ideal": 400,
+    "actual_color_xi_operator": 8,
+    "actual_endpoint_product": 16,
+    "actual_occurrence_replay": 24,
+    "actual_sewn_cap": 16,
+    "actual_sewn_ratio": 16,
+    "actual_tensor_top": 1154,
+    "all_color_zero": 400,
+    "compensated_color_decay": 24,
+    "compensated_real_bound": 8,
+    "compensated_residue_zero": 24,
+    "coordinate_probe": 833,
+    "dual_norm_residual": 236,
+    "dual_norm_witness": 500,
+    "escaping_support_color": 40,
+    "escaping_support_projection": 40,
+    "filtration_original_line": 16,
+    "filtration_projective_loss": 14,
+    "gamma_not_Cauchy": 21,
+    "horizontal_gauge": 1,
+    "horizontal_inverse": 1,
+    "independent_top_polynomial": 44,
+    "jet_exact": 16,
+    "native_actual_Gamma": 1,
+    "native_gamma_color_unit": 24,
+    "native_source_color": 8,
+    "native_xi_color_unit": 24,
+    "positive_Gamma": 1,
+    "positive_reverse_virtual": 8,
+    "rail_content_retained": 16,
+    "rail_real_bound": 16,
+    "same_form_distinct_rails": 40,
+    "source_paired_tensor": 24,
+    "source_semilocal_integral": 24,
+    "stationary_mixed_det": 1,
+    "stationary_tate_det": 1,
+    "stationary_wedge": 1,
+    "top_factorial_content": 130,
+    "top_factorial_unit": 134,
+    "xi_new_prime_carry": 21
+  },
+  "cutoffs": [
+    {
+      "g_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "inverse_gain_lower_bound_bits_for_new_rail": 33,
+      "occurrence_sha256": "7e292725b38dfb5dffe82585d24ab57863fda5f33c1170a0b13f8e22b2ec8abc",
+      "occurrences": 422,
+      "p": 13,
+      "path_sha256": "46e1c7b307120688be295d1faaf22c2e7999277c56ea98684c0abcc93a0acec8",
+      "q": 17,
+      "strong_matrix_error_numeric": "6.19149259408e-31",
+      "weight": 496125,
+      "weighted_error_numeric": "3.07175426324e-25",
+      "xi_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "xi_endpoint_denominator_bits": 139
+    },
+    {
+      "g_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "inverse_gain_lower_bound_bits_for_new_rail": 57,
+      "occurrence_sha256": "d0d5c79171df501d2c79a4659e8daf995b70c4793632eb656e830b411996431c",
+      "occurrences": 1076,
+      "p": 23,
+      "path_sha256": "412d4bd017fcc4e0a0de802ecdb42dfb2d798b3e00beb340edbba22596a1e0cb",
+      "q": 29,
+      "strong_matrix_error_numeric": "2.0780909435e-53",
+      "weight": 2500470000,
+      "weighted_error_numeric": "5.19620406149e-44",
+      "xi_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "xi_endpoint_denominator_bits": 282
+    },
+    {
+      "g_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "inverse_gain_lower_bound_bits_for_new_rail": 85,
+      "occurrence_sha256": "053952cee6dfc3d0cbf4bc7a9b91457947de6f9b6d67e1fb6a922a44e99049a1",
+      "occurrences": 2206,
+      "p": 41,
+      "path_sha256": "4fe27bc6e983d56ae12aaa6dfbac1e4350110fcfdc6641bc6bcce2a698cf9556",
+      "q": 43,
+      "strong_matrix_error_numeric": "1.41272401061e-79",
+      "weight": 40007520000,
+      "weighted_error_numeric": "5.65195841091e-69",
+      "xi_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "xi_endpoint_denominator_bits": 467
+    },
+    {
+      "g_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "inverse_gain_lower_bound_bits_for_new_rail": 117,
+      "occurrence_sha256": "fed1454e52ce9a6c7604afb401e880832a8211c54b4154c2503775f837c13237",
+      "occurrences": 3982,
+      "p": 53,
+      "path_sha256": "0f323b46f53adc280c4170a92c7b6d6223dc975d9859d7c9953426f97c4ec465",
+      "q": 59,
+      "strong_matrix_error_numeric": "1.88029108184e-109",
+      "weight": 4480842240000,
+      "weighted_error_numeric": "8.425287703e-97",
+      "xi_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "xi_endpoint_denominator_bits": 695
+    },
+    {
+      "g_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "inverse_gain_lower_bound_bits_for_new_rail": 157,
+      "occurrence_sha256": "ff229a1b7cb32cad1267f7806f64f88103f06c8c15c4d233c480a707272727f9",
+      "occurrences": 6924,
+      "p": 73,
+      "path_sha256": "15a2bda4a51a9238d95343671d23b2660a2964767edd440332543dc8f10eba80",
+      "q": 79,
+      "strong_matrix_error_numeric": "8.96260822543e-147",
+      "weight": 71693475840000,
+      "weighted_error_numeric": "6.42560536273e-133",
+      "xi_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "xi_endpoint_denominator_bits": 996
+    },
+    {
+      "g_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "inverse_gain_lower_bound_bits_for_new_rail": 201,
+      "occurrence_sha256": "7ec2f9ab621099257bab3d005a7139bdaa34b46b7923b62386efd290b15fa4ef",
+      "occurrences": 11092,
+      "p": 97,
+      "path_sha256": "9271afeca84759a15deceec69fee59db80c452ea89fb9784042ffde52f18f8dc",
+      "q": 101,
+      "strong_matrix_error_numeric": "8.22489880308e-188",
+      "weight": 10323860520960000,
+      "weighted_error_numeric": "8.49127080421e-172",
+      "xi_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "xi_endpoint_denominator_bits": 1345
+    },
+    {
+      "g_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "inverse_gain_lower_bound_bits_for_new_rail": 253,
+      "occurrence_sha256": "51dc6324b8910b269557e50a481fe897afbfc5c7b932463cb69c32d8af579bfa",
+      "occurrences": 17260,
+      "p": 113,
+      "path_sha256": "b4718ada5bd79f13e6c1be08c24bca9eb15652a04caefac9f97bc786b1d6c2c6",
+      "q": 127,
+      "strong_matrix_error_numeric": "3.03913503451e-217",
+      "weight": 4129544208384000000,
+      "weighted_error_numeric": "1.25502424802e-198",
+      "xi_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "xi_endpoint_denominator_bits": 1776
+    },
+    {
+      "g_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "inverse_gain_lower_bound_bits_for_new_rail": 301,
+      "occurrence_sha256": "d7a8125b4949d9a5194df617851f3d76ed952a37f192a35fdd094cf0fd69bba6",
+      "occurrences": 24160,
+      "p": 149,
+      "path_sha256": "7adef1bb8d68583cdf9daaabfea764e6db36c38218867155ad748e0f5c3ea540",
+      "q": 151,
+      "strong_matrix_error_numeric": "2.08138711712e-216",
+      "weight": 66072707334144000000,
+      "weighted_error_numeric": "1.37522881838e-196",
+      "xi_color_valuation": {
+        "3": 0,
+        "5": 0,
+        "7": 0
+      },
+      "xi_endpoint_denominator_bits": 2186
+    }
+  ],
+  "exact_checks": 4334,
+  "journal_sha256": "cb1dfb4fda5e18212c37b0261b478178d412ea8af9773f95662ddfdc5e4e659f",
+  "numeric_diagnostics": {
+    "all_EC_bounds_pass": true,
+    "matrix_entries": 256,
+    "precision": 220,
+    "reverse_tail_error": "0.0"
+  },
+  "paired_top_sha256": "f6854c9927c94ad3d397d5341d64b742ca63ba528aed08459d4d900945395add",
+  "positive_controls": [
+    {
+      "amount": "105/827240261886336764177",
+      "exact_color_valuation": 1,
+      "q": 17
+    },
+    {
+      "amount": "11025/2567686153161211134561828214731016126483469",
+      "exact_color_valuation": 2,
+      "q": 29
+    },
+    {
+      "amount": "1157625/17343773367030267519903781288812032158308062539012091953077767198995507",
+      "exact_color_valuation": 3,
+      "q": 43
+    },
+    {
+      "amount": "121550625/302182066535432255614734701333399524449282910532282724655138380663835618264136459996754463358299552427939",
+      "exact_color_valuation": 4,
+      "q": 59
+    },
+    {
+      "amount": "12762815625/817598737071050959409276229318696698168591900537987468276932073768901912096673342793217657607316423968313726492566673678273923566086786121551339775919",
+      "exact_color_valuation": 5,
+      "q": 79
+    },
+    {
+      "amount": "1340095640625/27318619677157413541998666579156061420147177666088128046591030596082725294498066722338505744902120368830900788923839991099564447458450075226030128555294655577015766113909738825769262480452415909200510101",
+      "exact_color_valuation": 6,
+      "q": 101
+    },
+    {
+      "amount": "140710042265625/1524307411995722575380934996670428710537817339549256899727383476361328976611532940321430596810311504804037382552628432694868152127396263371970621168709246920726181681678186641950136807646207344177850033058330590246617345554648137787398131199204207457762569572798431103",
+      "exact_color_valuation": 7,
+      "q": 127
+    },
+    {
+      "amount": "14774554437890625/106052043496071499735831566954718304765459040262881110224900478811222093599033956448433151877129031053519436310600101611632841544946623711143948965996923024276315000947869928229937396755632672310514720793233488375411768898242159416711803889551159085613230098174364861749921435766094304044387306767834367164467859874056935014210151",
+      "exact_color_valuation": 8,
+      "q": 151
+    }
+  ],
+  "status": "strong real comparison, actual color completion and fixed Tate sector; full arithmetic terminal zero-lift OPEN"
+}

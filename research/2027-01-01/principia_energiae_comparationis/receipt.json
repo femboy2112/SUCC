@@ -1,0 +1,142 @@
+{
+  "binet_65_digits": [
+    {
+      "N": 3,
+      "m": 2,
+      "signed_gamma": "4.908302153e-6",
+      "signed_log2pi": "-6.057131314e-6"
+    },
+    {
+      "N": 4,
+      "m": 3,
+      "signed_gamma": "-5.737391382e-8",
+      "signed_log2pi": "6.700278727e-8"
+    },
+    {
+      "N": 5,
+      "m": 4,
+      "signed_gamma": "7.007126003e-10",
+      "signed_log2pi": "-7.92340797e-10"
+    }
+  ],
+  "diagnostics_170_digits": [
+    {
+      "N": 2,
+      "gamma_abs": "5.034546148e-5",
+      "gamma_log2pi_bound": "1/16",
+      "log2pi_abs": "4.250302193e-5",
+      "zeta_bound": "0.24691358",
+      "zeta_prime_2_abs": "9.907703826e-5"
+    },
+    {
+      "N": 3,
+      "gamma_abs": "5.351189284e-7",
+      "gamma_log2pi_bound": "1/64",
+      "log2pi_abs": "4.74973984e-7",
+      "zeta_bound": "0.027434842",
+      "zeta_prime_2_abs": "7.973795305e-7"
+    },
+    {
+      "N": 4,
+      "gamma_abs": "6.204373938e-9",
+      "gamma_log2pi_bound": "1/256",
+      "log2pi_abs": "5.658113024e-9",
+      "zeta_bound": "0.0030483158",
+      "zeta_prime_2_abs": "7.765012403e-9"
+    },
+    {
+      "N": 5,
+      "gamma_abs": "7.504497547e-11",
+      "gamma_log2pi_bound": "1/1024",
+      "log2pi_abs": "6.961206493e-11",
+      "zeta_bound": "0.00033870176",
+      "zeta_prime_2_abs": "8.319212681e-11"
+    },
+    {
+      "N": 8,
+      "gamma_abs": "1.497749467e-16",
+      "gamma_log2pi_bound": "1/65536",
+      "log2pi_abs": "1.427001752e-16",
+      "zeta_bound": "4.6461146e-7",
+      "zeta_prime_2_abs": "1.339817792e-16"
+    },
+    {
+      "N": 9,
+      "gamma_abs": "1.928514431e-18",
+      "gamma_log2pi_bound": "1/262144",
+      "log2pi_abs": "1.846873597e-18",
+      "zeta_bound": "5.1623496e-8",
+      "zeta_prime_2_abs": "1.648915559e-18"
+    },
+    {
+      "N": 16,
+      "gamma_abs": "1.299382315e-31",
+      "gamma_log2pi_bound": "2.3283064e-10",
+      "log2pi_abs": "1.267519893e-31",
+      "zeta_bound": "1.0793191e-14",
+      "zeta_prime_2_abs": "9.316655833e-32"
+    },
+    {
+      "N": 27,
+      "gamma_abs": "3.198120936e-52",
+      "gamma_log2pi_bound": "5.5511151e-17",
+      "log2pi_abs": "3.150911263e-52",
+      "zeta_bound": "3.4393965e-25",
+      "zeta_prime_2_abs": "2.062791037e-52"
+    },
+    {
+      "N": 32,
+      "gamma_abs": "1.421550559e-61",
+      "gamma_log2pi_bound": "5.4210109e-20",
+      "log2pi_abs": "1.403780746e-61",
+      "zeta_bound": "5.8246481e-30",
+      "zeta_prime_2_abs": "8.936853567e-62"
+    },
+    {
+      "N": 64,
+      "gamma_abs": "2.441376473e-121",
+      "gamma_log2pi_bound": "2.9387359e-39",
+      "log2pi_abs": "2.425966664e-121",
+      "zeta_bound": "1.6963263e-60",
+      "zeta_prime_2_abs": "1.427333771e-121"
+    },
+    {
+      "N": 81,
+      "gamma_abs": "4.644225074e-153",
+      "gamma_log2pi_bound": "1.7105694e-49",
+      "log2pi_abs": "4.621015183e-153",
+      "zeta_bound": "1.017154e-76",
+      "zeta_prime_2_abs": "2.672363306e-153"
+    }
+  ],
+  "exact_checks": {
+    "bernoulli_control": 164,
+    "birth_transport": 117,
+    "boundary_square": 30,
+    "local_coefficients": 16674,
+    "native_unit_mutants": 3,
+    "prime_history": 858,
+    "rank_birth": 20,
+    "reflected_form": 78,
+    "spectator_polynomial": 1500,
+    "tensor": 1152
+  },
+  "native_unit_mutants": [
+    {
+      "3_cleared_residue": 2,
+      "N": 4,
+      "term_abs": "7.22480542732e-9"
+    },
+    {
+      "3_cleared_residue": 2,
+      "N": 16,
+      "term_abs": "1.45051006994e-31"
+    },
+    {
+      "3_cleared_residue": 2,
+      "N": 64,
+      "term_abs": "2.6977412652e-121"
+    }
+  ],
+  "scope": "Exact rational/prime/coefficient checks; numeric diagnostics not certified intervals. Proof error bounds analytic. No actual arithmetic energy comparison or full CI."
+}

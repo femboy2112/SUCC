@@ -1,0 +1,12 @@
+'CUCCDegeneratio.unchart_chart' depends on axioms: [propext, Quot.sound]
+'CUCCDegeneratio.chart_unchart' depends on axioms: [propext, Quot.sound]
+'CUCCDegeneratio.first_switch' depends on axioms: [propext]
+'CUCCDegeneratio.second_switch' depends on axioms: [propext]
+'CUCCDegeneratio.doubled_residue' depends on axioms: [propext]
+'CUCCDegeneratio.triangle_invariant' depends on axioms: [propext, Quot.sound]
+'CUCCDegeneratio.split_rejoin' depends on axioms: [propext, Quot.sound]
+'CUCCDegeneratio.phase_defect_invariant' depends on axioms: [propext, Quot.sound]
+'CUCCDegeneratio.gauge_commute' depends on axioms: [propext, Quot.sound]
+'CUCCDegeneratio.color_invariant' depends on axioms: [propext, Quot.sound]
+'CUCCDegeneratio.gamma_pin' depends on axioms: [propext, Quot.sound]
+'CUCCDegeneratio.unit_not_zero' does not depend on any axioms

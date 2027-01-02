@@ -1,0 +1,82 @@
+{
+  "asymptotic_diagnostics": [
+    [
+      "0.2",
+      1,
+      "-0.887337841901939"
+    ],
+    [
+      "0.2",
+      2,
+      "-1.20847258240052"
+    ],
+    [
+      "0.2",
+      3,
+      "-0.735038666561583"
+    ],
+    [
+      "0.15",
+      1,
+      "-0.881794461385841"
+    ],
+    [
+      "0.15",
+      2,
+      "-1.57434090642671"
+    ],
+    [
+      "0.15",
+      3,
+      "-3.41917371559003"
+    ],
+    [
+      "0.1",
+      1,
+      "-0.791657554445113"
+    ],
+    [
+      "0.1",
+      2,
+      "-1.46014229023277"
+    ],
+    [
+      "0.1",
+      3,
+      "-3.9867744114457"
+    ]
+  ],
+  "central_integral_error": "7.5232e-37",
+  "cochain_basis_cases": 314,
+  "finite_rational_residue_checks": 320,
+  "first_birth_unit_mutations": 64,
+  "fixed_external_scalar_checks": 1280,
+  "homotopy_norm_checks": 314,
+  "modular_ring_checks": 1884,
+  "reflected_moment_checks": 6,
+  "scope": "Exact finite cochain identities and rational loop residue calculations; actual analytic identities derived in manuscript, numerically checked at 35 digits; no arbitrary mixed-period zero lift.",
+  "small_nonzero_residual_mutations": 80,
+  "stokes_checks": [
+    {
+      "carry_error": "3.7616e-37",
+      "clock_shift": "1.77985366562",
+      "jump_normalized": "0.486906194218728166",
+      "median_reconstruction_error": "4.2538e-37",
+      "r": "1/2"
+    },
+    {
+      "carry_error": "1.8808e-37",
+      "clock_shift": "0.593284555208",
+      "jump_normalized": "0.12498779048606272",
+      "median_reconstruction_error": "2.8212e-37",
+      "r": "1/8"
+    },
+    {
+      "carry_error": "2.351e-38",
+      "clock_shift": "0.355970733125",
+      "jump_normalized": "0.031249988079061571",
+      "median_reconstruction_error": "1.3166e-36",
+      "r": "1/32"
+    }
+  ]
+}
