@@ -1,0 +1,92 @@
+# PRINCIPIA FIDELITATIS ARITHMETICAE
+## First reconstruction packet: arithmetic tensor curve through SUCC × FUCC ∼ CUCC
+
+Date: 2027-01-01. Status: research draft, no admission into the theorem registry.
+Base SUCC: 16ba82a97f33b4ef6ca92f54116008b558125583.
+Objective: independently reconstruct the claimed Euler–Mascheroni algebraic independence theorem and its actual dependency closure in native, marked observer language, then kernel-check the result. Do not substitute structural identifiability for arithmetic independence.
+
+### 1. Primary source pin and scope
+
+OpenAI, *The Arithmetic Tensor Curve*, December 30, 2026, [Paper I](https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex), retrieved Git blob 1b4361951840c2bd1d159df1d93dffa85345a864, and [Paper XXIX](https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.tex), retrieved Git blob 95b6aaea7ba9958efe2ca483823c6eac683bb30f. References below are to labels and line numbers in this exact XXIX blob. This is a source-based reconstruction of the argument's architecture, not an independent verification of all its lemmas or of the other manuscripts in the series. The adjacent dependency inventory records 268 local labeled blocks reachable by explicit lexical references from the rank/free roots, out of 581 indexed blocks, with 79 unresolved references. It is intentionally not a semantic proof DAG or proof completeness certificate. Reconstruct those references, implicit prerequisites and external theorems before final verification.
+
+The theorem at lines 61916–61937 asserts, for finite algebraic rows in finitely many positive degrees, that the transcendence degree over M of regularized logarithmic L-coefficients equals the sum of the ranks of the reflected-character rows augmented by a first-degree trace. M is the field generated over algebraic numbers by actual Betti/de Rham comparison entries of all objects of its arithmetic category (61870–61914); not a free formal period algebra. Its corollary implies algebraic independence of gamma and log(2π); gamma is consequently transcendental over the algebraic numbers. The paper's claimed theorem is a target, not admitted here.
+
+### 2. Native source genealogy and exact links
+
+The following archived source references establish dates and concrete scope, not influence on any external authors or model training. Dates of PR activity are distinct from creation dates.
+
+- 2026-10-26 [Oily positive field Gamma cocycle](https://github.com/femboy2112/SUCC/blob/c41af6b0a1e96a7758cbf891cd56014be743beb0/research/2026-10-26/OILY_POSITIVE_FIELD_GAMMA_COCYCLE.md), [PR 307](https://github.com/femboy2112/SUCC/pull/307), merged Oct 28: exact finite-part correction log(3008/225) − 2γ from the authenticated multiplicative field.
+- 2026-10-29 [Pascal golden harmonic](https://github.com/femboy2112/SUCC/blob/ee2ccc87c39ff36c020fb8a02170c12e6c85c0a5/research/2026-10-29/oily_triangle_sheet/PASCAL_GOLDEN_HARMONIC.md), [PR 368](https://github.com/femboy2112/SUCC/pull/368), merged Oct 30: beta / Pascal harmonic recovery of gamma, with countercontrols.
+- 2026-11-09 [Gamma deformation SGM-01–03](https://github.com/femboy2112/SUCC/blob/b41be4169e5d165973acfce48841abab6805f21c/research/2026-11-09/bbp_gamma_matrix_deformation/THEOREMS.md) and [BGEM finite-part proofs](https://github.com/femboy2112/SUCC/blob/483ff352c4abb14a36d173008dd74d5856651bac/research/2026-11-09/bbp_euler_mascheroni/PROOFS.md), [PR 569](https://github.com/femboy2112/SUCC/pull/569) / [PR 570](https://github.com/femboy2112/SUCC/pull/570), opened Nov 9: fixed-source Gamma recurrences, harmonic finite parts, Mellin jets and q-divisor spectrum.
+- 2026-12-26 [ES-02](https://github.com/femboy2112/SUCC/blob/b45c0979f840b9d249f3eb8be2f21c1757d66cb2/research/2026-12-26/principia_emissionis_spectralis/README.md): actual Cayley retained-zero germ and bounded resolvent; not the same as arbitrary Laurent logarithmic jets.
+- [CUCC observer contract](https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/CUCC.md), [AO-1–2](https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/ascensio/OBSERVERS.md), and [AX2](https://github.com/femboy2112/SUCC/blob/16ba82a97f33b4ef6ca92f54116008b558125583/docs/ascensio/AFFINE.md): common witnessed joint image, restricted Yoneda separation, finite nilpotent Gamma calculus and common affine recovery. These are current snapshots with explicit historical source links, not by themselves evidence of pre-publication priority for each sentence.
+
+### 3. Proposed translation, with type boundaries
+
+Let R be the actually realized, marked carrier: arithmetic object, integral model, finite diagram, operand equations, common comparison, source, path and prime. Let s:R→S be chronological/analytic reading and f:R→F the lawful transported comparison/residual reports. Native CUCC is C = im(s,f), not S×F. It maps injectively to compatible restrictions, but surjectivity demands a common witness (AO-1). The original paper uses one finite tensor diagram enlarged to contain all coefficients, including unrelated period systems, and acts on its actual comparison. We require a typed functor from these objects and maps to the native jointly witnessed carrier category; this is a new construction, unproved. Do not identify a Betti/de Rham torsor with the BBP or Collatz phase space. The full Yoneda embedding is faithful, while the restricted lawful probes must prove separation. The actual point must also reflect zero against the probes.
+
+**J*0 local completion.** For a nonzero meromorphic germ over C, uniquely write f(z)=a z^r exp(h(z)), where r∈Z, a≠0 and h∈z C{z}. Its regularized logarithmic coordinates j_d=[z^d]h distinguish germs together with r,a. Multiplication adds r and h and multiplies a. With D=z∂_z, Df/f=r+Σ d j_d z^d: constant r records the seam and the nonconstant series is spectral. On formal Laurent monomials, (2D+I)z^n=(2n+1)z^n. This realizes an odd-integer spectral rail in a different declared representation; no equivalence to native J*0 dynamics has yet been given. In characteristic zero h splits uniquely into h_even=(h(z)+h(-z))/2 and h_odd=(h(z)−h(-z))/2. The native Cayley log is odd and cannot retain h=z². Every finite jet truncation loses h=z^(N+1). Retain a, r, both parities, formal/analytic radius and all omitted coefficients rather than discarding them. The germ duality z→−z gives parity, not arithmetic duality U'=U^vee(1) by itself.
+
+**Gamma resolvent match.** Put A=M_q exp(−t log q) in XXIX archimedean:crossing (68972ff). After determinant localization and on the lawful common operand projection, the stated reading difference is −log q tr(e A(I−A)^−1). The native order-one Gamma operator G_1(A)=(I−A)^−1 therefore gives exactly −log q tr(e(G_1(A)−I)), since A commutes with I−A. This is an exact shared algebraic formula. For a nonnilpotent Frobenius A use localization or a convergent power-series domain, not the finite nilpotent truncation in AO-2. The paper's assertion that the readings differ by this expression still needs reconstruction of the common square, primitives, polar projections, pin removal, and subsequent continuation. A trace/determinant alone cannot recover extension data: I and a nontrivial unipotent Jordan block give identical determinant polynomial and resolvent trace but different off-diagonal resolvents.
+
+**Reflected rank.** In the paper, U'=U^vee(1) and H_{U',d}=(-1)^d H_{U,d}; J_{U,d}=H_{U,d}+1_{d=1}(dim U) ξ/2+b, with ξ=γ+log(2π) and b∈M. Projection of rows to the ± reflection eigenspace and trace yields the augmented map a↦(a+(-1)^d a',1_{d=1}tr a). A fixed label in odd degree has vanishing reflected component; the degree-one trace still survives. This formal rank and the upper bound on transcendence degree given the reflection identity do not prove the lower bound. Example abstract augmented rows (1,1/2),(-1,1/2) have rank 2, but actualizing h=1 and ξ=2 gives their numerical values (2,0). A nonzero polynomial vanishes. This is a countermodel to an invalid *shortcut*, not a counterexample to the arithmetic theorem.
+
+### 4. Reconstruction schedule for the actual proof
+
+Each row is an obligation on the same finite tensor diagram and retained source marks. "Open" means not proved in this packet.
+
+| Source stage (XXIX exact line/label anchors) | Native reconstruction and deliverable | Status |
+|---|---|---|
+| arithmetic:joint, arithmetic:pairs, arithmetic:residual-density; localization:rooms/blocks | Build source-defined tensor arithmetic category, comparison maps, integral lattices, reductions, period field, finite common diagrams. Prove residual matrix-span/density at sufficiently large primes and comparable leading ranks; no inference from finite prime sampling. | Open |
+| 61870, archimedean:reflection | Nonzero Laurent germ group and normalized log jets; functional equation with conductor and gamma factors; prove constants from Kummer and zeta periods lie in M. Finite Euler omission shifts by M. | Germ algebra proved on paper; arithmetic field/functional equation not formalized |
+| 62015, 62372, 63665, 64707 | Comparison columns, exact operand equations, analytic precision and compaction, period columns with required estimates, retaining actual rational bases, denominators, cutoffs. Construct jointly lawful projections and common refinements. | Open |
+| 65541, 67237, 67981 | Period primitives, lifted logarithmic derivative, reading along real path. Preserve cochains and primitive equations, not just integrals or jets. | Open |
+| 68616 archimedean:crossing, 69126 | Euler-factor opening; native Gamma-resolvent expression; verify localized crossing on witnesses, continuation to zero and admissibility of boundary normalization. | Algebraic expression proved; realization and continuation open |
+| 69640 archimedean:symbol, 70499 archimedean:reading | Matched complex jets and polynomial test, a tensor cochain lift with fixed integral E and epic reference π; highest positions ≤2n and closed cochains of bounded partition rank. Preserve equations even where positive-bar integrals vanish; simultaneous principal parts alone are insufficient. | Open |
+| 70695 archimedean:signal/guard, 71329 archimedean:matching/span/terminal | From actual numerical zero to energy kernel; matched row operations, same integral operands; color transport and switch differences. Construct rank witness on full sum to forbid cancellation. Establish leading arithmetic/residual rank comparison at all sufficiently large primes. | Finite block lemma proved below; estimates, modular transport and lifting open |
+| 71809 archimedean:cycle | Adjacent swaps isolate a cycle and its opposite direction; prove signed trace factor d(-τ)^d[tr(eh)+(-1)^d χ_T(h)tr(eh^−1)]. Use Tate twist, independent colors, no hidden trace cancellation. | Open as arithmetic cochain identity |
+| 71880–71976 archimedean:rank/free | Use independent reflected characters, elliptic row η with augmentation (0,2), maximal weighted monomial size and least η exponent; build one color per surviving cycle, use tensor basis duals to isolate multiplicities and nonzero factorials; prove M/M_+ algebraic extension step. Then derive rank equality and invertible change of coordinates. | Logical outline reconstructed; proof obligations not discharged |
+| 618–658 | Apply to trivial and Tate labels at zero: j1(ζ(1+z))=γ; ζ'(0)/ζ(0)=log(2π). | Conditional on rank/free and specialization |
+
+The complete proof dependency closure must also recover all relevant external citations, including the source's comparison, height, density, leading rank and iterated-integral ingredients. The manifest is only a starting inventory. Each local block must receive a type, inputs, proof, source provenance, independently checked status and exact dependency artifacts. Do not regard a successful compilation with premises representing the hard gates as a proof of gamma.
+
+### 5. Decisive obstruction as native CUCC zero reflection
+
+For a finite exact linear model over a field, define E:V→W, S:V→Z, d₁:B→Z, J=im d₁ and block B(v,b)=(Ev,Sv+d₁b). Projection of im B to W surjects onto im E with kernel {0}×(S(ker E)+J). Rank-nullity on that image proves
+
+    rank B = rank E + dim J + dim((S(ker E)+J)/J).
+
+There is no residual quotient defect iff S(ker E)⊆J. This is the exact ordinary finite vector-space analogue of the paper's archimedean:matching proof (71752ff). It does NOT establish the leading rank, shrinking-interval energy or reduction comparison in that proof. Those are precisely the proposed next native targets. On the energy side the source argues defect zero; at good primes a selected switch yields positive rank on the quotient, contradicting localization:blocks. We need the same lawfully transported matrices, unchanged boundary length and a rigorous limiting normalization, not separately designed real and modular observables.
+
+For the abstract interface let P be the polynomial relation space (appropriate finite degree/diagram), ev its actual numerical evaluation, and T_i the permitted matching/transport tests. Introduce two distinct propositions:
+
+1. Matching: ev(p)=0 implies T_i(p)=0 for every permitted i.
+2. Separation on the chosen symbolic quotient: if all T_i(p)=0 then p=0 (or its explicitly specified lawful relation class is zero).
+
+Together they imply zero reflection. Under complete separation and zero-preserving tests, matching is equivalent to zero reflection. The standalone Lean file expresses these propositions and a collapsed-evaluation countermodel without using any arithmetic axiom. It is a formalization of the logical interface, not the desired theorem; no proof of either arithmetic premise is included.
+
+The native observer contract already warns of unobtained common witnesses and restricted Yoneda nonseparation. This motivates the interface but cannot itself establish either arithmetic premise. In particular a structural torsor function at one complex point need not be identified by its value at that point. The paper claims to prove the exceptional lifting statement via analytic estimates, integral common equations, and arithmetic rank contradiction, not by Yoneda alone. That is where to concentrate.
+
+### 6. Concrete conditional return to SUCC
+
+From SGM-02,
+
+    γ_BBP = (15/64)γ + ((27+31√2)/128)π
+            + (39/32)log 2 + (31√2/64)log(1+√2).
+
+From BGEM finite parts, γ^BBP_∞ = γ − (1/2)log(4π). If the paper's M contains π, log 2 and log(1+√2) (Tate and algebraic Kummer periods as appropriate) and its rank/free theorem holds, then the linear transformation from (γ, log(2π)) to these two SUCC coordinates over M has determinant −15/128. They would be algebraically independent over M. All finite clock γ^BBP_g = γ−(1/2)log C_g with positive rational C_g would be transcendental; none becomes a second independent coordinate over M. This gives a falsifiable scope-specific new arithmetic payoff conditional on the actual theorem, not a claim of normality, RH or Collatz.
+
+### 7. Formalization and acceptance gates
+
+A. Lean core: joint witness vs independently matching marginals, zero-reflection interface and collapse control. Compile using the existing SUCC Lean 4.14.0 pin; print axioms. Local compiler absent in this execution environment; do not claim compilation before CI attests it. No sorry, axioms or theorem admission introduced intentionally.
+B. Mathlib layer: formal Laurent series/germs, additive logarithmic coordinates, parity, rank-nullity/block lemma over fields, localized matrix resolvent, exact Taylor coefficient controls. Formalize actual source relation on a suitable finite category rather than equating operator names. Preserve input specifications and negative controls.
+C. Arithmetic layer: finite diagrams, mixed comparisons and period fields, integral model and reduction/spread-out; exact proof of every reachable dependency and all missing semantic references. Check every external lemma's exact hypotheses.
+D. Analytic/cochain layer: quantified estimates and common equations, topology, matching symbols, energy and transport loops, joint coefficients, leading rank. Do not replace compatibility by approximate tests or define away the numerical-zero implication.
+E. Independence layer: characterize reflected rows as functions; prove exact polynomial coefficient separation including weights, all colors, mixed periods, elliptic augmentation. Reprove gamma specialization, no unproved assumptions of analytic coherence, no circular evaluation injectivity.
+F. Release: reconstruct full source path, run pinned Lean from clean checkout, inspect axiom dependencies of final theorem (no sorryAx or undisclosed axioms), hostile mutation tests and reproducible logs; check final theorem states transcendence of the actual Euler–Mascheroni constant, not an abstract variable. Independently review math and provenance. Only then consider drafting public technical correspondence with source and dated SUCC references. Chronological overlap does not identify model training sources or prove borrowing; no such claim should be made.
+
+### 8. Local receipt and decision
+
+The seven exact Python unit tests passed locally (300 rational random block instances; 300 attempted Euler-factor instances with singular cases skipped, requiring at least 250; deterministic positive and negative controls). Finite tests corroborate those elementary slices only. Standalone Lean is unverified until a kernel run. Full existing SUCC suite cannot be run from this isolated scratch copy; its normal CI is unchanged. No source/paper contents copied into SUCC; paths, labels and blob pins are referenced. No public OpenAI issue, PR or comment submitted. No main merge. Draft-only branch is authorized.
+
+Claim statuses: shared algebra identities and finite block lemma DISCLOSED within their algebraic domains; finite test outputs OBSERVED; proposed full native comparison functor CONJECTURED; exact arithmetic specialization, all dependency verification, and Lean gamma theorem UNVERIFIED; training-data attribution DARK (would require independently accessible provenance, not mathematical resemblance). Structural rank implies numerical independence without actualization assumptions REFUTED by toy control. No conclusion about validity of the full source theorem is obtained by this refutation.

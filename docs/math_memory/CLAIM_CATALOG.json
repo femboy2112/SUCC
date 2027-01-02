@@ -24167,7 +24167,7 @@
     "claim_supplements_scanned": 216,
     "registered_claim_rows": 2117,
     "registered_namespace_count": 180,
-    "source_documents_found": 6528
+    "source_documents_found": 6544
   },
   "index_scope": "CURRENT_CHECKOUT_ONLY",
   "not_a_proof_checker": true,
@@ -62004,6 +62004,72 @@
       "title": "Validation"
     },
     {
+      "path": "research/2027-01-01/fidelitatis_arithmeticae/RECONSTRUCTION.md",
+      "sha256": "18b9374c41a67b95f587a7ad2aec258fbe95a6ad78a4d7694946332870aa0f3e",
+      "size": 18544,
+      "title": "PRINCIPIA FIDELITATIS ARITHMETICAE"
+    },
+    {
+      "path": "research/2027-01-01/principia_ancestriae/README.md",
+      "sha256": "74ba6a843ab5b6f34f55fb1d5d5c06a6725e37e39a0b193e50cd17fbbeb65fe4",
+      "size": 21770,
+      "title": "PRINCIPIA ANCESTRIAE"
+    },
+    {
+      "path": "research/2027-01-01/principia_ancestriae/VALIDATION.md",
+      "sha256": "cf0838f569d600d8922951bd18b566778c67173eb49aedd040a77eba6a7ab31e",
+      "size": 4055,
+      "title": "ANCESTRIAE — verification and scope"
+    },
+    {
+      "path": "research/2027-01-01/principia_comparationis/CHRONOLOGY_AND_NATIVE_INTERTWINER.md",
+      "sha256": "8cfa187f560e0db7a5f8c759c8010711175d506610e7b812ef7286d702216ac9",
+      "size": 24370,
+      "title": "CHRONOLOGIA — existing SUCC observer mathematics and the arithmetic tensor curve"
+    },
+    {
+      "path": "research/2027-01-01/principia_comparationis/README.md",
+      "sha256": "695ecfbfc63f11671db4a46bc5b426f18d1c3e3114960e48549b0b62311d79ef",
+      "size": 15735,
+      "title": "PRINCIPIA COMPARATIONIS"
+    },
+    {
+      "path": "research/2027-01-01/principia_germinis/README.md",
+      "sha256": "4d81a3042dc92d42e2c17a656cb0e353cf643208dddce745371a30dc42e9088d",
+      "size": 18059,
+      "title": "PRINCIPIA GERMINIS"
+    },
+    {
+      "path": "research/2027-01-01/principia_limitis_arithmetici/README.md",
+      "sha256": "572fe95d4d1f270fe71ebf41adb0858593316a8857c75ba8e8d49e0b3a2df437",
+      "size": 18039,
+      "title": "PRINCIPIA LIMITIS ARITHMETICI"
+    },
+    {
+      "path": "research/2027-01-01/principia_limitis_arithmetici/VALIDATION.md",
+      "sha256": "f18481312018674c9b1e861f6105f544d956ab64afb1280ca23c277b37566400",
+      "size": 2173,
+      "title": "LIMITIS ARITHMETICI — validation and authority"
+    },
+    {
+      "path": "research/2027-01-01/principia_tensoris_arithmetici/README.md",
+      "sha256": "6ed008241593d144da598cadfeb5f1c278b0ce676f81ebf871116e43f8df3393",
+      "size": 18574,
+      "title": "PRINCIPIA TENSORIS ARITHMETICI"
+    },
+    {
+      "path": "research/2027-01-01/principia_tensoris_arithmetici/SISTER_HANDOFF.md",
+      "sha256": "0eacb6e4112b841c588002d0bd37a9aaad6e4692f4a6a05ec6d932f72b7dabe2",
+      "size": 3350,
+      "title": "TENSORIS ARITHMETICI — sister branch handoff"
+    },
+    {
+      "path": "research/2027-01-01/principia_tensoris_arithmetici/VALIDATION.md",
+      "sha256": "1156dab96fd7b9e8915b75fd9b4fc2524029571c485fd7bcdfd074559047c6b4",
+      "size": 4194,
+      "title": "TENSORIS ARITHMETICI — initial validation"
+    },
+    {
       "path": "research/rh_observer_extension/README.md",
       "sha256": "da780b8dc3d4ef6119f21a25ae257c46fce354231cd93eea84acd17a926ec9be",
       "size": 3387,
@@ -62892,6 +62958,12 @@
       "title": "VOYAGER I: universal observational trace and finite-refutation compactness"
     },
     {
+      "path": "formal/FidelitatisArithmeticae.lean",
+      "sha256": "3ec14189cf8b6183149730ad43705b903aa97965890b9427c94fcdd558ac5a7e",
+      "size": 3945,
+      "title": ""
+    },
+    {
       "path": "formal/ForgeGameCertificates.lean",
       "sha256": "14a93d89ae1e8095f5a9925ada75864236f3f11efc43f6ae4d70a3d8c6d8a0a4",
       "size": 10142,
@@ -63246,9 +63318,33 @@
       "title": "Source-bound kernel observations"
     },
     {
+      "path": "formal/mathlib_bridge/Comparationis.lean",
+      "sha256": "75f7399dd860111fd8b462651f192d85c97ea6e753ea75770c031a935df08dbc",
+      "size": 4978,
+      "title": ""
+    },
+    {
+      "path": "formal/mathlib_bridge/Germinis.lean",
+      "sha256": "ef6b7aeac860474613bf2443abe7b7c05ebb0e7878ef735b5b1ddb225de50969",
+      "size": 12040,
+      "title": ""
+    },
+    {
+      "path": "formal/mathlib_bridge/LimitisArithmetici.lean",
+      "sha256": "b92200ceeea5d5407f4cafa5bc1a7aabb9d25bb8707edb633692c7ddeab2e0e6",
+      "size": 1719,
+      "title": ""
+    },
+    {
       "path": "formal/mathlib_bridge/MasonStothersBridge.lean",
       "sha256": "d1520120d49213d60d51f2460a8267adce526c92971ee1f26daff9f67071fc33",
       "size": 11974,
+      "title": ""
+    },
+    {
+      "path": "formal/mathlib_bridge/TensorisArithmetici.lean",
+      "sha256": "a2f507bbc85e1c58b0f69df08a5880bafc9c8be2cc6797ba9f025f2e268907a6",
+      "size": 12767,
       "title": ""
     },
     {

@@ -1,0 +1,683 @@
+{
+  "schema": "SUCC historical-source-pins/v1",
+  "as_of": "2027-01-01",
+  "scope": "Targeted retrospective across related repositories; not exhaustive chat export or authorship/priority adjudication. Document dates and reported prompt dates are not necessarily independently authenticated original creation dates.",
+  "source_records": [
+    {
+      "repo": "femboy2112/collatz",
+      "commit": "02b93e98bdba5dd2b9b3f60574e41248f599cd05",
+      "observed_git_time": "2026-07-27T09:31:36Z",
+      "time_kind": "commit",
+      "path": "research/ALETHEIA_THREE_PLACES_2026-07-25.md",
+      "blob": "86fb77d5bd8e22aa398caa3e8d5bf2d6a367f8d4",
+      "document_date": "2026-07-25",
+      "role": "Direct upstream; three-place carry and source-preserving rational lift (reconnaissance, not certified theorem)",
+      "url": "https://github.com/femboy2112/collatz/blob/02b93e98bdba5dd2b9b3f60574e41248f599cd05/research/ALETHEIA_THREE_PLACES_2026-07-25.md"
+    },
+    {
+      "repo": "femboy2112/SmartAlgebra",
+      "commit": "b234fd634e3a5325a115b2f3957d573810eebb12",
+      "observed_git_time": "2026-09-16T09:57:42Z",
+      "time_kind": "commit",
+      "path": "research/additive_multiplicative_transport/CORE.md",
+      "blob": "d305fb5a420f9dc88abdcf1444f5cc8c9cdeefc0",
+      "document_date": "2026-09-16",
+      "role": "Transport, kernel, lifting obstruction, reflection certificate",
+      "url": "https://github.com/femboy2112/SmartAlgebra/blob/b234fd634e3a5325a115b2f3957d573810eebb12/research/additive_multiplicative_transport/CORE.md"
+    },
+    {
+      "repo": "femboy2112/SmartAlgebra",
+      "commit": "86d7d1ab31fd5048205065e73bcfda6c74808a6e",
+      "observed_git_time": "2026-09-16T09:59:46Z",
+      "time_kind": "commit",
+      "path": "research/additive_multiplicative_transport/THEORY.md",
+      "blob": "4c01dfb9d86973f6abef5a41b301337c1d743da3",
+      "document_date": "2026-09-16",
+      "role": "Ordered affine transport, prime valuations, coherence and exact specialization",
+      "url": "https://github.com/femboy2112/SmartAlgebra/blob/86d7d1ab31fd5048205065e73bcfda6c74808a6e/research/additive_multiplicative_transport/THEORY.md"
+    },
+    {
+      "repo": "femboy2112/SmartAlgebra",
+      "commit": "86d7d1ab31fd5048205065e73bcfda6c74808a6e",
+      "observed_git_time": "2026-09-16T09:59:46Z",
+      "time_kind": "commit",
+      "path": "research/additive_multiplicative_transport/RH_COMPARISON.md",
+      "blob": "e589522223a346f03c7f6c49f6351054e17bc4a7",
+      "document_date": "2026-09-16",
+      "role": "Fourier–Mellin half-density, exact transport, conditional positivity and hostile controls",
+      "url": "https://github.com/femboy2112/SmartAlgebra/blob/86d7d1ab31fd5048205065e73bcfda6c74808a6e/research/additive_multiplicative_transport/RH_COMPARISON.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "4c404f3c490a131330e8e053a2b263ce31812448",
+      "observed_git_time": "2026-10-05T22:25:41Z",
+      "time_kind": "commit",
+      "path": "archive/legacy/ALETHEIA_RH_MASTER_DOSSIER_10_ROUNDS_2026-08-25.md",
+      "blob": "33f424125459fd80264daff3edc694295bc0e35a",
+      "document_date": "2026-08-25",
+      "role": "Multiset, Gamma determinant, spectral, deformation and sign problem",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/4c404f3c490a131330e8e053a2b263ce31812448/archive/legacy/ALETHEIA_RH_MASTER_DOSSIER_10_ROUNDS_2026-08-25.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "4c404f3c490a131330e8e053a2b263ce31812448",
+      "observed_git_time": "2026-10-05T22:25:41Z",
+      "time_kind": "commit",
+      "path": "archive/legacy/RH_MASTER_DOSSIER_10_TRIANGULATIONS.md",
+      "blob": "d0934f371f1e61866feee72a16581d2ba32f43db",
+      "document_date": "2026-08-25",
+      "role": "Prime support, multiplicity and completed Weil sign",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/4c404f3c490a131330e8e053a2b263ce31812448/archive/legacy/RH_MASTER_DOSSIER_10_TRIANGULATIONS.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "4c404f3c490a131330e8e053a2b263ce31812448",
+      "observed_git_time": "2026-10-05T22:25:41Z",
+      "time_kind": "commit",
+      "path": "archive/legacy/RH_WEIL_FORM_MASTER_DOSSIER.md",
+      "blob": "9d1e02b832092bf3d9e33870ffcac95646f6d754",
+      "document_date": "2026-08-25",
+      "role": "Completed Hermitian form, reflected signature, finite-window limits",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/4c404f3c490a131330e8e053a2b263ce31812448/archive/legacy/RH_WEIL_FORM_MASTER_DOSSIER.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "4c404f3c490a131330e8e053a2b263ce31812448",
+      "observed_git_time": "2026-10-05T22:25:41Z",
+      "time_kind": "commit",
+      "path": "archive/checkpoints/RH_CHECKPOINT_PROOF_MACHINERY_v0.1.md",
+      "blob": "e1a312306db51a00cdeab96e2cd9b088b3ac71d9",
+      "document_date": "2026-09-03",
+      "role": "LCM jump, truncated shift, multiplicative spectral clocks; v0.2 corrects closure",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/4c404f3c490a131330e8e053a2b263ce31812448/archive/checkpoints/RH_CHECKPOINT_PROOF_MACHINERY_v0.1.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "4c404f3c490a131330e8e053a2b263ce31812448",
+      "observed_git_time": "2026-10-05T22:25:41Z",
+      "time_kind": "commit",
+      "path": "archive/checkpoints/RH_CHECKPOINT_TRIANGULATION_LEDGER_v0.2.md",
+      "blob": "9adc3ffcbf4533e60df5fdc19825304afbb6783b",
+      "document_date": "2026-09-03",
+      "role": "Canonical transport, boundaries and strict positivity debt",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/4c404f3c490a131330e8e053a2b263ce31812448/archive/checkpoints/RH_CHECKPOINT_TRIANGULATION_LEDGER_v0.2.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "4c404f3c490a131330e8e053a2b263ce31812448",
+      "observed_git_time": "2026-10-05T22:25:41Z",
+      "time_kind": "commit",
+      "path": "archive/legacy/RIEMANN_BAND_RESEARCH_HANDOFF.md",
+      "blob": "6697d4eb7ba00dab25af262206aec0502d0dd2f1",
+      "document_date": "2026-09-11 / 12 UTC",
+      "role": "Mellin scale band and factorization, generic-vs-zeta control",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/4c404f3c490a131330e8e053a2b263ce31812448/archive/legacy/RIEMANN_BAND_RESEARCH_HANDOFF.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "4c404f3c490a131330e8e053a2b263ce31812448",
+      "observed_git_time": "2026-10-05T22:25:41Z",
+      "time_kind": "commit",
+      "path": "upstream/collatz/ALETHEIA_THREE_PLACES_2026-07-25.md",
+      "blob": "86fb77d5bd8e22aa398caa3e8d5bf2d6a367f8d4",
+      "document_date": "2026-07-25",
+      "role": "Same blob as original July 27 Collatz commit; not independent",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/4c404f3c490a131330e8e053a2b263ce31812448/upstream/collatz/ALETHEIA_THREE_PLACES_2026-07-25.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "4c404f3c490a131330e8e053a2b263ce31812448",
+      "observed_git_time": "2026-10-05T22:25:41Z",
+      "time_kind": "commit",
+      "path": "upstream/collatz/ARCH_ADIC_WALL.md",
+      "blob": "5e978ebec48f4b8f042eeb03fabb1cf330615d89",
+      "document_date": null,
+      "role": "Finite cyclotomic observer cannot see real logarithmic separation",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/4c404f3c490a131330e8e053a2b263ce31812448/upstream/collatz/ARCH_ADIC_WALL.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "4c404f3c490a131330e8e053a2b263ce31812448",
+      "observed_git_time": "2026-10-05T22:25:41Z",
+      "time_kind": "commit",
+      "path": "upstream/SmartAlgebra/LOCAL_GLOBAL_ZETA_EQUIVALENCE_2026-10-02.md",
+      "blob": "62ee567ebf054fb68f5288a160e70ab3eed58e7f",
+      "document_date": "2026-10-02",
+      "role": "Classical function-field local/global identity and independent code paths",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/4c404f3c490a131330e8e053a2b263ce31812448/upstream/SmartAlgebra/LOCAL_GLOBAL_ZETA_EQUIVALENCE_2026-10-02.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "4c404f3c490a131330e8e053a2b263ce31812448",
+      "observed_git_time": "2026-10-05T22:25:41Z",
+      "time_kind": "commit",
+      "path": "upstream/SmartAlgebra/AMT_RECONCILIATION_2026-10-02.md",
+      "blob": "35651bacc0dcb3041954cb31c7dcda6ed1828bca",
+      "document_date": "2026-10-02",
+      "role": "Original September source refs; divergent receipts and no rote merge",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/4c404f3c490a131330e8e053a2b263ce31812448/upstream/SmartAlgebra/AMT_RECONCILIATION_2026-10-02.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "05516d54f1618d8fcabbec0e54bc2b53e208429b",
+      "observed_git_time": "2026-10-07T23:39:01Z",
+      "time_kind": "commit",
+      "path": "docs/USER_PROMPT_PROVENANCE_2026-10-07.md",
+      "blob": "7811bba6dd741a41dfb7e5d3f469fc9537d4af96",
+      "document_date": "2026-10-07",
+      "role": "42 prompt registry (reconstructed excerpts, not signed chat export)",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/05516d54f1618d8fcabbec0e54bc2b53e208429b/docs/USER_PROMPT_PROVENANCE_2026-10-07.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "05516d54f1618d8fcabbec0e54bc2b53e208429b",
+      "observed_git_time": "2026-10-07T23:39:01Z",
+      "time_kind": "commit",
+      "path": "docs/SUCC_FUCC_CONCEPT_ATLAS_2026-10-07.md",
+      "blob": "5ae199a5deaf0e67764207a0a9a3c6e8ebfd5da1",
+      "document_date": "2026-10-07",
+      "role": "Typed SUCC/FUCC carrier, coupling, clock, Gamma, shadow and no-go atlas",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/05516d54f1618d8fcabbec0e54bc2b53e208429b/docs/SUCC_FUCC_CONCEPT_ATLAS_2026-10-07.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "05516d54f1618d8fcabbec0e54bc2b53e208429b",
+      "observed_git_time": "2026-10-07T23:39:01Z",
+      "time_kind": "commit",
+      "path": "docs/SUCC_FUCC_PROBE_LEDGER_2026-10-07.md",
+      "blob": "8569cd2ba84cf8e852767501d8b2f83f65efd94a",
+      "document_date": "2026-10-07",
+      "role": "Twelve falsifiable probes; Round007/008 corrections",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/05516d54f1618d8fcabbec0e54bc2b53e208429b/docs/SUCC_FUCC_PROBE_LEDGER_2026-10-07.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "05516d54f1618d8fcabbec0e54bc2b53e208429b",
+      "observed_git_time": "2026-10-07T23:39:01Z",
+      "time_kind": "commit",
+      "path": "docs/RH_LINEAGE_SOURCE_INDEPENDENCE_2026-10-07.md",
+      "blob": "b113f803224d5e3a3333700f04685e91ad346daa",
+      "document_date": "2026-10-07",
+      "role": "Family dependence and authorship boundaries",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/05516d54f1618d8fcabbec0e54bc2b53e208429b/docs/RH_LINEAGE_SOURCE_INDEPENDENCE_2026-10-07.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "05516d54f1618d8fcabbec0e54bc2b53e208429b",
+      "observed_git_time": "2026-10-07T23:39:01Z",
+      "time_kind": "commit",
+      "path": "PROVENANCE_MAP.md",
+      "blob": "d35a56dd9107e3f67312b2bc3d69ab4b85235f7a",
+      "document_date": "2026-10-07",
+      "role": "Older archives and upstream origin map",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/05516d54f1618d8fcabbec0e54bc2b53e208429b/PROVENANCE_MAP.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "ba075348b7bcc66d938b3e0ca96c26e95bba340a",
+      "observed_git_time": "2026-10-10T23:59:19Z",
+      "time_kind": "commit",
+      "path": "research/2026-10-10/SUCC_GAMMA_PRIME_PATH_GERMS.md",
+      "blob": "b792cc9f4f8cf3b6a027adc949c67d5995ef0a7a",
+      "document_date": "2026-10-10",
+      "role": "Finite factorial Γ, noncommuting scalar quotient vs jets, germ transport and boundary",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/ba075348b7bcc66d938b3e0ca96c26e95bba340a/research/2026-10-10/SUCC_GAMMA_PRIME_PATH_GERMS.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "ba075348b7bcc66d938b3e0ca96c26e95bba340a",
+      "observed_git_time": "2026-10-10T23:59:19Z",
+      "time_kind": "commit",
+      "path": "research/2026-10-10/GAMMA_ACTUALIZATION_INTERFEROMETER.md",
+      "blob": "3783cda6cf7fd6489291c871e627841638476ff9",
+      "document_date": "2026-10-10",
+      "role": "Actual source Euler-log/prime impulses vs Gamma response",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/ba075348b7bcc66d938b3e0ca96c26e95bba340a/research/2026-10-10/GAMMA_ACTUALIZATION_INTERFEROMETER.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "ba075348b7bcc66d938b3e0ca96c26e95bba340a",
+      "observed_git_time": "2026-10-10T23:59:19Z",
+      "time_kind": "commit",
+      "path": "research/2026-10-10/FINITE_SUCC_HASSE_THETA_SEAM.md",
+      "blob": "8e6cd9634cfdc20809599174bb7dfe810182cfa3",
+      "document_date": "2026-10-10",
+      "role": "Gamma pole/zero cancellation retains jets, two analytic routes",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/ba075348b7bcc66d938b3e0ca96c26e95bba340a/research/2026-10-10/FINITE_SUCC_HASSE_THETA_SEAM.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "ba075348b7bcc66d938b3e0ca96c26e95bba340a",
+      "observed_git_time": "2026-10-10T23:59:19Z",
+      "time_kind": "commit",
+      "path": "research/2026-10-10/INFINITE_REALIZATION_LIMITS.md",
+      "blob": "7b3f87e5ee9ff28c1339bab93d4327326d8d7526",
+      "document_date": "2026-10-10",
+      "role": "Ind-Yoneda limit of LCM representables; no finite representative",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/ba075348b7bcc66d938b3e0ca96c26e95bba340a/research/2026-10-10/INFINITE_REALIZATION_LIMITS.md"
+    },
+    {
+      "repo": "femboy2112/FuckingRH",
+      "commit": "ba075348b7bcc66d938b3e0ca96c26e95bba340a",
+      "observed_git_time": "2026-10-10T23:59:19Z",
+      "time_kind": "commit",
+      "path": "research/2026-10-10/CATEGORICAL_YONEDA_RESOURCE_FRONTIER.md",
+      "blob": "10b42296495593f1447b3f88a92255bb521a3b47",
+      "document_date": "2026-10-10",
+      "role": "Restricted representable probe separation; operational faithfulness",
+      "url": "https://github.com/femboy2112/FuckingRH/blob/ba075348b7bcc66d938b3e0ca96c26e95bba340a/research/2026-10-10/CATEGORICAL_YONEDA_RESOURCE_FRONTIER.md"
+    },
+    {
+      "repo": "femboy2112/SUCC",
+      "commit": "61a0409a57fd85961809638a4c3cc41e099abf4b",
+      "observed_git_time": "2026-10-11T11:13:52Z",
+      "time_kind": "PR opened UTC; blob verified at PR head, not necessarily written at open",
+      "path": "research/2026-10-11/TWIN_OBSERVER_FIELD_INVARIANCE.md",
+      "blob": "f2eda5904f82f09897c22204c3c3a5c78bdb85c7",
+      "document_date": "2026-10-11",
+      "role": "Same carrier, observer algebra/trig focus, commuting evaluated translation",
+      "url": "https://github.com/femboy2112/SUCC/blob/61a0409a57fd85961809638a4c3cc41e099abf4b/research/2026-10-11/TWIN_OBSERVER_FIELD_INVARIANCE.md"
+    },
+    {
+      "repo": "femboy2112/SUCC",
+      "commit": "48a5ae5feea38bb0408b2beb777ca2bb07fc60d5",
+      "observed_git_time": "2026-10-11T21:58:35Z",
+      "time_kind": "PR opened UTC; blob verified at PR head, not necessarily written at open",
+      "path": "research/2026-10-11/EULER_LOCAL_GLOBAL_MINUS_ONE_TRANSPORT.md",
+      "blob": "80ae01beecf1b7cf47c0a5c8b5a85b51a3d669f6",
+      "document_date": "2026-10-11",
+      "role": "Authentic Euler/local-global minus-one Γ reflection and prime-jet gaps",
+      "url": "https://github.com/femboy2112/SUCC/blob/48a5ae5feea38bb0408b2beb777ca2bb07fc60d5/research/2026-10-11/EULER_LOCAL_GLOBAL_MINUS_ONE_TRANSPORT.md"
+    },
+    {
+      "repo": "femboy2112/SUCC",
+      "commit": "285d60efd00c22b6c1cc69c3a40a869a8d6421e8",
+      "observed_git_time": "2026-10-11T22:37:01Z",
+      "time_kind": "PR opened UTC; blob verified at PR head, not necessarily written at open",
+      "path": "research/2026-10-11/MAHLER_SUCC_CLOCK_KUMMER.md",
+      "blob": "7c095fa3ccce6d6bf3653057d2ffe7e2fad64123",
+      "document_date": "2026-10-11",
+      "role": "Mahler and Kummer clocks; Euler factors and torsion retained",
+      "url": "https://github.com/femboy2112/SUCC/blob/285d60efd00c22b6c1cc69c3a40a869a8d6421e8/research/2026-10-11/MAHLER_SUCC_CLOCK_KUMMER.md"
+    },
+    {
+      "repo": "femboy2112/SUCC",
+      "commit": "45e98b9d273d231a22ec5b6991e95267a9867930",
+      "observed_git_time": "2026-10-11T22:55:00Z",
+      "time_kind": "PR opened UTC; blob verified at PR head, not necessarily written at open",
+      "path": "research/2026-10-11/PROTO_SUCC_VARIABLE_UNIT_LIFT.md",
+      "blob": "a1ab68df2e2f91701ae4f39dcf1f8f34a45e5c4e",
+      "document_date": "2026-10-11",
+      "role": "Variable-unit primitive 0→D and shared-origin unipotent jets",
+      "url": "https://github.com/femboy2112/SUCC/blob/45e98b9d273d231a22ec5b6991e95267a9867930/research/2026-10-11/PROTO_SUCC_VARIABLE_UNIT_LIFT.md"
+    },
+    {
+      "repo": "femboy2112/SUCC",
+      "commit": "f060d465a808877210a02bae4c37b73268513a5d",
+      "observed_git_time": "2026-10-12T00:14:57Z",
+      "time_kind": "PR opened UTC; blob verified at PR head, not necessarily written at open",
+      "path": "research/2026-10-11/OPERATIONAL_YONEDA_POLICY_DESCENT.md",
+      "blob": "1ac8487a5fe5f438834dc4ec2fce4c32f43731f2",
+      "document_date": "2026-10-11",
+      "role": "Actual finite Yoneda history category and lawful policy descent",
+      "url": "https://github.com/femboy2112/SUCC/blob/f060d465a808877210a02bae4c37b73268513a5d/research/2026-10-11/OPERATIONAL_YONEDA_POLICY_DESCENT.md"
+    },
+    {
+      "repo": "femboy2112/SUCC",
+      "commit": "04c04f715ed08db91ab531897047420a7299e15a",
+      "observed_git_time": "2026-10-12T21:45:01Z",
+      "time_kind": "PR opened UTC; blob verified at PR head, not necessarily written at open",
+      "path": "research/2026-10-12/DIAGONAL_ADELIC_ZETA_SOURCE.md",
+      "blob": "e080159f326d185be01d397a6c7e2341346012f1",
+      "document_date": "2026-10-12",
+      "role": "Common diagonal Q and adelic observation embedding",
+      "url": "https://github.com/femboy2112/SUCC/blob/04c04f715ed08db91ab531897047420a7299e15a/research/2026-10-12/DIAGONAL_ADELIC_ZETA_SOURCE.md"
+    },
+    {
+      "repo": "femboy2112/SUCC",
+      "commit": "c17538418aed8bfe84876f0014acbbf421ede513",
+      "observed_git_time": "2026-10-12T22:14:13Z",
+      "time_kind": "PR opened UTC; blob verified at PR head, not necessarily written at open",
+      "path": "research/2026-10-12/DYNAMIC_FOURIER_VIRTUAL_ZERO_FRONTIER.md",
+      "blob": "0047ac4497001f27584f708011a434eed99a709d",
+      "document_date": "2026-10-12",
+      "role": "Fourier pushforward naturality and invisible-mode debt",
+      "url": "https://github.com/femboy2112/SUCC/blob/c17538418aed8bfe84876f0014acbbf421ede513/research/2026-10-12/DYNAMIC_FOURIER_VIRTUAL_ZERO_FRONTIER.md"
+    },
+    {
+      "repo": "femboy2112/SUCC",
+      "commit": "d1e64948f60662601074c1738d355b3456a17dcf",
+      "observed_git_time": "2026-10-13T00:39:48Z",
+      "time_kind": "PR opened UTC; blob verified at PR head, not necessarily written at open",
+      "path": "research/2026-10-12/FIELD_RELATIVE_CLOSURE_AND_OBSTRUCTION_CALCULUS.md",
+      "blob": "706061ea5f56e5a120ecd6850fbeb86d7ba05100",
+      "document_date": "2026-10-12",
+      "role": "Field-relative closure iff constant on observation fibers",
+      "url": "https://github.com/femboy2112/SUCC/blob/d1e64948f60662601074c1738d355b3456a17dcf/research/2026-10-12/FIELD_RELATIVE_CLOSURE_AND_OBSTRUCTION_CALCULUS.md"
+    },
+    {
+      "repo": "femboy2112/SUCC",
+      "commit": "f44bb04b1d8f542b4ebb402ee93d3d534a5d66fe",
+      "observed_git_time": "2026-10-13T01:07:32Z",
+      "time_kind": "PR opened UTC; blob verified at PR head, not necessarily written at open",
+      "path": "research/2026-10-12/HISTORICAL_GALILEO_LORENTZ_SUCC_TRANSITION.md",
+      "blob": "2ac8f13790dcf196ceab5d78e3d4fedb28028889",
+      "document_date": "2026-10-12",
+      "role": "Lorentz as constructive change of proof/frame, vacuum model only",
+      "url": "https://github.com/femboy2112/SUCC/blob/f44bb04b1d8f542b4ebb402ee93d3d534a5d66fe/research/2026-10-12/HISTORICAL_GALILEO_LORENTZ_SUCC_TRANSITION.md"
+    },
+    {
+      "repo": "femboy2112/SUCC",
+      "commit": "619f07541d64bff47b0f4762702e8593df9bdae7",
+      "observed_git_time": "2026-10-13T17:24:51Z",
+      "time_kind": "PR opened UTC; blob verified at PR head, not necessarily written at open",
+      "path": "research/2026-10-13/POSITIVE_CARRIER_REALIZATION_THEORY_II.md",
+      "blob": "7524849abf50a33a4c24fd1b727e495851675d18",
+      "document_date": "2026-10-13",
+      "role": "Field of definition, positive realization and ghost freedom",
+      "url": "https://github.com/femboy2112/SUCC/blob/619f07541d64bff47b0f4762702e8593df9bdae7/research/2026-10-13/POSITIVE_CARRIER_REALIZATION_THEORY_II.md"
+    }
+  ],
+  "prompt_register": {
+    "source_blob": "7811bba6dd741a41dfb7e5d3f469fc9537d4af96",
+    "source_head": "05516d54f1618d8fcabbec0e54bc2b53e208429b",
+    "source_path": "docs/USER_PROMPT_PROVENANCE_2026-10-07.md",
+    "records": [
+      {
+        "id": "U01",
+        "reported_date_utc": "2026-07-07 02:00",
+        "source_mode": "R/Q",
+        "concept": "Local prime-support space precedes named SUCC/FUCC framework"
+      },
+      {
+        "id": "U02",
+        "reported_date_utc": "2026-08-23 05:56",
+        "source_mode": "P",
+        "concept": "Prime/infinite-place geometry and independent Weil positivity"
+      },
+      {
+        "id": "U03",
+        "reported_date_utc": "2026-08-24 22:31",
+        "source_mode": "P",
+        "concept": "Multiplicative combinatorics before `FUCC`"
+      },
+      {
+        "id": "U04",
+        "reported_date_utc": "2026-08-27 03:45",
+        "source_mode": "P",
+        "concept": "Gamma/rotation predates Oct 7"
+      },
+      {
+        "id": "U05",
+        "reported_date_utc": "2026-08-28 15:54",
+        "source_mode": "P",
+        "concept": "Operator-coupling ambition predates SUCC/FUCC"
+      },
+      {
+        "id": "U06",
+        "reported_date_utc": "2026-09-12 01:25",
+        "source_mode": "R/Q",
+        "concept": "Multiplicative/log-frequency signal hypothesis; **not** a verified communications advantage"
+      },
+      {
+        "id": "U07",
+        "reported_date_utc": "2026-09-18 00:01",
+        "source_mode": "P",
+        "concept": "Positivity sought as structural, not fit to zeros"
+      },
+      {
+        "id": "U08",
+        "reported_date_utc": "2026-10-06 02:23",
+        "source_mode": "R/Q",
+        "concept": "Enlarged state, rather than bare scalar successor"
+      },
+      {
+        "id": "U09",
+        "reported_date_utc": "2026-10-06 03:17",
+        "source_mode": "R/Q",
+        "concept": "Separation of carrier from interaction/metric"
+      },
+      {
+        "id": "U10",
+        "reported_date_utc": "2026-10-06 04:58",
+        "source_mode": "R/Q",
+        "concept": "Pascal/binomial/composition interface"
+      },
+      {
+        "id": "U11",
+        "reported_date_utc": "2026-10-06 06:20",
+        "source_mode": "R/Q",
+        "concept": "Arithmetic carried out as an explicit machine"
+      },
+      {
+        "id": "U12",
+        "reported_date_utc": "2026-10-06 06:23",
+        "source_mode": "R/Q",
+        "concept": "Coupled clocks before projection"
+      },
+      {
+        "id": "U13",
+        "reported_date_utc": "2026-10-06 06:28",
+        "source_mode": "R/Q",
+        "concept": "Dyadic special role is a hypothesis, not proved"
+      },
+      {
+        "id": "U14",
+        "reported_date_utc": "2026-10-06 06:31",
+        "source_mode": "R/Q",
+        "concept": "Event history determines new divisibility information"
+      },
+      {
+        "id": "U15",
+        "reported_date_utc": "2026-10-06 06:58",
+        "source_mode": "R/Q",
+        "concept": "Compositions / histories, not automatically ordinary integer partitions"
+      },
+      {
+        "id": "U16",
+        "reported_date_utc": "2026-10-06 07:31",
+        "source_mode": "R/Q",
+        "concept": "SUCC as pulse, not multiplication"
+      },
+      {
+        "id": "U17",
+        "reported_date_utc": "2026-10-06 17:37",
+        "source_mode": "R/Q",
+        "concept": "Group/bilateral and negative-domain completion"
+      },
+      {
+        "id": "U18",
+        "reported_date_utc": "2026-10-06 20:50",
+        "source_mode": "R/Q",
+        "concept": "Successor of forms/prime-like primes (speculative, alternative program)"
+      },
+      {
+        "id": "U19",
+        "reported_date_utc": "2026-10-06 23:49",
+        "source_mode": "V/Q",
+        "concept": "Growing finite transfer matrices"
+      },
+      {
+        "id": "U20",
+        "reported_date_utc": "2026-10-07 00:16",
+        "source_mode": "V/Q",
+        "concept": "Boundary history vs terminal object"
+      },
+      {
+        "id": "U21",
+        "reported_date_utc": "2026-10-07 00:20",
+        "source_mode": "V/Q",
+        "concept": "Infer hidden space from arithmetic shadows"
+      },
+      {
+        "id": "U22",
+        "reported_date_utc": "2026-10-07 01:46",
+        "source_mode": "V/Q",
+        "concept": "Coordinate invariance / encoding under changing twists"
+      },
+      {
+        "id": "U23",
+        "reported_date_utc": "2026-10-07 01:48",
+        "source_mode": "V/Q",
+        "concept": "Demands connection to an actual criterion (normally **Weil** in this context)"
+      },
+      {
+        "id": "U24",
+        "reported_date_utc": "2026-10-07 01:58",
+        "source_mode": "V/Q",
+        "concept": "No mere re-labeling of the Weil form"
+      },
+      {
+        "id": "U25",
+        "reported_date_utc": "2026-10-07 12:06",
+        "source_mode": "R/Q",
+        "concept": "Arithmetic transformation loops as candidate forms"
+      },
+      {
+        "id": "U26",
+        "reported_date_utc": "2026-10-07 12:24",
+        "source_mode": "R/Q",
+        "concept": "Forms with finite support and apparent arithmetic cancellation"
+      },
+      {
+        "id": "U27",
+        "reported_date_utc": "2026-10-07 12:56",
+        "source_mode": "R/Q",
+        "concept": "Candidate arithmetic curvature through event accumulation"
+      },
+      {
+        "id": "U28",
+        "reported_date_utc": "2026-10-07 18:57",
+        "source_mode": "R/Q",
+        "concept": "Cube atom / state geometry metaphor, **not** quantum evidence"
+      },
+      {
+        "id": "U29",
+        "reported_date_utc": "2026-10-07 19:05",
+        "source_mode": "R/Q",
+        "concept": "Conjectural local-flatness/shape-limit analogy"
+      },
+      {
+        "id": "U30",
+        "reported_date_utc": "2026-10-07 19:08",
+        "source_mode": "V/Q",
+        "concept": "Coherent finite truncations of proposed limiting geometry"
+      },
+      {
+        "id": "U31",
+        "reported_date_utc": "2026-10-07 20:31",
+        "source_mode": "V/Q",
+        "concept": "Hypothesis about infinite-place spectral/phase correction"
+      },
+      {
+        "id": "U32",
+        "reported_date_utc": "2026-10-07 21:42",
+        "source_mode": "V/Q",
+        "concept": "Local impulse vs global Gamma response intuition"
+      },
+      {
+        "id": "U33",
+        "reported_date_utc": "2026-10-07 22:58",
+        "source_mode": "V/Q",
+        "concept": "Time-correlated interactions, not one projection"
+      },
+      {
+        "id": "U34",
+        "reported_date_utc": "2026-10-07 22:58",
+        "source_mode": "V/Q",
+        "concept": "Putative cross term; no derived operator yet"
+      },
+      {
+        "id": "U35",
+        "reported_date_utc": "2026-10-07 23:02",
+        "source_mode": "V/Q",
+        "concept": "Proof standard explicitly imposed by researcher"
+      },
+      {
+        "id": "U36",
+        "reported_date_utc": "2026-10-07 (evening EDT)",
+        "source_mode": "V/Q",
+        "concept": "Current acceptance criterion"
+      },
+      {
+        "id": "U37",
+        "reported_date_utc": "2026-10-06 17:32",
+        "source_mode": "R/Q",
+        "concept": "Discrete bilateral completion and origin extension"
+      },
+      {
+        "id": "U38",
+        "reported_date_utc": "2026-10-06 23:19",
+        "source_mode": "R/Q",
+        "concept": "Proposed trivial-zero ladder as an arithmetic predecessor axis"
+      },
+      {
+        "id": "U39",
+        "reported_date_utc": "2026-10-06 23:32",
+        "source_mode": "R/Q",
+        "concept": "Proposed but **unproved** bridge from inverse-SUCC trivial locations to nontrivial zero phase"
+      },
+      {
+        "id": "U40",
+        "reported_date_utc": "2026-10-07 (chat excerpt; exact UTC unavailable)",
+        "source_mode": "V/Q",
+        "concept": "A proposed source/Archimedean renormalization mechanism, not a theorem"
+      },
+      {
+        "id": "U41",
+        "reported_date_utc": "2026-10-07 (chat excerpt; exact UTC unavailable)",
+        "source_mode": "V/Q",
+        "concept": "Explicit missing spectral-transport question"
+      },
+      {
+        "id": "U42",
+        "reported_date_utc": "2026-10-07 (chat excerpt; exact UTC unavailable)",
+        "source_mode": "V/Q",
+        "concept": "Request for exact, discontinuous arithmetic observables"
+      }
+    ],
+    "mode_note": "R/Q retrieved excerpt, V/Q visible excerpt, P paraphrase. Concept column from old register is editorial synthesis, not user quotation."
+  },
+  "additional_retrieval": [
+    {
+      "reported_date_utc": "2026-09-03T12:20:05Z",
+      "mode": "personal context summary",
+      "concept": "Asked for RH checkpoint/cycle frame; archived checkpoint dossier has content date September 3."
+    },
+    {
+      "reported_date_utc": "2026-09-12T01:27:50Z",
+      "mode": "personal context excerpt",
+      "concept": "Band rather than box; prior register U06 gives 01:25, potentially separate messages or approximate time; keep both."
+    },
+    {
+      "reported_date_utc": "2026-09-16T08:52:11Z",
+      "mode": "personal context excerpt",
+      "concept": "Find additive multiplicative transport structure; equivalence of path integrals, then requested durable non-main repo publication."
+    },
+    {
+      "reported_date_utc": "2026-10-06T02:23:32Z",
+      "mode": "personal context excerpt",
+      "concept": "Successor light-cone more than bare integer line; match U08."
+    },
+    {
+      "reported_date_utc": "2026-10-14T00:10:06Z",
+      "mode": "personal context excerpt",
+      "concept": "Consider SUCC from the perspective of a nontrivial zero rather than classical unit. PR #59 is subsequent zero-centered source."
+    },
+    {
+      "reported_date_utc": "2026-10-16T19:20:31Z",
+      "mode": "personal context summary",
+      "concept": "Finite factorial to real point to Gamma and back; exact morphism and twisting dynamics"
+    },
+    {
+      "reported_date_utc": "2026-11-06T00:28:14Z",
+      "mode": "personal context excerpt",
+      "concept": "Missing arithmetic is accumulated carry words, zero relative to field, Yoneda on higher structure."
+    }
+  ],
+  "library_timestamp": {
+    "name": "RIEMANN_BAND_RESEARCH_HANDOFF.md",
+    "created_at": "2026-09-12T01:53:13.775076Z",
+    "scope": "Library metadata corroborates existence of a named artifact at this date. Git contents inspected separately; no byte-identity claim across Library and Git."
+  }
+}
