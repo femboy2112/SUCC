@@ -172,9 +172,13 @@ theorem pair_rank (f : V →ₗ[k] W) (g : V →ₗ[k] Z) :
       have hy : P y.val = 0 := y.property
       exact hx.trans hy.symm
     · exact h
-  have hd := Q.finrank_range_add_finrank_ker
+  have hd : Module.finrank k (LinearMap.range Q) + Module.finrank k (LinearMap.ker Q) =
+      Module.finrank k (LinearMap.ker P) :=
+    LinearMap.finrank_range_add_finrank_ker (K := k) (V := ↥(LinearMap.ker P)) Q
   rw [hq, LinearMap.ker_eq_bot.mpr hqi, Submodule.finrank_bot, add_zero] at hd
-  have he := P.finrank_range_add_finrank_ker
+  have he : Module.finrank k (LinearMap.range P) + Module.finrank k (LinearMap.ker P) =
+      Module.finrank k (LinearMap.range (f.prod g)) :=
+    LinearMap.finrank_range_add_finrank_ker (K := k) (V := ↥(LinearMap.range (f.prod g))) P
   rw [hp, ← hd] at he
   exact he.symm
 
@@ -240,9 +244,13 @@ theorem block_rank (E : V →ₗ[k] W) (S : V →ₗ[k] Z) (d : B →ₗ[k] Z) :
       have hy := congrArg Prod.fst (show P y.val = 0 from y.property)
       exact hx.trans hy.symm
     · exact h
-  have hd := Q.finrank_range_add_finrank_ker
+  have hd : Module.finrank k (LinearMap.range Q) + Module.finrank k (LinearMap.ker Q) =
+      Module.finrank k (LinearMap.ker P) :=
+    LinearMap.finrank_range_add_finrank_ker (K := k) (V := ↥(LinearMap.ker P)) Q
   rw [hq, LinearMap.ker_eq_bot.mpr hqi, Submodule.finrank_bot, add_zero] at hd
-  have he := P.finrank_range_add_finrank_ker
+  have he : Module.finrank k (LinearMap.range P) + Module.finrank k (LinearMap.ker P) =
+      Module.finrank k (LinearMap.range M) :=
+    LinearMap.finrank_range_add_finrank_ker (K := k) (V := ↥(LinearMap.range M)) P
   rw [hp, ← hd, pair_rank E (q.comp S)] at he
   change Module.finrank k (LinearMap.range E) +
       Module.finrank k (LinearMap.range (q.comp (S.domRestrict (LinearMap.ker E)))) +
