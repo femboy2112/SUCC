@@ -14,3 +14,7 @@ rank-loss, varying bad primes, isotropic Gram, metric deletion, trace deletion a
 ```
 
 Prior head CI: Observational SUCC validation 53215802607 succeeded (catalogue repair validated), Fidelitatis and Germinis succeeded. Comparationis 53215802459 failed strict Lean lint at LimitisArithmetici.lean line 25 (unnecessary sequencing combinator); corrected in this packet without disabling warningAsError. Independent Pinned formal kernel/proposition exports 53215802448 failed; not touched. New TensorisArithmetici.lean is added to existing pinned Lean workflow and axiom inventory check; current status awaits hosted execution, no local kernel claim. Tests are local finite controls, not independent validation of Paper XXIX. No merge or external communication.
+
+### First hosted Tensoris replay
+
+Exact head 723b2d90ece4dfed95dcee1e86c9ce3315fe88fb, run 53231166315, job 164844347864, compiled Comparationis and corrected Limitis; all twelve Tensoris theorem terms elaborated and printed inventories with only standard axioms (propext/Classical.choice/Quot.sound or no axioms). Strict run failed only at unused [DecidableEq m] in tensor_transport. Removed that unused instance without weakening strict lint. Added pair_rank/block_rank to attempt direct finite dimension proof using actual projections and the quotient by range d. This extension requires fresh hosted verification; do not count the first failed run as a clean certificate. Test steps were skipped at that head; local exact receipt remains valid.

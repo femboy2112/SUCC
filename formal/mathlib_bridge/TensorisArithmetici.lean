@@ -95,7 +95,7 @@ end Additive
 
 section Matrix
 variable {K m n : Type*} [Field K] [Fintype m] [Fintype n]
-  [DecidableEq m] [DecidableEq n]
+  [DecidableEq n]
 
 /-- Contravariant input metric is part of the tensor ledger. -/
 def tensor (D : Matrix m n K) (G : Matrix n n K) : Matrix m m K :=
@@ -119,6 +119,141 @@ theorem tensor_transport (D : Matrix m n K) (G : Matrix n n K)
           simp only [Matrix.mul_one, Matrix.mul_assoc, Matrix.one_mul]
 
 end Matrix
+
+section FiniteRank
+variable {k V W Z B : Type*} [Field k]
+  [AddCommGroup V] [Module k V] [FiniteDimensional k V]
+  [AddCommGroup W] [Module k W] [FiniteDimensional k W]
+  [AddCommGroup Z] [Module k Z] [FiniteDimensional k Z]
+  [AddCommGroup B] [Module k B] [FiniteDimensional k B]
+
+/-- Rank of a joint observation equals primary rank plus complementary
+rank on the primary kernel. Proved by the two actual projections. -/
+theorem pair_rank (f : V →ₗ[k] W) (g : V →ₗ[k] Z) :
+    Module.finrank k (LinearMap.range (f.prod g)) =
+      Module.finrank k (LinearMap.range f) +
+        Module.finrank k (LinearMap.range (g.domRestrict (LinearMap.ker f))) := by
+  let P := (LinearMap.fst k W Z).comp (LinearMap.range (f.prod g)).subtype
+  let Q := (LinearMap.snd k W Z).comp
+    ((LinearMap.range (f.prod g)).subtype.comp (LinearMap.ker P).subtype)
+  have hp : LinearMap.range P = LinearMap.range f := by
+    ext w
+    constructor
+    · rintro ⟨x, hx⟩
+      obtain ⟨v, hv⟩ := x.property
+      have h := congrArg Prod.fst hv
+      change f v = (x : W × Z).1 at h
+      change (x : W × Z).1 = w at hx
+      exact ⟨v, h.trans hx⟩
+    · rintro ⟨v, hv⟩
+      exact ⟨⟨(f v, g v), ⟨v, rfl⟩⟩, hv⟩
+  have hq : LinearMap.range Q = LinearMap.range (g.domRestrict (LinearMap.ker f)) := by
+    ext z
+    constructor
+    · rintro ⟨x, hx⟩
+      obtain ⟨v, hv⟩ := x.val.property
+      have h := congrArg Prod.fst hv
+      have hp0 : P x.val = 0 := x.property
+      change (x.val : W × Z).1 = 0 at hp0
+      change f v = (x.val : W × Z).1 at h
+      have h' := congrArg Prod.snd hv
+      change g v = (x.val : W × Z).2 at h'
+      change (x.val : W × Z).2 = z at hx
+      exact ⟨⟨v, h.trans hp0⟩, h'.trans hx⟩
+    · rintro ⟨v, hv⟩
+      let x : LinearMap.range (f.prod g) := ⟨(f v, g v), ⟨v, rfl⟩⟩
+      exact ⟨⟨x, v.property⟩, hv⟩
+  have hqi : Function.Injective Q := by
+    intro x y h
+    apply Subtype.ext
+    apply Subtype.ext
+    apply Prod.ext
+    · have hx : P x.val = 0 := x.property
+      have hy : P y.val = 0 := y.property
+      exact hx.trans hy.symm
+    · exact h
+  have hd := Q.finrank_range_add_finrank_ker
+  rw [hq, LinearMap.ker_eq_bot.mpr hqi, Submodule.finrank_bot, add_zero] at hd
+  have he := P.finrank_range_add_finrank_ker
+  rw [hp, ← hd] at he
+  exact he.symm
+
+/-- Full finite-dimensional XXIX block rank, using the actual quotient by
+the boundary image. No rank hypothesis is inserted for either vertical fiber. -/
+theorem block_rank (E : V →ₗ[k] W) (S : V →ₗ[k] Z) (d : B →ₗ[k] Z) :
+    Module.finrank k (LinearMap.range ((E.comp (LinearMap.fst k V B)).prod
+      (S.comp (LinearMap.fst k V B) + d.comp (LinearMap.snd k V B)))) =
+    Module.finrank k (LinearMap.range E) + Module.finrank k (LinearMap.range d) +
+      Module.finrank k (LinearMap.range ((LinearMap.range d).mkQ.comp
+        (S.domRestrict (LinearMap.ker E)))) := by
+  let M := (E.comp (LinearMap.fst k V B)).prod
+      (S.comp (LinearMap.fst k V B) + d.comp (LinearMap.snd k V B))
+  let q := (LinearMap.range d).mkQ
+  let P := (LinearMap.prodMap (LinearMap.id : W →ₗ[k] W) q).comp
+      (LinearMap.range M).subtype
+  let Q := (LinearMap.snd k W Z).comp
+      ((LinearMap.range M).subtype.comp (LinearMap.ker P).subtype)
+  have qdb (b : B) : q (d b) = 0 := by
+    change d b ∈ LinearMap.ker q
+    rw [show LinearMap.ker q = LinearMap.range d from Submodule.ker_mkQ _]
+    exact ⟨b, rfl⟩
+  have hp : LinearMap.range P = LinearMap.range (E.prod (q.comp S)) := by
+    ext z
+    constructor
+    · rintro ⟨x, hx⟩
+      obtain ⟨v, hv⟩ := x.property
+      have hval : (x : W × Z) = (E v.1, S v.1 + d v.2) := hv.symm
+      change ((x : W × Z).1, q (x : W × Z).2) = z at hx
+      rw [hval] at hx
+      simp only [map_add, qdb, add_zero] at hx
+      exact ⟨v.1, hx⟩
+    · rintro ⟨v, hv⟩
+      refine ⟨⟨(E v, S v + d 0), ⟨(v, 0), rfl⟩⟩, ?_⟩
+      change (E v, q (S v + d 0)) = z
+      rw [map_zero, add_zero]
+      exact hv
+  have hq : LinearMap.range Q = LinearMap.range d := by
+    ext z
+    constructor
+    · rintro ⟨x, hx⟩
+      have h : P x.val = 0 := x.property
+      have h2 := congrArg Prod.snd h
+      change q (x.val : W × Z).2 = 0 at h2
+      have hk : (x.val : W × Z).2 ∈ LinearMap.ker q := h2
+      rw [show LinearMap.ker q = LinearMap.range d from Submodule.ker_mkQ _] at hk
+      change (x.val : W × Z).2 = z at hx
+      simpa only [hx] using hk
+    · rintro ⟨b, hb⟩
+      let x : LinearMap.range M := ⟨(0, d b), ⟨(0, b), by
+        change (E 0, S 0 + d b) = (0, d b)
+        simp⟩⟩
+      have hx : x ∈ LinearMap.ker P := by
+        change (0, q (d b)) = (0, 0)
+        rw [qdb]
+      exact ⟨⟨x, hx⟩, hb⟩
+  have hqi : Function.Injective Q := by
+    intro x y h
+    apply Subtype.ext
+    apply Subtype.ext
+    apply Prod.ext
+    · have hx := congrArg Prod.fst (show P x.val = 0 from x.property)
+      have hy := congrArg Prod.fst (show P y.val = 0 from y.property)
+      exact hx.trans hy.symm
+    · exact h
+  have hd := Q.finrank_range_add_finrank_ker
+  rw [hq, LinearMap.ker_eq_bot.mpr hqi, Submodule.finrank_bot, add_zero] at hd
+  have he := P.finrank_range_add_finrank_ker
+  rw [hp, ← hd, pair_rank E (q.comp S)] at he
+  change Module.finrank k (LinearMap.range E) +
+      Module.finrank k (LinearMap.range (q.comp (S.domRestrict (LinearMap.ker E)))) +
+      Module.finrank k (LinearMap.range d) = Module.finrank k (LinearMap.range M) at he
+  change Module.finrank k (LinearMap.range M) = _
+  omega
+
+end FiniteRank
+
+#print axioms pair_rank
+#print axioms block_rank
 
 /-- Exact arithmetic rank-budget transfer, with explicit base-row losses. -/
 theorem residual_budget (e j d er jr dr le lj : ℕ)
