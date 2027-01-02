@@ -22,7 +22,7 @@ theorem qsum_cocycle (p r q : K) (hq : q ≠ 1) :
     (1-p)/(1-q) + p*((1-r)/(1-q)) = (1-p*r)/(1-q) := by
   have hn : 1-q ≠ 0 := sub_ne_zero.mpr (Ne.symm hq)
   field_simp [hn]
-  <;> ring
+  ring
 
 /-- Affine coordinate change and contragredient covector transport. -/
 theorem affine_pairing (a b d x y c : K) :

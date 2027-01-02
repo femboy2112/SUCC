@@ -24167,7 +24167,7 @@
     "claim_supplements_scanned": 216,
     "registered_claim_rows": 2117,
     "registered_namespace_count": 180,
-    "source_documents_found": 6540
+    "source_documents_found": 6544
   },
   "index_scope": "CURRENT_CHECKOUT_ONLY",
   "not_a_proof_checker": true,
@@ -62052,6 +62052,24 @@
       "title": "LIMITIS ARITHMETICI — validation and authority"
     },
     {
+      "path": "research/2027-01-01/principia_tensoris_arithmetici/README.md",
+      "sha256": "6fc11b259766b19d21d4a8fb535a06e88593d7b34bad84a2f2737b58fc184f35",
+      "size": 18466,
+      "title": "PRINCIPIA TENSORIS ARITHMETICI"
+    },
+    {
+      "path": "research/2027-01-01/principia_tensoris_arithmetici/SISTER_HANDOFF.md",
+      "sha256": "0eacb6e4112b841c588002d0bd37a9aaad6e4692f4a6a05ec6d932f72b7dabe2",
+      "size": 3350,
+      "title": "TENSORIS ARITHMETICI — sister branch handoff"
+    },
+    {
+      "path": "research/2027-01-01/principia_tensoris_arithmetici/VALIDATION.md",
+      "sha256": "52b81975b3bf53813e202f1f61659a12eaf2f96d26143f29bad5178a931fbc2e",
+      "size": 1821,
+      "title": "TENSORIS ARITHMETICI — initial validation"
+    },
+    {
       "path": "research/rh_observer_extension/README.md",
       "sha256": "da780b8dc3d4ef6119f21a25ae257c46fce354231cd93eea84acd17a926ec9be",
       "size": 3387,
@@ -63313,14 +63331,20 @@
     },
     {
       "path": "formal/mathlib_bridge/LimitisArithmetici.lean",
-      "sha256": "b7865f5dc7afec2964405757384e1fa49a145a4f9af3f7ce0fee643f91fe3668",
-      "size": 1723,
+      "sha256": "b92200ceeea5d5407f4cafa5bc1a7aabb9d25bb8707edb633692c7ddeab2e0e6",
+      "size": 1719,
       "title": ""
     },
     {
       "path": "formal/mathlib_bridge/MasonStothersBridge.lean",
       "sha256": "d1520120d49213d60d51f2460a8267adce526c92971ee1f26daff9f67071fc33",
       "size": 11974,
+      "title": ""
+    },
+    {
+      "path": "formal/mathlib_bridge/TensorisArithmetici.lean",
+      "sha256": "c3046e111deccb51ce0c4adf397f91ff98d24cc85ed2890930f88c5c0d0108c2",
+      "size": 6553,
       "title": ""
     },
     {
