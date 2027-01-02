@@ -1,0 +1,158 @@
+{
+  "exact_checks": {
+    "basis": 171,
+    "binary_carry": 171,
+    "division": 68,
+    "eta_coefficients": 384,
+    "height": 536,
+    "hostile": 26,
+    "interpolation": 536,
+    "module": 864,
+    "odd_modulus": 4320,
+    "open_primitive": 68,
+    "refinement": 144
+  },
+  "numeric_convolution_checks": 68,
+  "numeric_diagnostics": "not certified intervals; four scalar integral equality checks and per-node convolution diagnostics; errors near working precision are roundoff-limited",
+  "numeric_working_digits": 45,
+  "open_path": [
+    {
+      "K": 5,
+      "per_node_bound": "177443681.065",
+      "r": "1/8",
+      "weighted_observed_error": "0.0605284219172"
+    },
+    {
+      "K": 9,
+      "per_node_bound": "8.82444855198e+12",
+      "r": "1/8",
+      "weighted_observed_error": "0.0329114612827"
+    },
+    {
+      "K": 17,
+      "per_node_bound": "3.33013407496e+17",
+      "r": "1/8",
+      "weighted_observed_error": "0.00962229668706"
+    },
+    {
+      "K": 33,
+      "per_node_bound": "1.10420610765e+17",
+      "r": "1/8",
+      "weighted_observed_error": "0.000862366604999"
+    },
+    {
+      "K": 65,
+      "per_node_bound": "1.21402323001e+16",
+      "r": "1/8",
+      "weighted_observed_error": "8.65109002575e-6"
+    },
+    {
+      "K": 5,
+      "per_node_bound": "1438.37585734",
+      "r": "1/2",
+      "weighted_observed_error": "0.000619983608868"
+    },
+    {
+      "K": 9,
+      "per_node_bound": "72735.6482921",
+      "r": "1/2",
+      "weighted_observed_error": "3.55137455695e-5"
+    },
+    {
+      "K": 17,
+      "per_node_bound": "726536.114384",
+      "r": "1/2",
+      "weighted_observed_error": "1.13837651806e-7"
+    },
+    {
+      "K": 33,
+      "per_node_bound": "1106.10679945",
+      "r": "1/2",
+      "weighted_observed_error": "1.26792158635e-12"
+    },
+    {
+      "K": 65,
+      "per_node_bound": "0.0025637564869",
+      "r": "1/2",
+      "weighted_observed_error": "2.06053585134e-22"
+    },
+    {
+      "K": 5,
+      "per_node_bound": "34.171875",
+      "r": "2/3",
+      "weighted_observed_error": "4.1463993684e-5"
+    },
+    {
+      "K": 9,
+      "per_node_bound": "172.995117188",
+      "r": "2/3",
+      "weighted_observed_error": "4.69502109958e-7"
+    },
+    {
+      "K": 17,
+      "per_node_bound": "54.7367362976",
+      "r": "2/3",
+      "weighted_observed_error": "5.84656588513e-11"
+    },
+    {
+      "K": 33,
+      "per_node_bound": "0.000835216313135",
+      "r": "2/3",
+      "weighted_observed_error": "9.86845001866e-19"
+    },
+    {
+      "K": 65,
+      "per_node_bound": "1.94463951777e-13",
+      "r": "2/3",
+      "weighted_observed_error": "3.70518385768e-34"
+    },
+    {
+      "K": 5,
+      "per_node_bound": "0.837244941701",
+      "r": "4/5",
+      "weighted_observed_error": "1.62436897441e-6"
+    },
+    {
+      "K": 9,
+      "per_node_bound": "0.403763957225",
+      "r": "4/5",
+      "weighted_observed_error": "2.38589848462e-9"
+    },
+    {
+      "K": 17,
+      "per_node_bound": "0.00240390635255",
+      "r": "4/5",
+      "weighted_observed_error": "4.97887649987e-15"
+    },
+    {
+      "K": 33,
+      "per_node_bound": "5.58441223096e-11",
+      "r": "4/5",
+      "weighted_observed_error": "2.36507952951e-26"
+    },
+    {
+      "K": 65,
+      "per_node_bound": "3.01368126724e-26",
+      "r": "4/5",
+      "weighted_observed_error": "5.25486924122e-47"
+    }
+  ],
+  "scope": "finite exact checks and analytic identities only; no actual mixed comparison zero lift, Lean or full CI",
+  "wallis": [
+    {
+      "N": 8,
+      "gamma_error": "0.0565830993806",
+      "log2pi_error": "0.0865532864477"
+    },
+    {
+      "N": 64,
+      "gamma_error": "0.0077120310914",
+      "log2pi_error": "0.0115979762695"
+    },
+    {
+      "N": 512,
+      "gamma_error": "0.000974975522579",
+      "log2pi_error": "0.00146293895887"
+    }
+  ]
+}
