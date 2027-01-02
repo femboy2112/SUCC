@@ -1,0 +1,66 @@
+{
+  "actual_dyadic_increment_diagnostics": [
+    {
+      "N": 8,
+      "N2_times_odd_increment": "0.027031490458",
+      "N_times_even_increment": "0.113965390248"
+    },
+    {
+      "N": 16,
+      "N2_times_odd_increment": "0.029057592737",
+      "N_times_even_increment": "0.119315111880"
+    },
+    {
+      "N": 32,
+      "N2_times_odd_increment": "0.030132425509",
+      "N_times_even_increment": "0.122114373081"
+    },
+    {
+      "N": 64,
+      "N2_times_odd_increment": "0.030685798991",
+      "N_times_even_increment": "0.123546226749"
+    },
+    {
+      "N": 128,
+      "N2_times_odd_increment": "0.030966537286",
+      "N_times_even_increment": "0.124270352701"
+    },
+    {
+      "N": 256,
+      "N2_times_odd_increment": "0.031107927001",
+      "N_times_even_increment": "0.124634483578"
+    },
+    {
+      "N": 512,
+      "N2_times_odd_increment": "0.031178877954",
+      "N_times_even_increment": "0.124817068269"
+    },
+    {
+      "N": 1024,
+      "N2_times_odd_increment": "0.031214417574",
+      "N_times_even_increment": "0.124908490714"
+    }
+  ],
+  "bad_prime_marks_retained": {
+    "101": 5,
+    "11": 46,
+    "17": 30,
+    "2": 512,
+    "3": 170,
+    "31": 16,
+    "5": 102,
+    "7": 73
+  },
+  "char2_odd_marks_rank_collapse": 256,
+  "dependent_pair_controls": 4,
+  "exact_prefix_token_checks": 512,
+  "formal_derivation_checks": 220,
+  "good_reduction_checks": 15710,
+  "path_reflection_zero_controls": 512,
+  "rational_two_clock_checks": 176,
+  "residue_extraction_integer_checks": 25088,
+  "source_marks": 512,
+  "symmetric_gram_checks": 385,
+  "telescoping_base_period_controls": 512,
+  "verdict": "Local pole/carry and formal relation discrimination succeed; zero-relation descent fails for finite period coefficients and the native telescoping control. Actual matching/leading rank not established."
+}
